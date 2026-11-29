@@ -2,6 +2,8 @@
 # Package a part by hand from rendered clips: bash tools/part.sh 03_ch03a N19 N20 N21 N22
 # -> out/deliver/EP23_1080p_<name>.mp4 (stream copy of the picture, one gain and limiter on the sound;
 #    two-pass x264 sized to 95 MB if the copy is over 99 MB). Upload only after PARTS-END.
+# Full-quality split of a part: give it few enough clips to stay under 99 MB, e.g.
+#    bash tools/part.sh 22_ch12b_FULL_1of3 N95 N96   (prints COPY and no TWOPASS line)
 set -e
 . /tmp/hfenv.sh
 cd "$(dirname "$0")/.."
