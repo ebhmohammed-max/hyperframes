@@ -4,15 +4,15 @@ Target 105 minutes, 12 chapters and a hook. Plan and chapter table: `OUTLINE.md`
 
 ## FINISHED: 29 Nov 2026
 
-**The film is complete and delivered: 25 files (hook and title, then 24 chapter parts), 104 min 26 s in all** (asked for: 1 h 45 min). Everything below this section is the working log; where it disagrees with this section, this section is right.
+**The film is complete and delivered: 25 files (hook and title, then 24 chapter parts), 104 min 22 s in all** (asked for: 1 h 45 min). Everything below this section is the working log; where it disagrees with this section, this section is right.
 
-- **Parts on Drive** (EP23 folder `10ZWqHEkZTMfl6jrelOYsmAXk6uWtCjYr`), to be joined in this order: `00_hook_title_v3_film`, `01_ch01a`, `01_ch01b`, `02_ch02a`, `02_ch02b`, `03_ch03a`, `04_ch03b`, `05_ch04a`, `06_ch04b`, `07_ch05a`, `08_ch05b`, `09_ch06a`, `10_ch06b`, `11_ch07a`, `12_ch07b`, `13_ch08a`, `14_ch08b`, `15_ch09a`, `16_ch09b`, `17_ch10a`, `18_ch10b`, `19_ch11a`, `20_ch11b`, `21_ch12a`, `22_ch12b` (each `EP23_1080p_<name>.mp4`, 1920×1080, 30 fps, under 100 MB; ids in the Drive tables below). The older `00_hook_title.mp4` and `…_v2_film.mp4` are superseded.
-- **Clips** N03–N98 and END are in `clips_work` (current N13, N37, N88 are the `_v2` files). **Pictures** 001–499 are in `images` as zips B01–B53 with the redo zips R1, R2, R3, B29 v2, B47 v2 and the cast zip. **Narration** zips, the whole script and the whole fact sheet are in the EP23 folder.
-- **Running time:** hook and title 106 s, then the 24 chapter parts; total 6,266 s = 104 min 26 s (narration alone 101 min 53 s).
+- **Parts on Drive** (EP23 folder `10ZWqHEkZTMfl6jrelOYsmAXk6uWtCjYr`), to be joined in this order: `00_hook_title_v3_film`, `01_ch01a`, `01_ch01b`, `02_ch02a`, `02_ch02b`, `03_ch03a`, `04_ch03b`, `05_ch04a`, `06_ch04b`, `07_ch05a`, `08_ch05b`, `09_ch06a`, `10_ch06b`, `11_ch07a`, `12_ch07b`, `13_ch08a`, `14_ch08b`, `15_ch09a`, `16_ch09b`, `17_ch10a`, `18_ch10b`, `19_ch11a`, `20_ch11b`, **`21_ch12a_v2`**, `22_ch12b` (each `EP23_1080p_<name>.mp4`, 1920×1080, 30 fps, under 100 MB; ids in the Drive tables below). The older `00_hook_title.mp4`, `…_v2_film.mp4` and the first `21_ch12a.mp4` are superseded.
+- **Clips** N03–N98 and END are in `clips_work` (current N13, N37, N88, N92 are the `_v2` files). **Pictures** 001–499 are in `images` as zips B01–B53 with the redo zips R1, R2, R3, B29 v2, B47 v2 and the cast zip. **Narration** zips, the whole script and the whole fact sheet are in the EP23 folder.
+- **Running time:** hook and title 106 s, then the 24 chapter parts; total 6,262 s = 104 min 22 s (narration alone 101 min 50 s).
 
 **Open doubts (none of them fixed):**
 
-1. **Facts narrated from memory in chapters 10–12**, not checked against sources: fact-sheet check points 44–49 (chapter 10), 50–56 and 63 (chapter 11), 57–62 and 64 (chapter 12). Among them: about 9,000 lost with the liner, 25,000 in Dresden, 2.5 million Soviet soldiers at Berlin, over 2 million civilians in Berlin, about 80,000 Soviet dead. A correction means narrating that clip again, rendering it and rebuilding its part.
+1. **Facts in chapters 10–12.** They were narrated from memory. On 29 Nov, after delivery, every line of the three chapters was read through again and the figures and quotations most open to challenge were searched (fact sheet, check point 65). **One error was found and fixed: Dresden** in N92 said "at least 25,000"; the historians' commission found 22,700 to 25,000, so it now says "about 25,000" (N92 narrated and rendered again, part 21 rebuilt as `_v2`). Everything else searched held up. Still read through only, not searched: the speeches of 30 January 1939 and 8 November 1942, the Posen speech, Junge, Speer, the radio announcement of 1 May, Magda Goebbels's letter and other witness accounts. **Chapters 1–9 were not checked again**; their check points 1–43 stand as written. The new N92 was not listened to (no way to play audio here): its timing was aligned by the script with 0 lines flagged.
 2. **Compression:** every part is squeezed under the 100 MB upload limit. The longer a part, the harder it is hit: `22_ch12b` (333 s, 2.1 Mbit/s) most of all, then `02_ch02b` (317 s), `03_ch03a`, `01_ch01a`, `06_ch04b` (about 2.3–2.4), then the parts near 290–300 s: `20_ch11b`, `17_ch10a`, `02_ch02a`, `21_ch12a`, `05_ch04a`, `19_ch11a` (2.4–2.5). The uncompressed clips are all in `clips_work`; splitting a part in two gives full quality.
 3. **Not watched end to end.** Each clip and part was checked on sampled still frames only (and loudness measured); nobody has played the film through. Part 16's frames were not sampled as a part (its clips were).
 4. **Picture weak spots** are listed batch by batch under "Picture checks" (hand-retouched pictures, long holds, likenesses, vehicles of the wrong years, panels brushing heads in N33, N54, N62, N64, N90). In N98 the candle sits partly under the caption in the last seconds.
@@ -186,7 +186,8 @@ Folder `EP23_Hitler_Veedillathavan_Mudhal`: `10ZWqHEkZTMfl6jrelOYsmAXk6uWtCjYr` 
 | clips_work/N89.mp4 (60.4 s, frames checked; village lane 448 holds about 20 s) | `1T4_TR6NhA4vMSQIjxmyLZ3rMT_O17QEH` |
 | clips_work/N90.mp4 (98.4 s, 95.8 MB, frames checked; the 63-day panel sits just over the heads of the two fighters at the left of 451; Paris 453 holds about 20 s) | `1rcnc3bR7ZT8KIyt-X_-tXSt2ctc7jlEG` |
 | clips_work/N91.mp4 (76.6 s, chapter 12 card, frames checked; 464 holds about 24 s) | `1yBXn-LxuZcyBe4UTDtkO5epQVV8uJfuP` |
-| clips_work/N92.mp4 (71.0 s, frames checked; the liner 466 holds about 16 s) | `1dOMUr7rFCkKJB9xi0BSaUhiYzO5Nd1L7` |
+| clips_work/N92.mp4 (**superseded by N92_v2**; 71.0 s; said "at least 25,000" for Dresden) | `1dOMUr7rFCkKJB9xi0BSaUhiYzO5Nd1L7` |
+| clips_work/N92_v2.mp4 (**current N92**, 29 Nov: Dresden "about 25,000", narrated again; 67.7 s, 18 frames checked) | `1BsAoPTAEri_rHelUhsAComzMMOcj2lhq` |
 | clips_work/N93.mp4 (75.0 s, frames checked; the boys picture 474 holds about 16 s and runs on under the lines about the field courts) | `1416C101G4ViFLIAZU0mI0OHI44Oopz-N` |
 | clips_work/N94.mp4 (67.8 s, frames checked; the radio operator 481 holds about 16 s) | `1nixn-hAEuroG2lsLJBTJ5QSoUW52sSml` |
 | clips_work/N95.mp4 (77.6 s, frames checked; wedding 482, secretary 483, typed pages 484, the two papers 485 with the 1919 → 1945 panel, guard on the stairs 486) | `1AETd8n2LXda6ZwsQbuwKSWChgsVtPsYI` |
@@ -209,7 +210,8 @@ Folder `EP23_Hitler_Veedillathavan_Mudhal`: `10ZWqHEkZTMfl6jrelOYsmAXk6uWtCjYr` 
 | **EP23_1080p_18_ch10b.mp4** (N79–N81, 233.1 s, 97.5 MB, two-pass 3146k, −12.6 LUFS, peak −2.0 dBFS, 9 frames sampled) | `10BEFrF54gHYIewqqkSsS8W0XADY7evcj` |
 | **EP23_1080p_19_ch11a.mp4** (N83–N86, 288.9 s, 97.7 MB, two-pass 2501k, −12.6 LUFS, peak −2.1 dBFS, 12 frames sampled) | `1flXqRPNK0rC-0NxVM3BGDKe2ssZAEhsf` |
 | **EP23_1080p_20_ch11b.mp4** (N87, N88 v2, N89, N90; 297.6 s, 97.8 MB, two-pass 2423k, −12.6 LUFS, peak −2.1 dBFS, 12 frames sampled) | `1_vert_a8kRKjVrgFS6c6t29co9MBqyuM` |
-| **EP23_1080p_21_ch12a.mp4** (N91–N94, 4 min 50 s, 97,596,507 bytes, two-pass 2488k, frames checked) | `1sa_M7Z29cnxHzMOj0Bj7avc10Wd8z4Wf` |
+| EP23_1080p_21_ch12a.mp4 (**superseded by `_v2`**; N91–N94 with the first N92, 290.3 s) | `1sa_M7Z29cnxHzMOj0Bj7avc10Wd8z4Wf` |
+| **EP23_1080p_21_ch12a_v2.mp4** (**current part 21**: N91, N92 v2, N93, N94; 287.0 s, 97,614,303 bytes, two-pass 2519k, −12.7 LUFS, peak −2.1 dBFS, 18 frames sampled) | `1gb6p1Z569cUkvBvbtJ1-ziPbPUQW3_a9` |
 | **EP23_1080p_22_ch12b.mp4** (N95–N98 and the END card, 332.9 s, 97,575,666 bytes, two-pass 2145k, −12.6 LUFS, peak −2.1 dBFS; end card alone −12.1 LUFS; 18 frames sampled) | `1lNH3EckKEh2iMyfL91zRZjKWSNAUWJUd` |
 | **EP23_1080p_04_ch03b.mp4** (N23–N26, 270.0 s, 97.6 MB, two-pass 2690k, −12.7 LUFS, peak −2.0 dBFS) | `1_KwM-4wIJ6p-b7Ik2lL8npuAvomH5hXa` |
 | clips_work/END.mp4 (end card, 17 s; goes after N98) | `15pE38DggQb_Qe1lWhyrc-Px3IFvcsAPe` |
@@ -275,9 +277,12 @@ Folder `EP23_Hitler_Veedillathavan_Mudhal`: `10ZWqHEkZTMfl6jrelOYsmAXk6uWtCjYr` 
 | images/EP23_B51_images_471-480.zip | `1Unu3Sp-2HCnXaYYECTTyUalHqvcQ4B0f` |
 | images/EP23_B52_images_481-490.zip | `18kPdZs0SorMs3JNWsoOF2M5I4fUyeUBi` |
 | images/EP23_B53_images_491-499.zip | `1V07tp_ySNBPiWwAv_j-bbhQLjAjsg4pG` |
-| EP23_narration_N91-N98_voice02.zip (chapter 12) | `12LlOqm9X1avBw2l2uSyD7rg1GakAHTi5` |
-| EP23_SCRIPT_TA_full_hook_ch1-ch12.md (**current**, whole script) | `1w7XuOOldd5xNXfvYW7By30zSqCxfztQo` |
-| EP23_FACT_SHEET_full_hook_ch1-ch12.md (**current**, whole fact sheet) | `1u8NolbtgSom1fM0qRNdJA6_Tz0PZl9Ul` |
+| EP23_narration_N91-N98_voice02.zip (chapter 12, outdated N92) | `12LlOqm9X1avBw2l2uSyD7rg1GakAHTi5` |
+| EP23_narration_N91-N98_voice02_v2.zip (chapter 12, **current**) | `1zfYEjlrGVITRBqVgDpG0Z9_lUoyWBhqv` |
+| EP23_SCRIPT_TA_full_hook_ch1-ch12.md (outdated by one word in N92) | `1w7XuOOldd5xNXfvYW7By30zSqCxfztQo` |
+| EP23_SCRIPT_TA_full_hook_ch1-ch12_v2.md (**current**, whole script) | `1_ZzsixXJKL6g3dYm3vl7CW3d6FFg8FTg` |
+| EP23_FACT_SHEET_full_hook_ch1-ch12.md (outdated: before the check of 29 Nov) | `1u8NolbtgSom1fM0qRNdJA6_Tz0PZl9Ul` |
+| EP23_FACT_SHEET_full_hook_ch1-ch12_v2.md (**current**, whole fact sheet with check point 65) | `1rxDTjZ_LJ17brNe1_Mw1E70S0C1D8vPb` |
 | EP23_narration_N83-N90_voice02.zip (chapter 11) | `1S8m_jOtBfDi7pm1UTPJ7G8IbaYo3xrxp` |
 | EP23_SCRIPT_TA_hook_ch1-ch11.md (outdated) | `1m1dYtvHx9ujXYHPM2lzaHyYxv2TfCTa5` |
 | EP23_FACT_SHEET_hook_ch1-ch11_ch12draft.md (outdated) | `1Rw-ZkJLNmlbAsacGfClAidJ7yQw4kCOO` |
