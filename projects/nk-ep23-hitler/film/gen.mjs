@@ -72,6 +72,14 @@ const HOLD = 9.5;
 // the evidence tag sits inside the top bar, captions sit just above the bottom bar like film subtitles.
 const BAR = 104;
 const SHIFT = { window_face_torchlight_crowd: 78, academy_steps_face_stunned: 36, father_mother_newborn_parlour: 50, young_woman_far_youth_watching: 64, two_youths_river_path_dusk: 30, station_platform_departure: 60, doctor_at_bedside: 30, doctor_bag_consulting_room: 24 }; // px down, at most about BAR − 20
+// Pictures whose subject sits low, where the captions are: own framing per shot of that picture (first shot, then the closer one).
+// The picture is scaled about the subject and moved up; the bottom edge must stay under the lower bar: o_y + (1080 − o_y)·scale + y ≥ 1080 − BAR + 10.
+const FRAME = {
+  one_candle_pebbles_stone_ledge: [
+    { o: "34% 76%", a: [1.12, 0, -125], b: [1.18, 0, -140] },
+    { o: "34% 76%", a: [1.3, 0, -170], b: [1.36, 0, -180] },
+  ],
+};
 const PUNCH = [
   { o: "34% 46%", a: [1.26, 0, 0], b: [1.33, 0, 0] },
   { o: "66% 52%", a: [1.33, 0, 0], b: [1.26, 0, 0] },
@@ -153,6 +161,7 @@ export function build(cid, opt = {}) {
   }
   // pictures whose subject sits high in the frame are moved down behind the top bar (the gap this opens is hidden by the bar)
   for (const s of shots) { const dy = SHIFT[(SHOTS.find((x) => x.n === Number(s.plate)) || {}).name]; if (dy) { s.a = [s.a[0], s.a[1], s.a[2] + dy]; s.b = [s.b[0], s.b[1], s.b[2] + dy]; } }
+  { const seen = {}; for (const s of shots) { const nm = (SHOTS.find((x) => x.n === Number(s.plate)) || {}).name, F = FRAME[nm]; if (F) { const j = seen[nm] || 0; seen[nm] = j + 1; Object.assign(s, F[Math.min(j, F.length - 1)]); } } }
   const missing = SHOTS.filter((s) => s.clip === cid && !existsSync(join(ROOT, "out/img", pad3(s.n) + ".jpg"))).map((s) => pad3(s.n));
   // EP17: the hook cuts harder (short zoom-ins inside a line); the chapters keep the soft fades
   const P = buildShots(shots, { trans: (i, s) => (isHook ? (s.cut ? { type: i % 2 ? "zoom" : "fade", d: 0.2 } : { type: "fade", d: 0.32 }) : s.cut ? { type: "fade", d: 0.5 } : { type: "fade", d: 0.9 }) }); // chapters: long film dissolves
