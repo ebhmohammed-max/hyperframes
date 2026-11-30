@@ -3,8 +3,8 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { CLIPS, TAGS, TITLE } from "./script.mjs";
 mkdirSync("narration/text", { recursive: true });
 const lines = [];
-let md = "# EP24 — " + TITLE.join(": ") + "\n\nNarration script (in progress, chapter by chapter). Spoken Tamil. Labels in brackets are the on-screen evidence tags: " +
-  Object.values(TAGS).join(" · ") + ". Captions show digits; the voice reads numbers as words. \"அவரே எழுதியது\" marks his own version in the sources in FACT_SHEET.md 
+let md = "# EP24 — " + TITLE.join(": ") + "\n\nNarration script. Spoken Tamil. Labels in brackets are the on-screen evidence tags: " +
+  Object.values(TAGS).join(" · ") + ". Captions show digits; the voice reads numbers as words. Sources and doubts: FACT_SHEET.md.\n";
 let total = 0;
 for (const c of CLIPS) {
   const txt = c.lines.map((l) => l[0]).join(" ");

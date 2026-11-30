@@ -1,6 +1,6 @@
 # EP24 — குமரிக்கண்டம்: கதையா, வரலாறா?
 
-Narration script (in progress, chapter by chapter). Spoken Tamil. Labels in brackets are the on-screen evidence tags: பழைய நூல் சொல்வது · பிற்கால கூற்று · அறிவியல் சான்று · பதிவான உண்மை · கருத்து. Captions show digits; the voice reads numbers as words. "அவரே எழுதியது" marks his own version in Mein Kampf, which is often not confirmed. Sources and doubts: FACT_SHEET.md.
+Narration script. Spoken Tamil. Labels in brackets are the on-screen evidence tags: பழைய நூல் சொல்வது · பிற்கால கூற்று · அறிவியல் சான்று · பதிவான உண்மை · கருத்து. Captions show digits; the voice reads numbers as words. Sources and doubts: FACT_SHEET.md.
 
 ## HOOK — cold open
 
