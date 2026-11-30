@@ -61,6 +61,7 @@ Target 105 minutes, 12 chapters and a hook. Plan and chapter table: `OUTLINE.md`
 
 - `film/gen.mjs`: chapter card (2.3 s) only on a clip with a `title`; `CARD_BG` needs one entry per chapter's first clip (`N03: "braunau_inn_evening"`); `HOOK_FX` per hook clip; a picture held over 9.5 s is split into a wide shot and closer crops at pauses; fade to black at the end of the hook and of each chapter; `reuse: [shot names]` on a line shows pictures made for another clip.
 - A `stat` card stays for its whole line: give each number its own line.
+- **Animated maps of Europe (30 Nov, `film/maps/`):** `fx: { map: "<kind>" }` on a line draws a map between the bars for that line, over the line's pictures (a `stat` card of the same line stays on top). Kinds: `1942`, `1944`, `trains`, `barbarossa`, `west1940`, `poland`, `poland2` (specs in `film/maps/maps.mjs`: areas, lines, arrows, dots, labels, each with a start time `u(n)` = start of sentence n of the line). `mapFrom: n` / `mapUntil: n` start or end the map at sentence n. Coastlines come from Natural Earth 1:50m (`node film/maps/build_geo.mjs /tmp/geo` after `cd /tmp/geo && npm i world-atlas topojson-client d3-geo` → `europe.json`); fronts and the 1939 Polish border are hand-traced lists of [lon, lat] in `maps.mjs`. `proj.mjs`: Lambert conformal conic, `P(lon, lat)`, `cam(lon, lat, zoom, sx, sy)`. With a map, the line's own map picture is dropped by `only: [name]` and `reuse` puts a neighbouring picture underneath (seen only as the map fades); `after: [name]` appends a picture of the next line (N68). Quick look without rendering: `(cd film/N83 && hyperframes snapshot --at 7.5,13.5 --no-end -o /tmp/st)`.
 - `script/build.mjs` writes `script/clips.json`; `tools/chclips.py <k>` lists the clips of part k (0 = `N01 N02 TITLE`, 12 ends with `END`).
 - `tools/render.sh <clips…>` or `ch <k>` (skips clips already in `out/renders/`); `tools/finish.sh part <k>` → `out/deliver/EP23_1080p_<NN>_<name>.mp4`, or `…<name>a.mp4`, `…b.mp4` when the chapter is over about 5 minutes (prints `PART …` per file, then `PARTS-END`; a piece over 99 MB is encoded two-pass to 95 MB); `VB=… bash tools/finish.sh 720 <name> <parts…>` for the 720p copy.
 - One gain for the whole film: `tools/gain.txt` = +5.46 dB (narration measured −19.46 LUFS; target −14). Do not re-measure.
@@ -171,8 +172,10 @@ Folder `EP23_Hitler_Veedillathavan_Mudhal`: `10ZWqHEkZTMfl6jrelOYsmAXk6uWtCjYr` 
 | clips_work/N64.mp4 (56.9 s, "48 மணி நேரம்" panel, frames checked; the panel sits over the dark figure's head in 309) | `1DQ7tdAPd1ukrhwufIP4vA0C4zI6Z_g6F` |
 | clips_work/N65.mp4 (67.2 s, big "11 மாசம்", frames checked; line 4 reuses 311 so 314 no longer holds under the Sudetenland lines; 313 shows only the crowd, the balcony is cropped out) | `1u8d2mJ39UKRf7jr9siMgGte2PCcDkBnU` |
 | clips_work/N66.mp4 (80.9 s, "1,000+" and "30,000" panels, frames checked; reuses 284, 288, 291) | `1oHz-2nQbwSJJFIMk0snWd-lCkjW-sGwA` |
-| clips_work/N67.mp4 (56.7 s, chapter 9 card, frames checked; 325 holds about 24 s) | `1E7K5UCXOv54uz_EGXgslC1W39Ir6SdvN` |
-| clips_work/N68.mp4 (63.1 s, "1 செப். 1939" panel, frames checked) | `1eo2JvZLaQ7pFrbHANW6ALsG3lNbyeNMz` |
+| clips_work/N67_v2.mp4 (**current N67**, 30 Nov: animated map of the secret protocol on line 4 instead of picture 328; 56.7 s, 34,673,732 bytes; 9 frames checked) | `1I91FBnRk40xSpOPKoaiZDbD1rzWngenZ` |
+| clips_work/N67.mp4 (**superseded by `_v2`**; 56.7 s, chapter 9 card, frames checked; 325 holds about 24 s) | `1E7K5UCXOv54uz_EGXgslC1W39Ir6SdvN` |
+| clips_work/N68_v2.mp4 (**current N68**, 30 Nov: animated map of 17 Sep 1939 on the second half of line 4; 63.1 s, 46,581,145 bytes; 9 frames checked) | `1Db7K3LXhXlACiqproxFyd9MF6oeWa2dy` |
+| clips_work/N68.mp4 (**superseded by `_v2`**; 63.1 s, "1 செப். 1939" panel, frames checked) | `1eo2JvZLaQ7pFrbHANW6ALsG3lNbyeNMz` |
 | clips_work/N69.mp4 (79.9 s, "70,273" panel, frames checked; 336 holds about 18 s) | `10VryoOM3x3l72TDJYsMnsjlchhNPAUmm` |
 | clips_work/N70.mp4 (58.0 s, frames checked; 344 refugees sit under the line about the tanks in the forest) | `1STDEXRHYNbQEkoTR9lkBoSiwMHTZREG3` |
 | clips_work/N71.mp4 (34.1 s, "57 ராத்திரி" panel, frames checked) | `1nqPYSqtGQ1_FciuWCVEJEInbqr7ElcEP` |
@@ -184,14 +187,17 @@ Folder `EP23_Hitler_Veedillathavan_Mudhal`: `10ZWqHEkZTMfl6jrelOYsmAXk6uWtCjYr` 
 | clips_work/N78.mp4 (80.4 s, frames checked) | `1i2mBzqWy6svc68dQpuCkJ1AN260kF25o` |
 | clips_work/N79.mp4 (82.8 s, "17 லட்சம்" panel, frames checked) | `1o790KqD7MsaI8Ogh9rixnAa0bUi1Tt4S` |
 | clips_work/N80_v2.mp4 (**superseded by `_v3`**: old map 396; 73.7 s, 65,990,523 bytes: Hungary line reworded 29 Nov; 15 frames checked) | `1Q3TqyjN7j2ubvDb6XlVYs6qJSLZrZim_` |
-| clips_work/N80_v3.mp4 (**current N80**, 73.7 s, 66,448,894 bytes: same narration, map 396 made again; 9 frames checked) | `1KQacbmKCeEmL7Llw3koTOZgDlL7Wt2Y8` |
+| clips_work/N80_v4.mp4 (**current N80**, 30 Nov: animated map of the trains on line 1 instead of the generated map 396; 73.7 s, 64,364,207 bytes; 9 frames checked) | `1BxxBWQHdL4Xr0cgZNvcGH2uEvCD1e1yn` |
+| clips_work/N80_v3.mp4 (**superseded by `_v4`**, 73.7 s, 66,448,894 bytes: same narration, map 396 made again; 9 frames checked) | `1KQacbmKCeEmL7Llw3koTOZgDlL7Wt2Y8` |
 | clips_work/N80.mp4 (**superseded by `_v2`**; 68.6 s, "11 லட்சம்" panel, frames checked; map 396 shows about 4 s) | `1DeDU2rydQN5aOjWgKtLztpSo45GgjpIt` |
 | clips_work/N81.mp4 (81.6 s, "60 லட்சம்" panel, frames checked) | `13XA_LtHWuQzV1YF7fCr-ifsbtVdp61P_` |
-| clips_work/N83.mp4 (68.5 s, chapter 11 card, frames checked; 413 holds about 18 s) | `16yuY7PpvFcErPoUa7ZhwE9qwNRrxbVOQ` |
+| clips_work/N83_v2.mp4 (**current N83**, 30 Nov: animated map of summer 1942 on line 0 instead of the wall map 410; 68.5 s, 40,935,637 bytes; 12 frames checked) | `1iKG4plzct8d8hj2mRGQg_5n2kzLuO-Bx` |
+| clips_work/N83.mp4 (**superseded by `_v2`**; 68.5 s, chapter 11 card, frames checked; 413 holds about 18 s) | `16yuY7PpvFcErPoUa7ZhwE9qwNRrxbVOQ` |
 | clips_work/N84.mp4 (80.9 s, "91,000 → 6,000" panel, frames checked; aeroplane 419 holds about 23 s) | `1PgNN55RWNedBj3ibLWRDbXlR955gAHvb` |
 | clips_work/N85.mp4 (69.3 s, frames checked) | `1sb90HMU0jH-zx2CieLBSQT6KoaOMSASO` |
 | clips_work/N86.mp4 (70.3 s, frames checked; map room 430 holds about 28 s, hands 431 about 4 s) | `1uphBxlYf0xGi1kMVdYdJRtfyB48TjZ5o` |
-| clips_work/N87.mp4 (69.4 s, frames checked; rye fields 436 hold about 20 s) | `1wvCHLtL5IXsIjWrnJ-OSDEkO4y68umFW` |
+| clips_work/N87_v2.mp4 (**current N87**, 30 Nov: animated map of summer 1944 on line 4 instead of picture 437; 69.4 s, 50,322,714 bytes; 9 frames checked) | `1gTAmNXEellNuTlTYNitB2DIRCgmYspf_` |
+| clips_work/N87.mp4 (**superseded by `_v2`**; 69.4 s, frames checked; rye fields 436 hold about 20 s) | `1wvCHLtL5IXsIjWrnJ-OSDEkO4y68umFW` |
 | clips_work/N88.mp4 (superseded: 440 a whole hand under the caption about three fingers) | `1nNwnavtHdeviAVF8Kt_-aaL7hNTGGO63` |
 | clips_work/N88_v2.mp4 (**current N88**; 69.4 s, cropped 439 and the new 440, frames checked) | `1KcQLfeWbRS7GUb8fnlJlFqVch4cTA6I0` |
 | clips_work/N89.mp4 (60.4 s, frames checked; village lane 448 holds about 20 s) | `1T4_TR6NhA4vMSQIjxmyLZ3rMT_O17QEH` |
@@ -222,18 +228,22 @@ Folder `EP23_Hitler_Veedillathavan_Mudhal`: `10ZWqHEkZTMfl6jrelOYsmAXk6uWtCjYr` 
 | **EP23_1080p_15_ch09a.mp4** (N67–N70, 257.7 s, 97.9 MB, two-pass 2827k, −12.7 LUFS, peak −2.1 dBFS) | `1i6Mj1JnKyjH8VBsdiGQd67xCnWFqnBM6` |
 | **EP23_1080p_16_ch09b.mp4** (N71–N73, 151.4 s, 97.1 MB, two-pass 4949k, −12.7 LUFS, peak −2.1 dBFS) | `1rMFYV8FD9NaA-x0ECWrywb6ylFDcguBu` |
 | **EP23_1080p_17_ch10a.mp4** (N75–N78, 293.4 s, 97.6 MB, two-pass 2460k, −12.5 LUFS, peak −2.0 dBFS, 12 frames sampled) | `1DDbWCZ8xW4l4enpf3efrTu2bEhvrEElW` |
-| **EP23_1080p_18_ch10b_v3.mp4** (**current part 18**: N79, N80 v3, N81; 238.2 s, 97,520,867 bytes, two-pass 3075k, −12.7 LUFS, peak −2.2 dBFS, 9 frames sampled) | `1ZoPRCsPdaphrsl7fX5J20SVX2yoGuxWn` |
+| **EP23_1080p_18_ch10b_v4.mp4** (**current part 18**, 30 Nov: N79, N80 v4, N81; 238.2 s, 97,533,908 bytes, two-pass 3075k, −12.7 LUFS, 12 frames sampled) | `1gAtpHaok35gydwiuFtr3LMIA_70LAybn` |
+| EP23_1080p_18_ch10b_v3.mp4 (**superseded by `_v4`**: N79, N80 v3, N81; 238.2 s, 97,520,867 bytes, two-pass 3075k, −12.7 LUFS, peak −2.2 dBFS, 9 frames sampled) | `1ZoPRCsPdaphrsl7fX5J20SVX2yoGuxWn` |
 | EP23_1080p_18_ch10b_v2.mp4 (**superseded by `_v3`**: N79, N80 v2, N81; 238.2 s, 97,524,141 bytes, two-pass 3075k, −12.7 LUFS, peak −2.2 dBFS, 15 frames sampled) | `1tyDBUrC9TUoTR3EanjuxbdlcRx4GOP5_` |
 | EP23_1080p_18_ch10b.mp4 (**superseded by `_v2`**; N79–N81 with the first N80, 233.1 s, 97.5 MB, two-pass 3146k, −12.6 LUFS, peak −2.0 dBFS, 9 frames sampled) | `10BEFrF54gHYIewqqkSsS8W0XADY7evcj` |
-| **EP23_1080p_19_ch11a.mp4** (N83–N86, 288.9 s, 97.7 MB, two-pass 2501k, −12.6 LUFS, peak −2.1 dBFS, 12 frames sampled) | `1flXqRPNK0rC-0NxVM3BGDKe2ssZAEhsf` |
-| **EP23_1080p_20_ch11b_v2.mp4** (**current part 20**: N87, N88 v2, N89, N90 v2; 300.5 s, 97,825,800 bytes, two-pass 2398k, −12.6 LUFS, peak −2.0 dBFS, 15 frames sampled) | `1w4iSnNHx3riAy59222BiKy1nMu6D_27-` |
+| **EP23_1080p_19_ch11a_v2.mp4** (**current part 19**, 30 Nov: N83 v2, N84, N85, N86; 288.9 s, 97,754,783 bytes, two-pass 2501k, −12.6 LUFS, 15 frames sampled) | `1wBSLAR-FID3Oh-sQch8eUTHxZB_qSYBL` |
+| EP23_1080p_19_ch11a.mp4 (**superseded by `_v2`**; N83–N86, 288.9 s, 97.7 MB, two-pass 2501k, −12.6 LUFS, peak −2.1 dBFS, 12 frames sampled) | `1flXqRPNK0rC-0NxVM3BGDKe2ssZAEhsf` |
+| **EP23_1080p_20_ch11b_v3.mp4** (**current part 20**, 30 Nov: N87 v2, N88 v2, N89, N90 v2; 300.5 s, 97,831,642 bytes, two-pass 2398k, −12.6 LUFS, 15 frames sampled) | `1rwTP6ta2ihpsQ2CUlEK82RFzeBoIXkiQ` |
+| EP23_1080p_20_ch11b_v2.mp4 (**superseded by `_v3`**: N87, N88 v2, N89, N90 v2; 300.5 s, 97,825,800 bytes, two-pass 2398k, −12.6 LUFS, peak −2.0 dBFS, 15 frames sampled) | `1w4iSnNHx3riAy59222BiKy1nMu6D_27-` |
 | EP23_1080p_20_ch11b.mp4 (**superseded by `_v2`**; with the first N90; N87, N88 v2, N89, N90; 297.6 s, 97.8 MB, two-pass 2423k, −12.6 LUFS, peak −2.1 dBFS, 12 frames sampled) | `1_vert_a8kRKjVrgFS6c6t29co9MBqyuM` |
 | EP23_1080p_21_ch12a.mp4 (**superseded by `_v2`**; N91–N94 with the first N92, 290.3 s) | `1sa_M7Z29cnxHzMOj0Bj7avc10Wd8z4Wf` |
 | **EP23_1080p_21_ch12a_v2.mp4** (**current part 21**: N91, N92 v2, N93, N94; 287.0 s, 97,614,303 bytes, two-pass 2519k, −12.7 LUFS, peak −2.1 dBFS, 18 frames sampled) | `1gb6p1Z569cUkvBvbtJ1-ziPbPUQW3_a9` |
 | **EP23_1080p_22_ch12b_v2.mp4** (**current part 22**: N95, N96, N97, N98 v2 and the END card; 332.9 s, 97,582,436 bytes, two-pass 2145k, −12.6 LUFS, peak −2.1 dBFS, 9 frames sampled) | `1V_36Vrm5ab5UztUK4lYNeHb5tHl7zbh2` |
 | EP23_1080p_22_ch12b.mp4 (**superseded by `_v2`**; N95–N98 and the END card, 332.9 s, 97,575,666 bytes, two-pass 2145k, −12.6 LUFS, peak −2.1 dBFS; end card alone −12.1 LUFS; 18 frames sampled) | `1lNH3EckKEh2iMyfL91zRZjKWSNAUWJUd` |
 | Folder `parts_full_quality` (inside the EP23 folder; optional full-quality replacements, not part of the join order above) | `1e2nX1kHlpeJYnaPdSZwXjSE8R6hVe-gN` |
-| parts_full_quality/EP23_1080p_20_ch11b_FULL_1of3.mp4 (N87, 69.4 s, 53,761,771 bytes, −12.6 LUFS) | `1_EUy-sI9aHmidGcxzAmDVo2SOFERa9lx` |
+| parts_full_quality/EP23_1080p_20_ch11b_FULL_1of3_v2.mp4 (**current**: N87 v2, 69.4 s, 50,321,733 bytes) | `1YnfZ4sa4Hj78GphZGZt_J5IunvB2H3vX` |
+| parts_full_quality/EP23_1080p_20_ch11b_FULL_1of3.mp4 (**superseded by `_v2`**; first N87, 69.4 s, 53,761,771 bytes, −12.6 LUFS) | `1_EUy-sI9aHmidGcxzAmDVo2SOFERa9lx` |
 | parts_full_quality/EP23_1080p_20_ch11b_FULL_2of3.mp4 (N88 v2, N89; 129.8 s, 88,986,514 bytes) | `1g18dRMXL1Igr01LmcGpzh-ciUE7dMFGt` |
 | parts_full_quality/EP23_1080p_20_ch11b_FULL_3of3_v2.mp4 (**current**: N90 v2, 101.3 s, 97,664,103 bytes) | `14zA0eavHoKgzRJHiWvJ2D6HEzIXGokiN` |
 | parts_full_quality/EP23_1080p_20_ch11b_FULL_3of3.mp4 (**superseded by `_v2`**; first N90, 98.4 s, 95,749,352 bytes) | `1DNqE-VBywO_gMrVP7lmZ9JBHuqCng07k` |
