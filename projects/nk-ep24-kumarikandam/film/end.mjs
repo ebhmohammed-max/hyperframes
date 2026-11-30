@@ -8,13 +8,13 @@ import { r, scene, index, esc, FONTS } from "../kit/gen/lib.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const C = { gold: "#f3d48a", cream: "#f6efdc", navy: "rgba(10,14,34,0.88)", red: "#e8201f", grey: "#30333b" };
 const D = 17, L = 1.0; // film length, seconds before the voice
-// N08 sentences (seconds in the audio), measured from the pauses
+// END.mp3 sentences (seconds in the audio), measured from the pauses (EP24 take)
 const S = [
-  ["இந்த கதை உங்களுக்கு பிடிச்சிருந்தா, ஒரு லைக் பண்ணுங்க.", 0.25, 2.59],
-  ["இது மாதிரி மறைஞ்சு போன உண்மைக் கதைகள் இன்னும் நிறைய இருக்கு.", 3.14, 5.64],
-  ["மிஸ் பண்ணாம பாக்க, நிலவன் கதைகள் சேனலை சப்ஸ்கிரைப் பண்ணுங்க.", 6.19, 9.32],
-  ["பெல் ஐகானையும் அழுத்துங்க.", 9.77, 11.16],
-  ["அடுத்த கதையில சந்திப்போம்.", 11.51, 12.72],
+  ["இந்த கதை உங்களுக்கு பிடிச்சிருந்தா, ஒரு லைக் பண்ணுங்க.", 0.1, 2.55],
+  ["இது மாதிரி மறைஞ்சு போன உண்மைக் கதைகள் இன்னும் நிறைய இருக்கு.", 2.96, 6.02],
+  ["மிஸ் பண்ணாம பாக்க, நிலவன் கதைகள் சேனலை சப்ஸ்கிரைப் பண்ணுங்க.", 6.31, 9.45],
+  ["பெல் ஐகானையும் அழுத்துங்க.", 9.83, 11.17],
+  ["அடுத்த கதையில சந்திப்போம்.", 11.42, 13.25],
 ].map(([text, a, b]) => ({ text, t0: r(L + a), t1: r(L + b) }));
 
 const ICON = {
@@ -115,7 +115,7 @@ js += `      tl.to("#e-bell-on", { opacity: 1, duration: 0.14 }, ${r(T.bellClick
 const dir = join(ROOT, "film", "END");
 mkdirSync(join(dir, "compositions"), { recursive: true });
 writeFileSync(join(dir, "compositions/end.html"), scene({ id: "end", css, html, js }));
-writeFileSync(join(dir, "index.html"), index({ title: "EP24 end card", dur: D, bg: "#000", hosts: [{ id: "end" }], audio: [{ id: "vo", src: "assets/vo/END.mp3", start: L, dur: 13.1, vol: 1 }] }));
+writeFileSync(join(dir, "index.html"), index({ title: "EP24 end card", dur: D, bg: "#000", hosts: [{ id: "end" }], audio: [{ id: "vo", src: "assets/vo/END.mp3", start: L, dur: 13.34, vol: 1 }] }));
 writeFileSync(join(dir, "hyperframes.json"), JSON.stringify({ $schema: "https://hyperframes.heygen.com/schema/hyperframes.json", registry: "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry", paths: { blocks: "compositions", components: "compositions/components", assets: "assets" }, media: { autoProxy: true } }, null, 2) + "\n");
 writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: "nk-ep24-end", name: "EP24 end card", createdAt: "2026-11-20T09:00:00.000Z" }, null, 2) + "\n");
 rmSync(join(dir, "assets"), { recursive: true, force: true });

@@ -3,39 +3,50 @@
 Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 minutes. Code pattern: the EP23 long-film code
 (widescreen bars, chapter cards, one script file per chapter, maps drawn in code). Read `OUTLINE.md` first.
 
-## Where it stands (30 Nov 2026, after the second working turn)
+## Where it stands (30 Nov 2026, after the third working turn)
 
 | Step | State |
 | --- | --- |
 | Research | 22 web searches; `FACT_SHEET.md` written, with a "To check before publishing" list |
-| Script | **Complete**: 22 clips (N01–N22), 147 lines, 22,156 characters, about 23.8 min. Spoken text of N01–N16 is frozen (narrated) |
-| Narration (voice-02) | **N01–N16 done and aligned** (17 min 13 s; 110 lines, one flagged: N01 line 3, a slow list). **N17–N22 to do** |
-| Shot list | `shots/shots.txt` covers **N01–N08 (47 pictures)**. N09–N22 to write. Budget about 110 pictures in all, so about 4 to 5 a clip from here |
-| Pictures | **001–020 made** and looked at (sheets `_sheet_E24B01`, `_sheet_E24B02`): all usable. 005–007, 018, 019 carry a thin paper edge, hidden by the film's zoom |
+| Script | **Complete and frozen**: 22 clips (N01–N22), 147 lines, 22,168 characters. Only `fx` fields, tags and captions may still change |
+| Narration (voice-02) | **All 22 clips done and aligned: 23 min 46 s** (147 lines, one flagged: N01 line 3, a slow list). `END.mp3` (13.3 s, end card) also made |
+| Shot list | **Complete: 109 pictures** in `shots/shots.txt` (N01–N22; N21 uses only maps and reused pictures). `python3 shots/expand.py` → 0 problems |
+| Pictures | **001–030 made** and looked at (sheets `_sheet_E24B01`–`B03`): all usable. **031–109 to make (79)** |
 | Maps | **Done and checked in stills**: ten maps in `film/maps/maps.mjs` on real coast and depth data. See "Maps" |
-| Film code | `gen.mjs` builds EP24 clips (N02 built and looked at in stills: map, flashes, captions, tags all work). EP23 leftovers remain, see "Code still to change" |
-| Render, parts, Drive film | Not started |
+| Film code | **EP24 content is in**: hook sounds, chapter card backgrounds, title, end card, chapter tools. All 22 clips, TITLE and END build with `gen.mjs` / `title.mjs` / `end.mjs`. Stills looked at: N02, N04, TITLE |
+| Render, parts, Drive film | Not started. N01–N04 and TITLE have all their pictures and can be rendered now |
 
 Narration lengths (s): N01 35.1, N02 50.1, N03 66.4, N04 56.0, N05 78.0, N06 53.4, N07 67.0, N08 51.3, N09 59.6, N10 72.8, N11 69.5,
-N12 56.9, N13 83.7, N14 89.7, N15 71.2, N16 72.6.
+N12 56.9, N13 83.7, N14 89.7, N15 71.2, N16 72.6, N17 76.8, N18 62.2, N19 65.9, N20 64.0, N21 59.2, N22 64.8.
+
+Script changes made in the third turn, before N17–N22 were narrated: N20 now says "முப்பது நாப்பது கிலோமீட்டர்" (both fact sheets have 30–40 km);
+N22 ends on a question to the viewer and no longer sums up (hook playbook, rule 9).
 
 ## Next steps, in order
 
-1. Before narrating N17–N22, fix the script: N22 must end on a question to the viewer (no summary); N20 says "40 கிலோமீட்டர்" where both fact
-   sheets have 30–40 km. Then `generate_speech` voice-02 for N17–N22 (text in `narration/text/`), `$PY script/align.py N17 … N22`
-   (name the clips: with no arguments it stops at the first clip without an mp3), zip, upload.
-2. Pictures, 10 a turn: `python3 tools/next.py 10` prints the next prompts (021 onward); save to `google_drive/ep24_pics/raw/NNN.jpg`;
+1. **Two uploads did not go through** (Drive upload limit reached in the third turn): `google_drive/ep24_up/EP24_B03_images_021-030.zip` → folder `images`;
+   `google_drive/ep24/EP24_narration_END.mp3` → the episode folder. Upload both first.
+2. Pictures, 10 a turn: `python3 tools/next.py 10` prints the next prompts (031 onward); save to `google_drive/ep24_pics/raw/NNN.jpg`;
    `bash tools/restore.sh`; `$PY tools/batch.py <batch> <first> <last> [two big]`; look at the sheet; upload the zip to `images`.
-3. Shot rows for N09–N22 in `shots/shots.txt`, then `python3 shots/expand.py`. Rows are appended in film order: the running number is the row number.
-   Lines under a map need no picture (N06 line 3; N13 lines 3–4; N14 lines 3–4; N15 lines 4–6; N16 lines 0–1, 3–4, 6; N21 lines 1, 3). A line with no row keeps the picture before it.
-4. The code changes below, then render clip by clip (`tools/render.sh`), parts under 100 MB, upload, join.
+   Which clip misses which pictures: `node film/gen.mjs N05` prints `MISSING …` at the end of its line.
+3. Render as pictures arrive, clip by clip (`tools/render.sh`), starting with TITLE, N01–N04. Look at stills of each clip before rendering
+   (`cd film/N05 && timeout 150 hyperframes snapshot --at … --no-end -o /tmp/st24`). Then parts under 100 MB (`tools/part.sh`), upload, join.
+4. Still to look at in stills: the subscribe pop-up (N03, line 2), the END card against the new `END.mp3` timings, every map inside its clip.
 
 ## Shots: what was decided
 
-- N05–N08 rows are written (20 pictures, 028–047). Reuse is set in the script's fx fields: N03 line 0 `reuse: palmleaf_manuscript_lamp`,
-  N03 line 4 `after: cape_dawn_wide`, N04 line 0 `reuse: stylus_on_palm_leaf_close`, N05 line 0 `reuse: commentator_teaching_by_lamp`,
-  N05 line 1 `after: legend_land_from_above`. (`reuse` pictures come first, then the line's own, then `after`.)
-- People of the past are invented figures described by age, build and dress, never by name (the zoologist, the German naturalist, the woman writing at night).
+- 109 rows. Per clip: N01 7, N02 8, N03 7, N04 5, N05 5, N06 5, N07 6, N08 4, N09 6, N10 6, N11 5, N12 5, N13 5, N14 4, N15 4, N16 2, N17 6, N18 4, N19 5, N20 6, N21 0, N22 4.
+- Rows are in film order: the running number is the row number. Never insert a row in the middle once its pictures exist; append or change the subject only.
+- Lines under a map have no picture (N06 line 3; N13 lines 3–4; N14 lines 3–4; N15 lines 4–6; N16 lines 0–1, 3–4, 6; N21 lines 1, 3). A line with no row keeps the picture before it.
+- Reuse is set in the script's `fx` fields (`reuse` pictures come first, then the line's own, then `after`). `tools/addfx.mjs` adds such fields
+  without touching the spoken text: `node tools/addfx.mjs '[["N09",5,"reuse: [\"name\"]"]]'`, then `node script/build.mjs`.
+  Reused: the legendary land (N09), the dark water (N10, N20), the legendary port (N11, N17), the survey screen (N11), the wall chart and the
+  Jurassic forest (N14), the drowned steps (N14, N19), the ice-age band (N17, N20), the poet (N18), the academy and the city of doors (N21),
+  the man on the rocks and the Cape at dawn (N22, so the film ends where it began).
+- People of the past are invented figures described by age, build and dress, never by name (the zoologist, the German naturalist, the woman
+  writing at night, the scholar who hunted manuscripts, the young professor of 1903, the scientist with the paper continents). No likeness of any real person.
+- Sensitive pictures: the 2004 tsunami (N19) shows damage and people at a distance, no bodies. The 1981 conference shows no flags or party symbols.
+- N21 verdict cards now appear on the sentence that states the verdict (sentence 3, 4, 4 of lines 1, 2, 3); the red cross on the `verdict1` map falls on the same sentence.
 
 ## Maps (done)
 
@@ -73,13 +84,15 @@ In `page.evaluate`, never return the GSAP timeline (`tl.seek()` returns it and t
 Code added for the maps: `fx.mapLines` (a map stays up through k lines; `uu(j, i)` is sentence i of the j-th line), every other graphic sits above the map
 (`.fxb { z-index: 5 }`), `flash` shows numbers above the words only with `count: 1` and dims the picture only from the first word to the last.
 
-## Code still to change (EP23 content left in the copied files)
+## Code: what was changed for EP24, and what is left
 
-- `film/gen.mjs`: `HOOK_FX` (N01, N02), `CARD_BG` (one shot name per chapter opener: N03, N06, N09, N12, N15, N18, N21), `SHIFT`, `FRAME`,
-  the subscribe pop-up block (`cid === "N03"`, line 275: move to a later line or clip), header comment.
-- `film/title.mjs`: title "குமரிக்கண்டம்", subtitle "கதையா, வரலாறா?", three shot names in `P`. `film/end.mjs`: timed to an old narration and `END.mp3`; EP24 has no END clip yet.
-- `film/fx.mjs`: `FULL` still names EP23 graphics (`tvm`, `vaults`, `mock`); harmless, EP24 uses none of them.
-- `tools/chclips.py`: appends `END` when `k == 12` (EP24 has 7 chapters). `tools/stills.py`: prefix `E23S`, N03 special at line 22.
+- Done: `film/gen.mjs` `HOOK_FX` (N01, N02 sounds tied to EP24 sentences), `CARD_BG` (N03 the sea in the palm grove, N06 the hand on the globe,
+  N09 the Madras street, N12 the shelf edge, N15 the ice wall, N18 the elder by the fire, N21 the drowned steps), `SHIFT` and `FRAME` emptied;
+  `film/title.mjs` (Cape at dawn → the land from above → the wave, title "குமரிக்கண்டம்", "கதையா, வரலாறா?"); `film/end.mjs` (sentence times of the
+  EP24 `END.mp3`, measured from its pauses); `tools/chclips.py` (END after chapter 7); `tools/stills.py` (prefix `E24S`).
+- Left: the subscribe pop-up block in `gen.mjs` (`cid === "N03"`, on line 2 of N03, about 2 minutes into the film): works, not yet looked at.
+  `film/fx.mjs` `FULL` still names EP23 graphics (`tvm`, `vaults`, `mock`); harmless. `tools/stills.py` has an N03 special case from EP23 (line 22): check before use.
+- `SHIFT` (move a picture down behind the top bar) and `FRAME` (own framing for a picture whose subject sits low) are there for pictures that need it once seen in stills.
 - `kit/` and `shared/` are copies of EP23's and are used as they are.
 
 ## Drive
@@ -94,6 +107,9 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1`.
 | `EP24_B01_images_001-010.zip` | `1--5I_QL5AUC9FvYAoHxf2_MZLUsgaKil` |
 | `EP24_narration_N09-N16.zip` | `1bIMn2RQHh2Y24f1xbUM_WcNhz5jb1xAQ` |
 | `EP24_B02_images_011-020.zip` (in `images`) | `1PXHtEN9f2AUi16wmULiuJtVoJ2YHOJNA` |
+| `EP24_narration_N17-N22.zip` | `1RYACy_Pq4JHHt2jK0F8p6UPIITDs7moc` |
+| `EP24_B03_images_021-030.zip` | **not uploaded yet** |
+| `EP24_narration_END.mp3` | **not uploaded yet** |
 
 ## After a full wipe
 

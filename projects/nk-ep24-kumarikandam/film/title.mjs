@@ -1,4 +1,4 @@
-// Title sequence (12 s, no voice): the shelter queue → the man on the balcony → a city burning, with the title.
+// Title sequence (12 s, no voice): the Cape at dawn → the legendary land from above → the wave over the city, with the title.
 //   node film/title.mjs → film/TITLE/
 import { mkdirSync, writeFileSync, symlinkSync, rmSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -13,9 +13,9 @@ const D = 12, T = 6.2; // length, title reveal
 const SH = JSON.parse(readFileSync(join(ROOT, "shots/prompts.json"), "utf8"));
 const pl = (name) => { const x = SH.find((q) => q.name === name); if (!x) throw new Error("no shot named " + name); return String(x.n).padStart(3, "0"); };
 const P = [
-  [pl("shelter_queue_snow_wide"), 0, 3.5, "50% 50%", [1.08, 0, 0], [1.2, 0, 0]],
-  [pl("window_face_torchlight_crowd"), 2.9, 6.3, "62% 20%", [1.16, 0, 70], [1.06, 0, 78]], // his face is high in the frame: moved down behind the top bar
-  [pl("city_burning_night_skyline"), 5.7, D, "50% 42%", [1.05, 0, 0], [1.15, 0, 0]],
+  [pl("cape_dawn_wide"), 0, 3.5, "50% 50%", [1.08, 0, 0], [1.2, 0, 0]],
+  [pl("legend_land_from_above"), 2.9, 6.3, "50% 50%", [1.16, 0, 0], [1.06, 0, 0]],
+  [pl("legend_wave_over_city"), 5.7, D, "50% 42%", [1.05, 0, 0], [1.15, 0, 0]],
 ];
 const G = grain("t-grain", D, rng(77), { opacity: 0.15, fps: 24 });
 
@@ -48,9 +48,9 @@ const html = `${P.map(([n, a, b], i) => `    <div id="t-p${i}" class="t-pl clip"
 ${G.html}    <div id="t-pre" class="clip" data-start="0.7" data-duration="2.6" data-track-index="5"><div id="t-pre-in"><b>நிலவன் கதைகள்</b> வழங்கும்</div></div>
     <div id="t-ttl" class="clip" data-start="${r(T - 0.3)}" data-duration="${r(D - T + 0.3)}" data-track-index="6">
       <div id="t-r1"></div>
-      <div id="t-name">ஹிட்லர்</div>
+      <div id="t-name">குமரிக்கண்டம்</div>
       <div id="t-r2"></div>
-      <div id="t-sub">வீடில்லாதவனில் இருந்து ராட்சசன் வரை</div>
+      <div id="t-sub">கதையா, வரலாறா?</div>
       <div id="t-nk">NK DOCUMENTARIES</div>
     </div>
     <div id="t-fade" class="clip" data-start="0" data-duration="${D}" data-track-index="7" data-layout-ignore></div>`;

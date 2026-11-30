@@ -59,27 +59,22 @@ const MOVES = [
 
 // Hook effects, per hook clip: [line q, effect, volume, where: "start" | "last" (last sentence of the line) | sentence number]
 const HOOK_FX = {
-  // Vienna, December 1909 → the queue → refused twice → 1933, 1939 → the name
-  N01: [[0, "impact-bass-1", 0.3, "start"], [3, "whoosh", 0.16, "start"], [4, "riser", 0.18, "start"], [4, "impact-bass-2", 0.3, 1], [4, "impact-bass-1", 0.3, 2], [5, "impact-bass-2", 0.34, "start"]],
-  // seven crore → not born a monster → three questions → homeless to monster
-  N02: [[0, "impact-bass-1", 0.3, 1], [1, "impact-bass-2", 0.26, "start"], [3, "whoosh-cinematic", 0.16, "start"], [5, "riser", 0.18, "start"], [5, "impact-bass-2", 0.32, "last"]],
+  // EP24. the Cape → "a continent" → 49 lands → the sea swallowed it → the name
+  N01: [[0, "impact-bass-1", 0.3, "start"], [2, "impact-bass-2", 0.28, 2], [3, "whoosh", 0.16, "start"], [4, "riser", 0.18, 1], [5, "impact-bass-1", 0.34, "start"]],
+  // the schoolbook map → two camps → three stories → the sea did take land → come
+  N02: [[1, "whoosh-cinematic", 0.16, "start"], [3, "impact-bass-2", 0.26, "start"], [4, "riser", 0.18, "start"], [4, "impact-bass-1", 0.3, "last"], [5, "impact-bass-2", 0.3, "last"]],
 };
 // Chapter card backgrounds: one picture of the chapter behind the card (shot names from shots/shots.txt), keyed by the clip that opens the chapter
-const CARD_BG = { N03: "braunau_inn_evening", N11: "vienna_station_arrival_lone", N19: "flanders_field_dawn_advance_far", N27: "great_beer_hall_two_thousand_far", N35: "munich_court_building_guards_snow", N43: "labour_office_queue_endless_winter", N51: "parliament_dome_fire_night_far", N59: "crowd_square_faces_looking_up", N67: "army_column_snow_bridge_castle_far", N75: "memorial_candles_rows_dark", N83: "forest_concrete_bunkers_pines_mist", N91: "bunker_corridor_bare_bulbs_pipes" };
+const CARD_BG = { N03: "legend_sea_in_the_palm_grove", N06: "hand_on_antique_globe_indian_ocean", N09: "madras_street_1890s", N12: "shelf_edge_falling_into_deep", N15: "ice_sheet_wall_from_air", N18: "elder_telling_story_by_fire", N21: "waves_over_drowned_rock_steps" };
 // EP23: a picture held longer than HOLD seconds is shown as two or three shots (wide, then closer crops), cut at pauses
 const HOLD = 9.5;
 // EP23, second review ("make it feel like a film"): the picture runs in a 2.2:1 widescreen frame. Black bars of BAR px top and bottom;
 // the evidence tag sits inside the top bar, captions sit just above the bottom bar like film subtitles.
 const BAR = 104;
-const SHIFT = { window_face_torchlight_crowd: 78, academy_steps_face_stunned: 36, father_mother_newborn_parlour: 50, young_woman_far_youth_watching: 64, two_youths_river_path_dusk: 30, station_platform_departure: 60, doctor_at_bedside: 30, doctor_bag_consulting_room: 24 }; // px down, at most about BAR − 20
+const SHIFT = {}; // shot name → px down, at most about BAR − 20 (none needed yet in EP24)
 // Pictures whose subject sits low, where the captions are: own framing per shot of that picture (first shot, then the closer one).
 // The picture is scaled about the subject and moved up; the bottom edge must stay under the lower bar: o_y + (1080 − o_y)·scale + y ≥ 1080 − BAR + 10.
-const FRAME = {
-  one_candle_pebbles_stone_ledge: [
-    { o: "34% 76%", a: [1.12, 0, -125], b: [1.18, 0, -140] },
-    { o: "34% 76%", a: [1.3, 0, -170], b: [1.36, 0, -180] },
-  ],
-};
+const FRAME = {};
 const PUNCH = [
   { o: "34% 46%", a: [1.26, 0, 0], b: [1.33, 0, 0] },
   { o: "66% 52%", a: [1.33, 0, 0], b: [1.26, 0, 0] },
