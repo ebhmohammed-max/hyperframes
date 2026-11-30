@@ -30,7 +30,7 @@ Older versions of a part (same name without the suffix, or a lower `_v` number) 
 - **With ffmpeg** (one command, re-encodes the picture once):
   put the 25 files and `EP23_join_list.txt` in one folder, then
   `ffmpeg -f concat -safe 0 -i EP23_join_list.txt -c:v libx264 -crf 18 -preset medium -c:a aac -b:a 192k -movflags +faststart EP23_final.mp4`
-  (`-c copy` instead of the encoder options is faster but the parts were encoded with different settings, so some players may stumble at the joins.)
+  Faster, with no quality loss: `ffmpeg -f concat -safe 0 -i EP23_join_list.txt -c copy -movflags +faststart EP23_final.mp4`. This was tried on parts 18, 19 and 20 (827.6 s, no warnings, the joins decode cleanly); the whole film was not joined here, and at least one part (`11_ch07a`, probably also the hook) was encoded with other settings than the rest, so play across those joins before uploading. If anything stumbles, use the first command.
 
 ## 2. Chapters (for the YouTube description)
 

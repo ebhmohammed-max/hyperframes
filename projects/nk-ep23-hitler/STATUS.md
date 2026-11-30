@@ -2,6 +2,27 @@
 
 Target 105 minutes, 12 chapters and a hook. Plan and chapter table: `OUTLINE.md`. Built and delivered chapter by chapter.
 
+## FINAL FOR REVIEW: 30 Nov 2026 (animated maps; publish sheet)
+
+User, 30 Nov: "finish the video and give me the final ready to publish version. I'll review it … if needed generate maps as an image and add text only/object only image and animate them with code."
+
+- **Seven animated maps** now replace the generated map pictures at the places where the narration reads a map. They are drawn in code from real coastlines (Natural Earth), with Tamil labels, tinted areas, arrows and dashed lines timed to the sentences (`film/maps/`, see "How the film code works"). No map picture was generated: generated maps had loose geography (see map 396), so the geometry is real and only the look is designed.
+
+| Clip | Line | Map | Replaces |
+|---|---|---|---|
+| N67 | 4 | `poland`: Poland outlined, a dashed line down the middle, the two halves tinted ("ரகசிய பக்கம் · 23 ஆகஸ்ட் 1939") | picture 328 |
+| N68 | 4, from "as the secret page said" | `poland2`: arrows from both sides, the name போலந்து fades out | second half of picture 334's line |
+| N70 | 0 | `west1940`: arrows into Holland, Belgium, France, names appear as they are said | picture 342 (moved to line 2, where the tanks in the wooded hills are spoken of) |
+| N72 | 1 | `barbarossa`: border of June 1941, three arrows towards Leningrad, Moscow, Kiev; the "30 லட்சம்+" card stays on top | first seconds of picture 353 |
+| N80 | 1 | `trains`: dashed lines from France, Holland, Greece, Italy to one point | generated map 396 |
+| N83 | 0 | `1942`: held area grows from Berlin; Atlantic → Volga, Norway → African desert | wall map 410 |
+| N87 | 4 | `1944`: arrows closing from west, east, south; bombing tracks | picture 437 |
+
+- Clip lengths are unchanged, so the running time is still **104 min 30 s**. New clips `N67_v2`, `N68_v2`, `N70_v2`, `N72_v2`, `N80_v4`, `N83_v2`, `N87_v2` in `clips_work`; new parts **`15_ch09a_v2`, `16_ch09b_v2`, `18_ch10b_v4`, `19_ch11a_v2`, `20_ch11b_v3`** in the EP23 folder (ids in the tables under "Drive"). Each new part was sampled on 12–18 frames and its loudness measured (−12.6 to −12.7 LUFS).
+- **Join order (25 files):** `00_hook_title_v3_film`, `01_ch01a`, `01_ch01b`, `02_ch02a`, `02_ch02b`, `03_ch03a_v3`, `04_ch03b_v3`, `05_ch04a_v3`, `06_ch04b`, `07_ch05a`, `08_ch05b`, `09_ch06a`, `10_ch06b`, `11_ch07a`, `12_ch07b`, `13_ch08a`, `14_ch08b`, **`15_ch09a_v2`**, **`16_ch09b_v2`**, `17_ch10a`, **`18_ch10b_v4`**, **`19_ch11a_v2`**, **`20_ch11b_v3`**, `21_ch12a_v2`, `22_ch12b_v2`. The same list is `EP23_join_list.txt` (repo and Drive, `1ePGIJAQ4z59ew5P3e-qwoV6K2fUgOR3S`); `PUBLISH.md` has the join commands and the chapter times for the description.
+- **Still no single joined file:** it would be about 2.3 GB; the Drive connection takes at most 100 MB a file and GitHub's release upload host cannot be reached from here.
+- **Doubts added by this turn:** the fronts and the 1939 borders on the maps are hand-traced and approximate (the Poland maps say so on screen; the others do not); the 1939 map does not show East Prussia or Lithuania; the "1944" map shows the held area as one shape for the whole summer; map places not animated: N36 line 4, N71 line 0, N73 line 2, N72 line 5, N87 line 3 (they keep their pictures). The older doubts below stand.
+
 ## FINISHED: 29 Nov 2026
 
 **The film is complete and delivered: 25 files (hook and title, then 24 chapter parts), 104 min 30 s in all** (asked for: 1 h 45 min). Everything below this section is the working log; where it disagrees with this section, this section is right.
@@ -177,9 +198,11 @@ Folder `EP23_Hitler_Veedillathavan_Mudhal`: `10ZWqHEkZTMfl6jrelOYsmAXk6uWtCjYr` 
 | clips_work/N68_v2.mp4 (**current N68**, 30 Nov: animated map of 17 Sep 1939 on the second half of line 4; 63.1 s, 46,581,145 bytes; 9 frames checked) | `1Db7K3LXhXlACiqproxFyd9MF6oeWa2dy` |
 | clips_work/N68.mp4 (**superseded by `_v2`**; 63.1 s, "1 செப். 1939" panel, frames checked) | `1eo2JvZLaQ7pFrbHANW6ALsG3lNbyeNMz` |
 | clips_work/N69.mp4 (79.9 s, "70,273" panel, frames checked; 336 holds about 18 s) | `10VryoOM3x3l72TDJYsMnsjlchhNPAUmm` |
-| clips_work/N70.mp4 (58.0 s, frames checked; 344 refugees sit under the line about the tanks in the forest) | `1STDEXRHYNbQEkoTR9lkBoSiwMHTZREG3` |
+| clips_work/N70_v2.mp4 (**current N70**, 30 Nov: animated map of 10 May 1940 on line 0; the tank column 342 moved to line 2; 58.0 s, 55,128,720 bytes; 12 frames checked) | `15kEwe-04tM1nW6QKaWKGMb0INSiMzWsw` |
+| clips_work/N70.mp4 (**superseded by `_v2`**; 58.0 s, frames checked; 344 refugees sit under the line about the tanks in the forest) | `1STDEXRHYNbQEkoTR9lkBoSiwMHTZREG3` |
 | clips_work/N71.mp4 (34.1 s, "57 ராத்திரி" panel, frames checked) | `1nqPYSqtGQ1_FciuWCVEJEInbqr7ElcEP` |
-| clips_work/N72.mp4 (71.7 s, "30 லட்சம்+" and "20 லட்சம்" panels, frames checked) | `1qvrLKRy97vnSS0B9mSnCXFdiFtgRvTXQ` |
+| clips_work/N72_v2.mp4 (**current N72**, 30 Nov: animated map of 22 June 1941 under the "30 லட்சம்+" card; 71.7 s, 60,257,783 bytes; 9 frames checked) | `1_1aKFx0I1-MtVvVA2rX4aqx3UyvHtIDi` |
+| clips_work/N72.mp4 (**superseded by `_v2`**; 71.7 s, "30 லட்சம்+" and "20 லட்சம்" panels, frames checked) | `1qvrLKRy97vnSS0B9mSnCXFdiFtgRvTXQ` |
 | clips_work/N73.mp4 (45.5 s, frames checked; the globe 360 holds about 22 s) | `1dvTt4TzFqw6tHNVXsRw6tazesGuy5mPU` |
 | clips_work/N75.mp4 (63.6 s, chapter 10 card, frames checked; 363 holds about 20 s) | `1wzujABtVFAI1sP41rDqUvriNq2vOlfyM` |
 | clips_work/N76.mp4 (76.3 s, "33,771" panel, frames checked) | `1OZRjyqHBJVr-6hH98mSL_Fhv5Uv4Xdz4` |
@@ -225,8 +248,10 @@ Folder `EP23_Hitler_Veedillathavan_Mudhal`: `10ZWqHEkZTMfl6jrelOYsmAXk6uWtCjYr` 
 | **EP23_1080p_12_ch07b.mp4** (N55–N58, 216.7 s, 97.6 MB, two-pass 3398k, −12.7 LUFS, peak −2.0 dBFS) | `1cbDg7-fRFk8jOp-JndnJk-UtN3dbQaLz` |
 | **EP23_1080p_13_ch08a.mp4** (N59–N62, 214.4 s, 97.7 MB, two-pass 3437k, −12.7 LUFS, peak −2.0 dBFS) | `19_-tOBkH47CJJvzNsveEg664DHAbKvP-` |
 | **EP23_1080p_14_ch08b.mp4** (N63–N66, 252.0 s, 97.6 MB, two-pass 2896k, −12.7 LUFS, peak −2.0 dBFS) | `1kXGxmv6K7R8KYqsYq6qAIUytZiljKV50` |
-| **EP23_1080p_15_ch09a.mp4** (N67–N70, 257.7 s, 97.9 MB, two-pass 2827k, −12.7 LUFS, peak −2.1 dBFS) | `1i6Mj1JnKyjH8VBsdiGQd67xCnWFqnBM6` |
-| **EP23_1080p_16_ch09b.mp4** (N71–N73, 151.4 s, 97.1 MB, two-pass 4949k, −12.7 LUFS, peak −2.1 dBFS) | `1rMFYV8FD9NaA-x0ECWrywb6ylFDcguBu` |
+| **EP23_1080p_15_ch09a_v2.mp4** (**current part 15**, 30 Nov: N67 v2, N68 v2, N69, N70 v2; 257.7 s, 97,884,944 bytes, two-pass 2827k, −12.7 LUFS, 18 frames sampled) | `1pvlOi4VeNnk15sD9lwgIMqdjxffzNv7H` |
+| EP23_1080p_15_ch09a.mp4 (**superseded by `_v2`**; N67–N70, 257.7 s, 97.9 MB, two-pass 2827k, −12.7 LUFS, peak −2.1 dBFS) | `1i6Mj1JnKyjH8VBsdiGQd67xCnWFqnBM6` |
+| **EP23_1080p_16_ch09b_v2.mp4** (**current part 16**, 30 Nov: N71, N72 v2, N73; 151.4 s, 97,126,585 bytes, two-pass 4949k, −12.7 LUFS, 12 frames sampled) | `1QhzYJjHEwX3C655MEifM60Cjx6qxN-7U` |
+| EP23_1080p_16_ch09b.mp4 (**superseded by `_v2`**; N71–N73, 151.4 s, 97.1 MB, two-pass 4949k, −12.7 LUFS, peak −2.1 dBFS) | `1rMFYV8FD9NaA-x0ECWrywb6ylFDcguBu` |
 | **EP23_1080p_17_ch10a.mp4** (N75–N78, 293.4 s, 97.6 MB, two-pass 2460k, −12.5 LUFS, peak −2.0 dBFS, 12 frames sampled) | `1DDbWCZ8xW4l4enpf3efrTu2bEhvrEElW` |
 | **EP23_1080p_18_ch10b_v4.mp4** (**current part 18**, 30 Nov: N79, N80 v4, N81; 238.2 s, 97,533,908 bytes, two-pass 3075k, −12.7 LUFS, 12 frames sampled) | `1gAtpHaok35gydwiuFtr3LMIA_70LAybn` |
 | EP23_1080p_18_ch10b_v3.mp4 (**superseded by `_v4`**: N79, N80 v3, N81; 238.2 s, 97,520,867 bytes, two-pass 3075k, −12.7 LUFS, peak −2.2 dBFS, 9 frames sampled) | `1ZoPRCsPdaphrsl7fX5J20SVX2yoGuxWn` |
