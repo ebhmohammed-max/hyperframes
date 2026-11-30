@@ -24,6 +24,10 @@ The film is 25 files, each under 100 MB (the upload limit of the Drive connectio
 
 Older versions of a part (same name without the suffix, or a lower `_v` number) stay in the folder because the connection cannot delete files. Use only the names above.
 
+### The joined film
+
+`EP23_Hitler_FULL_1080p.mp4` (2.41 GB, 104 min 31 s) is the 25 files joined without re-encoding. It is too large for the Drive connection, so it is offered as a download from the workspace preview while the workspace runs (`node tools/serve.mjs`). If that link is gone, join the parts yourself:
+
 ### Joining
 
 - **In an editor** (CapCut, DaVinci Resolve, Premiere): drop the 25 files on one track in the order above, export 1080p 30 fps. This is the safe way.
