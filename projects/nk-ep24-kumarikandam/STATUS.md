@@ -3,7 +3,7 @@
 Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 minutes. Code pattern: the EP23 long-film code
 (widescreen bars, chapter cards, one script file per chapter, maps drawn in code). Read `OUTLINE.md` first.
 
-## Where it stands (30 Nov 2026, after the third working turn)
+## Where it stands (30 Nov 2026, after the fourth working turn)
 
 | Step | State |
 | --- | --- |
@@ -24,14 +24,16 @@ N22 ends on a question to the viewer and no longer sums up (hook playbook, rule 
 
 ## Next steps, in order
 
-1. **Two uploads did not go through** (Drive upload limit reached in the third turn): `google_drive/ep24_up/EP24_B03_images_021-030.zip` → folder `images`;
-   `google_drive/ep24/EP24_narration_END.mp3` → the episode folder. Upload both first.
+1. The workspace was wiped between the third and fourth turns before `EP24_B03_images_021-030.zip` and `END.mp3` had reached Drive, so
+   pictures 021–030 and `END.mp3` were **made again** in the fourth turn (same prompts, same text) and are now on Drive. `film/end.mjs` is timed to the new `END.mp3`.
+   Rule from this: a picture batch or audio file that is not on Drive does not exist. If an upload fails, say so and upload first thing next turn.
 2. Pictures, 10 a turn: `python3 tools/next.py 10` prints the next prompts (031 onward); save to `google_drive/ep24_pics/raw/NNN.jpg`;
    `bash tools/restore.sh`; `$PY tools/batch.py <batch> <first> <last> [two big]`; look at the sheet; upload the zip to `images`.
    Which clip misses which pictures: `node film/gen.mjs N05` prints `MISSING …` at the end of its line.
 3. Render as pictures arrive, clip by clip (`tools/render.sh`), starting with TITLE, N01–N04. Look at stills of each clip before rendering
    (`cd film/N05 && timeout 150 hyperframes snapshot --at … --no-end -o /tmp/st24`). Then parts under 100 MB (`tools/part.sh`), upload, join.
-4. Still to look at in stills: the subscribe pop-up (N03, line 2), the END card against the new `END.mp3` timings, every map inside its clip.
+4. Looked at in stills and fine: TITLE, N01, N02, N03 (chapter card, subscribe pop-up), N04, END. Still to look at: every later clip, and every map inside its clip.
+5. Rendered clips go to Drive folder `clips_work` as `EP24_clip_<id>.mp4` straight after rendering.
 
 ## Shots: what was decided
 
@@ -108,8 +110,9 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1`.
 | `EP24_narration_N09-N16.zip` | `1bIMn2RQHh2Y24f1xbUM_WcNhz5jb1xAQ` |
 | `EP24_B02_images_011-020.zip` (in `images`) | `1PXHtEN9f2AUi16wmULiuJtVoJ2YHOJNA` |
 | `EP24_narration_N17-N22.zip` | `1RYACy_Pq4JHHt2jK0F8p6UPIITDs7moc` |
-| `EP24_B03_images_021-030.zip` | **not uploaded yet** |
-| `EP24_narration_END.mp3` | **not uploaded yet** |
+| `EP24_B03_images_021-030.zip` (in `images`) | `1NeVCLLjgqQHV8PLCWRWzYPat9RFf_a-w` |
+| `EP24_narration_END.mp3` (put it in `narration/END.mp3`) | `19BaKgBg13nBej7ZtpIKOckHVOfncWP7T` |
+| Folder `clips_work` (rendered clips, so a wipe does not cost a render) | `1iisxolIwmWYLAjAJY7foO3VxAfPL4dw7` |
 
 ## After a full wipe
 
