@@ -14,7 +14,7 @@ Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 mi
 | Pictures | **001–030 made** and looked at (sheets `_sheet_E24B01`–`B03`): all usable. **031–109 to make (79)** |
 | Maps | **Done and checked in stills**: ten maps in `film/maps/maps.mjs` on real coast and depth data. See "Maps" |
 | Film code | **EP24 content is in**: hook sounds, chapter card backgrounds, title, end card, chapter tools. All 22 clips, TITLE and END build with `gen.mjs` / `title.mjs` / `end.mjs`. Stills looked at: N02, N04, TITLE |
-| Render, parts, Drive film | Not started. N01–N04 and TITLE have all their pictures and can be rendered now |
+| Render, parts, Drive film | **Rendered and on Drive (`clips_work`): TITLE, N01, N02, N03, N04, END** (4 min 3 s of 24 min 15 s). About 6 s of work per film second. Parts not started |
 
 Narration lengths (s): N01 35.1, N02 50.1, N03 66.4, N04 56.0, N05 78.0, N06 53.4, N07 67.0, N08 51.3, N09 59.6, N10 72.8, N11 69.5,
 N12 56.9, N13 83.7, N14 89.7, N15 71.2, N16 72.6, N17 76.8, N18 62.2, N19 65.9, N20 64.0, N21 59.2, N22 64.8.
@@ -33,7 +33,8 @@ N22 ends on a question to the viewer and no longer sums up (hook playbook, rule 
 3. Render as pictures arrive, clip by clip (`tools/render.sh`), starting with TITLE, N01–N04. Look at stills of each clip before rendering
    (`cd film/N05 && timeout 150 hyperframes snapshot --at … --no-end -o /tmp/st24`). Then parts under 100 MB (`tools/part.sh`), upload, join.
 4. Looked at in stills and fine: TITLE, N01, N02, N03 (chapter card, subscribe pop-up), N04, END. Still to look at: every later clip, and every map inside its clip.
-5. Rendered clips go to Drive folder `clips_work` as `EP24_clip_<id>.mp4` straight after rendering.
+5. A clip of 80 s or more at this quality can pass 100 MB (N03, 69.5 s, is 85 MB): the Drive upload limit. Split such a clip in two with `-c copy` for `clips_work`.
+6. Rendered clips go to Drive folder `clips_work` as `EP24_clip_<id>.mp4` straight after rendering.
 
 ## Shots: what was decided
 
@@ -113,8 +114,15 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1`.
 | `EP24_B03_images_021-030.zip` (in `images`) | `1NeVCLLjgqQHV8PLCWRWzYPat9RFf_a-w` |
 | `EP24_narration_END.mp3` (put it in `narration/END.mp3`) | `19BaKgBg13nBej7ZtpIKOckHVOfncWP7T` |
 | Folder `clips_work` (rendered clips, so a wipe does not cost a render) | `1iisxolIwmWYLAjAJY7foO3VxAfPL4dw7` |
+| `EP24_clip_TITLE.mp4` (12.0 s) | `1A2MeM_U7yyaypKP7EacAl4l-I3-Vyj6H` |
+| `EP24_clip_N01.mp4` (36.0 s) | `1s_VcVeIZ8oJKCw2CKxJB-DFbDZDSGolL` |
+| `EP24_clip_N02.mp4` (51.1 s) | `1rdczUPC7X-j4-F2YlVF3VZZIFz46saY6` |
+| `EP24_clip_N03.mp4` (69.5 s) | `1CRr3pVyg_Y8GZgG-nbKeYZ93h6UWcbcF` |
+| `EP24_clip_N04.mp4` (57.0 s) | `1exPftk2YVliCxb2hTZ4x82PSZd0s6PU4` |
+| `EP24_clip_END.mp4` (17.0 s) | `1BUEwUBBQusgTxTyqJmINevf3FM5cTwYa` |
+| `EP24_preview_opening_720p.mp4` (N01, N02, TITLE, N03, N04; 3 min 46 s, 34 MB; a preview for the user, not a delivery part) | `1yowy02NlOVmo828EkRsdMev3k8yD2JQF` |
 
 ## After a full wipe
 
 `git fetch origin arena/d486087a-hyperframes && git reset --hard FETCH_HEAD`; `bash projects/nk-ep23-hitler/tools/setup.sh` (tools);
-download the narration zips into `narration/` and unzip; download the `EP24_B*_images_*.zip` files into `<repo>/google_drive/` and run `bash tools/restore.sh`.
+download the narration zips into `narration/` and unzip, and `EP24_narration_END.mp3` as `narration/END.mp3`; download the `EP24_clip_*.mp4` files into `out/renders/` as `<id>.mp4` (render.sh skips clips that are there); download the `EP24_B*_images_*.zip` files into `<repo>/google_drive/` and run `bash tools/restore.sh`.
