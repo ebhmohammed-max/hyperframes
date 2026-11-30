@@ -268,5 +268,205 @@
   "look": "O",
   "file": "EP24_027_N04q05_madurai_temple_towers_dawn.jpg",
   "prompt": "The skyline of the present-day city of Madurai at dawn seen from a rooftop: tall tapering temple gateway towers covered in carved figures rising above low houses in the mist, pigeons in the air, the first sun on the tops of the towers, no lettering, no signboards. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 28,
+  "clip": "N05",
+  "q": 1,
+  "k": 0,
+  "name": "legend_many_small_lands_from_above",
+  "look": "C",
+  "file": "EP24_028_N05q01_legend_many_small_lands_from_above.jpg",
+  "prompt": "An imagined country seen from high above like a painted map without any writing: many small lands lying side by side divided by rivers, some thick with coconut palms, some with fan-leaved palmyra palms, some low rocky hills, some dry open plains, a small town in each, the sea along the southern edge. An imagined ancient Tamil land of legend by the southern sea: tiered towers, palm groves, rivers and hills, people in white and gold cloth. Hand-painted illustration in the manner of a plate from an old Indian storybook and a hand-tinted antique engraving: flat washes of ochre, gold, vermilion and deep teal, fine ink outlines, visible paper grain and brush texture, slightly faded like a page from an old book, clearly an imagined legendary scene and not a photograph, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges. No readable writing anywhere. No text, no captions, no watermark, no border, no frame."
+ },
+ {
+  "n": 29,
+  "clip": "N05",
+  "q": 2,
+  "k": 0,
+  "name": "paddy_villages_from_a_hill",
+  "look": "T",
+  "file": "EP24_029_N05q02_paddy_villages_from_a_hill.jpg",
+  "prompt": "A handful of small thatched villages among green paddy fields and palm groves seen from a low hill in the morning, a narrow river between them, smoke rising from cooking fires, a bullock cart on a bund, the whole of it small enough to walk across in a day, no people close to the camera. The Tamil country between about 1,800 and 800 years ago: pillared halls of granite, brick and timber, oil lamps, palm-leaf manuscripts written with an iron stylus, men in white cotton veshti with bare chests, a shoulder cloth and simple gold ornaments, women in draped cotton with flowers in their hair, no signboards, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 30,
+  "clip": "N05",
+  "q": 4,
+  "k": 0,
+  "name": "three_palmleaf_bundles_in_a_row",
+  "look": "X",
+  "file": "EP24_030_N05q04_three_palmleaf_bundles_in_a_row.jpg",
+  "prompt": "Three bundles of palm-leaf manuscripts laid in a row on a dark wooden table, each tied with cord between two wooden boards: the first very old, dark and cracked at the edges, the second worn brown, the third pale and newer; side light, nothing else in the frame. A still life: one object on a plain surface in a dim room, a single shaft of soft window light, deep shadows, no people, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 31,
+  "clip": "N05",
+  "q": 5,
+  "k": 0,
+  "name": "temple_reciter_with_palmleaf_book",
+  "look": "T",
+  "file": "EP24_031_N05q05_temple_reciter_with_palmleaf_book.jpg",
+  "prompt": "A reciter seated on a low stone platform in a temple hall at night chanting from a palm-leaf book held open on a folding wooden stand, seen from the front in a medium shot, listeners seated on the floor before him with folded hands, tall oil lamps, a garlanded pillar behind him. The Tamil country between about 1,800 and 800 years ago: pillared halls of granite, brick and timber, oil lamps, palm-leaf manuscripts written with an iron stylus, men in white cotton veshti with bare chests, a shoulder cloth and simple gold ornaments, women in draped cotton with flowers in their hair, no signboards, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 32,
+  "clip": "N05",
+  "q": 6,
+  "k": 0,
+  "name": "london_street_fog_1860s",
+  "look": "E",
+  "file": "EP24_032_N05q06_london_street_fog_1860s.jpg",
+  "prompt": "A London street in the 1860s on a foggy morning: gas lamps still lit, horse-drawn cabs and a horse omnibus, men in top hats and women in long coats on the wet pavement, tall brick and stone buildings fading into the fog, seen from the pavement. Europe between 1864 and 1888: gas lamps, dark wood panelling, brass instruments, glass specimen cases, shelves of leather books, men in frock coats and waistcoats, no signboards, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 33,
+  "clip": "N06",
+  "q": 0,
+  "k": 0,
+  "name": "victorian_zoologist_among_specimens",
+  "look": "E",
+  "file": "EP24_033_N06q00_victorian_zoologist_among_specimens.jpg",
+  "prompt": "A zoologist of the 1860s, a slim man of about thirty-five with side whiskers and a dark frock coat, standing in a museum workroom among glass cases of stuffed animals and open drawers of bird skins, seen from the front in a medium shot, bending to study a small mounted animal on the table in front of him, grey window light. Europe between 1864 and 1888: gas lamps, dark wood panelling, brass instruments, glass specimen cases, shelves of leather books, men in frock coats and waistcoats, no signboards, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 34,
+  "clip": "N06",
+  "q": 1,
+  "k": 0,
+  "name": "ring_tailed_lemur_on_branch",
+  "look": "O",
+  "file": "EP24_034_N06q01_ring_tailed_lemur_on_branch.jpg",
+  "prompt": "A ring-tailed lemur sitting on a branch in dry forest in Madagascar in warm evening light, its large amber eyes looking toward the camera, its long black-and-white ringed tail hanging down, sharp detail in the grey fur, soft green and gold background, a wildlife photograph, no people. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 35,
+  "clip": "N06",
+  "q": 2,
+  "k": 0,
+  "name": "slender_loris_at_night",
+  "look": "O",
+  "file": "EP24_035_N06q02_slender_loris_at_night.jpg",
+  "prompt": "A grey slender loris clinging to a thin branch at night in a south Indian forest, huge round brown eyes catching a soft light, thin limbs, a small body, dark leaves around it, a wildlife photograph, no people. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 36,
+  "clip": "N06",
+  "q": 4,
+  "k": 0,
+  "name": "hand_on_antique_globe_indian_ocean",
+  "look": "X",
+  "file": "EP24_036_N06q04_hand_on_antique_globe_indian_ocean.jpg",
+  "prompt": "A man's hand in a dark coat cuff resting on an antique terrestrial globe on a brass stand, his forefinger on the empty ocean between Africa and India, the surface of the globe aged and yellowed with its writing too small and blurred to read, warm lamp light. A still life: one object on a plain surface in a dim room, a single shaft of soft window light, deep shadows, no people, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 37,
+  "clip": "N06",
+  "q": 5,
+  "k": 0,
+  "name": "journal_with_lemur_engraving",
+  "look": "X",
+  "file": "EP24_037_N06q05_journal_with_lemur_engraving.jpg",
+  "prompt": "A bound scientific journal of the 1860s lying open on a desk, on the right-hand page a fine black engraving of a lemur on a branch, on the left-hand page columns of print too small and soft to read, a pair of wire spectacles resting on the page, lamp light. A still life: one object on a plain surface in a dim room, a single shaft of soft window light, deep shadows, no people, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 38,
+  "clip": "N07",
+  "q": 0,
+  "k": 0,
+  "name": "victorian_lecture_wall_map",
+  "look": "E",
+  "file": "EP24_038_N07q00_victorian_lecture_wall_map.jpg",
+  "prompt": "A lecture at a learned society in the 1870s: a speaker in a frock coat pointing with a long cane at a large wall map of the world on which the writing is too small to read, rows of bearded gentlemen listening in a panelled hall under gas lights, seen from the side of the audience. Europe between 1864 and 1888: gas lamps, dark wood panelling, brass instruments, glass specimen cases, shelves of leather books, men in frock coats and waistcoats, no signboards, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 39,
+  "clip": "N07",
+  "q": 2,
+  "k": 0,
+  "name": "german_naturalist_drawing_tree",
+  "look": "E",
+  "file": "EP24_039_N07q02_german_naturalist_drawing_tree.jpg",
+  "prompt": "A naturalist of the 1870s in a German university town, a tall man of about forty with a full fair beard, seated at a desk by a window, seen from the front in a medium shot, drawing in ink a large branching tree diagram on a sheet of paper, the labels on its branches only tiny strokes that cannot be read, jars of preserved sea creatures and a brass microscope beside him. Europe between 1864 and 1888: gas lamps, dark wood panelling, brass instruments, glass specimen cases, shelves of leather books, men in frock coats and waistcoats, no signboards, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 40,
+  "clip": "N07",
+  "q": 3,
+  "k": 0,
+  "name": "antique_map_routes_from_ocean",
+  "look": "X",
+  "file": "EP24_040_N07q03_antique_map_routes_from_ocean.jpg",
+  "prompt": "An antique hand-coloured world map of the 1870s spread on a table, thin red lines curving outward like routes from one point in the Indian Ocean toward Africa, Asia and the Pacific, the paper yellowed, all its place names too small and faded to read, a brass divider lying on it, lamp light. A still life: one object on a plain surface in a dim room, a single shaft of soft window light, deep shadows, no people, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 41,
+  "clip": "N07",
+  "q": 5,
+  "k": 0,
+  "name": "woman_writing_at_night_incense",
+  "look": "E",
+  "file": "EP24_041_N07q05_woman_writing_at_night_incense.jpg",
+  "prompt": "A heavy-set woman of about fifty-five with large pale eyes and frizzy greying hair, a dark shawl around her shoulders, writing fast with a pen at a cluttered table late at night, seen from the front in a medium shot, tall piles of manuscript pages, a small bronze figure of a seated Eastern deity, incense smoke rising in the lamp light. Europe between 1864 and 1888: gas lamps, dark wood panelling, brass instruments, glass specimen cases, shelves of leather books, men in frock coats and waistcoats, no signboards, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 42,
+  "clip": "N07",
+  "q": 5,
+  "k": 1,
+  "name": "thick_book_strange_diagrams",
+  "look": "X",
+  "file": "EP24_042_N07q05_thick_book_strange_diagrams.jpg",
+  "prompt": "A thick book of the 1880s lying open on a dark table, its pages filled with strange diagrams of circles, rings, stars and spirals and with dense print too small to read, a candle burning beside it, a ribbon marker across the page. A still life: one object on a plain surface in a dim room, a single shaft of soft window light, deep shadows, no people, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 43,
+  "clip": "N07",
+  "q": 6,
+  "k": 0,
+  "name": "white_mansion_banyan_river_madras",
+  "look": "M",
+  "file": "EP24_043_N07q06_white_mansion_banyan_river_madras.jpg",
+  "prompt": "A large white colonial mansion with a columned veranda on the bank of a wide calm river near Madras in the 1880s, huge banyan trees with hanging roots beside it, a rowing boat tied at the steps, coconut palms, soft evening light, no people close to the camera. Madras in British India between 1875 and 1945: whitewashed colonial buildings with deep verandas, banyan and palm trees, bullock carts, Tamil men in white veshti with long coats and turbans, oil and early electric lamps, palm-leaf bundles and printed books, no signboards, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 44,
+  "clip": "N08",
+  "q": 0,
+  "k": 0,
+  "name": "madras_reading_room_1890s",
+  "look": "M",
+  "file": "EP24_044_N08q00_madras_reading_room_1890s.jpg",
+  "prompt": "A reading room in Madras in the 1890s: young Tamil men in white veshti, long buttoned coats and turbans reading books and journals at long tables, tall shuttered windows, a cloth ceiling fan pulled by a cord, shelves of bound volumes, seen from the end of the room. Madras in British India between 1875 and 1945: whitewashed colonial buildings with deep verandas, banyan and palm trees, bullock carts, Tamil men in white veshti with long coats and turbans, oil and early electric lamps, palm-leaf bundles and printed books, no signboards, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 45,
+  "clip": "N08",
+  "q": 1,
+  "k": 0,
+  "name": "classroom_geography_lesson_1870s",
+  "look": "M",
+  "file": "EP24_045_N08q01_classroom_geography_lesson_1870s.jpg",
+  "prompt": "A school classroom in south India in the 1870s: Tamil boys seated on benches with slates on their knees, a teacher in a turban and long coat pointing at a wall map of the world whose writing is too small to read, whitewashed walls, sunlight through barred windows. Madras in British India between 1875 and 1945: whitewashed colonial buildings with deep verandas, banyan and palm trees, bullock carts, Tamil men in white veshti with long coats and turbans, oil and early electric lamps, palm-leaf bundles and printed books, no signboards, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 46,
+  "clip": "N08",
+  "q": 2,
+  "k": 0,
+  "name": "british_official_writing_on_veranda",
+  "look": "M",
+  "file": "EP24_046_N08q02_british_official_writing_on_veranda.jpg",
+  "prompt": "A British civil officer of the 1880s in a light linen suit writing in a large ledger at a desk on a deep veranda in Madras, seen from the front in a medium shot, stacks of bound reports beside him, a servant pulling a fan cord in the background, palms and white glare beyond the pillars. Madras in British India between 1875 and 1945: whitewashed colonial buildings with deep verandas, banyan and palm trees, bullock carts, Tamil men in white veshti with long coats and turbans, oil and early electric lamps, palm-leaf bundles and printed books, no signboards, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
+ },
+ {
+  "n": 47,
+  "clip": "N08",
+  "q": 3,
+  "k": 0,
+  "name": "tamil_scholar_two_books",
+  "look": "M",
+  "file": "EP24_047_N08q03_tamil_scholar_two_books.jpg",
+  "prompt": "A Tamil scholar of about forty in the 1890s, in a white veshti, a long buttoned coat and a white turban, seated at a desk at night, seen from the front in a medium shot, a printed book open under his left hand and a palm-leaf manuscript open under his right, looking from one to the other, a brass lamp between them. Madras in British India between 1875 and 1945: whitewashed colonial buildings with deep verandas, banyan and palm trees, bullock carts, Tamil men in white veshti with long coats and turbans, oil and early electric lamps, palm-leaf bundles and printed books, no signboards, no lettering of any kind. Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges, palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
  }
 ]

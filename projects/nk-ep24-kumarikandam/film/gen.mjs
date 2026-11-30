@@ -115,8 +115,7 @@ export function build(cid, opt = {}) {
     // EP17: a line under a full-screen graphic has no pictures of its own (the last picture runs on underneath); pictures named in `only` belong to the graphic
     const own = SHOTS.filter((s) => s.clip === cid && s.q === w.q && !only.has(s.name));
     // a line with `reuse` shows the reused pictures first, then its own pictures if it has any (N34 line 4: the 1914 square, then the police line 167).
-    // N02 was rendered before this rule and keeps the old behaviour (reused pictures only).
-    let S = FULL(fx) ? [] : fx.reuse ? [...fx.reuse.map((nm) => SHOTS.find((s) => s.name === nm)), ...(cid === "N02" ? [] : own.filter((o) => !fx.reuse.includes(o.name)))] : own; // a picture named in `reuse` is not shown twice (N50 line 2)
+    let S = FULL(fx) ? [] : fx.reuse ? [...fx.reuse.map((nm) => SHOTS.find((s) => s.name === nm)), ...own.filter((o) => !fx.reuse.includes(o.name))] : own; // a picture named in `reuse` is not shown twice (N50 line 2)
     if (fx.after && !FULL(fx)) S.push(...fx.after.map((nm) => SHOTS.find((s) => s.name === nm))); // EP23 maps: a picture of the next line shown after the line's own (N68 line 4: the map ends on it)
     const from = shots.length || w === win[0] ? (shots.length ? w.t0 - 0.14 : 0) : w.t0 - 0.14, to = w.end - 0.14, k = S.length;
     if (!k) { if (shots.length) shots.at(-1).t1 = r(to); continue; }

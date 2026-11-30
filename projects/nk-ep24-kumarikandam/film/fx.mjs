@@ -15,7 +15,7 @@ import { readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { r, esc, sfx, rng, FONTS } from "../kit/gen/lib.mjs";
-import { buildMap, MAP_CSS } from "./maps/maps.mjs"; // EP23: animated maps of Europe
+import { buildMap, MAP_CSS } from "./maps/maps.mjs"; // EP24: animated maps of the Indian Ocean and south India
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const GEO = JSON.parse(readFileSync(join(HERE, "geo.json"), "utf8"));
@@ -71,12 +71,14 @@ export function buildFx({ cid, win, lead, D, shotsOf, plateOf }) {
     const w = win[wi], fx = w.l.fx; if (!fx) continue;
     const id = `x${++n}`, t0 = r(Math.max(0.05, w.t0 - 0.1)), tE = r(w.end - 0.12);
 
-    // ── EP23 map of Europe (film/maps/maps.mjs): between the bars, over the line's pictures; number cards of the same line stay on top
+    // ── EP24 map (film/maps/maps.mjs): between the bars, over the pictures; number cards and flashed words stay on top
     if (fx.map && fx.map !== "tvm") {
-      const mid = `${id}m`, m0 = fx.mapFrom != null ? r(U(w, fx.mapFrom) - 0.2) : t0, m1 = fx.mapUntil != null ? r(U(w, fx.mapUntil) - 0.05) : tE;
-      const R = buildMap({ id: mid, kind: fx.map, a0: m0, a1: m1, u: (i) => U(w, i) });
-      if (!css.includes(".mp-grid")) css += MAP_CSS;
-      css += R.css + `\n    #${mid} { z-index: 1; }\n    #${id} { z-index: 5; }`;
+      // EP24: mapLines: k keeps the map up through k lines; uu(j, i) is sentence i of the j-th of them. Every other graphic sits above the map.
+      const wEnd = win[Math.min(win.length - 1, wi + (fx.mapLines || 1) - 1)];
+      const mid = `${id}m`, m0 = fx.mapFrom != null ? r(U(w, fx.mapFrom) - 0.2) : t0, m1 = fx.mapUntil != null ? r(U(wEnd, fx.mapUntil) - 0.05) : r(wEnd.end - 0.12);
+      const R = buildMap({ id: mid, kind: fx.map, a0: m0, a1: m1, u: (i) => U(w, i), uu: (j, i) => U(win[Math.min(win.length - 1, wi + j)], i) });
+      if (!css.includes(".mp-grid")) css += MAP_CSS + `\n    .fxb { z-index: 5; }`;
+      css += R.css + `\n    #${mid} { z-index: 1; }`;
       blk(mid, m0, m1, R.inner, 2);
       js += R.js;
       snd("whoosh-short", m0 + 0.1, 0.1);
@@ -179,7 +181,7 @@ export function buildFx({ cid, win, lead, D, shotsOf, plateOf }) {
 
     // ── one big word per sentence
     if (fx.flash) {
-      const Wd = fx.flash;
+      const Wd = fx.flash, first = Math.max(0, Wd.findIndex((x) => x)), last = Math.max(0, Wd.findLastIndex((x) => x)), numbered = !!fx.count; // EP24: numbers above the words only with count: 1; the dimming runs from the first word to the last
       // EP20: a long word is set smaller so that it stays inside the frame (rough width in em: one per letter, vowel signs that sit above or below do not count)
       const em = (t) => [...t].reduce((n, ch) => n + (/[\u0bcd\u0bbf\u0bc0\u0bc1\u0bc2]/.test(ch) ? 0 : ch === " " ? 0.3 : /[?“”".,!·]/.test(ch) ? 0.5 : /[0-9]/.test(ch) ? 0.55 : 1), 0);
       const fsz = (t) => Math.min(190, Math.floor(1560 / Math.max(em(t), 1)));
@@ -193,16 +195,16 @@ export function buildFx({ cid, win, lead, D, shotsOf, plateOf }) {
     #${id}-d { position: absolute; inset: 0; background: rgba(7,10,24,0.38); }`;
       let inner = `      <div id="${id}-d"></div>`;
       Wd.forEach((word, i) => {
-        const a = Math.max(t0, U(w, i) - 0.08), b = i + 1 < Wd.length ? U(w, i + 1) - 0.1 : fx.strike || Wd.length > 4 ? tE : Math.min(tE, Ue(w, i) + 0.5);
-        inner += `<div id="${id}-w${i}" class="f-w">${fx.strike ? "" : Wd.length > 4 ? `<div class="f-n">${String(i + 1).padStart(2, "0")}</div>` : ""}<div class="f-t"${fsz(word) < 190 ? ` style="font-size:${fsz(word)}px"` : ""}>${esc(word)}${struck(i) ? `<div id="${id}-s${i}" class="f-x"></div>` : ""}</div></div>`;
+        const a = Math.max(t0, U(w, i) - 0.08), b = i + 1 < Wd.length ? U(w, i + 1) - 0.1 : fx.strike || numbered ? tE : Math.min(tE, Ue(w, i) + 0.5);
+        inner += `<div id="${id}-w${i}" class="f-w">${fx.strike ? "" : numbered ? `<div class="f-n">${String(i + 1).padStart(2, "0")}</div>` : ""}<div class="f-t"${fsz(word) < 190 ? ` style="font-size:${fsz(word)}px"` : ""}>${esc(word)}${struck(i) ? `<div id="${id}-s${i}" class="f-x"></div>` : ""}</div></div>`;
         js += `      tl.fromTo("#${id}-w${i}", { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.2, ease: "power4.out" }, ${r(a)});
       tl.to("#${id}-w${i}", { opacity: 0, duration: 0.1, ease: "power2.in" }, ${r(b - 0.1)});\n`;
         if (struck(i)) { const ts = a + (Ue(w, i) - a) * 0.52; js += `      tl.fromTo("#${id}-s${i}", { scaleX: 0 }, { scaleX: 1, duration: 0.16, ease: "power3.out" }, ${r(ts)});\n`; snd("whoosh-short", ts, 0.16); }
-        else if (Wd.length > 4) snd("whoosh-short", a + 0.05, 0.14);
+        else if (numbered) snd("whoosh-short", a + 0.05, 0.14);
       });
-      const fe = fx.strike || Wd.length > 4 ? tE : Math.min(tE, Ue(w, Wd.length - 1) + 0.55);
+      const fe = fx.strike || numbered ? tE : Math.min(tE, (last + 1 < Wd.length ? U(w, last + 1) - 0.1 : Ue(w, last) + 0.55)), d0 = r(Math.max(t0, U(w, first) - 0.12));
       blk(id, t0, fe, inner, 1);
-      js += `      tl.fromTo("#${id}-d", { opacity: 0 }, { opacity: 1, duration: 0.2 }, ${t0});\n      tl.to("#${id}-d", { opacity: 0, duration: 0.2 }, ${r(fe - 0.22)});\n`;
+      js += `      tl.fromTo("#${id}-d", { opacity: 0 }, { opacity: 1, duration: 0.2 }, ${d0});\n      tl.to("#${id}-d", { opacity: 0, duration: 0.2 }, ${r(fe - 0.22)});\n`;
     }
 
     // ── two pictures side by side with a year on each
