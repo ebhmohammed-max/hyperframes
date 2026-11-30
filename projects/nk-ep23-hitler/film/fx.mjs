@@ -15,11 +15,12 @@ import { readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { r, esc, sfx, rng, FONTS } from "../kit/gen/lib.mjs";
+import { buildMap, MAP_CSS } from "./maps/maps.mjs"; // EP23: animated maps of Europe
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const GEO = JSON.parse(readFileSync(join(HERE, "geo.json"), "utf8"));
 const C = { gold: "#f3d48a", cream: "#f6efdc", navy: "rgba(10,14,34,0.88)", ink: "#070a18", red: "#d8493f", paper: "#e9dfc4", inkp: "#2a2118" };
-export const FULL = (fx) => !!fx && !!(fx.dots || fx.map || fx.vaults || fx.mock === "report");
+export const FULL = (fx) => !!fx && !!(fx.dots || fx.map === "tvm" || fx.vaults || fx.mock === "report"); // EP23 maps (film/maps) lie over the line's pictures instead
 
 // ── map geometry: plain equirectangular projection around 11°N, 100 px per degree before the camera zoom
 const LON0 = 71.5, LAT1 = 23, KX = 100 * Math.cos((11 * Math.PI) / 180), KY = 100;
@@ -69,6 +70,17 @@ export function buildFx({ cid, win, lead, D, shotsOf, plateOf }) {
   for (let wi = 0; wi < win.length; wi++) {
     const w = win[wi], fx = w.l.fx; if (!fx) continue;
     const id = `x${++n}`, t0 = r(Math.max(0.05, w.t0 - 0.1)), tE = r(w.end - 0.12);
+
+    // ── EP23 map of Europe (film/maps/maps.mjs): between the bars, over the line's pictures; number cards of the same line stay on top
+    if (fx.map && fx.map !== "tvm") {
+      const mid = `${id}m`, m0 = fx.mapFrom != null ? r(U(w, fx.mapFrom) - 0.2) : t0, m1 = fx.mapUntil != null ? r(U(w, fx.mapUntil) - 0.05) : tE;
+      const R = buildMap({ id: mid, kind: fx.map, a0: m0, a1: m1, u: (i) => U(w, i) });
+      if (!css.includes(".mp-grid")) css += MAP_CSS;
+      css += R.css + `\n    #${mid} { z-index: 1; }\n    #${id} { z-index: 5; }`;
+      blk(mid, m0, m1, R.inner, 2);
+      js += R.js;
+      snd("whoosh-short", m0 + 0.1, 0.1);
+    }
 
     // ── clock badge
     if (fx.clock) {
