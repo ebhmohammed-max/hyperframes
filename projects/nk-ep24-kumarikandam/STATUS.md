@@ -14,7 +14,7 @@ Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 mi
 | Pictures | **001–099 made** and looked at (sheets `_sheet_E24B01`–`B10`): all usable (057 was made again, redo zip R1). **100–109 to make (10)** |
 | Maps | **Done and checked in stills**: ten maps in `film/maps/maps.mjs` on real coast and depth data. See "Maps" |
 | Film code | **EP24 content is in**: hook sounds, chapter card backgrounds, title, end card, chapter tools. All 22 clips, TITLE and END build with `gen.mjs` / `title.mjs` / `end.mjs`. Stills looked at: N02, N04, TITLE |
-| Render, parts, Drive film | **Rendered and on Drive (`clips_work`): TITLE, N01–N17, END** (19 min 27 s of 24 min 15 s; hook and chapters 1 to 5 complete). About 5–6 s of work per film second. Parts not started |
+| Render, parts, Drive film | **Rendered and on Drive (`clips_work`): TITLE, N01–N19, END** (21 min 39 s of 24 min 15 s; hook and chapters 1 to 5 complete, chapter 6 lacks N20). About 5–6 s of work per film second. Parts not started |
 
 Narration lengths (s): N01 35.1, N02 50.1, N03 66.4, N04 56.0, N05 78.0, N06 53.4, N07 67.0, N08 51.3, N09 59.6, N10 72.8, N11 69.5,
 N12 56.9, N13 83.7, N14 89.7, N15 71.2, N16 72.6, N17 76.8, N18 62.2, N19 65.9, N20 64.0, N21 59.2, N22 64.8.
@@ -37,12 +37,14 @@ N22 ends on a question to the viewer and no longer sums up (hook playbook, rule 
    imaginary land with no writing. The new take came out as a literal leaf with a stalk; the stalk was painted out with PIL
    (sea texture cloned over it) before zipping, so the copy in `EP24_R1_images_057.zip` is the corrected one.
    060: the blackboard has small chalk scribbles that cannot be read at film size; kept.
-6. Next pictures: 090–099 (finishes N17 with 090, N18 with 091–094, N19 with 095–099). Then render N17, N18, N19. Last pictures:
-   100–109 (N20 100–105, N22 106–109); then N20, N21 (maps `verdict1`, `verdict3` and reused pictures only), N22; then parts and the join.
+6. Last pictures: 100–109 (N20 100–105, N22 106–109); then render N20 and N22; then parts and the join.
+   N21 needs no new picture (maps `verdict1`, `verdict3` and reused pictures); built and checked in the eleventh turn.
    Maps seen in the clip, with captions and stat cards, needed changes the map-only stills had not shown (ninth and tenth turns):
    `mauritia` centre moved 4° south; `drift` note shortened; `iceage` and `rise` headings and legends now fade out when a stat card
    takes the top-left corner (`out:` on a head or legend item in `maps.mjs`); labels moved in `iceage`, `rise` and `cape`.
-   **Look at `verdict1`/`verdict3` the same way before rendering N21.**
+   Eleventh turn, N21: `verdict1` was fine as it stood. `verdict3`: the verdict is spoken in the last sentence, so its card showed for under 2 s;
+   a stat now takes a fifth value, `hold` (seconds the card stays into the next line; `fx.mjs`), set to 3.4 there. The legend row fades before the card,
+   sits on a dark plate (`bg: true`, it ran onto the gold land) and the "தமிழ்நாடு" label moved below the card.
    After a wipe only what the turn needs has to come back: the picture zips, and the narration zip that holds the clips to be rendered (`gen.mjs` itself needs only the tracked `align.json`).
 5a. A clip of 80 s or more at this quality can pass 100 MB (N03, 69.5 s, is 85 MB): the Drive upload limit. Split such a clip in two with `-c copy` for `clips_work`.
 6. Rendered clips go to Drive folder `clips_work` as `EP24_clip_<id>.mp4` straight after rendering.
@@ -156,6 +158,8 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1`.
 | `EP24_clip_N15.mp4` (74.3 s, 46.5 MB) | `1Snes7NnUsHS7986f8nflC_pEv_dkSvtO` |
 | `EP24_clip_N16.mp4` (73.6 s, 31.6 MB) | `1pJRJikAYVfLjkjVHWatuyB0eFynCaGDi` |
 | `EP24_clip_N17.mp4` (77.8 s, 75.5 MB) | `18EYfI7AYntRctM6fsUV14ApTNkFpCGTk` |
+| `EP24_clip_N18.mp4` (65.4 s, 49.0 MB) | `1gHx5Pb4Q71iGt71k9j0P3SbCdNrEk9HW` |
+| `EP24_clip_N19.mp4` (66.9 s, 57.4 MB) | `1u5pw2nySUC0LCD5fbidCF1XRTu4AwcEZ` |
 | `EP24_clip_END.mp4` (17.0 s) | `1BUEwUBBQusgTxTyqJmINevf3FM5cTwYa` |
 | `EP24_preview_opening_720p.mp4` (N01, N02, TITLE, N03, N04; 3 min 46 s, 34 MB; a preview for the user, not a delivery part) | `1yowy02NlOVmo828EkRsdMev3k8yD2JQF` |
 

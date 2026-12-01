@@ -169,7 +169,7 @@ export function buildMap({ id, kind, a0, a1, u, uu }) {
     else if (h.out != null) js += `      tl.to("#${id}-hd${i}", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${T(h.out)});\n`; // a stat card takes this corner
   });
   (S.legend || []).forEach((g, i) => {
-    html += `<div id="${id}-lg${i}" class="mp-lg" style="top:${(heads.length ? (heads[0].sub ? 196 : 138) : 34) + i * 52}px"><span class="mp-sw" style="background:${g.hatch ? "repeating-linear-gradient(128deg, rgba(243,212,138,0.6) 0 4px, rgba(243,212,138,0.14) 4px 11px)" : g.color}"></span>${esc(g.text)}</div>`;
+    html += `<div id="${id}-lg${i}" class="mp-lg" style="top:${(heads.length ? (heads[0].sub ? 196 : 138) : 34) + i * 52}px${g.bg ? ";left:56px;padding:3px 18px 3px 14px;border-radius:8px;background:rgba(8,22,32,0.86)" : ""}"><span class="mp-sw" style="background:${g.hatch ? "repeating-linear-gradient(128deg, rgba(243,212,138,0.6) 0 4px, rgba(243,212,138,0.14) 4px 11px)" : g.color}"></span>${esc(g.text)}</div>`;
     js += `      tl.fromTo("#${id}-lg${i}", { opacity: 0 }, { opacity: 1, duration: 0.4 }, ${T(g.at ?? a0 + 0.5)});\n`;
     if (g.out != null) js += `      tl.to("#${id}-lg${i}", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${T(g.out)});\n`;
   });
@@ -356,11 +356,11 @@ const SPEC = {
   // N21 line 3: the land the sea took, kept
   verdict3: ({ a0, u }) => ({
     ...SOUTH,
-    legend: [{ color: C.gold, text: "கடல் கொண்ட நிலம் (தோராயம்)", at: a0 + 0.8 }],
+    legend: [{ color: C.gold, text: "கடல் கொண்ட நிலம் (தோராயம்)", at: a0 + 0.8, out: u(4) - 0.5, bg: true }],   // bg: a dark plate, the row runs onto the gold land;   // the verdict card takes this corner
     shelf: { from: 0, color: C.gold, steps: [{ to: FULL, at: a0 + 0.4, dur: 2.2, ease: "power2.out" }] },
     dots: [{ ll: CAPE, r: 6, pulse: true }],
     labels: [
-      { ll: [78.2, 11.1], text: "தமிழ்நாடு", size: 34, cls: "mp-big", op: 0.85 },
+      { ll: [78.0, 10.1], text: "தமிழ்நாடு", size: 34, cls: "mp-big", op: 0.85 },   // below the verdict card
       { ll: [80.75, 7.75], text: "இலங்கை", size: 32, cls: "mp-big", op: 0.85 },
       { ll: CAPE, text: "குமரி", size: 26, cls: "mp-c", anchor: "end", dx: -12, dy: -8 },
     ],

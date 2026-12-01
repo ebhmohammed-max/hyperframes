@@ -105,7 +105,7 @@ export function buildFx({ cid, win, lead, D, shotsOf, plateOf }) {
 
     // ── number card
     if (fx.stat) {
-      const [big, lab, src, at] = fx.stat, a0 = Math.max(t0, U(w, at ?? w.a.un.length - 1) - 0.05), a1 = tE;
+      const [big, lab, src, at, hold = 0] = fx.stat, a0 = Math.max(t0, U(w, at ?? w.a.un.length - 1) - 0.05), a1 = tE + hold; // hold: seconds the card stays into the next line (a verdict spoken in the last sentence)
       css += `
     #${id}-c { position: absolute; left: 64px; top: 150px; padding: 18px 34px 20px 30px; background: ${C.navy}; border-left: 6px solid ${C.gold}; border-radius: 4px 14px 14px 4px; box-shadow: 0 10px 40px rgba(0,0,0,0.5); opacity: 0; }
     #${id}-b { font: 600 104px/1.15 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${C.cream}; white-space: nowrap;${/[\u0B80-\u0BFF]/.test(big) ? " padding-bottom: 20px;" : ""} }
