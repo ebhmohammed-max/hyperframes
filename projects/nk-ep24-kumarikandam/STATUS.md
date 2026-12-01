@@ -3,6 +3,16 @@
 Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 minutes. Code pattern: the EP23 long-film code
 (widescreen bars, chapter cards, one script file per chapter, maps drawn in code). Read `OUTLINE.md` first.
 
+## DELIVERED (1 Dec 2026, twelfth working turn)
+
+**The joined film is on Drive:** `EP24_Kumari_Kandam_FULL_1080p.mp4`, id `1giB3XhwYdj2ZL-OE2jEIanJXuD3JrptH`, in the folder `EP24_Kumari_Kandam`:
+https://drive.google.com/file/d/1giB3XhwYdj2ZL-OE2jEIanJXuD3JrptH/view . 1,261,345,075 bytes, 1,491.9 s (24 min 52 s), md5 `fe6b8cbfc0f9523e417f219ce3eea295`;
+Drive reports the same size and md5. Made with `tools/join.sh` (picture stream-copied, sound +3.0 dB and limiter: -14.0 LUFS); it decodes without an error.
+It went up through the relay described in `tools/relay/README.md` (13 pieces pushed to the branch in three temporary commits, then the branch was
+force-pushed back to `1a727d1`; the edge function `ep24-relay` was deleted; the Supabase project `ep23-drive-relay-temp` is still there, empty).
+Chapters, checks still open and the known small flaws: `PUBLISH.md`. No compressed parts were made: the single full-quality file replaces them.
+`tools/gain.txt` is now 3.0 (it held EP23's 5.46, which gives -12.5 LUFS on this film).
+
 ## Where it stands (30 Nov 2026, after the twelfth working turn)
 
 | Step | State |
@@ -14,7 +24,7 @@ Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 mi
 | Pictures | **All 109 made** and looked at (sheets `_sheet_E24B01`–`B11`): all usable (057 was made again, redo zip R1) |
 | Maps | **Done and checked in stills**: ten maps in `film/maps/maps.mjs` on real coast and depth data. See "Maps" |
 | Film code | **EP24 content is in**: hook sounds, chapter card backgrounds, title, end card, chapter tools. All 22 clips, TITLE and END build with `gen.mjs` / `title.mjs` / `end.mjs`. Stills looked at: N02, N04, TITLE |
-| Render, parts, Drive film | **Rendered and on Drive (`clips_work`): all 24 clips** (TITLE, N01–N22, END; use `N06_v2` and `N13_v2`). Film order: N01, N02, TITLE, N03 … N22, END. About 5–6 s of work per film second. Parts not started |
+| Render, parts, Drive film | **Rendered and on Drive (`clips_work`): all 24 clips** (TITLE, N01–N22, END; use `N06_v2` and `N13_v2`). Film order: N01, N02, TITLE, N03 … N22, END. About 5–6 s of work per film second. Joined film delivered (top of this file); no compressed parts |
 
 Narration lengths (s): N01 35.1, N02 50.1, N03 66.4, N04 56.0, N05 78.0, N06 53.4, N07 67.0, N08 51.3, N09 59.6, N10 72.8, N11 69.5,
 N12 56.9, N13 83.7, N14 89.7, N15 71.2, N16 72.6, N17 76.8, N18 62.2, N19 65.9, N20 64.0, N21 59.2, N22 64.8.
@@ -37,7 +47,7 @@ N22 ends on a question to the viewer and no longer sums up (hook playbook, rule 
    imaginary land with no writing. The new take came out as a literal leaf with a stalk; the stalk was painted out with PIL
    (sea texture cloned over it) before zipping, so the copy in `EP24_R1_images_057.zip` is the corrected one.
    060: the blackboard has small chalk scribbles that cannot be read at film size; kept.
-6. Last pictures: 100–109 (N20 100–105, N22 106–109); then render N20 and N22; then parts and the join.
+6. Nothing is left to make. Pictures 100–109, N20 and N22 were done in the twelfth turn, then the join (see the top of this file).
    N21 needs no new picture (maps `verdict1`, `verdict3` and reused pictures); built, checked, rendered and uploaded in the eleventh turn.
    Maps seen in the clip, with captions and stat cards, needed changes the map-only stills had not shown (ninth and tenth turns):
    `mauritia` centre moved 4° south; `drift` note shortened; `iceage` and `rise` headings and legends now fade out when a stat card
@@ -165,6 +175,7 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1`.
 | `EP24_clip_N21.mp4` (62.3 s, 58.1 MB) | `1MkAQOBjUL6wzdcU_4icHdb8HY660jllk` |
 | `EP24_clip_N22.mp4` (65.8 s, 59.0 MB) | `1n6_NITMjbOT3HOAtwu5hEJKM2pY9H5iY` |
 | `EP24_clip_END.mp4` (17.0 s) | `1BUEwUBBQusgTxTyqJmINevf3FM5cTwYa` |
+| **`EP24_Kumari_Kandam_FULL_1080p.mp4` (the film, 24 min 52 s, 1.26 GB)** | `1giB3XhwYdj2ZL-OE2jEIanJXuD3JrptH` |
 | `EP24_preview_opening_720p.mp4` (N01, N02, TITLE, N03, N04; 3 min 46 s, 34 MB; a preview for the user, not a delivery part) | `1yowy02NlOVmo828EkRsdMev3k8yD2JQF` |
 
 ## After a full wipe
