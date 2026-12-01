@@ -14,7 +14,7 @@ Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 mi
 | Pictures | **001–099 made** and looked at (sheets `_sheet_E24B01`–`B10`): all usable (057 was made again, redo zip R1). **100–109 to make (10)** |
 | Maps | **Done and checked in stills**: ten maps in `film/maps/maps.mjs` on real coast and depth data. See "Maps" |
 | Film code | **EP24 content is in**: hook sounds, chapter card backgrounds, title, end card, chapter tools. All 22 clips, TITLE and END build with `gen.mjs` / `title.mjs` / `end.mjs`. Stills looked at: N02, N04, TITLE |
-| Render, parts, Drive film | **Rendered and on Drive (`clips_work`): TITLE, N01–N19, END** (21 min 39 s of 24 min 15 s; hook and chapters 1 to 5 complete, chapter 6 lacks N20). About 5–6 s of work per film second. Parts not started |
+| Render, parts, Drive film | **Rendered and on Drive (`clips_work`): TITLE, N01–N19, N21, END** (22 of 24 clips, 22 min 41 s of 24 min 15 s; left: N20 and N22, which wait for pictures 100–109). About 5–6 s of work per film second. Parts not started |
 
 Narration lengths (s): N01 35.1, N02 50.1, N03 66.4, N04 56.0, N05 78.0, N06 53.4, N07 67.0, N08 51.3, N09 59.6, N10 72.8, N11 69.5,
 N12 56.9, N13 83.7, N14 89.7, N15 71.2, N16 72.6, N17 76.8, N18 62.2, N19 65.9, N20 64.0, N21 59.2, N22 64.8.
@@ -38,7 +38,7 @@ N22 ends on a question to the viewer and no longer sums up (hook playbook, rule 
    (sea texture cloned over it) before zipping, so the copy in `EP24_R1_images_057.zip` is the corrected one.
    060: the blackboard has small chalk scribbles that cannot be read at film size; kept.
 6. Last pictures: 100–109 (N20 100–105, N22 106–109); then render N20 and N22; then parts and the join.
-   N21 needs no new picture (maps `verdict1`, `verdict3` and reused pictures); built and checked in the eleventh turn.
+   N21 needs no new picture (maps `verdict1`, `verdict3` and reused pictures); built, checked, rendered and uploaded in the eleventh turn.
    Maps seen in the clip, with captions and stat cards, needed changes the map-only stills had not shown (ninth and tenth turns):
    `mauritia` centre moved 4° south; `drift` note shortened; `iceage` and `rise` headings and legends now fade out when a stat card
    takes the top-left corner (`out:` on a head or legend item in `maps.mjs`); labels moved in `iceage`, `rise` and `cape`.
@@ -160,6 +160,7 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1`.
 | `EP24_clip_N17.mp4` (77.8 s, 75.5 MB) | `18EYfI7AYntRctM6fsUV14ApTNkFpCGTk` |
 | `EP24_clip_N18.mp4` (65.4 s, 49.0 MB) | `1gHx5Pb4Q71iGt71k9j0P3SbCdNrEk9HW` |
 | `EP24_clip_N19.mp4` (66.9 s, 57.4 MB) | `1u5pw2nySUC0LCD5fbidCF1XRTu4AwcEZ` |
+| `EP24_clip_N21.mp4` (62.3 s, 58.1 MB) | `1MkAQOBjUL6wzdcU_4icHdb8HY660jllk` |
 | `EP24_clip_END.mp4` (17.0 s) | `1BUEwUBBQusgTxTyqJmINevf3FM5cTwYa` |
 | `EP24_preview_opening_720p.mp4` (N01, N02, TITLE, N03, N04; 3 min 46 s, 34 MB; a preview for the user, not a delivery part) | `1yowy02NlOVmo828EkRsdMev3k8yD2JQF` |
 
