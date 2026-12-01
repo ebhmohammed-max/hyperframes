@@ -7,14 +7,14 @@ Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 mi
 
 | Step | State |
 | --- | --- |
-| Research | 22 web searches, then 14 more on 1 Dec that confirmed most of the "from memory" items; `FACT_SHEET.md` has both, and a short "To check before publishing" list |
+| Research | 22 web searches, then 17 more on 1 Dec that confirmed most of the "from memory" items; `FACT_SHEET.md` has both, and a short "To check before publishing" list |
 | Script | **Complete and frozen**: 22 clips (N01–N22), 147 lines, 22,168 characters. Only `fx` fields, tags and captions may still change |
 | Narration (voice-02) | **All 22 clips done and aligned: 23 min 46 s** (147 lines, one flagged: N01 line 3, a slow list). `END.mp3` (13.3 s, end card) also made |
 | Shot list | **Complete: 109 pictures** in `shots/shots.txt` (N01–N22; N21 uses only maps and reused pictures). `python3 shots/expand.py` → 0 problems |
 | Pictures | **001–040 made** and looked at (sheets `_sheet_E24B01`–`B04`): all usable. **041–109 to make (69)** |
 | Maps | **Done and checked in stills**: ten maps in `film/maps/maps.mjs` on real coast and depth data. See "Maps" |
 | Film code | **EP24 content is in**: hook sounds, chapter card backgrounds, title, end card, chapter tools. All 22 clips, TITLE and END build with `gen.mjs` / `title.mjs` / `end.mjs`. Stills looked at: N02, N04, TITLE |
-| Render, parts, Drive film | **Rendered and on Drive (`clips_work`): TITLE, N01, N02, N03, N04, END** (4 min 3 s of 24 min 15 s). About 6 s of work per film second. Parts not started |
+| Render, parts, Drive film | **Rendered and on Drive (`clips_work`): TITLE, N01–N06, END** (6 min 19 s of 24 min 15 s). About 6 s of work per film second. Parts not started |
 
 Narration lengths (s): N01 35.1, N02 50.1, N03 66.4, N04 56.0, N05 78.0, N06 53.4, N07 67.0, N08 51.3, N09 59.6, N10 72.8, N11 69.5,
 N12 56.9, N13 83.7, N14 89.7, N15 71.2, N16 72.6, N17 76.8, N18 62.2, N19 65.9, N20 64.0, N21 59.2, N22 64.8.
@@ -32,8 +32,9 @@ N22 ends on a question to the viewer and no longer sums up (hook playbook, rule 
    Which clip misses which pictures: `node film/gen.mjs N05` prints `MISSING …` at the end of its line.
 3. Render as pictures arrive, clip by clip (`tools/render.sh`), starting with TITLE, N01–N04. Look at stills of each clip before rendering
    (`cd film/N05 && timeout 150 hyperframes snapshot --at … --no-end -o /tmp/st24`). Then parts under 100 MB (`tools/part.sh`), upload, join.
-4. Looked at in stills and fine: TITLE, N01, N02, N03 (chapter card, subscribe pop-up), N04, END. Still to look at: every later clip, and every map inside its clip.
-5. A clip of 80 s or more at this quality can pass 100 MB (N03, 69.5 s, is 85 MB): the Drive upload limit. Split such a clip in two with `-c copy` for `clips_work`.
+4. Looked at in stills and fine: TITLE, N01, N02, N03 (chapter card, subscribe pop-up), N04, N05, N06 (chapter card, `lemur` map), END. Still to look at: every later clip, and every map inside its clip.
+5. Next pictures: 041–050 (finishes N07 with 041–043 and N08 with 044–047, starts N09). Then render N07, N08.
+5a. A clip of 80 s or more at this quality can pass 100 MB (N03, 69.5 s, is 85 MB): the Drive upload limit. Split such a clip in two with `-c copy` for `clips_work`.
 6. Rendered clips go to Drive folder `clips_work` as `EP24_clip_<id>.mp4` straight after rendering.
 
 ## Shots: what was decided
@@ -93,6 +94,8 @@ Code added for the maps: `fx.mapLines` (a map stays up through k lines; `uu(j, i
   N09 the Madras street, N12 the shelf edge, N15 the ice wall, N18 the elder by the fire, N21 the drowned steps), `SHIFT` and `FRAME` emptied;
   `film/title.mjs` (Cape at dawn → the land from above → the wave, title "குமரிக்கண்டம்", "கதையா, வரலாறா?"); `film/end.mjs` (sentence times of the
   EP24 `END.mp3`, measured from its pauses); `tools/chclips.py` (END after chapter 7); `tools/stills.py` (prefix `E24S`).
+- Done in the fifth turn: in `gen.mjs`, the line that follows a map takes its first picture 1 s early (`afterMap`), so the dissolve happens under the map
+  and the map fades out onto the new picture. Found in the first N06 render; N06 was rendered again. Applies to every later map (N13–N16, N21); not in the hook.
 - Left: the subscribe pop-up block in `gen.mjs` (`cid === "N03"`, on line 2 of N03, about 2 minutes into the film): works, not yet looked at.
   `film/fx.mjs` `FULL` still names EP23 graphics (`tvm`, `vaults`, `mock`); harmless. `tools/stills.py` has an N03 special case from EP23 (line 22): check before use.
 - `SHIFT` (move a picture down behind the top bar) and `FRAME` (own framing for a picture whose subject sits low) are there for pictures that need it once seen in stills.
@@ -120,6 +123,9 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1`.
 | `EP24_clip_N02.mp4` (51.1 s) | `1rdczUPC7X-j4-F2YlVF3VZZIFz46saY6` |
 | `EP24_clip_N03.mp4` (69.5 s) | `1CRr3pVyg_Y8GZgG-nbKeYZ93h6UWcbcF` |
 | `EP24_clip_N04.mp4` (57.0 s) | `1exPftk2YVliCxb2hTZ4x82PSZd0s6PU4` |
+| `EP24_clip_N05.mp4` (79.0 s) | `1xHfhr20y8ovmRq-9jkEl8lRvyXl2NnIz` |
+| `EP24_clip_N06.mp4` (56.5 s) | **old take, do not use** (`1aJxP5xTSUN6VdNg90eRgRQ2aUaiEF_78`): the loris showed again for a second after the map |
+| `EP24_clip_N06_v2.mp4` (56.5 s) | `1KTq9hTAjJPeT_nEWCGEURALZ2CF7U4Hh` |
 | `EP24_clip_END.mp4` (17.0 s) | `1BUEwUBBQusgTxTyqJmINevf3FM5cTwYa` |
 | `EP24_preview_opening_720p.mp4` (N01, N02, TITLE, N03, N04; 3 min 46 s, 34 MB; a preview for the user, not a delivery part) | `1yowy02NlOVmo828EkRsdMev3k8yD2JQF` |
 

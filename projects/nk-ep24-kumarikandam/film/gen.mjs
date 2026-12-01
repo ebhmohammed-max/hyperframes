@@ -105,6 +105,10 @@ export function build(cid, opt = {}) {
   // ── pictures
   const shots = [];
   let mv = Math.floor(rand() * MOVES.length);
+  // EP24: the line that follows a map takes its first picture 1 s early, so the dissolve happens under the map and the map fades out onto
+  // the new picture (otherwise the picture from before the map shows again for a moment). Not in the hook, where cuts are 0.3 s.
+  const afterMap = new Set();
+  if (!isHook) win.forEach((w, wi) => { const f = w.l.fx; if (f && f.map && f.map !== "tvm" && f.mapUntil == null) afterMap.add(wi + (f.mapLines || 1)); });
   for (const w of win) {
     const fx = w.l.fx || {}, only = new Set(fx.only || []);
     // EP17: a line under a full-screen graphic has no pictures of its own (the last picture runs on underneath); pictures named in `only` belong to the graphic
@@ -112,8 +116,10 @@ export function build(cid, opt = {}) {
     // a line with `reuse` shows the reused pictures first, then its own pictures if it has any (N34 line 4: the 1914 square, then the police line 167).
     let S = FULL(fx) ? [] : fx.reuse ? [...fx.reuse.map((nm) => SHOTS.find((s) => s.name === nm)), ...own.filter((o) => !fx.reuse.includes(o.name))] : own; // a picture named in `reuse` is not shown twice (N50 line 2)
     if (fx.after && !FULL(fx)) S.push(...fx.after.map((nm) => SHOTS.find((s) => s.name === nm))); // EP23 maps: a picture of the next line shown after the line's own (N68 line 4: the map ends on it)
-    const from = shots.length || w === win[0] ? (shots.length ? w.t0 - 0.14 : 0) : w.t0 - 0.14, to = w.end - 0.14, k = S.length;
+    const early = afterMap.has(win.indexOf(w)) && shots.length ? 1.0 : 0;
+    const from = shots.length || w === win[0] ? (shots.length ? w.t0 - 0.14 - early : 0) : w.t0 - 0.14, to = w.end - 0.14, k = S.length;
     if (!k) { if (shots.length) shots.at(-1).t1 = r(to); continue; }
+    if (early) shots.at(-1).t1 = r(from);
     // cut points: prefer pauses inside the line, at least 1.3 s apart; otherwise spread evenly
     const pauses = w.a.ph.slice(1).map((p) => lead + p[0] - 0.08);
     const cuts = [];
