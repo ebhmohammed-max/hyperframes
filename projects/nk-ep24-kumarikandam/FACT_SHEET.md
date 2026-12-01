@@ -127,11 +127,15 @@ Status words: **2+** = found in two or more independent sources · **1** = one s
 | Poompuhar, the 2023 claim | Confirmed in detail: press conference 20 Jan 2023, S.M. Ramasamy, Bharathidasan University; "more than 15,000 years old"; traces 30–40 km offshore at 50–100 m depth; based on remote-sensing and sonar data; no sample collected or dated, no divers or archaeologists in the team; archaeologists objected | The Hindu 8 Feb 2023 "Dating Poompuhar, resolving a controversy"; Times of India 20 Jan 2023; ceylonmirror.net 22 Jan 2023 |
 | 1946 map (Pulavar Kulanthai, first to mark Thenmadurai and Kapatapuram), 1977 map (R. Mathivanan, the 49 nadus), 1991 dates (Mathivanan: flourished 50,000 BCE, submerged 16,000 BCE), 1975 textbook | Wording matches the film; still Wikipedia and its copies only (after Ramaswamy 2004) | Wikipedia "Kumari Kandam" (5 May 2026) |
 
-Twenty searches in all on 1 Dec. Still from memory: only the two round distances (8,000 km Tamil Nadu to London; 4,000 km Madagascar to India), both great-circle figures that can be read off any map.
+| Wadge Bank, "about 80 km" (third pass) | The film's figure stands: "located 80 km off Kanyakumari", "nearly 80 kilometers (50 miles) seaward from the coast of Kanyakumari". The Hindu's "50 km" (19 May 2025) looks like the same 50 miles | drishtiias.com 14 May 2025; compass.rauias.com 4 Apr 2024; testbook.com |
+| "4,000 km of sea" Madagascar–India | Worked out as great-circle distances: northern tip of Madagascar to Kanyakumari 3,840 km; Toamasina to Kochi 4,300 km. "About 4,000 km" is right. (Distance sites give 5,600–6,200 km, but between the centres of the two countries) | own calculation from coordinates |
+| "8,000 km" Tamil Nadu–London | Chennai–London 8,210 km; Madurai–London 8,330 km; Kanyakumari–London 8,450 km. "About 8,000 km" is right as a round figure | own calculation from coordinates |
+
+Twenty-two searches in all on 1 Dec. Nothing in the film now rests on memory alone.
 
 ## To check before publishing
 
-1. **From memory, no source seen:** after the second pass (see "Checked on 1 Dec 2026") only the two round distances, 8,000 km and 4,000 km.
+1. **From memory, no source seen:** nothing left. The two round distances (8,000 km, 4,000 km) were worked out from coordinates on 1 Dec; Wadge Bank's "about 80 km" has three sources.
 2. **One source only (mostly Wikipedia's Kumari Kandam article, which rests on Sumathi Ramaswamy, *The Lost Land of Lemuria*, 2004):** everything in section 3 from 1930 on; Blanford 1873; the Palk Strait depth; Jayakaran's areas; the Chola-period tsunami.
 3. **Simplified on purpose:** Sclater's argument (Africa left out); Mauritia's size (two estimates that disagree).
 4. **Sensitive:** the film says the continent is disproved and the drowned cities unproven. It also says the feeling behind the story was fair and that the sea really took land. A Tamil reader should hear chapters 3 and 7 before publishing.
