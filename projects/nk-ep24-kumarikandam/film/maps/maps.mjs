@@ -166,10 +166,12 @@ export function buildMap({ id, kind, a0, a1, u, uu }) {
     html += `<div id="${id}-hd${i}" class="mp-hd"><div class="mp-h1">${h.html}</div>${h.sub ? `<div class="mp-h2">${esc(h.sub)}</div>` : ""}</div>`;
     js += `      tl.fromTo("#${id}-hd${i}", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, ${T(h.at)});\n`;
     if (heads[i + 1]) js += `      tl.to("#${id}-hd${i}", { opacity: 0, duration: 0.25, ease: "power2.in" }, ${r(T(heads[i + 1].at) - 0.25)});\n`;
+    else if (h.out != null) js += `      tl.to("#${id}-hd${i}", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${T(h.out)});\n`; // a stat card takes this corner
   });
   (S.legend || []).forEach((g, i) => {
     html += `<div id="${id}-lg${i}" class="mp-lg" style="top:${(heads.length ? (heads[0].sub ? 196 : 138) : 34) + i * 52}px"><span class="mp-sw" style="background:${g.hatch ? "repeating-linear-gradient(128deg, rgba(243,212,138,0.6) 0 4px, rgba(243,212,138,0.14) 4px 11px)" : g.color}"></span>${esc(g.text)}</div>`;
     js += `      tl.fromTo("#${id}-lg${i}", { opacity: 0 }, { opacity: 1, duration: 0.4 }, ${T(g.at ?? a0 + 0.5)});\n`;
+    if (g.out != null) js += `      tl.to("#${id}-lg${i}", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${T(g.out)});\n`;
   });
   if (S.note) html += `<div class="mp-note">${esc(S.note)}</div>`;
 
@@ -287,8 +289,8 @@ const SPEC = {
   iceage: ({ a0, uu }) => ({
     ...SOUTH,
     cams: [{ at: [79.75, 9.25], z: 30, t: uu(1, 0) + 0.2, dur: 1.8 }, { at: [79.05, 8.75], z: 19, t: uu(2, 0) - 0.3, dur: 1.8 }],
-    heads: [{ html: `20,000<span>வருஷம் முன்னாடி</span>`, at: a0 + 0.3 }],
-    legend: [{ color: C.shelf, text: "அப்போ வெளிய இருந்த நிலம் (தோராயம்)", at: a0 + 1.4 }, { color: C.land, text: "இன்னிக்கு இருக்கற நிலம்", at: a0 + 1.6 }],
+    heads: [{ html: `20,000<span>வருஷம் முன்னாடி</span>`, at: a0 + 0.3, out: uu(2, 0) - 0.5 }],   // the 36,000 sq km stat card takes this corner on line 6
+    legend: [{ color: C.shelf, text: "அப்போ வெளிய இருந்த நிலம் (தோராயம்)", at: a0 + 1.4, out: uu(2, 0) - 0.5 }, { color: C.land, text: "இன்னிக்கு இருக்கற நிலம்", at: a0 + 1.6, out: uu(2, 0) - 0.5 }],
     shelf: { from: 0, steps: [{ to: FULL, at: a0 + 0.5, dur: 2.6, ease: "power1.out" }] },
     dots: [{ ll: RAMES, r: 7, zz: 30, at: uu(1, 3) }, { ll: MANNAR, r: 7, zz: 30, at: uu(1, 3) + 0.5 }],
     lines: [{ pts: [RAMES, [79.6, 9.17], MANNAR], stroke: C.halo, w: 5, dash: [12, 9], zz: 30, at: uu(1, 3) + 0.3, dur: 1.4 }],
@@ -302,7 +304,7 @@ const SPEC = {
       { ll: [77.9, 9.2], text: "தமிழ்நாடு", size: 34, zz: 30, cls: "mp-big", op: 0.9, at: uu(1, 0) + 1.6, out: uu(2, 0) - 0.4, outDur: 0.4 },
       { ll: [78.85, 8.55], text: "மன்னார் வளைகுடா", size: 34, zz: 19, at: uu(2, 0) + 1.2 },
       { ll: [80.7, 7.9], text: "இலங்கை", size: 34, zz: 19, cls: "mp-big", op: 0.9, at: uu(2, 0) + 1.2 },
-      { ll: [77.8, 9.45], text: "தமிழ்நாடு", size: 34, zz: 19, cls: "mp-big", op: 0.9, at: uu(2, 0) + 1.2 },
+      { ll: [77.5, 8.95], text: "தமிழ்நாடு", size: 34, zz: 19, cls: "mp-big", op: 0.9, at: uu(2, 0) + 1.2 },   // below the stat card
     ],
   }),
   // N16 lines 0–1: the Cape was not a shore; Wadge Bank runs about 80 km south
@@ -317,16 +319,16 @@ const SPEC = {
       { ll: CAPE, text: "கன்னியாகுமரி", size: 34, dy: -26 },
       { ll: [77.2, 7.66], text: "வாட்ஜ் பேங்க்", size: 36, cls: "mp-dk", fill: C.halo, anchor: "end", at: uu(0, 3) },
       { ll: [77.6, 7.72], text: "80 கி.மீ", size: 32, cls: "mp-dk", fill: C.halo, anchor: "start", at: uu(0, 5) + 0.5 },
-      { ll: [78.6, 7.0], text: "இந்தியப் பெருங்கடல்", size: 34, cls: "mp-sea" },
+      { ll: [78.75, 7.6], text: "இந்தியப் பெருங்கடல்", size: 34, cls: "mp-sea" },   // was at 7.0, behind the captions
     ],
   }),
   // N16 lines 3–4: the ice melts, the sea climbs; about 14,600 years ago, 20 m in under 500 years
   rise: ({ a0, a1, uu }) => ({
     ...SOUTH,
-    heads: [{ html: `20,000<span>வருஷம் முன்னாடி</span>`, at: a0 + 0.3 }, { html: `14,600<span>வருஷம் முன்னாடி</span>`, at: uu(1, 1) }],
-    legend: [{ color: C.shelf, text: "கடல் இன்னும் மூடாத நிலம் (தோராயம்)", at: a0 + 0.6 }],
+    heads: [{ html: `20,000<span>வருஷம் முன்னாடி</span>`, at: a0 + 0.3, out: uu(1, 1) - 0.5 }],   // the "20 m" stat card (line 4) takes this corner and carries the 14,600 date
+    legend: [{ color: C.shelf, text: "கடல் இன்னும் மூடாத நிலம் (தோராயம்)", at: a0 + 0.6, out: uu(1, 1) - 0.5 }],
     shelf: { from: FULL, keep: { ring: PALK }, steps: [{ to: 10, at: uu(0, 1), dur: uu(1, 1) - uu(0, 1) }, { to: 6, at: uu(1, 1) + 0.3, dur: 3.2, ease: "power2.inOut" }, { to: 5, at: uu(1, 1) + 3.6, dur: Math.max(0.5, a1 - uu(1, 1) - 4.2), ease: "none" }] },
-    labels: [{ ll: [78.2, 11.1], text: "தமிழ்நாடு", size: 34, cls: "mp-big", op: 0.85 }, { ll: [80.75, 7.75], text: "இலங்கை", size: 32, cls: "mp-big", op: 0.85 }],
+    labels: [{ ll: [78.0, 10.1], text: "தமிழ்நாடு", size: 34, cls: "mp-big", op: 0.85 }, { ll: [80.75, 7.75], text: "இலங்கை", size: 32, cls: "mp-big", op: 0.85 }],   // Tamil Nadu label kept below the stat card
   }),
   // N16 line 6: about 7,000 years ago the sea is near today's level; Palk Strait fills; Sri Lanka is an island
   rise2: ({ a0, a1, u }) => ({
