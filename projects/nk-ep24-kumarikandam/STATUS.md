@@ -3,15 +3,15 @@
 Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 minutes. Code pattern: the EP23 long-film code
 (widescreen bars, chapter cards, one script file per chapter, maps drawn in code). Read `OUTLINE.md` first.
 
-## Where it stands (30 Nov 2026, after the fifth working turn)
+## Where it stands (30 Nov 2026, after the sixth working turn)
 
 | Step | State |
 | --- | --- |
-| Research | 22 web searches, then 17 more on 1 Dec that confirmed most of the "from memory" items; `FACT_SHEET.md` has both, and a short "To check before publishing" list |
+| Research | 22 web searches, then 20 more on 1 Dec that confirmed most of the "from memory" items; `FACT_SHEET.md` has both, and a short "To check before publishing" list |
 | Script | **Complete and frozen**: 22 clips (N01–N22), 147 lines, 22,168 characters. Only `fx` fields, tags and captions may still change |
 | Narration (voice-02) | **All 22 clips done and aligned: 23 min 46 s** (147 lines, one flagged: N01 line 3, a slow list). `END.mp3` (13.3 s, end card) also made |
 | Shot list | **Complete: 109 pictures** in `shots/shots.txt` (N01–N22; N21 uses only maps and reused pictures). `python3 shots/expand.py` → 0 problems |
-| Pictures | **001–040 made** and looked at (sheets `_sheet_E24B01`–`B04`): all usable. **041–109 to make (69)** |
+| Pictures | **001–050 made** and looked at (sheets `_sheet_E24B01`–`B05`): all usable. **051–109 to make (59)** |
 | Maps | **Done and checked in stills**: ten maps in `film/maps/maps.mjs` on real coast and depth data. See "Maps" |
 | Film code | **EP24 content is in**: hook sounds, chapter card backgrounds, title, end card, chapter tools. All 22 clips, TITLE and END build with `gen.mjs` / `title.mjs` / `end.mjs`. Stills looked at: N02, N04, TITLE |
 | Render, parts, Drive film | **Rendered and on Drive (`clips_work`): TITLE, N01–N06, END** (6 min 19 s of 24 min 15 s). About 6 s of work per film second. Parts not started |
@@ -33,7 +33,8 @@ N22 ends on a question to the viewer and no longer sums up (hook playbook, rule 
 3. Render as pictures arrive, clip by clip (`tools/render.sh`), starting with TITLE, N01–N04. Look at stills of each clip before rendering
    (`cd film/N05 && timeout 150 hyperframes snapshot --at … --no-end -o /tmp/st24`). Then parts under 100 MB (`tools/part.sh`), upload, join.
 4. Looked at in stills and fine: TITLE, N01, N02, N03 (chapter card, subscribe pop-up), N04, N05, N06 (chapter card, `lemur` map), END. Still to look at: every later clip, and every map inside its clip.
-5. Next pictures: 041–050 (finishes N07 with 041–043 and N08 with 044–047, starts N09). Then render N07, N08.
+5. Next pictures: 051–060 (finishes N09 with 051–053 and N10 with 054–059, starts N11). Then render N09, N10.
+   After a wipe only what the turn needs has to come back: the picture zips, and the narration zip that holds the clips to be rendered (`gen.mjs` itself needs only the tracked `align.json`).
 5a. A clip of 80 s or more at this quality can pass 100 MB (N03, 69.5 s, is 85 MB): the Drive upload limit. Split such a clip in two with `-c copy` for `clips_work`.
 6. Rendered clips go to Drive folder `clips_work` as `EP24_clip_<id>.mp4` straight after rendering.
 
@@ -99,6 +100,7 @@ Code added for the maps: `fx.mapLines` (a map stays up through k lines; `uu(j, i
 - Left: the subscribe pop-up block in `gen.mjs` (`cid === "N03"`, on line 2 of N03, about 2 minutes into the film): works, not yet looked at.
   `film/fx.mjs` `FULL` still names EP23 graphics (`tvm`, `vaults`, `mock`); harmless. `tools/stills.py` has an N03 special case from EP23 (line 22): check before use.
 - `SHIFT` (move a picture down behind the top bar) and `FRAME` (own framing for a picture whose subject sits low) are there for pictures that need it once seen in stills.
+  In use: `SHIFT` for the German naturalist (N07, head under the bar); `FRAME` for the scholar with two books (N08, the books were under the captions).
 - `kit/` and `shared/` are copies of EP23's and are used as they are.
 
 ## Drive
@@ -116,6 +118,7 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1`.
 | `EP24_narration_N17-N22.zip` | `1RYACy_Pq4JHHt2jK0F8p6UPIITDs7moc` |
 | `EP24_B03_images_021-030.zip` (in `images`) | `1NeVCLLjgqQHV8PLCWRWzYPat9RFf_a-w` |
 | `EP24_B04_images_031-040.zip` (in `images`) | `1Lau8ibinulV7pF4OkKQabAuDrOHcX8pP` |
+| `EP24_B05_images_041-050.zip` (in `images`) | `1kJ_jM_qf7z5YypOBadV3ktP_IbIa3P-c` |
 | `EP24_narration_END.mp3` (put it in `narration/END.mp3`) | `19BaKgBg13nBej7ZtpIKOckHVOfncWP7T` |
 | Folder `clips_work` (rendered clips, so a wipe does not cost a render) | `1iisxolIwmWYLAjAJY7foO3VxAfPL4dw7` |
 | `EP24_clip_TITLE.mp4` (12.0 s) | `1A2MeM_U7yyaypKP7EacAl4l-I3-Vyj6H` |

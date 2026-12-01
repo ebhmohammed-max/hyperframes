@@ -102,7 +102,7 @@ Status words: **2+** = found in two or more independent sources · **1** = one s
 | Keeladi: state archaeology report of 19 Sep 2019; a sample from 353 cm dated 580 BCE; Tamil-Brahmi sherds; the department puts the script in the 6th century BCE. The film gives this as the department's date | 2+ for the announcement; the script date is disputed by some scholars | The Hindu 20 Sep 2019 |
 | Sivagalai: iron dated to 3345 BCE in the state report of 23 Jan 2025; still under review by others. The film says so | 2+ for the announcement | search results of 30 Nov |
 
-## Checked on 1 Dec 2026 (second pass, seventeen searches)
+## Checked on 1 Dec 2026 (second pass, twenty searches)
 
 | Item that was "from memory" | Result | Source |
 | --- | --- | --- |
@@ -123,8 +123,11 @@ Status words: **2+** = found in two or more independent sources · **1** = one s
 | K. Appadurai, "குமரிக்கண்டம் அல்லது கடல் கொண்ட தென்னாடு", 1941, drawing on Scott-Elliot's "The Lost Lemuria" (1904) | Confirmed by two sources apart from Wikipedia: publisher South India Saiva Siddhanta Works, Tirunelveli, 1941; maps modelled on Scott-Elliot's | mannankadu.org "குமரிக்கண்டம்"; knowyourheritage.wordpress.com 14 Feb 2019 |
 | 1981 documentary, paid for by the Tamil Nadu government, backed by M.G. Ramachandran, shown at the Fifth World Tamil Conference in Madurai; R. Mathivanan's 1977 map of the 49 nadus | Still Wikipedia only (after Ramaswamy 2004); adds the director, P. Neelakantan | Wikipedia "Kumari Kandam" (5 May 2026) |
 | Nunn and Reid 2015: Aboriginal stories of the sea rising, 7,000 to 13,000 years old | Confirmed: stories from 21 places on the Australian coast; Australian Geographer, 2015 | sciencedaily.com 17 Sep 2015; sci.news 24 Sep 2015 |
+| 1981 documentary (third check) | Now confirmed outside Wikipedia: "with support from the Tamil Nadu government and Chief Minister M.G. Ramachandran in particular, the film Kumari Kandam was produced and screened at the Fifth International Conference of Tamil Studies held in Madurai" | Lapham's Quarterly, "A Tale of Two Continents", 11 Mar 2019 (from Ramaswamy 2004) |
+| Poompuhar, the 2023 claim | Confirmed in detail: press conference 20 Jan 2023, S.M. Ramasamy, Bharathidasan University; "more than 15,000 years old"; traces 30–40 km offshore at 50–100 m depth; based on remote-sensing and sonar data; no sample collected or dated, no divers or archaeologists in the team; archaeologists objected | The Hindu 8 Feb 2023 "Dating Poompuhar, resolving a controversy"; Times of India 20 Jan 2023; ceylonmirror.net 22 Jan 2023 |
+| 1946 map (Pulavar Kulanthai, first to mark Thenmadurai and Kapatapuram), 1977 map (R. Mathivanan, the 49 nadus), 1991 dates (Mathivanan: flourished 50,000 BCE, submerged 16,000 BCE), 1975 textbook | Wording matches the film; still Wikipedia and its copies only (after Ramaswamy 2004) | Wikipedia "Kumari Kandam" (5 May 2026) |
 
-Seventeen searches in all on 1 Dec. Still from memory: only the two round distances (8,000 km Tamil Nadu to London; 4,000 km Madagascar to India), both great-circle figures that can be read off any map.
+Twenty searches in all on 1 Dec. Still from memory: only the two round distances (8,000 km Tamil Nadu to London; 4,000 km Madagascar to India), both great-circle figures that can be read off any map.
 
 ## To check before publishing
 

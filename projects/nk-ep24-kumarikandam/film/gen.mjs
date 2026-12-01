@@ -71,10 +71,16 @@ const HOLD = 9.5;
 // EP23, second review ("make it feel like a film"): the picture runs in a 2.2:1 widescreen frame. Black bars of BAR px top and bottom;
 // the evidence tag sits inside the top bar, captions sit just above the bottom bar like film subtitles.
 const BAR = 104;
-const SHIFT = {}; // shot name → px down, at most about BAR − 20 (none needed yet in EP24)
+const SHIFT = { german_naturalist_drawing_tree: 44 }; // shot name → px down, at most about BAR − 20
 // Pictures whose subject sits low, where the captions are: own framing per shot of that picture (first shot, then the closer one).
 // The picture is scaled about the subject and moved up; the bottom edge must stay under the lower bar: o_y + (1080 − o_y)·scale + y ≥ 1080 − BAR + 10.
-const FRAME = {};
+const FRAME = {
+  // N08: the two books lie at the bottom of the picture, where the captions are; moved up as far as the turban allows
+  tamil_scholar_two_books: [
+    { o: "50% 60%", a: [1.0, 0, -62], b: [1.02, 0, -60] },
+    { o: "50% 60%", a: [1.02, 0, -60], b: [1.0, 0, -62] },
+  ],
+};
 const PUNCH = [
   { o: "34% 46%", a: [1.26, 0, 0], b: [1.33, 0, 0] },
   { o: "66% 52%", a: [1.33, 0, 0], b: [1.26, 0, 0] },
