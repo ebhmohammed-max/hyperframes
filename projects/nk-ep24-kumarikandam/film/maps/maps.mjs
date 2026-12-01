@@ -254,7 +254,7 @@ const SPEC = {
   // N13 lines 3–4: India leaves Madagascar about 88 million years ago, runs north, meets Asia about 50 million years ago
   drift: ({ a0, a1, uu }) => ({
     at: [74, 1], z: 1.18, z1: 1.21,
-    note: "திட்ட வடிவம் · ஆப்பிரிக்காவை நிலையா வச்சு",
+    note: "திட்ட வடிவம்",   // kept short: the longer note ("Africa held fixed") ran under the இமயமலை label
     heads: [{ html: `8.8 கோடி<span>வருஷம் முன்னாடி</span>`, at: uu(0, 1) }, { html: `5 கோடி<span>வருஷம் முன்னாடி</span>`, at: uu(1, 2) }],
     legend: [{ color: C.shelf, text: "இந்தியா", at: a0 + 0.5 }],
     holes: [{ ring: INDIA, out: uu(1, 2) + 1.2 }],

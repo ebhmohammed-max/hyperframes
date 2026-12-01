@@ -7,7 +7,7 @@ Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 mi
 
 | Step | State |
 | --- | --- |
-| Research | 22 web searches, then 22 more on 1 Dec that confirmed most of the "from memory" items; `FACT_SHEET.md` has both, and a short "To check before publishing" list |
+| Research | 22 web searches, then 23 more on 1 Dec that confirmed most of the "from memory" items; `FACT_SHEET.md` has both, and a short "To check before publishing" list |
 | Script | **Complete and frozen**: 22 clips (N01–N22), 147 lines, 22,168 characters. Only `fx` fields, tags and captions may still change |
 | Narration (voice-02) | **All 22 clips done and aligned: 23 min 46 s** (147 lines, one flagged: N01 line 3, a slow list). `END.mp3` (13.3 s, end card) also made |
 | Shot list | **Complete: 109 pictures** in `shots/shots.txt` (N01–N22; N21 uses only maps and reused pictures). `python3 shots/expand.py` → 0 problems |
@@ -106,7 +106,7 @@ Code added for the maps: `fx.mapLines` (a map stays up through k lines; `uu(j, i
 - Left: the subscribe pop-up block in `gen.mjs` (`cid === "N03"`, on line 2 of N03, about 2 minutes into the film): works, not yet looked at.
   `film/fx.mjs` `FULL` still names EP23 graphics (`tvm`, `vaults`, `mock`); harmless. `tools/stills.py` has an N03 special case from EP23 (line 22): check before use.
 - `SHIFT` (move a picture down behind the top bar) and `FRAME` (own framing for a picture whose subject sits low) are there for pictures that need it once seen in stills.
-  In use: `SHIFT` for the German naturalist (N07, head under the bar) and the young professor (N09); `FRAME` also for the 1977 wall chart (N10, moved up clear of the captions); `FRAME` for the scholar with two books (N08, the books were under the captions).
+  In use: `SHIFT` for the German naturalist (N07, head under the bar) and the young professor (N09); `FRAME` also for the 1977 wall chart (N10, moved up clear of the captions); and for the geologist on the basalt shore (N14: the line quotes the man who led the Mauritius study, the picture came out as a woman, so it is framed on the hands, hammer and rock, no face); `FRAME` for the scholar with two books (N08, the books were under the captions).
 - `kit/` and `shared/` are copies of EP23's and are used as they are.
 
 ## Drive

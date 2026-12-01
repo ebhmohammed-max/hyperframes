@@ -81,6 +81,11 @@ const FRAME = {
     { o: "50% 60%", a: [1.0, 0, -92], b: [1.03, 0, -92] },
     { o: "50% 60%", a: [1.03, 0, -92], b: [1.0, 0, -92] },
   ],
+  // N14: the line quotes the scientist who led the Mauritius study (a man); the picture came out as a woman geologist.
+  // Framed on the hands, the hammer and the black rock so no face is shown.
+  geologist_on_black_basalt_shore: [
+    { o: "58% 100%", a: [1.55, 0, 0], b: [1.6, 0, 0] },
+  ],
   tamil_scholar_two_books: [
     { o: "50% 60%", a: [1.0, 0, -62], b: [1.02, 0, -60] },
     { o: "50% 60%", a: [1.02, 0, -60], b: [1.0, 0, -62] },
