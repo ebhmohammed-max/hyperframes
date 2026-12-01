@@ -3,7 +3,7 @@
 Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 minutes. Code pattern: the EP23 long-film code
 (widescreen bars, chapter cards, one script file per chapter, maps drawn in code). Read `OUTLINE.md` first.
 
-## Where it stands (30 Nov 2026, after the eighth working turn)
+## Where it stands (30 Nov 2026, after the ninth working turn)
 
 | Step | State |
 | --- | --- |
@@ -11,7 +11,7 @@ Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 mi
 | Script | **Complete and frozen**: 22 clips (N01–N22), 147 lines, 22,168 characters. Only `fx` fields, tags and captions may still change |
 | Narration (voice-02) | **All 22 clips done and aligned: 23 min 46 s** (147 lines, one flagged: N01 line 3, a slow list). `END.mp3` (13.3 s, end card) also made |
 | Shot list | **Complete: 109 pictures** in `shots/shots.txt` (N01–N22; N21 uses only maps and reused pictures). `python3 shots/expand.py` → 0 problems |
-| Pictures | **001–069 made** and looked at (sheets `_sheet_E24B01`–`B07`): all usable (057 was made again, redo zip R1). **070–109 to make (40)** |
+| Pictures | **001–079 made** and looked at (sheets `_sheet_E24B01`–`B08`): all usable (057 was made again, redo zip R1). **080–109 to make (30)** |
 | Maps | **Done and checked in stills**: ten maps in `film/maps/maps.mjs` on real coast and depth data. See "Maps" |
 | Film code | **EP24 content is in**: hook sounds, chapter card backgrounds, title, end card, chapter tools. All 22 clips, TITLE and END build with `gen.mjs` / `title.mjs` / `end.mjs`. Stills looked at: N02, N04, TITLE |
 | Render, parts, Drive film | **Rendered and on Drive (`clips_work`): TITLE, N01–N12, END** (12 min 45 s of 24 min 15 s; hook, chapters 1 to 3 complete, chapter 4 begun). About 5–6 s of work per film second. Parts not started |
@@ -37,8 +37,9 @@ N22 ends on a question to the viewer and no longer sums up (hook playbook, rule 
    imaginary land with no writing. The new take came out as a literal leaf with a stalk; the stalk was painted out with PIL
    (sea texture cloned over it) before zipping, so the copy in `EP24_R1_images_057.zip` is the corrected one.
    060: the blackboard has small chalk scribbles that cannot be read at film size; kept.
-6. Next pictures: 070–079 (finishes N13 with 070–074 and N14 with 075–078, starts N15). Then render N13, N14 (both over 84 s: check the
-   size against the 100 MB upload cap and split with `ffmpeg -c copy` if needed).
+6. Next pictures: 080–089 (finishes N15 with 080–082 and N16 with 083–084, starts N17). Then render N15, N16 (five maps between them:
+   `iceage`, `cape`, `rise`, `rise2`; look at stills WITH captions first. The `mauritia` map had two labels under the captions when seen
+   in the clip, although the map-only stills had looked right; its centre was moved 4° south in the ninth turn).
    After a wipe only what the turn needs has to come back: the picture zips, and the narration zip that holds the clips to be rendered (`gen.mjs` itself needs only the tracked `align.json`).
 5a. A clip of 80 s or more at this quality can pass 100 MB (N03, 69.5 s, is 85 MB): the Drive upload limit. Split such a clip in two with `-c copy` for `clips_work`.
 6. Rendered clips go to Drive folder `clips_work` as `EP24_clip_<id>.mp4` straight after rendering.
@@ -127,6 +128,7 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1`.
 | `EP24_B06_images_051-060.zip` (in `images`; its 057 is wrong, R1 replaces it) | `1h8H3N6bZvSFvFwT3jkuSW6rqxD4BgZk5` |
 | `EP24_R1_images_057.zip` (in `images`; redo of 057, unpacked after the batch zips) | `1Vn-xk9XNeFI3b0drNCTVL6RJ9-B8TWaE` |
 | `EP24_B07_images_061-069.zip` (in `images`) | `1U-28yF7OGN7BDfmOHJz01YDGUhGSwnSy` |
+| `EP24_B08_images_070-079.zip` (in `images`) | `1J5kNiH6LNPe72yXCIyTZdNaieQRjSI2M` |
 | `EP24_narration_END.mp3` (put it in `narration/END.mp3`) | `19BaKgBg13nBej7ZtpIKOckHVOfncWP7T` |
 | Folder `clips_work` (rendered clips, so a wipe does not cost a render) | `1iisxolIwmWYLAjAJY7foO3VxAfPL4dw7` |
 | `EP24_clip_TITLE.mp4` (12.0 s) | `1A2MeM_U7yyaypKP7EacAl4l-I3-Vyj6H` |

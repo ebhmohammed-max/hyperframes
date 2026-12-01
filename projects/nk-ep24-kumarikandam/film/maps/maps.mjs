@@ -269,7 +269,7 @@ const SPEC = {
   }),
   // N14 lines 3–4: the fragment buried under Mauritius; about a quarter of Madagascar
   mauritia: ({ a0, uu }) => ({
-    at: [62, -6], z: 2.0,
+    at: [62, -10], z: 2.0,   // centre moved south so Mauritius and its label sit above the captions
     note: "அளவு, வடிவம்: திட்டம்",
     legend: [{ hatch: true, text: "கடல் தரைக்கு அடியில புதைஞ்ச கண்டத் துண்டு", at: uu(0, 1) + 0.6 }],
     blobs: [{ pts: MAURITIA, at: uu(0, 1), dur: 1.2 }],
@@ -278,8 +278,8 @@ const SPEC = {
     labels: [
       { ll: MAURITIUS, text: "மொரீஷியஸ்", size: 28, anchor: "start", dx: 16, dy: 34, cls: "mp-c" },
       { ll: [61, -17], text: "மொரீஷியா", size: 40, cls: "mp-big", fill: C.gold, anchor: "start", at: uu(0, 3) },
-      { ll: [46.6, -28.2], text: "மடகாஸ்கர்", size: 30 },
-      { ll: [78.5, 11.6], text: "இந்தியா", size: 32, cls: "mp-big", op: 0.85 },
+      { ll: [48.5, -10.4], text: "மடகாஸ்கர்", size: 30 },
+      { ll: [78.6, 9.2], text: "இந்தியா", size: 32, cls: "mp-big", op: 0.85 },
       { ll: [35, -6], text: "ஆப்பிரிக்கா", size: 30, cls: "mp-big", op: 0.7 },
     ],
   }),
