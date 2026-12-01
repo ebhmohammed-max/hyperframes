@@ -14,7 +14,7 @@ Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 mi
 | Pictures | **001–069 made** and looked at (sheets `_sheet_E24B01`–`B07`): all usable (057 was made again, redo zip R1). **070–109 to make (40)** |
 | Maps | **Done and checked in stills**: ten maps in `film/maps/maps.mjs` on real coast and depth data. See "Maps" |
 | Film code | **EP24 content is in**: hook sounds, chapter card backgrounds, title, end card, chapter tools. All 22 clips, TITLE and END build with `gen.mjs` / `title.mjs` / `end.mjs`. Stills looked at: N02, N04, TITLE |
-| Render, parts, Drive film | **Rendered and on Drive (`clips_work`): TITLE, N01–N09, END** (9 min 22 s of 24 min 15 s; hook, chapters 1 and 2 complete). About 5–6 s of work per film second. Parts not started |
+| Render, parts, Drive film | **Rendered and on Drive (`clips_work`): TITLE, N01–N12, END** (12 min 45 s of 24 min 15 s; hook, chapters 1 to 3 complete, chapter 4 begun). About 5–6 s of work per film second. Parts not started |
 
 Narration lengths (s): N01 35.1, N02 50.1, N03 66.4, N04 56.0, N05 78.0, N06 53.4, N07 67.0, N08 51.3, N09 59.6, N10 72.8, N11 69.5,
 N12 56.9, N13 83.7, N14 89.7, N15 71.2, N16 72.6, N17 76.8, N18 62.2, N19 65.9, N20 64.0, N21 59.2, N22 64.8.
@@ -140,6 +140,9 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1`.
 | `EP24_clip_N07.mp4` (67.9 s, 51.5 MB) | `1cjHjk0OHvhmbyLiiVD8FPwIpPuIs08sC` |
 | `EP24_clip_N08.mp4` (52.3 s, 35.5 MB) | `14-eRMMSo-2zdWflDQfeeB2lX7boK1cok` |
 | `EP24_clip_N09.mp4` (62.7 s, 57.7 MB) | `1UJ9_vubbKt_svOvw4mvTZAhIQs9qhoJc` |
+| `EP24_clip_N10.mp4` (73.8 s, 83.6 MB) | `15A8ZaRA2Hln4YWQ7m-SX5hyYHy7pC2Ic` |
+| `EP24_clip_N11.mp4` (70.5 s, 56.0 MB) | `1BGrMvhA5oAQwpr3QUP1peBmzsqO3sIbT` |
+| `EP24_clip_N12.mp4` (60.1 s, 42.4 MB) | `18nScvthdjCO3l87d5MdXdS_4OMSdDYcl` |
 | `EP24_clip_END.mp4` (17.0 s) | `1BUEwUBBQusgTxTyqJmINevf3FM5cTwYa` |
 | `EP24_preview_opening_720p.mp4` (N01, N02, TITLE, N03, N04; 3 min 46 s, 34 MB; a preview for the user, not a delivery part) | `1yowy02NlOVmo828EkRsdMev3k8yD2JQF` |
 
