@@ -102,9 +102,30 @@ Status words: **2+** = found in two or more independent sources · **1** = one s
 | Keeladi: state archaeology report of 19 Sep 2019; a sample from 353 cm dated 580 BCE; Tamil-Brahmi sherds; the department puts the script in the 6th century BCE. The film gives this as the department's date | 2+ for the announcement; the script date is disputed by some scholars | The Hindu 20 Sep 2019 |
 | Sivagalai: iron dated to 3345 BCE in the state report of 23 Jan 2025; still under review by others. The film says so | 2+ for the announcement | search results of 30 Nov |
 
+## Checked on 1 Dec 2026 (second pass, fourteen searches)
+
+| Item that was "from memory" | Result | Source |
+| --- | --- | --- |
+| Silappatikaram, Kadukan Kathai 19–22, wording of the lines | Confirmed word for word, with the same line numbers | Tamil Virtual University course page (tamilvu.org, a0311111); tamilandvedas.com 26 Jul 2014 |
+| The word "Paradies" on Haeckel's map, at Lemuria | Confirmed: the map "Hypothetische Skizze des monophyletischen Ursprungs und der Verbreitung der 12 Menschen-Species von Lemurien aus" marks the Paradise on the sunken continent; first edition 1868 had no map and no name, the map came with the 1870 edition, and by 1899 Haeckel had moved the origin to the Hindu Kush | payer.de "Die drawidische Anti-Brahmanen-Bewegung"; liberalter.wordpress.com 29 Jan 2017 |
+| Blavatsky's Lemurians: egg-laying, some with four arms | Confirmed (egg-laying, hermaphroditic; "four-armed human creatures") | Wikipedia "Lemuria"; erbzine.com 1107 quoting The Secret Doctrine |
+| Theosophical Society headquarters at Adyar from 1882 | Confirmed | Wikipedia "Theosophical Society Adyar"; vedantu.com |
+| Fa-Hien Lena, Sri Lanka: 48,000 years; bone arrow points, shell beads | Confirmed (130 bone points, earliest bow-and-arrow evidence outside Africa; shell beads from the coast) | sci.news 15 Jun 2020; metro.co.uk 12 Jun 2020 (Langley et al., Science Advances 2020) |
+| "The Madurai the sea took" as the commentary's own words | Confirmed in the text itself: "அவர் சங்கமிருந்து தமிழாராய்ந்தது கடல் கொள்ளப்பட்ட மதுரை என்ப"; also 4,440 years, 89 kings from Kaysina Valuthi to Kadungon, Shiva and Murugan among the members; second Sangam 3,700 years, 59 kings | Tamil Wikisource, இறையனார் அகப்பொருள் p. 14; tamilnation.org pm301 (Project Madurai text) |
+| The seven groups of seven nadus | Confirmed: ஏழ்தெங்க, ஏழ்மதுரை, ஏழ்முன்பாலை, ஏழ்பின்பாலை, ஏழ்குன்ற, ஏழ்குணகாரை (some print குணகரை), ஏழ்குறும்பனை; "எழுநூற்றுக் காவதம்" between the Pahruli and the Kumari | archive.roar.media (quotes the commentary); kumarimainthan.blogspot.com 26 Nov 2015 |
+| Scott-Elliot's maps do not come from surveys | Confirmed from the book itself: "Evidence obtained from Archaic Records"; copies of two maps the author was "privileged to obtain"; "the transcriber of the archaic originals"; sellers and later writers trace them to C.W. Leadbeater's clairvoyance | Project Gutenberg 21796 (the 1904 text); geographicus.com; erbzine.com 1122 |
+| Gondwana began to break up about 180 million years ago; India left Madagascar about 88 million years ago | Confirmed | Britannica "Gondwana"; worldatlas.com 25 May 2026 |
+| The speaker of the Silappatikaram lines | Confirmed: the brahmin of Mangadu (மாங்காட்டு மறையோன்), a traveller resting on the road, sings the Pandya's praise; Kovalan then asks him the way to Madurai | Dinamani, Tamilmani 25 Sep 2022; Tamil Wikipedia "சிலப்பதிகாரம்" |
+| Ice thickness at the last glacial maximum | Over 3 km at the central domes of the North American sheet (3–4 km in some estimates), under 1 km at the edges; sea level 120–130 m lower. The film's "2–3 km" is on the low side of the range, not wrong | antarcticglaciers.org 20 Oct 2026; University of Toronto "A Glacial History of North America" |
+| Depth of the sea floor south of the Cape | Water depth beside the Comorin Ridge runs from 2.5 km in the north to 4 km in the south; Laccadive Sea maximum 4,131 m | Comorin Ridge paper (Geophysical Journal International, 2008); Indian Ocean summary |
+| Palk Strait is at most 35 m deep | Confirmed: shoals 1–3 m, central part about 20 m, maximum 35 m | Wikipedia "Palk Strait"; Adam's Bridge summary (maximum about 35 m) |
+| Wadge Bank south of the Cape | Confirmed: a shallow, nearly flat shelf area of about 10,000 sq km, about 50 km south of Kanyakumari, India's richest fishing ground | The Hindu 19 May 2025; forumias.com 25 Jan 2024 |
+
+Fourteen searches in all on 1 Dec. Still from memory: only the two round distances (8,000 km Tamil Nadu to London; 4,000 km Madagascar to India), both great-circle figures that can be read off any map.
+
 ## To check before publishing
 
-1. **From memory, no source seen:** the speaker of the Silappatikaram lines; "the Madurai the sea took" as the commentary's own wording; the seven nadu names; the word "Paradies" on Haeckel's map; "egg-laying, four-armed" in Blavatsky; 1882 for Adyar; that Scott-Elliot calls his own maps occult; 3,000–4,000 m depth south of the Cape; Gondwana 180 million years; ice 2–3 km thick; the Fa-Hien Lena finds; the distances 8,000 km and 4,000 km.
+1. **From memory, no source seen:** after the second pass (see "Checked on 1 Dec 2026") only the two round distances, 8,000 km and 4,000 km.
 2. **One source only (mostly Wikipedia's Kumari Kandam article, which rests on Sumathi Ramaswamy, *The Lost Land of Lemuria*, 2004):** everything in section 3 from 1930 on; Blanford 1873; the Palk Strait depth; Jayakaran's areas; the Chola-period tsunami.
 3. **Simplified on purpose:** Sclater's argument (Africa left out); Mauritia's size (two estimates that disagree).
 4. **Sensitive:** the film says the continent is disproved and the drowned cities unproven. It also says the feeling behind the story was fair and that the sea really took land. A Tamil reader should hear chapters 3 and 7 before publishing.
