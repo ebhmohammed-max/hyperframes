@@ -3,7 +3,7 @@
 Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 minutes. Code pattern: the EP23 long-film code
 (widescreen bars, chapter cards, one script file per chapter, maps drawn in code). Read `OUTLINE.md` first.
 
-## Where it stands (30 Nov 2026, after the tenth working turn)
+## Where it stands (30 Nov 2026, after the eleventh working turn)
 
 | Step | State |
 | --- | --- |
@@ -11,10 +11,10 @@ Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 mi
 | Script | **Complete and frozen**: 22 clips (N01–N22), 147 lines, 22,168 characters. Only `fx` fields, tags and captions may still change |
 | Narration (voice-02) | **All 22 clips done and aligned: 23 min 46 s** (147 lines, one flagged: N01 line 3, a slow list). `END.mp3` (13.3 s, end card) also made |
 | Shot list | **Complete: 109 pictures** in `shots/shots.txt` (N01–N22; N21 uses only maps and reused pictures). `python3 shots/expand.py` → 0 problems |
-| Pictures | **001–089 made** and looked at (sheets `_sheet_E24B01`–`B09`): all usable (057 was made again, redo zip R1). **090–109 to make (20)** |
+| Pictures | **001–099 made** and looked at (sheets `_sheet_E24B01`–`B10`): all usable (057 was made again, redo zip R1). **100–109 to make (10)** |
 | Maps | **Done and checked in stills**: ten maps in `film/maps/maps.mjs` on real coast and depth data. See "Maps" |
 | Film code | **EP24 content is in**: hook sounds, chapter card backgrounds, title, end card, chapter tools. All 22 clips, TITLE and END build with `gen.mjs` / `title.mjs` / `end.mjs`. Stills looked at: N02, N04, TITLE |
-| Render, parts, Drive film | **Rendered and on Drive (`clips_work`): TITLE, N01–N16, END** (18 min 9 s of 24 min 15 s; hook and chapters 1 to 4 complete, chapter 5 lacks N17). About 5–6 s of work per film second. Parts not started |
+| Render, parts, Drive film | **Rendered and on Drive (`clips_work`): TITLE, N01–N17, END** (19 min 27 s of 24 min 15 s; hook and chapters 1 to 5 complete). About 5–6 s of work per film second. Parts not started |
 
 Narration lengths (s): N01 35.1, N02 50.1, N03 66.4, N04 56.0, N05 78.0, N06 53.4, N07 67.0, N08 51.3, N09 59.6, N10 72.8, N11 69.5,
 N12 56.9, N13 83.7, N14 89.7, N15 71.2, N16 72.6, N17 76.8, N18 62.2, N19 65.9, N20 64.0, N21 59.2, N22 64.8.
@@ -133,6 +133,7 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1`.
 | `EP24_B07_images_061-069.zip` (in `images`) | `1U-28yF7OGN7BDfmOHJz01YDGUhGSwnSy` |
 | `EP24_B08_images_070-079.zip` (in `images`) | `1J5kNiH6LNPe72yXCIyTZdNaieQRjSI2M` |
 | `EP24_B09_images_080-089.zip` (in `images`) | `1pOcyXMWINccuMXbRWbcENPWCo97ia4b7` |
+| `EP24_B10_images_090-099.zip` (in `images`) | `1NJwa5Hy3Tjlz2CNVAxe-RPQiFlwkKhMS` |
 | `EP24_narration_END.mp3` (put it in `narration/END.mp3`) | `19BaKgBg13nBej7ZtpIKOckHVOfncWP7T` |
 | Folder `clips_work` (rendered clips, so a wipe does not cost a render) | `1iisxolIwmWYLAjAJY7foO3VxAfPL4dw7` |
 | `EP24_clip_TITLE.mp4` (12.0 s) | `1A2MeM_U7yyaypKP7EacAl4l-I3-Vyj6H` |
@@ -154,6 +155,7 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1`.
 | `EP24_clip_N14.mp4` (90.7 s, 62.0 MB) | `1JQJbPPUvLZpVraW8dFn6_5NK0GtmS8Br` |
 | `EP24_clip_N15.mp4` (74.3 s, 46.5 MB) | `1Snes7NnUsHS7986f8nflC_pEv_dkSvtO` |
 | `EP24_clip_N16.mp4` (73.6 s, 31.6 MB) | `1pJRJikAYVfLjkjVHWatuyB0eFynCaGDi` |
+| `EP24_clip_N17.mp4` (77.8 s, 75.5 MB) | `18EYfI7AYntRctM6fsUV14ApTNkFpCGTk` |
 | `EP24_clip_END.mp4` (17.0 s) | `1BUEwUBBQusgTxTyqJmINevf3FM5cTwYa` |
 | `EP24_preview_opening_720p.mp4` (N01, N02, TITLE, N03, N04; 3 min 46 s, 34 MB; a preview for the user, not a delivery part) | `1yowy02NlOVmo828EkRsdMev3k8yD2JQF` |
 
