@@ -76,6 +76,11 @@ const SHIFT = { german_naturalist_drawing_tree: 44, young_professor_writing_1903
 // The picture is scaled about the subject and moved up; the bottom edge must stay under the lower bar: o_y + (1080 − o_y)·scale + y ≥ 1080 − BAR + 10.
 const FRAME = {
   // N08: the two books lie at the bottom of the picture, where the captions are; moved up as far as the turban allows
+  // N10: the wall chart hangs in the lower half of the picture; moved up so the captions cover less of it
+  classroom_wall_chart_many_regions_1977: [
+    { o: "50% 60%", a: [1.0, 0, -92], b: [1.03, 0, -92] },
+    { o: "50% 60%", a: [1.03, 0, -92], b: [1.0, 0, -92] },
+  ],
   tamil_scholar_two_books: [
     { o: "50% 60%", a: [1.0, 0, -62], b: [1.02, 0, -60] },
     { o: "50% 60%", a: [1.02, 0, -60], b: [1.0, 0, -62] },
