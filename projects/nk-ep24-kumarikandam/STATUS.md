@@ -7,14 +7,14 @@ Topic chosen by the user on 30 Nov 2026 (topic bank M6), length about 20–30 mi
 
 | Step | State |
 | --- | --- |
-| Research | 22 web searches, then 23 more on 1 Dec that confirmed most of the "from memory" items; `FACT_SHEET.md` has both, and a short "To check before publishing" list |
+| Research | 22 web searches, then 24 more on 1 Dec that confirmed most of the "from memory" items; `FACT_SHEET.md` has both, and a short "To check before publishing" list |
 | Script | **Complete and frozen**: 22 clips (N01–N22), 147 lines, 22,168 characters. Only `fx` fields, tags and captions may still change |
 | Narration (voice-02) | **All 22 clips done and aligned: 23 min 46 s** (147 lines, one flagged: N01 line 3, a slow list). `END.mp3` (13.3 s, end card) also made |
 | Shot list | **Complete: 109 pictures** in `shots/shots.txt` (N01–N22; N21 uses only maps and reused pictures). `python3 shots/expand.py` → 0 problems |
 | Pictures | **001–089 made** and looked at (sheets `_sheet_E24B01`–`B09`): all usable (057 was made again, redo zip R1). **090–109 to make (20)** |
 | Maps | **Done and checked in stills**: ten maps in `film/maps/maps.mjs` on real coast and depth data. See "Maps" |
 | Film code | **EP24 content is in**: hook sounds, chapter card backgrounds, title, end card, chapter tools. All 22 clips, TITLE and END build with `gen.mjs` / `title.mjs` / `end.mjs`. Stills looked at: N02, N04, TITLE |
-| Render, parts, Drive film | **Rendered and on Drive (`clips_work`): TITLE, N01–N14, END** (15 min 41 s of 24 min 15 s; hook and chapters 1 to 4 complete). About 5–6 s of work per film second. Parts not started |
+| Render, parts, Drive film | **Rendered and on Drive (`clips_work`): TITLE, N01–N16, END** (18 min 9 s of 24 min 15 s; hook and chapters 1 to 4 complete, chapter 5 lacks N17). About 5–6 s of work per film second. Parts not started |
 
 Narration lengths (s): N01 35.1, N02 50.1, N03 66.4, N04 56.0, N05 78.0, N06 53.4, N07 67.0, N08 51.3, N09 59.6, N10 72.8, N11 69.5,
 N12 56.9, N13 83.7, N14 89.7, N15 71.2, N16 72.6, N17 76.8, N18 62.2, N19 65.9, N20 64.0, N21 59.2, N22 64.8.
@@ -152,6 +152,8 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1`.
 | `EP24_clip_N13.mp4`: **old take, do not use** (the map note ran under the இமயமலை label) | `1foLeVRFkmJRAy-CLgZRz8FbCkWWfnA_w` |
 | `EP24_clip_N13_v2.mp4` (84.7 s, 61.1 MB): **the take to use** | `1RpT7136n2kIKCOq93wp0l95ZxVMq16hD` |
 | `EP24_clip_N14.mp4` (90.7 s, 62.0 MB) | `1JQJbPPUvLZpVraW8dFn6_5NK0GtmS8Br` |
+| `EP24_clip_N15.mp4` (74.3 s, 46.5 MB) | `1Snes7NnUsHS7986f8nflC_pEv_dkSvtO` |
+| `EP24_clip_N16.mp4` (73.6 s, 31.6 MB) | `1pJRJikAYVfLjkjVHWatuyB0eFynCaGDi` |
 | `EP24_clip_END.mp4` (17.0 s) | `1BUEwUBBQusgTxTyqJmINevf3FM5cTwYa` |
 | `EP24_preview_opening_720p.mp4` (N01, N02, TITLE, N03, N04; 3 min 46 s, 34 MB; a preview for the user, not a delivery part) | `1yowy02NlOVmo828EkRsdMev3k8yD2JQF` |
 

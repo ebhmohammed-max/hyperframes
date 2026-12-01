@@ -131,8 +131,9 @@ Status words: **2+** = found in two or more independent sources · **1** = one s
 | "4,000 km of sea" Madagascar–India | Worked out as great-circle distances: northern tip of Madagascar to Kanyakumari 3,840 km; Toamasina to Kochi 4,300 km. "About 4,000 km" is right. (Distance sites give 5,600–6,200 km, but between the centres of the two countries) | own calculation from coordinates |
 | "8,000 km" Tamil Nadu–London | Chennai–London 8,210 km; Madurai–London 8,330 km; Kanyakumari–London 8,450 km. "About 8,000 km" is right as a round figure | own calculation from coordinates |
 | Mauritia (N14) | Confirmed: Lewis Ashwal (Wits University) and others, Nature Communications, 31 Jan 2017; zircons "as old as 3 billion years" in 6-million-year-old trachyte on Mauritius, where no rock is older than 9 million years; the 2013 study had found old zircons in beach sand; the rest of Mauritia "probably sank beneath the sea 84 million years ago"; "It's not Atlantis, but there is a small fragment of continent" | csmonitor.com 2 Feb 2017; usatoday.com 1 Feb 2017; rt.com 1 Feb 2017; watchers.news 31 Jan 2017 |
+| Meltwater Pulse 1A (N16) | Confirmed: "around 14,600 years ago ... sea levels rise by around 20 m in less than 500 years"; rate "exceeded 40 millimetres per year" (the film's 4 cm a year). The Tahiti corals give a most probable 14–18 m in about 340 years, so 20 m is the upper round figure | Deschamps et al., Nature 2012 (abstract, scispace.com); Guinness World Records entry; Brendryen et al. 2020 abstract (researchgate.net) |
 
-Twenty-three searches in all on 1 Dec. Nothing in the film now rests on memory alone.
+Twenty-four searches in all on 1 Dec. Nothing in the film now rests on memory alone.
 
 ## To check before publishing
 
