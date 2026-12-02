@@ -19,5 +19,6 @@ for i, n in enumerate(ns):
     x, y = (i % 4) * 480, (i // 4) * 270
     S.paste(Image.open(f"out/img/{n:03d}.jpg").resize((480, 270)), (x, y))
     d.rectangle([x, y, x + 34, y + 14], fill=(0, 0, 0)); d.text((x + 4, y + 1), f"{n:03d}", fill=(255, 255, 255))
+    for yy in (y + 26, y + 244): d.line([x, yy, x + 479, yy], fill=(255, 60, 60), width=1)  # the film's top and bottom bars (104 of 1080 px): a head above the upper line needs an entry in SHIFT (film/gen.mjs)
 for i, n in enumerate(big[:2]): S.paste(Image.open(f"out/img/{n:03d}.jpg").resize((960, 540)), (i * 960, rows * 270))
 S.save(f"{G}/_sheet_E25B{B:02d}.jpg", quality=88)  # a new name per batch: the viewer can show an old copy of a reused name
