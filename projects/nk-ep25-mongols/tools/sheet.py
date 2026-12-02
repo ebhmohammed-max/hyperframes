@@ -8,7 +8,7 @@ cols = 5; tw, th = 384, 216
 rows = (b - a + 1 + cols - 1) // cols
 S = Image.new("RGB", (cols * tw, rows * th), (20, 20, 20)); d = ImageDraw.Draw(S)
 # pictures that came back upright: top edge of the 16:9 window, chosen by hand (108: the dog and the hands, not the face)
-TOP = {108: 690}
+TOP = {}
 for i, n in enumerate(range(a, b + 1)):
     p = f"out/raw/{n:03d}.jpg"
     if not os.path.exists(p): print("missing", n); continue

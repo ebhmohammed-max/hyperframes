@@ -6,6 +6,10 @@ Writes google_drive/ep25_up/EP25_Bnn_images_aaa-bbb.zip (and a copy in out/up/) 
 import json, zipfile, os, shutil, sys
 from PIL import Image, ImageDraw
 B, a, b = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]); big = [int(x) for x in sys.argv[4:]]
+# The film reads out/img (1920x1080 copies), not out/raw. Rebuild the copies of this batch first, so that a picture cropped
+# by hand since the last tools/restore.sh is what the sheet shows and what the film uses.
+import subprocess
+subprocess.run([sys.executable, "tools/sheet.py", str(a), str(b)], stdout=subprocess.DEVNULL)
 R = {r["n"]: r for r in json.load(open("shots/prompts.json", encoding="utf8"))}
 G = os.path.abspath("../../google_drive"); os.makedirs(f"{G}/ep25_up", exist_ok=True); os.makedirs("out/up", exist_ok=True)
 ns = [n for n in range(a, b + 1) if os.path.exists(f"out/raw/{n:03d}.jpg")]  # a picture not made yet (blocked, held back) is skipped and goes into a later batch
