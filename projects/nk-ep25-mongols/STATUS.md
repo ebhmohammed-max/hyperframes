@@ -4,7 +4,7 @@ Topic given by the user on 2 Dec 2026 in their own words ("Why did the Mongols f
 length about 20–30 minutes. Code pattern: the EP24 long-film code (widescreen bars, chapter cards, one script file per chapter, maps drawn in
 code). The project was made by copying the tracked files of `projects/nk-ep24-kumarikandam`. Read `OUTLINE.md` first.
 
-## Where it stands (2 Dec 2026, after the eighth working turn)
+## Where it stands (2 Dec 2026, after the ninth working turn)
 
 | Step | State |
 | --- | --- |
@@ -12,7 +12,7 @@ code). The project was made by copying the tracked files of `projects/nk-ep24-ku
 | Script | **Final and frozen: 22 clips (N01–N22), 145 lines, 21,999 characters.** `SCRIPT_TA.md` is the readable copy. Only the `fx` fields (graphics, maps) may still change |
 | Narration (voice-02) | **All 22 clips and `END.mp3` done and aligned: 23 min 43 s** (145 lines; two flagged, both single short lines: N06 line 6 "லாகூர்", N19 line 3 "மாலிக் கஃபூர்"). N11 is the second take ("past seventy"). Nobody has listened to the clips |
 | Shot list | **Complete: 111 pictures for the whole film** (`shots/shots.txt`; 001–050 for N01–N08, 051–111 for N09–N22). `shots/expand.py` holds the looks (G, M, D, L, P, X, O) and fifteen invented cast figures. 24 script lines show an earlier picture again (`reuse:`); 15 are carried by maps. Every clip builds with `node film/gen.mjs <clip>` and reports which pictures are still missing |
-| Pictures | **67 of 111 made (001–067; batches B01–B07 and R01, on Drive).** In B07: 063 came with a painted paper border and was cropped; 065 (the settlers' quarter) was cropped to lose two modern-looking lanterns and an animal lying on the ground (one very small lantern beside a tent is still there); 062 (the poet among the riders) was reworded before it was tried, no rope. 044 was made at the second try with a quieter wording (the first was blocked by the image tool's filter); 050 (the boy in the market) was reworded before it was tried: no ropes, a caravan market. The image tool allows 10 calls a turn, blocked ones included. 046 (the column leaving the ruined city) shows riders in turbans, who read as townspeople rather than Mongols; usable, make again if a call is spare. Next: 068–077 |
+| Pictures | **77 of 111 made (001–077; batches B01–B08 and R01, on Drive).** In B08: 073 and 074 (painted plates) came with a paper margin and were cropped; the wording against it in `shots/expand.py` did not help, so expect to crop every plate. In B07: 063 came with a painted paper border and was cropped; 065 (the settlers' quarter) was cropped to lose two modern-looking lanterns and an animal lying on the ground (one very small lantern beside a tent is still there); 062 (the poet among the riders) was reworded before it was tried, no rope. 044 was made at the second try with a quieter wording (the first was blocked by the image tool's filter); 050 (the boy in the market) was reworded before it was tried: no ropes, a caravan market. The image tool allows 10 calls a turn, blocked ones included. 046 (the column leaving the ruined city) shows riders in turbans, who read as townspeople rather than Mongols; usable, make again if a call is spare. Next: 078–087 |
 | Maps | **Fifteen map kinds, all checked as stills after their last change** except the Dipalpur label on `forts`, moved down afterwards (`film/maps/maps.mjs`, data in `film/maps/geo.json` built by `build_geo.mjs` from Natural Earth): `falls`, `khwarezm`, `chase`, `multan`, `frontier`, `forts`, `four`, `four2`, `march`, `empty`, `foothills`, `raids`, `south`, `timur`, `babur`. Each is attached to its script line (`map:` in `script/chNN.mjs`); every sentence index a map uses exists in the recorded line. Seen in rendered clips: `falls` (N02), `khwarezm` and `chase` (N03), `multan` (N04), `frontier` (N08), `forts` and `four` (N10). Stills: `node tools/mapstill.mjs <sheet.jpg> kind@0.97 …; $PY tools/mapsheet.py` (do not run `film/gen.mjs` on a clip while it renders) |
 | Film code | Hook sound cues, chapter card backgrounds for all seven chapters (`CARD_BG` in `film/gen.mjs`; a card whose picture is not made yet stays plain), title (`film/title.mjs`: pictures 001, 006, 009) and end card (`film/end.mjs`, timed to this `END.mp3`) belong to this film. `flashTop` (fx field) lowers a flashed word that would land on a face (N01 line 5, N04 line 7). `tools/gain.txt` is still EP24's 3.0 dB; N01, N02 and N04 measure −17.3, −17.8 and −16.4 LUFS: measure all clips before the join. `python3 tools/chapters.py` prints the chapter times (film length now 24 min 49 s) |
 | Render, join, Drive film | **Thirteen of 24 clips final and on Drive in `clips_work`: N01 (`EP25_N01_v2.mp4`), N02, TITLE, N03–N11, END** (sampled frames of each looked at before upload; nobody has played one through). N12 waits for 068–070; N13 for 071–075. Render times: about 5 to 9 s of work per film second (N10, two maps: 629 s; N11: 398 s). Loudness of N01–N11: −16.4 to −17.8 LUFS (N07–N11 all −16.4 or −16.5). Joined film: not started |
@@ -61,6 +61,7 @@ Open points: N17 is 91 s long, so its rendered clip may pass 100 MB and need spl
 | `images/EP25_B05_images_039-048.zip` (2,072,041 bytes; nine pictures, no 044) | `1UjVS5j5o2g9x3mFVKRZ5Q8wQlZsl3nmO` |
 | `images/EP25_B06_images_044_049-057.zip` (2,683,117 bytes; ten pictures: 044 and 049–057) | `1AvyOL5wQOAIU-lcWZxVpuC2xQtHvavEH` |
 | `images/EP25_B07_images_058-067.zip` (2,379,509 bytes, md5 `44aace821b2fd9569376719432d0546a`) | `1OpPQw-igSHrRch_2NqVm67DLkQx8N-qG` |
+| `images/EP25_B08_images_068-077.zip` (3,058,384 bytes, md5 `78b589d3a62608100117ebbb352f4566`) | `1oIx_p98FOoiMESf6yKAPzggeDt4gto13` |
 | `images/EP25_R01_images_003_020.zip` (771,599 bytes; the two pictures made again) | `1LOkKN4tJRm0-KoaI7pPC9CIqfUNJDUe4` |
 | `clips_work/EP25_N02.mp4` (35,331,331 bytes, md5 `282ba200754084a72a1fc45b5e51983c`) | `1jpIMwz1EnG2Omne3mKI4I5tsoioI5G6g` |
 | `clips_work/EP25_TITLE.mp4` (12,649,356 bytes, md5 `582746b81788fbe5f3bd5591d0640ded`) | `1-c4YA3IExTZU7xTm2nZWsotKz-LhK0eZ` |
@@ -76,6 +77,7 @@ Open points: N17 is 91 s long, so its rendered clip may pass 100 MB and need spl
 | `clips_work/EP25_N09.mp4` (58,530,793 bytes, md5 `e4e1876b363c5d8f15bdbdaf6699ca3e`) | `1d8M7fgsdM4mtgSGZiGmHcXTpGJ2F550X` |
 | `clips_work/EP25_N10.mp4` (67,858,144 bytes, md5 `ee1e89ade9e14aa41798b1c96585c193`) | `1wpQLbWr3OquNizNfC8DQb0FNfsqPgzF-` |
 | `clips_work/EP25_N11.mp4` (74,772,355 bytes, md5 `a3e12165e6f2512c2315dcacfeb9495e`) | `1WfQb6cWNSPUKH27ORDR9azD81nN6p77a` |
+| `clips_work/EP25_N12.mp4` (45,717,590 bytes, md5 `6a9cfb0f66cd70590bef7756b1c91e80`) | `1b4NGvvWrYPi4PyiISlLAyYDWge4X3NK9` |
 
 ## Restore after a wipe
 
