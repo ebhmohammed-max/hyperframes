@@ -199,23 +199,35 @@ Sources and short names:
 | Timur: a clan of Mongol origin (Barlas); married a princess descended from Genghis Khan and took the title "son-in-law" (N22) | **Confirmed** (W "Timurid conquests"; New World Encyclopedia) |
 | Timur took Delhi "in a few weeks" (N22) | **Corrected before recording**: he crossed the Indus on 24 or 30 September 1398 and beat the sultan's army on 17 December. The line now says "in just three months" |
 
+## Fifth pass (2 Dec 2026, four searches on the open items; nothing was re-recorded)
+
+| Claim | Result |
+| --- | --- |
+| N03: after the victory at Parwan the army broke up in a quarrel over a horse from the booty | **Confirmed.** W "Battle of Parwan": "a dispute over the division of the spoils, specifically a Mongolian white horse, led to the desertion of the Afghan contingent"; one commander struck the other with a whip (also McLynn, quoted in a copy). The picture (020) shows a pale horse and a raised whip |
+| N03: "the only big battle the Mongols lost in that war" | **Not confirmed in those words.** W calls Parwan a Khwarazmian victory in which the Mongol commander lost over half his army, and a second page calls it "a humiliating defeat"; neither says "the only one". Left as spoken; tagged as a scholar's view |
+| N07: the Mongol commander died in the fighting inside Lahore | **Second retelling found** (a civil-service study page: "many Mongols, including Tair Bahadur himself, were killed"), besides the newspaper feature. Still no chronicle text read |
+| N07: 22 December 1241 | **Still two dates.** W "Siege of Lahore (1241)": 21–22 December; two other pages: 30 December. Left as spoken |
+| N18: Amroha, 20 December 1305 | Repeated by W and four pages that copy it. **One origin**; no rival date found |
+| Map `forts`: Balban's line | **Confirmed**: Bhatinda (Tabarhinda), Sunam and Samana repaired and garrisoned (NCERT extract and three other pages); Lahore's fort rebuilt; Multan retaken and held by his son; a garrison at Dipalpur (one page) |
+| Map `south`: 1308–1311 | **Confirmed** from W's list of Alauddin's campaigns: Devagiri 1308, Warangal 1310, Dwarasamudra 1311, the Pandya kingdom 1311 |
+
 ## Maps (film/maps): what is data and what is drawn by hand
 
 - Coasts, lakes and rivers are Natural Earth data. Town positions are modern coordinates of the places named.
 - **Drawn by hand and marked "திட்ட வடிவம்":** the extent of Khwarezm, the four khanates, and "Mongol-held" western Punjab. These are rough shapes from general reference maps, not traced from a source.
 - **Routes are smooth curves through a few known places and marked "பாதை தோராயம்".** No chronicle gives a full itinerary for 1299, 1303, 1305, 1306–, 1398 or 1526 that was checked here.
 - **The 1221 battle on the Indus** is placed between the two sites usually proposed (near Nilab and near Kalabagh) and marked "தோராய இடம்".
-- **Balban's line of forts** (map `forts`): Multan, Dipalpur, Bhatinda, Sunam, Samana and Lahore are the usual textbook list. **From memory, not checked this session.**
+- **Balban's line of forts** (map `forts`): Multan, Dipalpur, Bhatinda, Sunam, Samana and Lahore; checked in the fifth pass.
 - **Kili** is placed about 20 km north of Delhi (KG: about 24 km); its exact site is not known.
-- **Malik Kafur's southern campaigns** (map `south`) were separate expeditions (Devagiri 1308, Warangal 1309–10, Dwarasamudra and Madurai 1310–11); the map joins them into one branching line from Delhi and its heading gives the years 1308–1311. Dates from memory of standard accounts.
+- **Malik Kafur's southern campaigns** (map `south`) were separate expeditions (Devagiri 1308, Warangal 1309–10, Dwarasamudra and Madurai 1310–11); the map joins them into one branching line from Delhi and its heading gives the years 1308–1311. Dates checked in the fifth pass.
 
 
 ## To check before publishing
 
 1. **N01 (recorded): "with his armour".** One version of the leap has him throw off his armour first. Minor, but a critic may raise it.
-2. **N03 (recorded): "the only big battle the Mongols lost in that war"** and the quarrel "over a horse": both from memory.
-3. **N07 (recorded):** the death of the Mongol commander at Lahore rests on one newspaper feature (after Juzjani); the date 22 December has a rival (30 December).
+2. **N03 (recorded): "the only big battle the Mongols lost in that war"**: not confirmed in those words (fifth pass). The quarrel over the horse is confirmed.
+3. **N07 (recorded):** the death of the Mongol commander at Lahore rests on two retellings of Juzjani, not on his text; the date 22 December has a rival (30 December).
 4. **N04 (recorded):** the film gives only the polite half of Iltutmish's answer (the envoy was killed).
-5. **Maps:** the list of Balban's forts and the dates of the southern campaigns are from memory (see "Maps" above).
-6. **N18 (recorded): "20 December", Amroha.** Check the date against a second source.
-7. Peter Jackson's book was not read. A reader who knows it should look at its chapters on the Mongol threat before the verdict (N21) is recorded.
+5. **N18 (recorded): "20 December", Amroha:** one origin (Wikipedia and its copies).
+6. **N20 (recorded): "as Barani himself writes":** rests on two retellings of Barani.
+7. Peter Jackson's book was not read, nor any chronicle. The verdict (N21) is recorded; a reader who knows the book should look at it before publishing.

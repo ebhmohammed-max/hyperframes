@@ -8,7 +8,8 @@ from PIL import Image, ImageDraw
 B, a, b = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]); big = [int(x) for x in sys.argv[4:]]
 R = {r["n"]: r for r in json.load(open("shots/prompts.json", encoding="utf8"))}
 G = os.path.abspath("../../google_drive"); os.makedirs(f"{G}/ep25_up", exist_ok=True); os.makedirs("out/up", exist_ok=True)
-ns = list(range(a, b + 1)); name = f"EP25_B{B:02d}_images_{a:03d}-{b:03d}.zip"; p = f"{G}/ep25_up/{name}"
+ns = [n for n in range(a, b + 1) if os.path.exists(f"out/raw/{n:03d}.jpg")]  # a picture not made yet (blocked, held back) is skipped and goes into a later batch
+name = f"EP25_B{B:02d}_images_{a:03d}-{b:03d}.zip"; p = f"{G}/ep25_up/{name}"
 z = zipfile.ZipFile(p, "w", zipfile.ZIP_STORED)
 for n in ns: z.write(f"out/raw/{n:03d}.jpg", R[n]["file"])
 z.close(); shutil.copy(p, "out/up/"); print(name, os.path.getsize(p))

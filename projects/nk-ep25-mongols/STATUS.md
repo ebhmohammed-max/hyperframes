@@ -4,18 +4,18 @@ Topic given by the user on 2 Dec 2026 in their own words ("Why did the Mongols f
 length about 20–30 minutes. Code pattern: the EP24 long-film code (widescreen bars, chapter cards, one script file per chapter, maps drawn in
 code). The project was made by copying the tracked files of `projects/nk-ep24-kumarikandam`. Read `OUTLINE.md` first.
 
-## Where it stands (2 Dec 2026, after the fifth working turn)
+## Where it stands (2 Dec 2026, after the sixth working turn)
 
 | Step | State |
 | --- | --- |
-| Research | 29 web searches and two articles read in full. `FACT_SHEET.md`: every claim with a source and a status, second to fourth "pass" tables, a "Maps" section, and "To check before publishing". No chronicle and no scholarly book was read directly |
+| Research | 36 web searches and two articles read in full. `FACT_SHEET.md`: every claim with a source and a status, second to fifth "pass" tables, a "Maps" section, and "To check before publishing" (seven items). No chronicle and no scholarly book was read directly |
 | Script | **Final and frozen: 22 clips (N01–N22), 145 lines, 21,999 characters.** `SCRIPT_TA.md` is the readable copy. Only the `fx` fields (graphics, maps) may still change |
 | Narration (voice-02) | **All 22 clips and `END.mp3` done and aligned: 23 min 43 s** (145 lines; two flagged, both single short lines: N06 line 6 "லாகூர்", N19 line 3 "மாலிக் கஃபூர்"). N11 is the second take ("past seventy"). Nobody has listened to the clips |
 | Shot list | **Complete: 111 pictures for the whole film** (`shots/shots.txt`; 001–050 for N01–N08, 051–111 for N09–N22). `shots/expand.py` holds the looks (G, M, D, L, P, X, O) and fifteen invented cast figures. 24 script lines show an earlier picture again (`reuse:`); 15 are carried by maps. Every clip builds with `node film/gen.mjs <clip>` and reports which pictures are still missing |
-| Pictures | **38 of 111 made (001–038, batches B01–B04, on Drive).** 003 and 020 were made again (batch R01, on Drive; unpack it after the B zips, `tools/restore.sh` does that); 020 had a painted paper border, cropped off in the file. `shots/redo.txt` is empty. 028 and 029 are flatter and more cartoon-like than the other painted plates; usable. Next: 039–048 |
+| Pictures | **47 of 111 made (001–048 without 044; batches B01–B05 and R01, on Drive).** **044 (townsmen holding a lane) was blocked by the image tool's content filter**; its row in `shots/shots.txt` is reworded (a quiet moment of waiting, staves and shields, no raised sword) and `tools/next.py` offers it first. The image tool allows 10 calls a turn, blocked ones included. 046 (the column leaving the ruined city) shows riders in turbans, who read as townspeople rather than Mongols; usable, make again if a call is spare. Next: 044, then 049–057 |
 | Maps | **Fifteen map kinds, all checked as stills after their last change** except the Dipalpur label on `forts`, moved down afterwards (`film/maps/maps.mjs`, data in `film/maps/geo.json` built by `build_geo.mjs` from Natural Earth): `falls`, `khwarezm`, `chase`, `multan`, `frontier`, `forts`, `four`, `four2`, `march`, `empty`, `foothills`, `raids`, `south`, `timur`, `babur`. Each is attached to its script line (`map:` in `script/chNN.mjs`); every sentence index a map uses exists in the recorded line. Seen in rendered clips: `falls` (N02), `khwarezm` and `chase` (N03), `multan` (N04). Stills: `node tools/mapstill.mjs <sheet.jpg> kind@0.97 …; $PY tools/mapsheet.py` (do not run `film/gen.mjs` on a clip while it renders) |
 | Film code | Hook sound cues, chapter card backgrounds for all seven chapters (`CARD_BG` in `film/gen.mjs`; a card whose picture is not made yet stays plain), title (`film/title.mjs`: pictures 001, 006, 009) and end card (`film/end.mjs`, timed to this `END.mp3`) belong to this film. `flashTop` (fx field) lowers a flashed word that would land on a face (N01 line 5, N04 line 7). `tools/gain.txt` is still EP24's 3.0 dB; N01, N02 and N04 measure −17.3, −17.8 and −16.4 LUFS: measure all clips before the join. `python3 tools/chapters.py` prints the chapter times (film length now 24 min 49 s) |
-| Render, join, Drive film | **Seven of 24 clips final and on Drive in `clips_work`: N01 (`EP25_N01_v2.mp4`), N02, TITLE, N03, N04, N05, N06** (sampled frames of each looked at). Render times: about 6 to 9 s of work per film second; a map makes a clip slower (N03: 566 s). Loudness of the clips: −16.4 to −17.8 LUFS. Joined film: not started |
+| Render, join, Drive film | **Eight of 24 clips final and on Drive in `clips_work`: N01 (`EP25_N01_v2.mp4`), N02, TITLE, N03, N04, N05, N06, END** (sampled frames of each looked at). N07 waits for 044; N08 for 049 and 050. Render times: about 6 to 9 s of work per film second; a map makes a clip slower (N03: 566 s). Loudness of the clips: −16.4 to −17.8 LUFS. Joined film: not started |
 
 Narration lengths (s): N01 41.2, N02 45.7, N03 59.8, N04 54.4, N05 77.6, N06 52.3, N07 63.6, N08 55.0, N09 60.0, N10 76.1, N11 76.6,
 N12 68.8, N13 66.5, N14 74.1, N15 57.2, N16 55.0, N17 90.9, N18 63.9, N19 70.1, N20 64.7, N21 76.0, N22 74.7, END 12.5.
@@ -26,10 +26,10 @@ Open points: N17 is 91 s long, so its rendered clip may pass 100 MB and need spl
 ## Next turn, in order
 
 1. If the workspace was wiped: restore (below). Narration: three zips; unzip in the order N01-N08, N09-N16, N17-N22 (the last one carries the second take of N11 and must overwrite). Pictures: the B zips, then R01. Clips already rendered come back from `clips_work` to `out/renders/<id>.mp4` (N01 from `EP25_N01_v2.mp4`).
-2. Pictures 039–048 (`$PY tools/next.py 10`; save to `out/raw/NNN.jpg`; `bash tools/restore.sh`; `$PY tools/batch.py 5 39 48`; upload the zip to `images`). **Look at the sheet before anything else.**
-3. `node film/gen.mjs N07` (039–045) and, if 046–050 are complete, N08; render through a background process; **look at frames before uploading** (`$PY tools/frames.py out/renders/N07.mp4 <sheet.jpg> t1 t2 …`); upload to `clips_work` as `EP25_<id>.mp4`. Do not run `film/gen.mjs` on a clip while it renders.
-4. A subject whose head sits near the top edge of its picture is cut by the top bar: add the shot name to `SHIFT` in `film/gen.mjs` (pixels down; 80 worked for 003).
-5. Keep going ten pictures a turn (picture numbers per clip: `shots/SHOTLIST.md`).
+2. Pictures: 044 first, then 049–057 (`$PY tools/next.py 10`; save to `out/raw/NNN.jpg`; `bash tools/restore.sh`; `$PY tools/batch.py 6 44 57` zips whatever in that range is new... it zips every existing picture in the range, so use `$PY tools/batch.py 6 49 57` and add 044 to the zip by hand, or zip 044 alone as `EP25_B06b_images_044.zip`). **Look at the sheet before anything else.** If 044 is blocked again, give N07 line 6 a `reuse:` of `townspeople_at_open_gate_dawn` and delete the row's picture from the clip.
+3. `node film/gen.mjs N07 N08 N09`; render N07 (039–045), N08 (046–050) and N09 (051–055) through a background process; **look at frames before uploading** (`$PY tools/frames.py out/renders/N07.mp4 <sheet.jpg> t1 t2 …`); upload to `clips_work` as `EP25_<id>.mp4`. Do not run `film/gen.mjs` on a clip while it renders.
+4. A subject whose head sits near the top edge of its picture is cut by the top bar: add the shot name to `SHIFT` in `film/gen.mjs` (pixels down; 80 for 003, 60 for 039).
+5. Keep going ten pictures a turn (picture numbers per clip: `shots/SHOTLIST.md`). The end card's captions assume `END.mp3` speaks the series' usual five sentences; nobody has listened to it.
 
 ## Script conventions of this episode
 
@@ -56,6 +56,7 @@ Open points: N17 is 91 s long, so its rendered clip may pass 100 MB and need spl
 | `images/EP25_B02_images_011-020.zip` (2,544,277 bytes) | `1EI7-dLxXq-OyPj62XPIaNgTajXei88Ff` |
 | `images/EP25_B03_images_021-030.zip` (2,751,378 bytes) | `1gu0hUaERKIkPt0o0QnrE6_yLfUUs0jc-` |
 | `images/EP25_B04_images_031-038.zip` (2,043,771 bytes) | `1HOFagWNsAEp2Lcx3aYNTusUPXRGhCXfe` |
+| `images/EP25_B05_images_039-048.zip` (2,072,041 bytes; nine pictures, no 044) | `1UjVS5j5o2g9x3mFVKRZ5Q8wQlZsl3nmO` |
 | `images/EP25_R01_images_003_020.zip` (771,599 bytes; the two pictures made again) | `1LOkKN4tJRm0-KoaI7pPC9CIqfUNJDUe4` |
 | `clips_work/EP25_N02.mp4` (35,331,331 bytes, md5 `282ba200754084a72a1fc45b5e51983c`) | `1jpIMwz1EnG2Omne3mKI4I5tsoioI5G6g` |
 | `clips_work/EP25_TITLE.mp4` (12,649,356 bytes, md5 `582746b81788fbe5f3bd5591d0640ded`) | `1-c4YA3IExTZU7xTm2nZWsotKz-LhK0eZ` |
@@ -65,6 +66,7 @@ Open points: N17 is 91 s long, so its rendered clip may pass 100 MB and need spl
 | `clips_work/EP25_N01_v2.mp4` (41,353,541 bytes, md5 `97ca91c7b0f01b9b52a2d05f6364cc66`) **the N01 to use** | `1JTdTejomY-u1ytAPt_bthL6nhUJdWuD6` |
 | `clips_work/EP25_N05.mp4` (85,589,606 bytes, md5 `e942f5f5441b11c19df6ddeefef630ca`) | `13P0oJW25DC1diag5Li3Rubmz4TgmfkR9` |
 | `clips_work/EP25_N06.mp4` (49,140,466 bytes, md5 `7bb61e4d8d50bb00301ad9a88b884fb6`) | `117-gG9BCzPQ4fjGrAvnq5JLkjRDAbcdX` |
+| `clips_work/EP25_END.mp4` (10,013,170 bytes, md5 `8ade7c39cbd2f5b8c7c0e597c59a1644`) | `1Rh_aKFAzDBzYNoPif6h7619ng3N1gKLI` |
 
 ## Restore after a wipe
 
