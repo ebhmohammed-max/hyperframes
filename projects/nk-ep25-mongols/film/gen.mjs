@@ -65,7 +65,7 @@ const HOOK_FX = {
   N02: [[0, "whoosh-cinematic", 0.16, "start"], [3, "impact-bass-2", 0.26, "start"], [5, "riser", 0.18, "start"], [6, "impact-bass-1", 0.3, "last"]],
 };
 // Chapter card backgrounds: one picture of the chapter behind the card (shot names from shots/shots.txt), keyed by the clip that opens the chapter
-const CARD_BG = { N03: "prince_riding_south_moonlight", N06: "lahore_walls_plain_morning" }; // chapters 3-7 are added as their pictures are made
+const CARD_BG = { N03: "prince_riding_south_moonlight", N06: "lahore_walls_plain_morning", N09: "army_lining_the_road_review", N12: "two_armies_facing_across_plain", N15: "digging_the_ditch_with_doors", N18: "cavalry_pouring_out_of_gate", N21: "delhi_walls_and_tower_dawn" }; // a card whose picture is not made yet falls back to the plain card
 // EP23: a picture held longer than HOLD seconds is shown as two or three shots (wide, then closer crops), cut at pauses
 const HOLD = 9.5;
 // EP23, second review ("make it feel like a film"): the picture runs in a 2.2:1 widescreen frame. Black bars of BAR px top and bottom;
