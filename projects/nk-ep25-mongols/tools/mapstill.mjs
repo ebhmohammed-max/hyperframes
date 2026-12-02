@@ -1,5 +1,5 @@
 // Stills of the maps without building a clip:  node tools/mapstill.mjs <out.jpg> kind[@f,f,…] …   (f = fraction of the map's time, default 0.5,0.97)
-// Sentences are spaced 3 s apart, lines 12 s apart (4 sentences each), so u(i) = 1 + 3i and uu(j, i) = 1 + 12j + 3i.
+// Sentences are spaced 1.4 s apart, lines 12 s apart (8 sentences each), so u(i) = 1 + 1.4i and uu(j, i) = 1 + 12j + 1.4i.
 import { writeFileSync, mkdirSync } from "node:fs";
 import { createRequire } from "node:module";
 import { join, resolve } from "node:path";
@@ -15,7 +15,7 @@ const b = await puppeteer.launch({ executablePath: "/tmp/chromium", args: [...ch
 const shots = [];
 for (const { k, fr } of jobs) {
   const a0 = 1, a1 = 1 + 12 * LINES[k] - 0.3;
-  const R = buildMap({ id: "m", kind: k, a0, a1, u: (i) => 1 + 3 * i, uu: (j, i) => 1 + 12 * j + 3 * i });
+  const R = buildMap({ id: "m", kind: k, a0, a1, u: (i) => 1 + 1.4 * i, uu: (j, i) => 1 + 12 * j + 1.4 * i });
   const html = `<!doctype html><meta charset="utf8"><style>${FF("NK Sans Tamil", "NotoSansTamil-VF.ttf", "100 900")}${FF("NK Serif Tamil", "NotoSerifTamil-Regular.ttf", "400")}${FF("NK Serif Tamil", "NotoSerifTamil-Bold.ttf", "700")}${FF("NK Oswald", "Oswald-VF.ttf", "200 700")}
   body { margin: 0; background: #000; width: 1920px; height: 1080px; position: relative; overflow: hidden; } ${MAP_CSS} ${R.css}</style><body>${R.inner}
   <script src="file://${ROOT}/shared/vendor/gsap.min.js"></script><script>const tl = gsap.timeline({ paused: true });\n${R.js}\nwindow.tl = tl;</script>`;

@@ -432,7 +432,7 @@ const SPEC = {
   }),
   // N22 line 2, from sentence 3: Babur, 1526, Panipat; this time he stays
   babur: ({ a0, a1, u }) => ({
-    at: [73.3, 31.7], z: 11, sy: 380, note: "பாதை தோராயம்",
+    at: [73.3, 31.7], z: 11, sy: 440, note: "பாதை தோராயம்",
     rivers: [{ name: "indus", w: 4, color: "#5f9fb6" }],
     lines: [{ pts: [KABUL, PESHAWAR, [73.2, 32.8], LAHORE, [75.9, 30.4], PANIPAT, DELHI], stroke: C.gold, w: 7, at: a0 + 0.5, dur: Math.max(2.5, u(5) - a0 - 0.3), ease: "power1.inOut" }],
     dots: [{ ll: KABUL, r: 8, color: C.gold }, { ll: LAHORE, r: 5 }, { ll: PANIPAT, r: 9, color: C.red, pulse: true, at: u(5) }, { ll: DELHI, r: 10, color: C.gold }],

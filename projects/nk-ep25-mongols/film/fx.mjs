@@ -4,7 +4,7 @@
 //   stat  [big, label, source, at?]      number card on the left (at = sentence of the line where it appears)
 //   line  [[year, label, at], …]         small timeline on the left
 //   big   [number, unit, label, at?]     one giant number over the dimmed picture
-//   flash [words…] (+ strike: true | [word numbers])   one big word per sentence of the line; long words shrink to fit
+//   flash [words…] (+ strike: true | [word numbers])   one big word per sentence of the line; long words shrink to fit; flashTop: px moves the word down when a face sits where it would land (EP25 N01)
 //   step  [k, of, label, jam?]           EP18: door counter, top right; jam = sentence at which the last door turns red
 //   vaults {show, open, shut, at}        EP18: six doors A to F, full screen (two lines in a row share one graphic)
 //   map "tvm"                            EP18: Thiruvananthapuram on the map, full screen
@@ -188,7 +188,7 @@ export function buildFx({ cid, win, lead, D, shotsOf, plateOf }) {
       // EP20: `strike` may be a list of word numbers; true strikes every word
       const struck = (i) => fx.strike === true || (Array.isArray(fx.strike) && fx.strike.includes(i));
       css += `
-    #${id} .f-w { position: absolute; left: 0; width: 1920px; top: 330px; text-align: center; opacity: 0; }
+    #${id} .f-w { position: absolute; left: 0; width: 1920px; top: ${fx.flashTop ?? 330}px; text-align: center; opacity: 0; }
     #${id} .f-n { font: 600 70px/1 "NK Cormorant", serif; letter-spacing: 0.1em; color: ${C.gold}; margin-bottom: 6px; }
     #${id} .f-t { display: inline-block; position: relative; font: 700 190px/1.3 "NK Serif Tamil", serif; color: ${C.cream}; text-shadow: 0 0 30px rgba(0,0,0,0.9), 0 6px 40px rgba(0,0,0,0.85); white-space: nowrap; }
     #${id} .f-x { position: absolute; left: -3%; top: 54%; width: 106%; height: 12px; border-radius: 6px; background: ${C.red}; transform-origin: 0% 50%; box-shadow: 0 2px 14px rgba(0,0,0,0.6); }

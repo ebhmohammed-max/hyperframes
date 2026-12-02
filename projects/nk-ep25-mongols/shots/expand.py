@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """shots/shots.txt -> shots/prompts.json, SHOTLIST.md.  Run from the project folder:  python3 shots/expand.py
 EP25 picture code. Everything in this film happened before photography, so no picture may look like a record.
-Cinematic stills (looks G, D, L, X, O) carry the plain narrative; look P, a painted plate in the manner of a 14th-century Persian
+Cinematic stills (looks G, M, D, L, X, O) carry the plain narrative; look P, a painted plate in the manner of a 14th-century Persian
 manuscript, is used where the film repeats what a chronicler tells (a quotation, an omen, a court scene nobody else saw).
 Named people are invented figures described once in CAST and written in shots.txt as {GK}, {JD} ... Maps are drawn in code (film/maps)."""
 import json, collections, os, re
@@ -18,10 +18,20 @@ CAST = {
  "QQ": "an invented heavy-set Turkic governor of about fifty with a trimmed grey beard, a white turban and a fur-lined crimson robe over mail",
  "JZ": "an invented elderly scholar-judge with a long white beard, a large white turban and a plain dark robe",
  "YC": "an invented tall adviser of about thirty-five with a very long black beard, a black gauze scholar's cap and a plain grey Chinese robe",
+ "BB": "an invented stern Turkic sultan of about sixty with a hawk-like face, a full white beard, a tall jewelled turban and a dark green brocade robe",
+ "PM": "an invented prince of about thirty-five with a calm intelligent face and a short dark beard, a turban-wrapped helmet and gilded mail over a blue robe",
+ "KH": "an invented slim poet of about thirty with a thoughtful face and a trimmed beard, a small white turban and a plain cream scholar's robe",
+ "AK": "an invented sultan of about thirty-five with a hard, handsome face, a thick black beard and heavy brows, a dark turban with a single jewel and mail showing under a deep crimson robe",
+ "ZK": "an invented broad-shouldered general of about forty with a greying beard and a scar through one eyebrow, a steel helmet with a red plume and mail over a quilted coat",
+ "GM": "an invented weather-beaten frontier commander of about forty-five with a grey-streaked beard, a plain iron helmet wrapped in a faded turban cloth and worn undecorated mail",
+ "MK": "an invented beardless commander of about thirty-five with fine composed features and a cold steady gaze, a jewelled turban and richly worked armour",
+ "MN": "an invented Indian-born commander of about forty with dark skin and a heavy moustache, a turban-wrapped helmet and mail over a saffron tunic",
+ "BR": "an invented Central Asian ruler of about forty-three with a lively intelligent face and a short dark beard, a turban with a small plume and a quilted riding coat",
 }
 LOOK = {
  "G": ("the Mongol armies and Central Asia, 1219-1241", "Central Asia and the Afghan mountains in the early 13th century: Mongol horsemen in leather and iron lamellar armour, fur-trimmed hats and long robes, with composite bows and small sturdy horses, round felt tents; their opponents in mail shirts, pointed steel helmets and turbans; plain banners without symbols, " + NOPE),
  "D": ("the Delhi Sultanate, 1241-1311", "Delhi in the 13th and early 14th centuries: walls and halls of rubble masonry and red sandstone with pointed arches, Turkic nobles and soldiers in long belted robes, turbans and mail, horse archers, armoured war elephants, oil lamps and torches, plain banners without symbols, " + NOPE),
+ "M": ("the Chagatai Mongols, around 1300", "Mongol horsemen of Central Asia around the year 1300: leather and iron lamellar armour, fur-trimmed hats and long robes, composite bows, small sturdy horses, round felt tents, plain banners without symbols, " + NOPE),
  "L": ("Lahore and the Punjab, winter 1241", "A walled city of fired brick on the flat Punjab plain in midwinter in the 13th century: brick ramparts and timber gates, narrow lanes and bazaars, cold mist, men in quilted cotton robes, shawls and turbans, plain banners without symbols, " + NOPE),
  "P": ("what a chronicler tells (painted)", "A scene as a court chronicler described it", TAIL_P),
  "X": ("one object", "A still life: one object of the 13th century on a plain surface in a dim room, a single shaft of soft window light, deep shadows, no people, no lettering of any kind"),
