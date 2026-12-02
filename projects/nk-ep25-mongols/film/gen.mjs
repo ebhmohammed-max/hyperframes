@@ -59,38 +59,22 @@ const MOVES = [
 
 // Hook effects, per hook clip: [line q, effect, volume, where: "start" | "last" (last sentence of the line) | sentence number]
 const HOOK_FX = {
-  // EP25. the Cape → "a continent" → 49 lands → the sea swallowed it → the name
-  N01: [[0, "impact-bass-1", 0.3, "start"], [2, "impact-bass-2", 0.28, 2], [3, "whoosh", 0.16, "start"], [4, "riser", 0.18, 1], [5, "impact-bass-1", 0.34, "start"]],
-  // the schoolbook map → two camps → three stories → the sea did take land → come
-  N02: [[1, "whoosh-cinematic", 0.16, "start"], [3, "impact-bass-2", 0.26, "start"], [4, "riser", 0.18, "start"], [4, "impact-bass-1", 0.3, "last"], [5, "impact-bass-2", 0.3, "last"]],
+  // EP25. the river → the trapped prince → the leap → the khan's raised hand → "who is he?" → India across the water
+  N01: [[0, "impact-bass-1", 0.3, "start"], [2, "riser", 0.18, "start"], [2, "impact-bass-2", 0.3, "last"], [3, "whoosh", 0.16, "start"], [4, "impact-bass-1", 0.32, "last"]],
+  // he turned back → they came again and again → Delhi stood → three nights → the question
+  N02: [[0, "whoosh-cinematic", 0.16, "start"], [3, "impact-bass-2", 0.26, "start"], [5, "riser", 0.18, "start"], [6, "impact-bass-1", 0.3, "last"]],
 };
 // Chapter card backgrounds: one picture of the chapter behind the card (shot names from shots/shots.txt), keyed by the clip that opens the chapter
-const CARD_BG = { N03: "legend_sea_in_the_palm_grove", N06: "hand_on_antique_globe_indian_ocean", N09: "madras_street_1890s", N12: "shelf_edge_falling_into_deep", N15: "ice_sheet_wall_from_air", N18: "elder_telling_story_by_fire", N21: "waves_over_drowned_rock_steps" };
+const CARD_BG = { N03: "prince_riding_south_moonlight", N06: "lahore_walls_plain_morning" }; // chapters 3-7 are added as their pictures are made
 // EP23: a picture held longer than HOLD seconds is shown as two or three shots (wide, then closer crops), cut at pauses
 const HOLD = 9.5;
 // EP23, second review ("make it feel like a film"): the picture runs in a 2.2:1 widescreen frame. Black bars of BAR px top and bottom;
 // the evidence tag sits inside the top bar, captions sit just above the bottom bar like film subtitles.
 const BAR = 104;
-const SHIFT = { german_naturalist_drawing_tree: 44, young_professor_writing_1903: 44 }; // shot name → px down, at most about BAR − 20
+const SHIFT = {}; // shot name → px down, at most about BAR − 20
 // Pictures whose subject sits low, where the captions are: own framing per shot of that picture (first shot, then the closer one).
 // The picture is scaled about the subject and moved up; the bottom edge must stay under the lower bar: o_y + (1080 − o_y)·scale + y ≥ 1080 − BAR + 10.
-const FRAME = {
-  // N08: the two books lie at the bottom of the picture, where the captions are; moved up as far as the turban allows
-  // N10: the wall chart hangs in the lower half of the picture; moved up so the captions cover less of it
-  classroom_wall_chart_many_regions_1977: [
-    { o: "50% 60%", a: [1.0, 0, -92], b: [1.03, 0, -92] },
-    { o: "50% 60%", a: [1.03, 0, -92], b: [1.0, 0, -92] },
-  ],
-  // N14: the line quotes the scientist who led the Mauritius study (a man); the picture came out as a woman geologist.
-  // Framed on the hands, the hammer and the black rock so no face is shown.
-  geologist_on_black_basalt_shore: [
-    { o: "58% 100%", a: [1.55, 0, 0], b: [1.6, 0, 0] },
-  ],
-  tamil_scholar_two_books: [
-    { o: "50% 60%", a: [1.0, 0, -62], b: [1.02, 0, -60] },
-    { o: "50% 60%", a: [1.02, 0, -60], b: [1.0, 0, -62] },
-  ],
-};
+const FRAME = {};
 const PUNCH = [
   { o: "34% 46%", a: [1.26, 0, 0], b: [1.33, 0, 0] },
   { o: "66% 52%", a: [1.33, 0, 0], b: [1.26, 0, 0] },

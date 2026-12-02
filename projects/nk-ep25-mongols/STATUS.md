@@ -4,29 +4,36 @@ Topic given by the user on 2 Dec 2026 in their own words ("Why did the Mongols f
 length about 20–30 minutes. Code pattern: the EP24 long-film code (widescreen bars, chapter cards, one script file per chapter, maps drawn in
 code). The project was made by copying the tracked files of `projects/nk-ep24-kumarikandam`. Read `OUTLINE.md` first.
 
-## Where it stands (2 Dec 2026, after the first working turn)
+## Where it stands (2 Dec 2026, after the second working turn)
 
 | Step | State |
 | --- | --- |
-| Research | 24 web searches and two articles read in full. `FACT_SHEET.md`: every claim with a source and a status, a "second pass" table, and "To check before publishing". No chronicle and no scholarly book was read directly |
-| Script | **Written in full: 22 clips (N01–N22), 144 lines, 21,917 characters, about 23.6 minutes.** `SCRIPT_TA.md` is the readable copy. **N01–N08 are frozen** (narration recorded). N09–N22 may still change until they are recorded |
-| Narration (voice-02) | **N01–N08 done and aligned: 7 min 29 s** (52 lines; one flagged, N06 line 6, the single word "லாகூர்"). N09–N22 and `END.mp3` not made |
-| Shot list | Not started. `shots/expand.py` still carries EP24's looks and palette and must be rewritten (see "Picture code" in `OUTLINE.md`) |
-| Pictures | None |
-| Maps | Not started. `film/maps/maps.mjs` still holds EP24's ten maps; `film/maps/ocean.json` is EP24 data. Eight maps are listed in `OUTLINE.md` |
-| Film code | Copied from EP24 with the episode number changed. **Still EP24 content inside:** the hook sound cues in `film/gen.mjs` (near line 62), chapter card backgrounds, `film/title.mjs`, `film/end.mjs` (timings of EP24's `END.mp3`), `tools/join.sh` clip order and `tools/gain.txt` (3.0, EP24's) |
+| Research | 26 web searches and two articles read in full. `FACT_SHEET.md`: every claim with a source and a status, "Second pass" and "Third pass" tables, and "To check before publishing". No chronicle and no scholarly book was read directly |
+| Script | **Written in full: 22 clips (N01–N22), 144 lines, 21,961 characters, about 23.6 minutes.** `SCRIPT_TA.md` is the readable copy. **N01–N16 are frozen** (narration recorded). N17–N22 may still change until they are recorded |
+| Narration (voice-02) | **N01–N16 done and aligned: 16 min 22 s** (105 lines; one flagged, N06 line 6, the single word "லாகூர்"). **N11 is to be recorded again** with Balban "past seventy" instead of "about eighty" (see `FACT_SHEET.md`, section 3). N17–N22 and `END.mp3` not made. Nobody has listened to the clips |
+| Shot list | `shots/expand.py` rewritten for this film (looks G, D, L, P, X, O; cast tokens `{GK}`, `{JD}` …). `shots/shots.txt` covers **N01–N08: 50 pictures**. N09–N22 not written |
+| Pictures | **10 of 50 made (001–010, batch B01, on Drive).** **003 must be made again** (`shots/redo.txt`): the rider who leaps came out dressed as a Mongol; the prompt is corrected. Next: 011–020 |
+| Maps | Not started. `film/maps/maps.mjs` still holds EP24's ten maps; `film/maps/ocean.json` is EP24 data. Eight maps are listed in `OUTLINE.md`. The script has no `map:` fields yet |
+| Film code | Hook sound cues, chapter card backgrounds (chapters 1 and 2 only) and per-picture framing tables in `film/gen.mjs` now belong to this film. `node film/gen.mjs N01` runs (42.2 s, 7 shots) and `tools/stills.py N01` gives correct stills. **Still EP24 content:** `film/title.mjs`, `film/end.mjs` (timings of EP24's `END.mp3`), `tools/join.sh` clip order, `tools/gain.txt` |
 | Render, join, Drive film | Nothing yet |
 
-Narration lengths (s): N01 41.2, N02 45.7, N03 59.8, N04 54.4, N05 77.6, N06 52.3, N07 63.6, N08 55.0.
+Narration lengths (s): N01 41.2, N02 45.7, N03 59.8, N04 54.4, N05 77.6, N06 52.3, N07 63.6, N08 55.0, N09 60.0, N10 76.1, N11 74.8,
+N12 68.8, N13 66.5, N14 74.1, N15 57.2, N16 55.0.
+
+Seen on the first still sheet: the big word of a `flash` line sits across the face in picture 005 (N01 line 5). Decide at the first render
+whether to frame that picture lower or move the word.
 
 ## Next turn, in order
 
 1. If the workspace was wiped: restore (below).
-2. Record N09–N16 (eight clips a turn is the limit), align, zip, upload. Before recording, read "To check before publishing" in `FACT_SHEET.md`.
-3. Rewrite `shots/expand.py` for this film (looks, palette, rules) and write `shots/shots.txt` for N01–N08; make the first ten pictures.
+2. Record N17–N22 and N11 again (change "கிட்டத்தட்ட எண்பது வயசு" in `script/ch03.mjs` to "எழுபதை தாண்டின வயசு" first, rebuild), then `END.mp3` if the limit
+   of eight clips allows; align all clips; zip as `EP25_narration_N17-N22.zip` (with the new N11 inside); upload.
+   Before recording, check the three from-memory items in N19, N20 and N22 ("To check before publishing", item 6).
+3. Pictures 011–020 (`$PY tools/next.py 10` prints the prompts; save to `out/raw/NNN.jpg`; `$PY tools/batch.py 2 11 20`; upload the zip to `images`).
+   Make 003 again in a later redo batch (`EP25_R01_images_…`).
 4. Maps: rebuild the land data for Central Asia and north India with `film/maps/build_geo.mjs` (`world-atlas` from npm; rivers from Natural
    Earth on GitHub: Indus, Beas, Ravi, Yamuna, Ganga, Amu Darya), then write the eight map kinds in `film/maps/maps.mjs` and add `map:` fields to the script.
-5. Remove the EP24 leftovers listed under "Film code"; then `node film/gen.mjs N01`, a still, and the first render.
+5. Shot rows for N09–N16; `film/title.mjs`, `film/end.mjs`, `tools/join.sh`; first render of N01 and N02.
 
 ## Script conventions of this episode
 
@@ -47,6 +54,8 @@ Narration lengths (s): N01 41.2, N02 45.7, N03 59.8, N04 54.4, N05 77.6, N06 52.
 | `images` | `1_eq0F_qJTnb1bYFkWVbVXKkhQTFblt9H` |
 | `clips_work` | `1PRwIpWbn-qwq9R8P0wvSuIshoekA7xlA` |
 | `EP25_narration_N01-N08.zip` (3,598,883 bytes, md5 `f1b0333eda3aa512a534bd748398dbf1`) | `1jIv15WEjA-XsKmRSDXXr8JZu2iDCgtaI` |
+| `EP25_narration_N09-N16.zip` (4,262,812 bytes, md5 `8087f0601cdf709b675d8f612a390976`) | `1Lf-9xO9VefNbR9gONElVpzVtoMOybyfL` |
+| `images/EP25_B01_images_001-010.zip` (2,195,243 bytes) | `12aBdVGxwVSBo9PghEumLR3XtZIiBo3jb` |
 
 ## Restore after a wipe
 

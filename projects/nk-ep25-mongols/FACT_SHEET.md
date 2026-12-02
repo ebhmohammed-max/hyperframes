@@ -77,9 +77,9 @@ Sources and short names:
 | Refugees from the Mongols were welcomed: princes, scholars, soldiers, men who had served in Mongol armies | 2+ | KG; IK |
 | They brought knowledge of Mongol tactics; the feigned retreat | 2+ for the knowledge; the feigned retreat is general knowledge | KG |
 | After 1260 the empire broke into four (Yuan China, the Ilkhanate in Iran, the Golden Horde, the Chagatai state in Central Asia); India faced the Chagatai side and the Qara'unas of Afghanistan | 2+ | KG; W. The film says "Russia" for the Golden Horde: a simplification |
-| 1285: Balban, about eighty; his eldest son and heir, Prince Muhammad, governor of the frontier, was killed fighting a Mongol army under Tamar | 2+ | NIH; IK; KG. An exam-notes site gives 9 March 1285 (not used) |
+| 1285: Balban, "about eighty"; his eldest son and heir, Prince Muhammad, governor of the frontier, was killed fighting a Mongol army under Tamar | 2+ for the event; **the age is disputed** | NIH; IK; KG. Two retellings of Barani say "eighty" or "nearly 80"; the birth year in Wikipedia (1216) makes him about seventy. **N11 as recorded says "about eighty"; to be re-recorded as "past seventy", which holds either way.** An exam-notes site gives 9 March 1285 (not used) |
 | Amir Khusrau was with the prince, was captured and came back | 1 | NIH ("captured … later released"). The film says only that he came back alive. He lived to 1325, hence "forty years" |
-| Balban held court by day as if nothing had happened and wept at night; he died two years later | **mem** for the scene; 2+ for the death in 1287 | Barani as usually retold; KG says only that he withdrew from government |
+| Balban held court by day as if nothing had happened and wept at night; he died two years later | 2+ (three pages, all retelling Barani) | NIH (adds that he tore his clothes and threw dust on his head); a history blog; university course notes. Death in 1287: W, KG |
 | The Khaljis took power three years later (1290) | 2+ | KG |
 | Jalaluddin Khalji, about seventy, mild; fought a Mongol force in 1292 and made peace; about 4,000 Mongols converted and settled in Delhi (the "New Muslims") | 2+ | KG; W |
 | 1296: he was killed by Alauddin, his elder brother's son (and son-in-law), whom he had brought up | 2+ for the murder; **mem** for "brought up" | KG; W |
@@ -98,7 +98,7 @@ Sources and short names:
 | Delhi filled with refugees; trade stopped; prices rose | 1–2 | KG; W (**mem** for the details) |
 | The kotwal Ala-ul-Mulk advised against a pitched battle; Alauddin answered that he could not hide and would be on the plain of Kili the next day | 1 for the council; **mem** for the words | KG (he was advised to abandon the capital); the exchange is Barani's as retold in W. Paraphrased |
 | Ala-ul-Mulk was Barani's father's brother | mem | standard in accounts of Barani |
-| Kili lay north of Delhi; Alauddin ordered that no one move without his word | 1 for the place; **mem** for the order | KG (about 24 km north) |
+| Kili lay north of Delhi; Alauddin ordered that no one move without his word, on pain of beheading | 2 | KG (about 24 km north); W "Battle of Kili" and one more page for the order (the line was several miles long) |
 | Zafar Khan charged without orders, drove the Mongols before him for about 55 km (18 *karoh*), was left with about 1,000 horsemen, was surrounded by a force under Taraghai, refused an offer to change sides, and was killed with his men | 2+ | W; KG. **KG differs in two points:** he was captured and then executed, and Alauddin deliberately left him without help. The film says only "no one came to help" |
 | The Mongols withdrew after two days; Qutlugh Khwaja had been badly wounded and died on the way home | 2+ | W; KG |
 | Barani: Mongols would ask a horse that refused water whether it had seen Zafar Khan | 1 | W |
@@ -114,9 +114,9 @@ Sources and short names:
 | Alauddin returned in haste; the army was worn out and its arms damaged by the rains | 1 | W |
 | Reinforcements could not come because the Mongols held the Yamuna fords | 1 | SSH |
 | He camped by the unfinished Siri fort behind a trench, with a wooden barricade and armoured elephants before each division | 2+ for the camp at Siri; **mem** for trench, timber and elephants | W; Barani as retold |
-| Two months; the suburbs plundered; grain and firewood short in the town | 2+ for the two months; **mem** for grain and firewood | W; KG |
+| Two months; the suburbs plundered; the royal grain stores looted; the roads into Delhi closed | 2+ | W; KG; NIH. The first draft said "no grain, no firewood came in" from memory; reworded before recording to what the retellings of Barani give |
 | "Cavalry needs open ground" | E | our gloss on W (they could not break the camp) |
-| The Mongols left without a battle; Barani calls it a wonder | 2+ for the withdrawal; **mem** for "a wonder" | W; KG |
+| The Mongols left without a battle; to the people of Delhi it looked like a miracle | 2+ for the withdrawal; the second half is our wording | W; KG. The first draft put "a wonder of the age" in Barani's mouth from memory; the attribution was removed before recording and the line carries no evidence tag |
 | The story that a Sufi saint's prayer sent them away (Nizamuddin Auliya; not named in the film) is later | 1 | W |
 | Possible reasons: the camp could not be broken; renewed conflict at home (Duwa and Chapar); the season | 2+ | W; KG. "No one knows for certain" is the honest position |
 | Barani: one more month and Delhi would have fallen | 1 | W |
@@ -177,11 +177,24 @@ Sources and short names:
 | Malik Nayak | W: "a Hindu officer" according to Amir Khusrau |
 | Heads at Siri | Firishta: 8,000 (not used in the film) |
 
+## Third pass (2 Dec 2026, two searches before recording N09–N16)
+
+| Claim | Result |
+| --- | --- |
+| Balban's answer about distant conquests (N10) | **Confirmed as Barani's**, in two retellings: the Mongols "have taken and plundered Lahore… no year passes that they do not come… I never leave my kingdom". The film paraphrases |
+| Balban's grief (N11) | **Confirmed** in three pages |
+| Balban's age in 1285 (N11) | **Conflict**: "eighty" in the retellings, about seventy by the reference birth year |
+| The order at Kili (N13) | **Confirmed**: no officer to move without the sultan's word, on pain of beheading |
+| Zafar Khan at Kili (N14) | **Confirmed**: he attacked without permission; a feigned retreat; a chase of 18 *karoh* (about 55 km); about 1,000 horsemen left; Targhi closed the road behind him; no support was sent; the Mongols left after two days. That Alauddin held back support out of jealousy rests on a 17th-century writer and is **not** said in the film |
+| The same commander in 1303 (N15) | **Confirmed**: Targhi (Taraghai) |
+
+
 ## To check before publishing
 
 1. **N01 (recorded): "with his armour".** One version of the leap has him throw off his armour first. Minor, but a critic may raise it.
 2. **N03 (recorded): "the only big battle the Mongols lost in that war"** and the quarrel "over a horse": both from memory.
 3. **N07 (recorded):** the death of the Mongol commander at Lahore rests on one newspaper feature (after Juzjani); the date 22 December has a rival (30 December).
 4. **N04 (recorded):** the film gives only the polite half of Iltutmish's answer (the envoy was killed).
-5. Not yet recorded, still open to change: Balban's grief (N11); the order "no one moves" (N13); grain and firewood (N16); Kopek's capture (N19); "most knew nothing of the plot" (N20); Timur's clan and marriage (N22).
-6. Peter Jackson's book was not read. A reader who knows it should look at its chapters on the Mongol threat before the verdict (N21) is recorded.
+5. **N11 (recorded): Balban "about eighty".** See section 3. One clip to re-record.
+6. Not yet recorded, still open to change: Kopek's capture (N19); "most knew nothing of the plot" (N20); Timur's clan and marriage (N22). All three are from memory.
+7. Peter Jackson's book was not read. A reader who knows it should look at its chapters on the Mongol threat before the verdict (N21) is recorded.

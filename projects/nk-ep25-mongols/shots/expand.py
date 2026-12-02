@@ -1,23 +1,30 @@
 #!/usr/bin/env python3
 """shots/shots.txt -> shots/prompts.json, SHOTLIST.md.  Run from the project folder:  python3 shots/expand.py
-EP25 picture code: photographic film stills for what is recorded or measured; look C (a painted storybook plate) for everything
-imagined, so the viewer can always tell the legend from the record. Maps are drawn in code (film/maps), never generated."""
-import json, collections, os
-NOPE = "no signboards, no lettering of any kind"
+EP25 picture code. Everything in this film happened before photography, so no picture may look like a record.
+Cinematic stills (looks G, D, L, X, O) carry the plain narrative; look P, a painted plate in the manner of a 14th-century Persian
+manuscript, is used where the film repeats what a chronicler tells (a quotation, an omen, a court scene nobody else saw).
+Named people are invented figures described once in CAST and written in shots.txt as {GK}, {JD} ... Maps are drawn in code (film/maps)."""
+import json, collections, os, re
+NOPE = "no signboards, no inscriptions, no lettering of any kind"
+SAFE = "no blood, no wounds, no bodies on the ground"
 FRAME = "full-bleed 16:9 image filling the whole frame edge to edge with no black bars"
 CROP = "composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
-TAIL = "Cinematic film still from a feature documentary drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive faces and real skin, photographic realism, not a painting, not a cartoon, " + FRAME + ", " + CROP + ", palette of deep sea teal, wet sand and warm amber lamp light, deep shadows, fine film grain. No readable writing anywhere. No text, no captions, no watermark."
-TAIL_C = "Hand-painted illustration in the manner of a plate from an old Indian storybook and a hand-tinted antique engraving: flat washes of ochre, gold, vermilion and deep teal, fine ink outlines, visible paper grain and brush texture, slightly faded like a page from an old book, clearly an imagined legendary scene and not a photograph, " + FRAME + ", " + CROP + ". No readable writing anywhere. No text, no captions, no watermark, no border, no frame."
+TAIL = "Cinematic film still from a historical epic, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people with expressive weathered faces and real skin, real horses, worn leather, iron and felt, photographic realism, not a painting, not a cartoon, " + FRAME + ", " + CROP + ", palette of dust ochre, cold steel blue and deep crimson, drifting dust or mist, deep shadows, fine film grain. " + SAFE.capitalize() + ". No modern objects. No readable writing anywhere. No text, no captions, no watermark."
+TAIL_P = "Painted illustration in the manner of a 14th-century Persian manuscript miniature of the Ilkhanid period: flat opaque colour, gold and lapis blue, fine ink outlines, stylised rocks, curling clouds and a high horizon, figures in profile or three-quarter view, slightly worn paper texture, clearly a painting made by a later artist and not a photograph, the picture alone with no calligraphy panels and no script, " + FRAME + ", " + CROP + ". " + SAFE.capitalize() + ". No readable writing anywhere. No text, no captions, no watermark, no border, no frame."
+CAST = {
+ "GK": "an invented Mongol ruler of about sixty with a broad weathered face, a thin grey moustache and a sparse pointed grey beard, grey hair in looped braids behind the ears under a fur-trimmed felt hat, wearing a dark blue silk robe crossed to the right under a plain leather lamellar cuirass (not a likeness of any known portrait)",
+ "JD": "an invented young Khwarezmian prince of about twenty-two with a lean face and a short black beard, a steel helmet wrapped with a white turban cloth, a mail shirt over a deep red tunic",
+ "TB": "an invented Mongol general of about forty-five with a scarred cheek and a drooping black moustache, an iron helmet with a horsehair plume, dark lamellar armour over a brown robe",
+ "QQ": "an invented heavy-set Turkic governor of about fifty with a trimmed grey beard, a white turban and a fur-lined crimson robe over mail",
+ "JZ": "an invented elderly scholar-judge with a long white beard, a large white turban and a plain dark robe",
+ "YC": "an invented tall adviser of about thirty-five with a very long black beard, a black gauze scholar's cap and a plain grey Chinese robe",
+}
 LOOK = {
- "K": ("the southern tip of India today", "The rocky coast at the southern tip of India in the present day: dark granite rocks, open ocean to the horizon, strong surf, " + NOPE + ", no monuments, no statues, no buildings"),
- "T": ("ancient Tamil country", "The Tamil country between about 1,800 and 800 years ago: pillared halls of granite, brick and timber, oil lamps, palm-leaf manuscripts written with an iron stylus, men in white cotton veshti with bare chests, a shoulder cloth and simple gold ornaments, women in draped cotton with flowers in their hair, " + NOPE),
- "C": ("the legend as imagined (painted)", "An imagined ancient Tamil land of legend by the southern sea: tiered towers, palm groves, rivers and hills, people in white and gold cloth", TAIL_C),
- "E": ("Victorian Europe, 1860s to 1880s", "Europe between 1864 and 1888: gas lamps, dark wood panelling, brass instruments, glass specimen cases, shelves of leather books, men in frock coats and waistcoats, " + NOPE),
- "M": ("Madras, 1870s to 1940s", "Madras in British India between 1875 and 1945: whitewashed colonial buildings with deep verandas, banyan and palm trees, bullock carts, Tamil men in white veshti with long coats and turbans, oil and early electric lamps, palm-leaf bundles and printed books, " + NOPE),
- "G": ("Tamil Nadu, 1970s to 1980s", "Tamil Nadu between 1970 and 1985: plain government buildings, ceiling fans, tube lights, men in white shirts and veshti, women in cotton saris, " + NOPE + ", no flags, no party symbols"),
- "S": ("science: sea and laboratory", "Present-day ocean science: research ships, sonar, the deep sea floor, rock samples, clean laboratories, " + NOPE + ", no logos"),
- "I": ("the ice-age coast", "The coast of southern India during the last ice age, about 15,000 years ago: wide tidal flats, grassland, dunes and mangroves where there is open sea today, small bands of dark-skinned hunter-gatherers in simple wraps of hide and plant fibre with stone-tipped spears and shell beads, no metal, no pottery, no buildings, no boats with sails"),
- "X": ("one object", "A still life: one object on a plain surface in a dim room, a single shaft of soft window light, deep shadows, no people, no lettering of any kind"),
+ "G": ("the Mongol armies and Central Asia, 1219-1241", "Central Asia and the Afghan mountains in the early 13th century: Mongol horsemen in leather and iron lamellar armour, fur-trimmed hats and long robes, with composite bows and small sturdy horses, round felt tents; their opponents in mail shirts, pointed steel helmets and turbans; plain banners without symbols, " + NOPE),
+ "D": ("the Delhi Sultanate, 1241-1311", "Delhi in the 13th and early 14th centuries: walls and halls of rubble masonry and red sandstone with pointed arches, Turkic nobles and soldiers in long belted robes, turbans and mail, horse archers, armoured war elephants, oil lamps and torches, plain banners without symbols, " + NOPE),
+ "L": ("Lahore and the Punjab, winter 1241", "A walled city of fired brick on the flat Punjab plain in midwinter in the 13th century: brick ramparts and timber gates, narrow lanes and bazaars, cold mist, men in quilted cotton robes, shawls and turbans, plain banners without symbols, " + NOPE),
+ "P": ("what a chronicler tells (painted)", "A scene as a court chronicler described it", TAIL_P),
+ "X": ("one object", "A still life: one object of the 13th century on a plain surface in a dim room, a single shaft of soft window light, deep shadows, no people, no lettering of any kind"),
  "O": ("setting given in the subject", ""),
 }
 lines = json.load(open("script/lines.json", encoding="utf8"))
@@ -27,6 +34,7 @@ for raw in open("shots/shots.txt", encoding="utf8"):
     raw = raw.strip()
     if not raw or raw.startswith("#"): continue
     clip, q, name, look, subj = raw.split("|", 4)
+    subj = re.sub(r"\{([A-Z]+)\}", lambda m: CAST[m.group(1)], subj)
     q = int(q); per[(clip, q)] += 1; names[name] += 1
     assert (clip, q) in cap, (clip, q)
     n = len(rows) + 1
@@ -42,11 +50,11 @@ if os.path.exists("shots/counts.json"):
 for k, v in names.items():
     if v > 1: print("duplicate name", k); bad += 1
 json.dump(rows, open("shots/prompts.json", "w"), indent=1, ensure_ascii=False)
-md = [f"# EP25 குமரிக்கண்டம்: கதையா, வரலாறா? (Kumari Kandam: legend or history?): shot list\n\n{len(rows)} images so far (the list grows chapter by chapter). File names carry the running number, narration clip and line.\n",
-      "Rules: every picture is made for this film; none is a photograph or a record. Photographic film stills stand for what is recorded or measured; "
-      "look **C**, a painted storybook plate, is used for everything imagined (the legend's cities, the Sangams by the sea), so the legend never looks like evidence. "
-      "Named people of the past (Sclater, Haeckel, Blavatsky, the Tamil scholars) are played by invented figures, not likenesses. "
-      "No readable writing in any picture; every number, name, date and source is set in the edit (film/fx.mjs). Maps are drawn in code from real data (film/maps).\n",
+md = [f"# EP25 மங்கோலியர்கள்: இந்தியாவை ஏன் வெல்லலை?: shot list\n\n{len(rows)} images so far (the list grows chapter by chapter). File names carry the running number, narration clip and line.\n",
+      "Rules: every picture is made for this film; none is a record, and nothing here was ever photographed. Cinematic stills carry the plain narrative; "
+      "look **P**, a painted plate in the manner of a Persian manuscript, is used where the film repeats what a chronicler tells. "
+      "Named people (Genghis Khan, Jalal al-Din, the governor of Lahore, Juzjani and the rest) are invented figures, not likenesses. "
+      "No readable writing in any picture; every number, name, date and source is set in the edit (film/fx.mjs). Battle is shown from a distance, with no bodies. Maps are drawn in code from real data (film/maps).\n",
       "Looks: " + "; ".join(f"**{k}** {v[0]}" for k, v in LOOK.items()) + ".\n"]
 cur = None
 for r_ in rows:
