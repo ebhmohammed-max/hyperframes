@@ -15,7 +15,7 @@ code). The project was made by copying the tracked files of `projects/nk-ep24-ku
 | Pictures | **20 of 111 made (001–020, batches B01 and B02, on Drive).** To make again (`shots/redo.txt`): **003** (the rider who leaps is dressed as a Mongol) and **020** (European heraldry in the painted plate; the painted look now forbids it). Next: 021–030. At ten a turn the pictures need nine or ten more turns |
 | Maps | **Fifteen map kinds written and checked as stills** (`film/maps/maps.mjs`, data in `film/maps/geo.json` built by `build_geo.mjs` from Natural Earth): `falls`, `khwarezm`, `chase`, `multan`, `frontier`, `forts`, `four`, `four2`, `march`, `empty`, `foothills`, `raids`, `south`, `timur`, `babur`. Each is attached to its script line (`map:` in `script/chNN.mjs`); every sentence index a map uses exists in the recorded line. `falls` was seen in the rendered N02. `babur` was moved down after the last sheet and `frontier`, `forts`, `foothills`, `south`, `khwarezm` were last seen before small label fixes: look at each in its clip's stills. Stills: `node tools/mapstill.mjs <sheet.jpg> kind@0.97 …; $PY tools/mapsheet.py` |
 | Film code | Hook sound cues, chapter card backgrounds (chapters 1 and 2 only), title (`film/title.mjs`: pictures 001, 006, 009) and end card (`film/end.mjs`, timed to this `END.mp3`) belong to this film. `flashTop` (new fx field) lowers a flashed word that would land on a face (N01 line 5). Chapter card backgrounds for chapters 3–7 (`CARD_BG` in `film/gen.mjs`) wait for their pictures. `tools/gain.txt` is still EP24's 3.0 dB; N01 and N02 measure −17.3 and −17.8 LUFS, so expect about +3.5 dB: measure all clips before the join |
-| Render, join, Drive film | **N02 rendered (46.6 s, 35 MB, 435 s of work: a clip with a map renders slower) and on Drive in `clips_work`.** N01 and TITLE: see "Renders" below. Joined film: not started |
+| Render, join, Drive film | **N02 (46.6 s, 35 MB) and TITLE (12 s, 13 MB) rendered, frames looked at, both on Drive in `clips_work`.** N01 was rendered too (42.2 s, 277 s of work) and looks right, but it contains picture 003, which is to be made again, so it was **not** uploaded: render N01 again after the redo. A clip with a map renders slower (N02: 435 s). Joined film: not started |
 
 Narration lengths (s): N01 41.2, N02 45.7, N03 59.8, N04 54.4, N05 77.6, N06 52.3, N07 63.6, N08 55.0, N09 60.0, N10 76.1, N11 76.6,
 N12 68.8, N13 66.5, N14 74.1, N15 57.2, N16 55.0, N17 90.9, N18 63.9, N19 70.1, N20 64.7, N21 76.0, N22 74.7, END 12.5.
@@ -54,6 +54,7 @@ Open points: N17 is 91 s long, so its rendered clip may pass 100 MB and need spl
 | `images/EP25_B01_images_001-010.zip` (2,195,243 bytes) | `12aBdVGxwVSBo9PghEumLR3XtZIiBo3jb` |
 | `images/EP25_B02_images_011-020.zip` (2,544,277 bytes) | `1EI7-dLxXq-OyPj62XPIaNgTajXei88Ff` |
 | `clips_work/EP25_N02.mp4` (35,331,331 bytes, md5 `282ba200754084a72a1fc45b5e51983c`) | `1jpIMwz1EnG2Omne3mKI4I5tsoioI5G6g` |
+| `clips_work/EP25_TITLE.mp4` (12,649,356 bytes, md5 `582746b81788fbe5f3bd5591d0640ded`) | `1-c4YA3IExTZU7xTm2nZWsotKz-LhK0eZ` |
 
 ## Restore after a wipe
 
