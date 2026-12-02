@@ -329,7 +329,7 @@ const SPEC = {
       { ll: LAHORE, r: 9, color: C.gold, pulse: true, at: u(4) }, { ll: DELHI, r: 9, color: C.cream },
     ],
     labels: [
-      { ll: MULTAN, text: "முல்தான்", size: 26, dx: -12, dy: 26, anchor: "end", cls: "mp-c", at: u(2) }, { ll: DIPALPUR, text: "திபால்பூர்", size: 26, dy: 34, cls: "mp-c", at: u(2) + 0.3 },
+      { ll: MULTAN, text: "முல்தான்", size: 26, dx: -12, dy: 26, anchor: "end", cls: "mp-c", at: u(2) }, { ll: DIPALPUR, text: "திபால்பூர்", size: 26, dy: 58, cls: "mp-c", at: u(2) + 0.3 },
       { ll: SAMANA, text: "சமானா", size: 26, dx: 12, dy: -12, anchor: "start", cls: "mp-c", at: u(2) + 1.2 },
       { ll: LAHORE, text: "லாகூர்", size: 34, dx: -14, dy: -14, anchor: "end", cls: "mp-big", fill: C.gold, at: u(4) },
       { ll: DELHI, text: "டெல்லி", size: 38, dx: 16, dy: 14, anchor: "start", cls: "mp-big" },
