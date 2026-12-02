@@ -78,9 +78,10 @@ Open points: N17 is 91 s long, so its rendered clip may pass 100 MB and need spl
 | `clips_work/EP25_N08.mp4` (60,834,036 bytes, md5 `5a7c8b68e9387f93e0f3877ab45ff03f`) | `1D53opiv3WdJyuf9sQTjjX_knVXoZhM5h` |
 | `clips_work/EP25_N09.mp4` (58,530,793 bytes, md5 `e4e1876b363c5d8f15bdbdaf6699ca3e`) | `1d8M7fgsdM4mtgSGZiGmHcXTpGJ2F550X` |
 | `clips_work/EP25_N10.mp4` (67,858,144 bytes, md5 `ee1e89ade9e14aa41798b1c96585c193`) | `1wpQLbWr3OquNizNfC8DQb0FNfsqPgzF-` |
-| `clips_work/EP25_N11.mp4` (74,772,355 bytes, md5 `a3e12165e6f2512c2315dcacfeb9495e`) | `1WfQb6cWNSPUKH27ORDR9azD81nN6p77a` |
+| `clips_work/EP25_N11.mp4` (74,772,355 bytes) **superseded, do not use**: it shows 063 and 065 as they came back, before the hand crops | `1WfQb6cWNSPUKH27ORDR9azD81nN6p77a` |
+| `clips_work/EP25_N11_v2.mp4` (71,162,496 bytes, md5 `45f93337266eceb668d52998bfa7f0f8`) **the N11 to use** | `1ApjsXfe5DBXr8juoODCZsp9KrJp7x3Ft` |
 | `clips_work/EP25_N12.mp4` (45,717,590 bytes, md5 `6a9cfb0f66cd70590bef7756b1c91e80`) | `1b4NGvvWrYPi4PyiISlLAyYDWge4X3NK9` |
-| `clips_work/EP25_N13.mp4` (93,703,399 bytes, md5 `41cf820e234f071ae0c704cfc7d731d0`) | `19ILUOsJPUhuqR1xHchlMFj9YzkGlhiKe` |
+| `clips_work/EP25_N13.mp4` (93,703,399 bytes) **superseded, do not use**: it shows 073 and 074 with their paper margins | `19ILUOsJPUhuqR1xHchlMFj9YzkGlhiKe` |
 | `clips_work/EP25_N14.mp4` (80,020,944 bytes, md5 `982609c02bafddde9cafd6a9433fe11f`) | `1lmSvX8CMuW3eCFNwIiYY1SYpZ3V3HC0x` |
 | `clips_work/EP25_N15.mp4` (45,252,274 bytes, md5 `ff059b27c10fc091fd2a8d1886cb7f53`) | `1su75gYCloYhCfV-lxA5Y9ZhEmDGg_jlf` |
 
