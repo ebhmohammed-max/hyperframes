@@ -384,7 +384,7 @@ const SPEC = {
   }),
   // N19 line 5, from sentence 1: Ghazi Malik raids across the frontier year after year: Kabul, Ghazni, Kandahar
   raids: ({ a0, a1, u }) => ({
-    at: [71, 31.8], z: 10.5, sy: 390, note: "பாதை தோராயம்",
+    at: [71, 31.8], z: 9.3, sy: 345, note: "பாதை தோராயம்",
     rivers: [{ name: "indus", w: 4, color: "#5f9fb6" }],
     lines: [
       { pts: [DIPALPUR, [71.8, 32.6], PESHAWAR, KABUL], stroke: C.gold, w: 6, at: u(2), dur: 1.0 },
