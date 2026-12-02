@@ -71,7 +71,7 @@ const HOLD = 9.5;
 // EP23, second review ("make it feel like a film"): the picture runs in a 2.2:1 widescreen frame. Black bars of BAR px top and bottom;
 // the evidence tag sits inside the top bar, captions sit just above the bottom bar like film subtitles.
 const BAR = 104;
-const SHIFT = { horse_leaping_from_cliff: 80, old_judge_writing_by_lamp: 60, balban_stern_on_throne: 70, minister_behind_young_sultan: 80, sentry_on_wall_watching_west: 80, prince_on_frontier_rampart: 80, poet_captive_beside_horsemen: 60, alauddin_portrait_hard_face: 50, general_surrounded_on_rise: 40, mongol_prince_offers_terms: 50, tired_army_in_monsoon_mud: 80, sultan_watching_through_planks: 60, city_officer_advising_caution: 50, sultan_rises_points_to_field: 80, frontier_commander_on_rampart: 70 }; // shot name → px down, at most about BAR − 20
+const SHIFT = { horse_leaping_from_cliff: 80, old_judge_writing_by_lamp: 60, balban_stern_on_throne: 70, minister_behind_young_sultan: 80, sentry_on_wall_watching_west: 80, prince_on_frontier_rampart: 80, poet_captive_beside_horsemen: 60, alauddin_portrait_hard_face: 50, general_surrounded_on_rise: 40, mongol_prince_offers_terms: 50, tired_army_in_monsoon_mud: 80, sultan_watching_through_planks: 60, city_officer_advising_caution: 50, sultan_rises_points_to_field: 80, frontier_commander_on_rampart: 70, two_commanders_taken_prisoner: 60, delhi_horse_archers_at_practice: 70 }; // shot name → px down, at most about BAR − 20
 // Pictures whose subject sits low, where the captions are: own framing per shot of that picture (first shot, then the closer one).
 // The picture is scaled about the subject and moved up; the bottom edge must stay under the lower bar: o_y + (1080 − o_y)·scale + y ≥ 1080 − BAR + 10.
 const FRAME = {};

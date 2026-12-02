@@ -370,7 +370,7 @@ const SPEC = {
   }),
   // N18 line 0 (from sentence 3) and line 1: 1305, along the foot of the Himalaya into the Ganga plain
   foothills: ({ a0, a1, uu }) => ({
-    at: [75.6, 30.5], z: 13, note: "பாதை தோராயம்",
+    at: [75.6, 29.7], z: 13, note: "பாதை தோராயம்",
     heads: [{ html: `1305<span>மலை அடிவாரம் வழியா</span>`, at: a0 + 0.3 }],
     rivers: [{ name: "ganga", w: 5 }, { name: "yamuna", w: 4, color: "#5f9fb6" }],
     lines: [{ pts: [[70.6, 33.9], [72.8, 33.3], [74.9, 32.3], [76.5, 31.0], [77.6, 30.2], [78.2, 29.6], AMROHA], stroke: C.red, w: 7, at: a0 + 0.6, dur: Math.max(3, uu(1, 1) - a0), ease: "power1.inOut" }],
@@ -378,7 +378,7 @@ const SPEC = {
     labels: [
       { ll: DELHI, text: "டெல்லி", size: 40, dx: -18, dy: 16, anchor: "end", cls: "mp-big", fill: C.gold },
       { ll: AMROHA, text: "அம்ரோஹா", size: 32, dx: 16, dy: 14, anchor: "start", at: uu(1, 2) },
-      { ll: [79.6, 31.2], text: "இமயமலை", size: 32, cls: "mp-big", op: 0.7 }, { ll: [80.3, 27.9], text: "கங்கை சமவெளி", size: 28, cls: "mp-c", fill: "#9fd6ea" },
+      { ll: [79.6, 31.2], text: "இமயமலை", size: 32, cls: "mp-big", op: 0.7 }, { ll: [81.0, 28.3], text: "கங்கை சமவெளி", size: 28, cls: "mp-c", fill: "#9fd6ea" },
       { ll: LAHORE, text: "லாகூர்", size: 24, dx: -10, dy: 24, anchor: "end", cls: "mp-c" },
     ],
   }),
@@ -401,7 +401,7 @@ const SPEC = {
   }),
   // N20 line 0: Devagiri, Warangal, Dwarasamudra; in 1311 Malik Kafur reaches Madurai
   south: ({ a0, a1, u }) => ({
-    at: [78, 18.5], z: 3.5, sy: 400, note: "பாதை தோராயம்",
+    at: [78, 18.5], z: 3.1, sy: 373, note: "பாதை தோராயம்",
     heads: [{ html: `1308–1311<span>மாலிக் கஃபூர்</span>`, at: a0 + 0.3 }],
     lines: [
       { pts: [DELHI, [76.2, 24.5], DEVAGIRI], stroke: C.gold, w: 6, at: a0 + 0.3, dur: 1.2 },

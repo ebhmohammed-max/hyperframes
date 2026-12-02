@@ -24,7 +24,7 @@ CAST = {
  "AK": "an invented sultan of about thirty-five with a hard, handsome face, a thick black beard and heavy brows, a dark turban with a single jewel and mail showing under a deep crimson robe",
  "ZK": "an invented broad-shouldered general of about forty with a greying beard and a scar through one eyebrow, a steel helmet with a red plume and mail over a quilted coat",
  "GM": "an invented weather-beaten frontier commander of about forty-five with a grey-streaked beard, a plain iron helmet wrapped in a faded turban cloth and worn undecorated mail",
- "MK": "an invented beardless commander of about thirty-five with fine composed features and a cold steady gaze, a jewelled turban and richly worked armour",
+ "MK": "an invented beardless Indian commander from Gujarat of about thirty-five with warm brown skin, dark brown eyes, black hair and fine composed features, a cold steady gaze, a jewelled turban and richly worked armour",
  "MN": "an invented Indian-born commander of about forty with dark skin and a heavy moustache, a turban-wrapped helmet and mail over a saffron tunic",
  "BR": "an invented Central Asian ruler of about forty-three with a lively intelligent face and a short dark beard, a turban with a small plume and a quilted riding coat",
 }
