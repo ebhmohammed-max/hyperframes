@@ -15,7 +15,7 @@ code). The project was made by copying the tracked files of `projects/nk-ep24-ku
 | Pictures | **38 of 111 made (001–038, batches B01–B04, on Drive).** 003 and 020 were made again (batch R01, on Drive; unpack it after the B zips, `tools/restore.sh` does that); 020 had a painted paper border, cropped off in the file. `shots/redo.txt` is empty. 028 and 029 are flatter and more cartoon-like than the other painted plates; usable. Next: 039–048 |
 | Maps | **Fifteen map kinds, all checked as stills after their last change** except the Dipalpur label on `forts`, moved down afterwards (`film/maps/maps.mjs`, data in `film/maps/geo.json` built by `build_geo.mjs` from Natural Earth): `falls`, `khwarezm`, `chase`, `multan`, `frontier`, `forts`, `four`, `four2`, `march`, `empty`, `foothills`, `raids`, `south`, `timur`, `babur`. Each is attached to its script line (`map:` in `script/chNN.mjs`); every sentence index a map uses exists in the recorded line. Seen in rendered clips: `falls` (N02), `khwarezm` and `chase` (N03), `multan` (N04). Stills: `node tools/mapstill.mjs <sheet.jpg> kind@0.97 …; $PY tools/mapsheet.py` (do not run `film/gen.mjs` on a clip while it renders) |
 | Film code | Hook sound cues, chapter card backgrounds for all seven chapters (`CARD_BG` in `film/gen.mjs`; a card whose picture is not made yet stays plain), title (`film/title.mjs`: pictures 001, 006, 009) and end card (`film/end.mjs`, timed to this `END.mp3`) belong to this film. `flashTop` (fx field) lowers a flashed word that would land on a face (N01 line 5, N04 line 7). `tools/gain.txt` is still EP24's 3.0 dB; N01, N02 and N04 measure −17.3, −17.8 and −16.4 LUFS: measure all clips before the join. `python3 tools/chapters.py` prints the chapter times (film length now 24 min 49 s) |
-| Render, join, Drive film | **On Drive in `clips_work`, final: N02, TITLE, N04** (frames of each looked at). Rendered here but **not final and not uploaded**: N01 (contains 003) and N03 (contains 020); both look right otherwise. Render times: about 6 to 9 s of work per film second; a map makes a clip slower (N03: 563 s). Joined film: not started |
+| Render, join, Drive film | **Seven of 24 clips final and on Drive in `clips_work`: N01 (`EP25_N01_v2.mp4`), N02, TITLE, N03, N04, N05, N06** (sampled frames of each looked at). Render times: about 6 to 9 s of work per film second; a map makes a clip slower (N03: 566 s). Loudness of the clips: −16.4 to −17.8 LUFS. Joined film: not started |
 
 Narration lengths (s): N01 41.2, N02 45.7, N03 59.8, N04 54.4, N05 77.6, N06 52.3, N07 63.6, N08 55.0, N09 60.0, N10 76.1, N11 76.6,
 N12 68.8, N13 66.5, N14 74.1, N15 57.2, N16 55.0, N17 90.9, N18 63.9, N19 70.1, N20 64.7, N21 76.0, N22 74.7, END 12.5.
@@ -25,10 +25,11 @@ Open points: N17 is 91 s long, so its rendered clip may pass 100 MB and need spl
 
 ## Next turn, in order
 
-1. If the workspace was wiped: restore (below). Narration: three zips; unzip in the order N01-N08, N09-N16, N17-N22 (the last one carries the second take of N11 and must overwrite). Clips already rendered come back from `clips_work` to `out/renders/<id>.mp4`.
-2. Redo 003 and 020 first (prompts: `$PY tools/next.py` holds them back; take them from `shots/prompts.json`, numbers 3 and 20; save over `out/raw/003.jpg` and `020.jpg`), then 031–038. `bash tools/restore.sh`; `$PY tools/batch.py 4 31 38`; zip the two redos as `EP25_R01_images_003_020.zip`; upload both to `images`.
-3. Delete `out/renders/N01.mp4` and `N03.mp4`, `node film/gen.mjs N01 N03 N05`, render N01, N03 and N05 (028–034) through a background process, look at frames (`$PY tools/frames.py out/renders/N05.mp4 <sheet.jpg> t1 t2 …`), upload to `clips_work` as `EP25_<id>.mp4`.
-4. Keep going ten pictures a turn; each turn render the clips whose pictures are complete (picture numbers per clip: `shots/SHOTLIST.md`).
+1. If the workspace was wiped: restore (below). Narration: three zips; unzip in the order N01-N08, N09-N16, N17-N22 (the last one carries the second take of N11 and must overwrite). Pictures: the B zips, then R01. Clips already rendered come back from `clips_work` to `out/renders/<id>.mp4` (N01 from `EP25_N01_v2.mp4`).
+2. Pictures 039–048 (`$PY tools/next.py 10`; save to `out/raw/NNN.jpg`; `bash tools/restore.sh`; `$PY tools/batch.py 5 39 48`; upload the zip to `images`). **Look at the sheet before anything else.**
+3. `node film/gen.mjs N07` (039–045) and, if 046–050 are complete, N08; render through a background process; **look at frames before uploading** (`$PY tools/frames.py out/renders/N07.mp4 <sheet.jpg> t1 t2 …`); upload to `clips_work` as `EP25_<id>.mp4`. Do not run `film/gen.mjs` on a clip while it renders.
+4. A subject whose head sits near the top edge of its picture is cut by the top bar: add the shot name to `SHIFT` in `film/gen.mjs` (pixels down; 80 worked for 003).
+5. Keep going ten pictures a turn (picture numbers per clip: `shots/SHOTLIST.md`).
 
 ## Script conventions of this episode
 
@@ -61,6 +62,9 @@ Open points: N17 is 91 s long, so its rendered clip may pass 100 MB and need spl
 | `clips_work/EP25_N04.mp4` (63,975,911 bytes, md5 `d6704c1833796821ccd609e5d792b08a`) | `1mMxuiYZZWGBA5xcozTFkPJNItdDCXPmK` |
 | `clips_work/EP25_N03.mp4` (67,128,055 bytes, md5 `b248fe610ab2fb17c466270232ea0898`) | `1JlicUq2Efra0sPB_MMtWNctxP1SrbXTm` |
 | `clips_work/EP25_N01.mp4` (41,621,842 bytes) **superseded, do not use**: the rider's head is cut by the top bar in the leap | `19cwVtgMFDJL6keo5I9EtlyqLfVuofXcR` |
+| `clips_work/EP25_N01_v2.mp4` (41,353,541 bytes, md5 `97ca91c7b0f01b9b52a2d05f6364cc66`) **the N01 to use** | `1JTdTejomY-u1ytAPt_bthL6nhUJdWuD6` |
+| `clips_work/EP25_N05.mp4` (85,589,606 bytes, md5 `e942f5f5441b11c19df6ddeefef630ca`) | `13P0oJW25DC1diag5Li3Rubmz4TgmfkR9` |
+| `clips_work/EP25_N06.mp4` (49,140,466 bytes, md5 `7bb61e4d8d50bb00301ad9a88b884fb6`) | `117-gG9BCzPQ4fjGrAvnq5JLkjRDAbcdX` |
 
 ## Restore after a wipe
 
