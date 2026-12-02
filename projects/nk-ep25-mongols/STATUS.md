@@ -73,6 +73,7 @@ Open points: N17 is 91 s long, so its rendered clip may pass 100 MB and need spl
 | `clips_work/EP25_N07.mp4` (53,224,661 bytes, md5 `6d5c6c8d2f28eb2f3fb19c63ff0c8919`) | `1cjDZJEYCITm_7E9VGQ_2jL2mflmd3ViC` |
 | `clips_work/EP25_N08.mp4` (60,834,036 bytes, md5 `5a7c8b68e9387f93e0f3877ab45ff03f`) | `1D53opiv3WdJyuf9sQTjjX_knVXoZhM5h` |
 | `clips_work/EP25_N09.mp4` (58,530,793 bytes, md5 `e4e1876b363c5d8f15bdbdaf6699ca3e`) | `1d8M7fgsdM4mtgSGZiGmHcXTpGJ2F550X` |
+| `clips_work/EP25_N10.mp4` (67,858,144 bytes, md5 `ee1e89ade9e14aa41798b1c96585c193`) | `1wpQLbWr3OquNizNfC8DQb0FNfsqPgzF-` |
 
 ## Restore after a wipe
 

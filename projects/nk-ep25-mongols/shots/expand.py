@@ -30,7 +30,7 @@ CAST = {
 }
 LOOK = {
  "G": ("the Mongol armies and Central Asia, 1219-1241", "Central Asia and the Afghan mountains in the early 13th century: Mongol horsemen in leather and iron lamellar armour, fur-trimmed hats and long robes, with composite bows and small sturdy horses, round felt tents; their opponents in mail shirts, pointed steel helmets and turbans; plain banners without symbols, " + NOPE),
- "D": ("the Delhi Sultanate, 1241-1311", "Delhi in the 13th and early 14th centuries: walls and halls of rubble masonry and red sandstone with pointed arches, Turkic nobles and soldiers in long belted robes, turbans and mail, horse archers, armoured war elephants, oil lamps and torches, plain banners without symbols, " + NOPE),
+ "D": ("the Delhi Sultanate, 1241-1311", "Delhi in the 13th and early 14th centuries: walls and halls of rubble masonry and red sandstone with pointed arches, Turkic nobles and soldiers in long belted robes, turbans and mail, horse archers, armoured war elephants, small open clay oil lamps and torches (no glass lanterns), plain banners without symbols, " + NOPE),
  "M": ("the Chagatai Mongols, around 1300", "Mongol horsemen of Central Asia around the year 1300: leather and iron lamellar armour, fur-trimmed hats and long robes, composite bows, small sturdy horses, round felt tents, plain banners without symbols, " + NOPE),
  "L": ("Lahore and the Punjab, winter 1241", "A walled city of fired brick on the flat Punjab plain in midwinter in the 13th century: brick ramparts and timber gates, narrow lanes and bazaars, cold mist, men in quilted cotton robes, shawls and turbans, plain banners without symbols, " + NOPE),
  "P": ("what a chronicler tells (painted)", "A scene as a court chronicler described it", TAIL_P),
