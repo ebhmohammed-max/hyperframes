@@ -1,20 +1,18 @@
-// EP25 animated maps (Kumari Kandam). Drawn from real map data, not generated:
-//   coastlines and the 200 m depth line are Natural Earth (film/maps/ocean.json, built by build_geo.mjs);
-//   everything imagined or estimated (the claimed continent, Sclater's land bridge, the Mauritia fragment, India's old position)
-//   is a hand-drawn shape, hatched or dashed, and the map says "திட்ட வடிவம்" (schematic) on screen.
-// The ice-age land is the shelf down to the 200 m line (the real fall was about 120 m; on this coast the two lines lie close together
-// because the shelf edge drops steeply) and is labelled "தோராயம்" (approximate). The rising sea is shown by shrinking that land back
-// towards today's coast at an even pace from every shore: a picture of the idea, not a depth-by-depth reconstruction.
-// A script line asks for a map with its fx field:  map: "claim" | "lemur" | "drift" | "mauritia" | "iceage" | "cape" | "rise" | "rise2" | "verdict1" | "verdict3"
+// EP25 animated maps (the Mongols and India). Drawn from real map data, not generated:
+//   coasts, the big lakes and the rivers are Natural Earth (film/maps/geo.json, built by build_geo.mjs).
+//   Everything estimated is hand-drawn and says so on screen: the extent of a state is a hatched shape with "திட்ட வடிவம்" (schematic),
+//   and a line of march is a smooth curve through a few known places with "பாதை தோராயம்" (route approximate).
+//   The place of the battle on the Indus in 1221 is not known exactly and is marked "தோராய இடம்".
+// A script line asks for a map with its fx field:  map: "<kind>"   (kinds: see SPEC at the end of this file)
 //   optional  mapFrom: n (appear at sentence n),  mapUntil: n (leave at sentence n),  mapLines: k (stay up through k lines; uu(j, i) = sentence i of the j-th of them)
 // The map covers the picture area between the black bars (y 104 … 976); tag, captions and number cards stay on top of it.
 import { readFileSync } from "node:fs";
 import { P, dPath, cam, K } from "./proj.mjs";
 
-const GEO = JSON.parse(readFileSync(new URL("./ocean.json", import.meta.url), "utf8"));
+const GEO = JSON.parse(readFileSync(new URL("./geo.json", import.meta.url), "utf8"));
 const r = (v) => Math.round(v * 1000) / 1000;
 const BAR = 104, VH = 1080 - 2 * BAR;
-const C = { deep: "#0a1c28", shallow: "#143746", land: "#3d4a45", coast: "#a3b3a8", shelf: "#b3975c", cream: "#f6efdc", gold: "#f3d48a", red: "#e0503f", halo: "rgba(5,12,18,0.92)", navy: "rgba(8,22,32,0.9)" };
+const C = { deep: "#0b1a24", shallow: "#143746", land: "#463f33", coast: "#b3a98e", river: "#4f8ea6", shelf: "#b3975c", cream: "#f6efdc", gold: "#f3d48a", red: "#e0503f", halo: "rgba(12,10,8,0.92)", navy: "rgba(8,22,32,0.86)" };
 const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 // ── drawing helpers ─────────────────────────────────────────────────────────────────────────────────────────────────────────
 /** Smooth open curve through base-px points (Catmull-Rom → cubic Béziers), with length and samples for the travelling head. */
@@ -92,6 +90,14 @@ export function buildMap({ id, kind, a0, a1, u, uu }) {
     const k = `${id}-h${++n}`;
     lay += `<path id="${k}" d="${dPath([H.ring])}" fill="${C.shallow}" stroke="rgba(246,239,220,0.4)" stroke-width="${px(2)}" stroke-dasharray="${px(8)} ${px(8)}"/>`;
     if (H.out != null) hide(`#${k}`, H.out, H.outDur ?? 0.8);
+  }
+  // lakes (the Caspian and Aral seas are lakes in this data) and rivers: a faint net of the large rivers, then the ones this map lights up
+  if (D.lakes && D.lakes.length) lay += `<path d="${dPath(D.lakes)}" fill="${C.shallow}" stroke="${C.coast}" stroke-width="${px(1.2)}" stroke-opacity="0.7"/>`;
+  if (GEO.rivers && S.net !== false) lay += `<path d="${[...GEO.rivers.net, ...Object.values(GEO.rivers.named).flat()].map((l) => dPath([l], false)).join("")}" fill="none" stroke="${C.river}" stroke-width="${px(S.netW ?? 1.6)}" stroke-linejoin="round" stroke-linecap="round" opacity="${S.netOp ?? 0.55}"/>`;
+  for (const Rv of S.rivers || []) {
+    const k = `${id}-r${++n}`;
+    top += `<path id="${k}" d="${GEO.rivers.named[Rv.name].map((l) => dPath([l], false)).join("")}" fill="none" stroke="${Rv.color || "#7cc4dc"}" stroke-width="${px(Rv.w ?? 4)}" stroke-linejoin="round" stroke-linecap="round" style="opacity:${Rv.at != null ? 0 : 1}"/>`;
+    if (Rv.at != null) show(`#${k}`, Rv.at, 0.6);
   }
   lay += `<use href="#${id}-L" fill="none" stroke="${C.coast}" stroke-width="${px(1.5)}" stroke-linejoin="round" opacity="0.9"/>`;
 
@@ -206,163 +212,236 @@ export const MAP_CSS = `
     .mp-dk { font-family: "NK Sans Tamil", sans-serif; font-weight: 700; paint-order: stroke; stroke: rgba(246,239,220,0.55); stroke-linejoin: round; }
     .mp-note { position: absolute; right: 60px; top: 26px; font: 500 26px/1.3 "NK Sans Tamil", sans-serif; color: rgba(217,226,220,0.5); }`;
 
+// ── places (lon, lat) ───────────────────────────────────────────────────────────────────────────────────────────────────────
+const DELHI = [77.21, 28.61], LAHORE = [74.34, 31.55], MULTAN = [71.47, 30.2], KABUL = [69.17, 34.53], GHAZNI = [68.42, 33.55], KANDAHAR = [65.71, 31.61];
+const PARWAN = [69.2, 35.0], INDUS1221 = [72.25, 33.8]; // the 1221 battle: near Nilab or near Kalabagh, not settled; drawn between and marked approximate
+const SAMARKAND = [66.97, 39.65], BUKHARA = [64.42, 39.77], KIEV = [30.52, 50.45], BAGHDAD = [44.4, 33.33], HANGZHOU = [120.15, 30.27], BEIJING = [116.4, 39.9];
+const CHITTOR = [74.65, 24.88], WARANGAL = [79.59, 17.97], DEVAGIRI = [75.21, 19.94], DWARA = [76.0, 13.21], MADURAI = [78.12, 9.92];
+const AMROHA = [78.47, 28.9], KILI = [77.2, 28.82], PANIPAT = [76.97, 29.39], DIPALPUR = [73.52, 30.67], PESHAWAR = [71.58, 34.01], SAMANA = [76.19, 30.15], BHATINDA = [74.95, 30.21], SUNAM = [75.8, 30.13];
 // ── hand-drawn shapes (lon, lat): all schematic ─────────────────────────────────────────────────────────────────────────────
-// the continent of the popular 20th-century maps: from the Cape south, west to Madagascar, east to Australia
-const CLAIM = [[77.5, 8.0], [82, 5.5], [88, 1], [97, -6], [108, -15], [113, -24], [108, -31], [92, -35], [72, -35.5], [56, -33], [47, -28], [44, -18], [48, -8], [58, -1], [68, 4], [74, 7]];
-// Sclater's land bridge of 1864: Madagascar to the tip of India and Sri Lanka
-const BRIDGE = [[49.5, -12.5], [53, -8.5], [61, -2.5], [69, 3.5], [75, 8], [78, 9], [81, 6.5], [77, 0.5], [69, -6.5], [60, -14], [52, -20.5], [49, -18]];
-// the buried fragment under Mauritius (about a quarter of Madagascar's area, shape unknown)
-const MAURITIA = [[56.9, -21.2], [58.3, -20.8], [59.3, -18], [60.0, -15], [59.0, -14.2], [57.8, -16.5], [56.6, -19.5]];
-// the Indian plate's land today (India south of the Himalaya, Bangladesh, Sri Lanka)
-const INDIA = [[67.2, 23.6], [70.2, 28], [73.3, 31.6], [75.5, 33.6], [78.8, 31.4], [81, 30], [84, 28.3], [88, 27.4], [89.6, 26.4], [92.2, 26.1], [92.6, 22], [91.6, 20.8], [88, 20.4], [84.5, 17], [82.8, 5.4], [79, 5], [76.3, 7.4], [72, 18.4], [69.4, 20.3], [67.2, 22.4]];
-const MADA = [[42.5, -11], [51.5, -11], [51.5, -26.5], [42.5, -26.5]];
-const HIMALAYA = [[73.8, 34.2], [77, 32.2], [80.2, 30.1], [84, 28.3], [88, 27.5], [92, 27.8], [95.2, 28.6]];
-const CAPE = [77.55, 8.08], RAMES = [79.31, 9.29], MANNAR = [79.9, 8.98], MAURITIUS = [57.55, -20.25];
-const SOUTH = { view: "south", at: [79.6, 9.6], z: 9.5, z1: 9.8 };
-const FULL = 15; // stroke width (base px: 0.75° each side of the coast) that covers the whole shelf
-const PALK = [[79.0, 10.45], [79.9, 10.4], [80.45, 9.9], [80.15, 9.3], [79.98, 8.88], [79.6, 8.88], [79.2, 9.12], [78.85, 9.25], [78.85, 9.9]];
+const KHWAREZM = [[50, 37], [53, 42], [58, 44.5], [64, 44], [69, 42], [72, 38], [70.5, 33.5], [66, 29.5], [61, 26.5], [55, 27], [50, 30], [47, 34]];
+const YUAN = [[92, 48], [105, 53], [120, 53], [128, 46], [122, 38], [121, 30], [115, 23], [108, 22], [100, 24], [98, 30], [92, 36], [88, 44]];
+const ILKHAN = [[38, 38], [45, 41], [52, 40], [58, 38], [62, 36.5], [63, 31], [61, 26], [55, 26.5], [49, 29.5], [44, 31], [40, 34]];
+const HORDE = [[28, 48], [32, 54], [45, 57], [60, 56], [72, 53], [70, 47], [60, 45], [52, 44.5], [47, 44], [40, 45.5], [33, 45.5]];
+const CHAGATAI = [[62, 42], [68, 45], [78, 46.5], [86, 45], [87, 40], [80, 37], [73, 36.5], [70.5, 34], [67, 33], [64, 36.5]];
+const WEST_PUNJAB = [[70.2, 34.2], [73.2, 33.9], [74.9, 32.6], [75.1, 31.6], [74.2, 30.6], [72.6, 30.9], [71.6, 31.6], [70.4, 32.6]];
+const F1 = "rgba(224,80,63,0.30)", F2 = "rgba(243,212,138,0.26)", F3 = "rgba(124,196,220,0.24)", F4 = "rgba(170,200,130,0.24)";
+const PUNJAB = { at: [73.6, 30.5], z: 13.5 };   // 65–82°E, 27.3–33.7°N; Delhi clear of the captions
+const WIDE = { at: [78, 37], z: 2.25, netOp: 0.4 }; // 27–129°E, 17.6–56.4°N
+
+const four = (t) => ({
+  ...WIDE, note: "திட்ட வடிவம்",
+  blobs: [
+    { pts: YUAN, fill: F2, stroke: C.gold, at: t.china, dim: t.dim },
+    { pts: ILKHAN, fill: F3, stroke: "#7cc4dc", at: t.iran, dim: t.dim },
+    { pts: HORDE, fill: F4, stroke: "#aac882", at: t.russia, dim: t.dim },
+    { pts: CHAGATAI, fill: F1, stroke: C.red, at: t.mid },
+  ],
+  dots: [{ ll: DELHI, r: 8, color: C.gold, pulse: true }],
+  labels: [
+    { ll: [108, 37], text: "சீனா", size: 40, cls: "mp-big", at: t.china, out: t.dim },
+    { ll: [51.5, 33.5], text: "ஈரான்", size: 36, cls: "mp-big", at: t.iran, out: t.dim },
+    { ll: [50, 51], text: "ரஷ்யா", size: 38, cls: "mp-big", at: t.russia, out: t.dim },
+    { ll: [75, 41.5], text: "மத்திய ஆசியா", size: 36, cls: "mp-big", at: t.mid },
+    { ll: DELHI, text: "டெல்லி", size: 32, dx: 16, dy: 12, anchor: "start", fill: C.gold },
+  ],
+});
 
 const SPEC = {
-  // N02 line 0: "You will have seen a map of a great land spread across the whole Indian Ocean."
-  claim: ({ a0 }) => ({
-    at: [80, -8], z: 1.5,
-    note: "திட்ட வடிவம்",
-    legend: [{ hatch: true, text: "பிற்கால வரைபடங்கள் காட்டற நிலம்", at: a0 + 1.0 }],
-    blobs: [{ pts: CLAIM, at: a0 + 0.5, dur: 1.4 }],
-    dots: [{ ll: CAPE, r: 6, color: C.gold, pulse: true }],
+  // N02 line 2: "See what happened elsewhere in these years. Kiev fell. Baghdad fell. China fell."
+  falls: ({ a0, a1, u }) => ({
+    ...WIDE,
+    dots: [{ ll: KIEV, r: 8, color: C.red, at: u(1) }, { ll: BAGHDAD, r: 8, color: C.red, at: u(2) }, { ll: HANGZHOU, r: 8, color: C.red, at: u(3) }, { ll: DELHI, r: 8, color: C.gold, pulse: true }],
     labels: [
-      { ll: [78.5, 15.5], text: "இந்தியா", size: 34, cls: "mp-big" },
-      { ll: [35, -9], text: "ஆப்பிரிக்கா", size: 32, cls: "mp-big", op: 0.8 },
-      { ll: [126, -25], text: "ஆஸ்திரேலியா", size: 30, cls: "mp-big", op: 0.8 },
-      { ll: [80, -15], text: "குமரிக்கண்டம்?", size: 58, cls: "mp-big", fill: C.gold, at: a0 + 1.3 },
+      { ll: KIEV, text: "கீவ் · 1240", size: 40, dx: 16, dy: 14, anchor: "start", cls: "mp-big", at: u(1) },
+      { ll: BAGHDAD, text: "பாக்தாத் · 1258", size: 40, dy: 52, cls: "mp-big", at: u(2) },
+      { ll: HANGZHOU, text: "தென் சீனா · 1279", size: 40, dx: -20, dy: 52, cls: "mp-big", anchor: "end", at: u(3) },
+      { ll: [103, 47], text: "மங்கோலியா", size: 34, cls: "mp-big", op: 0.75 },
+      { ll: DELHI, text: "டெல்லி", size: 34, dx: 18, dy: 12, anchor: "start", fill: C.gold },
     ],
   }),
-  // N06 lines 2–3: lemurs in Madagascar, lorises in India and Sri Lanka, 4,000 km of sea; Sclater's sunken land between them
-  lemur: ({ a0, a1, uu }) => ({
-    at: [66, -4], z: 1.6,
-    note: "திட்ட வடிவம்",
-    heads: [{ html: `1864<span>ஸ்க்லேட்டரின் ஊகம்</span>`, at: uu(1, 1) }],
-    areas: [{ ring: MADA, fill: C.gold, at: a0 + 0.4 }, { ring: INDIA, fill: C.gold, at: uu(0, 0) + 1.6 }],
-    lines: [{ pts: [[49.6, -12.6], [63, -1.5], [77.2, 8.0]], stroke: C.cream, w: 4, dash: [14, 10], at: uu(0, 2), dur: 1.5 }],
-    blobs: [{ pts: BRIDGE, at: uu(1, 2), dur: 1.6, unfill: uu(1, 3) + 0.8 }],
+  // N03 line 1, first sentence: "Khwarezm is today's Iran, Uzbekistan and Afghanistan."
+  khwarezm: ({ a0 }) => ({
+    at: [61, 36], z: 4.4, note: "திட்ட வடிவம்",
+    blobs: [{ pts: KHWAREZM, at: a0 + 0.3, dur: 0.8 }],
+    dots: [{ ll: SAMARKAND, r: 6 }, { ll: BUKHARA, r: 6 }],
     labels: [
-      { ll: [52, -24.5], text: "மடகாஸ்கர் · லெமூர்", size: 30, anchor: "start", at: a0 + 0.4 },
-      { ll: [79, 17.2], text: "இந்தியா, இலங்கை · தேவாங்கு", size: 30, at: uu(0, 0) + 1.6 },
-      { ll: [61.5, 2.5], text: "4,000 கி.மீ கடல்", size: 34, fill: C.gold, at: uu(0, 2) + 0.6, out: uu(1, 2) - 0.3, outDur: 0.4 },
-      { ll: [64, -4], text: "மூழ்கின நிலம்?", size: 40, cls: "mp-big", fill: C.gold, at: uu(1, 2) + 1.0 },
-      { ll: [29, -4], text: "ஆப்பிரிக்கா", size: 30, cls: "mp-big", op: 0.7 },
+      { ll: [58.5, 37.6], text: "குவாரெஸ்ம் பேரரசு", size: 46, cls: "mp-big", fill: C.gold, at: a0 + 0.5 },
+      { ll: [54.5, 32.3], text: "ஈரான்", size: 30, op: 0.8 }, { ll: [62.5, 42.2], text: "உஸ்பெகிஸ்தான்", size: 28, op: 0.8 }, { ll: [65.5, 33.2], text: "ஆப்கானிஸ்தான்", size: 28, op: 0.8 },
+      { ll: SAMARKAND, text: "சமர்கண்ட்", size: 26, dx: 12, dy: 9, anchor: "start", cls: "mp-c" }, { ll: BUKHARA, text: "புகாரா", size: 26, dx: -12, dy: -10, anchor: "end", cls: "mp-c" },
+      { ll: [77.5, 29.5], text: "இந்தியா", size: 32, cls: "mp-big", op: 0.75 },
     ],
   }),
-  // N13 lines 3–4: India leaves Madagascar about 88 million years ago, runs north, meets Asia about 50 million years ago
-  drift: ({ a0, a1, uu }) => ({
-    at: [74, 1], z: 1.18, z1: 1.21,
-    note: "திட்ட வடிவம்",   // kept short: the longer note ("Africa held fixed") ran under the இமயமலை label
-    heads: [{ html: `8.8 கோடி<span>வருஷம் முன்னாடி</span>`, at: uu(0, 1) }, { html: `5 கோடி<span>வருஷம் முன்னாடி</span>`, at: uu(1, 2) }],
-    legend: [{ color: C.shelf, text: "இந்தியா", at: a0 + 0.5 }],
-    holes: [{ ring: INDIA, out: uu(1, 2) + 1.2 }],
-    movers: [{ ring: INDIA, centre: [79, 20], rot: 35, anchor: [75, 14], to: [51.6, -17.5], keys: [[uu(0, 2), 0], [uu(1, 2) + 1.6, 1]] }],
-    outlines: [{ ring: HIMALAYA, open: true, stroke: C.cream, w: 7, at: uu(1, 3) + 0.6 }],
+  // N03 line 5, from sentence 2: Jalal al-Din goes south towards the Indus; the khan follows
+  chase: ({ a0, a1 }) => ({
+    at: [70.6, 33.2], z: 13, note: "பாதை தோராயம்",
+    heads: [{ html: `1221<span>பர்வான் → சிந்து நதி</span>`, at: a0 + 0.3 }],
+    rivers: [{ name: "indus", w: 5 }],
+    lines: [
+      { pts: [PARWAN, [68.9, 34.3], GHAZNI, [70.3, 33.5], INDUS1221], stroke: C.cream, w: 5, dash: [14, 10], at: a0 + 0.5, dur: 2.2 },
+      { pts: [[67.6, 35.9], [68.7, 34.9], [68.9, 33.9], [70.4, 33.75], INDUS1221], stroke: C.red, w: 6, at: a0 + 2.6, dur: 2.4 },
+    ],
+    dots: [{ ll: PARWAN, r: 7 }, { ll: GHAZNI, r: 5 }, { ll: INDUS1221, r: 9, color: C.gold, pulse: true, at: a0 + 2.6 }],
     labels: [
-      { ll: [42, -27.5], text: "மடகாஸ்கர்", size: 26, anchor: "end" },
-      { ll: [28, -3], text: "ஆப்பிரிக்கா", size: 32, cls: "mp-big", op: 0.8 },
-      { ll: [108, 24.5], text: "ஆசியா", size: 36, cls: "mp-big", op: 0.8 },
-      { ll: [86.5, 31.2], text: "இமயமலை", size: 32, fill: C.gold, anchor: "start", at: uu(1, 3) + 0.9 },
+      { ll: PARWAN, text: "பர்வான்", size: 30, dx: 14, dy: -12, anchor: "start" }, { ll: GHAZNI, text: "கஜினி", size: 26, dx: -12, dy: 22, anchor: "end", cls: "mp-c" },
+      { ll: [72.9, 32.3], text: "சிந்து நதி", size: 28, fill: "#9fd6ea", anchor: "start" },
+      { ll: INDUS1221, text: "தோராய இடம்", size: 24, dx: 16, dy: -14, anchor: "start", cls: "mp-c", at: a0 + 2.8 },
+      { ll: [76.4, 31.7], text: "இந்தியா", size: 36, cls: "mp-big", op: 0.8 }, { ll: [70.4, 35.9], text: "இந்துகுஷ் மலை", size: 24, cls: "mp-c", op: 0.7 },
+    ],
+    legend: [{ color: C.cream, text: "ஜலாலுதீன்", at: a0 + 0.5, bg: true }, { color: C.red, text: "செங்கிஸ் கான்", at: a0 + 2.6, bg: true }],
+  }),
+  // N04 line 3 (second sentence) to line 4 sentence 2: about 20,000 horsemen cross; Multan besieged
+  multan: ({ a0, a1, uu }) => ({
+    at: [73.2, 31.2], z: 12, sy: 380, note: "பாதை தோராயம்",
+    rivers: [{ name: "indus", w: 5 }],
+    lines: [{ pts: [INDUS1221, [72.4, 32.6], [71.9, 31.3], MULTAN], stroke: C.red, w: 6, at: a0 + 0.4, dur: 2.4 }],
+    dots: [{ ll: INDUS1221, r: 6 }, { ll: MULTAN, r: 9, color: C.red, pulse: true, at: uu(1, 0) }, { ll: LAHORE, r: 5 }, { ll: DELHI, r: 8, color: C.gold }],
+    labels: [
+      { ll: [72.9, 32.9], text: "சுமார் 20,000 குதிரை வீரர்கள்", size: 28, anchor: "start", fill: C.red, at: a0 + 1.0 },
+      { ll: MULTAN, text: "முல்தான்", size: 36, dx: 18, dy: 12, anchor: "start", cls: "mp-big", at: a0 + 2.2 },
+      { ll: LAHORE, text: "லாகூர்", size: 26, dx: 12, dy: -10, anchor: "start", cls: "mp-c" },
+      { ll: DELHI, text: "டெல்லி", size: 34, dx: -16, dy: -14, anchor: "end", fill: C.gold },
+      { ll: [69.6, 30.9], text: "சிந்து நதி", size: 26, fill: "#9fd6ea", anchor: "end" },
     ],
   }),
-  // N14 lines 3–4: the fragment buried under Mauritius; about a quarter of Madagascar
-  mauritia: ({ a0, uu }) => ({
-    at: [62, -10], z: 2.0,   // centre moved south so Mauritius and its label sit above the captions
-    note: "அளவு, வடிவம்: திட்டம்",
-    legend: [{ hatch: true, text: "கடல் தரைக்கு அடியில புதைஞ்ச கண்டத் துண்டு", at: uu(0, 1) + 0.6 }],
-    blobs: [{ pts: MAURITIA, at: uu(0, 1), dur: 1.2 }],
-    areas: [{ ring: MADA, fill: C.gold, op: 0.55, at: uu(1, 1) }],
-    dots: [{ ll: MAURITIUS, r: 7, color: C.gold, pulse: true }],
+  // N08 line 3, from sentence 1: the western half of the Punjab under Mongol control; the frontier on the Beas
+  frontier: ({ a0, a1, u }) => ({
+    ...PUNJAB, note: "திட்ட வடிவம்",
+    rivers: [{ name: "indus", w: 4, color: "#5f9fb6" }, { name: "beas", w: 7, color: C.gold, at: u(2) }],
+    blobs: [{ pts: WEST_PUNJAB, fill: F1, stroke: C.red, at: a0 + 0.3, dur: 0.8 }],
+    dots: [{ ll: LAHORE, r: 7, color: "#9a9288" }, { ll: MULTAN, r: 6 }, { ll: DELHI, r: 9, color: C.gold, pulse: true }],
     labels: [
-      { ll: MAURITIUS, text: "மொரீஷியஸ்", size: 28, anchor: "start", dx: 16, dy: 34, cls: "mp-c" },
-      { ll: [61, -17], text: "மொரீஷியா", size: 40, cls: "mp-big", fill: C.gold, anchor: "start", at: uu(0, 3) },
-      { ll: [48.5, -10.4], text: "மடகாஸ்கர்", size: 30 },
-      { ll: [78.6, 9.2], text: "இந்தியா", size: 32, cls: "mp-big", op: 0.85 },
-      { ll: [35, -6], text: "ஆப்பிரிக்கா", size: 30, cls: "mp-big", op: 0.7 },
+      { ll: [72.4, 32.4], text: "மங்கோலியர் பிடி", size: 36, cls: "mp-big", fill: "#f0a79c", at: a0 + 0.5 },
+      { ll: LAHORE, text: "லாகூர்", size: 28, dx: -12, dy: -12, anchor: "end" }, { ll: MULTAN, text: "முல்தான்", size: 26, dx: -12, dy: 24, anchor: "end", cls: "mp-c" },
+      { ll: DELHI, text: "டெல்லி", size: 38, dx: 16, dy: 14, anchor: "start", cls: "mp-big", fill: C.gold },
+      { ll: [76.4, 32.25], text: "பியாஸ் நதி", size: 30, anchor: "start", fill: C.gold, at: u(2) },
     ],
   }),
-  // N15 lines 4–6: the map of south India 20,000 years ago; then in to Palk Strait (dry land); then the Gulf of Mannar
-  iceage: ({ a0, uu }) => ({
-    ...SOUTH,
-    cams: [{ at: [79.75, 9.25], z: 30, t: uu(1, 0) + 0.2, dur: 1.8 }, { at: [79.05, 8.75], z: 19, t: uu(2, 0) - 0.3, dur: 1.8 }],
-    heads: [{ html: `20,000<span>வருஷம் முன்னாடி</span>`, at: a0 + 0.3, out: uu(2, 0) - 0.5 }],   // the 36,000 sq km stat card takes this corner on line 6
-    legend: [{ color: C.shelf, text: "அப்போ வெளிய இருந்த நிலம் (தோராயம்)", at: a0 + 1.4, out: uu(2, 0) - 0.5 }, { color: C.land, text: "இன்னிக்கு இருக்கற நிலம்", at: a0 + 1.6, out: uu(2, 0) - 0.5 }],
-    shelf: { from: 0, steps: [{ to: FULL, at: a0 + 0.5, dur: 2.6, ease: "power1.out" }] },
-    dots: [{ ll: RAMES, r: 7, zz: 30, at: uu(1, 3) }, { ll: MANNAR, r: 7, zz: 30, at: uu(1, 3) + 0.5 }],
-    lines: [{ pts: [RAMES, [79.6, 9.17], MANNAR], stroke: C.halo, w: 5, dash: [12, 9], zz: 30, at: uu(1, 3) + 0.3, dur: 1.4 }],
+  // N10 line 2, from sentence 1: Balban's line of forts; the wall of Lahore rebuilt
+  forts: ({ a0, a1, u }) => ({
+    ...PUNJAB, note: "திட்ட வடிவம்",
+    heads: [{ html: `பால்பன்<span>கோட்டை வரிசை</span>`, at: a0 + 0.3 }],
+    rivers: [{ name: "indus", w: 4, color: "#5f9fb6" }, { name: "beas", w: 5, color: "#7cc4dc" }],
+    blobs: [{ pts: WEST_PUNJAB, fill: F1, stroke: C.red, op: 0.7 }],
+    lines: [{ pts: [MULTAN, DIPALPUR, BHATINDA, SUNAM, SAMANA], stroke: C.gold, w: 5, dash: [12, 9], at: a0 + 0.4, dur: 2.0 }],
+    dots: [
+      ...[MULTAN, DIPALPUR, BHATINDA, SUNAM, SAMANA].map((ll, i) => ({ ll, r: 8, color: C.gold, at: u(2) + i * 0.3 })),
+      { ll: LAHORE, r: 9, color: C.gold, pulse: true, at: u(4) }, { ll: DELHI, r: 9, color: C.cream },
+    ],
     labels: [
-      { ll: [78.2, 11.1], text: "தமிழ்நாடு", size: 34, cls: "mp-big", op: 0.85, out: uu(1, 0), outDur: 0.5 },
-      { ll: [80.75, 7.75], text: "இலங்கை", size: 32, cls: "mp-big", op: 0.85, out: uu(1, 0), outDur: 0.5 },
-      { ll: [79.75, 9.75], text: "பாக் நீரிணை: முழுக்க தரை", size: 34, zz: 30, fill: C.halo, cls: "mp-dk", at: uu(1, 1), out: uu(2, 0) - 0.4, outDur: 0.4 },
-      { ll: RAMES, text: "ராமேஸ்வரம்", size: 30, zz: 30, anchor: "end", dx: -16, dy: -10, at: uu(1, 3), out: uu(2, 0) - 0.4, outDur: 0.4 },
-      { ll: MANNAR, text: "மன்னார்", size: 30, zz: 30, anchor: "start", dx: 16, dy: 30, at: uu(1, 3) + 0.5, out: uu(2, 0) - 0.4, outDur: 0.4 },
-      { ll: [80.6, 8.55], text: "இலங்கை", size: 34, zz: 30, cls: "mp-big", op: 0.9, at: uu(1, 0) + 1.6, out: uu(2, 0) - 0.4, outDur: 0.4 },
-      { ll: [77.9, 9.2], text: "தமிழ்நாடு", size: 34, zz: 30, cls: "mp-big", op: 0.9, at: uu(1, 0) + 1.6, out: uu(2, 0) - 0.4, outDur: 0.4 },
-      { ll: [78.85, 8.55], text: "மன்னார் வளைகுடா", size: 34, zz: 19, at: uu(2, 0) + 1.2 },
-      { ll: [80.7, 7.9], text: "இலங்கை", size: 34, zz: 19, cls: "mp-big", op: 0.9, at: uu(2, 0) + 1.2 },
-      { ll: [77.5, 8.95], text: "தமிழ்நாடு", size: 34, zz: 19, cls: "mp-big", op: 0.9, at: uu(2, 0) + 1.2 },   // below the stat card
+      { ll: MULTAN, text: "முல்தான்", size: 26, dx: -12, dy: 26, anchor: "end", cls: "mp-c", at: u(2) }, { ll: DIPALPUR, text: "திபால்பூர்", size: 26, dy: 34, cls: "mp-c", at: u(2) + 0.3 },
+      { ll: SAMANA, text: "சமானா", size: 26, dx: 12, dy: -12, anchor: "start", cls: "mp-c", at: u(2) + 1.2 },
+      { ll: LAHORE, text: "லாகூர்", size: 34, dx: -14, dy: -14, anchor: "end", cls: "mp-big", fill: C.gold, at: u(4) },
+      { ll: DELHI, text: "டெல்லி", size: 38, dx: 16, dy: 14, anchor: "start", cls: "mp-big" },
     ],
   }),
-  // N16 lines 0–1: the Cape was not a shore; Wadge Bank runs about 80 km south
-  cape: ({ a0, uu }) => ({
-    view: "south", at: [77.75, 7.72], z: 46, z1: 47.5,
-    heads: [{ html: `20,000<span>வருஷம் முன்னாடி</span>`, at: a0 + 0.3 }],
-    legend: [{ color: C.shelf, text: "அப்போ வெளிய இருந்த நிலம் (தோராயம்)", at: a0 + 0.6 }],
-    shelf: { from: FULL },
-    dots: [{ ll: CAPE, r: 8, color: C.cream, pulse: true }],
-    lines: [{ pts: [[77.55, 8.05], [77.55, 7.36]], stroke: C.halo, w: 5, dash: [12, 8], at: uu(0, 5), dur: 1.2 }],
+  // N10 line 5: the empire breaks into four: China, Iran, Russia, Central Asia; only one piece faces India
+  four: ({ u }) => four({ china: u(2), iran: u(3), russia: u(4), mid: u(5), dim: u(6) + 0.6 }),
+  // N21 line 3, from sentence 2: the third reason
+  four2: ({ a0, u }) => four({ china: a0 + 0.3, iran: a0 + 0.3, russia: a0 + 0.3, mid: a0 + 0.3, dim: u(3) + 0.4 }),
+  // N12 lines 4–5: 1299, Qutlugh Khwaja marches straight for Delhi and touches nothing on the way
+  march: ({ a0, a1, u, uu }) => ({
+    at: [72.6, 31.4], z: 10.5, sy: 400, note: "பாதை தோராயம்",
+    heads: [{ html: `1299<span>குத்லுக் குவாஜா</span>`, at: a0 + 0.3 }],
+    rivers: [{ name: "indus", w: 4, color: "#5f9fb6" }],
+    lines: [{ pts: [[66.6, 36.4], [68.2, 35.4], KABUL, PESHAWAR, [73.2, 32.9], [75.2, 31.0], [76.5, 29.7], KILI], stroke: C.red, w: 7, at: u(1), dur: Math.max(3, uu(1, 0) - u(1) - 0.4), ease: "power1.inOut" }],
+    dots: [{ ll: LAHORE, r: 5 }, { ll: MULTAN, r: 5 }, { ll: SAMANA, r: 5 }, { ll: DIPALPUR, r: 5 }, { ll: DELHI, r: 10, color: C.gold, pulse: true }],
     labels: [
-      { ll: CAPE, text: "கன்னியாகுமரி", size: 34, dy: -26 },
-      { ll: [77.2, 7.66], text: "வாட்ஜ் பேங்க்", size: 36, cls: "mp-dk", fill: C.halo, anchor: "end", at: uu(0, 3) },
-      { ll: [77.6, 7.72], text: "80 கி.மீ", size: 32, cls: "mp-dk", fill: C.halo, anchor: "start", at: uu(0, 5) + 0.5 },
-      { ll: [78.75, 7.6], text: "இந்தியப் பெருங்கடல்", size: 34, cls: "mp-sea" },   // was at 7.0, behind the captions
+      { ll: LAHORE, text: "லாகூர்", size: 24, dx: -10, dy: 24, anchor: "end", cls: "mp-c" }, { ll: MULTAN, text: "முல்தான்", size: 24, dx: -10, dy: 24, anchor: "end", cls: "mp-c" },
+      { ll: DELHI, text: "டெல்லி", size: 42, dx: 18, dy: 16, anchor: "start", cls: "mp-big", fill: C.gold },
     ],
   }),
-  // N16 lines 3–4: the ice melts, the sea climbs; about 14,600 years ago, 20 m in under 500 years
-  rise: ({ a0, a1, uu }) => ({
-    ...SOUTH,
-    heads: [{ html: `20,000<span>வருஷம் முன்னாடி</span>`, at: a0 + 0.3, out: uu(1, 1) - 0.5 }],   // the "20 m" stat card (line 4) takes this corner and carries the 14,600 date
-    legend: [{ color: C.shelf, text: "கடல் இன்னும் மூடாத நிலம் (தோராயம்)", at: a0 + 0.6, out: uu(1, 1) - 0.5 }],
-    shelf: { from: FULL, keep: { ring: PALK }, steps: [{ to: 10, at: uu(0, 1), dur: uu(1, 1) - uu(0, 1) }, { to: 6, at: uu(1, 1) + 0.3, dur: 3.2, ease: "power2.inOut" }, { to: 5, at: uu(1, 1) + 3.6, dur: Math.max(0.5, a1 - uu(1, 1) - 4.2), ease: "none" }] },
-    labels: [{ ll: [78.0, 10.1], text: "தமிழ்நாடு", size: 34, cls: "mp-big", op: 0.85 }, { ll: [80.75, 7.75], text: "இலங்கை", size: 32, cls: "mp-big", op: 0.85 }],   // Tamil Nadu label kept below the stat card
-  }),
-  // N16 line 6: about 7,000 years ago the sea is near today's level; Palk Strait fills; Sri Lanka is an island
-  rise2: ({ a0, a1, u }) => ({
-    ...SOUTH,
-    heads: [{ html: `7,000<span>வருஷம் முன்னாடி</span>`, at: a0 + 0.3 }],
-    shelf: { from: 5, keep: { ring: PALK, out: u(1), dur: Math.max(1, u(2) - u(1)) }, steps: [{ to: 1.2, at: a0 + 0.3, dur: Math.max(1, u(1) - a0 - 0.3) }, { to: 0, at: u(1), dur: Math.max(1, u(2) - u(1)) }] },
+  // N15 lines 0–1: 1303, the sultan at Chittor, a second army gone to Warangal; Delhi empty; Targhi sets out
+  empty: ({ a0, a1, u, uu }) => ({
+    at: [76.5, 24.6], z: 4.2, sy: 400, note: "பாதை தோராயம்",
+    heads: [{ html: `1303`, at: a0 + 0.3 }],
+    lines: [
+      { pts: [DELHI, [75.6, 26.9], CHITTOR], stroke: C.cream, w: 5, dash: [12, 9], at: u(2), dur: 1.4 },
+      { pts: [DELHI, [79.2, 24.5], [79.9, 21], WARANGAL], stroke: C.cream, w: 5, dash: [12, 9], at: u(3), dur: 1.8 },
+      { pts: [[66.8, 36.2], KABUL, PESHAWAR, [74.4, 31.8], DELHI], stroke: C.red, w: 7, at: uu(1, 1), dur: 2.6 },
+    ],
+    dots: [{ ll: DELHI, r: 10, color: C.gold, pulse: true }, { ll: CHITTOR, r: 7, at: u(2) }, { ll: WARANGAL, r: 7, at: u(3) }],
     labels: [
-      { ll: [78.2, 11.1], text: "தமிழ்நாடு", size: 34, cls: "mp-big", op: 0.85 },
-      { ll: [80.75, 7.75], text: "இலங்கை", size: 32, cls: "mp-big", op: 0.85 },
-      { ll: [79.75, 9.85], text: "பாக் நீரிணை", size: 28, at: u(1) + 0.8 },
+      { ll: DELHI, text: "டெல்லி", size: 40, dx: 18, dy: -14, anchor: "start", cls: "mp-big", fill: C.gold },
+      { ll: CHITTOR, text: "சித்தோர் · சுல்தான்", size: 30, dx: -14, dy: 12, anchor: "end", at: u(2) + 0.8 },
+      { ll: WARANGAL, text: "வாரங்கல் · ரெண்டாவது படை", size: 30, dx: 14, dy: 12, anchor: "start", at: u(3) + 1.0 },
+      { ll: [71.6, 31.6], text: "தரகாய்", size: 32, anchor: "end", fill: "#f0a79c", at: uu(1, 1) + 0.6 },
     ],
   }),
-  // N21 line 1: the continent, struck out
-  verdict1: ({ a0, u }) => ({
-    at: [80, -8], z: 1.5,
-    note: "திட்ட வடிவம்",
-    blobs: [{ pts: CLAIM, dim: u(3) + 0.8 }],
-    cross: [{ ll: [80, -14], w: 560, h: 420, sw: 22, at: u(3) }],
+  // N18 line 0 (from sentence 3) and line 1: 1305, along the foot of the Himalaya into the Ganga plain
+  foothills: ({ a0, a1, uu }) => ({
+    at: [75.6, 30.5], z: 13, note: "பாதை தோராயம்",
+    heads: [{ html: `1305<span>மலை அடிவாரம் வழியா</span>`, at: a0 + 0.3 }],
+    rivers: [{ name: "ganga", w: 5 }, { name: "yamuna", w: 4, color: "#5f9fb6" }],
+    lines: [{ pts: [[70.6, 33.9], [72.8, 33.3], [74.9, 32.3], [76.5, 31.0], [77.6, 30.2], [78.2, 29.6], AMROHA], stroke: C.red, w: 7, at: a0 + 0.6, dur: Math.max(3, uu(1, 1) - a0), ease: "power1.inOut" }],
+    dots: [{ ll: DELHI, r: 10, color: C.gold }, { ll: AMROHA, r: 9, color: C.red, pulse: true, at: uu(1, 2) }, { ll: LAHORE, r: 5 }],
     labels: [
-      { ll: [78.5, 15.5], text: "இந்தியா", size: 34, cls: "mp-big" },
-      { ll: [35, -9], text: "ஆப்பிரிக்கா", size: 32, cls: "mp-big", op: 0.8 },
-      { ll: [126, -25], text: "ஆஸ்திரேலியா", size: 30, cls: "mp-big", op: 0.8 },
+      { ll: DELHI, text: "டெல்லி", size: 40, dx: -18, dy: 16, anchor: "end", cls: "mp-big", fill: C.gold },
+      { ll: AMROHA, text: "அம்ரோஹா", size: 32, dx: 16, dy: 14, anchor: "start", at: uu(1, 2) },
+      { ll: [79.6, 31.2], text: "இமயமலை", size: 32, cls: "mp-big", op: 0.7 }, { ll: [80.3, 27.9], text: "கங்கை சமவெளி", size: 28, cls: "mp-c", fill: "#9fd6ea" },
+      { ll: LAHORE, text: "லாகூர்", size: 24, dx: -10, dy: 24, anchor: "end", cls: "mp-c" },
     ],
   }),
-  // N21 line 3: the land the sea took, kept
-  verdict3: ({ a0, u }) => ({
-    ...SOUTH,
-    legend: [{ color: C.gold, text: "கடல் கொண்ட நிலம் (தோராயம்)", at: a0 + 0.8, out: u(4) - 0.5, bg: true }],   // bg: a dark plate, the row runs onto the gold land;   // the verdict card takes this corner
-    shelf: { from: 0, color: C.gold, steps: [{ to: FULL, at: a0 + 0.4, dur: 2.2, ease: "power2.out" }] },
-    dots: [{ ll: CAPE, r: 6, pulse: true }],
+  // N19 line 5, from sentence 1: Ghazi Malik raids across the frontier year after year: Kabul, Ghazni, Kandahar
+  raids: ({ a0, a1, u }) => ({
+    at: [71, 31.8], z: 10.5, sy: 390, note: "பாதை தோராயம்",
+    rivers: [{ name: "indus", w: 4, color: "#5f9fb6" }],
+    lines: [
+      { pts: [DIPALPUR, [71.8, 32.6], PESHAWAR, KABUL], stroke: C.gold, w: 6, at: u(2), dur: 1.0 },
+      { pts: [DIPALPUR, [71.2, 31.9], [69.6, 32.9], GHAZNI], stroke: C.gold, w: 6, at: u(3), dur: 1.0 },
+      { pts: [DIPALPUR, [70.4, 30.4], [68, 30.6], KANDAHAR], stroke: C.gold, w: 6, at: u(4), dur: 1.0 },
+    ],
+    dots: [{ ll: DIPALPUR, r: 9, color: C.gold }, { ll: KABUL, r: 8, color: C.red, at: u(2) + 0.6 }, { ll: GHAZNI, r: 8, color: C.red, at: u(3) + 0.6 }, { ll: KANDAHAR, r: 8, color: C.red, at: u(4) + 0.6 }, { ll: DELHI, r: 8, color: C.cream }],
     labels: [
-      { ll: [78.0, 10.1], text: "தமிழ்நாடு", size: 34, cls: "mp-big", op: 0.85 },   // below the verdict card
-      { ll: [80.75, 7.75], text: "இலங்கை", size: 32, cls: "mp-big", op: 0.85 },
-      { ll: CAPE, text: "குமரி", size: 26, cls: "mp-c", anchor: "end", dx: -12, dy: -8 },
+      { ll: DIPALPUR, text: "திபால்பூர் · காஸி மாலிக்", size: 28, dx: 14, dy: 30, anchor: "start", fill: C.gold },
+      { ll: KABUL, text: "காபூல்", size: 34, dx: -14, dy: -12, anchor: "end", cls: "mp-big", at: u(2) + 0.6 }, { ll: GHAZNI, text: "கஜினி", size: 34, dx: -14, dy: 14, anchor: "end", cls: "mp-big", at: u(3) + 0.6 },
+      { ll: KANDAHAR, text: "காந்தஹார்", size: 34, dx: 4, dy: -20, cls: "mp-big", at: u(4) + 0.6 },
+      { ll: DELHI, text: "டெல்லி", size: 32, dx: 14, dy: 12, anchor: "start" },
+    ],
+  }),
+  // N20 line 0: Devagiri, Warangal, Dwarasamudra; in 1311 Malik Kafur reaches Madurai
+  south: ({ a0, a1, u }) => ({
+    at: [78, 18.5], z: 3.5, sy: 400, note: "பாதை தோராயம்",
+    heads: [{ html: `1308–1311<span>மாலிக் கஃபூர்</span>`, at: a0 + 0.3 }],
+    lines: [
+      { pts: [DELHI, [76.2, 24.5], DEVAGIRI], stroke: C.gold, w: 6, at: a0 + 0.3, dur: 1.2 },
+      { pts: [DEVAGIRI, [77.6, 19.2], WARANGAL], stroke: C.gold, w: 6, at: u(1), dur: 0.9 },
+      { pts: [DEVAGIRI, [75.4, 16.5], DWARA], stroke: C.gold, w: 6, at: u(2), dur: 0.9 },
+      { pts: [DWARA, [77.4, 11.6], MADURAI], stroke: C.gold, w: 6, at: u(3) + 0.4, dur: 1.4 },
+    ],
+    dots: [{ ll: DELHI, r: 9, color: C.gold }, { ll: DEVAGIRI, r: 7, at: a0 + 1.2 }, { ll: WARANGAL, r: 7, at: u(1) + 0.7 }, { ll: DWARA, r: 7, at: u(2) + 0.7 }, { ll: MADURAI, r: 10, color: C.red, pulse: true, at: u(3) + 1.6 }],
+    labels: [
+      { ll: DELHI, text: "டெல்லி", size: 34, dx: 16, dy: 12, anchor: "start", fill: C.gold },
+      { ll: DEVAGIRI, text: "தேவகிரி", size: 30, dx: -14, dy: 10, anchor: "end", at: a0 + 1.2 }, { ll: WARANGAL, text: "வாரங்கல்", size: 30, dx: 14, dy: 10, anchor: "start", at: u(1) + 0.7 },
+      { ll: DWARA, text: "துவாரசமுத்திரம்", size: 30, dx: -14, dy: 10, anchor: "end", at: u(2) + 0.7 },
+      { ll: MADURAI, text: "மதுரை · 1311", size: 40, dx: 18, dy: 14, anchor: "start", cls: "mp-big", fill: "#f0a79c", at: u(3) + 1.6 },
+    ],
+  }),
+  // N22 line 0: 1398, Timur comes from Central Asia; Delhi falls
+  timur: ({ a0, a1, u }) => ({
+    at: [73.5, 34.6], z: 5.5, sy: 360, note: "பாதை தோராயம்",
+    rivers: [{ name: "indus", w: 4, color: "#5f9fb6" }],
+    lines: [{ pts: [SAMARKAND, [67.6, 37.2], KABUL, [70.9, 33], MULTAN, [74.6, 29.6], DELHI], stroke: C.red, w: 7, at: u(1), dur: Math.max(3, u(5) - u(1)), ease: "power1.inOut" }],
+    cross: [{ ll: DELHI, w: 70, h: 70, at: u(6) + 0.2 }],
+    dots: [{ ll: SAMARKAND, r: 8, color: C.red }, { ll: DELHI, r: 10, color: C.gold }],
+    labels: [
+      { ll: SAMARKAND, text: "சமர்கண்ட்", size: 32, dx: 16, dy: 12, anchor: "start" },
+      { ll: [70.2, 36.6], text: "தைமூர் · 1398", size: 46, cls: "mp-big", fill: "#f0a79c", anchor: "start", dx: 30, at: u(2) },
+      { ll: DELHI, text: "டெல்லி", size: 40, dx: 44, dy: 14, anchor: "start", cls: "mp-big", fill: C.gold },
+    ],
+  }),
+  // N22 line 2, from sentence 3: Babur, 1526, Panipat; this time he stays
+  babur: ({ a0, a1, u }) => ({
+    at: [73.3, 31.7], z: 11, sy: 380, note: "பாதை தோராயம்",
+    rivers: [{ name: "indus", w: 4, color: "#5f9fb6" }],
+    lines: [{ pts: [KABUL, PESHAWAR, [73.2, 32.8], LAHORE, [75.9, 30.4], PANIPAT, DELHI], stroke: C.gold, w: 7, at: a0 + 0.5, dur: Math.max(2.5, u(5) - a0 - 0.3), ease: "power1.inOut" }],
+    dots: [{ ll: KABUL, r: 8, color: C.gold }, { ll: LAHORE, r: 5 }, { ll: PANIPAT, r: 9, color: C.red, pulse: true, at: u(5) }, { ll: DELHI, r: 10, color: C.gold }],
+    labels: [
+      { ll: KABUL, text: "காபூல் · பாபர்", size: 34, dx: 14, dy: -14, anchor: "start", cls: "mp-big" },
+      { ll: LAHORE, text: "லாகூர்", size: 24, dx: -10, dy: 24, anchor: "end", cls: "mp-c" },
+      { ll: PANIPAT, text: "பானிபட் · 1526", size: 38, dx: -18, dy: -14, anchor: "end", cls: "mp-big", fill: "#f0a79c", at: u(5) },
+      { ll: DELHI, text: "டெல்லி", size: 38, dx: 18, dy: 16, anchor: "start", cls: "mp-big", fill: C.gold },
     ],
   }),
 };
+export const MAP_LINES = { falls: 1, khwarezm: 1, chase: 1, multan: 2, frontier: 1, forts: 1, four: 1, four2: 1, march: 2, empty: 2, foothills: 2, raids: 1, south: 1, timur: 1, babur: 1 };

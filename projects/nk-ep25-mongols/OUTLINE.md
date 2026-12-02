@@ -30,6 +30,8 @@ and the killing of the Mongol settlers in Delhi (1311).
 Painted plates in the manner of a Persian or Sultanate-period manuscript for what a chronicler tells (K, S); cinematic stills with invented
 figures for the plain narrative (F, E); maps and number cards in code. No named likenesses, no readable writing, battle shown from a distance
 with no bodies; the skull towers and the 1311 killing are not pictured at all (the narrator declines to describe the first).
-**Maps needed (drawn in code, `film/maps`):** the Mongol conquests by 1221 with the Indus; Parwan → Indus → Multan; Multan, Lahore, Delhi and
-the Beas line; the four khanates after 1260; the road to Kili (1299); Delhi and Siri (1303); the foothill route to Amroha (1305);
-Kabul → Panipat (1526). `film/maps/geo.json` was built for the Indian Ocean and must be rebuilt for Central Asia and north India.
+**Maps (drawn in code, `film/maps`; fifteen kinds, each tied to a script line):** `falls` Kiev, Baghdad, south China and Delhi (N02);
+`khwarezm` (N03); `chase` Parwan → the Indus (N03); `multan` (N04); `frontier` Mongol-held Punjab and the Beas (N08); `forts` Balban's line (N10);
+`four` the four khanates (N10) and `four2` (N21); `march` the road to Delhi, 1299 (N12); `empty` Chittor, Warangal and the empty capital, 1303 (N15);
+`foothills` the route to Amroha, 1305 (N18); `raids` Kabul, Ghazni, Kandahar (N19); `south` Delhi to Madurai (N20); `timur` 1398 and `babur` 1526 (N22).
+`film/maps/geo.json` is built from Natural Earth by `film/maps/build_geo.mjs`; hand-drawn extents and routes are marked as such on screen.

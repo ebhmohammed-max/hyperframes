@@ -17,7 +17,7 @@ for c in clips:
             if "flash" in fx:
                 for k, u in enumerate(a["un"]):
                     if k < len(fx["flash"]) and (fx["flash"][k] or fx.get("strike")): ts.append((lead + (u[0] + u[1]) / 2 + (0.25 if fx.get("strike") else 0), f"q{l['q']} flash{k}"))
-            for g in ("stat", "big", "vs", "dots", "line", "split"):
+            for g in ("stat", "big", "vs", "dots", "line", "split", "map"):
                 if g in fx: ts.append((lead + a["a1"] - 0.35, f"q{l['q']} {g}"))
             if c == "N03" and l["q"] == 2: ts.append((lead + a["a0"] + 2.6, "q2 subscribe"))
     ts = sorted((round(t, 2), n) for t, n in ts)

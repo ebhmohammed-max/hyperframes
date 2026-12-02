@@ -77,7 +77,7 @@ Sources and short names:
 | Refugees from the Mongols were welcomed: princes, scholars, soldiers, men who had served in Mongol armies | 2+ | KG; IK |
 | They brought knowledge of Mongol tactics; the feigned retreat | 2+ for the knowledge; the feigned retreat is general knowledge | KG |
 | After 1260 the empire broke into four (Yuan China, the Ilkhanate in Iran, the Golden Horde, the Chagatai state in Central Asia); India faced the Chagatai side and the Qara'unas of Afghanistan | 2+ | KG; W. The film says "Russia" for the Golden Horde: a simplification |
-| 1285: Balban, "about eighty"; his eldest son and heir, Prince Muhammad, governor of the frontier, was killed fighting a Mongol army under Tamar | 2+ for the event; **the age is disputed** | NIH; IK; KG. Two retellings of Barani say "eighty" or "nearly 80"; the birth year in Wikipedia (1216) makes him about seventy. **N11 as recorded says "about eighty"; to be re-recorded as "past seventy", which holds either way.** An exam-notes site gives 9 March 1285 (not used) |
+| 1285: Balban, "past seventy"; his eldest son and heir, Prince Muhammad, governor of the frontier, was killed fighting a Mongol army under Tamar | 2+ for the event; the age is worded to hold either way | NIH; IK; KG. Two retellings of Barani say "eighty" or "nearly 80"; the birth year in Wikipedia (1216) makes him about seventy. The first take of N11 said "about eighty"; **N11 was recorded again** with "past seventy". An exam-notes site gives 9 March 1285 (not used) |
 | Amir Khusrau was with the prince, was captured and came back | 1 | NIH ("captured … later released"). The film says only that he came back alive. He lived to 1325, hence "forty years" |
 | Balban held court by day as if nothing had happened and wept at night; he died two years later | 2+ (three pages, all retelling Barani) | NIH (adds that he tore his clothes and threw dust on his head); a history blog; university course notes. Death in 1287: W, KG |
 | The Khaljis took power three years later (1290) | 2+ | KG |
@@ -189,12 +189,33 @@ Sources and short names:
 | The same commander in 1303 (N15) | **Confirmed**: Targhi (Taraghai) |
 
 
+## Fourth pass (2 Dec 2026, three searches before recording N17–N22)
+
+| Claim | Result |
+| --- | --- |
+| 1306: the army met the Mongols on the Ravi; Malik Kafur in command with Malik Tughluq (Ghazi Malik) leading the vanguard; Kopek captured (N19) | **Confirmed** (W "Mongol invasion of India (1306)", after Amir Khusrau; one popular page). Barani tells it differently (three invasions in three years); the film follows Khusrau. Kopek was taken alive; the film does not say what was done to him |
+| The raids into Afghanistan (N19) | **Corrected before recording.** W: the yearly raids on Kabul, Ghazni and Kandahar were led by Tughluq and came **after** Duwa's death in 1307, during the succession dispute. The draft had them before 1307 and credited "the Delhi army"; the line now follows the death of Duwa and names Ghazi Malik. "The first time in over eighty years that the hunter changed" stays our reading |
+| 1311: "most of them knew nothing of the plot, as Barani himself writes" (N20) | **Confirmed**: W ("most of the victims were unaware of the conspiracy"); NIH, from the Elliot translation of Barani ("of whom probably only a few had any knowledge of the intended revolt"). The order named one day for the whole realm (W) |
+| Timur: a clan of Mongol origin (Barlas); married a princess descended from Genghis Khan and took the title "son-in-law" (N22) | **Confirmed** (W "Timurid conquests"; New World Encyclopedia) |
+| Timur took Delhi "in a few weeks" (N22) | **Corrected before recording**: he crossed the Indus on 24 or 30 September 1398 and beat the sultan's army on 17 December. The line now says "in just three months" |
+
+## Maps (film/maps): what is data and what is drawn by hand
+
+- Coasts, lakes and rivers are Natural Earth data. Town positions are modern coordinates of the places named.
+- **Drawn by hand and marked "திட்ட வடிவம்":** the extent of Khwarezm, the four khanates, and "Mongol-held" western Punjab. These are rough shapes from general reference maps, not traced from a source.
+- **Routes are smooth curves through a few known places and marked "பாதை தோராயம்".** No chronicle gives a full itinerary for 1299, 1303, 1305, 1306–, 1398 or 1526 that was checked here.
+- **The 1221 battle on the Indus** is placed between the two sites usually proposed (near Nilab and near Kalabagh) and marked "தோராய இடம்".
+- **Balban's line of forts** (map `forts`): Multan, Dipalpur, Bhatinda, Sunam, Samana and Lahore are the usual textbook list. **From memory, not checked this session.**
+- **Kili** is placed about 20 km north of Delhi (KG: about 24 km); its exact site is not known.
+- **Malik Kafur's southern campaigns** (map `south`) were separate expeditions (Devagiri 1308, Warangal 1309–10, Dwarasamudra and Madurai 1310–11); the map joins them into one branching line from Delhi and its heading gives the years 1308–1311. Dates from memory of standard accounts.
+
+
 ## To check before publishing
 
 1. **N01 (recorded): "with his armour".** One version of the leap has him throw off his armour first. Minor, but a critic may raise it.
 2. **N03 (recorded): "the only big battle the Mongols lost in that war"** and the quarrel "over a horse": both from memory.
 3. **N07 (recorded):** the death of the Mongol commander at Lahore rests on one newspaper feature (after Juzjani); the date 22 December has a rival (30 December).
 4. **N04 (recorded):** the film gives only the polite half of Iltutmish's answer (the envoy was killed).
-5. **N11 (recorded): Balban "about eighty".** See section 3. One clip to re-record.
-6. Not yet recorded, still open to change: Kopek's capture (N19); "most knew nothing of the plot" (N20); Timur's clan and marriage (N22). All three are from memory.
+5. **Maps:** the list of Balban's forts and the dates of the southern campaigns are from memory (see "Maps" above).
+6. **N18 (recorded): "20 December", Amroha.** Check the date against a second source.
 7. Peter Jackson's book was not read. A reader who knows it should look at its chapters on the Mongol threat before the verdict (N21) is recorded.

@@ -1,8 +1,9 @@
-// Builds film/maps/ocean.json for EP25 from Natural Earth (public domain):
-//   world: land rings (1:50m, npm world-atlas) for the Indian Ocean box;  south: land rings (1:10m) and the sea deeper than 200 m (1:10m bathymetry K_200)
-// Run:  cd /tmp/geo && npm i world-atlas topojson-client
-//       gh api -H "Accept: application/vnd.github.raw" repos/nvkelso/natural-earth-vector/contents/geojson/ne_10m_land.geojson > land10.geojson
-//       gh api -H "Accept: application/vnd.github.raw" repos/nvkelso/natural-earth-vector/contents/geojson/ne_10m_bathymetry_K_200.geojson > b200.geojson
+// Builds film/maps/geo.json for EP25 from Natural Earth (public domain):
+//   land rings (1:50m, npm world-atlas), the big lakes (Caspian, Aral, Balkhash, Baikal …; 1:10m lakes, scalerank 0–1) and rivers (1:10m centre lines)
+//   for the box 20–132°E, 4–62°N.
+// Run:  mkdir -p /tmp/geo && cd /tmp/geo && npm i world-atlas topojson-client
+//       gh api -H "Accept: application/vnd.github.raw" repos/nvkelso/natural-earth-vector/contents/geojson/ne_10m_rivers_lake_centerlines.geojson > rivers10.geojson
+//       gh api -H "Accept: application/vnd.github.raw" repos/nvkelso/natural-earth-vector/contents/geojson/ne_10m_lakes.geojson > lakes10.geojson
 //       node <this file> /tmp/geo <out.json>
 import { createRequire } from "node:module";
 import { readFileSync, writeFileSync } from "node:fs";
@@ -27,15 +28,27 @@ const rnd = (d) => ([a, b]) => [Math.round(a * d) / d, Math.round(b * d) / d];
 const rings = (geoms, BOX, tol, minA, d) => { const clip = clipper(BOX), out = []; for (const geom of geoms) for (const poly of polysOf(geom)) for (const ring of poly) { const c = clip(ring); if (!c) continue; const s = simp(c, tol); if (s.length >= 4 && area(s) >= minA) out.push(s.map(rnd(d))); } return out; };
 // polygons kept with their holes (evenodd fill)
 const polys = (geoms, BOX, tol, minA, d) => { const clip = clipper(BOX), out = []; for (const geom of geoms) for (const poly of polysOf(geom)) { const rs = []; poly.forEach((ring, i) => { const c = clip(ring); if (!c) return; const s = simp(c, tol); if (s.length >= 4 && (i === 0 || area(s) >= minA)) rs.push(s.map(rnd(d))); }); if (rs.length) out.push(rs); } return out; };
-const WORLD = [-12, -60, 162, 50], SOUTH = [68, -1, 90, 20];
+const WORLD = [20, 4, 132, 62];
 const land50 = [feature(topo, topo.objects.land).features[0].geometry];
-const land10 = JSON.parse(readFileSync(join(DIR, "land10.geojson"), "utf8")).features.map((f) => f.geometry);
-const deep = JSON.parse(readFileSync(join(DIR, "b200.geojson"), "utf8")).features.map((f) => f.geometry);
+const lakes = JSON.parse(readFileSync(join(DIR, "lakes10.geojson"), "utf8")).features.filter((f) => (f.properties.scalerank ?? 9) <= 1).map((f) => f.geometry);
+// rivers: every centre line of scalerank ≤ 6 as a faint background net, and the ones the film names kept by name so a map can light them up
+const NAMED = { Indus: "indus", Ganges: "ganga", Yamuna: "yamuna", Sutlej: "sutlej", Chenab: "chenab", Ravi: "ravi", Jhelum: "jhelum", Beas: "beas", "Amu  Darya": "amu", Panj: "amu", "Syr  Darya": "syr" };
+const inBox = (l) => l.some(([x, y]) => x >= WORLD[0] && x <= WORLD[2] && y >= WORLD[1] && y <= WORLD[3]);
+const net = [], named = {};
+for (const f of JSON.parse(readFileSync(join(DIR, "rivers10.geojson"), "utf8")).features) {
+  if (!f.geometry) continue;
+  const ls = (f.geometry.type === "MultiLineString" ? f.geometry.coordinates : [f.geometry.coordinates]).filter((l) => l.length > 1 && inBox(l));
+  const key = NAMED[f.properties.name_en] || NAMED[f.properties.name];
+  for (const l of ls) {
+    if (key) (named[key] ||= []).push(simp(l, 0.02).map(rnd(100)));
+    else if ((f.properties.scalerank ?? 9) <= 6 && /River/.test(f.properties.featurecla || "")) net.push(simp(l, 0.06).map(rnd(100)));
+  }
+}
 const out = {
-  note: "Natural Earth (public domain). world.land 1:50m; south.land 1:10m; south.deep and world.deep = sea deeper than 200 m (1:10m bathymetry K_200), polygons with holes.",
-  world: { box: WORLD, land: rings(land50, WORLD, 0.12, 0.05, 100), deep: polys(deep, WORLD, 0.25, 0.3, 100) },
-  south: { box: SOUTH, land: rings(land10, SOUTH, 0.012, 0.0004, 1000), deep: polys(deep, SOUTH, 0.02, 0.002, 1000) },
+  note: "Natural Earth (public domain). world.land 1:50m; world.lakes 1:10m (scalerank 0-1); rivers 1:10m centre lines (net: scalerank <= 6; named: by river).",
+  world: { box: WORLD, land: rings(land50, WORLD, 0.07, 0.03, 100), deep: [], lakes: rings(lakes, WORLD, 0.05, 0.02, 100) },
+  rivers: { net, named },
 };
 const s = JSON.stringify(out);
 if (OUT) writeFileSync(OUT, s);
-console.log("world land", out.world.land.length, "deep", out.world.deep.length, "south land", out.south.land.length, "deep", out.south.deep.length, "bytes", s.length);
+console.log(Object.entries(named).map(([k, v]) => k + ":" + v.length + "/" + v.reduce((n, l) => n + l.length, 0)).join(" "), "| net", net.length, "| land rings", out.world.land.length, "| lakes", out.world.lakes.length, "|", s.length, "bytes");

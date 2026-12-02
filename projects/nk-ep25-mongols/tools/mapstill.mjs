@@ -3,10 +3,10 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 import { createRequire } from "node:module";
 import { join, resolve } from "node:path";
-import { buildMap, MAP_CSS } from "../film/maps/maps.mjs";
+import { buildMap, MAP_CSS, MAP_LINES } from "../film/maps/maps.mjs";
 const req = createRequire("/tmp/hf/x.js"), puppeteer = req("puppeteer-core");
 const ROOT = resolve(new URL("..", import.meta.url).pathname), out = process.argv[2];
-const LINES = { claim: 1, lemur: 2, drift: 2, mauritia: 2, iceage: 3, cape: 2, rise: 2, rise2: 1, verdict1: 1, verdict3: 1 };
+const LINES = MAP_LINES;
 const FF = (n, f, w) => `@font-face { font-family: "${n}"; src: url("file://${ROOT}/shared/fonts/${f}"); font-weight: ${w}; }`;
 const jobs = process.argv.slice(3).map((a) => { const [k, f] = a.split("@"); return { k, fr: f ? f.split(",").map(Number) : [0.5, 0.97] }; });
 const chromium = req("@sparticuz/chromium").default || req("@sparticuz/chromium");
