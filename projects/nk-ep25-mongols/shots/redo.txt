@@ -1,3 +1,1 @@
-# n|why   (pictures to make again; tools/next.py holds these numbers back)
-003|the rider came out dressed as a Mongol (fur hat); he must be the prince, in a turban-wrapped helmet and mail. Prompt corrected in shots.txt
-020|the painted plate came out with European heraldry (lions and lilies on banners and a surcoat) and a paper border. The painted look now forbids both
+# pictures to make again: number|what is wrong.  Empty: 003 and 020 were made again (batch R01); 020 had its paper border cropped off.
