@@ -4,7 +4,7 @@ Topic given by the user on 2 Dec 2026 in their own words ("Why did the Mongols f
 length about 20–30 minutes. Code pattern: the EP24 long-film code (widescreen bars, chapter cards, one script file per chapter, maps drawn in
 code). The project was made by copying the tracked files of `projects/nk-ep24-kumarikandam`. Read `OUTLINE.md` first.
 
-## Where it stands (2 Dec 2026, after the sixth working turn)
+## Where it stands (2 Dec 2026, after the seventh working turn)
 
 | Step | State |
 | --- | --- |
@@ -12,7 +12,7 @@ code). The project was made by copying the tracked files of `projects/nk-ep24-ku
 | Script | **Final and frozen: 22 clips (N01–N22), 145 lines, 21,999 characters.** `SCRIPT_TA.md` is the readable copy. Only the `fx` fields (graphics, maps) may still change |
 | Narration (voice-02) | **All 22 clips and `END.mp3` done and aligned: 23 min 43 s** (145 lines; two flagged, both single short lines: N06 line 6 "லாகூர்", N19 line 3 "மாலிக் கஃபூர்"). N11 is the second take ("past seventy"). Nobody has listened to the clips |
 | Shot list | **Complete: 111 pictures for the whole film** (`shots/shots.txt`; 001–050 for N01–N08, 051–111 for N09–N22). `shots/expand.py` holds the looks (G, M, D, L, P, X, O) and fifteen invented cast figures. 24 script lines show an earlier picture again (`reuse:`); 15 are carried by maps. Every clip builds with `node film/gen.mjs <clip>` and reports which pictures are still missing |
-| Pictures | **47 of 111 made (001–048 without 044; batches B01–B05 and R01, on Drive).** **044 (townsmen holding a lane) was blocked by the image tool's content filter**; its row in `shots/shots.txt` is reworded (a quiet moment of waiting, staves and shields, no raised sword) and `tools/next.py` offers it first. The image tool allows 10 calls a turn, blocked ones included. 046 (the column leaving the ruined city) shows riders in turbans, who read as townspeople rather than Mongols; usable, make again if a call is spare. Next: 044, then 049–057 |
+| Pictures | **57 of 111 made (001–057; batches B01–B06 and R01, on Drive).** 044 was made at the second try with a quieter wording (the first was blocked by the image tool's filter); 050 (the boy in the market) was reworded before it was tried: no ropes, a caravan market. The image tool allows 10 calls a turn, blocked ones included. 046 (the column leaving the ruined city) shows riders in turbans, who read as townspeople rather than Mongols; usable, make again if a call is spare. Next: 058–067 |
 | Maps | **Fifteen map kinds, all checked as stills after their last change** except the Dipalpur label on `forts`, moved down afterwards (`film/maps/maps.mjs`, data in `film/maps/geo.json` built by `build_geo.mjs` from Natural Earth): `falls`, `khwarezm`, `chase`, `multan`, `frontier`, `forts`, `four`, `four2`, `march`, `empty`, `foothills`, `raids`, `south`, `timur`, `babur`. Each is attached to its script line (`map:` in `script/chNN.mjs`); every sentence index a map uses exists in the recorded line. Seen in rendered clips: `falls` (N02), `khwarezm` and `chase` (N03), `multan` (N04). Stills: `node tools/mapstill.mjs <sheet.jpg> kind@0.97 …; $PY tools/mapsheet.py` (do not run `film/gen.mjs` on a clip while it renders) |
 | Film code | Hook sound cues, chapter card backgrounds for all seven chapters (`CARD_BG` in `film/gen.mjs`; a card whose picture is not made yet stays plain), title (`film/title.mjs`: pictures 001, 006, 009) and end card (`film/end.mjs`, timed to this `END.mp3`) belong to this film. `flashTop` (fx field) lowers a flashed word that would land on a face (N01 line 5, N04 line 7). `tools/gain.txt` is still EP24's 3.0 dB; N01, N02 and N04 measure −17.3, −17.8 and −16.4 LUFS: measure all clips before the join. `python3 tools/chapters.py` prints the chapter times (film length now 24 min 49 s) |
 | Render, join, Drive film | **Eight of 24 clips final and on Drive in `clips_work`: N01 (`EP25_N01_v2.mp4`), N02, TITLE, N03, N04, N05, N06, END** (sampled frames of each looked at). N07 waits for 044; N08 for 049 and 050. Render times: about 6 to 9 s of work per film second; a map makes a clip slower (N03: 566 s). Loudness of the clips: −16.4 to −17.8 LUFS. Joined film: not started |
@@ -57,6 +57,7 @@ Open points: N17 is 91 s long, so its rendered clip may pass 100 MB and need spl
 | `images/EP25_B03_images_021-030.zip` (2,751,378 bytes) | `1gu0hUaERKIkPt0o0QnrE6_yLfUUs0jc-` |
 | `images/EP25_B04_images_031-038.zip` (2,043,771 bytes) | `1HOFagWNsAEp2Lcx3aYNTusUPXRGhCXfe` |
 | `images/EP25_B05_images_039-048.zip` (2,072,041 bytes; nine pictures, no 044) | `1UjVS5j5o2g9x3mFVKRZ5Q8wQlZsl3nmO` |
+| `images/EP25_B06_images_044_049-057.zip` (2,683,117 bytes; ten pictures: 044 and 049–057) | `1AvyOL5wQOAIU-lcWZxVpuC2xQtHvavEH` |
 | `images/EP25_R01_images_003_020.zip` (771,599 bytes; the two pictures made again) | `1LOkKN4tJRm0-KoaI7pPC9CIqfUNJDUe4` |
 | `clips_work/EP25_N02.mp4` (35,331,331 bytes, md5 `282ba200754084a72a1fc45b5e51983c`) | `1jpIMwz1EnG2Omne3mKI4I5tsoioI5G6g` |
 | `clips_work/EP25_TITLE.mp4` (12,649,356 bytes, md5 `582746b81788fbe5f3bd5591d0640ded`) | `1-c4YA3IExTZU7xTm2nZWsotKz-LhK0eZ` |
