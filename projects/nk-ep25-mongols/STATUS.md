@@ -4,7 +4,7 @@ Topic given by the user on 2 Dec 2026 in their own words ("Why did the Mongols f
 length about 20–30 minutes. Code pattern: the EP24 long-film code (widescreen bars, chapter cards, one script file per chapter, maps drawn in
 code). The project was made by copying the tracked files of `projects/nk-ep24-kumarikandam`. Read `OUTLINE.md` first.
 
-## Where it stands (2 Dec 2026, after the fourth working turn)
+## Where it stands (2 Dec 2026, after the fifth working turn)
 
 | Step | State |
 | --- | --- |
@@ -12,7 +12,7 @@ code). The project was made by copying the tracked files of `projects/nk-ep24-ku
 | Script | **Final and frozen: 22 clips (N01–N22), 145 lines, 21,999 characters.** `SCRIPT_TA.md` is the readable copy. Only the `fx` fields (graphics, maps) may still change |
 | Narration (voice-02) | **All 22 clips and `END.mp3` done and aligned: 23 min 43 s** (145 lines; two flagged, both single short lines: N06 line 6 "லாகூர்", N19 line 3 "மாலிக் கஃபூர்"). N11 is the second take ("past seventy"). Nobody has listened to the clips |
 | Shot list | **Complete: 111 pictures for the whole film** (`shots/shots.txt`; 001–050 for N01–N08, 051–111 for N09–N22). `shots/expand.py` holds the looks (G, M, D, L, P, X, O) and fifteen invented cast figures. 24 script lines show an earlier picture again (`reuse:`); 15 are carried by maps. Every clip builds with `node film/gen.mjs <clip>` and reports which pictures are still missing |
-| Pictures | **30 of 111 made (001–030, batches B01–B03, on Drive).** To make again (`shots/redo.txt`): **003** (the rider who leaps is dressed as a Mongol; in N01) and **020** (European heraldry in the painted plate; in N03). **Do these two first next turn**, so that N01 and N03 can be rendered for good. 028 and 029 came out flatter and more cartoon-like than the other painted plates; usable. Then 031 onward |
+| Pictures | **38 of 111 made (001–038, batches B01–B04, on Drive).** 003 and 020 were made again (batch R01, on Drive; unpack it after the B zips, `tools/restore.sh` does that); 020 had a painted paper border, cropped off in the file. `shots/redo.txt` is empty. 028 and 029 are flatter and more cartoon-like than the other painted plates; usable. Next: 039–048 |
 | Maps | **Fifteen map kinds, all checked as stills after their last change** except the Dipalpur label on `forts`, moved down afterwards (`film/maps/maps.mjs`, data in `film/maps/geo.json` built by `build_geo.mjs` from Natural Earth): `falls`, `khwarezm`, `chase`, `multan`, `frontier`, `forts`, `four`, `four2`, `march`, `empty`, `foothills`, `raids`, `south`, `timur`, `babur`. Each is attached to its script line (`map:` in `script/chNN.mjs`); every sentence index a map uses exists in the recorded line. Seen in rendered clips: `falls` (N02), `khwarezm` and `chase` (N03), `multan` (N04). Stills: `node tools/mapstill.mjs <sheet.jpg> kind@0.97 …; $PY tools/mapsheet.py` (do not run `film/gen.mjs` on a clip while it renders) |
 | Film code | Hook sound cues, chapter card backgrounds for all seven chapters (`CARD_BG` in `film/gen.mjs`; a card whose picture is not made yet stays plain), title (`film/title.mjs`: pictures 001, 006, 009) and end card (`film/end.mjs`, timed to this `END.mp3`) belong to this film. `flashTop` (fx field) lowers a flashed word that would land on a face (N01 line 5, N04 line 7). `tools/gain.txt` is still EP24's 3.0 dB; N01, N02 and N04 measure −17.3, −17.8 and −16.4 LUFS: measure all clips before the join. `python3 tools/chapters.py` prints the chapter times (film length now 24 min 49 s) |
 | Render, join, Drive film | **On Drive in `clips_work`, final: N02, TITLE, N04** (frames of each looked at). Rendered here but **not final and not uploaded**: N01 (contains 003) and N03 (contains 020); both look right otherwise. Render times: about 6 to 9 s of work per film second; a map makes a clip slower (N03: 563 s). Joined film: not started |
@@ -54,9 +54,13 @@ Open points: N17 is 91 s long, so its rendered clip may pass 100 MB and need spl
 | `images/EP25_B01_images_001-010.zip` (2,195,243 bytes) | `12aBdVGxwVSBo9PghEumLR3XtZIiBo3jb` |
 | `images/EP25_B02_images_011-020.zip` (2,544,277 bytes) | `1EI7-dLxXq-OyPj62XPIaNgTajXei88Ff` |
 | `images/EP25_B03_images_021-030.zip` (2,751,378 bytes) | `1gu0hUaERKIkPt0o0QnrE6_yLfUUs0jc-` |
+| `images/EP25_B04_images_031-038.zip` (2,043,771 bytes) | `1HOFagWNsAEp2Lcx3aYNTusUPXRGhCXfe` |
+| `images/EP25_R01_images_003_020.zip` (771,599 bytes; the two pictures made again) | `1LOkKN4tJRm0-KoaI7pPC9CIqfUNJDUe4` |
 | `clips_work/EP25_N02.mp4` (35,331,331 bytes, md5 `282ba200754084a72a1fc45b5e51983c`) | `1jpIMwz1EnG2Omne3mKI4I5tsoioI5G6g` |
 | `clips_work/EP25_TITLE.mp4` (12,649,356 bytes, md5 `582746b81788fbe5f3bd5591d0640ded`) | `1-c4YA3IExTZU7xTm2nZWsotKz-LhK0eZ` |
 | `clips_work/EP25_N04.mp4` (63,975,911 bytes, md5 `d6704c1833796821ccd609e5d792b08a`) | `1mMxuiYZZWGBA5xcozTFkPJNItdDCXPmK` |
+| `clips_work/EP25_N03.mp4` (67,128,055 bytes, md5 `b248fe610ab2fb17c466270232ea0898`) | `1JlicUq2Efra0sPB_MMtWNctxP1SrbXTm` |
+| `clips_work/EP25_N01.mp4` (41,621,842 bytes) **superseded, do not use**: the rider's head is cut by the top bar in the leap | `19cwVtgMFDJL6keo5I9EtlyqLfVuofXcR` |
 
 ## Restore after a wipe
 
