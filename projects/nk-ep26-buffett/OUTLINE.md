@@ -23,7 +23,7 @@ The film ends on the word he chose for himself: teacher.
 | N10 | 7 | 16 Nov 2026: kindness compounds. 1 Dec 2026. "Teacher." | 64 s |
 | END | | channel end card | 17 s |
 
-Narration 10 min 29 s; with title, chapter cards and end card the film will run about 11 min 40 s.
+Narration 10 min 33 s (N08 was recorded a second time, 68 s); with title, chapter cards and end card the film runs 11 min 26 s.
 
 Left out on purpose: his private life; politics and taxes; Apple, railways and the other large holdings; the Salomon affair; the succession
 beyond the bare facts; any forecast about Berkshire after him.
