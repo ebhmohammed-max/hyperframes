@@ -35,7 +35,7 @@ export default {
   N07: {
     0: { case: ["map", "letter"], caseFrom: 2 },
     2: { reuse: ["antique_dealer_reads_letter"] },
-    3: { stat: ["5 லட்சம் லிரா", "அவன் கேட்டது", "பையில் இருந்தது: 1.95 ஃபிராங்க்", 2] },
+    3: { stat: ["5 லட்சம்", "லிரா · அவன் கேட்டது", "பையில்: 1.95 ஃபிராங்க்", 2] },
     6: { case: ["crack"], caseFrom: 3 },
     7: { reuse: ["detective_knocks_tenement_door"] },
   },

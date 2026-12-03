@@ -9,6 +9,7 @@ differ from both. The opening type "place/date fragments" is rested until furthe
 Opening types: **PD** place and date in short fragments · **EV** plain statement of the event · **LIFE** a moment of daily life ·
 **CHAR** an invented character · **NUM** a number · **YOU** direct address to the viewer.
 Closing types: **Q+C** question to the viewer plus "tell us in the comments" · **Q** question only · **REF** a reflection, no question.
+Added with EP27: opening **CLAIM** the film's argument stated first, then proved · closing **FACT** a plain fact that answers the opening, with no question and no request.
 
 EP01–EP10 were made before this repository held the projects and are not listed.
 
@@ -30,6 +31,7 @@ EP01–EP10 were made before this repository held the projects and are not liste
 | 24 | Kumari Kandam | myth against geology | 2 hook clips + 7 chapters | 2,728 | PD | Q |
 | 25 | Mongols and India | why an invasion did not happen | 2 hook clips + 7 chapters | 2,691 | PD | Q+C |
 | 26 | Warren Buffett | remembrance, life in seven scenes | 2 hook clips + 7 chapters | 1,223 | PD | REF |
+| 27 | Theft of the Mona Lisa, 1911 | police file: nine dated entries in the order the police learned things; the thief is named only in entry 7 | claim + title + 9 entries | 1,407 | CLAIM | FACT |
 
 **What the table shows**
 
@@ -39,6 +41,10 @@ EP01–EP10 were made before this repository held the projects and are not liste
 - Every film uses the same narration voice and the same end card (five sentences; EP26 reuses the recording made for EP25).
 - Graphics made in code: none in EP11–EP16; from EP17 on every film has stat cards or counters; maps in EP17, 18, 23, 24 and 25; no map in EP26.
 - The subjects, the forms and the lengths do differ.
+
+**From EP27 on** (not counted in the figures above)
+
+- EP27: own end card (the last sheet of the file, one spoken line), paper-style chapter cards with entry number and date, twelve kinds of code-drawn file page, two maps. Same narration voice as before.
 
 | EP | Subject | Form (and why it fits) | Sections | Words | Opening | Closing | Made-for-this-film graphics | What is ours in this film |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
