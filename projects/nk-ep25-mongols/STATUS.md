@@ -4,7 +4,7 @@ Topic given by the user on 2 Dec 2026 in their own words ("Why did the Mongols f
 length about 20–30 minutes. Code pattern: the EP24 long-film code (widescreen bars, chapter cards, one script file per chapter, maps drawn in
 code). The project was made by copying the tracked files of `projects/nk-ep24-kumarikandam`. Read `OUTLINE.md` first.
 
-## Where it stands (2 Dec 2026, after the thirteenth working turn)
+## Where it stands (after the thirteenth working turn): finished
 
 | Step | State |
 | --- | --- |
@@ -14,8 +14,8 @@ code). The project was made by copying the tracked files of `projects/nk-ep24-ku
 | Shot list | **Complete: 111 pictures for the whole film** (`shots/shots.txt`; 001–050 for N01–N08, 051–111 for N09–N22). `shots/expand.py` holds the looks (G, M, D, L, P, X, O) and fifteen invented cast figures. 24 script lines show an earlier picture again (`reuse:`); 15 are carried by maps. Every clip builds with `node film/gen.mjs <clip>` and reports which pictures are still missing |
 | Pictures | **All 111 made (batches B01–B12, redo zips R01 and R02, on Drive).** 102 (Malik Kafur) was made again in the thirteenth turn with the reworded cast text; the new one is in `EP25_R02_images_102.zip` (unpack after the B zips; `tools/restore.sh` does that). 106 (the deserted quarter) had a figure lying on the ground in the middle distance; it was painted over by hand (the copy in B11 is the corrected one). 109 and 111 (Babur) use look O with their own setting text instead of the Delhi look. |
 | Maps | **Fifteen map kinds, all checked as stills after their last change** except the Dipalpur label on `forts`, moved down afterwards (`film/maps/maps.mjs`, data in `film/maps/geo.json` built by `build_geo.mjs` from Natural Earth): `falls`, `khwarezm`, `chase`, `multan`, `frontier`, `forts`, `four`, `four2`, `march`, `empty`, `foothills`, `raids`, `south`, `timur`, `babur`. Each is attached to its script line (`map:` in `script/chNN.mjs`); every sentence index a map uses exists in the recorded line. Seen in rendered clips: `falls` (N02), `khwarezm` and `chase` (N03), `multan` (N04), `frontier` (N08), `forts` and `four` (N10), `march` (N12), `empty` (N15). Stills: `node tools/mapstill.mjs <sheet.jpg> kind@0.97 …; $PY tools/mapsheet.py` (do not run `film/gen.mjs` on a clip while it renders) |
-| Film code | Hook sound cues, chapter card backgrounds for all seven chapters (`CARD_BG` in `film/gen.mjs`; a card whose picture is not made yet stays plain), title (`film/title.mjs`: pictures 001, 006, 009) and end card (`film/end.mjs`, timed to this `END.mp3`) belong to this film. `flashTop` (fx field) lowers a flashed word that would land on a face (N01 line 5, N04 line 7). `tools/gain.txt` is still EP24's 3.0 dB; N01, N02 and N04 measure −17.3, −17.8 and −16.4 LUFS: measure all clips before the join. `python3 tools/chapters.py` prints the chapter times (film length now 24 min 49 s) |
-| Render, join, Drive film | **All 24 clips final and on Drive in `clips_work`: N01 (`EP25_N01_v2.mp4`), N02, TITLE, N03–N10, N11 (`EP25_N11_v2.mp4`), N12, N13 (`EP25_N13_v2.mp4`), N14–N22, END** (sampled frames of each looked at before upload; nobody has played one through). N11 and N13 were rendered a second time in the tenth turn: the first renders used the film copies (`out/img`) made before 063, 065, 073 and 074 were cropped by hand. `tools/batch.py` now rebuilds the copies of its batch itself. N03 (picture 020, also cropped by hand, in the fifth turn) was fetched back and checked: no margin shows. N16 and N17 were rendered in the eleventh turn (N17: 88 MB for 92 s, uploaded whole). N18, N20 and N21 were rendered in the twelfth turn. N19 and N22 were rendered in the thirteenth turn. Render times: about 5 to 9 s of work per film second. Sizes run from 0.6 to 1.3 MB per film second (N13: 87 MB for 67 s), so **N22 (75 s) may need splitting** for the 100 MB upload limit (`ffmpeg -c copy` at a cut between two pictures). Loudness of N01–N15: −16.4 to −17.8 LUFS (N07–N15 all −16.4 or −16.5). Joined film: not started |
+| Film code | Hook sound cues, chapter card backgrounds for all seven chapters (`CARD_BG` in `film/gen.mjs`; a card whose picture is not made yet stays plain), title (`film/title.mjs`: pictures 001, 006, 009) and end card (`film/end.mjs`, timed to this `END.mp3`) belong to this film. `flashTop` (fx field) lowers a flashed word that would land on a face (N01 line 5, N04 line 7). `tools/gain.txt` is 3.0 dB, measured for this film; N01, N02 and N04 measure −17.3, −17.8 and −16.4 LUFS: measure all clips before the join. `python3 tools/chapters.py` prints the chapter times (film length now 24 min 49 s) |
+| Render, join, Drive film | **All 24 clips final and on Drive in `clips_work`: N01 (`EP25_N01_v2.mp4`), N02, TITLE, N03–N10, N11 (`EP25_N11_v2.mp4`), N12, N13 (`EP25_N13_v2.mp4`), N14–N22, END** (sampled frames of each looked at before upload; nobody has played one through). N11 and N13 were rendered a second time in the tenth turn: the first renders used the film copies (`out/img`) made before 063, 065, 073 and 074 were cropped by hand. `tools/batch.py` now rebuilds the copies of its batch itself. N03 (picture 020, also cropped by hand, in the fifth turn) was fetched back and checked: no margin shows. N16 and N17 were rendered in the eleventh turn (N17: 88 MB for 92 s, uploaded whole). N18, N20 and N21 were rendered in the twelfth turn. N19 and N22 were rendered in the thirteenth turn. Render times: about 5 to 9 s of work per film second. Sizes run from 0.6 to 1.3 MB per film second (N13: 87 MB for 67 s), so **N22 (75 s) may need splitting** for the 100 MB upload limit (`ffmpeg -c copy` at a cut between two pictures). Loudness of N01–N15: −16.4 to −17.8 LUFS (N07–N15 all −16.4 or −16.5). **Joined and uploaded in the thirteenth turn: 1,372,319,717 bytes, 24 min 49 s, −14.1 LUFS, peak −1.7 dBFS; decodes without an error; Drive id `1yccANXVOxgHzgP2liLLJFcbw8I7_Bj1A`, size and md5 confirmed on Drive. `PUBLISH.md` written.** |
 
 Narration lengths (s): N01 41.2, N02 45.7, N03 59.8, N04 54.4, N05 77.6, N06 52.3, N07 63.6, N08 55.0, N09 60.0, N10 76.1, N11 76.6,
 N12 68.8, N13 66.5, N14 74.1, N15 57.2, N16 55.0, N17 90.9, N18 63.9, N19 70.1, N20 64.7, N21 76.0, N22 74.7, END 12.5.
@@ -23,16 +23,18 @@ N12 68.8, N13 66.5, N14 74.1, N15 57.2, N16 55.0, N17 90.9, N18 63.9, N19 70.1, 
 Open points: The hook picture 012
 ("a commander charging", N02) was made before the cast figure `{ZK}` existed; when 076–078 are made, see that Zafar Khan looks like the same man.
 
-## Next turn, in order
+## What is left
 
-1. If the workspace was wiped: restore (below). Narration: three zips; unzip in the order N01-N08, N09-N16, N17-N22 (the last one carries the second take of N11 and must overwrite). Pictures: the B zips (B01–B11), then R01. Before `bash tools/restore.sh` there must be at least one picture, or it stops. The clips already rendered are needed only for the join: leave them on Drive until then (N01, N11 and N13 are the `_v2` files).
-2. Five pictures: 102 again and 108–111 (`python3 tools/next.py 4 102` prints all five prompts; save to `out/raw/NNN.jpg`; `bash tools/restore.sh`; `$PY tools/batch.py 12 108 111`, upload to `images`; 102 goes into its own zip `EP25_R02_images_102.zip`, to be unpacked after the B zips like R01). **Look at the sheet before anything else**: heads against the upper red line, paper margins on painted plates (`$PY tools/trim.py -n NNN`), figures lying on the ground (106 had one; see `Pictures` above), and whether Malik Kafur now looks like a man from Gujarat. Five image calls stay free for second tries.
-3. **The film reads `out/img`, not `out/raw`.** After any change to a raw file run `$PY tools/batch.py …` again. Cropping a margin moves heads up: check them on the snapshot. A head under the top bar: add the shot name to `SHIFT` in `film/gen.mjs` (pixels down; 40–80), then `gen.mjs` and a snapshot again.
-4. `node film/gen.mjs N19 N22`; snapshot both (in `film/<clip>/`: `hyperframes snapshot --at t1,t2 --no-end -o /tmp/stills/x`; line times are `0.4 + a0` from `narration/align.json`, `2.55 + a0` in a clip that opens a chapter). N19 was snapshot in the twelfth turn with the old 102: the map `raids` was moved up and made smaller afterwards and `SHIFT` entries were added for 101 and 103; look at those again. N22 shows the maps `timur` and `babur` for the first time in a clip: labels must stay clear of the captions (change `at`, `z`, `sy` in `film/maps/maps.mjs`; `node tools/mapstill.mjs <sheet.jpg> timur babur && $PY tools/mapsheet.py` gives stills without a clip). N22 line 5 holds one picture for long: give it earlier pictures with `reuse`/`cuts`, then `node script/build.mjs`.
-5. Render N19 and N22 through a background process (`bash tools/render.sh N19 N22`); **look at frames before uploading, and upload in a later step**; a file over 100 MB is split first with `ffmpeg -c copy` at a picture cut.
-6. Loudness: every clip measures about −16.4 LUFS (N01 −17.3, N02 −17.8); target −14. Set `tools/gain.txt` (it still holds EP24's 3.0), then the join (`tools/join.sh`; all final clips must be in `out/renders/`: download the missing ones from `clips_work`, the `_v2` files for N01, N11, N13), the relay upload (`../nk-ep24-kumarikandam/tools/relay/README.md`) and `PUBLISH.md` (model: EP24's; chapter times from `python3 tools/chapters.py`).
-7. If a call is spare: 046 again (the riders leaving the ruined city wear turbans and read as townspeople, not Mongols); N08 would then be rendered again.
-8. The end card's captions assume `END.mp3` speaks the series' usual five sentences; nobody has listened to it.
+**The film is finished and on Drive** (`EP25_Mongols_India_FULL_1080p.mp4`, id `1yccANXVOxgHzgP2liLLJFcbw8I7_Bj1A`; see `PUBLISH.md`).
+Nothing is in progress. Things a later turn could still do:
+
+1. Somebody should play the film through and listen to it; nobody has (`PUBLISH.md`, section 3).
+2. 046 again (the riders leaving the ruined city wear turbans and read as townspeople, not Mongols); N08 would then be rendered again
+   and the film joined and uploaded again.
+3. The superseded `EP25_N01.mp4`, `EP25_N11.mp4`, `EP25_N13.mp4` in `clips_work` can be deleted by hand.
+4. A new join after a wipe: restore steps 1, 2 and 5 below, then `bash tools/join.sh` through a background process (`tools/gain.txt`
+   is 3.0, measured for this film: 0 dB gives −16.5 LUFS, 3.0 gives −14.1). The upload of a file over 100 MB goes through the relay
+   (`tools/relay/README.md`); the edge function and the temporary piece commits of the last upload were removed.
 
 ## Script conventions of this episode
 
@@ -96,6 +98,7 @@ Open points: The hook picture 012
 | `clips_work/EP25_N20.mp4` (56,121,556 bytes, md5 `06f3f0241ce90099eab3121dda7389ec`) | `1TMu6rgAcaDMyhC2hwX5S3wICa0ltka2g` |
 | `clips_work/EP25_N21.mp4` (70,165,078 bytes, md5 `4434b675cbeb6b491bef2e6bcd08db75`) | `1tTQhYxMD81C5BViTiIgKu4XCNXMfmR72` |
 | `clips_work/EP25_N22.mp4` (53,119,409 bytes, md5 `556588548194a3d08ca1b14a4723b2f9`) | `1WjVKE8nq60L5LNful7R95E1B3lfP_7ES` |
+| **The film** `EP25_Mongols_India_FULL_1080p.mp4` (1,372,319,717 bytes, md5 `30c0ad9cbe5ec77e698fb2149c622542`; Drive reports the same) | `1yccANXVOxgHzgP2liLLJFcbw8I7_Bj1A` |
 
 ## Restore after a wipe
 
@@ -105,3 +108,5 @@ Open points: The hook picture 012
 3. Download the narration zip(s) above from Drive (they land in `<repo>/google_drive/`), unzip into `narration/`.
    `narration/align.json` is tracked, so `gen.mjs` needs the audio only for rendering.
 4. Pictures, once there are any: download the batch zips from `images`, then `bash tools/restore.sh`.
+5. Final clips, only for a new join: download each `clips_work` file in the table above and move `google_drive/EP25_<id>.mp4` to
+   `out/renders/<id>.mp4` (N01, N11 and N13 from the `_v2` files).
