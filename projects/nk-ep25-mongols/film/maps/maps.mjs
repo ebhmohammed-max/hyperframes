@@ -419,7 +419,7 @@ const SPEC = {
   }),
   // N22 line 0: 1398, Timur comes from Central Asia; Delhi falls
   timur: ({ a0, a1, u }) => ({
-    at: [73.5, 34.6], z: 5.5, sy: 360, note: "பாதை தோராயம்",
+    at: [73.5, 34.6], z: 4.75, sy: 325, note: "பாதை தோராயம்",
     rivers: [{ name: "indus", w: 4, color: "#5f9fb6" }],
     lines: [{ pts: [SAMARKAND, [67.6, 37.2], KABUL, [70.9, 33], MULTAN, [74.6, 29.6], DELHI], stroke: C.red, w: 7, at: u(1), dur: Math.max(3, u(5) - u(1)), ease: "power1.inOut" }],
     cross: [{ ll: DELHI, w: 70, h: 70, at: u(6) + 0.2 }],
@@ -432,7 +432,7 @@ const SPEC = {
   }),
   // N22 line 2, from sentence 3: Babur, 1526, Panipat; this time he stays
   babur: ({ a0, a1, u }) => ({
-    at: [73.3, 31.7], z: 11, sy: 440, note: "பாதை தோராயம்",
+    at: [73.3, 31.7], z: 8.2, sy: 365, note: "பாதை தோராயம்",
     rivers: [{ name: "indus", w: 4, color: "#5f9fb6" }],
     lines: [{ pts: [KABUL, PESHAWAR, [73.2, 32.8], LAHORE, [75.9, 30.4], PANIPAT, DELHI], stroke: C.gold, w: 7, at: a0 + 0.5, dur: Math.max(2.5, u(5) - a0 - 0.3), ease: "power1.inOut" }],
     dots: [{ ll: KABUL, r: 8, color: C.gold }, { ll: LAHORE, r: 5 }, { ll: PANIPAT, r: 9, color: C.red, pulse: true, at: u(5) }, { ll: DELHI, r: 10, color: C.gold }],
