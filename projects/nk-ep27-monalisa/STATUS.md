@@ -1,7 +1,7 @@
 # EP27 status
 
 **Film:** காலி சுவர் · மோனா லிசா திருட்டு, 1911. A police file in nine dated entries (see `OUTLINE.md`).
-**State on 3 Dec 2026:** script, narration, end line and graphics are done. 20 of 39 pictures are made (015 needs a redo: it shows a face). Clips are being rendered as their pictures arrive; nothing is joined yet.
+**State on 3 Dec 2026:** script, narration, end line and graphics are done. 29 of 39 pictures are made (030–039 remain). Nine of twelve clips are rendered (title, end card, N01–N07); N08, N09 and N10 wait for their pictures. Nothing is joined yet.
 
 ## Done
 
@@ -10,7 +10,8 @@
 | Script | 10 clips, 66 lines, 11,380 characters. Spoken text is frozen | `script/ch00.mjs`–`ch04.mjs`, `SCRIPT_TA.md` |
 | Narration | N01–N10 recorded, 717.0 s, timing checked (0 lines flagged) | `narration/align.json`; audio in Drive `EP27_MonaLisa/EP27_narration.zip` |
 | Shot list | 39 prompts (the cemetery shot was dropped; the film ends on the man seen from behind) | `shots/shots.txt`, `shots/prompts.json`, `SHOTLIST.md` |
-| Pictures 001–020 | Made. 015 shows a young man's face and is to be made again with hands only | Drive `EP27_MonaLisa/images/EP27_B01_images_001-010.zip`, `EP27_B02_images_011-020.zip` |
+| Pictures 001–029 | Made. 015 was made again (hands only, no face) | Drive `EP27_MonaLisa/images`: `EP27_B01_images_001-010.zip`, `EP27_B02_images_011-020.zip`, `EP27_B03_images_021-029.zip`, `EP27_R1_images_015.zip` (unpack the R1 zip last) |
+| Rendered clips | TITLE, END, N01–N07 | Drive `EP27_MonaLisa/clips_work`, four zips; unzip into `out/renders/` |
 | End line | Recorded, 7.4 s | `narration/text/END.txt`, `narration/end.json`; audio is `narration/END.mp3` (not in Git) |
 | Graphics | 12 kinds of file page, tested on stills | `film/case.mjs`, placed per line in `script/fx_table.mjs` |
 | Entry cards, labels, number cards | Restyled as paper for this film | `film/gen.mjs`, `film/fx.mjs` |
@@ -20,7 +21,7 @@
 
 ## To do
 
-1. Pictures 021–039 and the redo of 015 (ten at a time), then `bash tools/restore.sh` and `python tools/batch.py <batch> <from> <to>`; upload each zip to Drive `images`.
+1. Pictures 030–039, then `bash tools/restore.sh` and `python tools/batch.py <batch> <from> <to>`; upload each zip to Drive `images`.
 2. Put `narration/END.mp3` on Drive with the narration.
 3. `node film/gen.mjs N01 … N10`, `python tools/stills.py` to check every clip once the pictures exist, then `bash tools/render.sh <clips>` and `bash tools/join.sh`.
 4. `PUBLISH.md` with chapter times, the description block with sources, "how this was made", and "AI use: Yes".
