@@ -9,7 +9,7 @@ clips = [c for c in sys.argv[1:] if not c.startswith("--")] or ["TITLE"] + list(
 prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--")), "E27S")
 shots = []
 for c in clips:
-    if c == "TITLE": ts = [(2.0, "paperboy"), (5.0, "mill"), (7.6, "title"), (10.5, "title")]
+    if c == "TITLE": ts = [(1.4, "cover lands"), (3.6, "title"), (6.0, "stamp")]
     else:
         card = bool(CL[c]["title"]); lead = 3.25 if card else 0.4; ts = [(2.2, "card")] if card else [(0.6, "first")]
         for l in [x for x in L if x["clip"] == c]:
