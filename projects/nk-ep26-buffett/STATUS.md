@@ -4,7 +4,7 @@ Topic given by the user on 3 Dec 2026 in their own words ("The End of an Era: Re
 45 pictures. The project was made by copying the tracked files of `projects/nk-ep25-mongols` (widescreen bars, chapter cards, one script
 file per chapter). Read `OUTLINE.md` first, then `FACT_SHEET.md`.
 
-## Where it stands (after the first working turn)
+## Where it stands (after the second working turn)
 
 | Step | State |
 | --- | --- |
@@ -12,8 +12,8 @@ file per chapter). Read `OUTLINE.md` first, then `FACT_SHEET.md`.
 | Script | **Final and frozen: 10 clips (N01–N10), 71 lines, 10,172 characters.** `SCRIPT_TA.md` is the readable copy. Only the `fx` fields (graphics, reuse) may still change |
 | Narration (voice-02) | **All 10 clips done and aligned: 10 min 29 s, no line flagged.** `END.mp3` is the EP25 take (the same channel sign-off; times in `film/end.mjs` are its times) |
 | Shot list | **Complete: 47 pictures** (`shots/shots.txt`, `shots/prompts.json`, `SHOTLIST.md`). Rules in `shots/CAST.md`: no face of any real person |
-| Pictures | **001–010 made and checked (batch B01, on Drive).** 011–047 to make |
-| Film code | Hook sound cues, chapter card backgrounds, title (`film/title.mjs`: pictures 012, 006, 004), end card, tools renamed to EP26. `SHIFT` in `film/gen.mjs` has one entry (004) |
+| Pictures | **001–020 made and checked (batches B01, B02, on Drive).** **019 must be made again** (the two men at the restaurant show their faces in profile; the prompt in `shots/shots.txt` now says "from directly behind their chairs"): make it first, put it in a redo zip `EP26_R01_images_019.zip`. 021–047 to make |
+| Film code | Hook sound cues, chapter card backgrounds, title (`film/title.mjs`: pictures 012, 006, 004), end card, tools renamed to EP26. `SHIFT` in `film/gen.mjs` has two entries (004, 018) |
 | Render, join, Drive film | **N01 rendered (44.6 s, 34 MB), frames checked, on Drive in `clips_work`.** Nothing else. At this rate the film will be about 550 MB, so the relay will be needed |
 
 Narration lengths (s): N01 43.6, N02 44.1, N03 64.2, N04 67.3, N05 79.4, N06 74.3, N07 63.8, N08 65.2, N09 63.9, N10 63.6, END 12.5.
@@ -50,6 +50,7 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1` → `EP26_Buffett` `12kZJGuU3t
 | `EP26_narration_N01-N10.zip` (4,485,409 bytes, md5 `8d56b4ad605d367b073edaa2e4948a48`) in `EP26_Buffett` | `1juJ4aWC0pC1cMuU0-RSkFXdaFcsuaswe` |
 | `END.mp3`: inside `EP25_narration_N17-N22_END_N11v2.zip` (EP25 folder) | `1B5cj31kf2ss5ag05QiKiMArKWBJ-hlx4` |
 | `EP26_B01_images_001-010.zip` (1,914,118 bytes) in `images` | `1EdutcJvLj-Ohg9GPVuFWEPi0IQVwjUgS` |
+| `EP26_B02_images_011-020.zip` (1,849,006 bytes; its 019 is the rejected one) in `images` | `1lYHfVjgzsc_FZ2HSqzJs1D2I7vMsktks` |
 | `EP26_N01.mp4` (34,368,852 bytes) in `clips_work` | `1tvaZYaoJxobfTv6Wd4ksi6qSYN2gE44F` |
 
 Drive connector calls take their arguments directly (`{"name": …, "parents": […]}`, `{"file_path": …, "name": …, "parents": […]}`), not inside `input`.

@@ -6,7 +6,8 @@ No reference pictures. People are held together by fixed descriptions in `shots/
 - **No face of a real person.** Warren Buffett is shown only from behind: `{WB}` the boy of eleven, `{WY}` the young man in a 1950s suit,
   `{WO}` the very old man in a loose grey suit. Ajit Jain is `{AJ}`, from behind. Charlie Munger, Benjamin Graham, Seabury Stanton, Bill Gates,
   Greg Abel and the Buffett children appear only as backs, hands, tiny far figures, or not at all.
-- Crowds, clerks, traders and bystanders are invented people; where they come near the camera they too are seen from behind or blurred.
+- Anyone the narration names is never shown by face. Crowds, clerks, traders, bystanders and the unnamed partners at the 1956 table (018) are
+  invented people with invented faces; they are not likenesses of anyone.
 - Not shown: illness, a hospital, a funeral. An empty office, the house in the snow and an empty chair stand for the death.
 - No readable writing, logo or brand. Bottles and cans are plain and unlabelled; letters, newspapers and price boards are out of focus.
   Every number, name, date and source is set in the edit (`film/fx.mjs`).
