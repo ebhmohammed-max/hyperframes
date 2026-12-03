@@ -1,7 +1,7 @@
 # EP27 outline: காலி சுவர் (the empty wall)
 
 **Subject:** the theft of the Mona Lisa from the Louvre, 21 Aug 1911, and its return.
-**Length:** about 12 min 40 s (narration 11 min 57 s, plus cards, title and end).
+**Length:** 12 min 53 s (narration 11 min 57 s, plus cards, title and end).
 
 ## Form: a police file
 

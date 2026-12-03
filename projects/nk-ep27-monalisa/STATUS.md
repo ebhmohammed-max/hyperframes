@@ -1,36 +1,32 @@
 # EP27 status
 
 **Film:** காலி சுவர் · மோனா லிசா திருட்டு, 1911. A police file in nine dated entries (see `OUTLINE.md`).
-**State on 3 Dec 2026:** script, narration, end line and graphics are done. 29 of 39 pictures are made (030–039 remain). Nine of twelve clips are rendered (title, end card, N01–N07); N08, N09 and N10 wait for their pictures. Nothing is joined yet.
+**State on 3 Dec 2026: finished.** The film is joined and on Drive; `PUBLISH.md` has the link, the chapter times, the description draft and the list of things to check before upload.
 
-## Done
+## What exists
 
 | Part | State | Where |
 |---|---|---|
-| Script | 10 clips, 66 lines, 11,380 characters. Spoken text is frozen | `script/ch00.mjs`–`ch04.mjs`, `SCRIPT_TA.md` |
-| Narration | N01–N10 recorded, 717.0 s, timing checked (0 lines flagged) | `narration/align.json`; audio in Drive `EP27_MonaLisa/EP27_narration.zip` |
-| Shot list | 39 prompts (the cemetery shot was dropped; the film ends on the man seen from behind) | `shots/shots.txt`, `shots/prompts.json`, `SHOTLIST.md` |
-| Pictures 001–029 | Made. 015 was made again (hands only, no face) | Drive `EP27_MonaLisa/images`: `EP27_B01_images_001-010.zip`, `EP27_B02_images_011-020.zip`, `EP27_B03_images_021-029.zip`, `EP27_R1_images_015.zip` (unpack the R1 zip last) |
-| Rendered clips | TITLE, END, N01–N07 | Drive `EP27_MonaLisa/clips_work`, four zips; unzip into `out/renders/` |
-| End line | Recorded, 7.4 s | `narration/text/END.txt`, `narration/end.json`; audio is `narration/END.mp3` (not in Git) |
-| Graphics | 12 kinds of file page, tested on stills | `film/case.mjs`, placed per line in `script/fx_table.mjs` |
-| Entry cards, labels, number cards | Restyled as paper for this film | `film/gen.mjs`, `film/fx.mjs` |
-| Title | File cover, 9 s, after N01 | `film/title.mjs` |
-| End card | Last sheet of the file; code written | `film/end.mjs` |
-| Fact sheet, outline, cast | Written | `FACT_SHEET.md`, `OUTLINE.md`, `shots/CAST.md` |
+| Script | 10 clips, 66 lines, 11,380 characters, 1,407 words | `script/ch00.mjs`–`ch04.mjs`, `SCRIPT_TA.md` |
+| Narration | N01–N10 (717.0 s) and the end line (7.4 s) | `narration/align.json`, `narration/end.json`; audio on Drive: `EP27_narration.zip`, `EP27_END_narration.zip` |
+| Pictures | 39 (015 made twice; the second is used) | Drive `EP27_MonaLisa/images`: four batch zips and `EP27_R1_images_015.zip` (unpack R1 last; `tools/restore.sh` does this) |
+| Graphics | 12 kinds of file page on 16 lines | `film/case.mjs`, `script/fx_table.mjs` |
+| Clips | 12 rendered (N01–N10, TITLE, END) | Drive `EP27_MonaLisa/clips_work`, seven zips; unzip into `out/renders/` |
+| Film | 12 min 53 s, 408 MB | Drive `EP27_MonaLisa/EP27_MonaLisa_FULL_1080p.mp4` |
+| Documents | Fact sheet, outline, cast, publish sheet | `FACT_SHEET.md`, `OUTLINE.md`, `shots/CAST.md`, `PUBLISH.md` |
 
-## To do
+## Open points
 
-1. Pictures 030–039, then `bash tools/restore.sh` and `python tools/batch.py <batch> <from> <to>`; upload each zip to Drive `images`.
-2. Put `narration/END.mp3` on Drive with the narration.
-3. `node film/gen.mjs N01 … N10`, `python tools/stills.py` to check every clip once the pictures exist, then `bash tools/render.sh <clips>` and `bash tools/join.sh`.
-4. `PUBLISH.md` with chapter times, the description block with sources, "how this was made", and "AI use: Yes".
-5. Fill the EP27 row in `projects/SERIES_LOG.md`.
+- Nobody has watched the film or heard the narration.
+- The sources were read as search results only.
+- Kafka's visit (entry 3) is not checked.
+- Small picture flaws are listed in `PUBLISH.md`, section 4.
 
-## Before upload
+## Lessons from this film
 
-- Open the sources in `FACT_SHEET.md` once; they were read as search results only.
-- Check the date of Kafka's visit (N04). If it does not hold, that line needs a new recording.
+- Background renders started in one turn keep running in the next. Check `ps` before starting a render, or two renders write the same clip.
+- A picture that shows a face where the shot list asked for hands is cheaper to make again than to crop: the raw pictures are 1376 × 768.
+- `tools/stills.py` samples only cards and graphics; sample the rendered clip as well to see how long a picture is held.
 
 ## How to change things
 
