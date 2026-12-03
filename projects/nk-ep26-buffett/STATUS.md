@@ -4,7 +4,7 @@ Topic given by the user on 3 Dec 2026 in their own words ("The End of an Era: Re
 45 pictures. The project was made by copying the tracked files of `projects/nk-ep25-mongols` (widescreen bars, chapter cards, one script
 file per chapter). Read `OUTLINE.md` first, then `FACT_SHEET.md`.
 
-## Where it stands (after the fourth working turn)
+## Where it stands (after the fourth working turn, 9 of 12 clips)
 
 | Step | State |
 | --- | --- |
@@ -12,19 +12,19 @@ file per chapter). Read `OUTLINE.md` first, then `FACT_SHEET.md`.
 | Script | **Final and frozen: 10 clips (N01–N10), 71 lines, 10,172 characters.** `SCRIPT_TA.md` is the readable copy. Only the `fx` fields (graphics, reuse) may still change |
 | Narration (voice-02) | **All 10 clips done and aligned: 10 min 29 s, no line flagged.** `END.mp3` is the EP25 take (the same channel sign-off; times in `film/end.mjs` are its times) |
 | Shot list | **Complete: 47 pictures** (`shots/shots.txt`, `shots/prompts.json`, `SHOTLIST.md`). Rules in `shots/CAST.md`: no face of any real person |
-| Pictures | **001–038 made and checked (batches B01–B04, B03b, redo R01, on Drive).** 019 (the two men at the restaurant) is the third attempt, with its shadows crushed to black in code so that both men are true silhouettes; it is in `EP26_R01_images_019.zip`, which `tools/restore.sh` unpacks last. **039–047 to make** |
+| Pictures | **001–038 made and checked (batches B01–B04, B03b, redo R01, on Drive).** 018 (the seven partners at the table) is **mirrored** (`EP26_R02_images_018.zip`): the number card at the top left was covering the standing man. 019 (the two men at the restaurant) is the third attempt, with its shadows crushed to black in code so that both men are true silhouettes; it is in `EP26_R01_images_019.zip`. `tools/restore.sh` unpacks the R zips last. **039–047 to make** |
 | Film code | Hook sound cues, chapter card backgrounds, title (`film/title.mjs`: pictures 012, 006, 004), end card, tools renamed to EP26. `SHIFT` in `film/gen.mjs` has three entries (004, 018, 035; 035 was added after N02 was rendered, where the top of his hair touches the bar for four seconds) |
-| Render, join, Drive film | **N01, N02, TITLE, N03, N05, END rendered, frames checked, on Drive in `clips_work`** (6 of 12 clips; N04 and N06–N10 are left). At 31–62 MB a clip the film will be about 550 MB, so the relay will be needed |
+| Render, join, Drive film | **N01, N02, TITLE, N03, N04, N05, N06, N07, END rendered, frames checked, on Drive in `clips_work`** (9 of 12 clips; N08, N09, N10 are left and wait for pictures 039–047). At 31–62 MB a clip the film will be about 550 MB, so the relay will be needed |
 
 Narration lengths (s): N01 43.6, N02 44.1, N03 64.2, N04 67.3, N05 79.4, N06 74.3, N07 63.8, N08 65.2, N09 63.9, N10 63.6, END 12.5.
 
 ## What is left
 
-1. Pictures 011–047, ten a turn: `generate_image` → `<repo>/google_drive/ep26_pics/raw/NNN.jpg` with the prompt from `shots/prompts.json`;
+1. Pictures 039–047 (nine, one turn; `generate_image` allows ten calls a turn, redos included): `generate_image` → `<repo>/google_drive/ep26_pics/raw/NNN.jpg` with the prompt from `shots/prompts.json`;
    then `bash tools/restore.sh`, `$PY tools/batch.py <batch> <first> <last> [big …]`, look at `google_drive/_sheet_E26Bnn.jpg`, upload the zip
    from `google_drive/ep26_up/` to the Drive `images` folder. Look for: any face of the old man, the young man, the boy or the Indian
    executive; readable writing; logos on bottles and cans.
-2. `node film/title.mjs`, `node film/end.mjs`, `node film/gen.mjs N02 … N10`; render with `bash tools/render.sh <clips>` through a background
+2. `node film/title.mjs`, `node film/end.mjs`, `node film/gen.mjs N08 N09 N10`; render with `bash tools/render.sh <clips>` through a background
    process; look at frames (`tools/stills.py`, `tools/frames.py`); upload each clip to `clips_work`.
    A clip needs every picture it shows, including reused ones: N08 needs 039, 040; N09 needs 041–044; N10 needs 045–047 and reuses 002, 003, 004, 007, 011.
    The `line` card shows its first field large and the second small: put the amount first (`["38 டாலர்", "வாங்கினது", 0]`).
@@ -56,12 +56,16 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1` → `EP26_Buffett` `12kZJGuU3t
 | `EP26_B03b_images_035.zip` (132,785 bytes) | `1klPrnCduabncS0DjQY-hzhjwy49-Kzlb` |
 | `EP26_B04_images_029-038.zip` (1,919,667 bytes) | `1Hzdz0XGw0r_KIdYy8fu_bLaAh3bBKyhF` |
 | `EP26_R01_images_019.zip` (167,196 bytes; the accepted 019) | `18qrWyoEqHMuicIbWRxNkgFP6Gvy-vjqt` |
+| `EP26_R02_images_018.zip` (233,863 bytes; 018 mirrored) | `1q2U6w_5huaSBaDkmra5GG0v_CG0sPQA2` |
 | `EP26_N01.mp4` (34,368,852 bytes) in `clips_work` | `1tvaZYaoJxobfTv6Wd4ksi6qSYN2gE44F` |
 | `EP26_TITLE.mp4` (8,393,683 bytes) | `1396dZLb5NYsgndY-yqqvcuU0Awp8DrFc` |
 | `EP26_END.mp4` (10,024,841 bytes) | `1zVAj-oYx1foSjkjVU3kB-bbcnaX7EfD7` |
 | `EP26_N03.mp4` (48,158,553 bytes; the second render) | `1AMNrHn6AgkflB0qswbIdPSCS7TEjuzvX` |
 | `EP26_N02.mp4` (31,441,895 bytes) | `1DIXMsiLHKnX419lV1xvf1mps0xFrE1h0` |
 | `EP26_N05.mp4` (62,043,703 bytes) | `18fouUIwfiKe3VTDezJ82rKIddCWXsnLU` |
+| `EP26_N06.mp4` (54,574,066 bytes) | `1El4ZhNInR-f52plho6xSupvioKPiKnmH` |
+| `EP26_N07.mp4` (44,342,423 bytes) | `137N--geCdUm4N7eMMUS2DSQpN6wodjYY` |
+| `EP26_N04.mp4` (46,995,869 bytes; the second render, with 018 mirrored) | `1oSBqHbUChhKsedxep8m11yFTLo93Tk3V` |
 
 Drive connector calls take their arguments directly (`{"name": …, "parents": […]}`, `{"file_path": …, "name": …, "parents": […]}`), not inside `input`.
 
