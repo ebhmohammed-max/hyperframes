@@ -1,6 +1,6 @@
 #!/bin/bash
 # Join every rendered clip, in film order, into one file: out/final/EP27_MonaLisa_FULL_1080p.mp4
-#   bash tools/join.sh            (needs all 12 clips in out/renders/: N01, N02, TITLE, N03 … N10, END)
+#   bash tools/join.sh            (needs all 12 clips in out/renders/: N01, TITLE, N02 … N10, END; in EP27 the title follows the opening claim)
 # The picture is not encoded again (stream copy). The sound gets ONE gain for the whole film (tools/gain.txt, dB; measured for
 # EP24: the clips sat at -16.5 LUFS, +3.0 dB with the limiter gave -14.1; measure again for EP27 before the join) and a peak limiter, then AAC 192k.
 set -e
@@ -8,7 +8,7 @@ set -e
 cd "$(dirname "$0")/.."
 mkdir -p out/final
 G=$(cat tools/gain.txt)
-ORDER="N01 N02 TITLE $(python3 -c "import json;print(' '.join(c['id'] for c in json.load(open('script/clips.json')) if c['ch']>0))") END"
+ORDER="N01 TITLE $(python3 -c "import json;print(' '.join(c['id'] for c in json.load(open('script/clips.json')) if c['ch']>0))") END"
 : > out/final/join.txt
 for c in $ORDER; do [ -s out/renders/$c.mp4 ] || { echo "MISSING $c"; exit 1; }; echo "file '../renders/$c.mp4'" >> out/final/join.txt; done
 o=out/final/EP27_MonaLisa_FULL_1080p.mp4
