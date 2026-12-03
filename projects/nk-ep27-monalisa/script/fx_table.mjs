@@ -59,7 +59,7 @@ export default {
     1: { stat: ["1,00,000+", "பார்வையாளர்கள் · முதல் 2 நாள்", "லூவ்ர் · ஜனவரி 1914", 0] },
     3: { stat: ["0", "ஆதாரம்", "1932-ல் வந்த ஒரு கட்டுரை மட்டும்", 5] },
     5: { reuse: ["trunk_under_bed_opened"] },
-    6: { stat: ["8 அக். 1925", "44-வது பிறந்தநாள்", "", 1] },
+    6: { reuse: ["house_painter_from_behind"], stat: ["8 அக். 1925", "44-வது பிறந்தநாள்", "", 1] }, // ends on the man seen from behind, as he first appears in entry 7
     7: { reuse: ["gallery_crowd_today_glass"] },
   },
 };

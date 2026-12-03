@@ -1,6 +1,6 @@
 # EP27 காலி சுவர்: மோனா லிசா திருட்டு, 1911: shot list
 
-40 images. File names carry the running number, narration clip and line.
+39 images. File names carry the running number, narration clip and line.
 
 Rules: every picture is made for this film; none is a record or a photograph of 1911. **No picture shows the face of a real person**: Peruggia and every other named person are invented figures seen from behind. **The Mona Lisa is never drawn**: where the painting is in view it is far away, turned, wrapped, hidden or out of focus. No readable writing in any picture; every name, date, number and source is set in the edit. Plans, timelines, the evidence board, the fingerprint card and the maps are drawn in code (film/case.mjs), not generated.
 
@@ -152,6 +152,3 @@ A dim attic studio with six wooden easels in a row, each holding a small panel o
 
 **039** `EP27_039_N10q04_italian_soldiers_alpine_trench.jpg` [O] (N10 q04: “பெருஜ்ஜா இத்தாலி ராணுவத்துல சேர்ந்து முதல் உலகப்போர்ல இருந்தார். அப்புறம் மறுபடி பிரான்ஸுக்கே போய் வாழ்ந்தார்.”)  
 Italian soldiers of the First World War in grey-green uniforms and helmets, seen from behind, in a rocky trench high in the Alps under a grey sky. A plain, real-looking photograph, muted colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges
-
-**040** `EP27_040_N10q06_cemetery_paris_suburb_autumn.jpg` [O] (N10 q06: “1925, அக்டோபர் 8. பாரிஸ் பக்கத்துல ஒரு ஊர்ல பெருஜ்ஜா இறந்தார். அன்னிக்கு அவருக்கு 44-வது பிறந்தநாள்.”)  
-A quiet cemetery in a small town near Paris in autumn: rows of plain stone graves without any readable inscriptions, fallen leaves, bare trees, soft grey light, nobody there. A plain, real-looking photograph, muted colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges

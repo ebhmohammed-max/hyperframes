@@ -25,8 +25,8 @@ const css = `    ${FONTS.serifTa}
     #e-file { position: absolute; left: 70px; top: 40px; width: 800px; font: 500 30px/1.5 "NK Sans Tamil", sans-serif; color: ${K.faint}; white-space: nowrap; }
     #e-num { position: absolute; right: 70px; top: 40px; width: 380px; text-align: right; font: 400 30px/1.5 "NK Special Elite", "NK Sans Tamil", sans-serif; color: ${K.faint}; white-space: nowrap; }
     #e-rule { position: absolute; left: 70px; top: 100px; width: 1180px; height: 2px; background: ${K.ink}; opacity: 0.5; }
-    .e-ln { position: absolute; left: 70px; width: 1180px; font: 600 52px/1.5 "NK Sans Tamil", sans-serif; color: ${K.ink}; text-wrap: balance; opacity: 0; }
-    #e-st { position: absolute; left: 820px; top: 124px; width: 420px; height: 96px; border: 6px solid ${K.red}; border-radius: 6px; color: ${K.red}; font: 700 50px/96px "NK Sans Tamil", sans-serif; text-align: center; white-space: nowrap; opacity: 0; }
+    .e-ln { position: absolute; left: 70px; width: 1180px; font: 600 44px/1.5 "NK Sans Tamil", sans-serif; color: ${K.ink}; opacity: 0; }
+    #e-st { position: absolute; left: 740px; top: 130px; width: 500px; height: 90px; border: 6px solid ${K.red}; border-radius: 6px; color: ${K.red}; font: 700 42px/90px "NK Sans Tamil", sans-serif; text-align: center; white-space: nowrap; opacity: 0; }
     #e-sub { position: absolute; left: 70px; top: 560px; width: 400px; height: 104px; opacity: 0; }
     .e-face { position: absolute; left: 0; top: 0; width: 400px; height: 104px; border-radius: 52px; display: flex; align-items: center; justify-content: center; gap: 16px; }
     #e-sub-red { background: ${K.yt}; box-shadow: 0 6px 24px rgba(232,32,31,0.4); }
@@ -47,7 +47,7 @@ const html = `    <div id="e-bg" data-layout-ignore></div>
         <div id="e-file">கோப்பு எண் 27 · மோனா லிசா திருட்டு</div>
         <div id="e-num">கடைசி பக்கம்</div>
         <div id="e-rule"></div>
-${S.map((s, i) => `        <div id="e-l${i}" class="e-ln" style="top:${i ? 330 : 150}px;${i ? "" : "width:720px;"}">${esc(s.text)}</div>`).join("\n")}
+${S.map((s, i) => `        <div id="e-l${i}" class="e-ln" style="top:${i ? 326 : 140}px;${i ? "" : "width:640px;font-size:52px;"}">${esc(s.text)}</div>`).join("\n")}
         <div id="e-st">கோப்பு மூடப்பட்டது</div>
         <div id="e-sub">
           <div id="e-sub-red" class="e-face"><span class="e-play"><i></i></span><span class="e-stx">SUBSCRIBE</span></div>

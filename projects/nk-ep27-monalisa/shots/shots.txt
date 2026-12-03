@@ -50,4 +50,3 @@ N09|5|crowd_uffizi_1913|F|a huge crowd of people in the dress of 1913, seen from
 N10|1|crowd_louvre_1914_return|P|a dense crowd in the dress of 1914 seen from behind, filling a museum gallery and all facing one small gilded frame far away on the red wall between two large paintings, the small picture too far away and too blurred to make out, guards on either side of it
 N10|3|six_covered_panels_studio|O|a dim attic studio with six wooden easels in a row, each holding a small panel of the same size covered with a grey cloth, a table with jars and brushes, nobody in the room
 N10|4|italian_soldiers_alpine_trench|O|Italian soldiers of the First World War in grey-green uniforms and helmets, seen from behind, in a rocky trench high in the Alps under a grey sky
-N10|6|cemetery_paris_suburb_autumn|O|a quiet cemetery in a small town near Paris in autumn: rows of plain stone graves without any readable inscriptions, fallen leaves, bare trees, soft grey light, nobody there
