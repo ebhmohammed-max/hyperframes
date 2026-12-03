@@ -16,7 +16,7 @@ file per chapter). Read `OUTLINE.md` first, then `FACT_SHEET.md`.
 | Film code | Hook sound cues, chapter card backgrounds, title (`film/title.mjs`: pictures 012, 006, 004), end card, tools renamed to EP26. `SHIFT` in `film/gen.mjs` has three entries (004, 018, 035; 035 was added after N02 was rendered, where the top of his hair touches the bar for four seconds) |
 | Render, join, Drive film | **N01, N02, TITLE, N03, N04, N05, N06, N07, END rendered, frames checked, on Drive in `clips_work`** (9 of 12 clips; N08, N09, N10 are left and wait for pictures 039–047). At 31–62 MB a clip the film will be about 550 MB, so the relay will be needed |
 
-Narration lengths (s): N01 43.6, N02 44.1, N03 64.2, N04 67.3, N05 79.4, N06 74.3, N07 63.8, N08 65.2, N09 63.9, N10 63.6, END 12.5.
+Narration lengths (s): N01 43.6, N02 44.1, N03 64.2, N04 67.3, N05 79.4, N06 74.3, N07 63.8, N08 68.4 (second recording), N09 63.9, N10 63.6, END 12.5.
 
 ## What is left
 
@@ -31,8 +31,8 @@ Narration lengths (s): N01 43.6, N02 44.1, N03 64.2, N04 67.3, N05 79.4, N06 74.
 3. Measure loudness, set `tools/gain.txt`, `bash tools/join.sh`, upload the film (plain `upload_file` if under 100 MB; otherwise the relay in
    `projects/nk-ep25-mongols/tools/relay/`).
 4. `PUBLISH.md` with chapter times (`$PY tools/chapters.py`), title, description, the list of what was not verified.
-5. Open choice: N08 line 6 says he asked India's rich to give at least half; he also said he was not there to press anyone
-   (`FACT_SHEET.md`, point 1). It stays unless N08 is recorded again.
+5. N08 was recorded a second time on 3 Dec (the Delhi line now says he spoke about giving and quotes "We are not here to pressure anybody");
+   the second recording is `narration/N08.mp3`, on Drive as `EP26_narration_N08v2.zip` (unzip it over the first narration zip).
 
 ## Script conventions of this episode
 
@@ -58,6 +58,7 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1` → `EP26_Buffett` `12kZJGuU3t
 | `EP26_B05_images_039-047.zip` (1,677,047 bytes) | `1PrsbxqBaUev6DEnXzsFN7-VgWIHQ-XhK` |
 | `EP26_R01_images_019.zip` (167,196 bytes; the accepted 019) | `18qrWyoEqHMuicIbWRxNkgFP6Gvy-vjqt` |
 | `EP26_R02_images_018.zip` (233,863 bytes; 018 mirrored) | `1q2U6w_5huaSBaDkmra5GG0v_CG0sPQA2` |
+| `EP26_narration_N08v2.zip` (490,393 bytes; N08 recorded again) | `1B4PL8951jB5WI4EFLr5MeuwMfXRHeixp` |
 | `EP26_N01.mp4` (34,368,852 bytes) in `clips_work` | `1tvaZYaoJxobfTv6Wd4ksi6qSYN2gE44F` |
 | `EP26_TITLE.mp4` (8,393,683 bytes) | `1396dZLb5NYsgndY-yqqvcuU0Awp8DrFc` |
 | `EP26_END.mp4` (10,024,841 bytes) | `1zVAj-oYx1foSjkjVU3kB-bbcnaX7EfD7` |

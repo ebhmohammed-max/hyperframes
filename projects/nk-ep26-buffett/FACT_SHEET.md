@@ -104,7 +104,7 @@ Short names: **BRK** Berkshire Hathaway releases (1 Dec 2026 death notice with G
 | "…swim to Ajit" | 2+ | CNBC-TV18; shareholder letter (2009, **mem** for the year). The film says "sinking boat" |
 | First and only visit to India, March 2011, aged 80; first set foot in Bengaluru | 2+ | BT ("the first foot I placed on Indian soil was in Bangalore"), NDTV |
 | "I owe it to the people of India for sending Ajit Jain to me" | 2+ | ET/PTI 22 March 2011 |
-| In Delhi, with Bill Gates, he asked India's rich to give away at least half | **simplified** | TEL headline: "ask India's billionaires to give to charity"; the Giving Pledge is "at least half". **But he also said "We are not here to pressure anybody"** (AFP, VOA). The film's sentence is stronger than his own words; see below |
+| In Delhi, with Bill Gates, he spoke to India's rich about giving, and said "We are not here to pressure anybody" | 2+ | TEL (the meeting, behind closed doors, about 70 guests); AFP, VOA (the sentence). The first recording of N08 said he asked them to give at least half; N08 was recorded again on 3 Dec with this wording |
 | "I will be 100 in 2030" and would come back | 2+ | BT, NDTV. He added that he hoped to return well before that |
 
 ## Chapter 7 (N09–N10)
@@ -127,8 +127,8 @@ Short names: **BRK** Berkshire Hathaway releases (1 Dec 2026 death notice with G
 
 ## To check before publishing
 
-1. **N08 line 6 (Delhi).** The narration says he asked India's rich to give at least half. He promoted the Giving Pledge there but said he was not
-   there to press anyone. A softer line ("…talked to India's rich about giving") would be more exact; it needs N08 recorded again.
+1. **N08 line 6 (Delhi): settled.** The first recording said he asked India's rich to give at least half; the clip was recorded again and now says
+   he spoke to them about giving and said "We are not here to pressure anybody" (AFP, VOA). The quotation is spoken in Tamil translation.
 2. **"99% after 50"** (N06 last line): an arithmetic claim repeated everywhere, not found in a primary source.
 3. **Net worth and lifetime giving**: published figures differ (143–160 billion; 52–60 billion).
 4. **From memory**: the 2008 "price is what you pay" line; the unpaid-work offer to Graham; See's book value; the dates 15 and 23 Sept 2008;
