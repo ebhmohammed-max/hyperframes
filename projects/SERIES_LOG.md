@@ -1,0 +1,45 @@
+# நிலவன் கதைகள்: series log
+
+One row per film. Its purpose is to keep the films from repeating each other's shape (see `YOUTUBE_POLICY.md`, sections 12 and 13).
+Fill a row when a script is finished, before narration.
+
+**Rule from EP27:** a new film may not use the opening type or the closing type of either of the two films before it, and its form must
+differ from both. The opening type "place/date fragments" is rested until further notice.
+
+Opening types: **PD** place and date in short fragments · **EV** plain statement of the event · **LIFE** a moment of daily life ·
+**CHAR** an invented character · **NUM** a number · **YOU** direct address to the viewer.
+Closing types: **Q+C** question to the viewer plus "tell us in the comments" · **Q** question only · **REF** a reflection, no question.
+
+EP01–EP10 were made before this repository held the projects and are not listed.
+
+| EP | Subject | Form | Sections | Words | Opening | Closing |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 | Aditya Karikalan | murder inquiry: event, suspects, verdict | hook + 9 | 1,224 | EV | Q+C |
+| 12 | Poompuhar | what the dives found, known against claimed | hook + 9 | 1,641 | PD (place and depth) | Q+C |
+| 13 | Mandodari | one character across two tellings | hook + 6 | 1,116 | PD | Q+C |
+| 14 | Bhangarh | legend against record | hook + 6 | 1,128 | PD | Q+C |
+| 15 | Genghis Khan | life, from boy to grave | hook + 6 | 1,067 | PD | Q+C |
+| 16 | Sigiriya | a king and his rock | hook + 6 | 849 | PD | Q+C |
+| 17 | A day in 1926 | one day, morning to night | hook + 6 | 902 | LIFE | Q+C |
+| 18 | Padmanabhaswamy Vault B | court case and closed door | hook + 6 | 926 | PD | Q+C |
+| 19 | The world in 2050 | projection through one invented life | hook + 6 | 846 | CHAR | Q+C |
+| 20 | Thanjavur capstone | a legend checked by arithmetic | hook + 6 | 904 | NUM | Q+C |
+| 21 | Abdul Kalam's last day | one day, noon to evening | hook + 6 | 742 | PD | Q+C |
+| 22 | 27 facts | list in six groups | hook + 6 | 513 | YOU | Q |
+| 23 | Hitler | full biography | 2 hook clips + 12 chapters | 11,492 | PD | REF |
+| 24 | Kumari Kandam | myth against geology | 2 hook clips + 7 chapters | 2,728 | PD | Q |
+| 25 | Mongols and India | why an invasion did not happen | 2 hook clips + 7 chapters | 2,691 | PD | Q+C |
+| 26 | Warren Buffett | remembrance, life in seven scenes | 2 hook clips + 7 chapters | 1,223 | PD | REF |
+
+**What the table shows**
+
+- Opening: 10 of 16 are PD; EP23, EP24, EP25 and EP26 all are.
+- Closing: 12 of 16 are Q+C; 14 of 16 end on a question.
+- Sections: EP13–EP22 are ten films in a row with a hook and six sections; EP24–EP26 are three in a row with seven chapters.
+- Every film uses the same narration voice and the same end card (five sentences; EP26 reuses the recording made for EP25).
+- Graphics made in code: none in EP11–EP16; from EP17 on every film has stat cards or counters; maps in EP17, 18, 23, 24 and 25; no map in EP26.
+- The subjects, the forms and the lengths do differ.
+
+| EP | Subject | Form (and why it fits) | Sections | Words | Opening | Closing | Made-for-this-film graphics | What is ours in this film |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 27 | | | | | | | | |
