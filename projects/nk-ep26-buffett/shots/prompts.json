@@ -1,0 +1,472 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "omaha_skyline_winter_dusk",
+  "look": "N",
+  "file": "EP26_001_N01q00_omaha_skyline_winter_dusk.jpg",
+  "prompt": "Wide view of a quiet mid-sized city on the American Great Plains at winter dusk, a broad river and a bare-treed bank in the foreground, a modest skyline of a few office towers with lit windows, light snow on the ground, a cold blue sky with a band of orange on the horizon. The American Midwest in recent years: plain, unshowy offices and streets, soft natural colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 1,
+  "k": 0,
+  "name": "empty_office_desk_window",
+  "look": "N",
+  "file": "EP26_002_N01q01_empty_office_desk_window.jpg",
+  "prompt": "A modest, old-fashioned private office with nobody in it: a plain wooden desk with a telephone, a stack of folded newspapers and a pile of annual reports, an empty leather chair turned a little away from the desk, grey winter light from a window with half-open blinds. The American Midwest in recent years: plain, unshowy offices and streets, soft natural colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 3,
+  "clip": "N01",
+  "q": 3,
+  "k": 0,
+  "name": "modest_grey_house_snow",
+  "look": "N",
+  "file": "EP26_003_N01q03_modest_grey_house_snow.jpg",
+  "prompt": "A modest two-storey grey stucco family house from the 1920s on a quiet tree-lined street corner in an ordinary American neighbourhood in winter, snow on the lawn and the roof, one warm lit window, bare trees, no cars, no people. The American Midwest in recent years: plain, unshowy offices and streets, soft natural colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 4,
+  "clip": "N01",
+  "q": 5,
+  "k": 0,
+  "name": "old_man_from_behind_window",
+  "look": "N",
+  "file": "EP26_004_N01q05_old_man_from_behind_window.jpg",
+  "prompt": "An invented very old man with thin white hair, slightly stooped, in a plain grey suit that hangs loosely on him, seen strictly from behind so that no part of his face is visible, standing at a tall window of a quiet office with his hands in his pockets, looking out at a snowy city street far below, the room dim and the window bright. The American Midwest in recent years: plain, unshowy offices and streets, soft natural colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 5,
+  "clip": "N02",
+  "q": 0,
+  "k": 0,
+  "name": "brokerage_room_men_watching_board",
+  "look": "A",
+  "file": "EP26_005_N02q00_brokerage_room_men_watching_board.jpg",
+  "prompt": "A stockbroker's office in an American city in the early 1960s seen from the back of the room: a dozen men in suits and hats seen from behind, sitting on wooden chairs and watching a long wall board covered with small price tags too far away to read, cigarette smoke in the window light. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 6,
+  "clip": "N02",
+  "q": 1,
+  "k": 0,
+  "name": "brick_textile_mill_river",
+  "look": "A",
+  "file": "EP26_006_N02q01_brick_textile_mill_river.jpg",
+  "prompt": "A huge old red-brick New England textile mill of four storeys with long rows of windows and a tall brick chimney, standing beside a grey harbour river under an overcast sky in the 1960s, a few small figures of workers walking in at the gate far away. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 7,
+  "clip": "N02",
+  "q": 4,
+  "k": 0,
+  "name": "typed_letter_and_glasses",
+  "look": "X",
+  "file": "EP26_007_N02q04_typed_letter_and_glasses.jpg",
+  "prompt": "A single typed letter of one page lying on a plain wooden desk beside a pair of reading glasses and a simple pen, warm light from a desk lamp, the typed lines soft and out of focus so that no word can be read. A still life: the objects on a plain surface in a quiet room, a single source of soft light, deep shadows, no people's faces, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N03",
+  "q": 0,
+  "k": 0,
+  "name": "city_street_1930_depression",
+  "look": "A",
+  "file": "EP26_008_N03q00_city_street_1930_depression.jpg",
+  "prompt": "A main street of a city on the American plains in 1930 on a grey day: brick shopfronts with blank awnings, a few Ford Model A cars parked at the kerb, men in overcoats and flat caps standing in a long quiet queue along the pavement, seen from across the street. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N03",
+  "q": 1,
+  "k": 0,
+  "name": "boy_selling_bottles_door",
+  "look": "A",
+  "file": "EP26_009_N03q01_boy_selling_bottles_door.jpg",
+  "prompt": "A small boy of six in short trousers and a cloth cap, seen from behind, carrying a wooden crate of plain unlabelled glass soda bottles up the porch steps of a wooden house on a summer afternoon in 1936, a woman's hand holding the screen door open. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 10,
+  "clip": "N03",
+  "q": 2,
+  "k": 0,
+  "name": "boy_at_brokerage_chalkboard",
+  "look": "A",
+  "file": "EP26_010_N03q02_boy_at_brokerage_chalkboard.jpg",
+  "prompt": "An invented boy of eleven with short neatly cut light-brown hair, in a 1940s woollen jacket, short trousers and long socks, seen strictly from behind so that no part of his face is visible, standing in a stockbroker's office in 1942 and looking up at a large blackboard covered with columns of chalk marks too rough to read, a clerk on a ladder with chalk far to one side, men in hats seated with their backs to the camera. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N03",
+  "q": 5,
+  "k": 0,
+  "name": "boy_alone_on_steps_thinking",
+  "look": "A",
+  "file": "EP26_011_N03q05_boy_alone_on_steps_thinking.jpg",
+  "prompt": "An invented boy of eleven with short neatly cut light-brown hair, in a 1940s woollen jacket, short trousers and long socks, seen strictly from behind so that no part of his face is visible, sitting alone on the wooden front steps of a house at dusk in 1942 with his elbows on his knees, looking down a long empty street of trees and porches as the street lamps come on. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 12,
+  "clip": "N03",
+  "q": 6,
+  "k": 0,
+  "name": "paperboy_bicycle_dawn",
+  "look": "A",
+  "file": "EP26_012_N03q06_paperboy_bicycle_dawn.jpg",
+  "prompt": "A thin boy of fourteen in a jacket and cap, seen from behind, riding a heavy bicycle with canvas newspaper bags over the handlebars along a street of brick row houses at dawn in 1944, a folded newspaper in mid-air on its way to a doorstep, wet pavement shining. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 13,
+  "clip": "N03",
+  "q": 7,
+  "k": 0,
+  "name": "ledger_and_coin_jar",
+  "look": "X",
+  "file": "EP26_013_N03q07_ledger_and_coin_jar.jpg",
+  "prompt": "A schoolboy's desk in the 1940s: a hand-ruled ledger notebook filled with small pencil figures too fine to read, a glass jar full of coins, a small neat stack of worn banknotes held by a rubber band, a pencil, light from a small desk lamp. A still life: the objects on a plain surface in a quiet room, a single source of soft light, deep shadows, no people's faces, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 14,
+  "clip": "N04",
+  "q": 0,
+  "k": 0,
+  "name": "young_man_train_platform_1950",
+  "look": "A",
+  "file": "EP26_014_N04q00_young_man_train_platform_1950.jpg",
+  "prompt": "An invented slim young man in his twenties with short dark-blond hair, in a plain dark 1950s suit that is a little too big for him, seen strictly from behind so that no part of his face is visible, standing on a railway platform in 1950 with a small suitcase at his feet, watching a long passenger train pull away into morning mist. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 15,
+  "clip": "N04",
+  "q": 1,
+  "k": 0,
+  "name": "lecture_hall_professor_1950",
+  "look": "A",
+  "file": "EP26_015_N04q01_lecture_hall_professor_1950.jpg",
+  "prompt": "A university lecture hall in New York in 1950 seen from the back row: rows of students in jackets and ties seen from behind, bent over notebooks, and far away at the front a small figure of a professor in a dark suit with his back turned, writing on a wide blackboard, tall windows on one side. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 16,
+  "clip": "N04",
+  "q": 2,
+  "k": 0,
+  "name": "certificate_held_factory_window",
+  "look": "A",
+  "file": "EP26_016_N04q02_certificate_held_factory_window.jpg",
+  "prompt": "Two hands holding an old engraved share certificate with an ornate border, its print too fine to read, in front of a large window through which a working factory with smoking chimneys is seen in soft focus, 1950s. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 17,
+  "clip": "N04",
+  "q": 5,
+  "k": 0,
+  "name": "car_on_prairie_road_1956",
+  "look": "A",
+  "file": "EP26_017_N04q05_car_on_prairie_road_1956.jpg",
+  "prompt": "A rounded 1950s family car driving away from the camera along a dead-straight two-lane road across the flat Nebraska prairie toward the small skyline of a city on the horizon, an enormous sky with tall summer clouds. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 18,
+  "clip": "N04",
+  "q": 6,
+  "k": 0,
+  "name": "seven_people_dining_table",
+  "look": "A",
+  "file": "EP26_018_N04q06_seven_people_dining_table.jpg",
+  "prompt": "A dining room in a modest American home in 1956 in the evening: seven adults, men and women in their Sunday clothes, seated around a table with coffee cups and a few papers, listening to an invented slim young man in his twenties with short dark-blond hair, in a plain dark 1950s suit that is a little too big for him, seen strictly from behind so that no part of his face is visible, who stands at the head of the table with one hand on a chair back. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 19,
+  "clip": "N04",
+  "q": 7,
+  "k": 0,
+  "name": "two_men_talking_restaurant_1959",
+  "look": "A",
+  "file": "EP26_019_N04q07_two_men_talking_restaurant_1959.jpg",
+  "prompt": "Two men in dark suits seen from behind, sitting side by side at a white-clothed table in a wood-panelled restaurant in 1959, leaning toward each other in eager conversation, one gesturing with his hand, other diners soft in the background. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 20,
+  "clip": "N05",
+  "q": 0,
+  "k": 0,
+  "name": "mill_weaving_floor_looms",
+  "look": "A",
+  "file": "EP26_020_N05q00_mill_weaving_floor_looms.jpg",
+  "prompt": "The inside of a vast textile weaving shed in 1962: long rows of iron power looms running to the far wall under a saw-tooth glass roof, lint drifting in shafts of light, two or three workers in aprons far down an aisle. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 21,
+  "clip": "N05",
+  "q": 3,
+  "k": 0,
+  "name": "envelope_opened_on_desk",
+  "look": "X",
+  "file": "EP26_021_N05q03_envelope_opened_on_desk.jpg",
+  "prompt": "A torn-open envelope and a single folded typed letter on a dark office desk in 1964, a brass letter opener beside them, a heavy black telephone at the edge of the frame, hard light from a desk lamp, the typing too soft to read. A still life: the objects on a plain surface in a quiet room, a single source of soft light, deep shadows, no people's faces, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 22,
+  "clip": "N05",
+  "q": 4,
+  "k": 0,
+  "name": "man_at_window_phone_1965",
+  "look": "A",
+  "file": "EP26_022_N05q04_man_at_window_phone_1965.jpg",
+  "prompt": "An invented slim young man in his twenties with short dark-blond hair, in a plain dark 1950s suit that is a little too big for him, seen strictly from behind so that no part of his face is visible, standing at an office window at dusk in 1965 with a telephone receiver held to his ear and his other hand flat on the glass, the cord trailing back to a desk covered with papers. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 23,
+  "clip": "N05",
+  "q": 5,
+  "k": 0,
+  "name": "abandoned_mill_floor_empty",
+  "look": "A",
+  "file": "EP26_023_N05q05_abandoned_mill_floor_empty.jpg",
+  "prompt": "The same vast weaving shed standing silent and empty in 1985: rows of looms under dust sheets, a few broken panes in the saw-tooth roof, pale light on a bare concrete floor, one open door at the far end. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 24,
+  "clip": "N05",
+  "q": 7,
+  "k": 0,
+  "name": "plain_office_tower_morning",
+  "look": "N",
+  "file": "EP26_024_N05q07_plain_office_tower_morning.jpg",
+  "prompt": "A plain mid-rise office tower of brown stone and glass, without any sign on it, on an ordinary street in a mid-sized American city on a clear morning, a few people walking past at street level. The American Midwest in recent years: plain, unshowy offices and streets, soft natural colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 25,
+  "clip": "N06",
+  "q": 2,
+  "k": 0,
+  "name": "candy_shop_counter_1972",
+  "look": "A",
+  "file": "EP26_025_N06q02_candy_shop_counter_1972.jpg",
+  "prompt": "An old-fashioned candy shop in California in 1972 with a black-and-white tiled floor and white walls: long glass counters filled with trays of chocolates, a saleswoman in a white uniform seen from behind weighing sweets on a scale, a short queue of customers. The United States in the year given: period clothes, cars and furniture of that year, the muted colour of old film stock, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 26,
+  "clip": "N06",
+  "q": 3,
+  "k": 0,
+  "name": "candy_box_open_closeup",
+  "look": "X",
+  "file": "EP26_026_N06q03_candy_box_open_closeup.jpg",
+  "prompt": "An open white box of assorted chocolates on a kitchen table, each piece in its paper cup, the lid lying beside it with no lettering, a loosened ribbon, soft daylight. A still life: the objects on a plain surface in a quiet room, a single source of soft light, deep shadows, no people's faces, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 27,
+  "clip": "N06",
+  "q": 4,
+  "k": 0,
+  "name": "cola_bottles_in_ice",
+  "look": "X",
+  "file": "EP26_027_N06q04_cola_bottles_in_ice.jpg",
+  "prompt": "A row of plain straight-sided glass bottles of dark cola without any labels standing in crushed ice in a metal tub, beads of water on the glass, bright summer light. A still life: the objects on a plain surface in a quiet room, a single source of soft light, deep shadows, no people's faces, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 28,
+  "clip": "N06",
+  "q": 6,
+  "k": 0,
+  "name": "snowball_on_long_slope",
+  "look": "O",
+  "file": "EP26_028_N06q06_snowball_on_long_slope.jpg",
+  "prompt": "A single snowball rolling down a very long, smooth snow-covered hillside and leaving a widening track behind it, small at the top of the track and already large where it is now, low winter sun, long blue shadows, no people. A plain, real-looking photograph, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 29,
+  "clip": "N06",
+  "q": 7,
+  "k": 0,
+  "name": "old_oak_in_field_evening",
+  "look": "O",
+  "file": "EP26_029_N06q07_old_oak_in_field_evening.jpg",
+  "prompt": "One enormous old oak tree alone in a wide field at golden hour, its shade stretching across the grass, a small wooden bench in the shade, no people. A plain, real-looking photograph, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 30,
+  "clip": "N07",
+  "q": 0,
+  "k": 0,
+  "name": "trading_floor_panic_2008",
+  "look": "N",
+  "file": "EP26_030_N07q00_trading_floor_panic_2008.jpg",
+  "prompt": "A stock exchange trading floor in September 2008 seen from behind the traders: men in coloured jackets with their hands on their heads or over their mouths, staring up at banks of screens glowing red whose figures are too blurred to read, papers on the floor. The American Midwest in recent years: plain, unshowy offices and streets, soft natural colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 31,
+  "clip": "N07",
+  "q": 1,
+  "k": 0,
+  "name": "lone_man_walking_against_crowd",
+  "look": "N",
+  "file": "EP26_031_N07q01_lone_man_walking_against_crowd.jpg",
+  "prompt": "An invented very old man with thin white hair, slightly stooped, in a plain grey suit that hangs loosely on him, seen strictly from behind so that no part of his face is visible, walking calmly away from the camera up the middle of a city pavement between tall bank buildings, while a crowd of office workers hurries toward the camera on both sides of him, their faces blurred by motion. The American Midwest in recent years: plain, unshowy offices and streets, soft natural colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 32,
+  "clip": "N07",
+  "q": 2,
+  "k": 0,
+  "name": "newspaper_on_doorstep_morning",
+  "look": "X",
+  "file": "EP26_032_N07q02_newspaper_on_doorstep_morning.jpg",
+  "prompt": "A folded broadsheet newspaper lying on a stone doorstep in early morning light in autumn, a few fallen leaves beside it, its headline and columns too soft to read. A still life: the objects on a plain surface in a quiet room, a single source of soft light, deep shadows, no people's faces, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 33,
+  "clip": "N07",
+  "q": 4,
+  "k": 0,
+  "name": "arena_crowd_small_stage",
+  "look": "N",
+  "file": "EP26_033_N07q04_arena_crowd_small_stage.jpg",
+  "prompt": "A vast indoor arena filled with many thousands of people seen from the highest back rows, all facing a small bright stage far below where two tiny figures sit side by side at a plain table, too far away for any face to be seen. The American Midwest in recent years: plain, unshowy offices and streets, soft natural colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 34,
+  "clip": "N07",
+  "q": 5,
+  "k": 0,
+  "name": "plain_can_on_modest_desk",
+  "look": "X",
+  "file": "EP26_034_N07q05_plain_can_on_modest_desk.jpg",
+  "prompt": "A plain dark red drinks can without any label or lettering standing on a modest wooden desk beside an old telephone and a pile of folded newspapers, a paper napkin, afternoon window light. A still life: the objects on a plain surface in a quiet room, a single source of soft light, deep shadows, no people's faces, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 35,
+  "clip": "N08",
+  "q": 0,
+  "k": 0,
+  "name": "indian_executive_from_behind",
+  "look": "N",
+  "file": "EP26_035_N08q00_indian_executive_from_behind.jpg",
+  "prompt": "An invented slim Indian man of about thirty-five with neat black hair, in a plain dark suit of the 1980s, seen strictly from behind so that no part of his face is visible, walking away from the camera down the plain corridor of a modest American office in 1986 with a briefcase in his hand, toward an open door with daylight in it. The American Midwest in recent years: plain, unshowy offices and streets, soft natural colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 36,
+  "clip": "N08",
+  "q": 1,
+  "k": 0,
+  "name": "airmail_letter_delhi_home",
+  "look": "X",
+  "file": "EP26_036_N08q01_airmail_letter_delhi_home.jpg",
+  "prompt": "An airmail envelope with a red and blue striped border lying unopened on a wooden table in a middle-class home in Delhi in the 1980s, beside a steel tumbler of tea and a pair of spectacles, sunlight through a window grille, the address too soft to read. A still life: the objects on a plain surface in a quiet room, a single source of soft light, deep shadows, no people's faces, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 37,
+  "clip": "N08",
+  "q": 2,
+  "k": 0,
+  "name": "rowboat_three_figures_storm",
+  "look": "O",
+  "file": "EP26_037_N08q02_rowboat_three_figures_storm.jpg",
+  "prompt": "A small wooden rowing boat with three tiny dark figures in it on a rough grey sea under heavy storm clouds, seen from far away, a single break of light on the water. A plain, real-looking photograph, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 38,
+  "clip": "N08",
+  "q": 3,
+  "k": 0,
+  "name": "airport_arrival_india_2011",
+  "look": "I",
+  "file": "EP26_038_N08q03_airport_arrival_india_2011.jpg",
+  "prompt": "An invented very old man with thin white hair, slightly stooped, in a plain grey suit that hangs loosely on him, seen strictly from behind so that no part of his face is visible, stepping down the stairs of a small white jet onto a sunlit airport apron in south India in 2011, a small welcome party in formal dress and saris waiting at a distance with flower garlands. India in 2011: bright warm daylight, people in everyday Indian and western dress, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 39,
+  "clip": "N08",
+  "q": 5,
+  "k": 0,
+  "name": "delhi_hotel_gathering_2011",
+  "look": "I",
+  "file": "EP26_039_N08q05_delhi_hotel_gathering_2011.jpg",
+  "prompt": "A large round-table gathering in the ballroom of a hotel in New Delhi in 2011 seen from the back of the room: some seventy men and women in formal Indian and western dress seen from behind, listening to two small figures seated at the far end, too far away for any face to be seen. India in 2011: bright warm daylight, people in everyday Indian and western dress, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 40,
+  "clip": "N08",
+  "q": 6,
+  "k": 0,
+  "name": "jet_climbing_dusk_india",
+  "look": "I",
+  "file": "EP26_040_N08q06_jet_climbing_dusk_india.jpg",
+  "prompt": "A white passenger jet climbing away into an orange dusk sky above the hazy skyline of a great Indian city, seen from the ground, birds crossing the sky. India in 2011: bright warm daylight, people in everyday Indian and western dress, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 41,
+  "clip": "N09",
+  "q": 0,
+  "k": 0,
+  "name": "old_hands_signing_paper",
+  "look": "X",
+  "file": "EP26_041_N09q00_old_hands_signing_paper.jpg",
+  "prompt": "The hands of a very old man signing the bottom of a typed page with a plain pen on a wooden desk, the cuffs of a grey suit, the typing too soft to read. A still life: the objects on a plain surface in a quiet room, a single source of soft light, deep shadows, no people's faces, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 42,
+  "clip": "N09",
+  "q": 1,
+  "k": 0,
+  "name": "family_walking_from_behind",
+  "look": "N",
+  "file": "EP26_042_N09q01_family_walking_from_behind.jpg",
+  "prompt": "An invented very old man with thin white hair, slightly stooped, in a plain grey suit that hangs loosely on him, seen strictly from behind so that no part of his face is visible, walking slowly away from the camera along a path under autumn trees with three grown-up people in their sixties beside him, a woman and two men, all seen from behind. The American Midwest in recent years: plain, unshowy offices and streets, soft natural colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 43,
+  "clip": "N09",
+  "q": 3,
+  "k": 0,
+  "name": "stage_table_one_empty_chair",
+  "look": "N",
+  "file": "EP26_043_N09q03_stage_table_one_empty_chair.jpg",
+  "prompt": "A plain table on the stage of a great dark arena with two chairs behind it: in one sits an invented very old man with thin white hair, slightly stooped, in a plain grey suit that hangs loosely on him, seen strictly from behind so that no part of his face is visible,, the other chair is empty, with a single spotlight on it; two microphones and a box of sweets on the table. The American Midwest in recent years: plain, unshowy offices and streets, soft natural colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 44,
+  "clip": "N09",
+  "q": 4,
+  "k": 0,
+  "name": "arena_standing_ovation",
+  "look": "N",
+  "file": "EP26_044_N09q04_arena_standing_ovation.jpg",
+  "prompt": "Thousands of people in a vast indoor arena rising to their feet and applauding, seen from behind in the middle rows, raised hands in silhouette against the bright distant stage. The American Midwest in recent years: plain, unshowy offices and streets, soft natural colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 45,
+  "clip": "N10",
+  "q": 2,
+  "k": 0,
+  "name": "umbrella_shared_in_snow",
+  "look": "O",
+  "file": "EP26_045_N10q02_umbrella_shared_in_snow.jpg",
+  "prompt": "One person holding an umbrella over a stranger, an old woman with a shopping bag, as they walk away from the camera together along a snowy pavement at dusk, warm shop windows glowing beside them. A plain, real-looking photograph, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 46,
+  "clip": "N10",
+  "q": 7,
+  "k": 0,
+  "name": "empty_classroom_blackboard",
+  "look": "O",
+  "file": "EP26_046_N10q07_empty_classroom_blackboard.jpg",
+  "prompt": "A quiet, sunlit, empty classroom with rows of old wooden desks facing a clean blackboard, a piece of chalk on the ledge and an apple on the teacher's desk, dust in the light from tall windows. A plain, real-looking photograph, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 47,
+  "clip": "N10",
+  "q": 8,
+  "k": 0,
+  "name": "sunrise_over_plains_river",
+  "look": "N",
+  "file": "EP26_047_N10q08_sunrise_over_plains_river.jpg",
+  "prompt": "Sunrise over the wide river and the flat plains beside a mid-sized American city in winter, the first light on the snow and on the windows of the skyline, mist over the water, a new day. The American Midwest in recent years: plain, unshowy offices and streets, soft natural colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a biographical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ }
+]

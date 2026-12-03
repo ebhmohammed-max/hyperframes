@@ -1,0 +1,62 @@
+# EP26 ஒரு சகாப்தத்தின் முடிவு: வாரன் பஃபெட் — status
+
+Topic given by the user on 3 Dec 2026 in their own words ("The End of an Era: Remembering Warren Buffett"), length 8–12 minutes, about
+45 pictures. The project was made by copying the tracked files of `projects/nk-ep25-mongols` (widescreen bars, chapter cards, one script
+file per chapter). Read `OUTLINE.md` first, then `FACT_SHEET.md`.
+
+## Where it stands (after the first working turn)
+
+| Step | State |
+| --- | --- |
+| Research | 12 web searches, the Berkshire release of 1 Dec 2026 read (first part). `FACT_SHEET.md` has every claim with source and status and a "To check before publishing" list |
+| Script | **Final and frozen: 10 clips (N01–N10), 71 lines, 10,172 characters.** `SCRIPT_TA.md` is the readable copy. Only the `fx` fields (graphics, reuse) may still change |
+| Narration (voice-02) | **All 10 clips done and aligned: 10 min 29 s, no line flagged.** `END.mp3` is the EP25 take (the same channel sign-off; times in `film/end.mjs` are its times) |
+| Shot list | **Complete: 47 pictures** (`shots/shots.txt`, `shots/prompts.json`, `SHOTLIST.md`). Rules in `shots/CAST.md`: no face of any real person |
+| Pictures | **001–010 made and checked (batch B01, on Drive).** 011–047 to make |
+| Film code | Hook sound cues, chapter card backgrounds, title (`film/title.mjs`: pictures 012, 006, 004), end card, tools renamed to EP26. `SHIFT` in `film/gen.mjs` has one entry (004) |
+| Render, join, Drive film | **N01 rendered** (see the Drive table for whether it is uploaded). Nothing else |
+
+Narration lengths (s): N01 43.6, N02 44.1, N03 64.2, N04 67.3, N05 79.4, N06 74.3, N07 63.8, N08 65.2, N09 63.9, N10 63.6, END 12.5.
+
+## What is left
+
+1. Pictures 011–047, ten a turn: `generate_image` → `<repo>/google_drive/ep26_pics/raw/NNN.jpg` with the prompt from `shots/prompts.json`;
+   then `bash tools/restore.sh`, `$PY tools/batch.py <batch> <first> <last> [big …]`, look at `google_drive/_sheet_E26Bnn.jpg`, upload the zip
+   from `google_drive/ep26_up/` to the Drive `images` folder. Look for: any face of the old man, the young man, the boy or the Indian
+   executive; readable writing; logos on bottles and cans.
+2. `node film/title.mjs`, `node film/end.mjs`, `node film/gen.mjs N02 … N10`; render with `bash tools/render.sh <clips>` through a background
+   process; look at frames (`tools/stills.py`, `tools/frames.py`); upload each clip to `clips_work`.
+   A clip needs every picture it shows, including reused ones: N02 needs 027 and 035; TITLE needs 012; N10 needs 011.
+3. Measure loudness, set `tools/gain.txt`, `bash tools/join.sh`, upload the film (plain `upload_file` if under 100 MB; otherwise the relay in
+   `projects/nk-ep25-mongols/tools/relay/`).
+4. `PUBLISH.md` with chapter times (`$PY tools/chapters.py`), title, description, the list of what was not verified.
+5. Open choice: N08 line 6 says he asked India's rich to give at least half; he also said he was not there to press anyone
+   (`FACT_SHEET.md`, point 1). It stays unless N08 is recorded again.
+
+## Script conventions of this episode
+
+- Spoken Tamil; numbers spelled out in `say`, digits in captions (`L(say, tag, digits, fx)` in `script/d.mjs`).
+- Dollars stay dollars; one rupee figure only (the hook). "பில்லியன்", "மில்லியன்", "டிரில்லியன்" are spoken as such.
+- Quotations are spoken in Tamil in single quotes and tagged **K**; the English originals are in `FACT_SHEET.md`.
+- He is "அவர்" throughout; the boy is "அவன்" in chapter 1 only.
+
+## Drive
+
+Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1` → `EP26_Buffett` `12kZJGuU3tOBpT4CKm_LDz3zn2vGNPs7I`
+(`images` `1wB03_VDmekht9xnToAkHhp5NRgEA2uAv`, `clips_work` `1-IJr2f0QIqpXrxVMBIDx4LoiipwyJS4k`).
+
+| File | Drive id |
+| --- | --- |
+| `EP26_narration_N01-N10.zip` (4,485,409 bytes, md5 `8d56b4ad605d367b073edaa2e4948a48`) in `EP26_Buffett` | `1juJ4aWC0pC1cMuU0-RSkFXdaFcsuaswe` |
+| `END.mp3`: inside `EP25_narration_N17-N22_END_N11v2.zip` (EP25 folder) | `1B5cj31kf2ss5ag05QiKiMArKWBJ-hlx4` |
+| `EP26_B01_images_001-010.zip` (1,914,118 bytes) in `images` | `1EdutcJvLj-Ohg9GPVuFWEPi0IQVwjUgS` |
+
+Drive connector calls take their arguments directly (`{"name": …, "parents": […]}`, `{"file_path": …, "name": …, "parents": […]}`), not inside `input`.
+
+## Restore after a wipe
+
+1. `git fetch -q origin arena/d486087a-hyperframes && git reset -q --hard FETCH_HEAD`.
+2. Background process: `bash projects/nk-ep23-hitler/tools/setup.sh > /tmp/setup.log 2>&1; echo SETUP-END $? >> /tmp/setup.log` (2–3 min; expect `SETUP-END 0`).
+3. Narration: download `EP26_narration_N01-N10.zip` and the EP25 zip with `END.mp3` → `unzip -oq` into `narration/` (only `END.mp3` from the EP25 zip).
+4. Pictures: download the `EP26_B*_images_*.zip` files into `<repo>/google_drive/`, then `bash tools/restore.sh`.
+5. Clips for a join: download from `clips_work`, move to `out/renders/<id>.mp4`.
