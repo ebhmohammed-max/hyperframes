@@ -14,7 +14,7 @@ file per chapter). Read `OUTLINE.md` first, then `FACT_SHEET.md`.
 | Shot list | **Complete: 47 pictures** (`shots/shots.txt`, `shots/prompts.json`, `SHOTLIST.md`). Rules in `shots/CAST.md`: no face of any real person |
 | Pictures | **001–020 made and checked (batches B01, B02, on Drive).** **019 must be made again** (the two men at the restaurant show their faces in profile; the prompt in `shots/shots.txt` now says "from directly behind their chairs"): make it first, put it in a redo zip `EP26_R01_images_019.zip`. 021–047 to make |
 | Film code | Hook sound cues, chapter card backgrounds, title (`film/title.mjs`: pictures 012, 006, 004), end card, tools renamed to EP26. `SHIFT` in `film/gen.mjs` has two entries (004, 018) |
-| Render, join, Drive film | **N01 rendered (44.6 s, 34 MB), frames checked, on Drive in `clips_work`.** Nothing else. At this rate the film will be about 550 MB, so the relay will be needed |
+| Render, join, Drive film | **N01, TITLE, END rendered, frames checked, on Drive in `clips_work`.** N03 rendered once and checked; rendered again after the timeline card was fixed (amount large, word small); see the Drive table for whether the second render is uploaded. At 34–48 MB a clip the film will be about 550 MB, so the relay will be needed |
 
 Narration lengths (s): N01 43.6, N02 44.1, N03 64.2, N04 67.3, N05 79.4, N06 74.3, N07 63.8, N08 65.2, N09 63.9, N10 63.6, END 12.5.
 
@@ -26,7 +26,8 @@ Narration lengths (s): N01 43.6, N02 44.1, N03 64.2, N04 67.3, N05 79.4, N06 74.
    executive; readable writing; logos on bottles and cans.
 2. `node film/title.mjs`, `node film/end.mjs`, `node film/gen.mjs N02 … N10`; render with `bash tools/render.sh <clips>` through a background
    process; look at frames (`tools/stills.py`, `tools/frames.py`); upload each clip to `clips_work`.
-   A clip needs every picture it shows, including reused ones: N02 needs 027 and 035; TITLE needs 012; N10 needs 011.
+   A clip needs every picture it shows, including reused ones: N02 needs 027 and 035; N04 needs the new 019.
+   The `line` card shows its first field large and the second small: put the amount first (`["38 டாலர்", "வாங்கினது", 0]`).
 3. Measure loudness, set `tools/gain.txt`, `bash tools/join.sh`, upload the film (plain `upload_file` if under 100 MB; otherwise the relay in
    `projects/nk-ep25-mongols/tools/relay/`).
 4. `PUBLISH.md` with chapter times (`$PY tools/chapters.py`), title, description, the list of what was not verified.
@@ -52,6 +53,8 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1` → `EP26_Buffett` `12kZJGuU3t
 | `EP26_B01_images_001-010.zip` (1,914,118 bytes) in `images` | `1EdutcJvLj-Ohg9GPVuFWEPi0IQVwjUgS` |
 | `EP26_B02_images_011-020.zip` (1,849,006 bytes; its 019 is the rejected one) in `images` | `1lYHfVjgzsc_FZ2HSqzJs1D2I7vMsktks` |
 | `EP26_N01.mp4` (34,368,852 bytes) in `clips_work` | `1tvaZYaoJxobfTv6Wd4ksi6qSYN2gE44F` |
+| `EP26_TITLE.mp4` (8,393,683 bytes) | `1396dZLb5NYsgndY-yqqvcuU0Awp8DrFc` |
+| `EP26_END.mp4` (10,024,841 bytes) | `1zVAj-oYx1foSjkjVU3kB-bbcnaX7EfD7` |
 
 Drive connector calls take their arguments directly (`{"name": …, "parents": […]}`, `{"file_path": …, "name": …, "parents": […]}`), not inside `input`.
 
