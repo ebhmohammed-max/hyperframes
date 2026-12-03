@@ -1,0 +1,53 @@
+# EP27 shot list source. clip|line (0-based)|name|look|subject.  Looks and cast: shots/expand.py, shots/CAST.md.
+# Rules of this film: no real person is shown by face ({VP} {VS} and every named person are invented figures seen from behind).
+# The Mona Lisa itself is never drawn: where the painting is in view it is far away, turned, wrapped, or out of focus.
+# N01 opening
+N01|0|gallery_crowd_today_glass|M|a dense crowd of museum visitors seen from behind in a large modern gallery, many arms raised holding phones, all facing one small picture far away on a big pale wall behind a thick sheet of glass and a wooden barrier, the small picture tiny, dark and out of focus
+N01|2|salon_wall_many_paintings_1911|P|a tall wall of a grand museum gallery crowded from floor to ceiling with gilt-framed old paintings hung in rows, the paintings dark and indistinct, three or four visitors in the dress of 1911 walking past far away without stopping, daylight from a glass roof
+N01|4|police_file_on_desk|X|a thick old cardboard police dossier bulging with papers and tied with a faded cloth tape, lying on a worn wooden desk beside an inkwell, a dip pen and a brass desk lamp, the cover of the dossier blank
+# N02 entry 1: the empty wall
+N02|0|copyist_painter_easel_gallery|P|an invented elderly painter with white hair in a dark coat, seen strictly from behind, setting up a wooden easel and a small blank canvas on the polished floor of a grand museum gallery in the morning, a folding stool and a paintbox beside him
+N02|1|four_pegs_empty_wall|P|a close view of a museum wall covered in dark red fabric: between two large gilded frames whose pictures are cut off by the edges of the image there is an empty space with four small iron hooks in the wall and a rectangle of slightly cleaner fabric where a picture used to hang
+N02|4|photo_studio_1911_empty_stand|P|a museum photography studio of 1911 with nobody in it: a large wooden plate camera on a heavy stand with a black cloth, glass skylight above, and in front of the camera an empty wooden easel with nothing on it
+# N03 entry 2: sixty policemen
+N03|0|police_enter_museum_1911|P|a group of plain-clothes detectives in dark overcoats and bowler hats and policemen in short capes and kepis, all seen from behind, walking quickly down a long grand museum gallery lined with paintings
+N03|1|frame_and_glass_on_staircase|P|the corner of a narrow stone service staircase inside an old palace: an empty ornate gilded picture frame and a heavy glass-fronted wooden box, both empty, leaning against the wall on the landing, dusty light from a small window
+N03|3|plumber_white_smock_door|P|the bottom of a dim stone stairwell with a heavy closed wooden door: {VP} standing facing the door, a flat parcel wrapped in white cloth leaning against the wall beside him, while an invented workman with a leather tool bag, also seen from behind, comes down the last steps towards him
+N03|4|workers_white_smocks_gallery|P|a grand museum gallery on cleaning day with no visitors: many workmen and cleaners in identical white smocks, seen from behind and from far away, with ladders, buckets and mops, dust sheets on the benches
+# N04 entry 3: the queue for the empty wall
+N04|0|customs_officers_open_trunks_station|P|a railway platform of 1911 beside a steam train: uniformed customs officers seen from behind opening travellers' trunks and suitcases on trestle tables, steam drifting under the iron roof
+N04|3|queue_outside_museum_1911|P|a very long queue of men, women and children in the dress of 1911, seen from behind and from the side at a distance, waiting outside the entrance of a great stone palace museum on a late summer morning
+N04|4|crowd_before_empty_wall|P|a crowd of visitors in the dress of 1911 seen from behind, standing still and silent in a museum gallery and staring at an empty space on the red wall between two large gilded paintings, four small iron hooks in the empty space, a small bunch of flowers lying on the floor below it
+N04|5|newspaper_kiosk_paris_1911|P|a Paris newspaper kiosk on a boulevard in 1911 hung with rows of newspapers whose pages are blurred and unreadable, people in hats seen from behind buying and reading papers, a newsboy with a bundle under his arm
+# N05 entry 4: the wrong men
+N05|0|stone_statuette_on_editor_desk|P|a small ancient carved stone head, rough and weathered, the size of a fist, standing on the cluttered desk of a newspaper office of 1911 among proofs and an inkstand, the hands of a young man in a dark jacket just letting go of it
+N05|2|poet_led_away_paris_street|P|an invented heavy-set man in a dark overcoat and bowler hat, seen strictly from behind, being led away along a grey Paris street at dawn by two policemen in capes, also seen from behind
+N05|3|painter_studio_montmartre|P|a cluttered artist's studio under a sloping roof in Paris in 1911, canvases stacked with their faces turned to the wall, jars of brushes, and an invented short young man with black hair in a workman's blue jacket, seen strictly from behind, standing at the window
+N05|4|magistrate_office_two_men|P|an examining magistrate's office in Paris in 1911: two invented men seen strictly from behind, sitting side by side on wooden chairs with their heads bowed, facing a large desk piled with files, the chair behind the desk hidden by a lamp
+N05|5|two_stone_heads_in_cupboard|X|two small ancient carved stone heads, rough and weathered, half wrapped in cloth at the bottom of an old wooden wardrobe among shoes and folded clothes
+# N06 entry 5: the file goes cold
+N06|1|identification_bureau_card_drawers|P|a police identification office of 1911: walls of small wooden card-index drawers from floor to ceiling, and an invented man in a dark suit, seen strictly from behind, at a tall desk holding a card under a magnifying glass, the card blurred
+N06|3|detective_knocks_tenement_door|P|an invented detective in a dark overcoat and bowler hat, seen strictly from behind, knocking at a plain door on the dark top landing of a poor tenement staircase
+N06|4|small_room_table_trunk|P|a poor single rented room in Paris in 1911 with nobody in it: an iron bed, a small table with a cloth and an oil lamp, a stove, and a plain white-wood trunk pushed half under the table, grey light from one small window
+# N07 entry 6: a letter signed Leonardo
+N07|0|antique_dealer_reads_letter|F|an antique dealer's gallery in Florence in 1913 full of old furniture, bronzes and gilded frames, and an invented dealer in a dark suit, seen strictly from behind, standing at a desk reading a letter
+N07|1|handwritten_letter_closeup|X|two hands holding a single sheet of a handwritten letter in brown ink, the handwriting blurred and impossible to read, an opened envelope on the desk below
+N07|3|thin_man_enters_shop|F|{VS} standing in the doorway of an antique dealer's shop, a dark figure against the bright winter street behind him
+N07|4|trunk_under_bed_opened|F|a small cheap hotel room in Florence in 1913: a plain white-wood trunk pulled out from under an iron bed and standing open and empty, and thrown on the floor around it a pair of worn-out shoes, a crushed hat, pliers, paint brushes, a folded white smock and a mandolin
+N07|5|red_silk_bundle_on_bed|F|a flat rectangular object about the size of a small window shutter, wrapped in red silk, lying on the plain blanket of a hotel bed, two hands starting to fold back one corner of the silk, the object inside not yet visible
+N07|6|back_of_old_panel|X|the back of an old painting on a thick wooden panel, held upright by two hands: bare dark poplar wood with old wooden cross-braces, a round red wax seal and a faded stamped mark that cannot be read
+# N08 entry 7: that Monday morning
+N08|0|house_painter_from_behind|P|{VP} on a ladder painting the wall of an empty Paris apartment, a glazier's wooden carrying frame with panes of glass leaning in the corner
+N08|2|workers_entrance_morning|P|early morning at a side door of a great palace museum: a loose line of workmen in white smocks, seen from behind, walking in through the door, among them {VP}
+N08|2|closet_door_ajar_dark|P|the inside of a small dark storage closet in a museum crowded with folded easels, copyists' boards and paintboxes, the door open a hand's width with a strip of morning light falling in
+N08|3|hands_lifting_frame_from_wall|P|{VP} in an empty museum gallery, reaching up with both arms to lift a small heavy framed picture off the red wall, his body hiding the picture
+N08|6|man_with_bundle_omnibus_street|P|a Paris street on a hot summer morning in 1911 with a horse-drawn omnibus and an early motor taxi: {VP} now in shirt and waistcoat, walking away along the pavement with a flat parcel wrapped in white cloth under his arm
+# N09 entry 8: the trial
+N09|0|courtroom_florence_1914|F|an Italian courtroom in 1914: an invented short man in a dark suit, seen strictly from behind, standing in the dock between two carabinieri in cocked hats, the judges' bench far away and out of focus
+N09|2|london_dealer_showroom_1913|O|a grand art dealer's showroom in London in 1913 with dark panelled walls, gilt-framed paintings turned away or lost in shadow and a heavy desk, and an invented stout dealer in a dark morning coat, seen strictly from behind, turning away from a small man in a cheap suit who stands at the door, also seen from behind
+N09|5|crowd_uffizi_1913|F|a huge crowd of people in the dress of 1913, seen from behind, pressing up a broad stone staircase and through the arcades of a Renaissance gallery building in Florence, policemen holding the line
+# N10 entry 9: she comes back
+N10|1|crowd_louvre_1914_return|P|a dense crowd in the dress of 1914 seen from behind, filling a museum gallery and all facing one small gilded frame far away on the red wall between two large paintings, the small picture too far away and too blurred to make out, guards on either side of it
+N10|3|six_covered_panels_studio|O|a dim attic studio with six wooden easels in a row, each holding a small panel of the same size covered with a grey cloth, a table with jars and brushes, nobody in the room
+N10|4|italian_soldiers_alpine_trench|O|Italian soldiers of the First World War in grey-green uniforms and helmets, seen from behind, in a rocky trench high in the Alps under a grey sky
+N10|6|cemetery_paris_suburb_autumn|O|a quiet cemetery in a small town near Paris in autumn: rows of plain stone graves without any readable inscriptions, fallen leaves, bare trees, soft grey light, nobody there
