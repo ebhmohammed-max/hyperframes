@@ -48,7 +48,7 @@ export default {
     6: { after: ["small_room_table_trunk"], cuts: [3] },
   },
   N09: {
-    1: { stat: ["1516", "லியோனார்டோ பிரான்ஸுக்கு வந்த ஆண்டு", "நெப்போலியன் பிறப்பு: 1769", 2] },
+    1: { reuse: ["salon_wall_many_paintings_1911"], stat: ["1516", "லியோனார்டோ பிரான்ஸுக்கு வந்த ஆண்டு", "நெப்போலியன் பிறப்பு: 1769", 2] }, // the gallery, so the courtroom is not held for 35 s
     2: { reuse: ["handwritten_letter_closeup"], cuts: [2] },
     3: { reuse: ["courtroom_florence_1914"] },
     4: { case: ["term"] },
