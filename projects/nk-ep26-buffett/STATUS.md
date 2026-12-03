@@ -13,8 +13,8 @@ file per chapter). Read `OUTLINE.md` first, then `FACT_SHEET.md`.
 | Narration (voice-02) | **All 10 clips done and aligned: 10 min 29 s, no line flagged.** `END.mp3` is the EP25 take (the same channel sign-off; times in `film/end.mjs` are its times) |
 | Shot list | **Complete: 47 pictures** (`shots/shots.txt`, `shots/prompts.json`, `SHOTLIST.md`). Rules in `shots/CAST.md`: no face of any real person |
 | Pictures | **001–028 and 035 made and checked (batches B01, B02, B03, B03b, on Drive).** **019 is still to make**: two attempts (in B02 and B03) both show the two men's faces in profile; the prompt in `shots/shots.txt` now asks for black silhouettes against a bright window. Make it first and put it in `EP26_R01_images_019.zip`. 029–034 and 036–047 to make |
-| Film code | Hook sound cues, chapter card backgrounds, title (`film/title.mjs`: pictures 012, 006, 004), end card, tools renamed to EP26. `SHIFT` in `film/gen.mjs` has two entries (004, 018) |
-| Render, join, Drive film | **N01, TITLE, N03, END rendered, frames checked, on Drive in `clips_work`** (4 of 12 clips). At 34–48 MB a clip the film will be about 550 MB, so the relay will be needed |
+| Film code | Hook sound cues, chapter card backgrounds, title (`film/title.mjs`: pictures 012, 006, 004), end card, tools renamed to EP26. `SHIFT` in `film/gen.mjs` has three entries (004, 018, 035; 035 was added after N02 was rendered, where the top of his hair touches the bar for four seconds) |
+| Render, join, Drive film | **N01, N02, TITLE, N03, N05, END rendered, frames checked, on Drive in `clips_work`** (6 of 12 clips; N04 and N06–N10 are left). At 31–62 MB a clip the film will be about 550 MB, so the relay will be needed |
 
 Narration lengths (s): N01 43.6, N02 44.1, N03 64.2, N04 67.3, N05 79.4, N06 74.3, N07 63.8, N08 65.2, N09 63.9, N10 63.6, END 12.5.
 
@@ -58,6 +58,8 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1` → `EP26_Buffett` `12kZJGuU3t
 | `EP26_TITLE.mp4` (8,393,683 bytes) | `1396dZLb5NYsgndY-yqqvcuU0Awp8DrFc` |
 | `EP26_END.mp4` (10,024,841 bytes) | `1zVAj-oYx1foSjkjVU3kB-bbcnaX7EfD7` |
 | `EP26_N03.mp4` (48,158,553 bytes; the second render) | `1AMNrHn6AgkflB0qswbIdPSCS7TEjuzvX` |
+| `EP26_N02.mp4` (31,441,895 bytes) | `1DIXMsiLHKnX419lV1xvf1mps0xFrE1h0` |
+| `EP26_N05.mp4` (62,043,703 bytes) | `18fouUIwfiKe3VTDezJ82rKIddCWXsnLU` |
 
 Drive connector calls take their arguments directly (`{"name": …, "parents": […]}`, `{"file_path": …, "name": …, "parents": […]}`), not inside `input`.
 
