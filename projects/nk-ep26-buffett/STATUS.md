@@ -14,7 +14,7 @@ file per chapter). Read `OUTLINE.md` first, then `FACT_SHEET.md`.
 | Shot list | **Complete: 47 pictures** (`shots/shots.txt`, `shots/prompts.json`, `SHOTLIST.md`). Rules in `shots/CAST.md`: no face of any real person |
 | Pictures | **001–020 made and checked (batches B01, B02, on Drive).** **019 must be made again** (the two men at the restaurant show their faces in profile; the prompt in `shots/shots.txt` now says "from directly behind their chairs"): make it first, put it in a redo zip `EP26_R01_images_019.zip`. 021–047 to make |
 | Film code | Hook sound cues, chapter card backgrounds, title (`film/title.mjs`: pictures 012, 006, 004), end card, tools renamed to EP26. `SHIFT` in `film/gen.mjs` has two entries (004, 018) |
-| Render, join, Drive film | **N01, TITLE, END rendered, frames checked, on Drive in `clips_work`.** N03 rendered once and checked; rendered again after the timeline card was fixed (amount large, word small); see the Drive table for whether the second render is uploaded. At 34–48 MB a clip the film will be about 550 MB, so the relay will be needed |
+| Render, join, Drive film | **N01, TITLE, N03, END rendered, frames checked, on Drive in `clips_work`** (4 of 12 clips). At 34–48 MB a clip the film will be about 550 MB, so the relay will be needed |
 
 Narration lengths (s): N01 43.6, N02 44.1, N03 64.2, N04 67.3, N05 79.4, N06 74.3, N07 63.8, N08 65.2, N09 63.9, N10 63.6, END 12.5.
 
@@ -55,6 +55,7 @@ Series folder `1WqhshH9XcvNUna4lzyS692eidgWQfeS1` → `EP26_Buffett` `12kZJGuU3t
 | `EP26_N01.mp4` (34,368,852 bytes) in `clips_work` | `1tvaZYaoJxobfTv6Wd4ksi6qSYN2gE44F` |
 | `EP26_TITLE.mp4` (8,393,683 bytes) | `1396dZLb5NYsgndY-yqqvcuU0Awp8DrFc` |
 | `EP26_END.mp4` (10,024,841 bytes) | `1zVAj-oYx1foSjkjVU3kB-bbcnaX7EfD7` |
+| `EP26_N03.mp4` (48,158,553 bytes; the second render) | `1AMNrHn6AgkflB0qswbIdPSCS7TEjuzvX` |
 
 Drive connector calls take their arguments directly (`{"name": …, "parents": […]}`, `{"file_path": …, "name": …, "parents": […]}`), not inside `input`.
 
