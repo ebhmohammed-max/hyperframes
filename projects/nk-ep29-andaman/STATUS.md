@@ -1,15 +1,15 @@
 # EP29 status
 
-**State: in work (turn 2 of about 6 done).** Script written; all 15 narration clips and the end line recorded and timed; 20 of 60 pictures made; the film code is written for this film and every graphic has been looked at as a still.
+**State: in work (turn 3 of about 6 done).** Script written; all 15 narration clips and the end line recorded and timed; 30 of 60 pictures made; rendering begun (TITLE, END, N01–N06); the film code is written for this film and every graphic has been looked at as a still.
 
 | Piece | State |
 | --- | --- |
 | Script (15 clips, 122 lines) | written and frozen (all recorded); `SCRIPT_TA.md` |
 | Narration | N01–N15 and END recorded; `narration/align.json` (122 lines, 0 flagged); `narration/end.json` (sentence times of the end line, from the pauses) |
-| Pictures | 001–020 made and on Drive (batches B01, B02). 021–060 to make (`shots/prompts.json`), 10 a turn |
+| Pictures | 001–030 made and on Drive (batches B01–B03). 031–060 to make (`shots/prompts.json`), 10 a turn |
 | Graphics | `script/fx_table.mjs` filled: 30 plates (7 charts, 4 claim boards, 7 quotations, 5 lists, 4 bar plates, 1 calendar, 2 jail plans) and 43 number cards. Planned length 20 min 46 s (`python3 tools/chapters.py`) |
-| Film code | `film/reg.mjs` (plates), `fx.mjs`, `gen.mjs`, `title.mjs`, `end.mjs` rewritten for EP29. `node film/gen.mjs Nxx` works for all 15 clips; clips N05–N15 report their missing pictures |
-| Renders | none. Start when all 60 pictures exist (about 2 hours) |
+| Film code | `film/reg.mjs` (plates), `fx.mjs`, `gen.mjs`, `title.mjs`, `end.mjs` rewritten for EP29. `node film/gen.mjs Nxx` works for all 15 clips; clips N07–N15 report their missing pictures |
+| Renders | queue 1 started 4 Dec 11:30 UTC: TITLE, END, N01–N06 (`out/renders/`, about 55 minutes). Finished clips are copied to the Drive folder `clips_work` |
 
 ## Drive
 
@@ -22,6 +22,7 @@ Folder `EP29_Andaman_1947`: `1sBnBvSc13DQAqTzFDiVPGAChX672uL7u` (in the series f
 | `EP29_narration_B.zip` (N03, N11–N15, END) | `1k9l-8dFMNebqNeEb2_02L_tsJC7X71e6` |
 | `EP29_B01_images_001-010.zip` | `1TP72KzfAXvhzDMj4q3OB4ksGtC0x1cmD` |
 | `EP29_B02_images_011-020.zip` | `1-TH7_nHh3TDoQ5Ch1ZCHDCbrz6KdM4tn` |
+| `EP29_B03_images_021-030.zip` | `12pWYHPief6UajGTzZo86x4wY4V3PFzjA` |
 
 The call that makes an `images` folder got no answer from Drive; it may or may not exist. Picture zips go into the film's folder itself.
 
@@ -52,11 +53,15 @@ The call that makes an `images` folder got no answer from Drive; it may or may n
 - 010 (convicts wading ashore): a brick building stands on the shore, which the first landing of 1858 would not have had. The film shows it under the caption for March 1858; replace it if a picture call is spare.
 - 015, 018 (jail corridor): guards are seen far down the corridor, from behind. Usable.
 - 016 (the black sea from the stern rail): shows a lit shore, not open sea. Usable.
-- No faces of real people, no writing, no flag designs seen in 001–020.
+- 022 (officer at the wall chart): the chart is a painted map of Asia without lettering; other men in khaki stand in the room, from behind. Usable.
+- 023 (jail gate standing open): three guards stand at the gate, from behind; the courtyard is not empty as asked. Usable.
+- 026 (three service caps): a man sits at the window in the background, seen from behind. Usable.
+- 029 (dividers on a chart): the chart carries fine marks that cannot be read as words at film size.
+- No faces of real people, no readable writing, no flag designs seen in 001–030.
 
 ## Next
 
-1. Pictures 021–060 (four turns of ten): `$PY tools/batch.py <batch> <first> <last>`, upload the zip, look at the sheet.
+1. Pictures 031–060 (three turns of ten): `$PY tools/batch.py <batch> <first> <last>`, upload the zip, look at the sheet.
 2. `node film/gen.mjs` for all clips, stills once more with the pictures in place.
 3. Render (`tools/render.sh`, background), measure loudness, `tools/join.sh`, relay the film to Drive.
 4. `PUBLISH.md`, `shots/CAST.md`, the EP29 row in `../SERIES_LOG.md`, PR #1 title and body.
