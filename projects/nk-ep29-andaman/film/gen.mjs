@@ -1,4 +1,4 @@
-// EP28 film generator (from EP27; the look is this film's own: lapis and gold, object cards with Carter's number, register plates from film/reg.mjs): one narration clip → one HyperFrames composition in film/Nxx/.   node film/gen.mjs N01 [N02 …]
+// EP29 film generator (from EP28; the look is this film's own: sea-chart teal and brass, part cards in the colour of the party heard, plates from film/reg.mjs): one narration clip → one HyperFrames composition in film/Nxx/.   node film/gen.mjs N01 [N02 …]
 //   node film/gen.mjs N01            → film/N01/ (index.html + compositions/pic|cap|ovl.html)
 //   node film/gen.mjs N01 --to 5     → only lines q00..q05 (preview), fades out after the last one
 // Inputs: script/lines.json, narration/align.json, shots/prompts.json, script/script.mjs.
@@ -14,7 +14,7 @@ import { buildFx, cardBg, FULL } from "./fx.mjs"; // EP17 additions: graphics la
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const J = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
-const LINES = J("script/lines.json"), ALIGN = J("narration/align.json"), DROP = new Set([30, 31, 40]), SHOTS = J("shots/prompts.json").filter((x) => !DROP.has(x.n)); // 030 (fireball), 031 (the shrine; the request was declined once, the "nest" plate covers its line) and 040 (the tomb today) were not made: their lines reuse other pictures (script/fx_table.mjs)
+const LINES = J("script/lines.json"), ALIGN = J("narration/align.json"), DROP = new Set([]), SHOTS = J("shots/prompts.json").filter((x) => !DROP.has(x.n));
 
 const C = { gold: "#f3d48a", cream: "#f6efdc", navy: "rgba(10,14,34,0.88)", ink: "#070a18" };
 const CARD = 3.6; // object card, silent
@@ -59,11 +59,13 @@ const MOVES = [
 
 // Hook effects, per hook clip: [line q, effect, volume, where: "start" | "last" (last sentence of the line) | sentence number]
 const HOOK_FX = {
-  // EP28 opening: the count → "for whom?" → "nine objects" → the question about the curse
-  N01: [[3, "impact-bass-2", 0.18, "start"], [5, "riser", 0.1, "last"]],
+  // EP29 opening: "1947." lands on a low hit; a riser under the last sentence (the fourth party)
+  N01: [[3, "impact-bass-2", 0.18, "start"], [6, "riser", 0.1, "last"]],
 };
 // Object card pictures: the object of the chapter (shot names from shots/shots.txt), keyed by the clip
-const CARD_BG = { N02: "jackal_seal_in_plaster", N03: "lotus_cup_on_floor", N04: "knotted_cloth_eight_gold_rings", N05: "gold_throne_under_couch", N06: "many_walking_sticks_in_rows", N07: "dagger_in_gold_sheath_on_linen", N08: "gold_mask_blue_stripes", N09: "plain_wooden_box_among_chests", N10: "black_jackal_on_gold_shrine" }; // a card whose picture is not made yet falls back to the plain card
+const CARD_BG = { N02: "island_chain_from_high_above", N06: "three_service_caps_on_table", N08: "steamer_rounding_rocky_cape", N10: "man_in_white_cap_from_behind_writing", N11: "parchment_roll_with_wax_seal", N13: "tankers_queue_in_strait", N14: "canoes_on_forest_beach" };
+// Part cards take the colour of the party heard: Britain red, Pakistan green, India saffron; the other parts brass.
+const PARTY = { N06: "#e2695b", N08: "#4fbf8b", N10: "#f2a444" };
 // EP23: a picture held longer than HOLD seconds is shown as two or three shots (wide, then closer crops), cut at pauses
 const HOLD = 9.5;
 // EP23, second review ("make it feel like a film"): the picture runs in a 2.2:1 widescreen frame. Black bars of BAR px top and bottom;
@@ -174,6 +176,7 @@ export function build(cid, opt = {}) {
   // chapter card
   let cardCss = "", cardHtml = "", cardJs = "";
   if (hasCard) {
+    const PC = PARTY[cid] || "#e6c067";
     const bgName = CARD_BG[cid], bgOk = bgName && hasShot(bgName) && existsSync(join(ROOT, "out/img", plateOf(bgName) + ".jpg"));
     const KB = bgOk ? cardBg(plateOf(bgName), CARD) : { css: "", html: "", js: "" };
     const tl_ = [...clip.title].length, no = Number(clip.sec.split(" ")[0]);
@@ -181,24 +184,24 @@ export function build(cid, opt = {}) {
     ${FONTS.sansTa}
     ${FONTS.oswald}
     #k-card { position: absolute; inset: 0; z-index: 80; }
-    #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 46%, #162a62 0%, #060b1c 80%); }
-    #k-fr { position: absolute; left: 150px; top: 290px; width: 800px; height: 450px; box-sizing: border-box; border: 3px solid #e2b955; box-shadow: 0 18px 60px rgba(0,0,0,0.7); overflow: hidden; opacity: 0; background: #0a1230; }
+    #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 46%, #11485b 0%, #04121a 80%); }
+    #k-fr { position: absolute; left: 150px; top: 290px; width: 800px; height: 450px; box-sizing: border-box; border: 3px solid ${PC}; box-shadow: 0 18px 60px rgba(0,0,0,0.7); overflow: hidden; opacity: 0; background: #0a2a38; }
     #k-fr img { position: absolute; left: 0; top: 0; width: 794px; height: 444px; object-fit: cover; }
-    #k-note { position: absolute; left: 150px; top: 752px; width: 800px; font: 500 24px/1.5 "NK Sans Tamil", sans-serif; color: rgba(239,227,194,0.7); white-space: nowrap; opacity: 0; }
+    #k-note { position: absolute; left: 150px; top: 752px; width: 800px; font: 500 24px/1.5 "NK Sans Tamil", sans-serif; color: rgba(242,234,214,0.7); white-space: nowrap; opacity: 0; }
     #k-col { position: absolute; left: 1030px; top: 290px; width: 770px; height: 450px; }
-    #k-num { position: absolute; left: 0; top: 0; width: 770px; font: 600 40px/1.4 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.04em; color: #e2b955; white-space: nowrap; opacity: 0; }
-    .k-pip { position: absolute; top: 72px; width: 34px; height: 34px; box-sizing: border-box; border: 2px solid rgba(226,185,85,0.7); opacity: 0; }
-    .k-pip.k-on { background: #e2b955; }
-    #k-title { position: absolute; left: 0; top: 136px; width: 770px; height: 200px; display: flex; align-items: center; font: 700 ${tl_ <= 14 ? 88 : tl_ <= 20 ? 70 : 60}px/1.35 "NK Serif Tamil", serif; color: #efe3c2; text-wrap: balance; opacity: 0; }
-    #k-rule { position: absolute; left: 0; top: 356px; width: 770px; height: 1px; background: #e2b955; opacity: 0.7; transform-origin: 0% 50%; }
-    #k-stamp { position: absolute; left: 0; top: 374px; width: 770px; font: 500 33px/1.5 "NK Sans Tamil", sans-serif; color: #e2b955; white-space: nowrap; opacity: 0; }`;
+    #k-num { position: absolute; left: 0; top: 0; width: 770px; font: 600 40px/1.4 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.04em; color: ${PC}; white-space: nowrap; opacity: 0; }
+    .k-pip { position: absolute; top: 72px; width: 34px; height: 34px; box-sizing: border-box; border: 2px solid rgba(230,192,103,0.7); opacity: 0; }
+    .k-pip.k-on { background: ${PC}; }
+    #k-title { position: absolute; left: 0; top: 136px; width: 770px; height: 200px; display: flex; align-items: center; font: 700 ${tl_ <= 14 ? 88 : tl_ <= 20 ? 70 : 60}px/1.35 "NK Serif Tamil", serif; color: #f2ead6; text-wrap: balance; opacity: 0; }
+    #k-rule { position: absolute; left: 0; top: 356px; width: 770px; height: 1px; background: ${PC}; opacity: 0.7; transform-origin: 0% 50%; }
+    #k-stamp { position: absolute; left: 0; top: 374px; width: 770px; font: 500 33px/1.5 "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }`;
     cardHtml = `    <div id="k-card" class="clip" data-start="0" data-duration="${r(CARD + 0.5)}" data-track-index="4">
       <div id="k-bg"></div>
 ${KB.html}      <div id="k-fr">${bgOk ? `<img src="assets/plates/${plateOf(bgName)}.jpg" alt="" />` : ""}</div>
-      <div id="k-note">விளக்கப் படம் · உண்மையான பொருளின் புகைப்படம் அல்ல</div>
+      <div id="k-note">விளக்கப் படம் · அந்த காலத்து புகைப்படம் அல்ல</div>
       <div id="k-col">
-        <div id="k-num">பொருள் ${no} / 9</div>
-${Array.from({ length: 9 }, (_, i) => `        <div id="k-p${i}" class="k-pip${i < no ? " k-on" : ""}" style="left:${i * 46}px"></div>`).join("\n")}
+        <div id="k-num">பகுதி ${no} / 7</div>
+${Array.from({ length: 7 }, (_, i) => `        <div id="k-p${i}" class="k-pip${i < no ? " k-on" : ""}" style="left:${i * 46}px"></div>`).join("\n")}
         <div id="k-title">${esc(clip.title)}</div>
         <div id="k-rule"></div>
         <div id="k-stamp">${esc(clip.stamp || "")}</div>
@@ -289,8 +292,8 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
   }
   // ── subscribe pop-up (chapter 1 only): silent, 5 s, top right
   let sCss = "", sHtml = "", sJs = "";
-  if (cid === "N03" && !partial) {
-    const w5 = win.find((x) => x.q === 5) ?? win[Math.min(5, win.length - 1)]; // EP22: fact 3, the brain (about 60 s into the film; the stat card is on the left, the pop-up on the right)
+  if (cid === "N02" && !partial) {
+    const w5 = win.find((x) => x.q === 2) ?? win[Math.min(2, win.length - 1)]; // EP22: fact 3, the brain (about 60 s into the film; the stat card is on the left, the pop-up on the right)
     const T0 = r(w5.t0), BX = 648, BY = 76;
     const BELL = "M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z";
     sCss = `
@@ -334,11 +337,11 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
     css: `    ${FONTS.sansTa}
     ${FONTS.oswald}${sCss}
     .o-tag { position: absolute; left: 64px; top: 21px; width: 680px; height: 64px; }
-    .o-in { opacity: 0; display: inline-flex; align-items: center; gap: 14px; padding: 7px 24px 7px 16px; background: #0d1a44; border: 1.5px solid rgba(226,185,85,0.8); }
-    .o-dot { width: 12px; height: 12px; background: #e2b955; transform: rotate(45deg); }
+    .o-in { opacity: 0; display: inline-flex; align-items: center; gap: 14px; padding: 7px 24px 7px 16px; background: #0b2f3c; border: 1.5px solid rgba(230,192,103,0.8); }
+    .o-dot { width: 12px; height: 12px; background: #e6c067; transform: rotate(45deg); }
     .o-no { font: 600 34px/1.2 "NK Oswald", sans-serif; color: ${C.gold}; letter-spacing: 0.02em; padding-right: 14px; border-right: 1.5px solid rgba(243,212,138,0.45); white-space: nowrap; }
     .o-of { font-size: 24px; color: rgba(243,212,138,0.7); }
-    .o-tx { font: 600 30px/1.4 "NK Sans Tamil", sans-serif; color: #efe3c2; white-space: nowrap; }`,
+    .o-tx { font: 600 30px/1.4 "NK Sans Tamil", sans-serif; color: #f2ead6; white-space: nowrap; }`,
     html: (oHtml || `    <div id="g0" class="o-tag clip" data-start="0" data-duration="0.1" data-track-index="1"></div>\n`) + sHtml, js: oJs + sJs,
   });
 
@@ -360,13 +363,13 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
   // ── write
   const dir = join(ROOT, "film", cid);
   mkdirSync(join(dir, "compositions"), { recursive: true });
-  writeFileSync(join(dir, "index.html"), index({ title: `EP28 ${cid} ${clip.slug}`, dur: D, bg: "#000", hosts: [{ id: "pic" }, { id: "gfx" }, { id: "ovl" }, { id: "cap", kind: "captions" }], audio }));
+  writeFileSync(join(dir, "index.html"), index({ title: `EP29 ${cid} ${clip.slug}`, dur: D, bg: "#000", hosts: [{ id: "pic" }, { id: "gfx" }, { id: "ovl" }, { id: "cap", kind: "captions" }], audio }));
   writeFileSync(join(dir, "compositions/pic.html"), pic);
   writeFileSync(join(dir, "compositions/gfx.html"), gfx);
   writeFileSync(join(dir, "compositions/cap.html"), cap);
   writeFileSync(join(dir, "compositions/ovl.html"), ovl);
   writeFileSync(join(dir, "hyperframes.json"), JSON.stringify({ $schema: "https://hyperframes.heygen.com/schema/hyperframes.json", registry: "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry", paths: { blocks: "compositions", components: "compositions/components", assets: "assets" }, media: { autoProxy: true } }, null, 2) + "\n");
-  writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: `nk-ep28-${cid}`, name: `EP28 ${cid}`, createdAt: "2026-11-21T09:00:00.000Z" }, null, 2) + "\n");
+  writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: `nk-ep29-${cid}`, name: `EP29 ${cid}`, createdAt: "2026-11-21T09:00:00.000Z" }, null, 2) + "\n");
   const link = join(dir, "assets");
   rmSync(link, { recursive: true, force: true });
   symlinkSync("../../shared", link);

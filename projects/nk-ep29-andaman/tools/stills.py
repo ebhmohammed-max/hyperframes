@@ -9,8 +9,8 @@ clips = [c for c in sys.argv[1:] if not c.startswith("--")] or ["TITLE"] + list(
 prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--")), "E29S")
 shots = []
 for c in clips:
-    if c == "TITLE": ts = [(2.0, "count"), (4.4, "title"), (7.6, "full")]
-    elif c == "END": ts = [(1.6, "question"), (5.4, "name, count"), (11.6, "full, pressed")]
+    if c == "TITLE": ts = [(2.6, "chips"), (4.4, "title"), (7.6, "full")]
+    elif c == "END": ts = [(1.7, "claims"), (4.4, "outcome"), (9.6, "full, pressed")]
     else:
         card = bool(CL[c]["title"]); lead = 3.85 if card else 0.4; ts = [(2.2, "card")] if card else [(0.6, "first")]
         for l in [x for x in L if x["clip"] == c]:
@@ -20,12 +20,14 @@ for c in clips:
                     if k < len(fx["flash"]) and (fx["flash"][k] or fx.get("strike")): ts.append((lead + (u[0] + u[1]) / 2 + (0.25 if fx.get("strike") else 0), f"q{l['q']} flash{k}"))
             if "reg" in fx:
                 n = fx.get("regLines", 1); aE = A[c]["lines"][l["q"] + n - 1]
-                if "regUntil" in fx: k = int(fx["regUntil"]); f = fx["regUntil"] - k; u = a["un"][min(k, len(a["un"]) - 1)]; te = lead + u[0] + (u[1] - u[0]) * f - 0.55
+                if "regUntil" in fx:
+                    ru = fx["regUntil"]; ru, ko = (ru if isinstance(ru, list) else [ru, 0]); au = A[c]["lines"][l["q"] + ko]
+                    k = int(ru); f = ru - k; u = au["un"][min(k, len(au["un"]) - 1)]; te = lead + u[0] + (u[1] - u[0]) * f - 0.55
                 else: te = lead + aE["a1"] - 0.6 + fx.get("regHold", 0)
                 ts.append((te, f"q{l['q']} reg {fx['reg'][0]}"))
             for g in ("stat", "big", "vs", "dots", "line", "split", "map"):
                 if g in fx: ts.append((lead + a["a1"] - 0.35, f"q{l['q']} {g}"))
-            if c == "N03" and l["q"] == 5: ts.append((lead + a["a0"] + 2.6, "q5 subscribe"))
+            if c == "N02" and l["q"] == 2: ts.append((lead + a["a0"] + 2.6, "q2 subscribe"))
     ts = sorted((round(t, 2), n) for t, n in ts)
     d = f"/tmp/stills/{c}"; subprocess.run(["rm", "-rf", d])
     subprocess.run(["hyperframes", "snapshot", "--at", ",".join(str(t) for t, _ in ts), "--no-end", "-o", d], cwd=f"film/{c}", capture_output=True)

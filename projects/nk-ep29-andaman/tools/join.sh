@@ -1,8 +1,8 @@
 #!/bin/bash
 # Join every rendered clip, in film order, into one file: out/final/EP29_Andaman_1947_FULL_1080p.mp4
-#   bash tools/join.sh            (needs all 12 clips in out/renders/: N01, TITLE, N02 … N10, END; in EP28 the title follows the opening count)
+#   bash tools/join.sh            (needs all 17 clips in out/renders/: N01, TITLE, N02 … N15, END; the title follows the opening)
 # The picture is not encoded again (stream copy). The sound gets ONE gain for the whole film (tools/gain.txt, dB; measured for
-# EP24: the clips sat at -16.5 LUFS, +3.0 dB with the limiter gave -14.1; measure again for EP28 before the join) and a peak limiter, then AAC 192k.
+# EP24: the clips sat at -16.5 LUFS, +3.0 dB with the limiter gave -14.1; measure again for this film before the join) and a peak limiter, then AAC 192k.
 set -e
 . /tmp/hfenv.sh
 cd "$(dirname "$0")/.."

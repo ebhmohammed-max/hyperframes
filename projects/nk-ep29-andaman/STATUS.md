@@ -1,14 +1,15 @@
 # EP29 status
 
-**State: in work (turn 1 of about 6 done).** Script written; 9 of 15 narration clips recorded; 10 of 60 pictures made.
+**State: in work (turn 2 of about 6 done).** Script written; all 15 narration clips and the end line recorded and timed; 20 of 60 pictures made; the film code is written for this film and every graphic has been looked at as a still.
 
 | Piece | State |
 | --- | --- |
-| Script (15 clips, 122 lines) | written; `SCRIPT_TA.md`. Frozen for N01, N02, N04–N10 (recorded) |
-| Narration | N01, N02, N04, N05, N06, N07, N08, N09, N10 recorded and timed (`narration/align.json`, 0 lines flagged). **N03 declined by the speech service** (first wording of Lord Mayo's death); reworded, to record. To record: N03, N11–N15, END |
-| Pictures | 001–010 made and on Drive (batch B01). 011–060 to make (`shots/prompts.json`) |
-| Film code | still EP28's (`film/*.mjs`): to rewrite for this film (maps, claim cards, plates, title, end card) |
-| Renders | none |
+| Script (15 clips, 122 lines) | written and frozen (all recorded); `SCRIPT_TA.md` |
+| Narration | N01–N15 and END recorded; `narration/align.json` (122 lines, 0 flagged); `narration/end.json` (sentence times of the end line, from the pauses) |
+| Pictures | 001–020 made and on Drive (batches B01, B02). 021–060 to make (`shots/prompts.json`), 10 a turn |
+| Graphics | `script/fx_table.mjs` filled: 30 plates (7 charts, 4 claim boards, 7 quotations, 5 lists, 4 bar plates, 1 calendar, 2 jail plans) and 43 number cards. Planned length 20 min 46 s (`python3 tools/chapters.py`) |
+| Film code | `film/reg.mjs` (plates), `fx.mjs`, `gen.mjs`, `title.mjs`, `end.mjs` rewritten for EP29. `node film/gen.mjs Nxx` works for all 15 clips; clips N05–N15 report their missing pictures |
+| Renders | none. Start when all 60 pictures exist (about 2 hours) |
 
 ## Drive
 
@@ -18,7 +19,9 @@ Folder `EP29_Andaman_1947`: `1sBnBvSc13DQAqTzFDiVPGAChX672uL7u` (in the series f
 | --- | --- |
 | `clips_work` (folder) | `1b8JrfcRcQ65sxbkUVjxuLF3S7L99Pdv1` |
 | `EP29_narration_A.zip` (N01, N02, N04–N10) | `1VsN6G_9u-BV04AmVCkTISWIMaDCn-NoZ` |
+| `EP29_narration_B.zip` (N03, N11–N15, END) | `1k9l-8dFMNebqNeEb2_02L_tsJC7X71e6` |
 | `EP29_B01_images_001-010.zip` | `1TP72KzfAXvhzDMj4q3OB4ksGtC0x1cmD` |
+| `EP29_B02_images_011-020.zip` | `1-TH7_nHh3TDoQ5Ch1ZCHDCbrz6KdM4tn` |
 
 The call that makes an `images` folder got no answer from Drive; it may or may not exist. Picture zips go into the film's folder itself.
 
@@ -28,7 +31,32 @@ The call that makes an `images` folder got no answer from Drive; it may or may n
 2. `mkdir -p google_drive`; download the narration and picture zips above into it.
 3. In the project: unzip the narration zips into `narration/`; `bash tools/restore.sh` (pictures → `google_drive/ep29_pics/raw`, `out/img`).
 4. `node script/build.mjs`; `$PY script/align.py`; `python3 shots/expand.py`.
+5. `node film/title.mjs`; `node film/end.mjs`; `node film/gen.mjs N01` … `N15`. Stills of every graphic: `$PY tools/stills.py [clips] --E29S<letter>`.
+
+## Narration
+
+- Voice: the series voice (voice-02). Lengths in seconds: N01 62.8, N02 84.9, N03 83.3, N04 88.5, N05 82.4, N06 83.0, N07 90.3, N08 89.4, N09 63.8, N10 85.9, N11 77.6, N12 78.4, N13 90.1, N14 84.5, N15 43.5; END 7.3.
+- N03 was declined once by the speech service (the first wording of Lord Mayo's death). The reworded line in `script/ch00.mjs` passed. The old wording must not be sent again.
+- Nobody has listened to the clips. The timing check (`script/align.py`) finds each sentence but cannot hear a mispronounced name.
+
+## Graphics: what is drawn in code, and what it claims
+
+- **Charts** (`map` in `film/reg.mjs`): coastlines are about 80 points read off an atlas by eye. Every chart says "குறியீட்டு வரைபடம் · அளவுப்படி இல்லை" (schematic, not to scale). The 1947 borders of the two parts of Pakistan and the Karachi–Chittagong sea route are approximate and marked so.
+- **Quotations** carry quotation marks and the note "தமிழாக்கம்" only where the script quotes a paper (Times of India 9 June; Mountbatten 19 June and July; Jinnah 5 July; Nehru 4 July). Plates that give the gist of a paper say "சாராம்சம்" and carry no quotation marks (clause 16, India Office 10 June, the Chiefs' reasoning, the League's four arguments, Australia's question).
+- **Census bars**: 1941 figures as given in Nehru's reply (about 34,000; 12,000, 11,000, 8,000, 3,000); 2011 census figures for the first peoples. The religions are drawn in one colour.
+- **Party colours** (red, green, saffron) mark Britain, Pakistan and India on part cards, claim boards, title and end card. No flag is drawn anywhere.
+- Still to check against the sources (see CHECK in `FACT_SHEET.md`): 190 km to Burma, the 30 % share of the sea zone, "1,500+ km" between the two wings.
 
 ## Notes on the pictures so far
 
-- 010 (convicts wading ashore): a brick building stands on the shore, which the first landing of 1858 would not have had.
+- 010 (convicts wading ashore): a brick building stands on the shore, which the first landing of 1858 would not have had. The film shows it under the caption for March 1858; replace it if a picture call is spare.
+- 015, 018 (jail corridor): guards are seen far down the corridor, from behind. Usable.
+- 016 (the black sea from the stern rail): shows a lit shore, not open sea. Usable.
+- No faces of real people, no writing, no flag designs seen in 001–020.
+
+## Next
+
+1. Pictures 021–060 (four turns of ten): `$PY tools/batch.py <batch> <first> <last>`, upload the zip, look at the sheet.
+2. `node film/gen.mjs` for all clips, stills once more with the pictures in place.
+3. Render (`tools/render.sh`, background), measure loudness, `tools/join.sh`, relay the film to Drive.
+4. `PUBLISH.md`, `shots/CAST.md`, the EP29 row in `../SERIES_LOG.md`, PR #1 title and body.
