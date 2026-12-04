@@ -32,6 +32,7 @@ EP01–EP10 were made before this repository held the projects and are not liste
 | 25 | Mongols and India | why an invasion did not happen | 2 hook clips + 7 chapters | 2,691 | PD | Q+C |
 | 26 | Warren Buffett | remembrance, life in seven scenes | 2 hook clips + 7 chapters | 1,223 | PD | REF |
 | 27 | Theft of the Mona Lisa, 1911 | police file: nine dated entries in the order the police learned things; the thief is named only in entry 7 | claim + title + 9 entries | 1,407 | CLAIM | FACT |
+| 28 | Tutankhamun's tomb, 1922 | object register: nine objects under Carter's numbers, each answering one question; the king's story comes out of the objects, not in order of his life | number + title + 9 objects | 1,496 | NUM | Q |
 
 **What the table shows**
 
@@ -48,4 +49,5 @@ EP01–EP10 were made before this repository held the projects and are not liste
 
 | EP | Subject | Form (and why it fits) | Sections | Words | Opening | Closing | Made-for-this-film graphics | What is ours in this film |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 27 | | | | | | | | |
+| 27 | Theft of the Mona Lisa, 1911 | police file, in the order the police learned things (a theft is known by its inquiry) | claim + title + 9 entries | 1,407 | CLAIM | FACT | paper-style entry cards with number and date, twelve kinds of file page, two maps, own end card (last sheet of the file) | see `nk-ep27-monalisa/PUBLISH.md`, section 5 |
+| 28 | Tutankhamun's tomb, 1922 | object register (the tomb is known through the 5,398 numbered objects Carter recorded) | number + title + 9 objects | 1,496 | NUM | Q (answered on the end card; no comment request) | object cards ("object n of 9", Carter's number, the note that the picture is an illustration), 20 register plates of 16 kinds (tomb plan, 16 steps, telegram, valley section, name-rings, king list, study findings, family tree, nickel bars, nest of shrines and coffins, curse text, age bars), 20 number cards, five tags (fact, Carter wrote, study result, not certain, opinion), own end card (the answer in a name-ring, "9 of 5,398") | the choice of nine objects and the question each answers; the sorting of every line by tag; the plates; see `nk-ep28-tut/PUBLISH.md`, section 5 |
