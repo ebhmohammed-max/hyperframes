@@ -33,7 +33,7 @@ export default {
   },
   N05: {
     0: { stat: ["எண் 91", "கார்ட்டர் கொடுத்த எண்", "தங்க சிம்மாசனம்", 3] },
-    4: { stat: ["8–9 வயசு", "அரசர் ஆனபோது", "", 2] },
+    4: { reuse: ["young_king_small_on_big_throne"], stat: ["8–9 வயசு", "அரசர் ஆனபோது", "", 2] },
     7: { reg: ["names"], regFrom: 1 },
     8: { reg: ["kings"], regFrom: 2 },
   },
@@ -67,7 +67,7 @@ export default {
   },
   N10: {
     0: { reg: ["plan", "anubis"], regUntil: 1 },
-    1: { stat: ["5 ஏப். 1923", "கார்னார்வன் பிரபு மரணம்", "கெய்ரோ", 2] },
+    1: { reuse: ["hotel_room_cairo_mosquito_net"], stat: ["5 ஏப். 1923", "கார்னார்வன் பிரபு மரணம்", "கெய்ரோ", 2] },
     3: { reg: ["curse"] },
     4: { reuse: ["newspaper_presses_1923"] },
     6: { reg: ["ages"] },
