@@ -1,6 +1,6 @@
 # EP28 status: ஐயாயிரம் பொருள் (the tomb of Tutankhamun, 1922)
 
-**State on 4 Dec 2026: in work.** Script, narration and film code are finished. 28 of the 38 pictures the film needs are made (001–029; 022 must be made again). The end-card line is recorded. TITLE, END and N01–N04 are rendered and on Drive.
+**State on 4 Dec 2026: in work.** Script, narration and film code are finished. 28 of the 38 pictures the film needs are made (001–029; 022 must be made again). The end-card line is recorded. TITLE, END, N01–N04, N06 and N07 are rendered and on Drive.
 
 ## Done
 
@@ -33,6 +33,8 @@ Folder `EP28_Tutankhamun`: `1sRC8v4UsxzZV6AxU4GJ7cwuuYGcj3pL7` (subfolders `imag
 | `clips_work/N03.mp4` (84.2 s) | `1BuBAEfWCa-PcC2vCKnbIoIhMM5i61A95` **superseded**: one picture stayed 22 s; use `N03_v2.mp4` |
 | `clips_work/N03_v2.mp4` (84.2 s) | `15O88GfY-HiFNyBXPB4dggecRc2nCEdVF` |
 | `clips_work/N04.mp4` (87.8 s) | `1e8Dq3kZ4kBmOUU4U2_Fq7S5KeK7X8iRX` |
+| `clips_work/N06.mp4` (92.5 s) | `1YSUTClxJi_WVLp3n7PU-CkP8r26BxmQJ` |
+| `clips_work/N07.mp4` (80.3 s) | `1rv08cD-6_zDZu9oK68JTS8YOnM7miqPp` |
 
 ## To do
 
