@@ -9,7 +9,7 @@
 | Pictures | 001–050 made and on Drive (batches B01–B05). 051–060 to make (`shots/prompts.json`), 10 a turn |
 | Graphics | `script/fx_table.mjs` filled: 30 plates (7 charts, 4 claim boards, 7 quotations, 5 lists, 4 bar plates, 1 calendar, 2 jail plans) and 43 number cards. Planned length 20 min 46 s (`python3 tools/chapters.py`) |
 | Film code | `film/reg.mjs` (plates), `fx.mjs`, `gen.mjs`, `title.mjs`, `end.mjs` rewritten for EP29. `node film/gen.mjs Nxx` works for all 15 clips; clips N13–N15 report their missing pictures |
-| Renders | TITLE, END, N01–N07, N09 rendered, checked on sampled frames and on Drive (`clips_work`). N08 rendered again with caption c6 in 45 px (`SMALLCAP` in `film/gen.mjs`); see the id table for which N08 is current. N10–N15 wait for pictures 041–060 |
+| Renders | TITLE, END, N01–N11 rendered, checked on sampled frames and on Drive (`clips_work`; N08 = `N08_v2.mp4`). N12 rendering. N13–N15 wait for pictures 051–060. Loudness of N01–N09: -16.4 to -16.5 LUFS (N01 -17.8), peaks about -1.5 dBFS, so `tools/gain.txt` stays at 3.0 |
 
 ## Drive
 
@@ -37,6 +37,8 @@ Folder `EP29_Andaman_1947`: `1sBnBvSc13DQAqTzFDiVPGAChX672uL7u` (in the series f
 | `clips_work/N08.mp4` (93.9 s) **first render, superseded** (one caption ran to three lines over the map plate) | `1Zg_Be4MRaYNV4lZNUOAIdcZ4S-8dH-Ll` |
 | `clips_work/N08_v2.mp4` (93.9 s) **current N08**; save as `out/renders/N08.mp4` | `1uDODM6JblAoHZYUW6XjLcShsK9D8hGeO` |
 | `clips_work/N09.mp4` (64.7 s) | `1ZjUv8TGLtsD8rveGVJWaN9LzSvJO8Ljw` |
+| `clips_work/N10.mp4` (90.4 s) | `1tDbq73VL0sb1rlewRP87AZ9q7Ftxy_8o` |
+| `clips_work/N11.mp4` (82.0 s) | `1vdg_AMzaCQ7beWdds8iGTmUzo2Iyyc53` |
 
 The call that makes an `images` folder got no answer from Drive; it may or may not exist. Picture zips go into the film's folder itself.
 
@@ -77,6 +79,7 @@ The call that makes an `images` folder got no answer from Drive; it may or may n
 - Stills of N10 and N15 checked (sheet `E29Sg1`): `route` map, 1941 bars (12,000 + 11,000 + 8,000 + 3,000 = 34,000), calendar plate (9 June to 18 July lit) all fit. The doubled tag chip seen on stills sheets does not appear in rendered frames.
 - Three-line captions: only N08 c6 in the whole film. The eleven longest captions of N10–N15 were checked on stills (`_tmp_e29_cap4.jpg`): all two lines.
 - 042 (court building): small figures walk towards the camera in the street; faces are a few pixels. 050 (trawlers): heavier contrast than the other pictures, and two fishermen from behind in the foreground.
+- **Faces from the rear side in 038, 040, 044** (the figures standing for Jinnah, Nehru, Mountbatten): see `shots/CAST.md`. Offered to the user for a remake; not remade yet.
 - **The render only moves while a turn is open** (the workspace sleeps between turns): N03 stood at 50% after the pause between turns 3 and 4.
 
 ## Next
