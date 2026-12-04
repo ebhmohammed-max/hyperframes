@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw
 A = json.load(open("narration/align.json")); L = json.load(open("script/lines.json"))
 CL = {c["id"]: c for c in json.load(open("script/clips.json"))}
 clips = [c for c in sys.argv[1:] if not c.startswith("--")] or ["TITLE"] + list(CL)
-prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--")), "E28S")
+prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--")), "E29S")
 shots = []
 for c in clips:
     if c == "TITLE": ts = [(2.0, "count"), (4.4, "title"), (7.6, "full")]
