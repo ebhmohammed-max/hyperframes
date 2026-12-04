@@ -17,7 +17,7 @@ a fourth party whom nobody asked. It is not a diary of dates and not a file. Eac
 What is ours: the order (the three claims side by side, each with its own reason: a harbour, a coaling station, a province); the
 fourth party; the sorting of every line by tag; the two travelling stories set apart from the record; the code-drawn maps and plates.
 
-## Clips (15; 122 lines; 18,485 characters; about 20 minutes)
+## Clips (15; 122 lines; 18497 characters; about 20 minutes)
 
 | Clip | Part | Card | Content |
 | --- | --- | --- | --- |
