@@ -265,7 +265,7 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
     const nx = merged[i + 1];
     const end = r(Math.min(nx ? nx.t0 - 0.09 : D - 0.1, c.vEnd + 0.5));
     const id = `c${++n}`;
-    cHtml += `    <div id="${id}" class="c-cap clip" data-start="${start}" data-duration="${r(end - start)}" data-track-index="1"><div id="${id}-in" class="c-in">${esc(c.text).replace(/(\S+-\S+)/g, '<span style="white-space:nowrap">$1</span>')}</div></div>\n`; // a token like 10-ல must not break at its hyphen
+    cHtml += `    <div id="${id}" class="c-cap clip" data-start="${start}" data-duration="${r(end - start)}" data-track-index="1"><div id="${id}-in" class="c-in"${(SMALLCAP[cid] || []).includes(id) ? ' style="font-size:45px"' : ""}>${esc(c.text).replace(/(\S+-\S+)/g, '<span style="white-space:nowrap">$1</span>')}</div></div>\n`; // a token like 10-ல must not break at its hyphen
     cJs += `      tl.fromTo("#${id}-in", { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.16, ease: "power2.out" }, ${start});
       tl.to("#${id}-in", { opacity: 0, duration: 0.1, ease: "power2.in" }, ${r(end - 0.11)});\n`;
   });
@@ -377,6 +377,8 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
   return { D, shots, caps: merged };
 }
 
+// Captions that would wrap to three lines at 52 px (seen on rendered frames or stills): set in 45 px.
+const SMALLCAP = { N08: ["c6"] };
 const args = process.argv.slice(2);
 if (args.length) {
   const to = args.includes("--to") ? Number(args[args.indexOf("--to") + 1]) : null;
