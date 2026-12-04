@@ -2,19 +2,15 @@
 
 **ஐயாயிரம் பொருள் · டுட்டன்காமன் கல்லறை, 1922** (Five thousand objects: the tomb of Tutankhamun) · நிலவன் கதைகள் · 1920×1080, 30 fps · 14 min 17 s
 
-> **State (4 Dec 2026):** the film is finished and checked, but **it is not on Drive yet**. The Drive connector stopped file
-> uploads for the turn in which the film was joined (a rate limit). The upload is the first step of the next turn; the link goes
-> into section 1 then. Do not upload to YouTube before the link is here.
-
 ## 1. The film file
 
 `EP28_Tutankhamun_FULL_1080p.mp4`: 579 MB (579,360,679 bytes), 857.5 s, md5 `532af94eeab4cbc21760f922bd4b7e6a`.
-**Not on Drive yet** (see the note above). It will go into the folder `EP28_Tutankhamun` by the relay (`tools/relay/README.md`).
+**On Drive, in the folder `EP28_Tutankhamun`: https://drive.google.com/file/d/1nMEHSXj0_Wbd001ynRO_-hFG9S4FfAjh/view**
+Drive reports the same size and md5 as the file made here. This is the file to upload to YouTube.
 
 It is the 12 rendered clips joined in film order (N01, TITLE, N02 … N10, END) with `tools/join.sh`. The picture is not encoded again.
 The sound has one gain for the whole film (+3.0 dB) and a peak limiter, and measures -14.2 LUFS, peak -2.1 dBFS.
-The whole file decodes without an error. Ten of the 12 clips are in the Drive folder `clips_work` (N08 and N10 wait for the same
-upload), the 37 pictures in `images`.
+The whole file decodes without an error. The 12 clips are in the Drive folder `clips_work`, the 37 pictures in `images`.
 
 ## 2. Upload settings
 

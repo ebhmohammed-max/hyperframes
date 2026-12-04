@@ -1,6 +1,6 @@
 # EP28 status: ஐயாயிரம் பொருள் (the tomb of Tutankhamun, 1922)
 
-**State on 4 Dec 2026: the film is made and checked; three files are not on Drive yet.** All 12 clips are rendered and the film is joined (`out/final/EP28_Tutankhamun_FULL_1080p.mp4`, 579,360,679 bytes, 857.5 s, md5 `532af94eeab4cbc21760f922bd4b7e6a`, -14.2 LUFS). The Drive connector stopped file uploads for that turn (rate limit) after `N05.mp4`: **`N10.mp4`, `N08.mp4` and the film exist only in the sandbox.** If the sandbox is wiped before they are uploaded, N08 and N10 must be rendered again (about 10 min each) and the film joined again.
+**State on 4 Dec 2026: finished.** The film is on Drive: `EP28_Tutankhamun_FULL_1080p.mp4`, 579,360,679 bytes, 857.5 s (14 min 17 s), md5 `532af94eeab4cbc21760f922bd4b7e6a`, -14.2 LUFS; Drive reports the same size and md5. https://drive.google.com/file/d/1nMEHSXj0_Wbd001ynRO_-hFG9S4FfAjh/view . What is left is for the channel owner: `PUBLISH.md`, section 4.
 
 ## Done
 
@@ -13,7 +13,7 @@
 | Pictures 031–039, 022 | 032–039 made (batch B04). 022 made again (redo R1): the name-rings now hold only picture signs. **031 (the gilded shrine) was not made**: the request was declined once and the turn's limit was used up; the "nest" plate now covers the whole line (N08 q1), and 031 joined 030 and 040 in `DROP` (`film/gen.mjs`). The film uses 37 pictures | Drive, B04 and R1 |
 | Pictures 020–029 | Made (batch B03). 030 (fireball) and 040 (the tomb today) are dropped; their lines reuse 027 and 017 | Drive, batch B03 |
 | Renders | All 12 clips, each checked on sampled frames (`tools/frames.sh`). Reuse lines added before the render: N05 q4 (003), N10 q1 (039) | `out/renders/` (git-ignored), Drive `clips_work` |
-| Film | Joined with `tools/join.sh` (gain +3.0 dB, limiter): 14 min 17 s, -14.2 LUFS, peak -2.1 dBFS; decodes without error; checked on 34 frames | `out/final/` (git-ignored). **Not on Drive yet** |
+| Film | Joined with `tools/join.sh` (gain +3.0 dB, limiter): 14 min 17 s, -14.2 LUFS, peak -2.1 dBFS; decodes without error; checked on 34 frames | `out/final/` (git-ignored); on Drive |
 | Publish sheet, series log | Written | `PUBLISH.md`, `../SERIES_LOG.md` |
 | Pictures 001–019 | Made. 009 was made again (the group is now seen from behind). 014 shows eight rings. 016 shows the two robbers from behind | Drive, batches B01 and B02 |
 | Film code | Written for this film: register plates (`film/reg.mjs`, 16 kinds), object cards and tag pill (`film/gen.mjs`), number cards (`film/fx.mjs`), title (`film/title.mjs`), end card (`film/end.mjs`). `script/fx_table.mjs` places 20 plates and 20 number cards. Every plate was checked on a still and again in the render | `film/`, `script/fx_table.mjs` |
@@ -43,16 +43,13 @@ Folder `EP28_Tutankhamun`: `1sRC8v4UsxzZV6AxU4GJ7cwuuYGcj3pL7` (subfolders `imag
 | `clips_work/N07.mp4` (80.3 s) | `1rv08cD-6_zDZu9oK68JTS8YOnM7miqPp` |
 | `clips_work/N05.mp4` (95.5 s) | `1bP7o6Jme8capXXGhb4wSCx3bOsDMGS21` |
 | `clips_work/N09.mp4` (53.8 s) | `1zrRZh8v6SkelaEwsnFuyMa7JMG00IJMw` |
-| `clips_work/N08.mp4` (94.6 s) | **not uploaded yet** |
-| `clips_work/N10.mp4` (98.8 s) | **not uploaded yet** |
-| `EP28_Tutankhamun_FULL_1080p.mp4` | **not uploaded yet** |
+| `clips_work/N08.mp4` (94.6 s) | `1vcLL0UfNLle29OheiboCaOUd1_Qd4rSF` |
+| `clips_work/N10.mp4` (98.8 s) | `1eo_5oLoa1KGWMhQXFL1_exFPIC7wkweS` |
+| **`EP28_Tutankhamun_FULL_1080p.mp4`** (the film; sent by the relay in two calls) | `1nMEHSXj0_Wbd001ynRO_-hFG9S4FfAjh` |
 
 ## To do
 
-1. Upload `out/renders/N10.mp4` and `out/renders/N08.mp4` to `clips_work` (Drive `upload_file`).
-2. Upload the film to the folder `EP28_Tutankhamun` by the relay (`tools/relay/README.md`): `initiate_resumable_upload`, pieces pushed to the branch, the edge function (create it again; the one made on 4 Dec was deleted unused), `execute_query` until `st: "final"`, check size and md5, then remove the pieces from the branch and delete the function.
-3. Put the film's link into `PUBLISH.md` (section 1 and the state note), the ids into the table above, and the "State of EP28" paragraph of PR #1.
-4. After a wipe, before step 1: `git reset`, `tools/setup.sh`, download the narration zip, `EP28_END.mp3` (→ `narration/END.mp3`), the picture zips B01–B04 and R1 (→ `google_drive/`, then `bash tools/restore.sh`) and the ten clips (→ `out/renders/`; `N03_v2.mp4` is saved as `N03.mp4`); `node film/gen.mjs N08 N10`; `bash tools/render.sh N08 N10`; `bash tools/join.sh` (the new file has another md5; update `PUBLISH.md`).
+Nothing is left to make. To build the film again after a wipe: `git reset`, `tools/setup.sh`, download the narration zip, `EP28_END.mp3` (→ `narration/END.mp3`), the picture zips B01–B04 and R1 (→ `google_drive/`, then `bash tools/restore.sh`) and the 12 clips (→ `out/renders/`; `N03_v2.mp4` is saved as `N03.mp4`), then `bash tools/join.sh`. The relay's edge function is deleted and its pieces are removed from the branch.
 
 ## Open points
 
