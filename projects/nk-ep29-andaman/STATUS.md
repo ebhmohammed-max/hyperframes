@@ -1,14 +1,14 @@
 # EP29 status
 
-**State: in work (turn 4 of about 6 done).** Script written; all 15 narration clips and the end line recorded and timed; 40 of 60 pictures made; rendering in progress; the film code is written for this film and every graphic has been looked at as a still.
+**State: in work (turn 5 of about 6 done).** Script written; all 15 narration clips and the end line recorded and timed; 50 of 60 pictures made; rendering in progress; the film code is written for this film and every graphic has been looked at as a still.
 
 | Piece | State |
 | --- | --- |
 | Script (15 clips, 122 lines) | written and frozen (all recorded); `SCRIPT_TA.md` |
 | Narration | N01–N15 and END recorded; `narration/align.json` (122 lines, 0 flagged); `narration/end.json` (sentence times of the end line, from the pauses) |
-| Pictures | 001–040 made and on Drive (batches B01–B04). 041–060 to make (`shots/prompts.json`), 10 a turn |
+| Pictures | 001–050 made and on Drive (batches B01–B05). 051–060 to make (`shots/prompts.json`), 10 a turn |
 | Graphics | `script/fx_table.mjs` filled: 30 plates (7 charts, 4 claim boards, 7 quotations, 5 lists, 4 bar plates, 1 calendar, 2 jail plans) and 43 number cards. Planned length 20 min 46 s (`python3 tools/chapters.py`) |
-| Film code | `film/reg.mjs` (plates), `fx.mjs`, `gen.mjs`, `title.mjs`, `end.mjs` rewritten for EP29. `node film/gen.mjs Nxx` works for all 15 clips; clips N10–N15 report their missing pictures |
+| Film code | `film/reg.mjs` (plates), `fx.mjs`, `gen.mjs`, `title.mjs`, `end.mjs` rewritten for EP29. `node film/gen.mjs Nxx` works for all 15 clips; clips N13–N15 report their missing pictures |
 | Renders | TITLE, END, N01–N07, N09 rendered, checked on sampled frames and on Drive (`clips_work`). N08 rendered again with caption c6 in 45 px (`SMALLCAP` in `film/gen.mjs`); see the id table for which N08 is current. N10–N15 wait for pictures 041–060 |
 
 ## Drive
@@ -24,6 +24,7 @@ Folder `EP29_Andaman_1947`: `1sBnBvSc13DQAqTzFDiVPGAChX672uL7u` (in the series f
 | `EP29_B02_images_011-020.zip` | `1-TH7_nHh3TDoQ5Ch1ZCHDCbrz6KdM4tn` |
 | `EP29_B03_images_021-030.zip` | `12pWYHPief6UajGTzZo86x4wY4V3PFzjA` |
 | `EP29_B04_images_031-040.zip` | `1iWybnsq5u1-G5mSfOeVw5wk_yzQpYh0x` |
+| `EP29_B05_images_041-050.zip` | `1gD5gaFY19FPCnRczeuH70m17PaF-qpG3` |
 | `clips_work/TITLE.mp4` (9 s) | `1lxbXdgsu0a6SQpyo_kK1PeUC_TvA5Vy1` |
 | `clips_work/END.mp4` (11 s) | `1PPW71j0J54V5ai2PYikx8YBFpvR1KlDQ` |
 | `clips_work/N01.mp4` (63.8 s) | `1oX_NlLda9OVSVIjFCFw327Ys88T1WTlo` |
@@ -74,12 +75,13 @@ The call that makes an `images` folder got no answer from Drive; it may or may n
 - 038, 040 (the two men writing): seen from behind and slightly from the side; an ear and the line of a cheek show, no face.
 - No faces of real people, no readable writing, no flag designs seen in 001–040.
 - Stills of N10 and N15 checked (sheet `E29Sg1`): `route` map, 1941 bars (12,000 + 11,000 + 8,000 + 3,000 = 34,000), calendar plate (9 June to 18 July lit) all fit. The doubled tag chip seen on stills sheets does not appear in rendered frames.
-- Three-line captions: only N08 c6 found among N01–N09. Check the stills of N11 (c26) and N13 (c23), the two longest still to render; add them to `SMALLCAP` in `film/gen.mjs` if they wrap to three lines.
+- Three-line captions: only N08 c6 in the whole film. The eleven longest captions of N10–N15 were checked on stills (`_tmp_e29_cap4.jpg`): all two lines.
+- 042 (court building): small figures walk towards the camera in the street; faces are a few pixels. 050 (trawlers): heavier contrast than the other pictures, and two fishermen from behind in the foreground.
 - **The render only moves while a turn is open** (the workspace sleeps between turns): N03 stood at 50% after the pause between turns 3 and 4.
 
 ## Next
 
-1. Pictures 041–060 (two turns of ten): `$PY tools/batch.py <batch> <first> <last>`, upload the zip, look at the sheet.
+1. Pictures 051–060 (one turn of ten): `$PY tools/batch.py <batch> <first> <last>`, upload the zip, look at the sheet.
 2. `node film/gen.mjs` for all clips, stills once more with the pictures in place.
 3. Render (`tools/render.sh`, background), measure loudness, `tools/join.sh`, relay the film to Drive.
 4. `PUBLISH.md`, `shots/CAST.md`, the EP29 row in `../SERIES_LOG.md`, PR #1 title and body.
