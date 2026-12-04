@@ -48,7 +48,7 @@ export default {
   N07: {
     0: { stat: ["1925", "வலது தொடை மேல் ஒரு கத்தி", "", 1] },
     4: { reg: ["nickel"], regFrom: 1, regLines: 2, regHold: 1.5 },
-    7: { stat: ["வானத்து இரும்பு", "இரும்புக்கு வந்த புது எகிப்திய சொல்", "", 1] },
+    7: { reuse: ["iron_blade_drawn_beside_sheath"], stat: ["வானத்து இரும்பு", "இரும்புக்கு வந்த புது எகிப்திய சொல்", "", 1] },
     8: { reuse: ["dagger_in_gold_sheath_on_linen"] },
   },
   N08: {
@@ -72,6 +72,7 @@ export default {
     4: { reuse: ["newspaper_presses_1923"] },
     6: { reg: ["ages"] },
     7: { reuse: ["register_table_cards_camera"], stat: ["64", "வயசு · கார்ட்டர் மரணம்", "1939", 1] },
+    8: { reuse: ["flood_rubble_fills_valley"] },
     9: { reg: ["who"], regFrom: 2 },
   },
 };
