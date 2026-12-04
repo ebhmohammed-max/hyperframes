@@ -34,6 +34,7 @@ Folder `EP29_Andaman_1947`: `1sBnBvSc13DQAqTzFDiVPGAChX672uL7u` (in the series f
 | `clips_work/N06.mp4` (87.4 s) | `12z7rq--0Yv6Gyk2uGcSUCQjAHVHK1RMO` |
 | `clips_work/N07.mp4` (91.2 s) | `1eOSWFKKZixv61nSPpQYdWTASl5enFT6g` |
 | `clips_work/N08.mp4` (93.9 s) **first render, superseded** (one caption ran to three lines over the map plate) | `1Zg_Be4MRaYNV4lZNUOAIdcZ4S-8dH-Ll` |
+| `clips_work/N08_v2.mp4` (93.9 s) **current N08**; save as `out/renders/N08.mp4` | `1uDODM6JblAoHZYUW6XjLcShsK9D8hGeO` |
 | `clips_work/N09.mp4` (64.7 s) | `1ZjUv8TGLtsD8rveGVJWaN9LzSvJO8Ljw` |
 
 The call that makes an `images` folder got no answer from Drive; it may or may not exist. Picture zips go into the film's folder itself.
@@ -72,6 +73,8 @@ The call that makes an `images` folder got no answer from Drive; it may or may n
 - 037 (parliament benches): two men in hats stand in the gallery, from behind; the chamber was meant to be empty. Usable.
 - 038, 040 (the two men writing): seen from behind and slightly from the side; an ear and the line of a cheek show, no face.
 - No faces of real people, no readable writing, no flag designs seen in 001–040.
+- Stills of N10 and N15 checked (sheet `E29Sg1`): `route` map, 1941 bars (12,000 + 11,000 + 8,000 + 3,000 = 34,000), calendar plate (9 June to 18 July lit) all fit. The doubled tag chip seen on stills sheets does not appear in rendered frames.
+- Three-line captions: only N08 c6 found among N01–N09. Check the stills of N11 (c26) and N13 (c23), the two longest still to render; add them to `SMALLCAP` in `film/gen.mjs` if they wrap to three lines.
 - **The render only moves while a turn is open** (the workspace sleeps between turns): N03 stood at 50% after the pause between turns 3 and 4.
 
 ## Next
