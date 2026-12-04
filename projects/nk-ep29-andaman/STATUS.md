@@ -9,7 +9,7 @@
 | Pictures | 001–030 made and on Drive (batches B01–B03). 031–060 to make (`shots/prompts.json`), 10 a turn |
 | Graphics | `script/fx_table.mjs` filled: 30 plates (7 charts, 4 claim boards, 7 quotations, 5 lists, 4 bar plates, 1 calendar, 2 jail plans) and 43 number cards. Planned length 20 min 46 s (`python3 tools/chapters.py`) |
 | Film code | `film/reg.mjs` (plates), `fx.mjs`, `gen.mjs`, `title.mjs`, `end.mjs` rewritten for EP29. `node film/gen.mjs Nxx` works for all 15 clips; clips N07–N15 report their missing pictures |
-| Renders | queue 1 started 4 Dec 11:30 UTC: TITLE, END, N01–N06 (`out/renders/`, about 55 minutes). Finished clips are copied to the Drive folder `clips_work` |
+| Renders | queue 1 started 4 Dec 11:30 UTC: TITLE, END, N01–N06 (`out/renders/`, about 55 minutes). TITLE, END, N01, N02 are rendered, checked on sampled frames and on Drive; N03–N06 were still rendering at 11:48 UTC and are not on Drive yet |
 
 ## Drive
 
@@ -23,6 +23,10 @@ Folder `EP29_Andaman_1947`: `1sBnBvSc13DQAqTzFDiVPGAChX672uL7u` (in the series f
 | `EP29_B01_images_001-010.zip` | `1TP72KzfAXvhzDMj4q3OB4ksGtC0x1cmD` |
 | `EP29_B02_images_011-020.zip` | `1-TH7_nHh3TDoQ5Ch1ZCHDCbrz6KdM4tn` |
 | `EP29_B03_images_021-030.zip` | `12pWYHPief6UajGTzZo86x4wY4V3PFzjA` |
+| `clips_work/TITLE.mp4` (9 s) | `1lxbXdgsu0a6SQpyo_kK1PeUC_TvA5Vy1` |
+| `clips_work/END.mp4` (11 s) | `1PPW71j0J54V5ai2PYikx8YBFpvR1KlDQ` |
+| `clips_work/N01.mp4` (63.8 s) | `1oX_NlLda9OVSVIjFCFw327Ys88T1WTlo` |
+| `clips_work/N02.mp4` (89.3 s) | `1H8XvLvzfelQZMu6yrVTDgtriSKxaDudY` |
 
 The call that makes an `images` folder got no answer from Drive; it may or may not exist. Picture zips go into the film's folder itself.
 
