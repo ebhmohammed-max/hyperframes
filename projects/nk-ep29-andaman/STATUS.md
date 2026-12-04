@@ -9,7 +9,7 @@
 | Pictures | 001–050 made and on Drive (batches B01–B05). 051–060 to make (`shots/prompts.json`), 10 a turn |
 | Graphics | `script/fx_table.mjs` filled: 30 plates (7 charts, 4 claim boards, 7 quotations, 5 lists, 4 bar plates, 1 calendar, 2 jail plans) and 43 number cards. Planned length 20 min 46 s (`python3 tools/chapters.py`) |
 | Film code | `film/reg.mjs` (plates), `fx.mjs`, `gen.mjs`, `title.mjs`, `end.mjs` rewritten for EP29. `node film/gen.mjs Nxx` works for all 15 clips; clips N13–N15 report their missing pictures |
-| Renders | TITLE, END, N01–N11 rendered, checked on sampled frames and on Drive (`clips_work`; N08 = `N08_v2.mp4`). N12 rendering. N13–N15 wait for pictures 051–060. Loudness of N01–N09: -16.4 to -16.5 LUFS (N01 -17.8), peaks about -1.5 dBFS, so `tools/gain.txt` stays at 3.0 |
+| Renders | TITLE, END, N01–N12 rendered, checked on sampled frames and on Drive (`clips_work`; N08 = `N08_v2.mp4`). N13–N15 wait for pictures 051–060. Loudness of N01–N09: -16.4 to -16.5 LUFS (N01 -17.8), peaks about -1.5 dBFS, so `tools/gain.txt` stays at 3.0 |
 
 ## Drive
 
@@ -39,6 +39,7 @@ Folder `EP29_Andaman_1947`: `1sBnBvSc13DQAqTzFDiVPGAChX672uL7u` (in the series f
 | `clips_work/N09.mp4` (64.7 s) | `1ZjUv8TGLtsD8rveGVJWaN9LzSvJO8Ljw` |
 | `clips_work/N10.mp4` (90.4 s) | `1tDbq73VL0sb1rlewRP87AZ9q7Ftxy_8o` |
 | `clips_work/N11.mp4` (82.0 s) | `1vdg_AMzaCQ7beWdds8iGTmUzo2Iyyc53` |
+| `clips_work/N12.mp4` (79.4 s) | `1FQL6ynmkahR0McNSfveV0PJbi5xzYMuI` |
 
 The call that makes an `images` folder got no answer from Drive; it may or may not exist. Picture zips go into the film's folder itself.
 
