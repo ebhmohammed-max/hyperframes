@@ -212,7 +212,7 @@ const B = {
     const bx = (k, x, y, a, b, col = K.sand) => `<div id="${id}-${k}" class="rg-a" style="left:${x}px;top:${y}px;width:400px;height:110px;box-sizing:border-box;border:3px solid ${col};background:rgba(239,227,194,0.06);opacity:0">${tx(`${id}-${k}a`, 0, 8, a, "rg-b", `width:394px;text-align:center;font-size:${[...a].length > 12 ? 30 : 38}px;line-height:55px;color:${col}`)}${tx(`${id}-${k}b`, 0, 64, b, "rg-t", `width:394px;text-align:center;font-size:25px;color:${K.dim}`)}</div>`;
     const ln = (k, x, y, w, h) => box(`${id}-${k}`, x, y, w, h, `background:${K.sand};opacity:0`);
     const html = bx("g1", 390, 100, "அமென்ஹோடெப் III", "தாத்தா") + bx("g2", 850, 100, "டியே", "பாட்டி") + ln("l0", 790, 154, 60, 3) + ln("l1", 819, 154, 3, 86) + ln("l2", 400, 240, 840, 3) + ln("l3", 400, 240, 3, 50) + ln("l4", 1237, 240, 3, 50) +
-      bx("f", 200, 290, "அப்பா", "KV55 கல்லறை உடல்") + bx("m", 1040, 290, "அம்மா", "KV35 கல்லறை உடல்") + `<div id="${id}-st" class="rg-st" style="left:648px;top:318px;font-size:29px">உடன்பிறந்தவங்க</div>` +
+      bx("f", 200, 290, "அப்பா", "KV55 கல்லறை உடல்") + bx("m", 1040, 290, "அம்மா", "KV35 கல்லறை உடல்") + `<div id="${id}-st" class="rg-st" style="left:648px;top:318px;font-size:29px;background:#0b1638;z-index:3">உடன்பிறந்தவங்க</div>` +
       ln("l5", 600, 344, 440, 3) + ln("l6", 819, 346, 3, 144) + bx("t", 620, 490, "டுட்டன்காமன்", "மகன்", K.gold) + tx(id + "-s", 60, 610, "Hawass மற்றும் குழு · JAMA 2010 · டி.என்.ஏ. ஆய்வு", "rg-t", `font-size:25px;color:${K.dim}`);
     const ta = a0 + 0.4, tb = T(1) + 0.1;
     let js = show(`#${id}-t`, ta, "y: 12", "y: 0") + show(`#${id}-f`, ta + 0.5) + show(`#${id}-m`, ta + 0.7) + show(`#${id}-l5`, ta + 0.9) + show(`#${id}-l6`, ta + 0.9);
@@ -227,7 +227,7 @@ const B = {
       tx(id + "-co", X0 + 660, 252, "கோபால்ட் 0.58%", "rg-t", `opacity:0;color:${K.dim}`) +
       tx(id + "-l2", X0, 312, "தாதுவை உருக்கி எடுத்த பழைய இரும்பில் நிக்கல்", "rg-t", "font-size:32px;opacity:0") + bar("b2", 362, 4, K.stone) + tx(id + "-v2", X0 + 400 + 24, 358, "4%-க்கு கீழ்", "rg-e", `font-size:56px;color:${K.sand};opacity:0`) +
       box(id + "-dl", X0 + 400 - 1, 150, 0, 350, `border-left:3px dashed ${K.dim};opacity:0`) + box(id + "-axl", X0, 498, 1200, 2, `background:${K.dim}`) + ax +
-      `<div id="${id}-st" class="rg-st" style="left:${X0 + 900}px;top:256px;font-size:38px;background:rgba(6,11,28,0.88)">விண்கல் இரும்பு</div>` + tx(id + "-s", 60, 596, "Comelli மற்றும் குழு · Meteoritics & Planetary Science, 2016 · எக்ஸ்ரே அளவீடு", "rg-t", `font-size:25px;color:${K.dim}`);
+      `<div id="${id}-st" class="rg-st" style="left:${X0 + 934}px;top:258px;font-size:38px;background:rgba(6,11,28,0.88)">விண்கல் இரும்பு</div>` + tx(id + "-s", 60, 596, "Comelli மற்றும் குழு · Meteoritics & Planetary Science, 2016 · எக்ஸ்ரே அளவீடு", "rg-t", `font-size:25px;color:${K.dim}`);
     const js = show(`#${id}-l1`, a0 + 0.3) + show(`#${id}-b1`, T(1) + 0.2, "scaleX: 0", "scaleX: 1", 1.2, "power2.out") + show(`#${id}-v1`, T(1) + 1.2) + show(`#${id}-co`, T(2)) +
       show(`#${id}-l2`, T(0, 1) + 0.2) + show(`#${id}-b2`, T(0, 1) + 1.6, "scaleX: 0", "scaleX: 1", 0.8, "power2.out") + show(`#${id}-v2`, T(0, 1) + 2.4) + show(`#${id}-dl`, T(0, 1) + 2.4) + show(`#${id}-st`, T(2, 1) - 0.05, "scale: 1.6", "scale: 1", 0.25, "power3.in");
     return { head: "இரும்பு கத்தி · கார்ட்டர் எண் 256K", note: "நிக்கல் அளவு, சதவீதத்தில்", html, js, snd: [["impact-bass-2", T(2, 1), 0.2]] };
