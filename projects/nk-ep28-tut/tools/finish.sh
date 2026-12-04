@@ -1,6 +1,6 @@
 #!/bin/bash
 # Package one chapter as a 1080p part once its clips are in out/renders/.
-#   bash tools/finish.sh part <chapter>   → out/deliver/EP27_1080p_<NN>_<slug>.mp4   (chapter 0 = hook + title)
+#   bash tools/finish.sh part <chapter>   → out/deliver/EP28_1080p_<NN>_<slug>.mp4   (chapter 0 = hook + title)
 # Picture untouched (stream copy), sound levelled with ONE gain for the whole film: tools/gain.txt (dB), measured once on the
 # narration of the hook and chapter 1 (target -14 LUFS for the voice) and kept, so every part matches. Peaks are limited.
 # A chapter longer than about 5 minutes is cut at clip borders into pieces (…ch01a.mp4, …ch01b.mp4). A piece over 99 MB (the Drive
@@ -32,7 +32,7 @@ PY
   ng=$(wc -l < out/deliver/groups.txt); i=0
   while read -r cs; do
     suf=""; [ "$ng" -gt 1 ] && suf=$(echo abcdefgh | cut -c$((i+1)))
-    o=$(printf "out/deliver/EP27_1080p_%02d_%s%s.mp4" $k $s "$suf"); i=$((i+1))
+    o=$(printf "out/deliver/EP28_1080p_%02d_%s%s.mp4" $k $s "$suf"); i=$((i+1))
     : > out/deliver/part.txt
     for c in $cs; do echo "file '../renders/$c.mp4'" >> out/deliver/part.txt; done
     ffmpeg -nostdin -hide_banner -loglevel error -y -f concat -safe 0 -i out/deliver/part.txt -c:v copy -af "$AF" -c:a aac -b:a 192k -ar 48000 -movflags +faststart $o

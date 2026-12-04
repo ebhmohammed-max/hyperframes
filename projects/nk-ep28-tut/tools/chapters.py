@@ -5,7 +5,7 @@ before its pictures exist; the generated length is the rendered length to within
 import json, subprocess, re, os
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 C = json.load(open("script/clips.json", encoding="utf8")); ch = {c["id"]: c for c in C}
-order = ["N01", "TITLE"] + [c["id"] for c in C if c["ch"] > 0] + ["END"]  # EP27: the title follows the opening claim
+order = ["N01", "TITLE"] + [c["id"] for c in C if c["ch"] > 0] + ["END"]  # EP28: the title follows the opening count
 FF = os.environ.get("HYPERFRAMES_FFMPEG_PATH", "ffmpeg").replace("ffmpeg", "ffprobe")
 def length(c):
     f = f"out/renders/{c}.mp4"
