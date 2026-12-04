@@ -236,12 +236,12 @@ const B = {
   nest(id, _a, T, a0) {
     const CX = 820, CY = 344, R = [[1340, 460], [1240, 400], [1140, 340], [1040, 280]];
     let html = "", js = "";
-    R.forEach(([w, h], i) => { html += box(`${id}-s${i}`, CX - w / 2, CY - h / 2, w, h, `box-sizing:border-box;border:5px solid ${K.gold};background:rgba(226,185,85,0.05);opacity:0`); js += show(`#${id}-s${i}`, a0 + 0.3 + i * 0.3, "scale: 1.06", "scale: 1", 0.35); });
+    R.forEach(([w, h], i) => { html += box(`${id}-s${i}`, CX - w / 2, CY - h / 2, w, h, `box-sizing:border-box;border:5px solid ${K.gold};background:rgba(226,185,85,0.05);opacity:0`); js += show(`#${id}-s${i}`, a0 + 0.9 + i * 0.55, "scale: 1.06", "scale: 1", 0.35); });
     html += box(id + "-q", CX - 460, CY - 110, 920, 220, `box-sizing:border-box;border:10px solid ${K.stone};background:rgba(185,168,135,0.12);opacity:0`);
     js += show(`#${id}-q`, T(2) + 0.1, "scale: 1.06", "scale: 1", 0.4);
     [[780, 150], [720, 118], [660, 86]].forEach(([w, h], i) => { html += box(`${id}-c${i}`, CX - w / 2, CY - h / 2, w, h, `box-sizing:border-box;border:5px solid ${K.gold};border-radius:${h / 2}px ${h * 0.34}px ${h * 0.34}px ${h / 2}px;background:${i === 2 ? K.gold : "rgba(226,185,85,0.1)"};opacity:0`); js += show(`#${id}-c${i}`, T(3) + 0.3 + i * 0.45, "scale: 1.08", "scale: 1", 0.35); });
     html += tx(id + "-l0", 60, 590, "4 தங்கம் பூசிய கூடம்", "rg-b", `width:500px;text-align:center;color:${K.gold};opacity:0`) + tx(id + "-l1", 570, 590, "1 கல் பெட்டி", "rg-b", `width:500px;text-align:center;color:${K.stone};opacity:0`) + tx(id + "-l2", 1080, 590, "3 சவப்பெட்டி", "rg-b", `width:500px;text-align:center;color:${K.gold};opacity:0`);
-    js += show(`#${id}-l0`, a0 + 0.5) + show(`#${id}-l1`, T(2) + 0.2) + show(`#${id}-l2`, T(3) + 0.4);
+    js += show(`#${id}-l0`, a0 + 2.6) + show(`#${id}-l1`, T(2) + 0.2) + show(`#${id}-l2`, T(3) + 0.4);
     return { head: "அரசர் அறை · மேலிருந்து பார்த்தால்", note: "குறியீட்டு வரைபடம் · அளவுப்படி இல்லை", html, js, snd: [["click-soft", T(2) + 0.1, 0.25], ["click-soft", T(3) + 0.3, 0.25]] };
   },
 

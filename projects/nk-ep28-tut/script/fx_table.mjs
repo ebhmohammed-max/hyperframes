@@ -53,7 +53,7 @@ export default {
   },
   N08: {
     0: { reg: ["plan", "burial"] },
-    1: { reg: ["nest"], regFrom: 1 },
+    1: { reg: ["nest"] }, // from the start of the line: picture 031 (the shrine) was not made, the plate draws the shrines itself
     2: { stat: ["110 கிலோ", "கடைசி சவப்பெட்டி · சொக்க தங்கம்", "", 1] },
     4: { stat: ["10 கிலோ +", "தங்க முகமூடி", "உயரம் 54 செ.மீ.", 1] },
     5: { reuse: ["gold_coffin_lid_in_stone_box"] },

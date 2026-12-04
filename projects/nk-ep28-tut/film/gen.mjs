@@ -14,7 +14,7 @@ import { buildFx, cardBg, FULL } from "./fx.mjs"; // EP17 additions: graphics la
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const J = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
-const LINES = J("script/lines.json"), ALIGN = J("narration/align.json"), DROP = new Set([30, 40]), SHOTS = J("shots/prompts.json").filter((x) => !DROP.has(x.n)); // 030 (fireball) and 040 (the tomb today) were not made: their lines reuse other pictures (script/fx_table.mjs)
+const LINES = J("script/lines.json"), ALIGN = J("narration/align.json"), DROP = new Set([30, 31, 40]), SHOTS = J("shots/prompts.json").filter((x) => !DROP.has(x.n)); // 030 (fireball), 031 (the shrine; the request was declined once, the "nest" plate covers its line) and 040 (the tomb today) were not made: their lines reuse other pictures (script/fx_table.mjs)
 
 const C = { gold: "#f3d48a", cream: "#f6efdc", navy: "rgba(10,14,34,0.88)", ink: "#070a18" };
 const CARD = 3.6; // object card, silent
