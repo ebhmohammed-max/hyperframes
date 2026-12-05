@@ -186,6 +186,28 @@ Hydaspes and the Hyphasis were searched in turn 1, see section 6).
   talents), Diodorus 17.114–115 (the sacred fire; 12,000 talents). The Cossaeans "from the youth upwards": Plutarch 72. That the two
   were lovers is nowhere stated by the ancient narratives; the film says only that many historians think so.
 
+## 5e. Year 13 and after (N41–N46; written, not recorded yet)
+
+Sections 2 and 6 hold what was searched in turn 1 (the Diaries, the diary date, the tomb, the legends). The rest is **to check**.
+
+- **N41.** The Chaldeans' warning, the direction, his suspicion about the temple money: Arrian 7.16–17. Embassies: Arrian 7.15,
+  Diodorus 17.113; wreathed like sacred envoys: Arrian 7.23. Arabia, a harbour for 1,000 warships: Arrian 7.19–20. The "last plans":
+  Diodorus 18.4 (read to the army, which set them aside; their authenticity is argued). Nearchus's banquet, then Medius: Arrian 7.24–25,
+  Plutarch 75.
+- **N42.** Royal Diaries: Arrian 7.25–26, Plutarch 76. Day numbers in the film count from the first day of fever (18 Daesius = day 1;
+  speechless from day 8; death on day 11, 28 Daesius). The film compresses days 3–6. Serapis: section 2.
+- **N43.** "The king died. Clouds": the astronomical diary; 11 June 323 (section 2). Age: born about 20 July 356 (Plutarch 3), so
+  some weeks short of 33; Arrian 7.28 gives 32 years 8 months. Poison story told and not believed: Arrian 7.27, Plutarch 77. Modern
+  proposals: section 6; the film names none as the answer. "To the strongest": Arrian 7.26, Diodorus 17.117; against the Diaries'
+  speechless last days. Sisygambis: Curtius 10.5, Diodorus 17.118.
+- **N44.** Arrhidaeus and the unborn child, foot against horse: Curtius 10.6–10. The plans set aside: Diodorus 18.4. 23,000 settlers
+  cut down: Diodorus 18.7. Lamian war 323–322. Wars of the successors to 281. Arrhidaeus killed 317 (Olympias), Olympias 316
+  (Cassander), Roxane and Alexander IV about 310, Cleopatra 308: "within fifteen years" is our count (label K).
+- **N45.** Section 6; the cart: Diodorus 18.26–28 (64 mules, two years). Perdiccas killed at the Nile. The earthquake and wave of AD 365.
+  "More than a hundred searches": the figure usually quoted is about 140; to check.
+- **N46.** The three wishes and "no more worlds": section 6. Ashoka's Greek and Aramaic edict at Kandahar (found 1958, about 258 BC).
+  Where he lies: not known; "under the streets of Alexandria" is given as what most scholars think, not as a finding.
+
 ## 6. Notes from the research for later clips
 
 - Gaugamela: 1 October 331, fixed by the lunar eclipse of 20 September and the Babylonian diary (eclipse on 13 Ululu, battle on the
