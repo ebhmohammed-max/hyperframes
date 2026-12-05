@@ -298,5 +298,25 @@
   "look": "X",
   "file": "EP31_030_N12q05_bronze_cup_and_folded_letter.jpg",
   "prompt": "A plain bronze drinking cup filled with a dark liquid and beside it a folded papyrus letter with a broken clay seal, lying on a rough wooden camp table, the canvas wall of a tent behind, a single oil lamp. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 31,
+  "clip": "N10",
+  "q": 4,
+  "k": 0,
+  "name": "split_plumed_helmet_on_river_mud",
+  "look": "X",
+  "file": "EP31_031_N10q04_split_plumed_helmet_on_river_mud.jpg",
+  "prompt": "A bronze cavalry helmet with two tall white plumes lying on trampled river mud, its crown split by a deep sword cut, a broken cavalry spear beside it, hoof prints full of water around it, low evening light, nobody in the picture. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 32,
+  "clip": "N10",
+  "q": 5,
+  "k": 0,
+  "name": "chained_prisoners_led_away_at_dusk",
+  "look": "S",
+  "file": "EP31_032_N10q05_chained_prisoners_led_away_at_dusk.jpg",
+  "prompt": "A long line of Greek mercenary soldiers stripped of their armour, their wrists in iron chains, walking away along a dusty road under mounted guards with long spears, seen from behind and from a distance at dusk, a river and a low ridge far behind, no faces visible. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
  }
 ]

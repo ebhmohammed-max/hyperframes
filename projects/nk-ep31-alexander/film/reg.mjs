@@ -146,6 +146,7 @@ export function merc(lonC, span, latB, W, H, uid, gstep = 15) {
 export const VIEWS = {
   all: [49.5, 65, 22.5],      // Greece to the Punjab
   greece: [24, 28, 36.2],     // the Balkans: Corinth to the Danube
+  north: [25.4, 12, 38.2],    // Pella to the Granicus (the crossing of 334)
   aegean: [27.5, 20, 35.6],   // Pella to Gordion
   west: [36, 48, 27.5],       // Greece to Babylon
   levant: [32, 30, 28.2],     // Issus to Siwa

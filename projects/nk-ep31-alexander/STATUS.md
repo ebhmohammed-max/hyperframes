@@ -30,28 +30,40 @@ N01–N20; narration N01–N10; pictures 001–010.
 - Plates checked on stills (`node tools/platestill.mjs <dir> [clips]`; `AT=0.55,0.97` for two moments).
 - Renders: see the table. About 4 s of work per film second on this machine.
 
+**Turn 2, later:**
+- **The whole script is written: 46 clips, 343 lines, 66,285 characters, about 72 minutes.** `script/ch03.mjs` (N31–N40: India, the
+  Hydaspes, the Hyphasis, the Malli town, Gedrosia, Susa, Opis, Hephaestion) and `script/ch04.mjs` (N41–N46: Babylon, the fever day
+  by day, the death, the successors, the tomb, the close). Every clip is under 1,500 characters. Sources: `FACT_SHEET.md` 5d, 5e
+  (**written from the standard accounts as remembered; check the listed figures before recording**).
+- `script/fx_table.mjs` N09, N10 (maps of the crossing in the new view `north`, the Persian empire, army bars, the Granicus plan,
+  quotes); plates checked on stills. Shot rows 031, 032 added for N10 (lines 4 and 5).
+- `tools/stills.py` knows this film's year card (lead 4.65 s). The sarissa plate text moved inside the frame.
+
 ## Next
 
-1. **Record N21–N30** (ten calls, `narration/text/N21.txt` … `N30.txt`), `$PY script/align.py`, zip and upload as
-   `EP31_narration_part3_N21-N30.zip`. After that the text of N21–N30 is frozen.
-2. **Pictures 021–030** (`shots/prompts.json`, rows 21–30), `$PY tools/batch.py 3 21 30`, look at the sheet, upload the zip.
-3. `script/fx_table.mjs` for N09–N12 (map `aegean`: `amphipolis` → `granicus` → `perge`; plan of the Granicus; number cards for the
-   army and the money), `node script/build.mjs`, `node film/gen.mjs N09 …`, plate stills, render, upload to `clips_work`.
-   Add `N12: "<shot name>"` to `CARD_BG` in `film/gen.mjs`.
-4. Script N31–N40 (`script/ch03.mjs`: India, the Hydaspes, the Hyphasis, the Malli town, Gedrosia, Susa, Opis, Hephaestion), then
-   N41–N46. Keep each clip under 1,500 characters; at the present pace 46 clips give about 72 minutes.
-5. Then turn by turn until N46; `film/end.mjs`; join; relay; `PUBLISH.md`; PR title.
+1. **Pictures:** rows 021–026 and 031, 032 (N09, N10), then 027–030 (N11, N12). Ten a turn. `$PY tools/batch.py <n> <from> <to>`
+   (a batch is a range; for 031, 032 run it as its own range), look at the sheet, upload the zip.
+2. **Record N21–N30** (ten calls, `narration/text/N21.txt` … `N30.txt`), `$PY script/align.py`, zip and upload as
+   `EP31_narration_part3_N21-N30.zip`. Check `FACT_SHEET.md` 5c first; after the recording the text is frozen. Then N31–N40 (check
+   5d), then N41–N46 (check 5e).
+3. Render N09, N10 when their pictures exist (`bash tools/render.sh N09 N10` through a background process), frame check, upload to
+   `clips_work`.
+4. `script/fx_table.mjs` N11 onward, chapter by chapter; add each chapter's card picture to `CARD_BG` in `film/gen.mjs`.
+5. `film/end.mjs` (still EP30's: the closing card must be rewritten for N46: "nobody knows where he lies"), join, relay,
+   `PUBLISH.md`, PR title.
 
 ## Clips
 
 | Clip | Length s | State |
 | --- | --- | --- |
 | TITLE | 9.0 | RENDERSTATE_TITLE |
-| N01–N08 | 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.6 (film seconds) | RENDERSTATE_A |
-| N09–N10 | 88.2, 95.2 (audio) | recorded; pictures 021–026 to make; no fx yet |
-| N11–N20 | 96.1 … 96.3 (audio) | recorded; pictures to make (N11, N12: rows 027–030) |
+| N01 | 86.4 | RENDERSTATE_N01 |
+| N02, N04, N05 | 91.9, 84.9, 90.1 | rendered, frames checked, in `clips_work` |
+| N03, N06, N07, N08 | 100.4, 94.3, 91.7, 89.6 | RENDERSTATE_B |
+| N09–N10 | 93.4, 96.2 | recorded; fx done; pictures 021–026, 031, 032 to make |
+| N11–N20 | 96.1 … 96.3 (audio) | recorded; pictures to make (N11, N12: rows 027–030); no fx yet |
 | N21–N30 | | written, not recorded |
-| N31–N46 | | planned (`OUTLINE.md`) |
+| N31–N46 | | written, not recorded |
 
 ## Drive
 
@@ -61,6 +73,7 @@ N01–N20; narration N01–N10; pictures 001–010.
 - `EP31_narration_part2_N11-N20.zip`: `1dMQa3bCOveB6Hsu2OrHMosfFzjqM9HTf`
 - `EP31_B01_images_001-010.zip`: `1UhVw59ftmPJXaQ4eoFg6kyt0QQtXdYYw`
 - `EP31_B02_images_011-020.zip`: `1VLapa4JhO9H2hQQk34CV4YahTWMcJ2vF`
+- `clips_work`: `N02.mp4` `1t6iiqQiUAUh5vezGqweMY__ZKCud6hS8`, `N04.mp4` `1MWo-frLESHLZv6XgikuvoW9adOnDip_I`, `N05.mp4` `1Ierr9U1NKmVhMcPhUtlE91uy-2g3Sx7g`CLIPIDS
 
 ## After a wipe
 

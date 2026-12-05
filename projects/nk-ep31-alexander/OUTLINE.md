@@ -103,3 +103,10 @@ Narration is recorded ten clips a turn: N11–N20, N21–N30, N31–N40, N41–N
 
 Paid already: N10 "Cleitus, six years later" → N28; N12 "three years later he will not trust Parmenion" → N24; N16/N19/N20
 Parmenion's advice refused → N22, N24; N17 → N21; N20 Darius escaped → N23.
+
+**State after the whole script was written (N31–N46):** every row of the table is paid in the text. Wall and hammer → N33–N34;
+Bucephalus → N34; "son of Ammon" → N39; Hephaestion as Patroclus → N40 (which ends "Achilles did not live long after Patroclus");
+Darius's family → N38, Sisygambis → N43; the Bactrian settlers → N44; Apama and Seleucus → N38, N44; Roxane's son → N44; the price
+→ N46. Threads set and paid inside N31–N46: Chandragupta and the 500 elephants (N35); the chest wound that never healed (N36 → N43);
+"heirs, for whom?" (N38 → N44); "to the strongest" (N43 → N44, the chapter title); the scene of N01 comes back in N42. If a line of
+N21–N46 is changed before recording, check it against this list.

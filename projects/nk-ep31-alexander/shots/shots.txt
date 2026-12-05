@@ -43,3 +43,6 @@ N11|5|harbour_city_burning_at_night|P|an ancient walled harbour city on a hillsi
 # N12 year 3: the knot, the medicine
 N12|1|ox_cart_with_great_knot_in_temple|X|an ancient wooden ox-cart standing alone in a dim stone temple hall, its yoke bound to the pole by a huge intricate knot of smooth bark rope with no visible ends, a shaft of dusty light from a high opening falling on the knot
 N12|5|bronze_cup_and_folded_letter|X|a plain bronze drinking cup filled with a dark liquid and beside it a folded papyrus letter with a broken clay seal, lying on a rough wooden camp table, the canvas wall of a tent behind, a single oil lamp
+# N10 again (rows 031, 032): the helmet, the prisoners
+N10|4|split_plumed_helmet_on_river_mud|X|a bronze cavalry helmet with two tall white plumes lying on trampled river mud, its crown split by a deep sword cut, a broken cavalry spear beside it, hoof prints full of water around it, low evening light, nobody in the picture
+N10|5|chained_prisoners_led_away_at_dusk|S|a long line of Greek mercenary soldiers stripped of their armour, their wrists in iron chains, walking away along a dusty road under mounted guards with long spears, seen from behind and from a distance at dusk, a river and a low ridge far behind, no faces visible
