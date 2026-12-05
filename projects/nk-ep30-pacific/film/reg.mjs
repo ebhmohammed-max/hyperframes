@@ -155,7 +155,7 @@ export const PLANE = `<svg width="40" height="40" viewBox="-20 -20 40 40"><path 
 /** One map inside a plate, with the things drawn on it. Every maker takes the film time at which its thing appears. */
 export function stage(id, M, MX, MY) {
   const o = { svg: "", html: "", js: "", snd: [], n: 0 };
-  const key = (k) => `${id}-${k}`;
+  const key = (k) => { if (k === "w") throw new Error("the key w is the plate wrapper"); return `${id}-${k}`; };
   const XY = (ll) => { const p = M.p(ll); if (!p) throw new Error("point on the far side: " + ll); return p; };
   o.xy = (ll) => { const [x, y] = XY(ll); return [round(MX + x), round(MY + y)]; };
   /** a line that draws itself from its first point */
@@ -278,7 +278,7 @@ const B = {
       o.draw("atl", ATL, T(1) + 0.3, 2.2, "rgba(238,242,248,0.75)", 3.5); o.draw("pac", PAC, T(1) + 3.4, 2.6); o.fly("pl", PAC, T(1) + 3.4, 2.6);
       o.tx("b", "a0", RX, 120, "அட்லாண்டிக் பக்கமாக", T(1) + 0.3, "font-size:36px"); o.tx("e", "a1", RX, 168, "13,900 கி.மீ.", T(1) + 0.8, `font-size:56px;color:${K.sand}`);
       o.tx("b", "p0", RX, 270, "பசிபிக் பக்கமாக", T(1) + 3.4, `font-size:36px;color:${K.gold}`); o.tx("e", "p1", RX, 318, "15,300 கி.மீ.", T(2), "font-size:56px"); o.tx("t", "p2", RX + 400, 342, "+1,400 கி.மீ.", T(2) + 1.0, `font-size:34px;color:${K.red}`);
-      o.tx("b", "w", RX, 426, "ஆனால் காற்று முதுகில்", T(3), `font-size:40px;color:${K.turq}`);
+      o.tx("b", "wnd", RX, 426, "ஆனால் காற்று முதுகில்", T(3), `font-size:40px;color:${K.turq}`);
       o.tx("e", "h", RX, 484, "−2 மணி நேரம்", T(4) + 1.2, "font-size:64px"); o.tx("t", "hs", RX, 578, "கிட்டத்தட்ட · நிறுவனம் சொன்னது", T(4) + 1.4, `color:${K.dim}`);
       fin(o);
     }
@@ -385,9 +385,9 @@ const B = {
         band(); ends(o, a0 + 0.1, LAX, NRT, "லாஸ் ஏஞ்சலஸ்", "டோக்கியோ", [-150, 12], [12, 10]);
         const bend = (dl) => ARC.map(([lo, la], i) => [lo, la + dl * sin((PI * i) / (ARC.length - 1))]), WEST = bend(3.5), EAST = bend(-5.5).reverse(); // symbolic: a little north of the shortest way, and south of it inside the wind
         o.tx("b", "w0", RX, 130, "மேற்கே போகும் விமானம்", T(0) + 0.2, `color:${K.gold};font-size:36px`); o.tx("b", "w1", RX, 186, "காற்றுக்கு எதிராக", T(1), "font-size:32px");
-        o.draw("w", WEST, T(2), 2.6); o.fly("pw", WEST, T(2), 2.6); o.tx("b", "w2", RX, 236, "தவிர்க்க: கொஞ்சம் வடக்காக", T(2) + 0.3, "font-size:32px");
+        o.draw("wst", WEST, T(2), 2.6); o.fly("pw", WEST, T(2), 2.6); o.tx("b", "w2", RX, 236, "தவிர்க்க: கொஞ்சம் வடக்காக", T(2) + 0.3, "font-size:32px");
         o.tx("b", "e0", RX, 350, "திரும்பி வரும் விமானம்", T(3), `color:${K.turq};font-size:36px`);
-        o.draw("e", EAST, T(4) + 0.3, 2.8, K.turq); o.fly("pe", EAST, T(4) + 0.3, 2.8); o.tx("b", "e1", RX, 406, "காற்றை முதுகில் வாங்கி,", T(4) + 0.3, "font-size:32px"); o.tx("b", "e2", RX, 456, "காற்று பலமான இடத்திலேயே", T(4) + 2.4, "font-size:32px");
+        o.draw("est", EAST, T(4) + 0.3, 2.8, K.turq); o.fly("pe", EAST, T(4) + 0.3, 2.8); o.tx("b", "e1", RX, 406, "காற்றை முதுகில் வாங்கி,", T(4) + 0.3, "font-size:32px"); o.tx("b", "e2", RX, 456, "காற்று பலமான இடத்திலேயே", T(4) + 2.4, "font-size:32px");
       }
       fin(o);
     }
@@ -409,12 +409,11 @@ const B = {
       const o1 = stage(id + "a", merc(-172, 130, 14, 800, 444, id + "a"), 145, 92), o2 = stage(id + "b", ortho(-172, 40, 216, 222, 222, id + "b"), 1045, 92);
       for (const o of [o1, o2]) { o.dot("ea", LAX, a0 + 0.2, K.sand, 6); o.dot("eb", NRT, a0 + 0.2, K.sand, 6); o.draw("arc", ARC, a0 + 0.4, 2.2); o.fly("pl", ARC, a0 + 0.4, 2.2); }
       const rh = o1.draw("rh", RH, T(1) + 0.6, 1.2, K.red, 4.5), [mx, my] = o1.xy(RH[30]);
-      html += `<div id="${id}-x" class="rg-e" style="left:${mx - 34}px;top:${my - 62}px;font-size:96px;color:${K.red};opacity:0">×</div>`;
       js += show(`#${id}-x`, T(1) + 3.0, "scale: 2", "scale: 1", 0.35, "back.out(2)");
       o1.tx("t", "c1", 145, 546, "தட்டையான வரைபடம்: வளைவாகத் தெரியும் அதே வழி", a0 + 0.6, `color:${K.dim};font-size:26px`); o2.tx("t", "c2", 1045, 546, "பூமியில்: குறுகிய வழி", a0 + 0.6, `color:${K.dim};font-size:26px`);
       o1.tx("b", "f", 145, 588, "தவிர்ப்பது: வரைபடத்து நேர்கோட்டை", T(1) + 0.3, `color:${K.red};font-size:34px`); o2.tx("b", "g", 1045, 586, "பூமி தட்டை இல்லை", T(2), `color:${K.gold};font-size:44px`);
       snd.push(["impact-bass-1", T(1) + 3.0, 0.14]);
-      html += o1.out() + o2.out(); js += o1.js + o2.js;
+      html += o1.out() + o2.out() + `<div id="${id}-x" class="rg-e" style="left:${mx - 34}px;top:${my - 62}px;font-size:96px;color:${K.red};opacity:0">×</div>`; js += o1.js + o2.js; // the cross lies over the map
     }
     if (!html) throw new Error("no geo plate named " + mode);
     return { head, note, html, js, snd };
