@@ -36,7 +36,7 @@ N01–N20; narration N01–N10; pictures 001–010.
   by day, the death, the successors, the tomb, the close). Every clip is under 1,500 characters. Sources: `FACT_SHEET.md` 5d, 5e
   (**written from the standard accounts as remembered; check the listed figures before recording**).
 - `script/fx_table.mjs` N09, N10 (maps of the crossing in the new view `north`, the Persian empire, army bars, the Granicus plan,
-  quotes) and N11, N12 (coast maps, the harbour plan, the two stories of the knot, Memnon); plates checked on stills. Shot rows
+  quotes), N11, N12 (coast maps, the harbour plan, the two stories of the knot, Memnon) and N13 (Issus: map in the new view `cilicia`, the battle plan); plates checked on stills. Shot rows
   031–035 added (N10 lines 4, 5; N11 lines 3, 6; N12 line 4) and **rows 036–066 for N13–N20**: 66 rows, pictures 001–020 made.
 - `tools/stills.py` knows this film's year card (lead 4.65 s). The sarissa plate text moved inside the frame.
 
@@ -50,7 +50,7 @@ N01–N20; narration N01–N10; pictures 001–010.
    5d), then N41–N46 (check 5e).
 3. Render N09, N10 when their pictures exist (`bash tools/render.sh N09 N10` through a background process), frame check, upload to
    `clips_work`.
-4. `script/fx_table.mjs` N13 onward (lines without a picture row need a plate, a number card or `reuse`), shot rows N21 onward, chapter by chapter; add each chapter's card picture to `CARD_BG` in `film/gen.mjs`.
+4. `script/fx_table.mjs` N14 onward (lines without a picture row need a plate, a number card or `reuse`), shot rows N21 onward, chapter by chapter; add each chapter's card picture to `CARD_BG` in `film/gen.mjs`.
 5. `film/end.mjs` (still EP30's: the closing card must be rewritten for N46: "nobody knows where he lies"), join, relay,
    `PUBLISH.md`, PR title.
 
@@ -62,8 +62,8 @@ N01–N20; narration N01–N10; pictures 001–010.
 | N01 | 86.4 | RENDERSTATE_N01 |
 | N02, N04, N05 | 91.9, 84.9, 90.1 | rendered, frames checked, in `clips_work` |
 | N03, N06, N07, N08 | 100.4, 94.3, 91.7, 89.6 | RENDERSTATE_B |
-| N09–N12 | 93.4, 96.2, 97.1, 101.1 | recorded; fx done; pictures 021–035 to make |
-| N13–N20 | 98.0 … 96.3 (audio) | recorded; shot rows 036–066 written; pictures to make; no fx yet |
+| N09–N13 | 93.4, 96.2, 97.1, 101.1, 98.9 | recorded; fx done; pictures 021–039 to make |
+| N14–N20 | 100.1 … 96.3 (audio) | recorded; shot rows 040–066 written; pictures to make; no fx yet |
 | N21–N30 | | written, not recorded |
 | N31–N46 | | written, not recorded |
 

@@ -148,6 +148,7 @@ export const VIEWS = {
   greece: [24, 28, 36.2],     // the Balkans: Corinth to the Danube
   north: [25.4, 12, 38.2],    // Pella to the Granicus (the crossing of 334)
   aegean: [27.5, 20, 35.6],   // Pella to Gordion
+  cilicia: [35.2, 12, 34.3],  // Tarsus, Issus and the gates (333)
   west: [36, 48, 27.5],       // Greece to Babylon
   levant: [32, 30, 28.2],     // Issus to Siwa
   meso: [41.5, 22, 29.5],     // Tyre to Susa
