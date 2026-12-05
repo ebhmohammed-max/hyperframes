@@ -150,6 +150,42 @@ against the texts before upload (Arrian, Anabasis; Plutarch, Alexander; Diodorus
   illness in fetters (Aristobulus), both in Arrian 4.14; Chares in Plutarch 55. "Four men in three years": Philotas and Parmenion
   330, Cleitus 328, Callisthenes 327.
 
+## 5d. Years 9 (end) to 12, 327–324 (N31–N40; written, not recorded yet)
+
+From the standard accounts as remembered; **all of this section is to check** against the texts before upload (the figures of the
+Hydaspes and the Hyphasis were searched in turn 1, see section 6).
+
+- **N31 India.** The baggage burned: Plutarch 57. No Indian text of the time names Alexander: the usual statement of the handbooks.
+  The army divided, Hephaestion to the Indus: Arrian 4.22. Wounds in the shoulder and the ankle: Arrian 4.23, 4.26. Massaga, 7,000
+  Indian mercenaries killed after the agreement: Arrian 4.27 (they meant to desert), Diodorus 17.84 (he broke his word; the women
+  fought), Plutarch 59 ("a stain"). Aornos: Arrian 4.28–30.
+- **N32 Taxila.** The bridge of boats, Taxila "the greatest city between the Indus and the Hydaspes": Arrian 5.3, 5.8. The gift of
+  1,000 talents and the officers' anger: Plutarch 59, Curtius 8.12. The ascetics stamping the ground: Arrian 7.1. Dandamis's answer:
+  Arrian 7.2, Strabo 15.1.63–68 (from Onesicritus; the wording in the film is a gist, the plate must say so). Porus's reply ("in
+  arms, at my border"): Curtius 8.13. "Paurava": the scholars' reading of the name. 15,000 km: the year card of year 10 (15,300, label K).
+- **N33 Hydaspes, the crossing.** Arrian 5.9–14 (150 stades upstream, about 27 km; 5,000 horse and 6,000 foot; the second island);
+  the man in the king's clothes: Curtius 8.13. Porus's son: 120 chariots (Ptolemy) or 60 (Aristobulus), Arrian 5.14.
+- **N34 The battle.** Arrian 5.15–19; elephants 200 (Arrian), 130 (Diodorus 17.87), 85 (Curtius 8.13). He attacked the Indian left
+  with his right; the film says "one end". Porus compared with Darius: Arrian 5.18. "As a king": Arrian 5.19, Plutarch 60. Dead:
+  section 6. Bucephalus: Arrian 5.19, Plutarch 61 (wounds, or age: Onesicritus says thirty years old). Bucephala and Nicaea.
+- **N35 Hyphasis.** Seventy days of rain: Diodorus 17.94. The Nanda numbers: Plutarch 62 (6,000 elephants), Diodorus 17.93 (4,000),
+  Curtius 9.2 (3,000); "Nanda" is the scholars' identification of the Prasii and Gangaridae. Coenus: Arrian 5.27. Three days:
+  Arrian 5.28. Twelve altars: Arrian 5.29. Sandrocottus saw Alexander: Plutarch 62. Seleucus and the 500 elephants: Strabo 15.2.9.
+- **N36 The Malli town.** Arrian 6.9–13 (air with the blood: 6.10; no woman or child spared: 6.11; shown on the ship: 6.13). The
+  shield from Troy carried by Peucestas: Arrian 6.9. "Malava" for Malloi: the scholars' reading. The season: winter 326/325.
+- **N37 Gedrosia.** The tides: Arrian 6.19. Three ways home: Craterus (Arrian 6.17), Nearchus (Arrian, Indica), Alexander. Why this
+  way (Semiramis and Cyrus): Nearchus in Arrian 6.24. Sixty days, the flood, the helmet: Arrian 6.24–26, Plutarch 66. "Not a quarter
+  came back": Plutarch 66. "All the hardships in Asia together were not equal to this": Arrian 6.24. Nearchus's return: Indica 33–36.
+- **N38 Susa.** The governors punished, Cleander among them: Arrian 6.27. Harpalus, 5,000 talents and 6,000 men: Diodorus 17.108.
+  Cyrus's tomb: Arrian 6.29. The weddings: Arrian 7.4 (about 80 couples; 10,000 soldiers registered), Plutarch 70, Chares in
+  Athenaeus 12.538. "Most put the wives away, Seleucus did not": the scholars' inference, said as "it is believed". The 30,000
+  "successors": Arrian 7.6, Plutarch 71.
+- **N39 Opis.** Arrian 7.8–11 (thirteen men, the speech, two days, 9,000 at the banquet, the prayer). The speech is Arrian's
+  composition; the film gives a gist.
+- **N40 Hephaestion.** Plutarch 72, Arrian 7.14 (a day and a night on the body; the hair; the doctor hanged "some say"; 10,000
+  talents), Diodorus 17.114–115 (the sacred fire; 12,000 talents). The Cossaeans "from the youth upwards": Plutarch 72. That the two
+  were lovers is nowhere stated by the ancient narratives; the film says only that many historians think so.
+
 ## 6. Notes from the research for later clips
 
 - Gaugamela: 1 October 331, fixed by the lunar eclipse of 20 September and the Babylonian diary (eclipse on 13 Ululu, battle on the

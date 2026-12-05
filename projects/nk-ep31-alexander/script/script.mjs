@@ -22,9 +22,10 @@
 import ch00 from "./ch00.mjs";
 import ch01 from "./ch01.mjs";
 import ch02 from "./ch02.mjs";
+import ch03 from "./ch03.mjs";
 export const TAGS = { F: "பதிவான உண்மை", A: "பழைய நூல்கள் சொல்வது", D: "நூல்கள் முரண்படுது", G: "பின்னால வந்த கதை", K: "எங்க கணக்கு", O: "கருத்து" };
 export const TITLE = ["மாவீரன் அலெக்சாண்டர்", "13 வருஷம் · வருஷத்துக்கு ஒரு அத்தியாயம்"];
 import FX from "./fx_table.mjs";
-export const CLIPS = [...ch00, ...ch01, ...ch02];
+export const CLIPS = [...ch00, ...ch01, ...ch02, ...ch03];
 for (const c of CLIPS) c.lines.forEach((l, q) => { const f = FX[c.id] && FX[c.id][q]; if (f) l[3] = f; }); // picture language, kept apart from the frozen spoken text
 export const CHAPTERS = [["HOOK", "", "தொடக்கம்"], ...CLIPS.filter((c) => c.title).map((c) => [c.sec, c.stamp, c.title])];
