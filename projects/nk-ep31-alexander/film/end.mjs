@@ -18,14 +18,14 @@ const tSub = r(S[2].t1 - 1.0), tBtn = r(S[2].t0 + 0.9); // the press lands on "s
 const X0 = 160, ARC = gc(LAX, NRT, 120);
 const o1 = stage("ea", merc(-172, 130, 14, 760, 422, "ea"), X0, 176), o2 = stage("eb", ortho(-172, 40, 205, 211, 211, "eb"), 1169, 176);
 for (const o of [o1, o2]) { o.dot("a", LAX, 0.5, K.sand, 6); o.dot("b", NRT, 0.5, K.sand, 6); }
-o1.dash("rh", rhumb(LAX, NRT), 0.6, "rgba(238,242,248,0.55)", 3, "4 9"); o1.draw("arc", ARC, S[0].t0, 1.2); o1.fly("pl", ARC, S[0].t0, 1.2);
+o1.dash("rh", rhumb(LAX, NRT), 0.6, "rgba(243,234,215,0.55)", 3, "4 9"); o1.draw("arc", ARC, S[0].t0, 1.2); o1.fly("pl", ARC, S[0].t0, 1.2);
 o2.draw("arc", ARC, S[1].t0, 1.1); o2.fly("pl", ARC, S[1].t0, 1.1);
 
 const css = `    ${FONTS.serifTa}
     ${FONTS.sansTa}
     ${FONTS.oswald}
 ${REG_CSS}
-    #e-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #16284a 0%, #0b1730 50%, ${K.deep} 86%); }
+    #e-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #33231a 0%, #1d130d 50%, ${K.deep} 86%); }
     .e-bar { position: absolute; left: 0; width: 1920px; height: 104px; background: #000; z-index: 60; }
     #e-bar-t { top: 0; } #e-bar-b { bottom: 0; }
     #e-all { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
