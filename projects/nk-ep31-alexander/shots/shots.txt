@@ -1,0 +1,24 @@
+# EP31 shot list source. clip|line (0-based)|name|look|subject.  Looks and cast: shots/expand.py ({ALEX}, {BOY}, {PHIL}, {MAC}).
+# Rules of this film: illustrations only; no face shown clearly (figures from behind, far away, helmeted or in shadow); battles wide and
+# far, no wounds, no blood; no writing and no map in any picture (maps, battle plans, names and numbers are drawn in code).
+# N01 opening: Babylon, June 323 BC; the soldiers file past
+N01|0|babylon_palace_on_euphrates_dusk|P|the royal palace of ancient Babylon at dusk: high walls of blue glazed brick and crenellated towers standing beside the wide slow Euphrates, date palms along the bank, a few small boats, warm lamplight in the upper windows
+N01|1|soldiers_filing_past_curtained_bed|S|inside a vast dim palace chamber with tall brick columns: a long single file of unarmed soldiers in plain tunics, seen from behind, walking slowly past a low bed with pale curtains at the far end of the room where a figure lies still under a sheet, indistinct in the lamplight
+N01|3|pike_column_marching_across_plain|B|an endless column of infantry carrying very long pikes on their shoulders, marching away from the camera across a dry plain toward a distant range of snow mountains, pack animals beside them, dust rising
+# N02 how we know: the lost books and the five that remain
+N02|1|charred_papyrus_fragments_and_reed_pen|X|a few torn and charred fragments of old papyrus scroll, their surface blank and worn, lying beside a reed pen and an empty clay inkpot
+N02|2|five_old_books_on_stone_shelf|X|five thick old books bound in plain worn leather standing in a row on a stone shelf, a clay oil lamp burning beside them, the spines blank
+# N03 before the count: Philip's Macedon, the pike and the horse
+N03|0|macedonian_plain_horses_below_mountains|P|a wide green plain below dark forested mountains with snow on the highest peak, a herd of horses grazing by a river, one herdsman far away, morning mist
+N03|2|recruits_drilling_with_long_pikes|S|a field outside a timber-walled town: rows of {MAC} drilling, seen from behind, each man holding a pike more than five metres long in both hands, the pikes slanting forward together like a moving fence
+N03|4|cavalry_wedge_charging_in_dust|B|a wedge of horsemen in bronze helmets with long lances charging at full gallop across a dry field, seen from behind and to one side, dust thrown up by the hooves, a dense line of infantry far ahead
+# N04 the boy: birth at Pella, the horse
+N04|0|pella_palace_courtyard_at_dawn|P|the courtyard of a royal house in ancient Macedonia at dawn: a colonnade of plain stone columns around a floor of black and white river pebbles, a woman servant seen from behind carrying a wrapped newborn child toward an open door, swallows under the roof
+N04|4|boy_turning_black_horse_toward_sun|S|a horse market in a dusty field: {BOY} holding the bridle of a tall black stallion and turning its head toward the low sun so that both their long shadows fall behind them, a group of men watching from far away
+N04|1|great_temple_burning_at_night|P|a great marble temple with a forest of tall columns burning at night, flames in the roof timbers and sparks drifting over a harbour town, small figures with water jars far away
+# N05 Aristotle, the regent of sixteen, Chaeronea
+N05|1|teacher_and_boys_in_shaded_grove|S|a shaded grove with stone benches beside a spring under a rock face: an older bearded teacher in a plain cloak, seen from behind, walking with three boys in short tunics, rolled scrolls left on a bench
+N05|1|scroll_case_and_dagger_under_pillow|X|a rolled papyrus scroll in a worn leather case and a short dagger with a bronze hilt lying half under a plain linen pillow on a narrow camp bed
+N05|5|stone_lion_monument_on_quiet_plain|P|a tall stone lion seated upright on a high stone pedestal beside dark cypress trees on a quiet plain with bare hills behind, evening light, nobody there
+# N06 the wedding quarrel; Philip's murder
+N06|5|king_walking_alone_into_theatre|S|the stone entrance passage of an open-air theatre in ancient Macedonia on a bright morning: {PHIL}, in a white cloak, walking alone out of the shadow of the passage into the sunlight, a crowd in white on the tiered seats far beyond, his guards standing well back behind him
