@@ -80,8 +80,8 @@ knowledge a line is: F recorded fact · A the ancient accounts say · D the acco
 - Tyre, January–July 332: island about 800 m to 1 km offshore (narration: "nearly one kilometre"); the mole; the fire ship (Arrian
   2.18–19); 80 Phoenician and 120 Cypriot ships (Arrian 2.20); 8,000 killed (Arrian 2.24); 2,000 crucified on the shore (Diodorus
   17.46, Curtius 4.4; not in Arrian); 30,000 sold (Arrian) or 13,000 (Diodorus); those in the temple of Melqart spared, the king
-  Azemilcus among them. The narration's word for the executions is "கழுவேத்தினார்" (**to check: the Tamil word names impalement; the
-  sources say crucifixion**). Tyre today is joined to the mainland by the sand that gathered on the mole (a tombolo).
+  Azemilcus among them. The narration says "சிலுவையில அறைஞ்சார்" (crucified).
+  Tyre today is joined to the mainland by the sand that gathered on the mole (a tombolo).
 - Darius's offer: 10,000 talents, the land west of the Euphrates, a daughter (Arrian 2.25, placed during the siege; other accounts
   place and word it differently); Parmenion's remark and the reply (Arrian 2.25, Plutarch 29).
 - Gaza: about two months; the mound; a catapult bolt through shield and cuirass into the shoulder; the men killed fighting, women

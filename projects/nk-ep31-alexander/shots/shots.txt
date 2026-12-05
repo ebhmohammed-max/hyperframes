@@ -22,3 +22,10 @@ N05|1|scroll_case_and_dagger_under_pillow|X|a rolled papyrus scroll in a worn le
 N05|5|stone_lion_monument_on_quiet_plain|P|a tall stone lion seated upright on a high stone pedestal beside dark cypress trees on a quiet plain with bare hills behind, evening light, nobody there
 # N06 the wedding quarrel; Philip's murder
 N06|5|king_walking_alone_into_theatre|S|the stone entrance passage of an open-air theatre in ancient Macedonia on a bright morning: {PHIL}, in a white cloak, walking alone out of the shadow of the passage into the sunlight, a crowd in white on the tiered seats far beyond, his guards standing well back behind him
+# N07 year 1: the young king, Corinth, Diogenes
+N07|0|empty_throne_room_with_single_chair|P|a plain royal hall in ancient Macedonia with timber roof beams and painted plaster walls: a single high-backed wooden chair on a low stone platform, a dark red-purple cloak laid over its arm, morning light from a doorway, nobody in the room
+N07|3|philosopher_by_large_clay_jar_in_sun|S|a sunny street corner in an ancient Greek city: an old thin man in a ragged cloak lying on the ground in the sun beside a very large clay storage jar turned on its side, seen from behind; the long shadow of a standing young man in a cloak falls across him, the young man himself out of frame except for his sandalled feet
+# N08 the Danube, Thebes
+N08|0|dugout_boats_crossing_wide_river_night|B|a very wide river at night under a half moon: dozens of rough dug-out log boats and rafts crowded with soldiers and long pikes crossing toward a dark reedy bank, seen from far away and from behind
+N08|3|ruined_city_walls_smoke_at_dawn|P|the broken walls and gate of an ancient Greek city at dawn, thin smoke rising from the roofs behind them, an empty road leading to the gate, crows in the sky, nobody in sight
+N08|4|one_house_standing_among_ruins|P|a single small stone house with a tiled roof and a fig tree by its door standing untouched in a street where every other building is a heap of fallen stone and charred beams, soft evening light, nobody there

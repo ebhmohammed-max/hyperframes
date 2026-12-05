@@ -148,5 +148,55 @@
   "look": "S",
   "file": "EP31_015_N06q05_king_walking_alone_into_theatre.jpg",
   "prompt": "The stone entrance passage of an open-air theatre in ancient Macedonia on a bright morning: a broad, bearded Macedonian king in middle age in a dark cloak, seen only from behind or from far away, his face never visible, in a white cloak, walking alone out of the shadow of the passage into the sunlight, a crowd in white on the tiered seats far beyond, his guards standing well back behind him. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 16,
+  "clip": "N07",
+  "q": 0,
+  "k": 0,
+  "name": "empty_throne_room_with_single_chair",
+  "look": "P",
+  "file": "EP31_016_N07q00_empty_throne_room_with_single_chair.jpg",
+  "prompt": "A plain royal hall in ancient Macedonia with timber roof beams and painted plaster walls: a single high-backed wooden chair on a low stone platform, a dark red-purple cloak laid over its arm, morning light from a doorway, nobody in the room. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 17,
+  "clip": "N07",
+  "q": 3,
+  "k": 0,
+  "name": "philosopher_by_large_clay_jar_in_sun",
+  "look": "S",
+  "file": "EP31_017_N07q03_philosopher_by_large_clay_jar_in_sun.jpg",
+  "prompt": "A sunny street corner in an ancient Greek city: an old thin man in a ragged cloak lying on the ground in the sun beside a very large clay storage jar turned on its side, seen from behind; the long shadow of a standing young man in a cloak falls across him, the young man himself out of frame except for his sandalled feet. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 18,
+  "clip": "N08",
+  "q": 0,
+  "k": 0,
+  "name": "dugout_boats_crossing_wide_river_night",
+  "look": "B",
+  "file": "EP31_018_N08q00_dugout_boats_crossing_wide_river_night.jpg",
+  "prompt": "A very wide river at night under a half moon: dozens of rough dug-out log boats and rafts crowded with soldiers and long pikes crossing toward a dark reedy bank, seen from far away and from behind. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 19,
+  "clip": "N08",
+  "q": 3,
+  "k": 0,
+  "name": "ruined_city_walls_smoke_at_dawn",
+  "look": "P",
+  "file": "EP31_019_N08q03_ruined_city_walls_smoke_at_dawn.jpg",
+  "prompt": "The broken walls and gate of an ancient Greek city at dawn, thin smoke rising from the roofs behind them, an empty road leading to the gate, crows in the sky, nobody in sight. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 20,
+  "clip": "N08",
+  "q": 4,
+  "k": 0,
+  "name": "one_house_standing_among_ruins",
+  "look": "P",
+  "file": "EP31_020_N08q04_one_house_standing_among_ruins.jpg",
+  "prompt": "A single small stone house with a tiled roof and a fig tree by its door standing untouched in a street where every other building is a heap of fallen stone and charred beams, soft evening light, nobody there. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
  }
 ]
