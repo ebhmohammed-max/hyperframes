@@ -1,78 +1,42 @@
-# EP29 shot list source. clip|line (0-based)|name|look|subject.  Looks and cast: shots/expand.py.
-# Rules of this film: no real person by face ({MB} {JN} {MJ} and every other person are invented figures seen from behind); the first peoples
-# never close; no violence; no flags with a visible design; no writing and no map in any picture (maps, flags, quotations are drawn in code).
-# N01 opening: look at the map
-N01|0|island_chain_from_high_above|S|a chain of long green forested islands running away to the horizon across a deep blue open sea, seen from very high above through thin cloud, white surf along the reefs
-N01|3|packed_trunks_on_delhi_verandah|D|a wide stone verandah of a colonial government building stacked with packed steamer trunks, rolled carpets and nailed wooden crates waiting to be shipped away, hard white sunlight on the lawn outside, nobody in view
-N01|5|sealed_folder_and_telegram_forms|X|a tied cardboard folder closed with a red wax seal, lying beside a small pile of blank folded telegram forms and a folded newspaper turned face down
-# N02 the thing claimed: the chain, its peoples, Cholas, Danes
-N02|1|small_forest_islands_and_reefs|S|a low aerial view over dozens of small uninhabited forested islands and bare rocks scattered across shallow turquoise reefs and dark blue channels, no boats, no buildings
-N02|2|wide_channel_one_steamer|S|a wide empty channel of dark blue sea between two low island silhouettes far apart on the horizon, a single old cargo steamer with one funnel very small in the middle distance trailing smoke
-N02|4|canoes_on_forest_beach|S|two long outrigger dugout canoes drawn up on a white beach under dense rain forest, fishing spears and coils of fibre rope leaning against a hull, nobody in view, early morning light through the trees
-N02|5|chola_fleet_under_sail|A|a fleet of eleventh-century South Indian wooden sailing ships with tall square sails of woven matting crossing an open sea under monsoon cloud, oarsmen and soldiers small and far away on the decks
-N02|6|danish_post_on_jungle_beach|A|an eighteenth-century European trading post on a jungle beach in the tropics: a rough timber palisade, a thatched storehouse, barrels and a small boat on the sand, a two-masted wooden ship at anchor in the bay, a few small figures in tricorn hats far away
-# N03 the penal settlement
-N03|0|survey_ship_in_forest_harbour|A|a two-masted wooden survey ship of 1789 at anchor in a deep sheltered natural harbour ringed by steep forested hills, a ship's boat with oarsmen rowing towards an empty shore
-N03|3|convicts_wading_ashore_from_behind|C|a line of invented convicts in rough white cotton with iron rings at the ankles, seen strictly from behind, wading from longboats through shallow water towards a wall of jungle, the long shadow of an anchored ship lying across the water beside them
-N03|4|bows_at_forest_edge_facing_stockade|C|seen from inside dark foliage at the edge of a forest: the tips of several long wooden bows held upright in the near foreground, and beyond a wide clearing of tree stumps a timber stockade with a few tiny figures in red coats far away
-N03|5|jetty_at_nightfall_torches|C|a long stone jetty at nightfall in 1872: two torch bearers seen from behind lighting the way, an invented tall heavy man in a dark frock coat seen strictly from behind walking between them towards a steam launch waiting at the end of the jetty, black water and jungle hills around
-N03|7|barracks_rows_under_watchtower|C|long rows of low timber convict barracks with palm-thatch roofs under a wooden watchtower in heavy monsoon rain, an armed sentry on the tower seen only as a small silhouette
-# N04 the Cellular Jail
-N04|0|jail_wings_from_central_tower|C|looking down from a central watchtower along two long three-storey red brick prison wings that spread outward like the spokes of a wheel, rows of arched verandahs on every floor, coconut palms and the sea beyond, about 1910
-N04|1|corridor_of_cell_doors|C|a long arcaded prison corridor with an endless row of identical narrow cell doors of iron bars on one side and open arches on the other, tropical sunlight slanting across the floor, nobody in view
-N04|2|black_sea_from_stern_rail|C|the black night sea seen from the stern rail of a steamship, a faint pale wake running back into darkness, no land and no light anywhere
-N04|4|oil_press_in_brick_shed|C|a heavy wooden oil press with a long turning beam in a brick shed, a heap of coconut husks and a wooden mallet beside it, one invented prisoner in coarse cotton seen strictly from behind leaning his whole weight on the beam
-N04|5|untouched_bowls_outside_cells|C|a row of iron bowls of rice left untouched on the stone floor outside closed barred cell doors, one after another down a corridor, low light
-# N05 the Japanese years
-N05|0|warships_off_empty_jetty_dawn|W|grey warships lying off a small tropical harbour at dawn in 1942, several landing boats heading for an empty wooden jetty, shuttered bungalows on the hill behind, nobody on the shore
-N05|2|crowd_from_behind_under_flagpole|W|a crowd of islanders in white seen strictly from behind on an open sports ground beside the sea in 1943, all looking up at a tall flagpole whose flag is only a dark backlit shape against a bright sky, an invented man in a military cap and uniform seen strictly from behind standing alone at the foot of the pole
-N05|4|truck_headlights_at_dark_village|W|a military lorry standing with its headlights on at the edge of a dark village of thatched houses at night, every door and shutter closed, nobody in view, mist in the beams
-N05|6|officer_from_behind_at_wall_chart|W|{MB} standing with hands clasped behind his back before a huge wall chart of sea and coastlines stuck with small coloured pins, the chart showing only painted shapes of land and water, a ceiling fan above
-N05|7|jail_gate_standing_open|C|the arched main gate of a large red brick prison standing wide open in 1945, the courtyard beyond empty, weeds between the paving stones, a rusted padlock hanging loose on the gate
-# N06 the first claim: Britain
-N06|1|committee_room_long_table|L|a panelled committee room with a long table set with blotters, water carafes and stacks of typed drafts seen at a low angle so the typing is only a grey blur, the chairs pushed back and empty
-N06|3|locked_red_dispatch_box|X|a red leather dispatch box with brass corners, closed and locked, a small key on a ribbon lying beside it
-N06|4|three_service_caps_on_table|L|three officers' peaked caps, one navy blue, one khaki, one air-force blue, laid side by side on a polished table beside a rolled chart and a pair of brass dividers
-N06|7|barren_rock_harbour_aden|A|a barren volcanic harbour on the Arabian coast in the 1930s: bare brown crags above a bay with cargo steamers at anchor and wooden dhows under sail, white flat-roofed houses along the shore
-# N07 the leak and the Viceroy
-N07|0|newspaper_bundles_at_dawn|D|bundles of newspapers tied with string thrown on a city pavement at dawn, the print too small and blurred to read, an invented newsboy seen strictly from behind loading a bundle on a bicycle
-N07|3|staff_hands_dividers_on_chart|L|a pair of brass dividers being walked across a large chart of pale blue sea with small green island shapes; only two hands and uniform cuffs enter the frame; no person's face or head anywhere
-N07|4|viceroy_from_behind_at_window|D|{MB} standing at a tall window of a red sandstone palace study, holding a few typed pages low at his side, white summer glare outside, a ceiling fan turning
-N07|5|vast_crowd_from_behind_street|D|a vast crowd filling a wide city street from side to side, seen from behind and from above, white caps, turbans and bare heads as far as the eye can see, dust in the evening light
-N07|8|three_officers_from_behind_corridor|L|three invented senior officers of the navy, army and air force in long greatcoats seen strictly from behind walking away side by side down a long marble corridor
-# N08 the second claim: Pakistan
-N08|2|steamer_rounding_rocky_cape|S|an old cargo steamer with one tall funnel ploughing through a heavy swell past a rocky southern cape where three seas meet, spray over the bow, the land bare and low
-N08|3|coaling_wharf_coal_heaps|A|a coaling wharf in an eastern port in the 1940s: black heaps of coal, round oil tanks behind, a steamer alongside, a line of labourers with baskets seen from behind and far away
-N08|5|assembly_chamber_empty_benches|D|a great round assembly chamber with curved rows of empty wooden benches and desks under a high dome, ceiling fans on long rods, sunlight in shafts, nobody in view
-N08|7|river_port_country_boats|D|a wide muddy river port in Bengal in 1947 crowded with wooden country boats with curved bamboo roofs, bales of jute stacked on the bank, a small steamer in mid-stream
-# N09 the telegram
-N09|1|parliament_benches_from_gallery|L|rows of long green leather benches facing each other across a narrow floor in a temporary parliamentary chamber, seen from the gallery, empty, a carved wooden chair at the far end
-N09|2|man_in_suit_from_behind_night_desk|D|{MJ} sitting very upright at a desk under a single lamp late at night, writing on a telegram form, a monocle and a cigarette case on the desk, the room dark behind him
-N09|5|three_papers_on_baize_table|X|three separate sheets of blank paper lying well apart on a dark green baize table under one hanging lamp, a fourth place at the table left empty
-# N10 the reply: India
-N10|1|man_in_white_cap_from_behind_writing|D|{JN} writing at a desk piled with files and books in a whitewashed room in the early morning, a rose in a small glass on the desk, a window open on a garden
-N10|2|stack_of_census_ledgers|X|a stack of thick cloth-bound ledgers with worn corners, a steel pen and an inkwell beside them, one ledger open to ruled columns too fine to read
-N10|4|gothic_high_court_building|D|a large red brick Gothic court building with a tall central tower and long arcades in an eastern Indian city in the 1940s, trams and hand-pulled rickshaws small in the street below
-# N11 the outcome
-N11|2|parchment_roll_with_wax_seal|X|a roll of parchment tied with ribbon and closed with a large round wax seal, lying on a dark table beside a silver inkstand
-N11|3|two_men_from_behind_garden_path|D|{MB} and {JN} both walking slowly side by side away from the camera along a straight path in a formal garden of fountains and clipped hedges in the evening
-N11|7|great_harbour_grey_warships|W|a great natural harbour ringed by green hills with grey warships lying at anchor, seen from a hill above in clear morning light, about 1947
-N11|8|island_harbour_town_dawn_1947|D|dawn over a small island harbour town of tin roofs and palms in 1947, townspeople in white seen strictly from behind gathered along a jetty facing the rising sun
-# N12 two stories that travel with this one
-N12|1|coral_atoll_lagoon|S|a low coral atoll in a different, calmer sea: a ring of white sand and leaning coconut palms round a turquoise lagoon, a few thatched boat sheds and wooden sailing boats pulled up on the beach, nobody close
-N12|3|two_tiny_islands_lighthouse|S|two tiny flat wooded islands in a grey swell, a white lighthouse tower standing on one of them, sea birds, no ship in sight
-N12|4|shelves_of_old_registers|X|tall wooden shelves packed with old bound registers and tied bundles of files in a record room, dust in a shaft of light, a ladder leaning on the shelves
-# N13 after 1947: little land, much sea
-N13|2|fishing_boats_open_ocean|M|a few small fishing trawlers hauling nets far out on a deep blue ocean under towering cloud, sea birds wheeling, no land in sight
-N13|4|tankers_queue_in_strait|M|a long line of huge oil tankers and container ships, one behind another, passing through a hazy narrow strait between two low coasts at sunrise, seen from high above
-N13|5|warship_at_island_jetty_today|M|a modern grey warship alongside a concrete jetty at a tropical island base, a grey maritime patrol aircraft passing low overhead, forested hills behind, no markings readable
-N13|8|jail_three_wings_today_dusk|M|a restored three-storey colonial brick prison with a central tower and three long wings round a lawn at dusk, warm lamps along the arcades, a few visitors seen strictly from behind standing on the lawn
-# N14 the fourth party
-N14|2|rainforest_interior_light_shaft|S|deep inside an old tropical rain forest: giant buttressed trunks, hanging creepers and one shaft of light falling on a narrow foot track, nobody in view
-N14|3|old_canoe_rotting_on_shore|S|an old dugout canoe lying half buried and rotting in sand above the tide line under mangroves, grass growing through its hull
-N14|4|round_huts_on_stilts_beach|S|a small village of round beehive-shaped thatched huts raised high on wooden stilts along a palm beach, outrigger canoes below them, a few people very small and far away
-N14|6|small_forest_island_from_far|S|a small flat island covered edge to edge in dense forest and ringed by a pale reef and breaking surf, seen from a boat far offshore, nobody visible
-N14|7|far_silhouettes_on_beach_ship_passing|S|a few tiny dark silhouettes of people standing on a far beach at sunset, seen from very far away across the water, while the smoke of a ship passes along the horizon
-# N15 closing
-N15|2|three_shadows_across_island_sheet|X|the long shadows of three standing people falling from three sides across a large sheet of pale blue paper painted only with a line of small green island shapes, on a table under one lamp
-N15|5|island_chain_at_sunset|S|the same chain of long forested islands seen from high above at sunset, the sea turned gold, the islands dark, cloud shadows moving across the water
+# EP30 shot list source. clip|line (0-based)|name|look|subject.  Looks: shots/expand.py.
+# Rules of this film: illustrations only; aircraft without markings; every person invented and seen from behind or far away; no accident;
+# no writing and no map in any picture (maps, routes, distances are drawn in code).
+# N01 opening: the passenger and the seat-back map
+N01|0|airliner_climbing_from_coastal_airport|J|a white twin-engine wide-body airliner climbing just after take-off over a hazy coastal city and a pale beach, seen from the side at a distance, landing gear retracting
+N01|0|passenger_from_behind_seatback_screen|J|inside an airliner cabin, looking over the shoulder of a seated passenger from behind at a small seat-back screen glowing soft blue and completely out of focus, window light along the seat rows
+N01|2|empty_ocean_from_cabin_window|J|the view from an airliner cabin window: the wing tip and below it an endless empty dark blue ocean with small scattered clouds to the horizon
+# N02 place 1: the gate; the flat map and the string
+N02|0|airliner_at_gate_midday|J|a white twin-engine wide-body airliner parked at an airport gate with the boarding bridge attached and baggage carts beside it, midday sun, heat haze on the apron, seen from ground level in front of the nose
+N02|2|brass_dividers_compass_plain_globe|X|a pair of old brass dividers, a brass ship's compass and a small antique globe whose surface is plain worn parchment without any drawing, on a dark wooden table
+N02|2|helmsman_from_behind_sailing_ship|H|the sixteenth century: a helmsman seen from behind holding the tiller of a wooden sailing ship, a small binnacle compass beside him, an open sea horizon at dawn ahead
+N02|4|string_pulled_tight_on_plain_globe|X|two hands holding a thin white string pulled tight across the curved surface of a plain smooth pale blue globe without any drawing, the string making a clean arc over the upper part of the sphere
+# N03 place 2: leaving the coast; two engines, the 60-minute rule
+N03|0|airliner_from_above_over_open_ocean|J|a white twin-engine airliner seen from high above, small against a vast dark blue ocean with a thin line of cloud, flying from right to left
+N03|0|coastline_receding_behind_wing|J|from an airliner window looking back along the wing: a long mountainous coastline fading into haze behind, open ocean below and ahead
+N03|1|engine_under_wing_from_window|J|a large turbofan engine hanging under the wing of an airliner in flight seen from a cabin window, sunlight on the round nacelle, ocean far below
+N03|2|fifties_twin_propeller_airliner_on_apron|H|the early nineteen-fifties: a polished bare-metal twin-engine propeller airliner standing on a concrete apron, one ground crewman in overalls seen from behind walking toward it
+# N04 120, 180, 370 minutes
+N04|0|turbofan_fan_blades_in_hangar|J|the front of a large modern turbofan engine in a maintenance hangar, the curved fan blades and the spinner filling the frame, a mechanic seen from behind far to one side
+N04|0|twinjet_above_atlantic_cloud|H|the nineteen-eighties: a twin-engine wide-body jet airliner in plain white cruising above a solid deck of cloud at sunrise, seen from slightly above and behind
+N04|3|two_pilots_from_behind_ocean_ahead|J|an airliner cockpit seen from behind the two seats, the two pilots as dark silhouettes from behind, the instrument panel dim and out of focus, bright ocean and cloud through the windscreen
+N04|3|lonely_island_runway_from_air|O|a single long runway on a small flat island in the middle of an empty ocean, seen from the air on approach, surf around the shore
+# N05 place 3: the top of the arc; the nearest runways; Midway
+N05|0|volcanic_island_chain_in_mist|O|a chain of treeless volcanic islands with snow-streaked cones rising out of a cold grey sea, low mist around their shores, seen from high above
+N05|3|coral_atoll_with_one_runway|O|a small low coral atoll with white beaches and a turquoise lagoon, one long old concrete runway crossing it from end to end, a few low buildings, seen from the air
+N05|3|seabirds_on_cracked_runway|O|large white seabirds with dark wings standing and nesting along the edge of an old cracked concrete runway on a flat island, grass growing in the cracks, the sea beyond
+N05|4|weathered_hangar_beside_runway|O|an old weathered wartime hangar and a small empty control tower beside a quiet runway on a low island, palm trees bent by the wind, nobody in view
+# N06 place 4: the jet stream
+N06|0|cirrus_streaks_at_high_altitude|O|long parallel streaks of thin cirrus cloud racing across a dark blue high-altitude sky above a lower cloud deck, seen from an aircraft, the curve of the horizon just visible
+N06|2|balloon_release_near_snow_cone_mountain|H|the nineteen-twenties in Japan: a man in a dark coat seen from behind releasing a small white weather balloon in a field beside a wooden observatory hut, a brass theodolite on a tripod next to him, a snow-capped conical mountain far in the distance
+N06|3|fifties_four_propeller_airliner_above_cloud|H|the early nineteen-fifties: a large double-deck four-engine propeller airliner in bare metal flying above towering clouds at dusk
+# N07 against the wind and with it; the daily tracks; Air India 2016
+N07|2|controllers_from_behind_dark_room|J|an air traffic control room at night: two controllers seen from behind at wide consoles, their screens glowing green and blue with soft out-of-focus shapes, nothing readable
+N07|2|contrails_over_ocean_at_dusk|O|several long parallel contrails stretching to the horizon over a darkening ocean at dusk, seen from above the clouds
+# N08 place 5: the descent; the flights that do cross
+N08|0|coast_of_japan_at_dawn_from_air|J|descending toward a green mountainous coast with a fringe of surf at dawn, seen through an airliner window past the wing, low sun on the sea
+N08|0|wing_flaps_extended_in_cloud|J|an airliner wing with its flaps extended passing through thin cloud during descent, seen from a cabin window
+N08|5|twinjet_over_dark_southern_sea_moon|J|a white twin-engine airliner very small above a vast dark southern ocean at night, a low moon laying a path of light on the water
+# N09 landing
+N09|0|earth_from_orbit_all_ocean|O|the Earth seen from space on the side that is almost entirely blue ocean, swirls of white cloud, only thin slivers of land at the edges, black sky around it
+N09|2|main_wheels_touching_runway|J|the main landing gear of a wide-body airliner touching down on a runway, a puff of white tyre smoke, low sun, seen from the side at ground level
+N09|2|hand_switching_off_seatback_screen|J|a passenger's hand reaching toward a small seat-back screen that has just gone dark, cabin lights coming on, seen from behind over the shoulder

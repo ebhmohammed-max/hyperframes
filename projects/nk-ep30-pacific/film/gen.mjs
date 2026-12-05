@@ -1,4 +1,4 @@
-// EP29 film generator (from EP28; the look is this film's own: sea-chart teal and brass, part cards in the colour of the party heard, plates from film/reg.mjs): one narration clip → one HyperFrames composition in film/Nxx/.   node film/gen.mjs N01 [N02 …]
+// EP30 film generator (from EP30; the look is this film's own: night-sky navy and amber, place cards with the route and the aircraft's position, plates from film/reg.mjs): one narration clip → one HyperFrames composition in film/Nxx/.   node film/gen.mjs N01 [N02 …]
 //   node film/gen.mjs N01            → film/N01/ (index.html + compositions/pic|cap|ovl.html)
 //   node film/gen.mjs N01 --to 5     → only lines q00..q05 (preview), fades out after the last one
 // Inputs: script/lines.json, narration/align.json, shots/prompts.json, script/script.mjs.
@@ -59,13 +59,12 @@ const MOVES = [
 
 // Hook effects, per hook clip: [line q, effect, volume, where: "start" | "last" (last sentence of the line) | sentence number]
 const HOOK_FX = {
-  // EP29 opening: "1947." lands on a low hit; a riser under the last sentence (the fourth party)
-  N01: [[3, "impact-bass-2", 0.18, "start"], [6, "riser", 0.1, "last"]],
+  // EP30 opening: the popular answer lands on a low hit; a riser under the last sentence (five places)
+  N01: [[2, "impact-bass-2", 0.16, 2], [4, "riser", 0.1, "last"]],
 };
-// Object card pictures: the object of the chapter (shot names from shots/shots.txt), keyed by the clip
-const CARD_BG = { N02: "island_chain_from_high_above", N06: "three_service_caps_on_table", N08: "steamer_rounding_rocky_cape", N10: "man_in_white_cap_from_behind_writing", N11: "parchment_roll_with_wax_seal", N13: "tankers_queue_in_strait", N14: "canoes_on_forest_beach" };
-// Part cards take the colour of the party heard: Britain red, Pakistan green, India saffron; the other parts brass.
-const PARTY = { N06: "#e2695b", N08: "#4fbf8b", N10: "#f2a444" };
+// Place card pictures (shot names from shots/shots.txt), keyed by the clip
+const CARD_BG = { N02: "airliner_at_gate_midday", N03: "airliner_from_above_over_open_ocean", N05: "volcanic_island_chain_in_mist", N06: "cirrus_streaks_at_high_altitude", N08: "coast_of_japan_at_dawn_from_air" };
+const FRAC = [0, 0.25, 0.5, 0.66, 0.9]; // the five places as fractions of the way; the card shows the route right to left, as on the map (Los Angeles in the east)
 // EP23: a picture held longer than HOLD seconds is shown as two or three shots (wide, then closer crops), cut at pauses
 const HOLD = 9.5;
 // EP23, second review ("make it feel like a film"): the picture runs in a 2.2:1 widescreen frame. Black bars of BAR px top and bottom;
@@ -176,7 +175,7 @@ export function build(cid, opt = {}) {
   // chapter card
   let cardCss = "", cardHtml = "", cardJs = "";
   if (hasCard) {
-    const PC = PARTY[cid] || "#e6c067";
+    const PC = "#ffc45e"; // every place card is amber
     const bgName = CARD_BG[cid], bgOk = bgName && hasShot(bgName) && existsSync(join(ROOT, "out/img", plateOf(bgName) + ".jpg"));
     const KB = bgOk ? cardBg(plateOf(bgName), CARD) : { css: "", html: "", js: "" };
     const tl_ = [...clip.title].length, no = Number(clip.sec.split(" ")[0]);
@@ -184,24 +183,31 @@ export function build(cid, opt = {}) {
     ${FONTS.sansTa}
     ${FONTS.oswald}
     #k-card { position: absolute; inset: 0; z-index: 80; }
-    #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 46%, #11485b 0%, #04121a 80%); }
-    #k-fr { position: absolute; left: 150px; top: 290px; width: 800px; height: 450px; box-sizing: border-box; border: 3px solid ${PC}; box-shadow: 0 18px 60px rgba(0,0,0,0.7); overflow: hidden; opacity: 0; background: #0a2a38; }
+    #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 46%, #16284a 0%, #050a16 80%); }
+    #k-fr { position: absolute; left: 150px; top: 290px; width: 800px; height: 450px; box-sizing: border-box; border: 3px solid ${PC}; box-shadow: 0 18px 60px rgba(0,0,0,0.7); overflow: hidden; opacity: 0; background: #0b1730; }
     #k-fr img { position: absolute; left: 0; top: 0; width: 794px; height: 444px; object-fit: cover; }
-    #k-note { position: absolute; left: 150px; top: 752px; width: 800px; font: 500 24px/1.5 "NK Sans Tamil", sans-serif; color: rgba(242,234,214,0.7); white-space: nowrap; opacity: 0; }
+    #k-note { position: absolute; left: 150px; top: 752px; width: 800px; font: 500 24px/1.5 "NK Sans Tamil", sans-serif; color: rgba(238,242,248,0.7); white-space: nowrap; opacity: 0; }
     #k-col { position: absolute; left: 1030px; top: 290px; width: 770px; height: 450px; }
     #k-num { position: absolute; left: 0; top: 0; width: 770px; font: 600 40px/1.4 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.04em; color: ${PC}; white-space: nowrap; opacity: 0; }
-    .k-pip { position: absolute; top: 72px; width: 34px; height: 34px; box-sizing: border-box; border: 2px solid rgba(230,192,103,0.7); opacity: 0; }
+    #k-line { position: absolute; left: 0; top: 91px; width: 770px; height: 2px; background: rgba(255,196,94,0.5); transform-origin: 100% 50%; }
+    .k-pip { position: absolute; top: 80px; width: 24px; height: 24px; border-radius: 50%; box-sizing: border-box; border: 2px solid rgba(255,196,94,0.8); background: #0b1730; opacity: 0; }
     .k-pip.k-on { background: ${PC}; }
-    #k-title { position: absolute; left: 0; top: 136px; width: 770px; height: 200px; display: flex; align-items: center; font: 700 ${tl_ <= 14 ? 88 : tl_ <= 20 ? 70 : 60}px/1.35 "NK Serif Tamil", serif; color: #f2ead6; text-wrap: balance; opacity: 0; }
-    #k-rule { position: absolute; left: 0; top: 356px; width: 770px; height: 1px; background: ${PC}; opacity: 0.7; transform-origin: 0% 50%; }
-    #k-stamp { position: absolute; left: 0; top: 374px; width: 770px; font: 500 33px/1.5 "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }`;
+    .k-end { position: absolute; top: 106px; font: 500 21px/1.4 "NK Sans Tamil", sans-serif; color: rgba(238,242,248,0.6); white-space: nowrap; opacity: 0; }
+    #k-pl { position: absolute; top: 44px; width: 40px; height: 40px; opacity: 0; }
+    #k-title { position: absolute; left: 0; top: 150px; width: 770px; height: 200px; display: flex; align-items: center; font: 700 ${tl_ <= 14 ? 88 : tl_ <= 20 ? 70 : 60}px/1.35 "NK Serif Tamil", serif; color: #eef2f8; text-wrap: balance; opacity: 0; }
+    #k-rule { position: absolute; left: 0; top: 366px; width: 770px; height: 1px; background: ${PC}; opacity: 0.7; transform-origin: 0% 50%; }
+    #k-stamp { position: absolute; left: 0; top: 382px; width: 770px; font: 500 33px/1.5 "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }`;
     cardHtml = `    <div id="k-card" class="clip" data-start="0" data-duration="${r(CARD + 0.5)}" data-track-index="4">
       <div id="k-bg"></div>
 ${KB.html}      <div id="k-fr">${bgOk ? `<img src="assets/plates/${plateOf(bgName)}.jpg" alt="" />` : ""}</div>
-      <div id="k-note">விளக்கப் படம் · அந்த காலத்து புகைப்படம் அல்ல</div>
+      <div id="k-note">விளக்கப் படம் · உண்மையான விமானத்தின் புகைப்படம் அல்ல</div>
       <div id="k-col">
-        <div id="k-num">பகுதி ${no} / 7</div>
-${Array.from({ length: 7 }, (_, i) => `        <div id="k-p${i}" class="k-pip${i < no ? " k-on" : ""}" style="left:${i * 46}px"></div>`).join("\n")}
+        <div id="k-num">இடம் ${no} / 5</div>
+        <div id="k-line"></div>
+${FRAC.map((f, i) => `        <div id="k-p${i}" class="k-pip${i < no ? " k-on" : ""}" style="left:${Math.round((1 - f) * 746)}px"></div>`).join("\n")}
+        <div id="k-pl" style="left:${Math.round((1 - FRAC[no - 1]) * 746) - 8}px"><svg width="40" height="40" viewBox="-20 -20 40 40"><path transform="rotate(-90)" d="M0 -17L3.2 -5L17 4L17 7.5L3.2 3.5L2.4 11L7 14.5L7 17L0 15L-7 17L-7 14.5L-2.4 11L-3.2 3.5L-17 7.5L-17 4L-3.2 -5Z" fill="#ffffff"/></svg></div>
+        <div id="k-e0" class="k-end" style="right:0">லாஸ் ஏஞ்சலஸ்</div>
+        <div id="k-e1" class="k-end" style="left:0">டோக்கியோ</div>
         <div id="k-title">${esc(clip.title)}</div>
         <div id="k-rule"></div>
         <div id="k-stamp">${esc(clip.stamp || "")}</div>
@@ -209,7 +215,10 @@ ${Array.from({ length: 7 }, (_, i) => `        <div id="k-p${i}" class="k-pip${i
     </div>\n`;
     cardJs = KB.js + `      tl.fromTo("#k-fr", { opacity: 0, scale: 1.05 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 0.1);
       tl.fromTo("#k-num", { opacity: 0, x: -14 }, { opacity: 1, x: 0, duration: 0.35, ease: "power2.out" }, 0.4);
-      tl.fromTo(".k-pip", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.2, stagger: 0.05, ease: "power2.out" }, 0.55);
+      tl.fromTo("#k-line", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power2.out" }, 0.45);
+      tl.fromTo(".k-pip", { opacity: 0 }, { opacity: 1, duration: 0.2, stagger: -0.06, ease: "power2.out" }, 0.55);
+      tl.fromTo(".k-end", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.out" }, 0.7);
+      tl.fromTo("#k-pl", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.6, ease: "power2.out" }, 0.8);
       tl.fromTo("#k-title", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.9);
       tl.fromTo("#k-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, 1.2);
       tl.fromTo("#k-stamp", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.4);
@@ -337,11 +346,11 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
     css: `    ${FONTS.sansTa}
     ${FONTS.oswald}${sCss}
     .o-tag { position: absolute; left: 64px; top: 21px; width: 680px; height: 64px; }
-    .o-in { opacity: 0; display: inline-flex; align-items: center; gap: 14px; padding: 7px 24px 7px 16px; background: #0b2f3c; border: 1.5px solid rgba(230,192,103,0.8); }
-    .o-dot { width: 12px; height: 12px; background: #e6c067; transform: rotate(45deg); }
+    .o-in { opacity: 0; display: inline-flex; align-items: center; gap: 14px; padding: 7px 24px 7px 16px; background: #0d1c38; border: 1.5px solid rgba(255,196,94,0.8); }
+    .o-dot { width: 12px; height: 12px; background: #ffc45e; transform: rotate(45deg); }
     .o-no { font: 600 34px/1.2 "NK Oswald", sans-serif; color: ${C.gold}; letter-spacing: 0.02em; padding-right: 14px; border-right: 1.5px solid rgba(243,212,138,0.45); white-space: nowrap; }
     .o-of { font-size: 24px; color: rgba(243,212,138,0.7); }
-    .o-tx { font: 600 30px/1.4 "NK Sans Tamil", sans-serif; color: #f2ead6; white-space: nowrap; }`,
+    .o-tx { font: 600 30px/1.4 "NK Sans Tamil", sans-serif; color: #eef2f8; white-space: nowrap; }`,
     html: (oHtml || `    <div id="g0" class="o-tag clip" data-start="0" data-duration="0.1" data-track-index="1"></div>\n`) + sHtml, js: oJs + sJs,
   });
 
@@ -363,13 +372,13 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
   // ── write
   const dir = join(ROOT, "film", cid);
   mkdirSync(join(dir, "compositions"), { recursive: true });
-  writeFileSync(join(dir, "index.html"), index({ title: `EP29 ${cid} ${clip.slug}`, dur: D, bg: "#000", hosts: [{ id: "pic" }, { id: "gfx" }, { id: "ovl" }, { id: "cap", kind: "captions" }], audio }));
+  writeFileSync(join(dir, "index.html"), index({ title: `EP30 ${cid} ${clip.slug}`, dur: D, bg: "#000", hosts: [{ id: "pic" }, { id: "gfx" }, { id: "ovl" }, { id: "cap", kind: "captions" }], audio }));
   writeFileSync(join(dir, "compositions/pic.html"), pic);
   writeFileSync(join(dir, "compositions/gfx.html"), gfx);
   writeFileSync(join(dir, "compositions/cap.html"), cap);
   writeFileSync(join(dir, "compositions/ovl.html"), ovl);
   writeFileSync(join(dir, "hyperframes.json"), JSON.stringify({ $schema: "https://hyperframes.heygen.com/schema/hyperframes.json", registry: "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry", paths: { blocks: "compositions", components: "compositions/components", assets: "assets" }, media: { autoProxy: true } }, null, 2) + "\n");
-  writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: `nk-ep29-${cid}`, name: `EP29 ${cid}`, createdAt: "2026-11-21T09:00:00.000Z" }, null, 2) + "\n");
+  writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: `nk-ep30-${cid}`, name: `EP30 ${cid}`, createdAt: "2026-11-21T09:00:00.000Z" }, null, 2) + "\n");
   const link = join(dir, "assets");
   rmSync(link, { recursive: true, force: true });
   symlinkSync("../../shared", link);
@@ -378,7 +387,7 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
 }
 
 // Captions that would wrap to three lines at 52 px (seen on rendered frames or stills): set in 45 px.
-const SMALLCAP = { N08: ["c6"] };
+const SMALLCAP = {};
 const args = process.argv.slice(2);
 if (args.length) {
   const to = args.includes("--to") ? Number(args[args.indexOf("--to") + 1]) : null;

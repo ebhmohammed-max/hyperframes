@@ -90,3 +90,22 @@ stretched-latitude formula. A real flight is longer than the great circle (depar
 2. The 2026 Midway notice (section 4).
 3. The ANA times and the daily tracks (section 5).
 4. Pronunciation in the narration of: மெர்க்கேட்டர், அலூஷியன், ஷெம்யா, ஈடாப்ஸ், வசாபுரோ ஓயிஷி, புவனஸ் ஐரிஸ்.
+
+## 9. On the plates, not spoken
+
+These appear in the code-drawn plates only. They are marked on the plate as "விளக்க வரைபடம்" (explanatory map) or "குறியீட்டு வரைபடம்"
+(symbolic map) where they are not measured.
+
+- **Range circles (N03, N04).** Drawn round ten airfields of today (Los Angeles, San Francisco, Seattle, Anchorage, Cold Bay, Shemya,
+  Sapporo, Tokyo Narita, Honolulu, Midway) with a one-engine speed of about 740 km/h (about 400 nautical miles in 60 minutes, the
+  figure usually given for the 60-minute rule). The real distance depends on the aircraft type and on the airline's approval. The
+  airfields of 1953 were not the same as today's; the plate says "explanatory map".
+- **The point farthest from land (N08).** Point Nemo, 48.9°S 123.4°W, about 2,700 km from the nearest land (usually given as 2,688 km).
+  The narration says only that this point is in the South Pacific.
+- **Wind band and the two tracks (N06, N07).** Symbolic. The band is drawn along about 31°N to 44°N; the real jet stream moves every
+  day. The westbound track is drawn a little north of the great circle and the eastbound one south of it, inside the band.
+- **Delhi–San Francisco (N07).** The two routes are symbolic lines through a few way points. The figures on the plate (13,900 km,
+  15,300 km, about 1,400 km more, nearly 2 hours less) are the airline's, as reported in October 2016; our own great-circle figure is
+  in section 1.
+- **Coastlines.** Natural Earth 1:50m land (public domain), through the npm package `world-atlas` 2.0.2, simplified
+  (`film/land50.json`). The globe is an orthographic view and the flat map a Mercator projection, both computed in `film/reg.mjs`.
