@@ -92,7 +92,7 @@ come from pages that cite them. List a source only if you have opened it yoursel
   captions that name the men (N09 at about 11:50, N10 at about 12:40, N11 at about 14:35). Look at those three places and decide;
   remaking them means rendering N09, N10 and N11 again and joining again. See `shots/CAST.md`.
 - **Small flaws left in:**
-  - 032: a modern fire extinguisher on a corridor wall of 1947 (N07, about 9:35).
+  - 032: a modern fire extinguisher on a corridor wall of 1947 (N07, about 9:50).
   - 037: two men in hats in the gallery of a chamber the script calls empty (N09).
   - 042: small figures walk towards the camera in front of the court building; the faces are a few pixels (N10).
   - 050: the trawler picture has harder contrast than the rest and looks more painted (N13, about 17:20).
