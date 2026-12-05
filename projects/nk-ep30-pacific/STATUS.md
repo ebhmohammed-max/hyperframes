@@ -31,14 +31,21 @@ Never Fly Directly Over the Pacific Ocean", about 8–10 minutes. Started 5 Dec 
 
 ## Clips
 
-| Clip | Length s | Pictures | State |
-| --- | --- | --- | --- |
-| N01 | 52.6 | 001–003 | generated |
-| TITLE | 9 | none (code) | generated |
-| N02 | 85.9 | 004–007 | generated |
-| N03 | 41.2 | 008–011 | waits for picture 011 |
-| N04–N09 | | 012–030 | wait for pictures |
-| END | 11 | none (code) | generated |
+Rendered clips are in `out/renders/` (not in git) and in the Drive folder `clips_work`.
+
+| Clip | Length s | Pictures | State | Drive id |
+| --- | --- | --- | --- | --- |
+| N01 | 52.57 | 001–003 | rendered, frames checked | `1U9pU_06RsY5q1Cpmt07ooI07BbK__3s6` |
+| TITLE | 9.00 | none (code) | rendered, frames checked | `18gsegWW9tfK0SyVE0Z6pF91FiDsBsqND` |
+| N02 | 85.90 | 004–007 | rendered, frames checked | `1kG-Al7KciYgM8fnbTE6aSNpOVjL_0hZN` |
+| N03 | 41.2 | 008–011 | waits for picture 011 | |
+| N04–N09 | | 012–030 | wait for pictures | |
+| END | 11.00 | none (code) | rendered, frames checked | `1VGT9dWcQv8-tDb_pAcbiZxBokilfOHGt` |
+
+Render time: about 4 s of work per film second (N01 219 s, N02 339 s). Loudness before the join: N01 -17.5 LUFS, N02 -16.4 LUFS
+(`tools/join.sh` adds the gain and the limiter).
+
+Known small points, left as they are: the bar plate of N02 line 5 is empty for about 1.5 s before its first row arrives.
 
 ## Drive
 
