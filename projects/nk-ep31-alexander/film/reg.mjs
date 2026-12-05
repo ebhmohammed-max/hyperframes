@@ -195,7 +195,7 @@ const B = {
   map(id, [view, S], T, a0) {
     const V = VIEWS[view]; if (!V) throw new Error("no map view named " + view);
     const o = stage(id, merc(V[0], V[1], V[2], 1552, 556, id, V[1] > 40 ? 10 : 5), 44, 92);
-    const at = (t, k = 0) => (t == null ? a0 + 0.2 : T(t, k));
+    const at = (t, k = 0) => (t == null ? a0 + 0.2 : r(T(t) + k)); // k: seconds after the start of sentence t
     const riv = S.rivers === "all" || !S.rivers ? Object.keys(RIVERS) : S.rivers;
     riv.forEach((n, i) => { o.svg += `<path d="${o.M.path(RIVERS[n])}" fill="none" stroke="${K.turq}" stroke-width="2" stroke-linejoin="round" opacity="0.55"/>`; });
     for (const [lo, la, s, t, k] of S.big || []) { const [x, y] = o.xy([lo, la]); o.html += tx(`${id}-B${o.n++}`, x, y, s, "rg-b", `opacity:0;font-size:40px;letter-spacing:0.12em;color:${K.dim}`); o.js += `      tl.fromTo("#${id}-B${o.n - 1}", { opacity: 0 }, { opacity: 0.8, duration: 0.6, ease: "power2.out" }, ${r(at(t, k))});\n`; }
@@ -214,7 +214,7 @@ const B = {
     let html = "", js = "";
     html += box(`${id}-gr`, 60, Y + 118, 1520, 2, `background:${K.dim}`);
     for (let i = N - 1; i >= 0; i--) {
-      const x = X0 - i * 0.9 * M, up = i >= 5, tip = up ? [x + 2.2 * M, Y - 4.0 * M * 0.86] : [x + 4.5 * M, Y - 6 + i * 3], butt = up ? [x - 0.45 * M, Y + 0.78 * M * 0.86] : [x - 0.9 * M, Y + 2 + i * 3];
+      const x = X0 - i * 0.9 * M, up = i >= 5, tip = up ? [x + 3.6 * M, Y - 2.6 * M] : [x + 4.5 * M, Y - 16 + i * 9], butt = up ? [x - 0.5 * M, Y + 0.4 * M] : [x - 0.9 * M, Y - 8 + i * 9];
       const len = Math.hypot(tip[0] - butt[0], tip[1] - butt[1]), ang_ = (Math.atan2(tip[1] - butt[1], tip[0] - butt[0]) * 180) / Math.PI;
       html += `<div id="${id}-m${i}" class="rg-a" style="left:${r(x - 17)}px;top:${Y - 62}px;width:34px;height:180px;opacity:0"><div class="rg-a" style="left:3px;top:0;width:28px;height:28px;border-radius:50%;background:${K.sand}"></div><div class="rg-a" style="left:0;top:32px;width:34px;height:84px;border-radius:10px 10px 4px 4px;background:${K.sand}"></div><div class="rg-a" style="left:4px;top:116px;width:10px;height:64px;background:${K.sand}"></div><div class="rg-a" style="left:20px;top:116px;width:10px;height:64px;background:${K.sand}"></div></div>`;
       html += `<div id="${id}-p${i}" class="rg-a" style="left:${r(butt[0])}px;top:${r(butt[1] - 3)}px;width:${r(len)}px;height:6px;background:${up ? "rgba(233,196,106,0.55)" : K.gold};transform-origin:0% 50%;transform:rotate(${r(ang_)}deg) scaleX(0);border-radius:3px"></div>`;
@@ -227,9 +227,9 @@ const B = {
     html += `<div id="${id}-en" class="rg-a" style="left:${r(X0 + 4.5 * M + 30)}px;top:${Y - 62}px;width:34px;height:180px;opacity:0"><div class="rg-a" style="left:3px;top:0;width:28px;height:28px;border-radius:50%;background:${K.red}"></div><div class="rg-a" style="left:0;top:32px;width:34px;height:84px;border-radius:10px 10px 4px 4px;background:${K.red}"></div><div class="rg-a" style="left:4px;top:116px;width:10px;height:64px;background:${K.red}"></div><div class="rg-a" style="left:20px;top:116px;width:10px;height:64px;background:${K.red}"></div></div>`;
     js += show(`#${id}-en`, T(t5) - 0.3, "x: 30", "x: 0", 0.4);
     html += tx(`${id}-sc`, 80, 560, "ஈட்டி: சுமார் 5 மீட்டருக்கு மேல் · வரிசைக்கு வரிசை சுமார் 0.9 மீ", "rg-t", `color:${K.dim};font-size:26px`);
-    html += tx(`${id}-n5`, 80, 120, "எதிரி நெருங்கும் முன்பே 5 முனை", "rg-b", `font-size:46px;color:${K.red};opacity:0`) + tx(`${id}-nm`, 80, 190, "ஃபாலன்க்ஸ் · சுவர்", "rg-b", `font-size:58px;color:${K.gold};opacity:0`);
+    html += tx(`${id}-n5`, 880, 110, "எதிரி நெருங்கும் முன்பே 5 முனை", "rg-b", `font-size:46px;color:${K.red};opacity:0`) + tx(`${id}-nm`, 880, 180, "ஃபாலன்க்ஸ் · சுவர்", "rg-b", `font-size:58px;color:${K.gold};opacity:0`);
     js += show(`#${id}-n5`, T(t5) + 1.2, "x: -14", "x: 0") + show(`#${id}-nm`, T(tN), "x: -14", "x: 0");
-    return { head: "சரிசா ஈட்டி வரிசை · பக்கவாட்டுத் தோற்றம்", note: "விளக்க வரைபடம் · அளவுகள்: பிற்கால நூல் (பாலிபியஸ்) சொல்வது", html, js, snd: [["click-soft", T(tP), 0.2], ["impact-bass-1", T(tN), 0.1]] };
+    return { head: "சரிசா ஈட்டி வரிசை · பக்கவாட்டுத் தோற்றம்", note: "விளக்க வரைபடம் · அளவுகள்: பாலிபியஸ்", html, js, snd: [["click-soft", T(tP), 0.2], ["impact-bass-1", T(tN), 0.1]] };
   },
 
   // ── a battle plan, schematic: blocks that move.  S = { bands: [[x, y, w, h, colour, label, lx, ly], …] (river, sea, hills),
@@ -238,7 +238,7 @@ const B = {
   plan(id, [head, note, S], T, a0) {
     const SIDE = { m: K.gold, h: "#ffffff", c: "#d9c9a0", p: K.red, g: "#d98b4a", e: "#b9a58a" };
     let html = "", js = "", snd = [];
-    const at = (t, k = 0) => (t == null ? a0 + 0.25 : T(t, k));
+    const at = (t, k = 0) => (t == null ? a0 + 0.25 : r(T(t) + k)); // k: seconds after the start of sentence t
     for (const [x, y, w, h, col, lab, lx = 0, ly = 0] of S.bands || []) html += box(`${id}-bd${html.length}`, x, y, w, h, `background:${col}`) + (lab ? tx(`${id}-bl${html.length}`, x + lx, y + ly, lab, "rg-t", `font-size:24px;color:${K.dim}`) : "");
     const pos = {};
     for (const [key, side, x, y, w, h, lab = "", t, k = 0, lp = "b"] of S.units) {
