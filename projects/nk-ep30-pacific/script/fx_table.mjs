@@ -1,6 +1,7 @@
 // EP30 picture language per line (clip → line number → fx). Kept apart from the spoken text (script/chNN.mjs), which is frozen once recorded.
 // Keys: film/reg.mjs (reg, regFrom, regUntil, regLines, regHold = seconds past the end of the line), film/fx.mjs (stat [big, label, source, at],
 // or a list of them), film/gen.mjs (reuse, after, cuts).
+// After a change here: node script/build.mjs (it copies this table into script/lines.json), then node film/gen.mjs <clips>.
 // Sentence numbers are 0-based and follow narration/align.json ("un"), not the caption punctuation.
 // Texts on the plates are in written Tamil. A plate that gives a belief or a gist and not a quotation says so in its note.
 export default {
