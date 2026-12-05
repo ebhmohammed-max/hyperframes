@@ -1,15 +1,16 @@
 # EP29 status
 
-**State: in work (turn 5 of about 6 done).** Script written; all 15 narration clips and the end line recorded and timed; 50 of 60 pictures made; rendering in progress; the film code is written for this film and every graphic has been looked at as a still.
+**State: finished and delivered (5 Dec 2026).** The film is joined and on Drive; `PUBLISH.md` is the sheet to upload from. Nobody has watched it from start to finish or listened to the narration: each clip was checked on sampled frames.
 
 | Piece | State |
 | --- | --- |
 | Script (15 clips, 122 lines) | written and frozen (all recorded); `SCRIPT_TA.md` |
 | Narration | N01–N15 and END recorded; `narration/align.json` (122 lines, 0 flagged); `narration/end.json` (sentence times of the end line, from the pauses) |
-| Pictures | 001–050 made and on Drive (batches B01–B05). 051–060 to make (`shots/prompts.json`), 10 a turn |
+| Pictures | 001–060 made and on Drive (batches B01–B06) |
 | Graphics | `script/fx_table.mjs` filled: 30 plates (7 charts, 4 claim boards, 7 quotations, 5 lists, 4 bar plates, 1 calendar, 2 jail plans) and 43 number cards. Planned length 20 min 46 s (`python3 tools/chapters.py`) |
-| Film code | `film/reg.mjs` (plates), `fx.mjs`, `gen.mjs`, `title.mjs`, `end.mjs` rewritten for EP29. `node film/gen.mjs Nxx` works for all 15 clips; clips N13–N15 report their missing pictures |
-| Renders | TITLE, END, N01–N12 rendered, checked on sampled frames and on Drive (`clips_work`; N08 = `N08_v2.mp4`). N13–N15 wait for pictures 051–060. Loudness of N01–N09: -16.4 to -16.5 LUFS (N01 -17.8), peaks about -1.5 dBFS, so `tools/gain.txt` stays at 3.0 |
+| Film code | `film/reg.mjs` (plates), `fx.mjs`, `gen.mjs`, `title.mjs`, `end.mjs` rewritten for EP29. `node film/gen.mjs Nxx` works for all 15 clips; all pictures present |
+| Renders | All 17 clips rendered, checked on sampled frames and on Drive (`clips_work`; N08 = `N08_v2.mp4`). Clips at -16.4 to -16.5 LUFS (N01 -17.8), peaks about -1.5 dBFS |
+| Film | `EP29_Andaman_1947_FULL_1080p.mp4`, 763,924,040 bytes, 1,247.3 s, md5 `e39183bacc1047d752e7fe9efd0fb4c7`; gain +3.0 dB and limiter → -14.1 LUFS, peak -2.1 dBFS; decodes without error; Drive size and md5 match |
 
 ## Drive
 
@@ -25,6 +26,7 @@ Folder `EP29_Andaman_1947`: `1sBnBvSc13DQAqTzFDiVPGAChX672uL7u` (in the series f
 | `EP29_B03_images_021-030.zip` | `12pWYHPief6UajGTzZo86x4wY4V3PFzjA` |
 | `EP29_B04_images_031-040.zip` | `1iWybnsq5u1-G5mSfOeVw5wk_yzQpYh0x` |
 | `EP29_B05_images_041-050.zip` | `1gD5gaFY19FPCnRczeuH70m17PaF-qpG3` |
+| `EP29_B06_images_051-060.zip` | `1ODer0XYn6rzMTUCYXPywBR7fYMc2boVc` |
 | `clips_work/TITLE.mp4` (9 s) | `1lxbXdgsu0a6SQpyo_kK1PeUC_TvA5Vy1` |
 | `clips_work/END.mp4` (11 s) | `1PPW71j0J54V5ai2PYikx8YBFpvR1KlDQ` |
 | `clips_work/N01.mp4` (63.8 s) | `1oX_NlLda9OVSVIjFCFw327Ys88T1WTlo` |
@@ -40,6 +42,10 @@ Folder `EP29_Andaman_1947`: `1sBnBvSc13DQAqTzFDiVPGAChX672uL7u` (in the series f
 | `clips_work/N10.mp4` (90.4 s) | `1tDbq73VL0sb1rlewRP87AZ9q7Ftxy_8o` |
 | `clips_work/N11.mp4` (82.0 s) | `1vdg_AMzaCQ7beWdds8iGTmUzo2Iyyc53` |
 | `clips_work/N12.mp4` (79.4 s) | `1FQL6ynmkahR0McNSfveV0PJbi5xzYMuI` |
+| `clips_work/N13.mp4` (94.5 s) | `1VrGF5grtFvKJQ69IaK5VO3rLJksAW73I` |
+| `clips_work/N14.mp4` (88.9 s) | `1T-MEIDQUvXV5MrLDlIwqsTKIXc5UI4NX` |
+| `clips_work/N15.mp4` (44.5 s) | `1P4fadJd6IQW88ePjL4z2L8fBCGVapDub` |
+| **`EP29_Andaman_1947_FULL_1080p.mp4` (the film)** | `1KrzcDR1dhLjE3QvbxEB8QislYj-NMbB5` |
 
 The call that makes an `images` folder got no answer from Drive; it may or may not exist. Picture zips go into the film's folder itself.
 
@@ -81,6 +87,8 @@ The call that makes an `images` folder got no answer from Drive; it may or may n
 - Three-line captions: only N08 c6 in the whole film. The eleven longest captions of N10–N15 were checked on stills (`_tmp_e29_cap4.jpg`): all two lines.
 - 042 (court building): small figures walk towards the camera in the street; faces are a few pixels. 050 (trawlers): heavier contrast than the other pictures, and two fishermen from behind in the foreground.
 - **Faces from the rear side in 038, 040, 044** (the figures standing for Jinnah, Nehru, Mountbatten): see `shots/CAST.md`. Offered to the user for a remake; not remade yet.
+- 052: the patrol aircraft looks like an airliner in grey. 056: a few people very small on the beach below the huts.
+- The relay for the film (Supabase edge function `ep29-relay`) was made, used and deleted; the temporary commits with the film pieces were removed from the branch.
 - **The render only moves while a turn is open** (the workspace sleeps between turns): N03 stood at 50% after the pause between turns 3 and 4.
 
 ## Next

@@ -1,12 +1,17 @@
 # EP29 publish sheet
 
-> **DRAFT. The film is not joined yet.** Sections 1 and the chapter times in section 3 are filled in after the join. Do not upload from this sheet until this note is gone.
-
-**அந்தமான் யாருக்கு? · 1947: ஒரு தீவுக்கூட்டம், மூணு கோரிக்கை** (Whose are the Andamans? 1947: one island chain, three claims) · நிலவன் கதைகள் · 1920×1080, 30 fps · about 20 min 47 s
+**அந்தமான் யாருக்கு? · 1947: ஒரு தீவுக்கூட்டம், மூணு கோரிக்கை** (Whose are the Andamans? 1947: one island chain, three claims) · நிலவன் கதைகள் · 1920×1080, 30 fps · 20 min 47 s
 
 ## 1. The film file
 
-[after the join: file name, size, length, md5, Drive link, loudness]
+`EP29_Andaman_1947_FULL_1080p.mp4`: 764 MB (763,924,040 bytes), 1,247.3 s, md5 `e39183bacc1047d752e7fe9efd0fb4c7`.
+**On Drive, in the folder `EP29_Andaman_1947`: https://drive.google.com/file/d/1KrzcDR1dhLjE3QvbxEB8QislYj-NMbB5/view**
+Drive reports the same size and md5 as the file made here. This is the file to upload to YouTube.
+
+It is the 17 rendered clips joined in film order (N01, TITLE, N02 … N15, END) with `tools/join.sh`. The picture is not encoded again.
+The sound has one gain for the whole film (+3.0 dB) and a peak limiter, and measures -14.1 LUFS, peak -2.1 dBFS.
+The whole file decodes without an error. The 17 clips are in the Drive folder `clips_work` (N08 is the file `N08_v2.mp4`; the
+older `N08.mp4` there is superseded), the 60 pictures in six zips in the film folder.
 
 ## 2. Upload settings
 
@@ -81,7 +86,19 @@ come from pages that cite them. List a source only if you have opened it yoursel
 - **The pictures are AI-generated illustrations, not photographs of the period.** Each part card says so. No real person's likeness
   is used: Mountbatten, Nehru and Jinnah appear only as invented figures seen from behind (`shots/CAST.md`). The islands' first
   peoples are never shown close. No flag design appears; the three parties are marked by colour only.
-- **Small flaws left in:** [after the last pictures and renders]
+- **Part of a face shows on three stand-in figures.** Pictures 038 (for Jinnah), 040 (for Nehru) and 044 (for Mountbatten and
+  Nehru) were asked for strictly from behind and came out from the rear side: an ear, a cheek, in 040 and 044 part of a nose.
+  They are invented faces made from an age and a costume, with no photograph or description of the real men. They run under
+  captions that name the men (N09 at about 11:50, N10 at about 12:40, N11 at about 14:35). Look at those three places and decide;
+  remaking them means rendering N09, N10 and N11 again and joining again. See `shots/CAST.md`.
+- **Small flaws left in:**
+  - 032: a modern fire extinguisher on a corridor wall of 1947 (N07, about 9:35).
+  - 037: two men in hats in the gallery of a chamber the script calls empty (N09).
+  - 042: small figures walk towards the camera in front of the court building; the faces are a few pixels (N10).
+  - 050: the trawler picture has harder contrast than the rest and looks more painted (N13, about 17:20).
+  - 052: the patrol aircraft over the warship looks like an airliner in grey (N13).
+  - 010: a brick building stands on the shore of 1858, when the script says forest; 016 shows a lit shore where open sea was asked.
+  - 022: a painted wall map of Asia without lettering; 029: fine chart marks, unreadable.
 - **The end card** is new for this film: "three claims, six weeks, one outcome" in three rows, one spoken line and a subscribe
   button. It asks for no comment and gives no upload days.
 - **Policy check** (`YOUTUBE_POLICY.md`, section 14): the form (a hearing of three claims), the opening (direct address: look at the
