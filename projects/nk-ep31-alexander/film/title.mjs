@@ -31,7 +31,7 @@ ${REG_CSS}
     #t-bar-t { top: 0; } #t-bar-b { bottom: 0; }
     #t-cov { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 40; }
     #t-ch { position: absolute; left: 0; top: 150px; width: 1920px; text-align: center; font: 500 30px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; opacity: 0; text-shadow: 0 0 10px ${K.deep}; }
-    .t-pip { position: absolute; top: 386px; width: 62px; height: 14px; box-sizing: border-box; border: 2px solid rgba(233,196,106,0.75); opacity: 0; }
+    .t-pip { position: absolute; top: 204px; width: 62px; height: 14px; box-sizing: border-box; border: 2px solid rgba(233,196,106,0.75); opacity: 0; }
     .t-pf { position: absolute; left: 0; top: 0; width: 58px; height: 10px; background: ${K.gold}; transform-origin: 0% 50%; }
     #t-name { position: absolute; left: 0; top: 420px; width: 1920px; text-align: center; font: 700 112px/1.42 "NK Serif Tamil", serif; color: ${K.sand}; white-space: nowrap; text-shadow: 0 8px 40px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.8); opacity: 0; }
     #t-rule { position: absolute; left: 610px; top: 596px; width: 700px; height: 2px; background: ${K.gold}; transform-origin: 50% 50%; }
