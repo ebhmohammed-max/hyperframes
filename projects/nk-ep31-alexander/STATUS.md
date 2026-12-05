@@ -38,6 +38,10 @@ N01–N20; narration N01–N10; pictures 001–010.
 - `script/fx_table.mjs` N09, N10 (maps of the crossing in the new view `north`, the Persian empire, army bars, the Granicus plan,
   quotes), N11, N12 (coast maps, the harbour plan, the two stories of the knot, Memnon) and N13 (Issus: map in the new view `cilicia`, the battle plan); plates checked on stills. Shot rows
   031–035 added (N10 lines 4, 5; N11 lines 3, 6; N12 line 4) and **rows 036–066 for N13–N20**: 66 rows, pictures 001–020 made.
+- **Route line fix (`film/reg.mjs`, `o.draw`):** the line was animated with a dash offset from 1 to 0; values under 1 were rounded,
+  so the line stayed hidden for the first half of its time and then appeared whole, while the marker moved evenly. Now 10000 units.
+  Seen on the TITLE frames; checked on stills. **The same code is in `nk-ep29-andaman/film/reg.mjs` and `nk-ep30-pacific/film/reg.mjs`**
+  (both films are delivered; their drawn route lines very probably show the same fault; not checked on the films).
 - `tools/stills.py` knows this film's year card (lead 4.65 s). The sarissa plate text moved inside the frame.
 
 ## Next
@@ -58,10 +62,8 @@ N01–N20; narration N01–N10; pictures 001–010.
 
 | Clip | Length s | State |
 | --- | --- | --- |
-| TITLE | 9.0 | RENDERSTATE_TITLE |
-| N01 | 86.4 | RENDERSTATE_N01 |
-| N02, N04, N05 | 91.9, 84.9, 90.1 | rendered, frames checked, in `clips_work` |
-| N03, N06, N07, N08 | 100.4, 94.3, 91.7, 89.6 | RENDERSTATE_B |
+| N02, N03, N04, N05 | 91.9, 100.4, 84.9, 90.1 | **rendered, frames checked, in `clips_work`** (no route line in them) |
+| TITLE, N01, N06, N07, N08 | 9.0, 86.4, 94.3, 91.7, 89.6 | rendered once and checked, then **rendered again** after the route line fix (queue 3, `/tmp/q31c.log`); the new files are the ones named `…_v3.mp4` in `clips_work` once uploaded; if they are not there, run `bash tools/render.sh TITLE N01 N06 N07 N08` |
 | N09–N13 | 93.4, 96.2, 97.1, 101.1, 98.9 | recorded; fx done; pictures 021–039 to make |
 | N14–N20 | 100.1 … 96.3 (audio) | recorded; shot rows 040–066 written; pictures to make; no fx yet |
 | N21–N30 | | written, not recorded |
@@ -75,7 +77,9 @@ N01–N20; narration N01–N10; pictures 001–010.
 - `EP31_narration_part2_N11-N20.zip`: `1dMQa3bCOveB6Hsu2OrHMosfFzjqM9HTf`
 - `EP31_B01_images_001-010.zip`: `1UhVw59ftmPJXaQ4eoFg6kyt0QQtXdYYw`
 - `EP31_B02_images_011-020.zip`: `1VLapa4JhO9H2hQQk34CV4YahTWMcJ2vF`
-- `clips_work`: `N02.mp4` `1t6iiqQiUAUh5vezGqweMY__ZKCud6hS8`, `N04.mp4` `1MWo-frLESHLZv6XgikuvoW9adOnDip_I`, `N05.mp4` `1Ierr9U1NKmVhMcPhUtlE91uy-2g3Sx7g`CLIPIDS
+- `clips_work`, valid: `N02.mp4` `1t6iiqQiUAUh5vezGqweMY__ZKCud6hS8`, `N03.mp4` `1w3TQ7lcwr0eW8m5eD_kKgr8YxeB-pEue`, `N04.mp4` `1MWo-frLESHLZv6XgikuvoW9adOnDip_I`, `N05.mp4` `1Ierr9U1NKmVhMcPhUtlE91uy-2g3Sx7g`
+- `clips_work`, **superseded, do not use** (route line appears at the half-way moment): `N06.mp4` `1n7jGtW7EmGaFKnK9AlVftH8iMvGne3LH`, `N07.mp4` `1CQukqYVYn1_yiTar9KmXX0grv9V1zHo_`, `N08.mp4` `1VW7hpSkhlpw5ICCChprYDXQz8NDXT-sJ`, `TITLE.mp4` `1kajSBHsixg_BvsdPW7A9PAHMbHqxIk5W`
+V3IDS
 
 ## After a wipe
 
