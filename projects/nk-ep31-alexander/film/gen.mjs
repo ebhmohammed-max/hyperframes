@@ -64,7 +64,7 @@ const HOOK_FX = {
   N01: [[4, "impact-bass-2", 0.14, "start"], [5, "riser", 0.1, "last"]],
 };
 // Year card pictures (shot names from shots/shots.txt), keyed by the clip that opens the chapter
-const CARD_BG = { N03: "macedonian_plain_horses_below_mountains", N07: "empty_throne_room_with_single_chair", N09: "pike_column_marching_across_plain" };
+const CARD_BG = { N03: "macedonian_plain_horses_below_mountains", N07: "empty_throne_room_with_single_chair", N09: "pike_column_marching_across_plain", N12: "ox_cart_with_great_knot_in_temple" };
 // EP23: a picture held longer than HOLD seconds is shown as two or three shots (wide, then closer crops), cut at pauses
 const HOLD = 9.5;
 // EP23, second review ("make it feel like a film"): the picture runs in a 2.2:1 widescreen frame. Black bars of BAR px top and bottom;

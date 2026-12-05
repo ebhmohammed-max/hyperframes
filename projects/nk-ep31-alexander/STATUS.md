@@ -36,19 +36,21 @@ N01–N20; narration N01–N10; pictures 001–010.
   by day, the death, the successors, the tomb, the close). Every clip is under 1,500 characters. Sources: `FACT_SHEET.md` 5d, 5e
   (**written from the standard accounts as remembered; check the listed figures before recording**).
 - `script/fx_table.mjs` N09, N10 (maps of the crossing in the new view `north`, the Persian empire, army bars, the Granicus plan,
-  quotes); plates checked on stills. Shot rows 031, 032 added for N10 (lines 4 and 5).
+  quotes) and N11, N12 (coast maps, the harbour plan, the two stories of the knot, Memnon); plates checked on stills. Shot rows
+  031–035 added (N10 lines 4, 5; N11 lines 3, 6; N12 line 4): 35 rows, pictures 001–020 made.
 - `tools/stills.py` knows this film's year card (lead 4.65 s). The sarissa plate text moved inside the frame.
 
 ## Next
 
-1. **Pictures:** rows 021–026 and 031, 032 (N09, N10), then 027–030 (N11, N12). Ten a turn. `$PY tools/batch.py <n> <from> <to>`
-   (a batch is a range; for 031, 032 run it as its own range), look at the sheet, upload the zip.
+1. **Pictures:** rows 021–030 next (N09, N10 in part, N11 and N12 in part), then 031–035 with the first rows of N13 onward. Ten a
+   turn. `$PY tools/batch.py <n> <from> <to>`, look at the sheet, upload the zip. N09 can be rendered after 021–023; N10, N11, N12
+   need 031–035 as well.
 2. **Record N21–N30** (ten calls, `narration/text/N21.txt` … `N30.txt`), `$PY script/align.py`, zip and upload as
    `EP31_narration_part3_N21-N30.zip`. Check `FACT_SHEET.md` 5c first; after the recording the text is frozen. Then N31–N40 (check
    5d), then N41–N46 (check 5e).
 3. Render N09, N10 when their pictures exist (`bash tools/render.sh N09 N10` through a background process), frame check, upload to
    `clips_work`.
-4. `script/fx_table.mjs` N11 onward, chapter by chapter; add each chapter's card picture to `CARD_BG` in `film/gen.mjs`.
+4. Shot rows and `script/fx_table.mjs` N13 onward, chapter by chapter; add each chapter's card picture to `CARD_BG` in `film/gen.mjs`.
 5. `film/end.mjs` (still EP30's: the closing card must be rewritten for N46: "nobody knows where he lies"), join, relay,
    `PUBLISH.md`, PR title.
 
@@ -60,8 +62,8 @@ N01–N20; narration N01–N10; pictures 001–010.
 | N01 | 86.4 | RENDERSTATE_N01 |
 | N02, N04, N05 | 91.9, 84.9, 90.1 | rendered, frames checked, in `clips_work` |
 | N03, N06, N07, N08 | 100.4, 94.3, 91.7, 89.6 | RENDERSTATE_B |
-| N09–N10 | 93.4, 96.2 | recorded; fx done; pictures 021–026, 031, 032 to make |
-| N11–N20 | 96.1 … 96.3 (audio) | recorded; pictures to make (N11, N12: rows 027–030); no fx yet |
+| N09–N12 | 93.4, 96.2, 97.1, 101.1 | recorded; fx done; pictures 021–035 to make |
+| N13–N20 | 98.0 … 96.3 (audio) | recorded; no shot rows, no fx yet |
 | N21–N30 | | written, not recorded |
 | N31–N46 | | written, not recorded |
 
