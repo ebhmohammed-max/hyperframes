@@ -91,9 +91,8 @@ The call that makes an `images` folder got no answer from Drive; it may or may n
 - The relay for the film (Supabase edge function `ep29-relay`) was made, used and deleted; the temporary commits with the film pieces were removed from the branch.
 - **The render only moves while a turn is open** (the workspace sleeps between turns): N03 stood at 50% after the pause between turns 3 and 4.
 
-## Next
+## Open (for the user)
 
-1. Pictures 051–060 (one turn of ten): `$PY tools/batch.py <batch> <first> <last>`, upload the zip, look at the sheet.
-2. `node film/gen.mjs` for all clips, stills once more with the pictures in place.
-3. Render (`tools/render.sh`, background), measure loudness, `tools/join.sh`, relay the film to Drive.
-4. `PUBLISH.md`, `shots/CAST.md`, the EP29 row in `../SERIES_LOG.md`, PR #1 title and body.
+1. Watch the film once with the sound on; listen for the names (`PUBLISH.md`, section 4).
+2. Decide on pictures 038, 040, 044 (`shots/CAST.md`): keep, or remake from behind (then render N09, N10, N11 again and join again).
+3. The check list in `FACT_SHEET.md`, item 5.
