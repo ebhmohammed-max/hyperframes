@@ -10,7 +10,7 @@ Never Fly Directly Over the Pacific Ocean", about 8–10 minutes. Started 5 Dec 
 - Narration: voice-02, one call per clip, `narration/N01–N09.mp3` and `END.mp3` (521.9 s + 6.9 s); aligned, 44 lines, none flagged
   (`narration/align.json`). The mp3 files are not in git; they are in the Drive zip below.
 - Shot list: 30 pictures (`shots/shots.txt` → `python3 shots/expand.py` → `shots/prompts.json`, `SHOTLIST.md`).
-- Pictures 001–010 made, checked on a contact sheet, zipped as batch 1 (Drive).
+- Pictures 001–020 made, checked on two contact sheets, zipped as batches 1 and 2 (Drive). All twenty are used as they came.
 - Film code:
   - `film/land50.json`: world coastlines for the code-drawn maps (Natural Earth 1:50m land, public domain, through the npm package
     `world-atlas` 2.0.2, simplified to 1,276 rings and 20,092 points). Midway Atoll is not in it and is drawn as a dot.
@@ -25,8 +25,8 @@ Never Fly Directly Over the Pacific Ocean", about 8–10 minutes. Started 5 Dec 
 
 ## Next
 
-1. Pictures 011–020 (batch 2) and 021–030 (batch 3), from `shots/prompts.json`; `$PY tools/batch.py 2 11 20`, `3 21 30`; upload the zips.
-2. `node film/gen.mjs N03 … N09`, stills, `bash tools/render.sh N03 … N09`; upload the clips to `clips_work`.
+1. Pictures 021–030 (batch 3), from `shots/prompts.json`; `$PY tools/batch.py 3 21 30`; upload the zip.
+2. `node film/gen.mjs N06 N07 N08 N09`, stills, `bash tools/render.sh N06 N07 N08 N09`; upload the clips to `clips_work`.
 3. `bash tools/join.sh`, relay the film to Drive (`tools/relay/README.md`), `PUBLISH.md`, series log, PR #1.
 
 ## Clips
@@ -38,11 +38,14 @@ Rendered clips are in `out/renders/` (not in git) and in the Drive folder `clips
 | N01 | 52.57 | 001–003 | rendered, frames checked | `1U9pU_06RsY5q1Cpmt07ooI07BbK__3s6` |
 | TITLE | 9.00 | none (code) | rendered, frames checked | `18gsegWW9tfK0SyVE0Z6pF91FiDsBsqND` |
 | N02 | 85.90 | 004–007 | rendered, frames checked | `1kG-Al7KciYgM8fnbTE6aSNpOVjL_0hZN` |
-| N03 | 41.2 | 008–011 | waits for picture 011 | |
-| N04–N09 | | 012–030 | wait for pictures | |
+| N03 | 41.20 | 008–011 | rendered, frames checked | `1CwEI0x2EENQQWyRFqrtETNYh2oOGpQk0` |
+| N04 | 55.57 | 012–015 | rendered, frames checked | `10LNLHKsHEbV4IUvu5enMZ6G3Tazg4708` |
+| N05 | 83.93 | 016–019 | rendered, frames checked | `1XbutxxJrV-0KMMaOMa6tqrCB4kVie5B2` |
+| N06 | 52.1 | 020–022 | waits for pictures 021, 022 | |
+| N07–N09 | | 023–030 | wait for pictures | |
 | END | 11.00 | none (code) | rendered, frames checked | `1VGT9dWcQv8-tDb_pAcbiZxBokilfOHGt` |
 
-Render time: about 4 s of work per film second (N01 219 s, N02 339 s). Loudness before the join: N01 -17.5 LUFS, N02 -16.4 LUFS
+Render time: about 4 s of work per film second (N01 219 s, N02 339 s, N03 173 s, N04 228 s, N05 339 s). Loudness before the join: N01 -17.5 LUFS, N02 -16.4 LUFS
 (`tools/join.sh` adds the gain and the limiter).
 
 Known small points, left as they are: the bar plate of N02 line 5 is empty for about 1.5 s before its first row arrives.
@@ -53,6 +56,7 @@ Known small points, left as they are: the bar plate of N02 line 5 is empty for a
 - `clips_work` (rendered clips): `1iNpBwImnYE-jsKfZjAQalKEnGrTT_KIX`
 - `EP30_narration_v1.zip` (ten mp3): `1UTx9Wiu74vulh75XwteXYmLwAua7S8dj`
 - `EP30_B01_images_001-010.zip`: `1GjCRC3FZC3GEsPfmAchT2-Md34TTb-bm`
+- `EP30_B02_images_011-020.zip`: `1nJy_8doBp1OWpcazfpLhn1eTfSLBHcJo`
 
 ## After a wipe
 
