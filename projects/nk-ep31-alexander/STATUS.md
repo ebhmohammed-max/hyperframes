@@ -20,8 +20,9 @@ is built over about ten turns.
 
 ## Next
 
-1. Script N11–N20 in `script/ch01.mjs` (add it to `script/script.mjs`), `node script/build.mjs`, record ten clips, `$PY script/align.py`,
-   zip and upload as `EP31_narration_part2_N11-N20.zip`.
+1. **Script N11–N20 is written** (`script/ch01.mjs`, 79 lines, 14,714 characters, every clip under 1,500) **but not recorded**: record
+   ten clips from `narration/text/N11.txt` … `N20.txt`, `$PY script/align.py`, zip and upload as `EP31_narration_part2_N11-N20.zip`.
+   After recording, the text of N11–N20 is frozen. Keep N21–N46 near 1,400 characters a clip: at the present pace 46 clips give about 72 minutes.
 2. Pictures 011–020 (`python3 shots/expand.py` after adding rows; only append rows to `shots/shots.txt`, the numbers follow the row order).
 3. Film code: year card, route map (flat map from `film/land50.json`, about 15°E–80°E, 20°N–46°N), battle plan plate, list and
    quotation plates; `script/fx_table.mjs`; title; then `node film/gen.mjs N01 …`, stills, `bash tools/render.sh N01 …`, upload to `clips_work`.
@@ -33,7 +34,8 @@ is built over about ten turns.
 | Clip | Length s | State |
 | --- | --- | --- |
 | N01–N10 | 85.5, 91.0, 95.2, 83.9, 89.2, 93.3, 86.5, 88.7, 88.2, 95.2 | narration recorded; not built, not rendered |
-| N11–N46 | | planned (`OUTLINE.md`) |
+| N11–N20 | | written, not recorded |
+| N21–N46 | | planned (`OUTLINE.md`) |
 
 ## Drive
 

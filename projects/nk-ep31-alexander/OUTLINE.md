@@ -32,7 +32,7 @@ in shadow; Alexander is marked by costume (white linen cuirass, dark red-purple 
 no blood. No writing and no map in a picture. About 105 pictures (the tool allows ten a turn), so maps, battle plans, year cards,
 quotation and list plates carry a large share of the screen time.
 
-## Clip plan (N01–N10 are written and recorded; the rest is the plan, with the facts each clip is to carry)
+## Clip plan (N01–N10 are written and recorded; N11–N20 are written; the rest is the plan, with the facts each clip is to carry)
 
 | Clip | Chapter | Content |
 | --- | --- | --- |

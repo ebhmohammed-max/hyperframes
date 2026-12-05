@@ -67,6 +67,41 @@ knowledge a line is: F recorded fact · A the ancient accounts say · D the acco
   Athens with the inscription "Alexander son of Philip and the Greeks, except the Spartans, from the barbarians who live in Asia". The
   narration shortens the inscription and leaves out "barbarians".
 
+## 5b. Years 2 (end) to 5, 334–331 (N11–N20; written, not recorded yet)
+
+- Memnon's advice to retreat and burn the crops, refused by the satraps: Arrian 1.12; Diodorus 17.18.
+- Miletus: 160 ships against a Persian fleet of 400 (Arrian 1.18); the fleet disbanded and the plan to beat the Persian navy by
+  taking its harbours (Arrian 1.20). Halicarnassus; Ada restored, adopts him (Arrian 1.23).
+- Gordion: sword (most writers) or the pin drawn out (Aristobulus): Arrian 2.3, Plutarch 18; Arrian says he cannot tell.
+- Memnon dies at the siege of Mytilene, 333. Tarsus: the Cydnus, the doctor (Philip of Acarnania, not named in the narration because
+  of the father's name) and Parmenion's letter: Arrian 2.4, Plutarch 19. "Three years later he will not trust Parmenion": 330.
+- Issus, November 333: 600,000 in Arrian 2.8 (not believed today); Darius flees; his mother, wife, two daughters and a son captured
+  (Arrian 2.11–12). "He too is Alexander": Arrian 2.12 gives it as a story he cannot vouch for; also Diodorus 17.37, Curtius 3.12.
+- Tyre, January–July 332: island about 800 m to 1 km offshore (narration: "nearly one kilometre"); the mole; the fire ship (Arrian
+  2.18–19); 80 Phoenician and 120 Cypriot ships (Arrian 2.20); 8,000 killed (Arrian 2.24); 2,000 crucified on the shore (Diodorus
+  17.46, Curtius 4.4; not in Arrian); 30,000 sold (Arrian) or 13,000 (Diodorus); those in the temple of Melqart spared, the king
+  Azemilcus among them. The narration's word for the executions is "கழுவேத்தினார்" (**to check: the Tamil word names impalement; the
+  sources say crucifixion**). Tyre today is joined to the mainland by the sand that gathered on the mole (a tombolo).
+- Darius's offer: 10,000 talents, the land west of the Euphrates, a daughter (Arrian 2.25, placed during the siege; other accounts
+  place and word it differently); Parmenion's remark and the reply (Arrian 2.25, Plutarch 29).
+- Gaza: about two months; the mound; a catapult bolt through shield and cuirass into the shoulder; the men killed fighting, women
+  and children sold (Arrian 2.26–27).
+- Egypt: seven days from Gaza to Pelusium (Arrian 3.1); 800 talents handed over at Memphis by Mazaces (Curtius 4.7); sacrifice to
+  Apis (Arrian 3.1). Egypt independent about 404–343 BC and retaken by Persia in 343 ("sixty years", "eleven years": **to check**).
+  His names in pharaonic form on temple walls; the bark shrine at Luxor rebuilt in his name with reliefs of him as pharaoh (**to check**).
+  A coronation at Memphis is told only in the Alexander Romance.
+- Alexandria founded early 331 (some accounts put the founding after Siwa): the barley-meal outline and the birds (Plutarch 26,
+  Arrian 3.2). "More than five million people today": **to check**. Siwa: about 550–600 km from Alexandria by the coast and the
+  desert track (narration: "more than 500 km"; **to check**). Arrian 3.4: "he heard what his heart desired, as he said". "Son of the
+  god", and the slip of the tongue (paidion / pai Dios): Plutarch 27; Diodorus 17.51; Curtius 4.7. Ram's horns of Ammon on the coins
+  of Lysimachus, struck after his death.
+- Eclipse of 20 September 331 and the battle eleven days later, 1 October: Babylonian astronomical diary (British Museum), which
+  also says of Darius "his troops deserted him". Parmenion's advice of a night attack and "I will not steal my victory": Arrian 3.10,
+  Plutarch 31; he overslept: Plutarch 32; the Persians stood to arms all night: Arrian 3.11.
+- Gaugamela: 40,000 foot and 7,000 horse (Arrian 3.12); 200 scythed chariots and 15 elephants (Arrian 3.8, 3.11); the oblique
+  advance to the right, the gap, the wedge (Arrian 3.13–14); whether Darius fled first: Arrian against Diodorus and Curtius;
+  Parmenion's call for help (Arrian 3.15, Plutarch 33); proclaimed king of Asia (Plutarch 34). He was 25 (born July 356).
+
 ## 6. Notes from the research for later clips
 
 - Gaugamela: 1 October 331, fixed by the lunar eclipse of 20 September and the Babylonian diary (eclipse on 13 Ululu, battle on the
