@@ -227,7 +227,7 @@ const B = {
     html += `<div id="${id}-en" class="rg-a" style="left:${r(X0 + 4.5 * M + 30)}px;top:${Y - 62}px;width:34px;height:180px;opacity:0"><div class="rg-a" style="left:3px;top:0;width:28px;height:28px;border-radius:50%;background:${K.red}"></div><div class="rg-a" style="left:0;top:32px;width:34px;height:84px;border-radius:10px 10px 4px 4px;background:${K.red}"></div><div class="rg-a" style="left:4px;top:116px;width:10px;height:64px;background:${K.red}"></div><div class="rg-a" style="left:20px;top:116px;width:10px;height:64px;background:${K.red}"></div></div>`;
     js += show(`#${id}-en`, T(t5) - 0.3, "x: 30", "x: 0", 0.4);
     html += tx(`${id}-sc`, 80, 560, "ஈட்டி: சுமார் 5 மீட்டருக்கு மேல் · வரிசைக்கு வரிசை சுமார் 0.9 மீ", "rg-t", `color:${K.dim};font-size:26px`);
-    html += tx(`${id}-n5`, 880, 110, "எதிரி நெருங்கும் முன்பே 5 முனை", "rg-b", `font-size:46px;color:${K.red};opacity:0`) + tx(`${id}-nm`, 880, 180, "ஃபாலன்க்ஸ் · சுவர்", "rg-b", `font-size:58px;color:${K.gold};opacity:0`);
+    html += tx(`${id}-n5`, 800, 112, "எதிரி நெருங்கும் முன்பே 5 முனை", "rg-b", `font-size:38px;color:${K.red};opacity:0`) + tx(`${id}-nm`, 800, 172, "ஃபாலன்க்ஸ் · சுவர்", "rg-b", `font-size:58px;color:${K.gold};opacity:0`);
     js += show(`#${id}-n5`, T(t5) + 1.2, "x: -14", "x: 0") + show(`#${id}-nm`, T(tN), "x: -14", "x: 0");
     return { head: "சரிசா ஈட்டி வரிசை · பக்கவாட்டுத் தோற்றம்", note: "விளக்க வரைபடம் · அளவுகள்: பாலிபியஸ்", html, js, snd: [["click-soft", T(tP), 0.2], ["impact-bass-1", T(tN), 0.1]] };
   },

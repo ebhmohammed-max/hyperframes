@@ -6,13 +6,13 @@ from PIL import Image, ImageDraw
 A = json.load(open("narration/align.json")); L = json.load(open("script/lines.json"))
 CL = {c["id"]: c for c in json.load(open("script/clips.json"))}
 clips = [c for c in sys.argv[1:] if not c.startswith("--")] or ["TITLE"] + list(CL)
-prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--")), "E29S")
+prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--")), "E31S")
 shots = []
 for c in clips:
     if c == "TITLE": ts = [(2.6, "chips"), (4.4, "title"), (7.6, "full")]
     elif c == "END": ts = [(1.7, "claims"), (4.4, "outcome"), (9.6, "full, pressed")]
     else:
-        card = bool(CL[c]["title"]); lead = 3.85 if card else 0.4; ts = [(2.2, "card")] if card else [(0.6, "first")]
+        card = bool(CL[c]["title"]); lead = 4.65 if card else 0.4; ts = [(3.4, "card")] if card else [(0.6, "first")]
         for l in [x for x in L if x["clip"] == c]:
             a = A[c]["lines"][l["q"]]; fx = l.get("fx") or {}
             if "flash" in fx:
