@@ -84,3 +84,22 @@ quotation and list plates carry a large share of the screen time.
 | N46 | 14 | The legends that came later (the three last wishes; "no more worlds to conquer"); what stayed (Greek from Egypt to Gandhara, the Alexandrias) and what it cost; closing OPEN: nobody knows where he lies |
 
 Narration is recorded ten clips a turn: N11–N20, N21–N30, N31–N40, N41–N46 and the end line.
+
+## Threads the later clips must pick up (set in recorded or written clips)
+
+| Set in | Thread | To be paid in |
+| --- | --- | --- |
+| N01 | what price he paid, and others paid | N44–N46 |
+| N03 | "wall and hammer" in every big battle (used in N13, N20; absent at the Polytimetus, N26) | Hydaspes (N33) |
+| N04 | Bucephalus: eighteen years, as far as the Punjab | his death after the Hydaspes (N33–N34) |
+| N04, N18 | "more than a man"; the crack that opens with "son of Ammon" | paid in N28, N30; again at Opis (N39–N40) |
+| N08 | only Sparta stirred | may be left as said |
+| N10 | Hephaestion at Troy as Patroclus | his death in 324 (N40) |
+| N13 | Darius's family treated with honour; left at Susa to learn Greek (N21) | the Susa weddings, 324; Sisygambis at his death (N43) |
+| N27 | the settlers in Bactria wait for news of his death to go home | their rising in 323 (N44) |
+| N27 | Apama, Spitamenes's daughter, will marry Seleucus | the Susa weddings (N38–N39), the successors (N44) |
+| N29 | Roxane | her son, born after his death (N44) |
+| N30 | "four men in three years; next, India" | N31 opens in India |
+
+Paid already: N10 "Cleitus, six years later" → N28; N12 "three years later he will not trust Parmenion" → N24; N16/N19/N20
+Parmenion's advice refused → N22, N24; N17 → N21; N20 Darius escaped → N23.

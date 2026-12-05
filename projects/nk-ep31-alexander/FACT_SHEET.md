@@ -67,7 +67,7 @@ knowledge a line is: F recorded fact · A the ancient accounts say · D the acco
   Athens with the inscription "Alexander son of Philip and the Greeks, except the Spartans, from the barbarians who live in Asia". The
   narration shortens the inscription and leaves out "barbarians".
 
-## 5b. Years 2 (end) to 5, 334–331 (N11–N20; written, not recorded yet)
+## 5b. Years 2 (end) to 5, 334–331 (N11–N20; recorded, frozen)
 
 - Memnon's advice to retreat and burn the crops, refused by the satraps: Arrian 1.12; Diodorus 17.18.
 - Miletus: 160 ships against a Persian fleet of 400 (Arrian 1.18); the fleet disbanded and the plan to beat the Persian navy by
@@ -101,6 +101,54 @@ knowledge a line is: F recorded fact · A the ancient accounts say · D the acco
 - Gaugamela: 40,000 foot and 7,000 horse (Arrian 3.12); 200 scythed chariots and 15 elephants (Arrian 3.8, 3.11); the oblique
   advance to the right, the gap, the wedge (Arrian 3.13–14); whether Darius fled first: Arrian against Diodorus and Curtius;
   Parmenion's call for help (Arrian 3.15, Plutarch 33); proclaimed king of Asia (Plutarch 34). He was 25 (born July 356).
+
+## 5c. Years 5 (end) to 9, 331–327 (N21–N30; written, not recorded yet)
+
+Checked by search on 5 Dec 2026 (extracts): marked ✔. The rest is from the standard accounts as remembered and is **to check**
+against the texts before upload (Arrian, Anabasis; Plutarch, Alexander; Diodorus 17; Curtius).
+
+- **N21 Babylon, Susa.** Mazaeus surrenders the city, flowers and incense: Curtius 5.1. ✔ Astronomical diary of 331: on the 11th, at
+  Sippar, an order of Alexander "... I shall not enter your houses"; then "Alexander, king of the world, [came in]to Babylon"
+  (Rochberg, The Heavenly Writing, prologue). Mazaeus kept as satrap, Macedonians over troops and money: Arrian 3.16. About a month's
+  rest (Curtius: 34 days). Susa in 20 days, 50,000 talents of silver: Arrian 3.16. 26 kg to the talent → 1,300 t is our sum (label K).
+  The throne and the table under his feet: Diodorus 17.66, Curtius 5.2. Darius's family left at Susa with teachers of Greek: Diodorus 17.67.
+  "About three weeks" from Gaugamela (1 Oct) to Babylon: from the diary dates; to check.
+- **N22 Persian Gates, Persepolis.** Ariobarzanes, the first assault beaten back, the shepherd's path: Arrian 3.18, Curtius 5.3–4,
+  Diodorus 17.68. 120,000 talents: Diodorus 17.71. The city given to the soldiers, men killed, women enslaved: Diodorus 17.70,
+  Curtius 5.6. About four months' stay; the fire: Thais and the banquet in Diodorus 17.72, Curtius 5.7, Plutarch 38; policy and
+  Parmenion's objection in Arrian 3.18. ✔ Excavation (Herzfeld, Schmidt, 1930s): a layer of ash and charcoal of cedar, one to three
+  feet thick, over the floor of the Hall of a Hundred Columns; traces of fire also in the Apadana and the Treasury.
+- **N23 Darius.** Ecbatana; the treasure and Parmenion left there: Arrian 3.19. Eleven days to Rhagae: Arrian 3.20. The arrest by
+  Bessus: Arrian 3.21, Curtius 5.12. 500 men mounted, about 400 stades (about 70 km) in one night: Arrian 3.21. The soldier and the
+  water (Polystratus): Plutarch 43; dead before Alexander came: Arrian 3.21. The cloak: Plutarch 43. Burial at Persepolis: Arrian 3.22.
+  July 330; age about 50 (Arrian 3.22). Bessus calls himself king (Artaxerxes): Arrian 3.25.
+- **N24 Philotas, Parmenion.** The men want to go home, the speech: Curtius 6.2–4, Plutarch 47. The Greek allies paid off at Ecbatana:
+  Arrian 3.19. Persian dress: Plutarch 45, Diodorus 17.77. Philotas kept the report back for two days, trial, death: Arrian 3.26,
+  Curtius 6.7–11 (torture and confession in Curtius only). Parmenion, 70, killed by his own officers while reading a letter:
+  Arrian 3.26, Curtius 7.2; the racing camels, a journey of 30 or 40 days in 11: Strabo 15.2.10. "Three years earlier": the letter at
+  Tarsus (N12), 333 → 330.
+- **N25 Hindu Kush, Oxus, Bessus.** The crossing in spring 329, hunger, pack animals eaten raw: Arrian 3.28, Curtius 7.4. Which pass is
+  not known; the Khawak (about 3,850 m) is the usual guess, so the film says "believed" and "over 3,500 m". The desert before the
+  Oxus (about 75 km), deaths from thirst and from drinking: Curtius 7.5. Tent hides stuffed with chaff, five days: Arrian 3.29.
+  Bessus handed over, naked in a wooden collar by the road: Arrian 3.30 (from Ptolemy). Nose and ears cut off: Arrian 4.7, where
+  Arrian says he does not approve. How he died: the accounts differ (Arrian, Plutarch 43, Curtius 7.10, Diodorus 17.83).
+- **N26 Jaxartes, Polytimetus.** Alexandria Eschate (Khujand): Arrian 4.1, 4.4. Pella–Khujand 3,933 km on the great circle
+  (`film/route.mjs`, label K, said as "about 3,900"). Seven towns: Arrian 4.2–3. ✔ The relief column: 60 Companions, 800 mercenary
+  horse, 1,500 mercenary foot (Arrian 4.3; the film says "about 2,300"); about 40 horse and 300 foot escaped (Aristobulus in
+  Arrian 4.6); Curtius 7.7: 2,000 foot and 300 horse lost. ✔ His march of about 1,500 stades (280 km) in three days: Arrian 4.6.
+- **N27 The war without a battle.** Five columns: Arrian 4.16. Settlers who wanted to go home: Diodorus 17.99, 18.7 (they rose in 325
+  and 323; N44 must come back to this). ✔ "Slew more than one hundred and twenty thousand" of the Sogdians: Diodorus, contents of
+  book 17 (the chapter itself is lost). Spitamenes's head sent by the Massagetae: Arrian 4.17; brought by his wife: Curtius 8.3.
+  Apama married to Seleucus (Susa, 324): Arrian 7.4; the Seleucid kings, 312–63 BC.
+- **N28 Cleitus.** Plutarch 50–51, Arrian 4.8–9, Curtius 8.1–2. The song about the beaten commanders, the apple, the hidden sword, the
+  second door: Plutarch. Three days without food: Arrian 4.9. Anaxarchus: Plutarch 52, Arrian 4.9. His sister Lanice was the nurse.
+- **N29 The Rock, Roxane.** "Soldiers with wings", 12 talents, 300 climbers, about 30 fell, the linen flags: Arrian 4.18–19. Roxane:
+  Arrian 4.19, Plutarch 47. (Curtius puts the Rock in 328 and tells it of Ariamazes; the film follows Arrian's order.) "More than a
+  soldier earns in a lifetime": 12 talents = 72,000 drachmas against pay of about a drachma a day; our reading.
+- **N30 Proskynesis, the pages.** The cup and the kiss ("poorer by a kiss"): Chares in Plutarch 54 and Arrian 4.12. The pages'
+  plot (Hermolaus), the night of drinking: Arrian 4.13, Curtius 8.6. Callisthenes's death: racked and hanged (Ptolemy), died of
+  illness in fetters (Aristobulus), both in Arrian 4.14; Chares in Plutarch 55. "Four men in three years": Philotas and Parmenion
+  330, Cleitus 328, Callisthenes 327.
 
 ## 6. Notes from the research for later clips
 
