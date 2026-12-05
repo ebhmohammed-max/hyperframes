@@ -63,7 +63,7 @@ N01–N20; narration N01–N10; pictures 001–010.
 | Clip | Length s | State |
 | --- | --- | --- |
 | N02, N03, N04, N05 | 91.9, 100.4, 84.9, 90.1 | **rendered, frames checked, in `clips_work`** (no route line in them) |
-| TITLE, N01, N06, N07, N08 | 9.0, 86.4, 94.3, 91.7, 89.6 | rendered once and checked, then **rendered again** after the route line fix (queue 3, `/tmp/q31c.log`); the new files are the ones named `…_v3.mp4` in `clips_work` once uploaded; if they are not there, run `bash tools/render.sh TITLE N01 N06 N07 N08` |
+| TITLE, N01, N06, N07, N08 | 9.0, 86.4, 94.3, 91.7, 89.6 | rendered once and checked, then **rendered again** after the route line fix (queue 3, `/tmp/q31c.log`); TITLE and N01: checked, in `clips_work` as `…_v3.mp4`. N06: rendered again, **not uploaded**. N07, N08: queue 3 was still rendering them when the turn ended (see Drive below) |
 | N09–N16 | 93.4, 96.2, 97.1, 101.1, 98.9, 105.3, 89.6, 92.0 | recorded; fx done; pictures 021–051 to make |
 | N17–N20 | 100.5 … 96.3 (audio) | recorded; shot rows 052–066 written; pictures to make; no fx yet |
 | N21–N30 | | written, not recorded |
@@ -79,7 +79,8 @@ N01–N20; narration N01–N10; pictures 001–010.
 - `EP31_B02_images_011-020.zip`: `1VLapa4JhO9H2hQQk34CV4YahTWMcJ2vF`
 - `clips_work`, valid: `N02.mp4` `1t6iiqQiUAUh5vezGqweMY__ZKCud6hS8`, `N03.mp4` `1w3TQ7lcwr0eW8m5eD_kKgr8YxeB-pEue`, `N04.mp4` `1MWo-frLESHLZv6XgikuvoW9adOnDip_I`, `N05.mp4` `1Ierr9U1NKmVhMcPhUtlE91uy-2g3Sx7g`
 - `clips_work`, **superseded, do not use** (route line appears at the half-way moment): `N06.mp4` `1n7jGtW7EmGaFKnK9AlVftH8iMvGne3LH`, `N07.mp4` `1CQukqYVYn1_yiTar9KmXX0grv9V1zHo_`, `N08.mp4` `1VW7hpSkhlpw5ICCChprYDXQz8NDXT-sJ`, `TITLE.mp4` `1kajSBHsixg_BvsdPW7A9PAHMbHqxIk5W`
-V3IDS
+- `clips_work`, valid, after the route line fix: `TITLE_v3.mp4` `1aFKnOtR71VAb3XgJx8__cckfKO4sXouV`, `N01_v3.mp4` `1wUy4qy2Nin7AS1za3vlfEExRQsbY_E26` (save them as `TITLE.mp4`, `N01.mp4` in `out/renders/`)
+- **Not uploaded yet:** `N06`, `N07`, `N08` of queue 3 (the upload limit of the turn was reached at 12:13 UTC on 5 Dec). If `out/renders/N06.mp4`, `N07.mp4`, `N08.mp4` exist and are newer than 12:07 UTC, upload them as `N06_v3.mp4` …; if not, `bash tools/render.sh N06 N07 N08`.
 
 ## After a wipe
 
