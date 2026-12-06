@@ -101,7 +101,9 @@ Render queue: N16, N17, N18 and N11 again (for 033): see the table.
    059: seven turns).
 2. Render what has its pictures (`bash tools/render.sh N16 …` through a background process, about 7 minutes a clip); frame check;
    upload to `clips_work`. A render queue can also run N21 onward as soon as their pictures exist (two or three a clip).
-3. Open checks: label offsets of N09 line 7; N19 line 2 head; the `sec: "14"` card of N44 (seen only as a still of the plates).
+3. Small point left in N17 (line 6, the map of the three years): the big note at the top starts on the route line across Anatolia;
+   it reads well on the frame. Move it only if N17 is rendered again for another reason.
+   Open checks: label offsets of N09 line 7; N19 line 2 head; the `sec: "14"` card of N44 (seen only as a still of the plates).
 4. At the end: `python3 tools/chapters.py`; join (`tools/join.sh`), relay to Drive, `PUBLISH.md`, `SERIES_LOG.md`, PR title.
 
 ## Clips
@@ -109,11 +111,11 @@ Render queue: N16, N17, N18 and N11 again (for 033): see the table.
 | Clip | Length s | State |
 | --- | --- | --- |
 | TITLE, N01–N09 | 9.0, 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.7, 93.4 | **rendered, frames checked, in `clips_work`** |
-| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N15 + END = 24 minutes rendered) |
+| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N18 + END = 29 minutes rendered) |
 | N14, END | 105.3, 14.0 | **rendered, frames checked, in `clips_work`** (`N14.mp4` `1MwM-9xhcu-wLs8JNJsmasIaxioTF8-el`; `END.mp4` `1IYh4OAk8-PTzwkSfXDj-t0rUO9ClqUey`) |
 | N15 | 89.6 | **rendered (second render, card label corrected), frames checked, in `clips_work`** (`N15.mp4` `1QXtKtoAH-goyu5jxSOAPzOhSCPU6uFSr`) |
 | N16, N17 | 92.0, 101.5 | **rendered, frames checked, in `clips_work`** (`N16.mp4` `1SyehrQWE_-EH7jKf-glOojwkgUqYX4uq`; `N17.mp4` `1J_lWLskirVQF967SZr_xG4QPPCzm966X`) |
-| N18 | 104.0 | rendered twice (the first left the Plutarch card plate empty for five seconds; times corrected). **Second render: if no id stands here, render (`bash tools/render.sh N18`), check, upload** |
+| N18 | 104.0 | second render done and frames checked (6 Dec, turn 6), **but NOT on Drive: the upload was refused by the rate limit.** If `out/renders/N18.mp4` (104.0 s) is still there, upload it to `clips_work`; after a wipe render it again (`bash tools/render.sh N18`), check, upload |
 | N19, N20 | 99.3, 97.3 | recorded; fx done; pictures 060–066 to make |
 | N21–N30 | 97.7, 103.9, 97.0, 97.0, 97.9, 94.9, 102.4, 93.5, 102.3, 94.9 | recorded; fx done; pictures 067–087 to make |
 | N31–N40 | 87.5, 100.1, 94.5, 94.7, 98.5, 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 088–108 to make |
