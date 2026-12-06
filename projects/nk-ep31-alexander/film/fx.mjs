@@ -32,7 +32,7 @@ export function buildFx({ cid, win, lead, D }) {
     // ── number card
     const STATS = fx.stat ? (Array.isArray(fx.stat[0]) ? fx.stat : [fx.stat]) : []; // one card, or several in turn: each leaves when the next arrives
     for (let si = 0; si < STATS.length; si++) {
-      const [big, lab, src = "", at, hold = 0] = STATS[si], id = `x${n}s${si}`, a0 = Math.max(t0, U(w, at ?? w.a.un.length - 1) - 0.05), a1 = si + 1 < STATS.length ? U(w, STATS[si + 1][3]) - 0.15 : tE + hold;
+      const [big, lab, src = "", at, hold = 0] = STATS[si], id = `x${n}s${si}`, a0 = Math.max(t0, U(w, at ?? w.a.un.length - 1) - 0.05), a1 = si + 1 < STATS.length ? U(w, STATS[si + 1][3]) - 0.15 : fx.reg && fx.regFrom != null ? Math.min(tE + hold, U(w, fx.regFrom) - 0.15) : tE + hold; // a plate that starts later in the line takes the screen from the last card
       css += `
     #${id}-c { position: absolute; left: 64px; top: 150px; padding: 14px 40px 18px 30px; background: linear-gradient(170deg, rgba(51,35,26,0.94) 0%, rgba(10,6,5,0.94) 100%); border: 2px solid rgba(233,196,106,0.8); border-left: 10px solid ${K.gold}; box-shadow: 0 10px 40px rgba(0,0,0,0.6); opacity: 0; }
     #${id}-b { font: 600 108px/1.2 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${K.gold}; white-space: nowrap;${/[\u0B80-\u0BFF]/.test(big) ? " padding-bottom: 14px;" : ""} }

@@ -157,7 +157,8 @@ export const VIEWS = {
   persia: [57, 30, 27.5],     // Babylon to Kabul
   east: [67, 20, 30.5],       // Bactria and Sogdiana
   sogdia: [67, 25, 33.4],     // Kabul to the Jaxartes: the Hindu Kush, Bactra, Samarkand, Khujand (329–327)
-  india: [67, 24, 22.8],      // the Indus and the way back
+  india: [67, 24, 23.6],      // the Indus and the way back
+  punjab: [72, 15, 31.0],     // Kabul to the Beas: Swat, Taxila, the Jhelum (327–326)
 };
 const PLANE = `<svg width="40" height="40" viewBox="-20 -20 40 40"><circle cx="0" cy="0" r="9" fill="#ffffff" stroke="#1d130d" stroke-width="2.5"/><circle cx="0" cy="0" r="15" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.6"/></svg>`;
 
