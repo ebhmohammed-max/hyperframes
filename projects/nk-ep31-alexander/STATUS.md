@@ -103,7 +103,7 @@ N01–N20; narration N01–N10; pictures 001–010.
 | Clip | Length s | State |
 | --- | --- | --- |
 | TITLE, N01–N09 | 9.0, 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.7, 93.4 | **rendered, frames checked, in `clips_work`** (13.9 minutes) |
-| N10–N13 | 96.2, 97.1, 101.1, 98.9 | N11, N12: **rendered, checked, in `clips_work`**. N10 (second render), N13: see the Drive list below |
+| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N13 = 20.5 minutes) |
 | N14–N16 | 105.3, 89.6, 92.0 | recorded; fx done; pictures 041–051 to make |
 | N17–N20 | 101.4, 104.0, 99.3, 97.3 | recorded; fx done; pictures 052–066 to make |
 | N21–N30 | 97.7, 103.9, 97.0, 97.0, 100.6, 94.9, 102.4, 93.5, 102.3, 94.9 | recorded (**N25 again**); fx done; pictures 067–087 to make |
@@ -131,8 +131,10 @@ N01–N20; narration N01–N10; pictures 001–010.
   - `N07_v3.mp4` `1GWowFykqcBAtUrwlw9YA8blqpBBDIyhK`
   - `N08_v3.mp4` `1ZB81ucez3woajDyVhO3lUHB8ywnivzcp`
   - `N09.mp4` `11oB5rZM-A8wT3839xD02rBdIo7kyvHrO`
+  - `N10.mp4` `1dFiXqwBIaW4nkvmQcyPkmks1zFriVdLT` (the second render)
   - `N11.mp4` `1Cw2ek-PSNOtGYPm5htI74X8EJEirY-MC`
   - `N12.mp4` `1NrJylaFxvLzDD2ZWQYQ0-3zSbpH-d3F1`
+  - `N13.mp4` `1_2jDH3FhLxFKohpUZhkvQJl6vQbqjxzQ`
 - `clips_work`, **superseded, do not use** (the route line appears at the half-way moment; they can be deleted by hand):
   `N06.mp4` `1n7jGtW7EmGaFKnK9AlVftH8iMvGne3LH`, `N07.mp4` `1CQukqYVYn1_yiTar9KmXX0grv9V1zHo_`, `N08.mp4`
   `1VW7hpSkhlpw5ICCChprYDXQz8NDXT-sJ`, `TITLE.mp4` `1kajSBHsixg_BvsdPW7A9PAHMbHqxIk5W`
