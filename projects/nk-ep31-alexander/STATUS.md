@@ -91,14 +91,17 @@ N01–N20; narration N01–N10; pictures 001–010.
   names now sit as labels at Pella, Memphis and Babylon); the number cards of N42 and N45 seen.
 - **End card rendered** (14 s). Renders N14, N15: see the table.
 
+**Turn 6 (6 Dec 2026):** pictures 051–059 made and checked (N16, N17, N18 complete); **picture 033 made again** (flat roofs,
+no red tiles; the old one is in the B04 zip, the new one in the B06 zip, which `restore.sh` unpacks later, so it wins).
+Render queue: N16, N17, N18 and N11 again (for 033): see the table.
+
 ## Next
 
-1. **Pictures 051–060** (ten a turn): N16 (051), N17 (052–055), N18 (056–059), N19 (060). Then 061–126.
+1. **Pictures 060–069** (ten a turn): N19 (060–063), N20 (064–066), N21 (067, 068), N22 (069). Then 070–126 (67 pictures after
+   059: seven turns).
 2. Render what has its pictures (`bash tools/render.sh N16 …` through a background process, about 7 minutes a clip); frame check;
    upload to `clips_work`. A render queue can also run N21 onward as soon as their pictures exist (two or three a clip).
 3. Open checks: label offsets of N09 line 7; N19 line 2 head; the `sec: "14"` card of N44 (seen only as a still of the plates).
-   Picture 033 (N11 line 3, the harbour city) has red tiled roofs that look later than the fourth century BC: remake it if a
-   picture call is free, then render N11 again.
 4. At the end: `python3 tools/chapters.py`; join (`tools/join.sh`), relay to Drive, `PUBLISH.md`, `SERIES_LOG.md`, PR title.
 
 ## Clips
@@ -125,7 +128,8 @@ N01–N20; narration N01–N10; pictures 001–010.
   `EP31_narration_part5_N41-N46_END_N25.zip` `1DExIkFd4_dQ2-keByuwC0sHTvBwUonYn` (**unzip this one last: it holds the valid N25**)
 - Pictures: `EP31_B01_images_001-010.zip` `1UhVw59ftmPJXaQ4eoFg6kyt0QQtXdYYw`; `EP31_B02_images_011-020.zip`
   `1VLapa4JhO9H2hQQk34CV4YahTWMcJ2vF`; `EP31_B03_images_021-030.zip` `1HHmkKmOt0CWkpyu22D2AlBDG1oan1A0a`; `EP31_B04_images_031-040.zip`
-  `1IAwtWzHIYziqi2mHOYfA65Gk8wBjjBJc`; `EP31_B05_images_041-050.zip` `1NTwHs6J3wIuAEac3Rfq-_ROxqcO_9emN`
+  `1IAwtWzHIYziqi2mHOYfA65Gk8wBjjBJc`; `EP31_B05_images_041-050.zip` `1NTwHs6J3wIuAEac3Rfq-_ROxqcO_9emN`;
+  `EP31_B06_images_051-059_and_033_again.zip` `1SK22PwOe_PDTxj-IWtcjAqsCt938fHX1`
 - **`clips_work`, valid, use these in the join** (save `<clip>_v3.mp4` as `<clip>.mp4` in `out/renders/`):
   - `TITLE_v3.mp4` `1aFKnOtR71VAb3XgJx8__cckfKO4sXouV`
   - `N01_v3.mp4` `1wUy4qy2Nin7AS1za3vlfEExRQsbY_E26`

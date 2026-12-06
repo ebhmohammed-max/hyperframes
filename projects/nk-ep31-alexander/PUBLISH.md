@@ -88,8 +88,7 @@ texts; no ancient text was read line by line for this film. List a source only i
   Issus, Gaugamela, the Persian Gates, three for the Jhelum) are simplified blocks, not to scale, and each plate says so.
 - **The pictures are AI-generated illustrations, not photographs and not ancient art.** Every year card says so. No face is shown as
   Alexander's or anybody's: figures are seen from behind, far away, helmeted or in shadow.
-- **Known flaws left in:** [fill at the end; so far: picture 033 (N11, the fleet off a walled harbour) has red tiled roofs that look
-  later than the fourth century BC.]
+- **Known flaws left in:** [fill at the end.]
 - **The legends.** The "three last wishes" and "he wept because there were no more worlds to conquer" are told and marked as later
   stories that no ancient account carries (N46). Viewers who know them as fact may write in.
 - **Policy check** (`YOUTUBE_POLICY.md`, section 14): the form (annals: thirteen year chapters), the opening (the plain event: the
