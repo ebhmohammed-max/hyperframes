@@ -136,7 +136,9 @@ through (six in turn 8). Upload each clip when its frames are checked, not in a 
 | N22 | 103.9 | **rendered (second render), frames checked, in `clips_work`** (`N22.mp4` `1DSNfw3OgGSF74Qk4O0ACR8ktfKVqsBvw`) |
 | N26 | 94.9 | **rendered, frames checked, in `clips_work`** (`N26.mp4` `1VVdx8LcOAP-cnxTiVsmNfL0MidcmGRz-`) |
 | N25 | 97.9 | **rendered (second render), frames checked, in `clips_work`** (`N25.mp4` `15Y3DxzCzw9hOi-7CKRWcm59BOzBdVscH`) |
-| N24, N27, N28, N29, N30 | 97.0, 102.4, 93.5, 102.3, 94.9 | in the render queue of turn 9: if no id stands here, render, check, upload |
+| N24 | 97.0 | **rendered, frames checked, in `clips_work`** (`N24.mp4` `1CGrOtK2BC3lL0o7Wg4O-cK1vHePvEBrM`) |
+| N27 | 102.4 | rendered, frames checked, **NOT on Drive** (upload refused by the rate limit in turn 9): render again after a wipe, else upload `out/renders/N27.mp4` first |
+| N28, N29, N30 | 93.5, 102.3, 94.9 | in the render queue of turn 9: if no id stands here, render, check, upload |
 | N31–N40 | 87.5, 100.1, 94.5, 94.7, 98.5, 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 088–108 to make |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
 
