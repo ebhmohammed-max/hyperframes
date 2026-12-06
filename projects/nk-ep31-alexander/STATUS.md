@@ -101,16 +101,18 @@ their first item; six plates (N21, N24, N35, N38, N41, N45) opened three to six 
 fraction of a sentence). Run it after every change of `fx_table.mjs`. Render queue: N19, N20, N21.
 
 **Turn 8 (6 Dec 2026):** `N20.mp4` and `N21.mp4` uploaded. Pictures 070–079 made and checked (N22, N23, N25, N26 complete).
-**Picture 073 (N24 line 2: the diadem, the helmet, the felt hat) shows a hat that looks modern (like a fedora): make it again** (ask for
-a flat round Macedonian felt cap, a kausia, without a creased crown) **before N24 is rendered.** Render queue: N22, N23, N25, N26.
+Picture 073 came out with a modern-looking hat (made again in turn 9). Render queue: N22, N23, N25, N26.
+
+**Turn 9 (6 Dec 2026):** picture 073 made again (a flat felt cap now; it is in the B09 zip, which wins over B08) and pictures
+080–088 made and checked (N24, N27, N28, N29, N30 complete; 088 of N31). Render queue: N24, N27, N28, N29, N30.
 
 ## Next
 
 Drive uploads: the rate limit refuses uploads that follow each other within a minute or two; uploads several minutes apart all went
 through (six in turn 8). Upload each clip when its frames are checked, not in a batch at the end.
 
-1. **Pictures: 073 again, then 080–088** (ten a turn): N27 (080), N28 (081, 082), N29 (083–085), N30 (086, 087), N31 (088).
-   Then 089–126 (38 pictures: four turns).
+1. **Pictures 089–098** (ten a turn): N31 (089), N32 (090, 091), N33 (092, 093), N34 (094, 095), N35 (096, 097), N36 (098).
+   Then 099–126 (28 pictures: three turns).
 2. Render what has its pictures (`bash tools/render.sh N16 …` through a background process, about 7 minutes a clip); frame check;
    upload to `clips_work`. A render queue can also run N21 onward as soon as their pictures exist (two or three a clip).
 3. Small point left in N17 (line 6, the map of the three years): the big note at the top starts on the route line across Anatolia;
@@ -134,8 +136,7 @@ through (six in turn 8). Upload each clip when its frames are checked, not in a 
 | N22 | 103.9 | **rendered (second render), frames checked, in `clips_work`** (`N22.mp4` `1DSNfw3OgGSF74Qk4O0ACR8ktfKVqsBvw`) |
 | N26 | 94.9 | **rendered, frames checked, in `clips_work`** (`N26.mp4` `1VVdx8LcOAP-cnxTiVsmNfL0MidcmGRz-`) |
 | N25 | 97.9 | **rendered (second render), frames checked, in `clips_work`** (`N25.mp4` `15Y3DxzCzw9hOi-7CKRWcm59BOzBdVscH`) |
-| N24 | 97.0 | recorded; fx done; wait for the new picture 073 |
-| N27–N30 | 102.4, 93.5, 102.3, 94.9 | recorded; fx done; pictures 080–087 to make |
+| N24, N27, N28, N29, N30 | 97.0, 102.4, 93.5, 102.3, 94.9 | in the render queue of turn 9: if no id stands here, render, check, upload |
 | N31–N40 | 87.5, 100.1, 94.5, 94.7, 98.5, 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 088–108 to make |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
 
@@ -151,7 +152,8 @@ through (six in turn 8). Upload each clip when its frames are checked, not in a 
   `1VLapa4JhO9H2hQQk34CV4YahTWMcJ2vF`; `EP31_B03_images_021-030.zip` `1HHmkKmOt0CWkpyu22D2AlBDG1oan1A0a`; `EP31_B04_images_031-040.zip`
   `1IAwtWzHIYziqi2mHOYfA65Gk8wBjjBJc`; `EP31_B05_images_041-050.zip` `1NTwHs6J3wIuAEac3Rfq-_ROxqcO_9emN`;
   `EP31_B06_images_051-059_and_033_again.zip` `1SK22PwOe_PDTxj-IWtcjAqsCt938fHX1`;
-  `EP31_B07_images_060-069.zip` `1X162LwFyHDHdNXGdDqeM5DxRb1T6h_f7`; `EP31_B08_images_070-079.zip` `1bpX5mPYJQInfMFhiHUZHRhbtWoERjmQy`
+  `EP31_B07_images_060-069.zip` `1X162LwFyHDHdNXGdDqeM5DxRb1T6h_f7`; `EP31_B08_images_070-079.zip` `1bpX5mPYJQInfMFhiHUZHRhbtWoERjmQy`;
+  `EP31_B09_images_080-088_and_073_again.zip` `1135IcdDqpHC-gEkkLeFlHowdhA7FjCc5`
 - **`clips_work`, valid, use these in the join** (save `<clip>_v3.mp4` as `<clip>.mp4` in `out/renders/`):
   - `TITLE_v3.mp4` `1aFKnOtR71VAb3XgJx8__cckfKO4sXouV`
   - `N01_v3.mp4` `1wUy4qy2Nin7AS1za3vlfEExRQsbY_E26`
