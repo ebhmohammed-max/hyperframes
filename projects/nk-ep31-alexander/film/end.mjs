@@ -35,7 +35,7 @@ ${REG_CSS}
     #e-all { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
     #e-sh { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: linear-gradient(180deg, rgba(10,6,5,0.82) 0%, rgba(10,6,5,0.25) 26%, rgba(10,6,5,0.12) 100%); }
     #e-sh2 { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: linear-gradient(180deg, rgba(10,6,5,0) 50%, rgba(10,6,5,0.9) 72%, rgba(10,6,5,0.94) 100%); opacity: 0; }
-    #e-hd0 { position: absolute; left: 960px; top: 846px; width: 800px; text-align: right; font: 500 25px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; opacity: 0; }
+    #e-hd0 { position: absolute; left: 960px; top: 916px; width: 800px; text-align: right; font: 500 25px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; opacity: 0; }
     .e-big { position: absolute; left: 0; width: 1920px; font: 700 50px/1.6 "NK Serif Tamil", serif; color: ${K.gold}; white-space: nowrap; text-align: center; opacity: 0; text-shadow: 0 2px 16px rgba(0,0,0,0.95), 0 0 10px rgba(0,0,0,0.9); }
     #e-b0 { top: 128px; color: ${K.sand}; } #e-b1 { top: 204px; }
     #e-l3 { position: absolute; left: ${X0}px; top: 728px; width: 1480px; font: 600 34px/1.6 "NK Sans Tamil", sans-serif; color: ${K.sand}; white-space: nowrap; opacity: 0; }

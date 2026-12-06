@@ -83,32 +83,36 @@ N01–N20; narration N01–N10; pictures 001–010.
 - **Renders:** N10 (second render), N11, N12, N13: see the table.
 - All `reuse` names and `CARD_BG` names of N01–N46 checked against `shots/shots.txt` by script: none missing.
 
+**Turn 5 (6 Dec 2026, after a wipe of the sandbox; restored from the branch and Drive as described below):**
+- **Narration N41–N46, the end line (`END.mp3`) and N25 (again, now naming Strabo) recorded** (voice-02) and aligned. **All 46 clips
+  are recorded: 4,297.7 s (71.6 minutes) of narration; every script file is frozen.** `narration/end.json` holds the measured times.
+- **Pictures 041–050 made and checked** (N14, N15 complete; 049, 050 of N16).
+- **Plates of N41–N46 seen on stills** (`platestill.mjs`, `stills.py`): one fault (the map of the divided empire in N44: the three
+  names now sit as labels at Pella, Memphis and Babylon); the number cards of N42 and N45 seen.
+- **End card rendered** (14 s). Renders N14, N15: see the table.
+
 ## Next
 
-1. **Record N41–N46, the end line (`narration/text/END.txt`) and N25 again** (eight calls). Then `$PY script/align.py N41 … N46 N25`;
-   measure the three sentences of `END.mp3` (`ffmpeg -af silencedetect=noise=-35dB:d=0.25`) into `narration/end.json` (remove
-   `"estimate"`); `node film/gen.mjs N25 N41 … N46`; `node film/end.mjs`; **stills of the plates of N41–N46**
-   (`node tools/platestill.mjs <dir> N41 …`, `AT=0.97` and `0.45`) and correct the times; zip as `EP31_narration_part5_N41-N46_END_N25.zip`.
-2. **Pictures 041–050** (ten a turn): N14 (041–043), N15 (044–048), N16 (049, 050). Then 051–…
-   - The film has 86 pictures to go. To finish sooner, clips from N21 on can be rendered with fewer new pictures: every line without
-     its own picture already has a plate, a number card or a `reuse`.
-3. Render what has its pictures; frame check; upload to `clips_work`.
-4. Open checks: label offsets of N09 line 7; N19 line 2 head; `ch04.mjs` `sec: "14"` card; `node film/gen.mjs N29` printed one
-   MISSING line more than its two pictures (look at it when 083–085 exist). Picture 033 (N11 line 3, the harbour city) has red tiled
-   roofs that look later than the fourth century BC: remake it if a picture call is free, then render N11 again.
-5. Join (`tools/join.sh`: update its clip list comment), relay, `PUBLISH.md`, `SERIES_LOG.md`, PR title.
+1. **Pictures 051–060** (ten a turn): N16 (051), N17 (052–055), N18 (056–059), N19 (060). Then 061–126.
+2. Render what has its pictures (`bash tools/render.sh N16 …` through a background process, about 7 minutes a clip); frame check;
+   upload to `clips_work`. A render queue can also run N21 onward as soon as their pictures exist (two or three a clip).
+3. Open checks: label offsets of N09 line 7; N19 line 2 head; the `sec: "14"` card of N44 (seen only as a still of the plates).
+   Picture 033 (N11 line 3, the harbour city) has red tiled roofs that look later than the fourth century BC: remake it if a
+   picture call is free, then render N11 again.
+4. At the end: `python3 tools/chapters.py`; join (`tools/join.sh`), relay to Drive, `PUBLISH.md`, `SERIES_LOG.md`, PR title.
 
 ## Clips
 
 | Clip | Length s | State |
 | --- | --- | --- |
-| TITLE, N01–N09 | 9.0, 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.7, 93.4 | **rendered, frames checked, in `clips_work`** (13.9 minutes) |
+| TITLE, N01–N09 | 9.0, 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.7, 93.4 | **rendered, frames checked, in `clips_work`** |
 | N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N13 = 20.5 minutes) |
-| N14–N16 | 105.3, 89.6, 92.0 | recorded; fx done; pictures 041–051 to make |
+| N14, N15, END | 105.3, 89.6, 14.0 | see the Drive list below |
+| N16 | 92.0 | recorded; fx done; picture 051 to make |
 | N17–N20 | 101.4, 104.0, 99.3, 97.3 | recorded; fx done; pictures 052–066 to make |
-| N21–N30 | 97.7, 103.9, 97.0, 97.0, 100.6, 94.9, 102.4, 93.5, 102.3, 94.9 | recorded (**N25 again**); fx done; pictures 067–087 to make |
+| N21–N30 | 97.7, 103.9, 97.0, 97.0, 97.9, 94.9, 102.4, 93.5, 102.3, 94.9 | recorded; fx done; pictures 067–087 to make |
 | N31–N40 | 87.5, 100.1, 94.5, 94.7, 98.5, 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 088–108 to make |
-| N41–N46, END | | written, **not recorded**; shot rows 109–126; fx written, not seen; end card built on estimated times |
+| N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
 
 ## Drive
 
@@ -116,10 +120,11 @@ N01–N20; narration N01–N10; pictures 001–010.
 - `clips_work` (rendered clips): `1nCvffCq7aH6z9wGu6ADUVknKrLSAY1l_`
 - Narration: `EP31_narration_part1_N01-N10.zip` `1LOEE83fKSnVtff6lDzMsAdISLaKavKC3`; `…part2_N11-N20.zip`
   `1dMQa3bCOveB6Hsu2OrHMosfFzjqM9HTf`; `…part3_N21-N30.zip` `1Bpy_MOa1A-44TDr_RBpdDRsyKfAQgAbI` (its N25 will be superseded);
-  `…part4_N31-N40.zip` `1xUdA_A141rukLGSxq4jHUBUutZqsJT_h`
+  `…part4_N31-N40.zip` `1xUdA_A141rukLGSxq4jHUBUutZqsJT_h`;
+  `EP31_narration_part5_N41-N46_END_N25.zip` `1DExIkFd4_dQ2-keByuwC0sHTvBwUonYn` (**unzip this one last: it holds the valid N25**)
 - Pictures: `EP31_B01_images_001-010.zip` `1UhVw59ftmPJXaQ4eoFg6kyt0QQtXdYYw`; `EP31_B02_images_011-020.zip`
   `1VLapa4JhO9H2hQQk34CV4YahTWMcJ2vF`; `EP31_B03_images_021-030.zip` `1HHmkKmOt0CWkpyu22D2AlBDG1oan1A0a`; `EP31_B04_images_031-040.zip`
-  `1IAwtWzHIYziqi2mHOYfA65Gk8wBjjBJc`
+  `1IAwtWzHIYziqi2mHOYfA65Gk8wBjjBJc`; `EP31_B05_images_041-050.zip` `1NTwHs6J3wIuAEac3Rfq-_ROxqcO_9emN`
 - **`clips_work`, valid, use these in the join** (save `<clip>_v3.mp4` as `<clip>.mp4` in `out/renders/`):
   - `TITLE_v3.mp4` `1aFKnOtR71VAb3XgJx8__cckfKO4sXouV`
   - `N01_v3.mp4` `1wUy4qy2Nin7AS1za3vlfEExRQsbY_E26`
@@ -142,6 +147,6 @@ N01–N20; narration N01–N10; pictures 001–010.
 ## After a wipe
 
 1. `git fetch -q origin arena/d486087a-hyperframes && git reset -q --hard FETCH_HEAD`; toolchain: `bash projects/nk-ep23-hitler/tools/setup.sh` (about 2 minutes, as a background process).
-2. Download the narration zips and the picture zips from Drive into `google_drive/`; unzip the mp3 into `narration/`, the pictures into `google_drive/ep31_pics/raw/`; `bash tools/restore.sh`.
+2. Download the narration zips and the picture zips from Drive (`download_file` with `file_id` only; they land in `google_drive/`). Unzip the mp3 into `narration/` (part 5 last, or `unzip -o` it: its N25 is the valid one). `bash tools/restore.sh` unpacks the picture zips found in `google_drive/` and rebuilds `out/img`.
 3. `node script/build.mjs`, `$PY script/align.py <the clips that have an mp3>` (it needs the clip names), `python3 shots/expand.py`.
 4. Rendered clips: download from `clips_work` into `out/renders/` under the plain clip name.
