@@ -112,8 +112,9 @@ Render queue: N16, N17, N18 and N11 again (for 033): see the table.
 | N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N15 + END = 24 minutes rendered) |
 | N14, END | 105.3, 14.0 | **rendered, frames checked, in `clips_work`** (`N14.mp4` `1MwM-9xhcu-wLs8JNJsmasIaxioTF8-el`; `END.mp4` `1IYh4OAk8-PTzwkSfXDj-t0rUO9ClqUey`) |
 | N15 | 89.6 | **rendered (second render, card label corrected), frames checked, in `clips_work`** (`N15.mp4` `1QXtKtoAH-goyu5jxSOAPzOhSCPU6uFSr`) |
-| N16 | 92.0 | recorded; fx done; picture 051 to make |
-| N17–N20 | 101.4, 104.0, 99.3, 97.3 | recorded; fx done; pictures 052–066 to make |
+| N16, N17 | 92.0, 101.5 | **rendered, frames checked, in `clips_work`** (`N16.mp4` `1SyehrQWE_-EH7jKf-glOojwkgUqYX4uq`; `N17.mp4` `1J_lWLskirVQF967SZr_xG4QPPCzm966X`) |
+| N18; N11 again | 104.0; 97.1 | in the render queue of turn 6: if no id stands here, render (`bash tools/render.sh N18 N11`), check, upload |
+| N19, N20 | 99.3, 97.3 | recorded; fx done; pictures 060–066 to make |
 | N21–N30 | 97.7, 103.9, 97.0, 97.0, 97.9, 94.9, 102.4, 93.5, 102.3, 94.9 | recorded; fx done; pictures 067–087 to make |
 | N31–N40 | 87.5, 100.1, 94.5, 94.7, 98.5, 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 088–108 to make |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
