@@ -105,11 +105,17 @@ Picture 073 came out with a modern-looking hat (made again in turn 9). Render qu
 
 **Turn 9 (6 Dec 2026):** picture 073 made again (a flat felt cap now; it is in the B09 zip, which wins over B08) and pictures
 080–088 made and checked (N24, N27, N28, N29, N30 complete; 088 of N31). Render queue: N24, N27, N28, N29, N30.
+All five rendered and checked on frames. `N24.mp4` uploaded. The upload of `N27.mp4` was refused by the rate limit (the third
+upload in 15 minutes: B09 zip 16:35, N24 16:43, N27 16:50 UTC), so N27, N28, N29, N30 are **not on Drive yet**. N28 was rendered a
+second time: its line 2 quotation plate stood empty for 2.7 s (`regFrom` 1 → 1.6); N42 line 2 got `regFrom: 0.6` for the same reason.
 
 ## Next
 
 Drive uploads: the rate limit refuses uploads that follow each other within a minute or two; uploads several minutes apart all went
 through (six in turn 8). Upload each clip when its frames are checked, not in a batch at the end.
+In turn 9 an upload seven minutes after the last one was refused all the same: leave ten minutes between uploads when there is time.
+**First thing in the next turn: upload `out/renders/N27.mp4`, `N28.mp4`, `N29.mp4`, `N30.mp4` to `clips_work`** (after a wipe: render
+them again; `fx_table.mjs` and the pictures are complete for them).
 
 1. **Pictures 089–098** (ten a turn): N31 (089), N32 (090, 091), N33 (092, 093), N34 (094, 095), N35 (096, 097), N36 (098).
    Then 099–126 (28 pictures: three turns).
@@ -125,7 +131,7 @@ through (six in turn 8). Upload each clip when its frames are checked, not in a 
 | Clip | Length s | State |
 | --- | --- | --- |
 | TITLE, N01–N09 | 9.0, 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.7, 93.4 | **rendered, frames checked, in `clips_work`** |
-| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N23, N25, N26 + END = 41 minutes rendered) |
+| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N30 + END = 49.5 minutes rendered; N27–N30 not on Drive yet) |
 | N14, END | 105.3, 14.0 | **rendered, frames checked, in `clips_work`** (`N14.mp4` `1MwM-9xhcu-wLs8JNJsmasIaxioTF8-el`; `END.mp4` `1IYh4OAk8-PTzwkSfXDj-t0rUO9ClqUey`) |
 | N15 | 89.6 | **rendered (second render, card label corrected), frames checked, in `clips_work`** (`N15.mp4` `1QXtKtoAH-goyu5jxSOAPzOhSCPU6uFSr`) |
 | N16, N17 | 92.0, 101.5 | **rendered, frames checked, in `clips_work`** (`N16.mp4` `1SyehrQWE_-EH7jKf-glOojwkgUqYX4uq`; `N17.mp4` `1J_lWLskirVQF967SZr_xG4QPPCzm966X`) |
@@ -137,8 +143,7 @@ through (six in turn 8). Upload each clip when its frames are checked, not in a 
 | N26 | 94.9 | **rendered, frames checked, in `clips_work`** (`N26.mp4` `1VVdx8LcOAP-cnxTiVsmNfL0MidcmGRz-`) |
 | N25 | 97.9 | **rendered (second render), frames checked, in `clips_work`** (`N25.mp4` `15Y3DxzCzw9hOi-7CKRWcm59BOzBdVscH`) |
 | N24 | 97.0 | **rendered, frames checked, in `clips_work`** (`N24.mp4` `1CGrOtK2BC3lL0o7Wg4O-cK1vHePvEBrM`) |
-| N27 | 102.4 | rendered, frames checked, **NOT on Drive** (upload refused by the rate limit in turn 9): render again after a wipe, else upload `out/renders/N27.mp4` first |
-| N28, N29, N30 | 93.5, 102.3, 94.9 | in the render queue of turn 9: if no id stands here, render, check, upload |
+| N27, N28, N29, N30 | 102.4, 93.5, 102.3, 94.9 | rendered (N28 twice), frames checked, **NOT on Drive** (rate limit, turn 9): upload `out/renders/<clip>.mp4` first; after a wipe render again |
 | N31–N40 | 87.5, 100.1, 94.5, 94.7, 98.5, 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 088–108 to make |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
 
