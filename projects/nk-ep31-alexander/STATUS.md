@@ -102,6 +102,8 @@ fraction of a sentence). Run it after every change of `fx_table.mjs`. Render que
 
 ## Next
 
+0. **First: upload `out/renders/N20.mp4` and `N21.mp4` to `clips_work`** (checked; refused by the rate limit in turn 7. About three to five
+   uploads go through in one turn: upload finished clips before the picture zip).
 1. **Pictures 070–079** (ten a turn): N22 (070), N23 (071, 072), N24 (073, 074), N25 (075, 076), N26 (077, 078), N27 (079). Then
    080–126 (57 pictures after 069: six turns).
 2. Render what has its pictures (`bash tools/render.sh N16 …` through a background process, about 7 minutes a clip); frame check;
@@ -116,14 +118,14 @@ fraction of a sentence). Run it after every change of `fx_table.mjs`. Render que
 | Clip | Length s | State |
 | --- | --- | --- |
 | TITLE, N01–N09 | 9.0, 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.7, 93.4 | **rendered, frames checked, in `clips_work`** |
-| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N18 + END = 29 minutes rendered) |
+| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N21 + END = 34 minutes rendered) |
 | N14, END | 105.3, 14.0 | **rendered, frames checked, in `clips_work`** (`N14.mp4` `1MwM-9xhcu-wLs8JNJsmasIaxioTF8-el`; `END.mp4` `1IYh4OAk8-PTzwkSfXDj-t0rUO9ClqUey`) |
 | N15 | 89.6 | **rendered (second render, card label corrected), frames checked, in `clips_work`** (`N15.mp4` `1QXtKtoAH-goyu5jxSOAPzOhSCPU6uFSr`) |
 | N16, N17 | 92.0, 101.5 | **rendered, frames checked, in `clips_work`** (`N16.mp4` `1SyehrQWE_-EH7jKf-glOojwkgUqYX4uq`; `N17.mp4` `1J_lWLskirVQF967SZr_xG4QPPCzm966X`) |
 | N18 | 104.0 | **rendered (second render), frames checked, in `clips_work`** (`N18.mp4` `19i0YotYJBFgWJRDW0MrPgwStaRkC_wxt`) |
 | N19 | 99.3 | **rendered, frames checked, in `clips_work`** (`N19.mp4` `11IovOv1EJDA5ChW9QX2HLSPXgvEgzmE_`) |
 | N20 | 97.3 | rendered and frames checked (turn 7), **NOT on Drive: upload refused by the rate limit.** If `out/renders/N20.mp4` (97.3 s) is there, upload it; after a wipe render again, check, upload |
-| N21 | 97.7 | in the render queue of turn 7; if `out/renders/N21.mp4` is there: check frames, upload; else render |
+| N21 | 97.7 | rendered and frames checked (turn 7), **NOT on Drive (rate limit).** If `out/renders/N21.mp4` (97.7 s) is there, upload it; after a wipe render again, check, upload |
 | N22–N30 | 103.9, 97.0, 97.0, 97.9, 94.9, 102.4, 93.5, 102.3, 94.9 | recorded; fx done; pictures 070–087 to make |
 | N31–N40 | 87.5, 100.1, 94.5, 94.7, 98.5, 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 088–108 to make |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
