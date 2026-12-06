@@ -123,7 +123,7 @@ through (six in turn 8). Upload each clip when its frames are checked, not in a 
 | Clip | Length s | State |
 | --- | --- | --- |
 | TITLE, N01–N09 | 9.0, 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.7, 93.4 | **rendered, frames checked, in `clips_work`** |
-| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N21 + END = 34 minutes rendered) |
+| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N23, N25, N26 + END = 41 minutes rendered) |
 | N14, END | 105.3, 14.0 | **rendered, frames checked, in `clips_work`** (`N14.mp4` `1MwM-9xhcu-wLs8JNJsmasIaxioTF8-el`; `END.mp4` `1IYh4OAk8-PTzwkSfXDj-t0rUO9ClqUey`) |
 | N15 | 89.6 | **rendered (second render, card label corrected), frames checked, in `clips_work`** (`N15.mp4` `1QXtKtoAH-goyu5jxSOAPzOhSCPU6uFSr`) |
 | N16, N17 | 92.0, 101.5 | **rendered, frames checked, in `clips_work`** (`N16.mp4` `1SyehrQWE_-EH7jKf-glOojwkgUqYX4uq`; `N17.mp4` `1J_lWLskirVQF967SZr_xG4QPPCzm966X`) |
@@ -133,7 +133,7 @@ through (six in turn 8). Upload each clip when its frames are checked, not in a 
 | N23 | 97.0 | **rendered, frames checked, in `clips_work`** (`N23.mp4` `1tnes04D2Z6UB_-0hEzoxRb0iEge4045O`) |
 | N22 | 103.9 | **rendered (second render), frames checked, in `clips_work`** (`N22.mp4` `1DSNfw3OgGSF74Qk4O0ACR8ktfKVqsBvw`) |
 | N26 | 94.9 | **rendered, frames checked, in `clips_work`** (`N26.mp4` `1VVdx8LcOAP-cnxTiVsmNfL0MidcmGRz-`) |
-| N25 | 97.9 | rendered twice (the first showed the Siwa oasis picture for the waterless march to the Oxus; `reuse` of line 3 changed to the night riders). Second render in the queue of turn 8: if no id stands here, render, check, upload |
+| N25 | 97.9 | **rendered (second render), frames checked, in `clips_work`** (`N25.mp4` `15Y3DxzCzw9hOi-7CKRWcm59BOzBdVscH`) |
 | N24 | 97.0 | recorded; fx done; wait for the new picture 073 |
 | N27–N30 | 102.4, 93.5, 102.3, 94.9 | recorded; fx done; pictures 080–087 to make |
 | N31–N40 | 87.5, 100.1, 94.5, 94.7, 98.5, 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 088–108 to make |
