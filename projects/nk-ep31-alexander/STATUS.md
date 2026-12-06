@@ -106,9 +106,9 @@ N01–N20; narration N01–N10; pictures 001–010.
 | Clip | Length s | State |
 | --- | --- | --- |
 | TITLE, N01–N09 | 9.0, 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.7, 93.4 | **rendered, frames checked, in `clips_work`** |
-| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N13 = 20.5 minutes) |
+| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N15 + END = 24 minutes rendered) |
 | N14, END | 105.3, 14.0 | **rendered, frames checked, in `clips_work`** (`N14.mp4` `1MwM-9xhcu-wLs8JNJsmasIaxioTF8-el`; `END.mp4` `1IYh4OAk8-PTzwkSfXDj-t0rUO9ClqUey`) |
-| N15 | 89.6 | rendered twice (the first had an unclear label on the 13,000 card); **the second render: check frames, then upload** unless an id is given in the Drive list |
+| N15 | 89.6 | **rendered (second render, card label corrected), frames checked, in `clips_work`** (`N15.mp4` `1QXtKtoAH-goyu5jxSOAPzOhSCPU6uFSr`) |
 | N16 | 92.0 | recorded; fx done; picture 051 to make |
 | N17–N20 | 101.4, 104.0, 99.3, 97.3 | recorded; fx done; pictures 052–066 to make |
 | N21–N30 | 97.7, 103.9, 97.0, 97.0, 97.9, 94.9, 102.4, 93.5, 102.3, 94.9 | recorded; fx done; pictures 067–087 to make |
