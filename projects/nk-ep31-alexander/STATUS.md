@@ -95,10 +95,15 @@ N01–N20; narration N01–N10; pictures 001–010.
 no red tiles; the old one is in the B04 zip, the new one in the B06 zip, which `restore.sh` unpacks later, so it wins).
 Render queue: N16, N17, N18 and N11 again (for 033): see the table.
 
+**Turn 7 (6 Dec 2026):** `N18.mp4` uploaded (`19i0YotYJBFgWJRDW0MrPgwStaRkC_wxt`). Pictures 060–069 made and checked (N19, N20, N21
+complete; 069 of N22). New lint `node tools/lint_empty.mjs [seconds]`: lists card, list and quotation plates that stand empty before
+their first item; six plates (N21, N24, N35, N38, N41, N45) opened three to six seconds early and now open later (`regFrom` takes a
+fraction of a sentence). Run it after every change of `fx_table.mjs`. Render queue: N19, N20, N21.
+
 ## Next
 
-1. **Pictures 060–069** (ten a turn): N19 (060–063), N20 (064–066), N21 (067, 068), N22 (069). Then 070–126 (67 pictures after
-   059: seven turns).
+1. **Pictures 070–079** (ten a turn): N22 (070), N23 (071, 072), N24 (073, 074), N25 (075, 076), N26 (077, 078), N27 (079). Then
+   080–126 (57 pictures after 069: six turns).
 2. Render what has its pictures (`bash tools/render.sh N16 …` through a background process, about 7 minutes a clip); frame check;
    upload to `clips_work`. A render queue can also run N21 onward as soon as their pictures exist (two or three a clip).
 3. Small point left in N17 (line 6, the map of the three years): the big note at the top starts on the route line across Anatolia;
@@ -115,9 +120,9 @@ Render queue: N16, N17, N18 and N11 again (for 033): see the table.
 | N14, END | 105.3, 14.0 | **rendered, frames checked, in `clips_work`** (`N14.mp4` `1MwM-9xhcu-wLs8JNJsmasIaxioTF8-el`; `END.mp4` `1IYh4OAk8-PTzwkSfXDj-t0rUO9ClqUey`) |
 | N15 | 89.6 | **rendered (second render, card label corrected), frames checked, in `clips_work`** (`N15.mp4` `1QXtKtoAH-goyu5jxSOAPzOhSCPU6uFSr`) |
 | N16, N17 | 92.0, 101.5 | **rendered, frames checked, in `clips_work`** (`N16.mp4` `1SyehrQWE_-EH7jKf-glOojwkgUqYX4uq`; `N17.mp4` `1J_lWLskirVQF967SZr_xG4QPPCzm966X`) |
-| N18 | 104.0 | second render done and frames checked (6 Dec, turn 6), **but NOT on Drive: the upload was refused by the rate limit.** If `out/renders/N18.mp4` (104.0 s) is still there, upload it to `clips_work`; after a wipe render it again (`bash tools/render.sh N18`), check, upload |
-| N19, N20 | 99.3, 97.3 | recorded; fx done; pictures 060–066 to make |
-| N21–N30 | 97.7, 103.9, 97.0, 97.0, 97.9, 94.9, 102.4, 93.5, 102.3, 94.9 | recorded; fx done; pictures 067–087 to make |
+| N18 | 104.0 | **rendered (second render), frames checked, in `clips_work`** (`N18.mp4` `19i0YotYJBFgWJRDW0MrPgwStaRkC_wxt`) |
+| N19, N20, N21 | 99.3, 97.3, 97.7 | in the render queue of turn 7: if no id stands here, render, check, upload |
+| N22–N30 | 103.9, 97.0, 97.0, 97.9, 94.9, 102.4, 93.5, 102.3, 94.9 | recorded; fx done; pictures 070–087 to make |
 | N31–N40 | 87.5, 100.1, 94.5, 94.7, 98.5, 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 088–108 to make |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
 
@@ -132,7 +137,8 @@ Render queue: N16, N17, N18 and N11 again (for 033): see the table.
 - Pictures: `EP31_B01_images_001-010.zip` `1UhVw59ftmPJXaQ4eoFg6kyt0QQtXdYYw`; `EP31_B02_images_011-020.zip`
   `1VLapa4JhO9H2hQQk34CV4YahTWMcJ2vF`; `EP31_B03_images_021-030.zip` `1HHmkKmOt0CWkpyu22D2AlBDG1oan1A0a`; `EP31_B04_images_031-040.zip`
   `1IAwtWzHIYziqi2mHOYfA65Gk8wBjjBJc`; `EP31_B05_images_041-050.zip` `1NTwHs6J3wIuAEac3Rfq-_ROxqcO_9emN`;
-  `EP31_B06_images_051-059_and_033_again.zip` `1SK22PwOe_PDTxj-IWtcjAqsCt938fHX1`
+  `EP31_B06_images_051-059_and_033_again.zip` `1SK22PwOe_PDTxj-IWtcjAqsCt938fHX1`;
+  `EP31_B07_images_060-069.zip` `1X162LwFyHDHdNXGdDqeM5DxRb1T6h_f7`
 - **`clips_work`, valid, use these in the join** (save `<clip>_v3.mp4` as `<clip>.mp4` in `out/renders/`):
   - `TITLE_v3.mp4` `1aFKnOtR71VAb3XgJx8__cckfKO4sXouV`
   - `N01_v3.mp4` `1wUy4qy2Nin7AS1za3vlfEExRQsbY_E26`
