@@ -113,7 +113,7 @@ Render queue: N16, N17, N18 and N11 again (for 033): see the table.
 | N14, END | 105.3, 14.0 | **rendered, frames checked, in `clips_work`** (`N14.mp4` `1MwM-9xhcu-wLs8JNJsmasIaxioTF8-el`; `END.mp4` `1IYh4OAk8-PTzwkSfXDj-t0rUO9ClqUey`) |
 | N15 | 89.6 | **rendered (second render, card label corrected), frames checked, in `clips_work`** (`N15.mp4` `1QXtKtoAH-goyu5jxSOAPzOhSCPU6uFSr`) |
 | N16, N17 | 92.0, 101.5 | **rendered, frames checked, in `clips_work`** (`N16.mp4` `1SyehrQWE_-EH7jKf-glOojwkgUqYX4uq`; `N17.mp4` `1J_lWLskirVQF967SZr_xG4QPPCzm966X`) |
-| N18; N11 again | 104.0; 97.1 | in the render queue of turn 6: if no id stands here, render (`bash tools/render.sh N18 N11`), check, upload |
+| N18 | 104.0 | rendered twice (the first left the Plutarch card plate empty for five seconds; times corrected). **Second render: if no id stands here, render (`bash tools/render.sh N18`), check, upload** |
 | N19, N20 | 99.3, 97.3 | recorded; fx done; pictures 060–066 to make |
 | N21–N30 | 97.7, 103.9, 97.0, 97.0, 97.9, 94.9, 102.4, 93.5, 102.3, 94.9 | recorded; fx done; pictures 067–087 to make |
 | N31–N40 | 87.5, 100.1, 94.5, 94.7, 98.5, 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 088–108 to make |
@@ -143,7 +143,7 @@ Render queue: N16, N17, N18 and N11 again (for 033): see the table.
   - `N08_v3.mp4` `1ZB81ucez3woajDyVhO3lUHB8ywnivzcp`
   - `N09.mp4` `11oB5rZM-A8wT3839xD02rBdIo7kyvHrO`
   - `N10.mp4` `1dFiXqwBIaW4nkvmQcyPkmks1zFriVdLT` (the second render)
-  - `N11.mp4` `1Cw2ek-PSNOtGYPm5htI74X8EJEirY-MC`
+  - `N11_v2.mp4` `1fdrROLO1W5wNbbpNYV-j3WCIcz2S_tGD` (with the new picture 033; **the older `N11.mp4` `1Cw2ek-PSNOtGYPm5htI74X8EJEirY-MC` is superseded**)
   - `N12.mp4` `1NrJylaFxvLzDD2ZWQYQ0-3zSbpH-d3F1`
   - `N13.mp4` `1_2jDH3FhLxFKohpUZhkvQJl6vQbqjxzQ`
 - `clips_work`, **superseded, do not use** (the route line appears at the half-way moment; they can be deleted by hand):
