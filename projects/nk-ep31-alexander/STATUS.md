@@ -121,7 +121,9 @@ fraction of a sentence). Run it after every change of `fx_table.mjs`. Render que
 | N15 | 89.6 | **rendered (second render, card label corrected), frames checked, in `clips_work`** (`N15.mp4` `1QXtKtoAH-goyu5jxSOAPzOhSCPU6uFSr`) |
 | N16, N17 | 92.0, 101.5 | **rendered, frames checked, in `clips_work`** (`N16.mp4` `1SyehrQWE_-EH7jKf-glOojwkgUqYX4uq`; `N17.mp4` `1J_lWLskirVQF967SZr_xG4QPPCzm966X`) |
 | N18 | 104.0 | **rendered (second render), frames checked, in `clips_work`** (`N18.mp4` `19i0YotYJBFgWJRDW0MrPgwStaRkC_wxt`) |
-| N19, N20, N21 | 99.3, 97.3, 97.7 | in the render queue of turn 7: if no id stands here, render, check, upload |
+| N19 | 99.3 | **rendered, frames checked, in `clips_work`** (`N19.mp4` `11IovOv1EJDA5ChW9QX2HLSPXgvEgzmE_`) |
+| N20 | 97.3 | rendered and frames checked (turn 7), **NOT on Drive: upload refused by the rate limit.** If `out/renders/N20.mp4` (97.3 s) is there, upload it; after a wipe render again, check, upload |
+| N21 | 97.7 | in the render queue of turn 7; if `out/renders/N21.mp4` is there: check frames, upload; else render |
 | N22–N30 | 103.9, 97.0, 97.0, 97.9, 94.9, 102.4, 93.5, 102.3, 94.9 | recorded; fx done; pictures 070–087 to make |
 | N31–N40 | 87.5, 100.1, 94.5, 94.7, 98.5, 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 088–108 to make |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
