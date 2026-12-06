@@ -89,3 +89,34 @@ N19|6|plain_covered_with_campfires_at_night|P|a wide dark plain at night covered
 N20|1|scythed_chariots_and_elephants_in_line|B|a line of Persian war chariots with long curved blades fixed to their wheels and yokes, four horses each, standing ready on levelled ground, and behind them a few war elephants with drivers, dust and banners, seen from far in front and slightly above
 N20|4|cavalry_wedge_charging_into_gap|B|a great wedge of cavalry charging across a dusty plain into a gap in a long enemy line, seen from high behind them, the point of the wedge far ahead in thick dust, long lances levelled, the rest of the battle only shapes in the haze
 N20|6|royal_chariot_fleeing_in_dust|B|a tall royal chariot driven away at full speed across a plain in a storm of dust, seen from far behind, scattered horsemen around it, abandoned shields and standards on the ground in the foreground, evening sun low and red through the dust
+# N21 Babylon, Susa (rows 067–068)
+N21|1|babylon_blue_gate_road_strewn_with_flowers|P|the great gate of ancient Babylon, faced with deep blue glazed brick and rows of golden bulls and dragons in relief, its doors standing open; the straight processional road in front of it strewn with flowers and lined with small smoking silver incense altars, townspeople in long robes waiting far off along the walls, the head of a column of soldiers with long pikes approaching, seen from behind
+N21|5|silver_ingots_stacked_in_palace_vault|X|a dim stone treasury vault with brick arches: neat stacks of dull silver ingots and rows of sealed clay jars reaching back into the dark, one torch on the wall
+# N22 the Persian Gates, Persepolis (rows 069–070)
+N22|0|narrow_snowy_mountain_pass_between_cliffs|P|a narrow mountain pass in winter between two sheer walls of grey rock, deep snow on the ledges, a rough wall of piled stones closing the pass far ahead, low cloud, a small column of soldiers at the entrance, seen from behind and far away
+N22|5|persepolis_palace_burning_at_night|P|a great Persian palace on a high stone terrace burning at night, seen from far out on the plain: flames and sparks rising from cedar roofs between very tall stone columns, the broad double stairway lit orange, tiny dark figures on the terrace, mountains behind
+# N23 the death of Darius (rows 071–072)
+N23|3|riders_galloping_across_desert_at_night|B|a small band of horsemen riding hard across a waterless stony desert at night under a bright moon, seen from behind and from far away, a long trail of pale dust, bare hills on the horizon
+N23|4|covered_wagon_abandoned_in_desert_dawn|S|a plain covered ox-wagon with a hide roof standing alone beside a dry track in a stony desert at dawn, two oxen still in the yoke, and one soldier in a bronze helmet walking toward it from the camera's side carrying his helmet full of water, seen from behind
+# N24 Philotas, Parmenion (rows 073–074)
+N24|2|white_headband_beside_plain_helmet|X|a long band of white and purple cloth laid beside a plain, dented bronze soldier's helmet and a worn wide-brimmed felt hat, on a camp chest
+N24|6|camel_riders_crossing_desert_at_speed|B|three riders in desert robes on tall fast camels crossing an immense empty desert of gravel and dunes at a run, seen from far away and from behind, long evening shadows
+# N25 the Hindu Kush, the Oxus, Bessus (rows 075–076)
+N25|1|army_column_climbing_snow_pass|B|a long thin column of soldiers and pack mules climbing through deep snow toward a high pass between enormous white peaks, wrapped in cloaks, seen from behind and far below, wind blowing snow off the ridge
+N25|4|soldiers_crossing_river_on_skin_floats|B|a very wide brown river in a flat desert land, and hundreds of soldiers crossing it lying on bulging floats made of stitched leather tent hides, holding their weapons clear of the water, seen from the bank behind them, the far shore a low line
+# N26 the Jaxartes, the Polytimetus (rows 077–078)
+N26|1|new_walled_town_on_river_steppe|P|a new town of mud-brick walls and half-built towers rising beside a broad cold river at the edge of an endless grass steppe, wooden scaffolding, small figures of soldiers carrying bricks, far away, a huge pale sky
+N26|4|horse_archers_circling_on_steppe|B|a ring of nomad horse archers in pointed caps galloping in a wide circle around a tight crowd of foot soldiers trapped on a small island in a shallow river, seen from high and far away, dust and arrows only as thin lines in the air
+# N27 the war without a battle (rows 079–080)
+N27|0|empty_steppe_riders_vanishing_in_dust|P|an immense empty grass steppe under a heavy sky, a burnt-out village of mud walls in the middle distance, and on the far horizon a few riders disappearing into their own dust
+N27|7|banquet_hall_at_night_with_couches|S|a long hall in an eastern palace at night set for a feast: low couches with cushions along both walls, small tables with wine cups and bowls of fruit, torches in iron stands, men in tunics and cloaks reclining and talking, all seen from the far end of the room and from behind
+# N28 Cleitus (rows 081–082)
+N28|4|apple_and_overturned_cup_on_low_table|X|a low banquet table after a quarrel: an overturned bronze wine cup and spilled dark wine, a single apple rolled to the edge, a crushed wreath of leaves, and the shaft of a spear leaning in the shadow behind
+N28|6|closed_royal_tent_guards_waiting_at_dawn|S|a large closed tent of heavy cloth in a camp at cold dawn, its door flaps tied shut, two guards with spears standing outside with their backs to the camera and a group of officers waiting at a distance, smoke from dead fires
+# N29 the Rock, Roxane (rows 083–085)
+N29|0|sheer_rock_fortress_in_snow|P|a colossal isolated mountain of sheer rock rising out of deep snow, a small fortified village with a wall on its flat summit, tiny tents of an army camp in the snow at its foot, pale winter light
+N29|3|climbers_on_ice_cliff_at_night_with_ropes|B|a sheer cliff of rock and ice at night under the moon, and a scattered line of tiny climbers hauling themselves up it on ropes fixed to iron pegs, seen from far away across the valley, snow below
+N29|6|veiled_bride_and_groom_sharing_bread|S|a wedding in a mountain fortress hall: a young bride in a long embroidered dress and a veil that hides her face, and a groom, {ALEX}, both seen from behind, standing before a small table with a single loaf of bread cut in two, guests in the shadows
+# N30 proskynesis, the pages (rows 086–087)
+N30|1|gold_cup_passed_between_hands|X|a shallow gold drinking cup being passed from one man's hands to another's above a banquet couch, only the hands and forearms in the picture, torchlight on the gold
+N30|6|blank_scrolls_and_iron_chain_in_tent|X|a writer's place in an army tent: a small folding table with rolled papyrus scrolls, a reed pen and an inkpot, the top sheet blank, and on the ground beside the empty stool a length of iron chain

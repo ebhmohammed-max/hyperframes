@@ -102,7 +102,17 @@ knowledge a line is: F recorded fact · A the ancient accounts say · D the acco
   advance to the right, the gap, the wedge (Arrian 3.13–14); whether Darius fled first: Arrian against Diodorus and Curtius;
   Parmenion's call for help (Arrian 3.15, Plutarch 33); proclaimed king of Asia (Plutarch 34). He was 25 (born July 356).
 
-## 5c. Years 5 (end) to 9, 331–327 (N21–N30; written, not recorded yet)
+## 5c. Years 5 (end) to 9, 331–327 (N21–N30; **recorded on 6 Dec 2026, frozen**)
+
+**Check before the recording (6 Dec 2026).** Two more searches, both ✔: N23 (Arrian 3.21: about 500 men mounted, up to 400 stades in
+the night, the Persians reached at dawn; July 330) and N29 (Arrian 4.18–19: "soldiers with wings", 12 talents to the first man, about
+300 climbers, about 30 fell, linen waved from the top; Curtius 7.11 and Strabo tell it differently). Every other figure of N21–N30
+was read against the passages named below, from memory of the texts; nothing else was found wrong.
+
+**One wrong attribution found after the recording, N25:** the narration says that the men ate the pack animals raw "as Arrian
+says". The raw meat (no wood for a fire) and the silphium are in **Strabo 15.2.10**; Curtius 7.4.25 has the slaughter of the pack
+animals; Arrian 3.28 speaks of deep snow and want of provisions only. The script now reads "ஸ்ட்ராபோ எழுதறார்"
+(`script/ch02.mjs`); **`narration/N25.mp3` still says Arrian and must be recorded again** (one call) before N25 is rendered.
 
 Checked by search on 5 Dec 2026 (extracts): marked ✔. The rest is from the standard accounts as remembered and is **to check**
 against the texts before upload (Arrian, Anabasis; Plutarch, Alexander; Diodorus 17; Curtius).
@@ -151,6 +161,11 @@ against the texts before upload (Arrian, Anabasis; Plutarch, Alexander; Diodorus
   330, Cleitus 328, Callisthenes 327.
 
 ## 5d. Years 9 (end) to 12, 327–324 (N31–N40; written, not recorded yet)
+
+**Read through on 6 Dec 2026 before the recording** (against the passages named below, from memory of the texts; no search): the
+figures and attributions stand. Two lines of N40 changed: Alexander was watching a boys' athletic contest (Arrian 7.14.1), not a foot
+race ("விளையாட்டு போட்டி"); and the "eight months" are now counted from Hephaestion's death (autumn 324 to June 323), no longer
+from the end of year 12. N32 "15,000 km" agrees with `film/route.mjs` (15,381 km of straight legs by the end of year 9).
 
 From the standard accounts as remembered; **all of this section is to check** against the texts before upload (the figures of the
 Hydaspes and the Hyphasis were searched in turn 1, see section 6).

@@ -153,6 +153,7 @@ export const VIEWS = {
   west: [36, 48, 27.5],       // Greece to Babylon
   levant: [32, 30, 28.2],     // Issus to Siwa
   meso: [41.5, 22, 29.5],     // Tyre to Susa
+  assyria: [40.5, 20, 31.6],  // Tyre to Gaugamela and Babylon (331)
   persia: [57, 30, 27.5],     // Babylon to Kabul
   east: [67, 20, 30.5],       // Bactria and Sogdiana
   india: [67, 24, 22.8],      // the Indus and the way back
