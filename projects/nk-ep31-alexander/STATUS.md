@@ -127,7 +127,9 @@ a flat round Macedonian felt cap, a kausia, without a creased crown) **before N2
 | N18 | 104.0 | **rendered (second render), frames checked, in `clips_work`** (`N18.mp4` `19i0YotYJBFgWJRDW0MrPgwStaRkC_wxt`) |
 | N19 | 99.3 | **rendered, frames checked, in `clips_work`** (`N19.mp4` `11IovOv1EJDA5ChW9QX2HLSPXgvEgzmE_`) |
 | N20, N21 | 97.3, 97.7 | **rendered, frames checked, in `clips_work`** (`N20.mp4` `12OfULwTEwJNFP5MImBwqa11W_7rdodxy`; `N21.mp4` `1ghMWbybfmleAh3RGIp3NO6tP9ASfrdgI`) |
-| N22, N23, N25, N26 | 103.9, 97.0, 97.9, 94.9 | in the render queue of turn 8: if no id stands here, render, check, upload |
+| N23 | 97.0 | **rendered, frames checked, in `clips_work`** (`N23.mp4` `1tnes04D2Z6UB_-0hEzoxRb0iEge4045O`) |
+| N22 | 103.9 | rendered twice (the first showed the Babylon gate picture for the sack of Persepolis; `reuse` of line 4 changed). Second render in the queue of turn 8: if no id stands here, render, check, upload |
+| N25, N26 | 97.9, 94.9 | in the render queue of turn 8: if no id stands here, render, check, upload |
 | N24 | 97.0 | recorded; fx done; wait for the new picture 073 |
 | N27–N30 | 102.4, 93.5, 102.3, 94.9 | recorded; fx done; pictures 080–087 to make |
 | N31–N40 | 87.5, 100.1, 94.5, 94.7, 98.5, 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 088–108 to make |
