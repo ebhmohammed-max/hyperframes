@@ -162,6 +162,10 @@ against the texts before upload (Arrian, Anabasis; Plutarch, Alexander; Diodorus
 
 ## 5d. Years 9 (end) to 12, 327–324 (N31–N40; written, not recorded yet)
 
+**Recorded on 6 Dec 2026 (N31–N40, frozen).** One search before the recording: the comparison of Porus's line to a city wall
+with the elephants as its towers is Diodorus's (17.87.5; also Curtius 8.14.13 and Polyaenus 4.3.22), not Arrian's; N34 was
+corrected to "டயடோரஸ் எழுதறார்" before it was recorded. The same search confirmed 200 elephants in Arrian and 85 in Curtius.
+
 **Read through on 6 Dec 2026 before the recording** (against the passages named below, from memory of the texts; no search): the
 figures and attributions stand. Two lines of N40 changed: Alexander was watching a boys' athletic contest (Arrian 7.14.1), not a foot
 race ("விளையாட்டு போட்டி"); and the "eight months" are now counted from Hephaestion's death (autumn 324 to June 323), no longer
@@ -202,6 +206,13 @@ Hydaspes and the Hyphasis were searched in turn 1, see section 6).
   were lovers is nowhere stated by the ancient narratives; the film says only that many historians think so.
 
 ## 5e. Year 13 and after (N41–N46; written, not recorded yet)
+
+**Checked on 6 Dec 2026 (second sitting), two searches, both ✔:** the Greek settlers of the upper satrapies after the death, "more
+than 20,000 foot and 3,000 horse", shot down by Peithon's Macedonians (Diodorus 18.7; N44 "23,000"); Sisygambis veiled her head,
+turned from her grandchildren, refused food and light and died on the fifth day, "she who had borne to live after Darius was ashamed
+to survive Alexander" (Curtius 10.5.24–25; also Diodorus 17.118.3; N43). One line of N43 changed to match Curtius: she "covered her
+head and lay down" (the script had "turned to the wall"). The rest of N41–N46 was read against the passages named below, from memory
+of the texts; nothing else was found wrong.
 
 Sections 2 and 6 hold what was searched in turn 1 (the Diaries, the diary date, the tomb, the legends). The rest is **to check**.
 
