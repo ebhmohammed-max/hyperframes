@@ -100,12 +100,14 @@ complete; 069 of N22). New lint `node tools/lint_empty.mjs [seconds]`: lists car
 their first item; six plates (N21, N24, N35, N38, N41, N45) opened three to six seconds early and now open later (`regFrom` takes a
 fraction of a sentence). Run it after every change of `fx_table.mjs`. Render queue: N19, N20, N21.
 
+**Turn 8 (6 Dec 2026):** `N20.mp4` and `N21.mp4` uploaded. Pictures 070–079 made and checked (N22, N23, N25, N26 complete).
+**Picture 073 (N24 line 2: the diadem, the helmet, the felt hat) shows a hat that looks modern (like a fedora): make it again** (ask for
+a flat round Macedonian felt cap, a kausia, without a creased crown) **before N24 is rendered.** Render queue: N22, N23, N25, N26.
+
 ## Next
 
-0. **First: upload `out/renders/N20.mp4` and `N21.mp4` to `clips_work`** (checked; refused by the rate limit in turn 7. About three to five
-   uploads go through in one turn: upload finished clips before the picture zip).
-1. **Pictures 070–079** (ten a turn): N22 (070), N23 (071, 072), N24 (073, 074), N25 (075, 076), N26 (077, 078), N27 (079). Then
-   080–126 (57 pictures after 069: six turns).
+1. **Pictures: 073 again, then 080–088** (ten a turn): N27 (080), N28 (081, 082), N29 (083–085), N30 (086, 087), N31 (088).
+   Then 089–126 (38 pictures: four turns).
 2. Render what has its pictures (`bash tools/render.sh N16 …` through a background process, about 7 minutes a clip); frame check;
    upload to `clips_work`. A render queue can also run N21 onward as soon as their pictures exist (two or three a clip).
 3. Small point left in N17 (line 6, the map of the three years): the big note at the top starts on the route line across Anatolia;
@@ -124,9 +126,10 @@ fraction of a sentence). Run it after every change of `fx_table.mjs`. Render que
 | N16, N17 | 92.0, 101.5 | **rendered, frames checked, in `clips_work`** (`N16.mp4` `1SyehrQWE_-EH7jKf-glOojwkgUqYX4uq`; `N17.mp4` `1J_lWLskirVQF967SZr_xG4QPPCzm966X`) |
 | N18 | 104.0 | **rendered (second render), frames checked, in `clips_work`** (`N18.mp4` `19i0YotYJBFgWJRDW0MrPgwStaRkC_wxt`) |
 | N19 | 99.3 | **rendered, frames checked, in `clips_work`** (`N19.mp4` `11IovOv1EJDA5ChW9QX2HLSPXgvEgzmE_`) |
-| N20 | 97.3 | rendered and frames checked (turn 7), **NOT on Drive: upload refused by the rate limit.** If `out/renders/N20.mp4` (97.3 s) is there, upload it; after a wipe render again, check, upload |
-| N21 | 97.7 | rendered and frames checked (turn 7), **NOT on Drive (rate limit).** If `out/renders/N21.mp4` (97.7 s) is there, upload it; after a wipe render again, check, upload |
-| N22–N30 | 103.9, 97.0, 97.0, 97.9, 94.9, 102.4, 93.5, 102.3, 94.9 | recorded; fx done; pictures 070–087 to make |
+| N20, N21 | 97.3, 97.7 | **rendered, frames checked, in `clips_work`** (`N20.mp4` `12OfULwTEwJNFP5MImBwqa11W_7rdodxy`; `N21.mp4` `1ghMWbybfmleAh3RGIp3NO6tP9ASfrdgI`) |
+| N22, N23, N25, N26 | 103.9, 97.0, 97.9, 94.9 | in the render queue of turn 8: if no id stands here, render, check, upload |
+| N24 | 97.0 | recorded; fx done; wait for the new picture 073 |
+| N27–N30 | 102.4, 93.5, 102.3, 94.9 | recorded; fx done; pictures 080–087 to make |
 | N31–N40 | 87.5, 100.1, 94.5, 94.7, 98.5, 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 088–108 to make |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
 
@@ -142,7 +145,7 @@ fraction of a sentence). Run it after every change of `fx_table.mjs`. Render que
   `1VLapa4JhO9H2hQQk34CV4YahTWMcJ2vF`; `EP31_B03_images_021-030.zip` `1HHmkKmOt0CWkpyu22D2AlBDG1oan1A0a`; `EP31_B04_images_031-040.zip`
   `1IAwtWzHIYziqi2mHOYfA65Gk8wBjjBJc`; `EP31_B05_images_041-050.zip` `1NTwHs6J3wIuAEac3Rfq-_ROxqcO_9emN`;
   `EP31_B06_images_051-059_and_033_again.zip` `1SK22PwOe_PDTxj-IWtcjAqsCt938fHX1`;
-  `EP31_B07_images_060-069.zip` `1X162LwFyHDHdNXGdDqeM5DxRb1T6h_f7`
+  `EP31_B07_images_060-069.zip` `1X162LwFyHDHdNXGdDqeM5DxRb1T6h_f7`; `EP31_B08_images_070-079.zip` `1bpX5mPYJQInfMFhiHUZHRhbtWoERjmQy`
 - **`clips_work`, valid, use these in the join** (save `<clip>_v3.mp4` as `<clip>.mp4` in `out/renders/`):
   - `TITLE_v3.mp4` `1aFKnOtR71VAb3XgJx8__cckfKO4sXouV`
   - `N01_v3.mp4` `1wUy4qy2Nin7AS1za3vlfEExRQsbY_E26`
