@@ -44,47 +44,72 @@ N01–N20; narration N01–N10; pictures 001–010.
   (both films are delivered; their drawn route lines very probably show the same fault; not checked on the films).
 - `tools/stills.py` knows this film's year card (lead 4.65 s). The sarissa plate text moved inside the frame.
 
+**Turn 3 (6 Dec 2026):**
+- **Narration N21–N30 recorded** (voice-02) and aligned (80 lines, none flagged), 957.8 s. Recorded so far: N01–N30, 2,818.0 s
+  (**47.0 of about 71.8 minutes**). **The text of N01–N30 is frozen** (`script/ch00.mjs`–`ch02.mjs`), with one exception:
+  **N25 must be recorded again.** The recording says "as Arrian says" of the pack animals eaten raw; the detail is Strabo's
+  (15.2.10). `ch02.mjs` already holds the corrected words ("ஸ்ட்ராபோ எழுதறார்"); `narration/N25.mp3` does not. Record
+  `narration/text/N25.txt` again, `$PY script/align.py N25`, `node film/gen.mjs N25`, new narration zip. Do not render N25 before.
+- **Pictures 021–030 made and checked** (N09 complete; N10, N11, N12 in part). An eleventh picture was refused (ten a turn).
+- **Shot rows 067–087 written (N21–N30)**: 87 rows, pictures 001–030 made, 031–087 to make.
+- `FACT_SHEET.md` 5c and 5d read through; three searches (Arrian 3.21, the Sogdian Rock, the Hindu Kush). Two lines of N40 changed.
+- **`script/fx_table.mjs` N17–N30 written; every plate seen on a still.** New map views in `film/reg.mjs`: `assyria` (Tyre to
+  Gaugamela and Babylon, 331) and `sogdia` (Kabul to the Jaxartes, 329–327). `CARD_BG` in `film/gen.mjs` now holds N18, N22, N25,
+  N27, N29.
+- **Map labels made to match the narration** (`film/route.mjs`): பெர்சிபோலிஸ், எக்பதானா, சமர்கண்ட், பாரசீக வாசல், கடைசி
+  அலெக்சாண்ட்ரியா, சொக்டியானா பாறை. The rendered clips N01–N08 and the title do not show any of these labels; N09 was rendered
+  after the change.
+- **Renders:** N06, N07, N08 (again, after the route line fix) and N09: frames checked, uploaded.
+- **Render processes freeze between turns and wake up in the next one.** Before starting a queue: `ps -eo pid,etime,args | grep
+  render`; stop the old queue; never let two queues render the same clip.
+
 ## Next
 
-1. **Pictures:** rows 021–030 next (N09, N10 in part, N11 and N12 in part), then 031–035 with the first rows of N13 onward. Ten a
-   turn. `$PY tools/batch.py <n> <from> <to>`, look at the sheet, upload the zip. N09 can be rendered after 021–023; N10, N11, N12
-   need 031–035 as well.
-2. **Record N21–N30** (ten calls, `narration/text/N21.txt` … `N30.txt`), `$PY script/align.py`, zip and upload as
-   `EP31_narration_part3_N21-N30.zip`. Check `FACT_SHEET.md` 5c first; after the recording the text is frozen. Then N31–N40 (check
-   5d), then N41–N46 (check 5e).
-3. Render N09, N10 when their pictures exist (`bash tools/render.sh N09 N10` through a background process), frame check, upload to
-   `clips_work`.
-4. `script/fx_table.mjs` N17 onward (lines without a picture row need a plate, a number card or `reuse`), shot rows N21 onward, chapter by chapter; add each chapter's card picture to `CARD_BG` in `film/gen.mjs`.
-5. `film/end.mjs` (still EP30's: the closing card must be rewritten for N46: "nobody knows where he lies"), join, relay,
-   `PUBLISH.md`, PR title.
+1. **Pictures 031–040** (ten a turn): `shots/prompts.json`, then `bash tools/restore.sh`, `$PY tools/batch.py 4 31 40`, look at the
+   sheet, upload the zip. With 031–035: N10, N11, N12 can be rendered; with 036–039: N13.
+2. **Record N31–N40** (ten calls), `$PY script/align.py N31 … N40`, zip and upload as `EP31_narration_part4_N31-N40.zip`. The
+   figures of 5d were read through on 6 Dec; a search on the list in `FACT_SHEET.md` 5d is still worth one step. Then N41–N46, the
+   end line and **N25 again** in the turn after.
+3. Render what has its pictures (`bash tools/render.sh N10 N11 …` through a background process), frame check, upload to `clips_work`.
+4. `script/fx_table.mjs` N31 onward, shot rows N31–N46, `CARD_BG` for the year cards of N31 onward.
+5. `film/end.mjs` (still EP30's: rewrite for N46), join, relay, `PUBLISH.md`, `SERIES_LOG.md`, PR title.
 
 ## Clips
 
 | Clip | Length s | State |
 | --- | --- | --- |
-| N02, N03, N04, N05 | 91.9, 100.4, 84.9, 90.1 | **rendered, frames checked, in `clips_work`** (no route line in them) |
-| TITLE, N01, N06, N07, N08 | 9.0, 86.4, 94.3, 91.7, 89.6 | rendered once and checked, then **rendered again** after the route line fix (queue 3, `/tmp/q31c.log`); TITLE and N01: checked, in `clips_work` as `…_v3.mp4`. N06: rendered again, **not uploaded**. N07, N08: queue 3 was still rendering them when the turn ended (see Drive below) |
-| N09–N16 | 93.4, 96.2, 97.1, 101.1, 98.9, 105.3, 89.6, 92.0 | recorded; fx done; pictures 021–051 to make |
-| N17–N20 | 100.5 … 96.3 (audio) | recorded; shot rows 052–066 written; pictures to make; no fx yet |
-| N21–N30 | | written, not recorded |
-| N31–N46 | | written, not recorded |
+| TITLE, N01–N09 | 9.0, 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.7, 93.4 | **rendered, frames checked, in `clips_work`** (13.9 minutes) |
+| N10–N16 | 96.2, 97.1, 101.1, 98.9, 105.3, 89.6, 92.0 | recorded; fx done; pictures 031–051 to make |
+| N17–N20 | 101.4, 104.0, 99.3, 97.3 | recorded; fx done; pictures 052–066 to make |
+| N21–N30 | 97.7, 103.9, 97.0, 97.0, 100.6, 94.9, 102.4, 93.5, 102.3, 94.9 | recorded (**N25 again**); fx done; pictures 067–087 to make |
+| N31–N46 | | written, not recorded; no shot rows, no fx |
 
 ## Drive
 
 - Folder `EP31_Alexander`: `1cj4aC4yfeJaYrlKcuT0iJ5BIMo9GfZ9o` (https://drive.google.com/drive/folders/1cj4aC4yfeJaYrlKcuT0iJ5BIMo9GfZ9o)
 - `clips_work` (rendered clips): `1nCvffCq7aH6z9wGu6ADUVknKrLSAY1l_`
-- `EP31_narration_part1_N01-N10.zip` (ten mp3): `1LOEE83fKSnVtff6lDzMsAdISLaKavKC3`
-- `EP31_narration_part2_N11-N20.zip`: `1dMQa3bCOveB6Hsu2OrHMosfFzjqM9HTf`
-- `EP31_B01_images_001-010.zip`: `1UhVw59ftmPJXaQ4eoFg6kyt0QQtXdYYw`
-- `EP31_B02_images_011-020.zip`: `1VLapa4JhO9H2hQQk34CV4YahTWMcJ2vF`
-- `clips_work`, valid: `N02.mp4` `1t6iiqQiUAUh5vezGqweMY__ZKCud6hS8`, `N03.mp4` `1w3TQ7lcwr0eW8m5eD_kKgr8YxeB-pEue`, `N04.mp4` `1MWo-frLESHLZv6XgikuvoW9adOnDip_I`, `N05.mp4` `1Ierr9U1NKmVhMcPhUtlE91uy-2g3Sx7g`
-- `clips_work`, **superseded, do not use** (route line appears at the half-way moment): `N06.mp4` `1n7jGtW7EmGaFKnK9AlVftH8iMvGne3LH`, `N07.mp4` `1CQukqYVYn1_yiTar9KmXX0grv9V1zHo_`, `N08.mp4` `1VW7hpSkhlpw5ICCChprYDXQz8NDXT-sJ`, `TITLE.mp4` `1kajSBHsixg_BvsdPW7A9PAHMbHqxIk5W`
-- `clips_work`, valid, after the route line fix: `TITLE_v3.mp4` `1aFKnOtR71VAb3XgJx8__cckfKO4sXouV`, `N01_v3.mp4` `1wUy4qy2Nin7AS1za3vlfEExRQsbY_E26` (save them as `TITLE.mp4`, `N01.mp4` in `out/renders/`)
-- **Not uploaded yet:** `N06`, `N07`, `N08` of queue 3 (the upload limit of the turn was reached at 12:13 UTC on 5 Dec). If `out/renders/N06.mp4`, `N07.mp4`, `N08.mp4` exist and are newer than 12:07 UTC, upload them as `N06_v3.mp4` …; if not, `bash tools/render.sh N06 N07 N08`.
+- Narration: `EP31_narration_part1_N01-N10.zip` `1LOEE83fKSnVtff6lDzMsAdISLaKavKC3`; `…part2_N11-N20.zip`
+  `1dMQa3bCOveB6Hsu2OrHMosfFzjqM9HTf`; `…part3_N21-N30.zip` `1Bpy_MOa1A-44TDr_RBpdDRsyKfAQgAbI`
+- Pictures: `EP31_B01_images_001-010.zip` `1UhVw59ftmPJXaQ4eoFg6kyt0QQtXdYYw`; `EP31_B02_images_011-020.zip`
+  `1VLapa4JhO9H2hQQk34CV4YahTWMcJ2vF`; `EP31_B03_images_021-030.zip` `1HHmkKmOt0CWkpyu22D2AlBDG1oan1A0a`
+- **`clips_work`, valid, use these in the join** (save `<clip>_v3.mp4` as `<clip>.mp4` in `out/renders/`):
+  - `TITLE_v3.mp4` `1aFKnOtR71VAb3XgJx8__cckfKO4sXouV`
+  - `N01_v3.mp4` `1wUy4qy2Nin7AS1za3vlfEExRQsbY_E26`
+  - `N02.mp4` `1t6iiqQiUAUh5vezGqweMY__ZKCud6hS8`
+  - `N03.mp4` `1w3TQ7lcwr0eW8m5eD_kKgr8YxeB-pEue`
+  - `N04.mp4` `1MWo-frLESHLZv6XgikuvoW9adOnDip_I`
+  - `N05.mp4` `1Ierr9U1NKmVhMcPhUtlE91uy-2g3Sx7g`
+  - `N06_v3.mp4` `1hUpI2Gm2mxc37AWAdVMVI2PXAjOGS4vW`
+  - `N07_v3.mp4` `1GWowFykqcBAtUrwlw9YA8blqpBBDIyhK`
+  - `N08_v3.mp4` `1ZB81ucez3woajDyVhO3lUHB8ywnivzcp`
+  - `N09.mp4` `11oB5rZM-A8wT3839xD02rBdIo7kyvHrO`
+- `clips_work`, **superseded, do not use** (the route line appears at the half-way moment; they can be deleted by hand):
+  `N06.mp4` `1n7jGtW7EmGaFKnK9AlVftH8iMvGne3LH`, `N07.mp4` `1CQukqYVYn1_yiTar9KmXX0grv9V1zHo_`, `N08.mp4`
+  `1VW7hpSkhlpw5ICCChprYDXQz8NDXT-sJ`, `TITLE.mp4` `1kajSBHsixg_BvsdPW7A9PAHMbHqxIk5W`
 
 ## After a wipe
 
-1. `git fetch -q origin arena/d486087a-hyperframes && git reset -q --hard FETCH_HEAD`; toolchain: `bash projects/nk-ep23-hitler/tools/setup.sh`.
-2. Download the narration zips and the picture zips from Drive into `google_drive/`; unzip the mp3 into `narration/`; `bash tools/restore.sh` for the pictures.
-3. `node script/build.mjs`, `$PY script/align.py`, `python3 shots/expand.py`; then the film code steps above.
-4. Rendered clips: download from `clips_work` into `out/renders/`.
+1. `git fetch -q origin arena/d486087a-hyperframes && git reset -q --hard FETCH_HEAD`; toolchain: `bash projects/nk-ep23-hitler/tools/setup.sh` (about 2 minutes, as a background process).
+2. Download the narration zips and the picture zips from Drive into `google_drive/`; unzip the mp3 into `narration/`, the pictures into `google_drive/ep31_pics/raw/`; `bash tools/restore.sh`.
+3. `node script/build.mjs`, `$PY script/align.py <the clips that have an mp3>` (it needs the clip names), `python3 shots/expand.py`.
+4. Rendered clips: download from `clips_work` into `out/renders/` under the plain clip name.
