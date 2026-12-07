@@ -8906,7 +8906,11 @@
   "tag": "A",
   "fx": {
    "reuse": [
-    "dark_doorway_of_oracle_temple"
+    "dark_doorway_of_oracle_temple",
+    "king_on_platform_before_angry_army"
+   ],
+   "cuts": [
+    1
    ],
    "stat": [
     "13 பேர்",
