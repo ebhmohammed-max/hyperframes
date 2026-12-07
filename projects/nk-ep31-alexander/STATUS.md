@@ -136,7 +136,7 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | Clip | Length s | State |
 | --- | --- | --- |
 | TITLE, N01–N09 | 9.0, 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.7, 93.4 | **rendered, frames checked, in `clips_work`** |
-| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N30 + END = 49.5 minutes rendered and on Drive) |
+| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N35 + END = 57.6 minutes rendered and on Drive) |
 | N14, END | 105.3, 14.0 | **rendered, frames checked, in `clips_work`** (`N14.mp4` `1MwM-9xhcu-wLs8JNJsmasIaxioTF8-el`; `END.mp4` `1IYh4OAk8-PTzwkSfXDj-t0rUO9ClqUey`) |
 | N15 | 89.6 | **rendered (second render, card label corrected), frames checked, in `clips_work`** (`N15.mp4` `1QXtKtoAH-goyu5jxSOAPzOhSCPU6uFSr`) |
 | N16, N17 | 92.0, 101.5 | **rendered, frames checked, in `clips_work`** (`N16.mp4` `1SyehrQWE_-EH7jKf-glOojwkgUqYX4uq`; `N17.mp4` `1J_lWLskirVQF967SZr_xG4QPPCzm966X`) |
@@ -156,7 +156,7 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | N32 | 105.3 | **rendered, frames checked, in `clips_work`** (`N32.mp4` `1IkHoR6dtIhibO0tg4-6E-AWrNWsoOwbi`) |
 | N33 | 95.5 | **rendered, frames checked, in `clips_work`** (`N33.mp4` `1hICnYyxD9L6Y0IeuQheItgcCTs3RPGRn`) (first render; a second render with a corrected plan note, line 2, is to replace it: upload as `N33_v2.mp4`) |
 | N34 | 95.7 | **rendered, frames checked, in `clips_work`** (`N34.mp4` `1pJuoOgu7rfwa3362k6LcbnaE18FEvo_S`) |
-| N35 | 99.5 | pictures complete; in the render queue of turn 10: if no id stands here, render, check, upload |
+| N35 | 99.5 | **rendered, frames checked, in `clips_work`** (`N35.mp4` `1ScaJix7_C6mP625BdVV7LPtrFF92fcis`) |
 | N36–N40 | 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 099–108 to make |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
 
