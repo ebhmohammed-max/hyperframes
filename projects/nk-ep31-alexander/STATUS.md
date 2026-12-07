@@ -154,7 +154,8 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | N30 | 94.9 | **rendered, frames checked, in `clips_work`** (`N30.mp4` `1l7k69GMXrNJvfxsdSKJk-Ig9_35F2CVK`) (rendered again in turn 10) |
 | N31 | 88.5 | **rendered, frames checked, in `clips_work`** (`N31.mp4` `1irQ9knmn_UsehLGphQ4cCUAa7bTEfT3I`) |
 | N32 | 105.3 | **rendered, frames checked, in `clips_work`** (`N32.mp4` `1IkHoR6dtIhibO0tg4-6E-AWrNWsoOwbi`) |
-| N33–N35 | 95.5, 95.7, 99.5 | pictures complete; in the render queue of turn 10: if no id stands here, render, check, upload |
+| N33 | 95.5 | **rendered, frames checked, in `clips_work`** (`N33.mp4` `1hICnYyxD9L6Y0IeuQheItgcCTs3RPGRn`) (first render; a second render with a corrected plan note, line 2, is to replace it: upload as `N33_v2.mp4`) |
+| N34, N35 | 95.7, 99.5 | pictures complete; in the render queue of turn 10: if no id stands here, render, check, upload |
 | N36–N40 | 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 099–108 to make |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
 
