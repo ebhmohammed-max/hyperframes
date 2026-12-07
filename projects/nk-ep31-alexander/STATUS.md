@@ -170,7 +170,7 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | N37 | 94.8 | **rendered, frames checked, in `clips_work`** (`N37.mp4` `1zZvvbBl8KZZUqu0ynEP6dEtDM4uCZgZx`) |
 | N38 | 104.0 | **rendered, frames checked, in `clips_work`** (`N38.mp4` `1K5U9vG6kuNlNeUVgMGipC6gYTrQEz2-r`) |
 | N39 | 90.2 | first render in `clips_work` (`N39.mp4` `1tIb59FeDR90nUS5uuS1R9OfkMg4G9M29`): line 2 keeps the oracle doorway while 13 men are executed; **a second render (picture cut to the platform) is to replace it: upload as `N39_v2.mp4`** |
-| N40 | 92.9 | pictures complete; in the render queue of turn 11: if no id stands here, render, check, upload |
+| N40 | 92.9 | **rendered, frames checked, in `clips_work`** (`N40.mp4` `12K45TyQwEGfwHBqNiHewk6HlU2OOxYR8`) |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
 
 ## Drive
