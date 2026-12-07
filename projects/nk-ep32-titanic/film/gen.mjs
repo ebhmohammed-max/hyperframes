@@ -1,4 +1,4 @@
-// EP31 film generator (from EP30; the look is this film's own: umber and gold, year cards with thirteen pips, the year BC, his age and the distance marched, maps and battle plans from film/reg.mjs): one narration clip → one HyperFrames composition in film/Nxx/.   node film/gen.mjs N01 [N02 …]
+// EP32 film generator (from EP31; the look is this film's own: night navy, brass and ice blue, clock cards with a clock face drawn in code, the date, ship's time and the count of ice messages so far; message forms, sea charts and the hull from film/reg.mjs): one narration clip → one HyperFrames composition in film/Nxx/.   node film/gen.mjs N01 [N02 …]
 //   node film/gen.mjs N01            → film/N01/ (index.html + compositions/pic|cap|ovl.html)
 //   node film/gen.mjs N01 --to 5     → only lines q00..q05 (preview), fades out after the last one
 // Inputs: script/lines.json, narration/align.json, shots/prompts.json, script/script.mjs.
@@ -11,13 +11,13 @@ import { grain } from "../kit/gen/caps.mjs";
 import { TAGS, CLIPS } from "../script/script.mjs";
 const FACTS = 0; // EP22 counter, unused here
 import { buildFx, cardBg, FULL } from "./fx.mjs"; // EP17 additions: graphics layer and chapter card picture
-import { byYear, floor100 } from "./route.mjs";
+import { clockSvg, clockTurn } from "./reg.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const J = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 const LINES = J("script/lines.json"), ALIGN = J("narration/align.json"), DROP = new Set([]), SHOTS = J("shots/prompts.json").filter((x) => !DROP.has(x.n));
 
-const C = { gold: "#f3d48a", cream: "#f6efdc", navy: "rgba(24,15,10,0.88)", ink: "#0a0605" };
+const C = { gold: "#f3d48a", cream: "#f6efdc", navy: "rgba(10,22,34,0.88)", ink: "#050b12" };
 const CARD = 4.4; // object card, silent
 
 // spoken weight of a piece of Tamil text (syllables)
@@ -60,11 +60,11 @@ const MOVES = [
 
 // Hook effects, per hook clip: [line q, effect, volume, where: "start" | "last" (last sentence of the line) | sentence number]
 const HOOK_FX = {
-  // EP31 opening: a low hit when he dies (line 4), a riser under the last sentence (the question)
-  N01: [[4, "impact-bass-2", 0.14, "start"], [5, "riser", 0.1, "last"]],
+  // EP32 opening: a low hit on the collision (line 4, second sentence)
+  N01: [[4, "impact-bass-2", 0.14, 1]],
 };
-// Year card pictures (shot names from shots/shots.txt), keyed by the clip that opens the chapter
-const CARD_BG = { N03: "macedonian_plain_horses_below_mountains", N07: "empty_throne_room_with_single_chair", N09: "pike_column_marching_across_plain", N12: "ox_cart_with_great_knot_in_temple", N14: "island_city_with_high_sea_walls", N18: "narrow_land_between_sea_and_lake", N22: "narrow_snowy_mountain_pass_between_cliffs", N25: "army_column_climbing_snow_pass", N27: "empty_steppe_riders_vanishing_in_dust", N29: "sheer_rock_fortress_in_snow", N32: "bridge_of_boats_across_wide_river", N36: "river_fleet_sailing_downstream", N38: "stone_tomb_on_stepped_base_on_plain", N41: "robed_priests_stopping_riders_outside_city", N44: "empty_throne_with_diadem_and_armour" };
+// Clock card pictures (shot names from shots/shots.txt), keyed by the clip that opens the clock time
+const CARD_BG = { N02: "southampton_dock_at_noon", N03: "wireless_apparatus_on_desk", N04: "bridge_by_day_officers_from_behind", N05: "flat_calm_sea_at_dusk_from_stern", N06: "small_steamer_stopped_in_field_ice", N07: "lifeboat_lowering_half_empty", N08: "dawn_lifeboats_among_icebergs" };
 // EP23: a picture held longer than HOLD seconds is shown as two or three shots (wide, then closer crops), cut at pauses
 const HOLD = 9.5;
 // EP23, second review ("make it feel like a film"): the picture runs in a 2.2:1 widescreen frame. Black bars of BAR px top and bottom;
@@ -172,55 +172,57 @@ export function build(cid, opt = {}) {
     G.html += `    <div id="p-flick" data-layout-ignore></div>\n`;
     G.js += `      { const F = ${JSON.stringify(T)}; for (let f = 0; f < ${Math.ceil(D * 12)}; f++) tl.set("#p-flick", { opacity: F[f % 36] }, f / 12); }\n`; }
 
-  // year card: வருஷம் n / 13, thirteen pips, the title, the year BC and his age, and the distance marched so far (film/route.mjs)
+  // clock card: a clock face whose hands run from the last card's time to this one, the ship's time and the date, six slips for the
+  // six ice messages (filled: received by now), the title, the place
   let cardCss = "", cardHtml = "", cardJs = "";
   if (hasCard) {
-    const PC = "#e9c46a";
+    const PC = "#e3b866";
     const bgName = CARD_BG[cid], bgOk = bgName && hasShot(bgName) && existsSync(join(ROOT, "out/img", plateOf(bgName) + ".jpg"));
     const KB = bgOk ? cardBg(plateOf(bgName), CARD) : { css: "", html: "", js: "" };
-    const tl_ = [...clip.title].length, no = Number(clip.sec), isYear = no >= 1 && no <= 13;
-    const numTx = no === 0 ? "முன்கதை" : no === 14 ? "பிறகு" : `வருஷம் ${no} / 13`;
-    const kmSoFar = isYear && no > 1 ? floor100(byYear(no - 1)) : no === 14 ? floor100(byYear(13)) : 0;
-    const kmTx = kmSoFar ? `இதுவரை நடந்தது: குறைந்தது ${kmSoFar.toLocaleString("en-IN")} கி.மீ` : "";
+    const tl_ = [...clip.title].length, wl_ = [...clip.when].length, cnt = clip.count || 0;
+    const prev = CLIPS.slice(0, ci).filter((c) => c.title).at(-1), from = prev ? prev.clock : [23, 40];
     cardCss = KB.css + `    ${FONTS.serifTa}
     ${FONTS.sansTa}
     ${FONTS.oswald}
     #k-card { position: absolute; inset: 0; z-index: 80; }
-    #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 46%, #33231a 0%, #0a0605 80%); }
-    #k-fr { position: absolute; left: 150px; top: 290px; width: 800px; height: 450px; box-sizing: border-box; border: 3px solid ${PC}; box-shadow: 0 18px 60px rgba(0,0,0,0.7); overflow: hidden; opacity: 0; background: #1d130d; }
+    #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 46%, #14293a 0%, #050b12 80%); }
+    #k-fr { position: absolute; left: 150px; top: 290px; width: 800px; height: 450px; box-sizing: border-box; border: 3px solid ${PC}; box-shadow: 0 18px 60px rgba(0,0,0,0.7); overflow: hidden; opacity: 0; background: #0c1a27; }
     #k-fr img { position: absolute; left: 0; top: 0; width: 794px; height: 444px; object-fit: cover; }
-    #k-note { position: absolute; left: 150px; top: 752px; width: 800px; font: 500 24px/1.5 "NK Sans Tamil", sans-serif; color: rgba(243,234,215,0.7); white-space: nowrap; opacity: 0; }
-    #k-col { position: absolute; left: 1030px; top: 270px; width: 770px; height: 500px; }
-    #k-num { position: absolute; left: 0; top: 0; width: 770px; font: 600 44px/1.4 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.04em; color: ${PC}; white-space: nowrap; opacity: 0; }
-    .k-pip { position: absolute; top: 84px; width: 44px; height: 12px; box-sizing: border-box; border: 2px solid rgba(233,196,106,0.7); background: transparent; opacity: 0; }
-    .k-pip.k-on { background: ${PC}; }
-    .k-pip.k-now { background: #ffffff; border-color: #ffffff; }
-    #k-title { position: absolute; left: 0; top: 122px; width: 770px; height: 200px; display: flex; align-items: center; font: 700 ${tl_ <= 14 ? 84 : tl_ <= 20 ? 68 : 58}px/1.35 "NK Serif Tamil", serif; color: #f3ead7; text-wrap: balance; opacity: 0; }
-    #k-rule { position: absolute; left: 0; top: 338px; width: 770px; height: 1px; background: ${PC}; opacity: 0.7; transform-origin: 0% 50%; }
-    #k-stamp { position: absolute; left: 0; top: 352px; width: 770px; font: 600 40px/1.5 "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }
-    #k-km { position: absolute; left: 0; top: 420px; width: 770px; font: 500 29px/1.5 "NK Sans Tamil", sans-serif; color: rgba(243,234,215,0.82); white-space: nowrap; opacity: 0; }
-    #k-kn { position: absolute; left: 0; top: 466px; width: 770px; font: 500 22px/1.5 "NK Sans Tamil", sans-serif; color: rgba(243,234,215,0.55); white-space: nowrap; opacity: 0; }`;
+    #k-note { position: absolute; left: 150px; top: 752px; width: 800px; font: 500 24px/1.5 "NK Sans Tamil", sans-serif; color: rgba(226,234,238,0.7); white-space: nowrap; opacity: 0; }
+    #k-col { position: absolute; left: 1030px; top: 262px; width: 770px; height: 520px; }
+    #k-clock { position: absolute; left: 0; top: 0; width: 176px; height: 176px; opacity: 0; }
+    #k-when { position: absolute; left: 208px; top: 8px; width: 560px; font: 600 ${wl_ > 12 ? 60 : 72}px/1.35 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }
+    #k-stamp { position: absolute; left: 210px; top: 112px; width: 560px; font: 600 34px/1.5 "NK Sans Tamil", sans-serif; color: #eef1f2; white-space: nowrap; opacity: 0; }
+    .k-pip { position: absolute; top: 206px; width: 44px; height: 28px; box-sizing: border-box; border: 2px solid rgba(226,234,238,0.6); background: transparent; opacity: 0; }
+    .k-pip.k-on { background: #e9e2cf; border-color: #e9e2cf; }
+    #k-cnt { position: absolute; left: 356px; top: 200px; width: 410px; font: 500 26px/1.5 "NK Sans Tamil", sans-serif; color: rgba(226,234,238,0.75); white-space: nowrap; opacity: 0; }
+    #k-title { position: absolute; left: 0; top: 250px; width: 770px; height: 190px; display: flex; align-items: center; font: 700 ${tl_ <= 14 ? 80 : tl_ <= 20 ? 66 : 56}px/1.35 "NK Serif Tamil", serif; color: #eef1f2; text-wrap: balance; opacity: 0; }
+    #k-rule { position: absolute; left: 0; top: 452px; width: 770px; height: 1px; background: ${PC}; opacity: 0.7; transform-origin: 0% 50%; }
+    #k-place { position: absolute; left: 0; top: 464px; width: 770px; font: 500 28px/1.5 "NK Sans Tamil", sans-serif; color: rgba(226,234,238,0.8); white-space: nowrap; opacity: 0; }`;
     cardHtml = `    <div id="k-card" class="clip" data-start="0" data-duration="${r(CARD + 0.5)}" data-track-index="4">
       <div id="k-bg"></div>
 ${KB.html}      <div id="k-fr">${bgOk ? `<img src="assets/plates/${plateOf(bgName)}.jpg" alt="" />` : ""}</div>
-      <div id="k-note">${bgOk ? "விளக்கப் படம் · அந்த காலத்து புகைப்படமோ ஓவியமோ அல்ல" : ""}</div>
+      <div id="k-note">${bgOk ? "விளக்கப் படம் · அந்த காலத்து புகைப்படம் அல்ல" : ""}</div>
       <div id="k-col">
-        <div id="k-num">${numTx}</div>
-${Array.from({ length: 13 }, (_, i) => `        <div id="k-p${i}" class="k-pip${isYear && i + 1 < no ? " k-on" : ""}${no === 14 ? " k-on" : ""}${isYear && i + 1 === no ? " k-now" : ""}" style="left:${i * 56}px"></div>`).join("\n")}
+        <div id="k-clock">${clockSvg("k-ck", 176, "#eef1f2", "left:0;top:0")}</div>
+        <div id="k-when">${esc(clip.when)}</div>
+        <div id="k-stamp">${esc(clip.stamp)}</div>
+${Array.from({ length: 6 }, (_, i) => `        <div id="k-p${i}" class="k-pip${i < cnt ? " k-on" : ""}" style="left:${i * 56}px"></div>`).join("\n")}
+        <div id="k-cnt">பனி எச்சரிக்கை இதுவரை: ${cnt} / 6</div>
         <div id="k-title">${esc(clip.title)}</div>
         <div id="k-rule"></div>
-        <div id="k-stamp">${esc(clip.stamp || "")}</div>
-        <div id="k-km">${kmTx}</div>
-        <div id="k-kn">${kmTx ? "எங்கள் கணக்கு · இடத்துக்கு இடம் நேர்கோட்டு தூரம்" : ""}</div>
+        <div id="k-place">${esc(clip.place)} · கப்பல் நேரம்</div>
       </div>
     </div>\n`;
-    cardJs = KB.js + `      tl.fromTo("#k-fr", { opacity: 0, scale: 1.05 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 0.1);
-      tl.fromTo("#k-num", { opacity: 0, x: -14 }, { opacity: 1, x: 0, duration: 0.35, ease: "power2.out" }, 0.4);
-      tl.fromTo(".k-pip", { opacity: 0 }, { opacity: 1, duration: 0.2, stagger: 0.04, ease: "power2.out" }, 0.5);
-      tl.fromTo("#k-title", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.9);
-      tl.fromTo("#k-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, 1.2);
-      tl.fromTo("#k-stamp", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.4);
-      tl.fromTo(["#k-km", "#k-kn"], { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.7);
+    cardJs = KB.js + clockTurn("k-ck", from, clip.clock, 0.45, 1.2) + `      tl.fromTo("#k-fr", { opacity: 0, scale: 1.05 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 0.1);
+      tl.fromTo("#k-clock", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.4, ease: "power2.out" }, 0.3);
+      tl.fromTo("#k-when", { opacity: 0, x: -14 }, { opacity: 1, x: 0, duration: 0.35, ease: "power2.out" }, 1.3);
+      tl.fromTo("#k-stamp", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.5);
+      tl.fromTo(".k-pip", { opacity: 0 }, { opacity: 1, duration: 0.2, stagger: 0.05, ease: "power2.out" }, 1.7);
+      tl.fromTo("#k-cnt", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 1.9);
+      tl.fromTo("#k-title", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 1.0);
+      tl.fromTo("#k-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, 1.3);
+      tl.fromTo("#k-place", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.6);
       tl.fromTo("#k-note", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power1.out" }, 1.0);
       tl.to(["#k-fr", "#k-col", "#k-note"], { opacity: 0, duration: 0.3, ease: "power2.in" }, ${r(CARD - 0.35)});
       tl.to("#k-card", { opacity: 0, duration: 0.5, ease: "power1.inOut" }, ${CARD});\n`;
@@ -232,7 +234,7 @@ ${Array.from({ length: 13 }, (_, i) => `        <div id="k-p${i}" class="k-pip${
     css: `${P.css}
 ${G.css}
 ${cardCss}
-    #p-vig { position: absolute; inset: 0; z-index: 50; pointer-events: none; background: linear-gradient(180deg, rgba(8,5,4,0) 58%, rgba(8,5,4,0.7) 100%), radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) 52%, rgba(8,5,4,0.46) 100%); }
+    #p-vig { position: absolute; inset: 0; z-index: 50; pointer-events: none; background: linear-gradient(180deg, rgba(4,9,14,0) 58%, rgba(4,9,14,0.7) 100%), radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) 52%, rgba(4,9,14,0.46) 100%); }
     .p-bar { position: absolute; left: 0; width: 1920px; height: ${BAR}px; background: #000; z-index: 85; pointer-events: none; }
     #p-bar-t { top: 0; } #p-bar-b { bottom: 0; }
     #p-out { position: absolute; inset: 0; z-index: 90; }
@@ -301,7 +303,7 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
   // ── subscribe pop-up (chapter 1 only): silent, 5 s, top right
   let sCss = "", sHtml = "", sJs = "";
   if (cid === "N02" && !partial) {
-    const w5 = win.find((x) => x.q === 3) ?? win[Math.min(2, win.length - 1)]; // EP22: fact 3, the brain (about 60 s into the film; the stat card is on the left, the pop-up on the right)
+    const w5 = win.find((x) => x.q === 0) ?? win[Math.min(2, win.length - 1)]; // EP22: fact 3, the brain (about 60 s into the film; the stat card is on the left, the pop-up on the right)
     const T0 = r(w5.t0), BX = 648, BY = 76;
     const BELL = "M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z";
     sCss = `
@@ -345,11 +347,11 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
     css: `    ${FONTS.sansTa}
     ${FONTS.oswald}${sCss}
     .o-tag { position: absolute; left: 64px; top: 21px; width: 680px; height: 64px; }
-    .o-in { opacity: 0; display: inline-flex; align-items: center; gap: 14px; padding: 7px 24px 7px 16px; background: #22160f; border: 1.5px solid rgba(233,196,106,0.8); }
-    .o-dot { width: 12px; height: 12px; background: #e9c46a; transform: rotate(45deg); }
+    .o-in { opacity: 0; display: inline-flex; align-items: center; gap: 14px; padding: 7px 24px 7px 16px; background: #22160f; border: 1.5px solid rgba(227,184,102,0.8); }
+    .o-dot { width: 12px; height: 12px; background: #e3b866; transform: rotate(45deg); }
     .o-no { font: 600 34px/1.2 "NK Oswald", sans-serif; color: ${C.gold}; letter-spacing: 0.02em; padding-right: 14px; border-right: 1.5px solid rgba(243,212,138,0.45); white-space: nowrap; }
     .o-of { font-size: 24px; color: rgba(243,212,138,0.7); }
-    .o-tx { font: 600 30px/1.4 "NK Sans Tamil", sans-serif; color: #f3ead7; white-space: nowrap; }`,
+    .o-tx { font: 600 30px/1.4 "NK Sans Tamil", sans-serif; color: #eef1f2; white-space: nowrap; }`,
     html: (oHtml || `    <div id="g0" class="o-tag clip" data-start="0" data-duration="0.1" data-track-index="1"></div>\n`) + sHtml, js: oJs + sJs,
   });
 
@@ -371,13 +373,13 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
   // ── write
   const dir = join(ROOT, "film", cid);
   mkdirSync(join(dir, "compositions"), { recursive: true });
-  writeFileSync(join(dir, "index.html"), index({ title: `EP31 ${cid} ${clip.slug}`, dur: D, bg: "#000", hosts: [{ id: "pic" }, { id: "gfx" }, { id: "ovl" }, { id: "cap", kind: "captions" }], audio }));
+  writeFileSync(join(dir, "index.html"), index({ title: `EP32 ${cid} ${clip.slug}`, dur: D, bg: "#000", hosts: [{ id: "pic" }, { id: "gfx" }, { id: "ovl" }, { id: "cap", kind: "captions" }], audio }));
   writeFileSync(join(dir, "compositions/pic.html"), pic);
   writeFileSync(join(dir, "compositions/gfx.html"), gfx);
   writeFileSync(join(dir, "compositions/cap.html"), cap);
   writeFileSync(join(dir, "compositions/ovl.html"), ovl);
   writeFileSync(join(dir, "hyperframes.json"), JSON.stringify({ $schema: "https://hyperframes.heygen.com/schema/hyperframes.json", registry: "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry", paths: { blocks: "compositions", components: "compositions/components", assets: "assets" }, media: { autoProxy: true } }, null, 2) + "\n");
-  writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: `nk-ep31-${cid}`, name: `EP31 ${cid}`, createdAt: "2026-11-21T09:00:00.000Z" }, null, 2) + "\n");
+  writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: `nk-ep32-${cid}`, name: `EP32 ${cid}`, createdAt: "2026-12-07T11:00:00.000Z" }, null, 2) + "\n");
   const link = join(dir, "assets");
   rmSync(link, { recursive: true, force: true });
   symlinkSync("../../shared", link);

@@ -1,4 +1,4 @@
-// EP31 picture language beyond the pictures themselves. One more layer ("gfx", between the pictures and the tags), filled only where
+// EP32 picture language beyond the pictures themselves. One more layer ("gfx", between the pictures and the tags), filled only where
 // a script line asks for it in script/fx_table.mjs:
 //   reg   [kind, …]  (+ regFrom, regUntil, regLines)   a code-drawn plate (film/reg.mjs), between the bars, over the pictures
 //   stat  [big, label, source, at?, hold?]             a number card on the left (at = sentence of the line where it appears);
@@ -34,7 +34,7 @@ export function buildFx({ cid, win, lead, D }) {
     for (let si = 0; si < STATS.length; si++) {
       const [big, lab, src = "", at, hold = 0] = STATS[si], id = `x${n}s${si}`, a0 = Math.max(t0, U(w, at ?? w.a.un.length - 1) - 0.05), a1 = si + 1 < STATS.length ? U(w, STATS[si + 1][3]) - 0.15 : fx.reg && fx.regFrom != null ? Math.min(tE + hold, U(w, fx.regFrom) - 0.15) : tE + hold; // a plate that starts later in the line takes the screen from the last card
       css += `
-    #${id}-c { position: absolute; left: 64px; top: 150px; padding: 14px 40px 18px 30px; background: linear-gradient(170deg, rgba(51,35,26,0.94) 0%, rgba(10,6,5,0.94) 100%); border: 2px solid rgba(233,196,106,0.8); border-left: 10px solid ${K.gold}; box-shadow: 0 10px 40px rgba(0,0,0,0.6); opacity: 0; }
+    #${id}-c { position: absolute; left: 64px; top: 150px; padding: 14px 40px 18px 30px; background: linear-gradient(170deg, rgba(20,41,58,0.94) 0%, rgba(5,11,18,0.94) 100%); border: 2px solid rgba(227,184,102,0.8); border-left: 10px solid ${K.gold}; box-shadow: 0 10px 40px rgba(0,0,0,0.6); opacity: 0; }
     #${id}-b { font: 600 108px/1.2 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${K.gold}; white-space: nowrap;${/[\u0B80-\u0BFF]/.test(big) ? " padding-bottom: 14px;" : ""} }
     #${id}-l { font: 600 34px/1.4 "NK Sans Tamil", sans-serif; color: ${K.sand}; white-space: nowrap; }
     #${id}-s { margin-top: 4px; font: 500 25px/1.4 "NK Sans Tamil", sans-serif; color: ${K.turq}; white-space: nowrap; }`;
@@ -55,7 +55,7 @@ export function cardBg(plate, CARD) {
     css: `
     #k-pic { position: absolute; inset: 0; overflow: hidden; }
     #k-pic img { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; filter: blur(14px) saturate(0.6) brightness(0.4); }
-    #k-shade { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 46%, rgba(51,35,26,0.55) 0%, rgba(10,6,5,0.9) 80%); }`,
+    #k-shade { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 46%, rgba(20,41,58,0.55) 0%, rgba(5,11,18,0.9) 80%); }`,
     html: `      <div id="k-pic"><img id="k-img" src="assets/plates/${plate}.jpg" alt="" /></div>\n      <div id="k-shade"></div>\n`,
     js: `      tl.fromTo("#k-img", { scale: 1.1 }, { scale: 1.18, duration: ${r(CARD + 0.5)}, ease: "none" }, 0);\n`,
   };
