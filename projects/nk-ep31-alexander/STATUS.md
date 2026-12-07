@@ -159,7 +159,7 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | Clip | Length s | State |
 | --- | --- | --- |
 | TITLE, N01–N09 | 9.0, 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.7, 93.4 | **rendered, frames checked, in `clips_work`** |
-| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N43 + END = 70.3 minutes rendered and on Drive) |
+| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (all 48 clips rendered and on Drive) |
 | N14, END | 105.3, 14.0 | **rendered, frames checked, in `clips_work`** (`N14.mp4` `1MwM-9xhcu-wLs8JNJsmasIaxioTF8-el`; `END.mp4` `1IYh4OAk8-PTzwkSfXDj-t0rUO9ClqUey`) |
 | N15 | 89.6 | **rendered (second render, card label corrected), frames checked, in `clips_work`** (`N15.mp4` `1QXtKtoAH-goyu5jxSOAPzOhSCPU6uFSr`) |
 | N16, N17 | 92.0, 101.5 | **rendered, frames checked, in `clips_work`** (`N16.mp4` `1SyehrQWE_-EH7jKf-glOojwkgUqYX4uq`; `N17.mp4` `1J_lWLskirVQF967SZr_xG4QPPCzm966X`) |
@@ -190,7 +190,7 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | N42 | 91.0 | **rendered, frames checked, in `clips_work`** (`N42.mp4` `1CNmTUBkD59uoB5wag2pkZQTC765Si76_`)(second render: papyrus fragments first, then the books; the first render was not uploaded) |
 | N44 | 88.7 | **rendered, frames checked, in `clips_work`** (`N44.mp4` `1XBfuiK-6_4U7hbkZmFneS4gUrpLKWRc_`) |
 | N46 | 97.7 | **rendered, frames checked, in `clips_work`** (`N46.mp4` `1ZE-vaRqPUl4h3TCYeKSZlmqOu5cEFKdy`) |
-| N45 | 84.2 | in the render queue of turn 13 a second time (the Memphis card stood on the picture of Alexandria; line 2 now opens on the Memphis picture). If no id stands here: `node film/gen.mjs N45`, render, check, upload |
+| N45 | 84.2 | **rendered, frames checked, in `clips_work`** (`N45.mp4` `1cpQqXSDEFuhdtA1hLic0R_8YrP868SDw`)(second render: line 2 opens on the Memphis picture; the first render was not uploaded) |
 
 ## Drive
 
