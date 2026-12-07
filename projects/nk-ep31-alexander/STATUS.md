@@ -166,7 +166,8 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | N33 | 95.5 | **rendered (second render), frames checked, in `clips_work`** (`N33_v2.mp4` `15tDaRxMto1UapeH92JPbI9ZtOVtuQvQY`; save it as `N33.mp4` for the join; the first `N33.mp4` `1hICnYyxD9L6Y0IeuQheItgcCTs3RPGRn` is superseded) |
 | N34 | 95.7 | **rendered, frames checked, in `clips_work`** (`N34.mp4` `1pJuoOgu7rfwa3362k6LcbnaE18FEvo_S`) |
 | N35 | 99.5 | **rendered, frames checked, in `clips_work`** (`N35.mp4` `1ScaJix7_C6mP625BdVV7LPtrFF92fcis`) |
-| N36–N40 | 101.9, 94.8, 104.0, 90.2, 92.9 | pictures complete; in the render queue of turn 11: if no id stands here, render, check, upload |
+| N36 | 101.9 | first render in `clips_work` (`N36.mp4` `1_vxH8MXtITOmW8FOaYl2cvHV8CdN2MPZ`): line 4 shows a Greek coastal town for the Malli town; **a second render (picture changed) is to replace it: upload as `N36_v2.mp4`** |
+| N37–N40 | 94.8, 104.0, 90.2, 92.9 | pictures complete; in the render queue of turn 11: if no id stands here, render, check, upload |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
 
 ## Drive
