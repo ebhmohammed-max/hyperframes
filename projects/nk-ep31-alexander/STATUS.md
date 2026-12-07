@@ -130,6 +130,10 @@ Drive. Pictures 109–118 made and checked (N41, N42, N43 complete; 117, 118 of 
 `tools/clip_ids.tsv` (clip, Drive name, id; kept by `setid.py`) and `tools/place_clips.sh`. Pictures 119–126 could not be made:
 the limit of ten pictures a turn was used by 109–118.
 
+**Turn 13 (7 Dec 2026):** no wipe this time. Pictures 119–126 made and checked (all 126 pictures are done); B13 zip uploaded.
+All 45 finished clips downloaded from `clips_work` into `out/renders/`; loudness of the 45 with +3.0 dB and the limiter:
+-14.1 LUFS, true peak -2.3 dBFS (gain stays 3.0). Render queue: N44, N45, N46.
+
 ## Next
 
 Drive uploads: the rate limit refuses uploads that follow each other within a minute or two; uploads several minutes apart all went
@@ -138,8 +142,6 @@ In turn 9 an upload seven minutes after the last one was refused all the same: l
 Upload each clip as soon as its frames are checked; if an upload is refused, wait and try it again in a later reply of the same turn
 only if the turn goes on; a clip that is not on Drive is lost with the next wipe.
 
-1. **Pictures 119–126** (the last eight): N44 (119), N45 (120–123), N46 (124–126). `python3 tools/batch.py 13 119 126`.
-   Two spare pictures in that turn: candidates for a remake are 107 (Ecbatana: the stadium) and one of the user's choice.
 2. Render N44, N45, N46 (`node film/gen.mjs N44 N45 N46` must report no MISSING; `bash tools/render.sh N44 N45 N46` through a
    background process, 7 to 10 minutes a clip); `python3 tools/pl.py <clip>` gives the frame times; frame check; upload to
    `clips_work`; `python3 tools/setid.py <clip> <id> "" <Drive name>` writes the id into the Clips table and into
@@ -186,7 +188,7 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | N41 | 98.6 | **rendered, frames checked, in `clips_work`** (`N41.mp4` `1U2iHtx0zarG0QX_sgoj2_9Gnrdk01Xyr`) |
 | N43 | 92.6 | **rendered, frames checked, in `clips_work`** (`N43.mp4` `15-vYtd_IxW27LPpbAJuXGGtajcsejdCE`) |
 | N42 | 91.0 | **rendered, frames checked, in `clips_work`** (`N42.mp4` `1CNmTUBkD59uoB5wag2pkZQTC765Si76_`)(second render: papyrus fragments first, then the books; the first render was not uploaded) |
-| N44, N45, N46 | 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 119–126 to make |
+| N44, N45, N46 | 88.6, 84.2, 97.6 | pictures complete; in the render queue of turn 13: where no id stands, render, check, upload |
 
 ## Drive
 
@@ -204,7 +206,8 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
   `EP31_B09_images_080-088_and_073_again.zip` `1135IcdDqpHC-gEkkLeFlHowdhA7FjCc5`;
   `EP31_B10_images_089-098.zip` `1Mpo9a8ZTDKTNbTJfuAijx31FHfwK_hul`;
   `EP31_B11_images_099-108.zip` `1sNK0exw8LNhgifwuaKBq8M9Oo3tdM66B`;
-  `EP31_B12_images_109-118.zip` `14s4ZdtvaF0pidNZFeSsVL7BFTb_ZFwVJ`
+  `EP31_B12_images_109-118.zip` `14s4ZdtvaF0pidNZFeSsVL7BFTb_ZFwVJ`;
+  `EP31_B13_images_119-126.zip` `10523Q1noIyN2TdAmkUGbNFA1c1XPLKLY`
 - **`clips_work`, valid, use these in the join** (save `<clip>_v3.mp4` as `<clip>.mp4` in `out/renders/`):
   - `TITLE_v3.mp4` `1aFKnOtR71VAb3XgJx8__cckfKO4sXouV`
   - `N01_v3.mp4` `1wUy4qy2Nin7AS1za3vlfEExRQsbY_E26`
