@@ -20,7 +20,7 @@ SIX.forEach(([no, ship, time, kind], i) => {
   const x = SX + i * (SW + SG), c = { yes: K.gold, said: K.turq, no: K.red }[kind];
   o1.html += `<div id="ea-s${i}" class="rg-a rg-paper" style="left:${x}px;top:330px;width:${SW}px;height:200px;opacity:0"><div class="rg-pk" style="left:18px;top:4px;font:600 62px/1.3 'NK Oswald',sans-serif">${no}</div><div class="rg-pt" style="left:14px;top:94px;font-size:${Math.min(32, Math.floor(204 / ([...ship].length * 0.8)))}px;line-height:50px">${ship}</div><div class="rg-pf" style="left:18px;top:146px;font-size:25px">${time}</div></div>` +
     `<div id="ea-m${i}" class="rg-a" style="left:${x + (SW - 92) / 2}px;top:552px;width:92px;height:92px;opacity:0">${markSvg(kind, 92)}</div>`;
-  o1.js += `      tl.fromTo("#ea-s${i}", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, ${r(S[0].t0 + i * 0.12)});\n` +
+  o1.js += `      tl.fromTo("#ea-s${i}", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, ${r(0.2 + i * 0.1)});\n` +
     `      tl.fromTo("#ea-m${i}", { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, ${r(S[1].t0 + 0.3 + i * 0.22)});\n      tl.to("#ea-s${i}", { boxShadow: "0 0 0 5px ${c}", duration: 0.3 }, ${r(S[1].t0 + 0.3 + i * 0.22)});\n`;
 });
 
@@ -34,7 +34,7 @@ ${REG_CSS}
     #e-all { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
     #e-sh { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: linear-gradient(180deg, rgba(5,11,18,0.82) 0%, rgba(5,11,18,0.25) 26%, rgba(5,11,18,0.12) 100%); }
     #e-sh2 { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: linear-gradient(180deg, rgba(5,11,18,0) 50%, rgba(5,11,18,0.9) 72%, rgba(5,11,18,0.94) 100%); opacity: 0; }
-    #e-hd0 { position: absolute; left: 960px; top: 916px; width: 800px; text-align: right; font: 500 25px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; opacity: 0; }
+    #e-hd0 { position: absolute; left: 560px; top: 916px; width: 1200px; text-align: right; font: 500 25px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; opacity: 0; }
     .e-big { position: absolute; left: 0; width: 1920px; font: 700 50px/1.6 "NK Serif Tamil", serif; color: ${K.gold}; white-space: nowrap; text-align: center; opacity: 0; text-shadow: 0 2px 16px rgba(0,0,0,0.95), 0 0 10px rgba(0,0,0,0.9); }
     #e-b0 { top: 128px; color: ${K.sand}; } #e-b1 { top: 204px; }
     #e-l3 { position: absolute; left: ${X0}px; top: 728px; width: 1480px; font: 600 34px/1.6 "NK Sans Tamil", sans-serif; color: ${K.sand}; white-space: nowrap; opacity: 0; }

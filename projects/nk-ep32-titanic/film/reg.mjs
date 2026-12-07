@@ -224,15 +224,15 @@ const B = {
   //                none (sent on to the shore; no evidence it went up) · no (stays in the room) · cut (broken off)
   msg(id, [S], T, a0) {
     const at = (t, k = 0) => (t == null ? a0 + 0.25 : r(T(...[].concat(t)) + k)); // t: a sentence of this line, or [sentence, lines further on]; k: seconds after it
-    const hasPath = !!S.path, PW = 930, PX = hasPath ? 44 : 355, PY = 100, PH = 540, fs = S.fs || 36, gap = Math.round(fs * 1.62);
+    const hasPath = !!S.path, PW = 930, PX = hasPath ? 44 : 355, PY = 96, PH = 560, fs = S.fs || 36, gap = Math.round(fs * 1.62);
     let js = "", snd = [];
     let inner = `<div class="rg-pk" style="left:34px;top:20px">${esc(S.no ? `எச்சரிக்கை ${S.no} / 6` : S.kind || "தந்தி")}</div><div class="rg-pk" style="right:34px;top:20px;text-align:right">கப்பல் நேரம் · ${esc(S.time)}</div>` +
       `<div class="rg-a" style="left:34px;top:78px;width:${PW - 68}px;height:2px;background:#1b2530;opacity:0.55"></div>` +
       `<div class="rg-pf" style="left:34px;top:90px">அனுப்பியது: <b>${esc(S.from)}</b></div><div class="rg-pf" style="left:34px;top:136px">பெறுநர்: <b>${esc(S.to)}</b></div>` +
       `<div class="rg-a" style="left:34px;top:192px;width:${PW - 68}px;height:1px;background:#1b2530;opacity:0.4"></div>`;
     S.text.forEach(([s, t, k = 0], i) => { inner += `<div id="${id}-t${i}" class="rg-pt" style="top:${206 + i * gap}px;font-size:${fs}px;opacity:0">${esc(s)}</div>`; js += show(`#${id}-t${i}`, at(t, k), "x: -10", "x: 0", 0.35); });
-    inner += `<div class="rg-pn" style="left:34px;bottom:12px">${esc(S.src || "தமிழாக்கம் · மூலம்: பிரிட்டிஷ் விசாரணை அறிக்கை, 1912")}</div>`;
-    if (S.stamp) { const [s, col, t, k = 0] = S.stamp, c = COL(col); inner += `<div id="${id}-st" class="rg-stamp" style="right:30px;bottom:40px;border-color:${c};color:${c};opacity:0">${esc(s)}</div>`; js += `      tl.fromTo("#${id}-st", { opacity: 0, scale: 1.9, rotation: -6 }, { opacity: 1, scale: 1, rotation: -6, duration: 0.3, ease: "power3.in" }, ${at(t, k)});\n`; snd.push(["impact-bass-1", at(t, k) + 0.25, 0.14]); }
+    inner += `<div class="rg-pn" style="left:34px;bottom:12px">${esc(S.src || "தமிழாக்கம் · மூலம்: விசாரணை அறிக்கை, 1912")}</div>`;
+    if (S.stamp) { const [s, col, t, k = 0] = S.stamp, c = COL(col); inner += `<div id="${id}-st" class="rg-stamp" style="right:30px;bottom:30px;border-color:${c};color:${c};opacity:0">${esc(s)}</div>`; js += `      tl.fromTo("#${id}-st", { opacity: 0, scale: 1.9, rotation: -6 }, { opacity: 1, scale: 1, rotation: -6, duration: 0.3, ease: "power3.in" }, ${at(t, k)});\n`; snd.push(["impact-bass-1", at(t, k) + 0.25, 0.14]); }
     let html = `<div id="${id}-pp" class="rg-a rg-paper" style="left:${PX}px;top:${PY}px;width:${PW}px;height:${PH}px">${inner}</div>`;
     snd.push(["key-press", at(S.text[0][1], S.text[0][2] || 0), 0.18]);
     if (hasPath) {
@@ -244,7 +244,7 @@ const B = {
         tx(`${id}-lb`, X + 44, YB - 44, "பிரிட்ஜ்", "rg-b", "font-size:42px") + tx(`${id}-lb2`, X + 44, YB + 16, "அதிகாரிகள் நிற்கும் மேடை", "rg-t", `font-size:24px;color:${K.dim}`) +
         tx(`${id}-lw`, X + 44, YW - 30, "வயர்லெஸ் அறை", "rg-b", "font-size:36px") +
         `<div id="${id}-sl" class="rg-a rg-paper" style="left:${X - 30}px;top:${YW - 20}px;width:60px;height:40px;opacity:0"></div>` +
-        tx(`${id}-r1`, X + 44, mode === "no" || mode === "cut" || mode === "none" ? 316 : mode === "late" ? 318 : YB + 62, lab, "rg-t", `${WR}font-size:30px;color:${mode === "none" ? K.dim : col};opacity:0`) + (lab2 ? tx(`${id}-r2`, X + 44, YB + 62, lab2, "rg-t", `${WR}font-size:30px;color:${col};opacity:0`) : "");
+        tx(`${id}-r1`, X + 44, mode === "no" || mode === "cut" || mode === "none" ? 396 : mode === "late" ? 318 : YB + 62, lab, "rg-t", `${WR}font-size:30px;color:${mode === "none" ? K.dim : col};opacity:0`) + (lab2 ? tx(`${id}-r2`, X + 44, YB + 62, lab2, "rg-t", `${WR}font-size:30px;color:${col};opacity:0`) : "");
       js += show(`#${id}-sl`, Math.max(a0 + 0.4, t0_ - 1.2), "scale: 0.4", "scale: 1", 0.3, "back.out(2)");
       const up = (y, tt, d = 1.1) => `      tl.to("#${id}-sl", { y: ${y}, duration: ${d}, ease: "power2.inOut" }, ${r(tt)});\n`;
       const node = (tt, c) => `      tl.to("#${id}-nb", { backgroundColor: "${c}", borderColor: "${c}", duration: 0.3 }, ${r(tt)});\n`;

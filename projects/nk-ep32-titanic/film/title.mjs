@@ -16,7 +16,7 @@ const P = [...LEGS.sc, ...LEGS.cq.slice(1), ...LEGS.qx.slice(1)];
 o.dash("pl", LEGS.xn, 0.5, K.dim, 3.5, "10 9", 0.8);
 o.draw("rt", P, T, GO, K.gold, 5); o.fly("mk", P, T, GO, 60);
 const pl = (k) => [PLACES[k][0], PLACES[k][1]];
-o.dot("a", pl("sou"), 0.5, K.sand, 8); o.lab("al", pl("sou"), "சவுத்தாம்ப்டன்", 0.6, -250, -8, "font-size:28px");
+o.dot("a", pl("sou"), 0.5, K.sand, 8); o.lab("al", pl("sou"), "சவுத்தாம்ப்டன்", 0.6, -96, -58, "font-size:28px");
 o.dot("b", pl("nyc"), 0.5, K.sand, 8); o.lab("bl", pl("nyc"), "நியூயார்க்", 0.6, 14, 14, "font-size:28px");
 o.ring("x", pl("wreck"), T + GO, 20, K.red);
 

@@ -180,7 +180,7 @@ export function build(cid, opt = {}) {
     const bgName = CARD_BG[cid], bgOk = bgName && hasShot(bgName) && existsSync(join(ROOT, "out/img", plateOf(bgName) + ".jpg"));
     const KB = bgOk ? cardBg(plateOf(bgName), CARD) : { css: "", html: "", js: "" };
     const tl_ = [...clip.title].length, wl_ = [...clip.when].length, cnt = clip.count || 0;
-    const prev = CLIPS.slice(0, ci).filter((c) => c.title).at(-1), from = prev ? prev.clock : [23, 40];
+    const prev = CLIPS.slice(0, ci).filter((c) => c.title).at(-1), from = prev ? prev.clock : [clip.clock[0] - 1, clip.clock[1]]; // the first card comes after the opening has already turned the clock back: one hour's sweep only
     cardCss = KB.css + `    ${FONTS.serifTa}
     ${FONTS.sansTa}
     ${FONTS.oswald}
