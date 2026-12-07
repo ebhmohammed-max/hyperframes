@@ -136,7 +136,7 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | Clip | Length s | State |
 | --- | --- | --- |
 | TITLE, N01–N09 | 9.0, 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.7, 93.4 | **rendered, frames checked, in `clips_work`** |
-| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N26 + END = 43 minutes rendered and on Drive) |
+| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N30 + END = 49.5 minutes rendered and on Drive) |
 | N14, END | 105.3, 14.0 | **rendered, frames checked, in `clips_work`** (`N14.mp4` `1MwM-9xhcu-wLs8JNJsmasIaxioTF8-el`; `END.mp4` `1IYh4OAk8-PTzwkSfXDj-t0rUO9ClqUey`) |
 | N15 | 89.6 | **rendered (second render, card label corrected), frames checked, in `clips_work`** (`N15.mp4` `1QXtKtoAH-goyu5jxSOAPzOhSCPU6uFSr`) |
 | N16, N17 | 92.0, 101.5 | **rendered, frames checked, in `clips_work`** (`N16.mp4` `1SyehrQWE_-EH7jKf-glOojwkgUqYX4uq`; `N17.mp4` `1J_lWLskirVQF967SZr_xG4QPPCzm966X`) |
@@ -151,7 +151,7 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | N27 | 102.4 | **rendered, frames checked, in `clips_work`** (`N27.mp4` `1BnYUFlqIRT1y7x1j5crE5FX1Ku0D84Q3`) (rendered again in turn 10) |
 | N28 | 93.5 | **rendered, frames checked, in `clips_work`** (`N28.mp4` `17Z8UEvyEWdj1zaPsUTPWtOqCyOXSaIUZ`) (second version, rendered again in turn 10) |
 | N29 | 102.3 | **rendered, frames checked, in `clips_work`** (`N29.mp4` `1O7wxYnndQH_EsrzXIkwIUahRhL9nftl-`) (rendered again in turn 10) |
-| N30 | 94.9 | lost in the wipe before upload; in the render queue of turn 10: if no id stands here, render, check, upload |
+| N30 | 94.9 | **rendered, frames checked, in `clips_work`** (`N30.mp4` `1l7k69GMXrNJvfxsdSKJk-Ig9_35F2CVK`) (rendered again in turn 10) |
 | N31–N35 | 87.5, 100.1, 94.5, 94.7, 98.5 | pictures complete; in the render queue of turn 10: if no id stands here, render, check, upload |
 | N36–N40 | 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 099–108 to make |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
