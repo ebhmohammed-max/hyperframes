@@ -49,7 +49,7 @@ turn, render them again (about 15 minutes for all four); otherwise upload them f
 
 0. Upload the rendered clips (see above), or render TITLE, END, N01, N02 again after a wipe.
 1. **Pictures 011–020**, then **021–030**, with the prompts of `shots/prompts.json`, into `google_drive/ep32_pics/raw/NNN.jpg`;
-   `$PY tools/batch.py 2 2 11 20 3 4` (then `3 3 21 30 3 4`); look at the sheet once; upload the zip to the Drive folder.
+   `$PY tools/batch.py 2 11 20` (then `3 21 30`; arguments: batch number, first, last, then pictures to show large); look at the sheet once; upload the zip to the Drive folder.
 2. After 011–020: `node film/gen.mjs N03 N04 N05` and `bash tools/render.sh N03 N04 N05` (N05 needs 016–019; N06 needs 020–023).
    After 021–030: N06, N07, N08.
 3. Check frames of every rendered clip (`$PY tools/frames.py out/renders/Nxx.mp4 <out.jpg> t…`; times from `python3 tools/pl.py Nxx`).
