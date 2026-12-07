@@ -125,7 +125,10 @@ Malli town (now the fortress of line 1); N39 line 2 kept the oracle doorway whil
 after the first sentence: `reuse` with two pictures and `cuts: [1]`).
 
 **Turn 12 (7 Dec 2026):** the workspace had been wiped again; nothing was lost (every clip was on Drive). Restored from the branch and
-Drive. Pictures 109–118 made and checked (N41, N42, N43 complete; 117, 118 of N44); B12 zip uploaded. Render queue: N41, N42, N43.
+Drive. Pictures 109–118 made and checked (N41, N42, N43 complete; 117, 118 of N44); B12 zip uploaded. N41, N42, N43 rendered and checked (N42 twice: its first picture, five bound books, stood for a diary of
+323 BC; now the papyrus fragments stand for the diary and the books come in with "Arrian and Plutarch"). Written for the join:
+`tools/clip_ids.tsv` (clip, Drive name, id; kept by `setid.py`) and `tools/place_clips.sh`. Pictures 119–126 could not be made:
+the limit of ten pictures a turn was used by 109–118.
 
 ## Next
 
@@ -137,21 +140,24 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 
 1. **Pictures 119–126** (the last eight): N44 (119), N45 (120–123), N46 (124–126). `python3 tools/batch.py 13 119 126`.
    Two spare pictures in that turn: candidates for a remake are 107 (Ecbatana: the stadium) and one of the user's choice.
-2. Render what has its pictures (`bash tools/render.sh N36 …` through a background process, 8 to 10 minutes a clip);
-   `python3 tools/pl.py <clip>` gives the frame times; frame check; upload to `clips_work`; `python3 tools/setid.py <clip> <id>` writes
-   the id into the Clips table; commit and push after every upload.
-   N39 line 4 now reuses the palace picture (`babylon_palace_on_euphrates_dusk`), not the tent.
+2. Render N44, N45, N46 (`node film/gen.mjs N44 N45 N46` must report no MISSING; `bash tools/render.sh N44 N45 N46` through a
+   background process, 7 to 10 minutes a clip); `python3 tools/pl.py <clip>` gives the frame times; frame check; upload to
+   `clips_work`; `python3 tools/setid.py <clip> <id> "" <Drive name>` writes the id into the Clips table and into
+   `tools/clip_ids.tsv`; commit and push after every upload. The reuse pictures of N44–N46 were read against the text in turn 12.
 3. Small point left in N17 (line 6, the map of the three years): the big note at the top starts on the route line across Anatolia;
    it reads well on the frame. Move it only if N17 is rendered again for another reason.
    Open checks: label offsets of N09 line 7; N19 line 2 head; the `sec: "14"` card of N44 (seen only as a still of the plates).
-4. At the end: `python3 tools/chapters.py`; join (`tools/join.sh`), relay to Drive, `PUBLISH.md`, `SERIES_LOG.md`, PR title.
+4. The join: Drive `download_file` for every id of `tools/clip_ids.tsv` (45 files, about 1.9 GB; downloads are not rate-limited),
+   then `bash tools/place_clips.sh` (moves each file to `out/renders/<clip>.mp4`, lists what is missing), `bash tools/join.sh`,
+   `python3 tools/chapters.py` (times into `PUBLISH.md`, lines 31–46), relay of the film to Drive (`tools/relay/README.md`),
+   `PUBLISH.md` "[fill]" lines, `SERIES_LOG.md`, PR title.
 
 ## Clips
 
 | Clip | Length s | State |
 | --- | --- | --- |
 | TITLE, N01–N09 | 9.0, 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.7, 93.4 | **rendered, frames checked, in `clips_work`** |
-| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N40 + END = 65.6 minutes rendered and on Drive) |
+| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N43 + END = 70.3 minutes rendered and on Drive) |
 | N14, END | 105.3, 14.0 | **rendered, frames checked, in `clips_work`** (`N14.mp4` `1MwM-9xhcu-wLs8JNJsmasIaxioTF8-el`; `END.mp4` `1IYh4OAk8-PTzwkSfXDj-t0rUO9ClqUey`) |
 | N15 | 89.6 | **rendered (second render, card label corrected), frames checked, in `clips_work`** (`N15.mp4` `1QXtKtoAH-goyu5jxSOAPzOhSCPU6uFSr`) |
 | N16, N17 | 92.0, 101.5 | **rendered, frames checked, in `clips_work`** (`N16.mp4` `1SyehrQWE_-EH7jKf-glOojwkgUqYX4uq`; `N17.mp4` `1J_lWLskirVQF967SZr_xG4QPPCzm966X`) |
@@ -179,7 +185,7 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | N40 | 92.9 | **rendered, frames checked, in `clips_work`** (`N40.mp4` `12K45TyQwEGfwHBqNiHewk6HlU2OOxYR8`) |
 | N41 | 98.6 | **rendered, frames checked, in `clips_work`** (`N41.mp4` `1U2iHtx0zarG0QX_sgoj2_9Gnrdk01Xyr`) |
 | N43 | 92.6 | **rendered, frames checked, in `clips_work`** (`N43.mp4` `15-vYtd_IxW27LPpbAJuXGGtajcsejdCE`) |
-| N42 | 91.0 | rendered once (not uploaded: the first picture, five bound books, stood for a diary of 323 BC); second render with the papyrus fragments first is in the queue of turn 12. If no id stands here: `node film/gen.mjs N42`, render, check, upload |
+| N42 | 91.0 | **rendered, frames checked, in `clips_work`** (`N42.mp4` `1CNmTUBkD59uoB5wag2pkZQTC765Si76_`)(second render: papyrus fragments first, then the books; the first render was not uploaded) |
 | N44, N45, N46 | 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 119–126 to make |
 
 ## Drive
