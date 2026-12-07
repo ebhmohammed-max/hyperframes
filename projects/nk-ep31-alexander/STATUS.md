@@ -166,7 +166,7 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | N33 | 95.5 | **rendered (second render), frames checked, in `clips_work`** (`N33_v2.mp4` `15tDaRxMto1UapeH92JPbI9ZtOVtuQvQY`; save it as `N33.mp4` for the join; the first `N33.mp4` `1hICnYyxD9L6Y0IeuQheItgcCTs3RPGRn` is superseded) |
 | N34 | 95.7 | **rendered, frames checked, in `clips_work`** (`N34.mp4` `1pJuoOgu7rfwa3362k6LcbnaE18FEvo_S`) |
 | N35 | 99.5 | **rendered, frames checked, in `clips_work`** (`N35.mp4` `1ScaJix7_C6mP625BdVV7LPtrFF92fcis`) |
-| N36 | 101.9 | first render in `clips_work` (`N36.mp4` `1_vxH8MXtITOmW8FOaYl2cvHV8CdN2MPZ`): line 4 shows a Greek coastal town for the Malli town; **a second render (picture changed) is to replace it: upload as `N36_v2.mp4`** |
+| N36 | 101.9 | **rendered (second render), frames checked, in `clips_work`** (`N36_v2.mp4` `17b-mpyww7_8FvM65QevgoOsm6IeBBRIU`; save it as `N36.mp4` for the join; the first `N36.mp4` `1_vxH8MXtITOmW8FOaYl2cvHV8CdN2MPZ` is superseded) |
 | N37 | 94.8 | **rendered, frames checked, in `clips_work`** (`N37.mp4` `1zZvvbBl8KZZUqu0ynEP6dEtDM4uCZgZx`) |
 | N38 | 104.0 | **rendered, frames checked, in `clips_work`** (`N38.mp4` `1K5U9vG6kuNlNeUVgMGipC6gYTrQEz2-r`) |
 | N39 | 90.2 | first render in `clips_work` (`N39.mp4` `1tIb59FeDR90nUS5uuS1R9OfkMg4G9M29`): line 2 keeps the oracle doorway while 13 men are executed; **a second render (picture cut to the platform) is to replace it: upload as `N39_v2.mp4`** |
