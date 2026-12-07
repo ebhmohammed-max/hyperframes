@@ -189,22 +189,22 @@ export function build(cid, opt = {}) {
     #k-fr { position: absolute; left: 150px; top: 290px; width: 800px; height: 450px; box-sizing: border-box; border: 3px solid ${PC}; box-shadow: 0 18px 60px rgba(0,0,0,0.7); overflow: hidden; opacity: 0; background: #0c1a27; }
     #k-fr img { position: absolute; left: 0; top: 0; width: 794px; height: 444px; object-fit: cover; }
     #k-note { position: absolute; left: 150px; top: 752px; width: 800px; font: 500 24px/1.5 "NK Sans Tamil", sans-serif; color: rgba(226,234,238,0.7); white-space: nowrap; opacity: 0; }
-    #k-col { position: absolute; left: 1030px; top: 262px; width: 770px; height: 520px; }
-    #k-clock { position: absolute; left: 0; top: 0; width: 176px; height: 176px; opacity: 0; }
-    #k-when { position: absolute; left: 208px; top: 8px; width: 560px; font: 600 ${wl_ > 12 ? 60 : 72}px/1.35 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }
-    #k-stamp { position: absolute; left: 210px; top: 112px; width: 560px; font: 600 34px/1.5 "NK Sans Tamil", sans-serif; color: #eef1f2; white-space: nowrap; opacity: 0; }
-    .k-pip { position: absolute; top: 206px; width: 44px; height: 28px; box-sizing: border-box; border: 2px solid rgba(226,234,238,0.6); background: transparent; opacity: 0; }
+    #k-col { position: absolute; left: 1030px; top: 236px; width: 770px; height: 580px; }
+    #k-clock { position: absolute; left: 0; top: 0; width: 240px; height: 240px; opacity: 0; }
+    #k-when { position: absolute; left: 276px; top: 30px; width: 494px; font: 600 ${wl_ > 10 ? 62 : 74}px/1.35 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }
+    #k-stamp { position: absolute; left: 278px; top: 138px; width: 492px; font: 600 34px/1.5 "NK Sans Tamil", sans-serif; color: #eef1f2; white-space: nowrap; opacity: 0; }
+    .k-pip { position: absolute; top: 270px; width: 44px; height: 28px; box-sizing: border-box; border: 2px solid rgba(226,234,238,0.6); background: transparent; opacity: 0; }
     .k-pip.k-on { background: #e9e2cf; border-color: #e9e2cf; }
-    #k-cnt { position: absolute; left: 356px; top: 200px; width: 410px; font: 500 26px/1.5 "NK Sans Tamil", sans-serif; color: rgba(226,234,238,0.75); white-space: nowrap; opacity: 0; }
-    #k-title { position: absolute; left: 0; top: 250px; width: 770px; height: 190px; display: flex; align-items: center; font: 700 ${tl_ <= 14 ? 80 : tl_ <= 20 ? 66 : 56}px/1.35 "NK Serif Tamil", serif; color: #eef1f2; text-wrap: balance; opacity: 0; }
-    #k-rule { position: absolute; left: 0; top: 452px; width: 770px; height: 1px; background: ${PC}; opacity: 0.7; transform-origin: 0% 50%; }
-    #k-place { position: absolute; left: 0; top: 464px; width: 770px; font: 500 28px/1.5 "NK Sans Tamil", sans-serif; color: rgba(226,234,238,0.8); white-space: nowrap; opacity: 0; }`;
+    #k-cnt { position: absolute; left: 356px; top: 264px; width: 410px; font: 500 26px/1.5 "NK Sans Tamil", sans-serif; color: rgba(226,234,238,0.75); white-space: nowrap; opacity: 0; }
+    #k-title { position: absolute; left: 0; top: 314px; width: 770px; height: 190px; display: flex; align-items: center; font: 700 ${tl_ <= 14 ? 80 : tl_ <= 20 ? 66 : 56}px/1.35 "NK Serif Tamil", serif; color: #eef1f2; text-wrap: balance; opacity: 0; }
+    #k-rule { position: absolute; left: 0; top: 516px; width: 770px; height: 1px; background: ${PC}; opacity: 0.7; transform-origin: 0% 50%; }
+    #k-place { position: absolute; left: 0; top: 528px; width: 770px; font: 500 28px/1.5 "NK Sans Tamil", sans-serif; color: rgba(226,234,238,0.8); white-space: nowrap; opacity: 0; }`;
     cardHtml = `    <div id="k-card" class="clip" data-start="0" data-duration="${r(CARD + 0.5)}" data-track-index="4">
       <div id="k-bg"></div>
 ${KB.html}      <div id="k-fr">${bgOk ? `<img src="assets/plates/${plateOf(bgName)}.jpg" alt="" />` : ""}</div>
       <div id="k-note">${bgOk ? "விளக்கப் படம் · அந்த காலத்து புகைப்படம் அல்ல" : ""}</div>
       <div id="k-col">
-        <div id="k-clock">${clockSvg("k-ck", 176, "#eef1f2", "left:0;top:0")}</div>
+        <div id="k-clock">${clockSvg("k-ck", 240, "#eef1f2", "left:0;top:0")}</div>
         <div id="k-when">${esc(clip.when)}</div>
         <div id="k-stamp">${esc(clip.stamp)}</div>
 ${Array.from({ length: 6 }, (_, i) => `        <div id="k-p${i}" class="k-pip${i < cnt ? " k-on" : ""}" style="left:${i * 56}px"></div>`).join("\n")}

@@ -28,14 +28,26 @@ The tools allow **ten pictures a turn**, so the 30 pictures take three turns; ev
 
 | Clip | Film s | Rendered | Frames checked | On Drive |
 |---|---|---|---|---|
-| TITLE | 9 | RENDER_TITLE | RENDER_TITLE_CHK | no |
-| N01 | 57.8 | RENDER_N01 | RENDER_N01_CHK | no |
-| N02 | 74.7 | RENDER_N02 | RENDER_N02_CHK | no |
-| N03–N08 | – | no (pictures 011–030 missing) | – | – |
-| END | 11 | RENDER_END | RENDER_END_CHK | no |
+| TITLE | 9 | yes | yes | no |
+| N01 | 57.8 | yes | yes (16 frames) | no |
+| N02 | 74.7 | yes (twice: map labels and a larger clock on the card) | yes (20 frames, then 4 after the second render) | no |
+| N03 | 68.8 | no: picture 011 missing | – | – |
+| N04 | 81.4 | no: 012–015 missing | – | – |
+| N05 | 92.2 | no: 016–019 missing | – | – |
+| N06 | 88.9 | no: 020–023 missing | – | – |
+| N07 | 91.8 | no: 024–027 missing | – | – |
+| N08 | 96.8 | no: 028–030 missing | – | – |
+| END | 11 | yes | yes | no |
+
+Film length as generated: 672 s (11.2 min). A render takes about 6 s of work per film second on this machine.
+
+**The rendered clips are not on Drive:** the upload of `EP32_clips_N01_TITLE_END.zip` (26.6 MB) was refused by the Drive connector's
+rate limit on 7 Dec at about 11:27 UTC. They exist only in `out/renders/` (not in Git). If the machine is wiped before the next
+turn, render them again (about 15 minutes for all four); otherwise upload them first thing.
 
 ## Next (in this order)
 
+0. Upload the rendered clips (see above), or render TITLE, END, N01, N02 again after a wipe.
 1. **Pictures 011–020**, then **021–030**, with the prompts of `shots/prompts.json`, into `google_drive/ep32_pics/raw/NNN.jpg`;
    `$PY tools/batch.py 2 2 11 20 3 4` (then `3 3 21 30 3 4`); look at the sheet once; upload the zip to the Drive folder.
 2. After 011–020: `node film/gen.mjs N03 N04 N05` and `bash tools/render.sh N03 N04 N05` (N05 needs 016–019; N06 needs 020–023).
