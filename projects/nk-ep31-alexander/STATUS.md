@@ -189,7 +189,7 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | N43 | 92.6 | **rendered, frames checked, in `clips_work`** (`N43.mp4` `15-vYtd_IxW27LPpbAJuXGGtajcsejdCE`) |
 | N42 | 91.0 | **rendered, frames checked, in `clips_work`** (`N42.mp4` `1CNmTUBkD59uoB5wag2pkZQTC765Si76_`)(second render: papyrus fragments first, then the books; the first render was not uploaded) |
 | N44 | 88.7 | **rendered, frames checked, in `clips_work`** (`N44.mp4` `1XBfuiK-6_4U7hbkZmFneS4gUrpLKWRc_`) |
-| N45, N46 | 84.2, 97.6 | pictures complete; in the render queue of turn 13: where no id stands, render, check, upload |
+| N45, N46 | 84.2, 97.6 | in the render queue of turn 13 (N45 a second time: the Memphis card stood on the picture of Alexandria; line 2 now opens on the Memphis picture). Where no id stands: `node film/gen.mjs <clip>`, render, check, upload |
 
 ## Drive
 
