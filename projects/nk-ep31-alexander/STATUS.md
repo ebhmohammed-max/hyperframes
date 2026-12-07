@@ -148,8 +148,9 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | N26 | 94.9 | **rendered, frames checked, in `clips_work`** (`N26.mp4` `1VVdx8LcOAP-cnxTiVsmNfL0MidcmGRz-`) |
 | N25 | 97.9 | **rendered (second render), frames checked, in `clips_work`** (`N25.mp4` `15Y3DxzCzw9hOi-7CKRWcm59BOzBdVscH`) |
 | N24 | 97.0 | **rendered, frames checked, in `clips_work`** (`N24.mp4` `1CGrOtK2BC3lL0o7Wg4O-cK1vHePvEBrM`) |
-| N27 | 97.1 | **rendered, frames checked, in `clips_work`** (`N27.mp4` `1BnYUFlqIRT1y7x1j5crE5FX1Ku0D84Q3`) (rendered again in turn 10) |
-| N27, N28, N29, N30 | 102.4, 93.5, 102.3, 94.9 | lost in the wipe before upload; in the render queue of turn 10: if no id stands here, render, check, upload |
+| N27 | 102.4 | **rendered, frames checked, in `clips_work`** (`N27.mp4` `1BnYUFlqIRT1y7x1j5crE5FX1Ku0D84Q3`) (rendered again in turn 10) |
+| N28 | 93.5 | **rendered, frames checked, in `clips_work`** (`N28.mp4` `17Z8UEvyEWdj1zaPsUTPWtOqCyOXSaIUZ`) (second version, rendered again in turn 10) |
+| N29, N30 | 102.3, 94.9 | lost in the wipe before upload; in the render queue of turn 10: if no id stands here, render, check, upload |
 | N31–N35 | 87.5, 100.1, 94.5, 94.7, 98.5 | pictures complete; in the render queue of turn 10: if no id stands here, render, check, upload |
 | N36–N40 | 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 099–108 to make |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
