@@ -1,17 +1,26 @@
-# EP31 publish sheet (DRAFT: the film is not joined yet)
+# EP31 publish sheet
 
 **மாவீரன் அலெக்சாண்டர் · 13 வருஷம், வருஷத்துக்கு ஒரு அத்தியாயம்** (Alexander the Great: thirteen years, one chapter a year) ·
-நிலவன் கதைகள் · 1920×1080, 30 fps · about 73 min 27 s (from the clip lengths; the joined file will give the exact figure)
+நிலவன் கதைகள் · 1920×1080, 30 fps · 73 min 51 s
 
 Topic as given: "Alexander The Great", 60–75 minutes. The film counts the thirteen years of the reign one by one, says for every
 statement what kind of knowledge it is (recorded fact, what the ancient accounts say, where they differ, later legend, our
 calculation, opinion), and asks one question from the first minute: what did it cost him, and what did it cost everybody else.
 
-**Lines marked [fill] are completed after the join.** State of the work: `STATUS.md`.
+How the film was made, turn by turn, and every Drive id: `STATUS.md`.
 
 ## 1. The film file
 
-[fill: file name `EP31_Alexander_FULL_1080p.mp4`, size, length, md5, Drive link, loudness, decode check, list of clip files]
+`EP31_Alexander_FULL_1080p.mp4`: 2.62 GB (2,619,056,285 bytes), 4,431.3 s (1 h 13 min 51 s), md5 `82ed16250642993ceb99b3bf227f4108`.
+**On Drive, in the folder `EP31_Alexander`: https://drive.google.com/file/d/1Ka7jaFwaQYUbeYKRCsa54TEgC49w9bPl/view**
+Drive reports the same size and md5 as the file made here. This is the file to upload to YouTube.
+
+It is the 48 rendered clips joined in film order (N01, TITLE, N02 … N46, END) with `tools/join.sh`. The picture is not encoded again
+(H.264, 1920×1080, 30 fps, about 4.5 Mbit/s). The sound has one gain for the whole film (+3.0 dB) and a peak limiter, AAC 192k,
+and measures -14.1 LUFS, true peak -1.9 dBFS.
+The whole file decodes without an error, and sixteen frames taken across it stand where the chapter list says. The 48 clips are in the Drive folder `clips_work`; `tools/clip_ids.tsv` names the valid file of each
+(for TITLE, N01, N06, N07, N08, N11, N33, N36 and N39 it is the file ending in `_v2` or `_v3`; the older files of the same clip there
+are superseded and can be deleted). The 126 pictures are in thirteen zips (B01–B13) in the film folder, the narration in five.
 
 ## 2. Upload settings
 
@@ -22,7 +31,7 @@ calculation, opinion), and asks one question from the first minute: what did it 
 | Age restriction | Not asked for | No blood, no wound and no face of a victim is shown; battles are wide and distant. Decide after watching N15 (Tyre), N16 (Gaza), N26, N31 and N36 (the massacres are told in words) |
 | Uploads that day | This film only | `YOUTUBE_POLICY.md`, section 14 |
 
-## 3. Description (draft; adapt it, and fill the bracket)
+## 3. Description (adapt it, and fill the bracket)
 
 ```
 இருபது வயசுல ராஜா. முப்பத்திரெண்டு வயசுல சாவு. நடுவுல பதிமூணு வருஷம், இருபதாயிரம் கிலோமீட்டருக்கு மேல நடை. இந்த படம் அலெக்சாண்டரோட ஆட்சியை வருஷம் வருஷமா எண்ணுது: ஒவ்வொரு வருஷமும் அவர் எங்க இருந்தார், என்ன ஜெயிச்சார், அதுக்கு அவரும் மத்தவங்களும் என்ன விலை கொடுத்தாங்க. அவரை பத்தி இன்னைக்கு நம்ம கையில இருக்கற நூல்கள் எல்லாம் அவர் செத்து முந்நூறு, ஐநூறு வருஷம் கழிச்சு எழுதினது. அதனால திரையில ஒவ்வொரு தகவலுக்கும் ஒரு முத்திரை வரும்: பதிவான உண்மையா, பழைய நூல்கள் சொல்றதா, நூல்கள் முரண்படற இடமா, பின்னால வந்த கதையா, எங்க கணக்கா, எங்க கருத்தா.
@@ -36,14 +45,14 @@ calculation, opinion), and asks one question from the first minute: what did it 
 20:25 வருஷம் 4 · கடலுக்குள்ள ஒரு சாலை (கி.மு. 332)
 26:53 வருஷம் 5 · ஆசியாவோட ராஜா (கி.மு. 331)
 33:31 வருஷம் 6 · எரிஞ்ச அரண்மனை (கி.மு. 330)
-38:29 வருஷம் 7 · பனி மலை, மணல் ஆறு (கி.மு. 329)
+38:30 வருஷம் 7 · பனி மலை, மணல் ஆறு (கி.மு. 329)
 41:42 வருஷம் 8 · விருந்துல ஒரு ஈட்டி (கி.மு. 328)
 44:58 வருஷம் 9 · இறக்கை முளைச்ச வீரர்கள் (கி.மு. 327)
-49:43 வருஷம் 10 · யானை, மழை, முடியாது (கி.மு. 326)
-56:10 வருஷம் 11 · நெஞ்சுல ஒரு அம்பு (கி.மு. 325)
-59:21 வருஷம் 12 · வீட்டுக்கு போங்க (கி.மு. 324)
-64:01 வருஷம் 13 · பாபிலோன் (கி.மு. 323)
-68:43 பிறகு · பலசாலிக்கு
+49:44 வருஷம் 10 · யானை, மழை, முடியாது (கி.மு. 326)
+56:20 வருஷம் 11 · நெஞ்சுல ஒரு அம்பு (கி.மு. 325)
+59:37 வருஷம் 12 · வீட்டுக்கு போங்க (கி.மு. 324)
+1:04:24 வருஷம் 13 · பாபிலோன் (கி.மு. 323)
+1:09:06 பிறகு · பலசாலிக்கு
 
 ஆதாரங்கள்
 - அர்ரியன், அலெக்சாண்டரின் படையெடுப்பு (Anabasis), இண்டிகா
@@ -58,7 +67,8 @@ calculation, opinion), and asks one question from the first minute: what did it 
 மேலே உள்ள ஆதாரங்களை வச்சு இந்த சேனலுக்காக எழுதப்பட்டது. படங்கள் AI வச்சு உருவாக்கின விளக்கப் படங்கள்; அந்த காலத்து புகைப்படமோ ஓவியமோ இல்ல. அலெக்சாண்டரோட முகம்னு எதுவும் காட்டப்படலை: அவர் வாழ்ந்த காலத்து உருவம் எதுவும் நம்ம கிட்ட இல்ல. வரைபடங்களும் போர் வரைபடங்களும் எளிமைப்படுத்தினவை. குரல் செயற்கை குரல். [உங்க பங்கு.]
 ```
 
-[fill: check the chapter times against `python3 tools/chapters.py` once every clip is rendered.]
+The chapter times are those of the joined file (`python3 tools/chapters.py`, all 48 lengths from the renders). The last two are
+written as hours:minutes:seconds because they lie past the first hour.
 
 The source lines name the ancient works the script rests on. They were used through search extracts and general knowledge of the
 texts; no ancient text was read line by line for this film. List a source only if you have opened it yourself.
@@ -88,7 +98,18 @@ texts; no ancient text was read line by line for this film. List a source only i
   Issus, Gaugamela, the Persian Gates, three for the Jhelum) are simplified blocks, not to scale, and each plate says so.
 - **The pictures are AI-generated illustrations, not photographs and not ancient art.** Every year card says so. No face is shown as
   Alexander's or anybody's: figures are seen from behind, far away, helmeted or in shadow.
-- **Known flaws left in:** [fill at the end.]
+- **Known flaws left in:**
+  - Picture 047 (the temple court, N15) shows a tiled roof of a later kind; picture 107 (Ecbatana, N40) shows a round arena that looks Roman.
+  - N17, line 6 (the map of the three years): the note at the top starts on the route line across Anatolia. It reads, but it touches.
+  - N04, one caption runs fast (about 12 syllables a second for 3.5 s).
+  - N45: the golden carriage is on screen from the first sentence, a few seconds before the narration reaches it. The coffin in the
+    tomb chamber (N45) and the tomb building in the city view are inventions; no description of either survives in that detail.
+  - N46: in the picture of the bier the two open hands of the legend cannot be made out at film size.
+  - The five bound books that stand for "the five surviving accounts" (N02 and later) are a symbol; books of that kind are medieval.
+  - Seventeen plates stand with only their heading for 1.6 to 2.5 s before their first entry appears.
+  - The source references on the plates of N41–N46 (book and chapter numbers) were written from memory and not checked against the
+    texts: Arrian 7.16–7.26, Plutarch 76, Diodorus 18.2–18.28 and 19.105, Curtius 10.5, Strabo 17.1.8, and the names Suetonius,
+    Cassius Dio, Herodian, Ammianus, John Chrysostom. Check them, or accept that a reader may correct one in the comments.
 - **The legends.** The "three last wishes" and "he wept because there were no more worlds to conquer" are told and marked as later
   stories that no ancient account carries (N46). Viewers who know them as fact may write in.
 - **Policy check** (`YOUTUBE_POLICY.md`, section 14): the form (annals: thirteen year chapters), the opening (the plain event: the
@@ -106,6 +127,6 @@ texts; no ancient text was read line by line for this film. List a source only i
 | Chapter cards | Part card; place card | Year card "வருஷம் n / 13" with thirteen pips, the year BC, his age, and the distance marched so far |
 | Code graphics | Sea charts; globe and flat map | Route maps in fifteen views from real coastlines, the route growing year by year; nine battle plans as moving blocks; the phalanx from the side; cards, lists, quotations, bars; number cards |
 | Tags | Four | Six: recorded fact, the ancient accounts say, the accounts differ, later legend, our calculation, opinion |
-| Length | 20 min 47 s; 9 min 28 s | About 73 minutes, as asked (60–75) |
+| Length | 20 min 47 s; 9 min 28 s | 73 min 51 s, as asked (60–75) |
 
 Same as before: the narration voice, the picture style (AI stills with slow moves), captions at the bottom.

@@ -132,27 +132,27 @@ the limit of ten pictures a turn was used by 109–118.
 
 **Turn 13 (7 Dec 2026):** no wipe this time. Pictures 119–126 made and checked (all 126 pictures are done); B13 zip uploaded.
 All 45 finished clips downloaded from `clips_work` into `out/renders/`; loudness of the 45 with +3.0 dB and the limiter:
--14.1 LUFS, true peak -2.3 dBFS (gain stays 3.0). Render queue: N44, N45, N46.
+-14.1 LUFS, true peak -2.3 dBFS (gain stays 3.0). N44, N45, N46 rendered and checked (N45 twice: the Memphis card stood on the
+picture of Alexandria; line 2 now opens on the Memphis picture of N17). **All 48 clips are in `clips_work`.**
+**The film is joined and on Drive:** `EP31_Alexander_FULL_1080p.mp4`, 2,619,056,285 bytes, 4,431.3 s (73 min 51 s), md5
+`82ed16250642993ceb99b3bf227f4108`, Drive id `1Ka7jaFwaQYUbeYKRCsa54TEgC49w9bPl` (size and md5 confirmed by Drive `list_files`).
+Loudness -14.1 LUFS, true peak -1.9 dBFS; the whole file decodes without an error. It went up through the relay
+(`tools/relay/README.md`): 27 pieces in six pushes, ten `execute_query` calls of about 309 MB each, about eight minutes in all; the
+relay may start while the later pieces are still being pushed (give each call the newest pushed sha as `base`). The pieces are
+removed from the branch again (`git reset` to the commit before them, force push) and the edge function `ep31-relay` is deleted.
+`PUBLISH.md` is complete (file, chapter times from the joined film, known flaws). **EP31 is finished.**
 
 ## Next
 
-Drive uploads: the rate limit refuses uploads that follow each other within a minute or two; uploads several minutes apart all went
-through (six in turn 8). Upload each clip when its frames are checked, not in a batch at the end.
-In turn 9 an upload seven minutes after the last one was refused all the same: leave ten minutes between uploads when there is time.
-Upload each clip as soon as its frames are checked; if an upload is refused, wait and try it again in a later reply of the same turn
-only if the turn goes on; a clip that is not on Drive is lost with the next wipe.
+Nothing is left to make. If something is to be changed later: restore as under "After a wipe"; change `script/fx_table.mjs`
+(never the recorded text); `node script/build.mjs`, `node tools/lint_empty.mjs 2.5`, `python3 tools/pl.py <clip>` (read each reuse
+picture against its line), `node film/gen.mjs <clip>`, `bash tools/render.sh <clip>`; frame check; upload as `<clip>_v2.mp4`;
+`python3 tools/setid.py <clip> <id> "" <clip>_v2.mp4`. Then the join again: Drive `download_file` for every id of
+`tools/clip_ids.tsv`, `bash tools/place_clips.sh`, `bash tools/join.sh`, `python3 tools/chapters.py`, the relay, `PUBLISH.md`.
+Uploads through `upload_file`: eight to ten minutes apart (all 29 uploads of turns 10–13 went through at that spacing).
 
-2. Render N44, N45, N46 (`node film/gen.mjs N44 N45 N46` must report no MISSING; `bash tools/render.sh N44 N45 N46` through a
-   background process, 7 to 10 minutes a clip); `python3 tools/pl.py <clip>` gives the frame times; frame check; upload to
-   `clips_work`; `python3 tools/setid.py <clip> <id> "" <Drive name>` writes the id into the Clips table and into
-   `tools/clip_ids.tsv`; commit and push after every upload. The reuse pictures of N44–N46 were read against the text in turn 12.
-3. Small point left in N17 (line 6, the map of the three years): the big note at the top starts on the route line across Anatolia;
-   it reads well on the frame. Move it only if N17 is rendered again for another reason.
-   Open checks: label offsets of N09 line 7; N19 line 2 head; the `sec: "14"` card of N44 (seen only as a still of the plates).
-4. The join: Drive `download_file` for every id of `tools/clip_ids.tsv` (45 files, about 1.9 GB; downloads are not rate-limited),
-   then `bash tools/place_clips.sh` (moves each file to `out/renders/<clip>.mp4`, lists what is missing), `bash tools/join.sh`,
-   `python3 tools/chapters.py` (times into `PUBLISH.md`, lines 31–46), relay of the film to Drive (`tools/relay/README.md`),
-   `PUBLISH.md` "[fill]" lines, `SERIES_LOG.md`, PR title.
+Left as they are (listed in `PUBLISH.md`, section 4): pictures 047 and 107; the note on the map of N17 line 6; the fast caption of
+N04; the source references of the N41–N46 plates, written from memory.
 
 ## Clips
 
