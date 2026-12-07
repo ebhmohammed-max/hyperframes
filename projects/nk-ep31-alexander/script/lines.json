@@ -9447,7 +9447,11 @@
   "tag": "A",
   "fx": {
    "reuse": [
+    "charred_papyrus_fragments_and_reed_pen",
     "five_old_books_on_stone_shelf"
+   ],
+   "cuts": [
+    2
    ],
    "stat": [
     "11 நாள்",
