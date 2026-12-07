@@ -120,6 +120,9 @@ chapter 0): both now take every clip. `chapters.py` no longer runs `film/gen.mjs
 
 **Turn 11 (7 Dec 2026):** pictures 099–108 made and checked (N36–N40 complete); B11 zip uploaded. Picture 107 (Ecbatana) shows the
 stadium as a round arena of a later kind (left in; remake only if there is a spare picture). Render queue: N36–N40.
+All five rendered, checked and uploaded. N36 and N39 rendered twice for a picture each: N36 line 4 showed a Greek coastal town for the
+Malli town (now the fortress of line 1); N39 line 2 kept the oracle doorway while the text was at Opis (now it cuts to the platform
+after the first sentence: `reuse` with two pictures and `cuts: [1]`).
 
 ## Next
 
@@ -145,7 +148,7 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | Clip | Length s | State |
 | --- | --- | --- |
 | TITLE, N01–N09 | 9.0, 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.7, 93.4 | **rendered, frames checked, in `clips_work`** |
-| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N35 + END = 57.6 minutes rendered and on Drive) |
+| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N40 + END = 65.6 minutes rendered and on Drive) |
 | N14, END | 105.3, 14.0 | **rendered, frames checked, in `clips_work`** (`N14.mp4` `1MwM-9xhcu-wLs8JNJsmasIaxioTF8-el`; `END.mp4` `1IYh4OAk8-PTzwkSfXDj-t0rUO9ClqUey`) |
 | N15 | 89.6 | **rendered (second render, card label corrected), frames checked, in `clips_work`** (`N15.mp4` `1QXtKtoAH-goyu5jxSOAPzOhSCPU6uFSr`) |
 | N16, N17 | 92.0, 101.5 | **rendered, frames checked, in `clips_work`** (`N16.mp4` `1SyehrQWE_-EH7jKf-glOojwkgUqYX4uq`; `N17.mp4` `1J_lWLskirVQF967SZr_xG4QPPCzm966X`) |
@@ -169,7 +172,7 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | N36 | 101.9 | **rendered (second render), frames checked, in `clips_work`** (`N36_v2.mp4` `17b-mpyww7_8FvM65QevgoOsm6IeBBRIU`; save it as `N36.mp4` for the join; the first `N36.mp4` `1_vxH8MXtITOmW8FOaYl2cvHV8CdN2MPZ` is superseded) |
 | N37 | 94.8 | **rendered, frames checked, in `clips_work`** (`N37.mp4` `1zZvvbBl8KZZUqu0ynEP6dEtDM4uCZgZx`) |
 | N38 | 104.0 | **rendered, frames checked, in `clips_work`** (`N38.mp4` `1K5U9vG6kuNlNeUVgMGipC6gYTrQEz2-r`) |
-| N39 | 90.2 | first render in `clips_work` (`N39.mp4` `1tIb59FeDR90nUS5uuS1R9OfkMg4G9M29`): line 2 keeps the oracle doorway while 13 men are executed; **a second render (picture cut to the platform) is to replace it: upload as `N39_v2.mp4`** |
+| N39 | 90.2 | **rendered (second render), frames checked, in `clips_work`** (`N39_v2.mp4` `1uzhIvXducpmZJaUHtec0G--WBx6AUpns`; save it as `N39.mp4` for the join; the first `N39.mp4` `1tIb59FeDR90nUS5uuS1R9OfkMg4G9M29` is superseded) |
 | N40 | 92.9 | **rendered, frames checked, in `clips_work`** (`N40.mp4` `12K45TyQwEGfwHBqNiHewk6HlU2OOxYR8`) |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
 
