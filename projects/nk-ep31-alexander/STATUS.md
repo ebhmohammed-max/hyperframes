@@ -118,6 +118,9 @@ N33 rendered twice: the note of the first plan read as if Porus had piled up gra
 `tools/join.sh` and `tools/chapters.py` left out N02–N06 (they took only clips of chapter 1 onward; in this film the prologue is
 chapter 0): both now take every clip. `chapters.py` no longer runs `film/gen.mjs`. Estimated film length: 73 min 51 s.
 
+**Turn 11 (7 Dec 2026):** pictures 099–108 made and checked (N36–N40 complete); B11 zip uploaded. Picture 107 (Ecbatana) shows the
+stadium as a round arena of a later kind (left in; remake only if there is a spare picture). Render queue: N36–N40.
+
 ## Next
 
 Drive uploads: the rate limit refuses uploads that follow each other within a minute or two; uploads several minutes apart all went
@@ -126,8 +129,8 @@ In turn 9 an upload seven minutes after the last one was refused all the same: l
 Upload each clip as soon as its frames are checked; if an upload is refused, wait and try it again in a later reply of the same turn
 only if the turn goes on; a clip that is not on Drive is lost with the next wipe.
 
-1. **Pictures 099–108** (ten a turn): N36 (099), N37 (100–102), N38 (103, 104), N39 (105, 106), N40 (107, 108).
-   Then 109–118 and 119–126 (two more turns). `python3 tools/batch.py 11 99 108`.
+1. **Pictures 109–118** (ten a turn): N41 (109–111), N42 (112–114), N43 (115, 116), N44 (117, 118). Then 119–126 (one more turn:
+   N44 119, N45 120–123, N46 124–126). `python3 tools/batch.py 12 109 118`.
 2. Render what has its pictures (`bash tools/render.sh N36 …` through a background process, 8 to 10 minutes a clip);
    `python3 tools/pl.py <clip>` gives the frame times; frame check; upload to `clips_work`; `python3 tools/setid.py <clip> <id>` writes
    the id into the Clips table; commit and push after every upload.
@@ -163,7 +166,7 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | N33 | 95.5 | **rendered (second render), frames checked, in `clips_work`** (`N33_v2.mp4` `15tDaRxMto1UapeH92JPbI9ZtOVtuQvQY`; save it as `N33.mp4` for the join; the first `N33.mp4` `1hICnYyxD9L6Y0IeuQheItgcCTs3RPGRn` is superseded) |
 | N34 | 95.7 | **rendered, frames checked, in `clips_work`** (`N34.mp4` `1pJuoOgu7rfwa3362k6LcbnaE18FEvo_S`) |
 | N35 | 99.5 | **rendered, frames checked, in `clips_work`** (`N35.mp4` `1ScaJix7_C6mP625BdVV7LPtrFF92fcis`) |
-| N36–N40 | 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 099–108 to make |
+| N36–N40 | 101.9, 94.8, 104.0, 90.2, 92.9 | pictures complete; in the render queue of turn 11: if no id stands here, render, check, upload |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
 
 ## Drive
@@ -180,7 +183,8 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
   `EP31_B06_images_051-059_and_033_again.zip` `1SK22PwOe_PDTxj-IWtcjAqsCt938fHX1`;
   `EP31_B07_images_060-069.zip` `1X162LwFyHDHdNXGdDqeM5DxRb1T6h_f7`; `EP31_B08_images_070-079.zip` `1bpX5mPYJQInfMFhiHUZHRhbtWoERjmQy`;
   `EP31_B09_images_080-088_and_073_again.zip` `1135IcdDqpHC-gEkkLeFlHowdhA7FjCc5`;
-  `EP31_B10_images_089-098.zip` `1Mpo9a8ZTDKTNbTJfuAijx31FHfwK_hul`
+  `EP31_B10_images_089-098.zip` `1Mpo9a8ZTDKTNbTJfuAijx31FHfwK_hul`;
+  `EP31_B11_images_099-108.zip` `1sNK0exw8LNhgifwuaKBq8M9Oo3tdM66B`
 - **`clips_work`, valid, use these in the join** (save `<clip>_v3.mp4` as `<clip>.mp4` in `out/renders/`):
   - `TITLE_v3.mp4` `1aFKnOtR71VAb3XgJx8__cckfKO4sXouV`
   - `N01_v3.mp4` `1wUy4qy2Nin7AS1za3vlfEExRQsbY_E26`
