@@ -177,7 +177,8 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | N38 | 104.0 | **rendered, frames checked, in `clips_work`** (`N38.mp4` `1K5U9vG6kuNlNeUVgMGipC6gYTrQEz2-r`) |
 | N39 | 90.2 | **rendered (second render), frames checked, in `clips_work`** (`N39_v2.mp4` `1uzhIvXducpmZJaUHtec0G--WBx6AUpns`; save it as `N39.mp4` for the join; the first `N39.mp4` `1tIb59FeDR90nUS5uuS1R9OfkMg4G9M29` is superseded) |
 | N40 | 92.9 | **rendered, frames checked, in `clips_work`** (`N40.mp4` `12K45TyQwEGfwHBqNiHewk6HlU2OOxYR8`) |
-| N41, N42, N43 | 98.5, 91.0, 92.5 | pictures complete; in the render queue of turn 12: if no id stands here, render, check, upload |
+| N41 | 98.6 | **rendered, frames checked, in `clips_work`** (`N41.mp4` `1U2iHtx0zarG0QX_sgoj2_9Gnrdk01Xyr`) |
+| N42, N43 | 91.0, 92.5 | pictures complete; in the render queue of turn 12: if no id stands here, render, check, upload |
 | N44, N45, N46 | 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 119–126 to make |
 
 ## Drive
