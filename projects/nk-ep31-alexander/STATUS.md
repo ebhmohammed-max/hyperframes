@@ -113,6 +113,10 @@ second time: its line 2 quotation plate stood empty for 2.7 s (`regFrom` 1 → 1
 restored from the branch and Drive. Pictures 089–098 made and checked (N31–N35 complete; 098 of N36); B10 zip uploaded.
 New `tools/pl.py <clips>`: line times in the rendered clip, fx kinds, reuse pictures and a list of frame times for `tools/frames.py`.
 Render queue: N27, N28, N29, N30, then N31–N35.
+All nine rendered, checked on frames and uploaded, each right after its check (no upload refused: they were 8 to 10 minutes apart).
+N33 rendered twice: the note of the first plan read as if Porus had piled up grain; it now names Alexander.
+`tools/join.sh` and `tools/chapters.py` left out N02–N06 (they took only clips of chapter 1 onward; in this film the prologue is
+chapter 0): both now take every clip. `chapters.py` no longer runs `film/gen.mjs`. Estimated film length: 73 min 51 s.
 
 ## Next
 
@@ -122,10 +126,12 @@ In turn 9 an upload seven minutes after the last one was refused all the same: l
 Upload each clip as soon as its frames are checked; if an upload is refused, wait and try it again in a later reply of the same turn
 only if the turn goes on; a clip that is not on Drive is lost with the next wipe.
 
-1. **Pictures 089–098** (ten a turn): N31 (089), N32 (090, 091), N33 (092, 093), N34 (094, 095), N35 (096, 097), N36 (098).
-   Then 099–126 (28 pictures: three turns).
-2. Render what has its pictures (`bash tools/render.sh N16 …` through a background process, about 7 minutes a clip); frame check;
-   upload to `clips_work`. A render queue can also run N21 onward as soon as their pictures exist (two or three a clip).
+1. **Pictures 099–108** (ten a turn): N36 (099), N37 (100–102), N38 (103, 104), N39 (105, 106), N40 (107, 108).
+   Then 109–118 and 119–126 (two more turns). `python3 tools/batch.py 11 99 108`.
+2. Render what has its pictures (`bash tools/render.sh N36 …` through a background process, 8 to 10 minutes a clip);
+   `python3 tools/pl.py <clip>` gives the frame times; frame check; upload to `clips_work`; `python3 tools/setid.py <clip> <id>` writes
+   the id into the Clips table; commit and push after every upload.
+   N39 line 4 now reuses the palace picture (`babylon_palace_on_euphrates_dusk`), not the tent.
 3. Small point left in N17 (line 6, the map of the three years): the big note at the top starts on the route line across Anatolia;
    it reads well on the frame. Move it only if N17 is rendered again for another reason.
    Open checks: label offsets of N09 line 7; N19 line 2 head; the `sec: "14"` card of N44 (seen only as a still of the plates).
@@ -154,7 +160,7 @@ only if the turn goes on; a clip that is not on Drive is lost with the next wipe
 | N30 | 94.9 | **rendered, frames checked, in `clips_work`** (`N30.mp4` `1l7k69GMXrNJvfxsdSKJk-Ig9_35F2CVK`) (rendered again in turn 10) |
 | N31 | 88.5 | **rendered, frames checked, in `clips_work`** (`N31.mp4` `1irQ9knmn_UsehLGphQ4cCUAa7bTEfT3I`) |
 | N32 | 105.3 | **rendered, frames checked, in `clips_work`** (`N32.mp4` `1IkHoR6dtIhibO0tg4-6E-AWrNWsoOwbi`) |
-| N33 | 95.5 | **rendered, frames checked, in `clips_work`** (`N33.mp4` `1hICnYyxD9L6Y0IeuQheItgcCTs3RPGRn`) (first render; a second render with a corrected plan note, line 2, is to replace it: upload as `N33_v2.mp4`) |
+| N33 | 95.5 | **rendered (second render), frames checked, in `clips_work`** (`N33_v2.mp4` `15tDaRxMto1UapeH92JPbI9ZtOVtuQvQY`; save it as `N33.mp4` for the join; the first `N33.mp4` `1hICnYyxD9L6Y0IeuQheItgcCTs3RPGRn` is superseded) |
 | N34 | 95.7 | **rendered, frames checked, in `clips_work`** (`N34.mp4` `1pJuoOgu7rfwa3362k6LcbnaE18FEvo_S`) |
 | N35 | 99.5 | **rendered, frames checked, in `clips_work`** (`N35.mp4` `1ScaJix7_C6mP625BdVV7LPtrFF92fcis`) |
 | N36–N40 | 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 099–108 to make |
