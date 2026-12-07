@@ -109,13 +109,18 @@ All five rendered and checked on frames. `N24.mp4` uploaded. The upload of `N27.
 upload in 15 minutes: B09 zip 16:35, N24 16:43, N27 16:50 UTC), so N27, N28, N29, N30 are **not on Drive yet**. N28 was rendered a
 second time: its line 2 quotation plate stood empty for 2.7 s (`regFrom` 1 → 1.6); N42 line 2 got `regFrom: 0.6` for the same reason.
 
+**Turn 10 (7 Dec 2026):** the workspace had been wiped: N27–N30 (not yet on Drive) were lost and are rendered again. Everything else
+restored from the branch and Drive. Pictures 089–098 made and checked (N31–N35 complete; 098 of N36); B10 zip uploaded.
+New `tools/pl.py <clips>`: line times in the rendered clip, fx kinds, reuse pictures and a list of frame times for `tools/frames.py`.
+Render queue: N27, N28, N29, N30, then N31–N35.
+
 ## Next
 
 Drive uploads: the rate limit refuses uploads that follow each other within a minute or two; uploads several minutes apart all went
 through (six in turn 8). Upload each clip when its frames are checked, not in a batch at the end.
 In turn 9 an upload seven minutes after the last one was refused all the same: leave ten minutes between uploads when there is time.
-**First thing in the next turn: upload `out/renders/N27.mp4`, `N28.mp4`, `N29.mp4`, `N30.mp4` to `clips_work`** (after a wipe: render
-them again; `fx_table.mjs` and the pictures are complete for them).
+Upload each clip as soon as its frames are checked; if an upload is refused, wait and try it again in a later reply of the same turn
+only if the turn goes on; a clip that is not on Drive is lost with the next wipe.
 
 1. **Pictures 089–098** (ten a turn): N31 (089), N32 (090, 091), N33 (092, 093), N34 (094, 095), N35 (096, 097), N36 (098).
    Then 099–126 (28 pictures: three turns).
@@ -131,7 +136,7 @@ them again; `fx_table.mjs` and the pictures are complete for them).
 | Clip | Length s | State |
 | --- | --- | --- |
 | TITLE, N01–N09 | 9.0, 86.4, 91.9, 100.4, 84.9, 90.1, 94.3, 91.7, 89.7, 93.4 | **rendered, frames checked, in `clips_work`** |
-| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N30 + END = 49.5 minutes rendered; N27–N30 not on Drive yet) |
+| N10–N13 | 96.2, 97.1, 101.1, 98.9 | **rendered, frames checked, in `clips_work`** (TITLE + N01–N26 + END = 43 minutes rendered and on Drive) |
 | N14, END | 105.3, 14.0 | **rendered, frames checked, in `clips_work`** (`N14.mp4` `1MwM-9xhcu-wLs8JNJsmasIaxioTF8-el`; `END.mp4` `1IYh4OAk8-PTzwkSfXDj-t0rUO9ClqUey`) |
 | N15 | 89.6 | **rendered (second render, card label corrected), frames checked, in `clips_work`** (`N15.mp4` `1QXtKtoAH-goyu5jxSOAPzOhSCPU6uFSr`) |
 | N16, N17 | 92.0, 101.5 | **rendered, frames checked, in `clips_work`** (`N16.mp4` `1SyehrQWE_-EH7jKf-glOojwkgUqYX4uq`; `N17.mp4` `1J_lWLskirVQF967SZr_xG4QPPCzm966X`) |
@@ -143,8 +148,9 @@ them again; `fx_table.mjs` and the pictures are complete for them).
 | N26 | 94.9 | **rendered, frames checked, in `clips_work`** (`N26.mp4` `1VVdx8LcOAP-cnxTiVsmNfL0MidcmGRz-`) |
 | N25 | 97.9 | **rendered (second render), frames checked, in `clips_work`** (`N25.mp4` `15Y3DxzCzw9hOi-7CKRWcm59BOzBdVscH`) |
 | N24 | 97.0 | **rendered, frames checked, in `clips_work`** (`N24.mp4` `1CGrOtK2BC3lL0o7Wg4O-cK1vHePvEBrM`) |
-| N27, N28, N29, N30 | 102.4, 93.5, 102.3, 94.9 | rendered (N28 twice), frames checked, **NOT on Drive** (rate limit, turn 9): upload `out/renders/<clip>.mp4` first; after a wipe render again |
-| N31–N40 | 87.5, 100.1, 94.5, 94.7, 98.5, 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 088–108 to make |
+| N27, N28, N29, N30 | 102.4, 93.5, 102.3, 94.9 | lost in the wipe before upload; in the render queue of turn 10: if no id stands here, render, check, upload |
+| N31–N35 | 87.5, 100.1, 94.5, 94.7, 98.5 | pictures complete; in the render queue of turn 10: if no id stands here, render, check, upload |
+| N36–N40 | 96.7, 93.8, 98.8, 89.2, 91.9 | recorded; fx done and seen; pictures 099–108 to make |
 | N41–N46 | 98.5, 91.0, 92.5, 88.6, 84.2, 97.6 | recorded; fx done and seen; pictures 109–126 to make |
 
 ## Drive
@@ -160,7 +166,8 @@ them again; `fx_table.mjs` and the pictures are complete for them).
   `1IAwtWzHIYziqi2mHOYfA65Gk8wBjjBJc`; `EP31_B05_images_041-050.zip` `1NTwHs6J3wIuAEac3Rfq-_ROxqcO_9emN`;
   `EP31_B06_images_051-059_and_033_again.zip` `1SK22PwOe_PDTxj-IWtcjAqsCt938fHX1`;
   `EP31_B07_images_060-069.zip` `1X162LwFyHDHdNXGdDqeM5DxRb1T6h_f7`; `EP31_B08_images_070-079.zip` `1bpX5mPYJQInfMFhiHUZHRhbtWoERjmQy`;
-  `EP31_B09_images_080-088_and_073_again.zip` `1135IcdDqpHC-gEkkLeFlHowdhA7FjCc5`
+  `EP31_B09_images_080-088_and_073_again.zip` `1135IcdDqpHC-gEkkLeFlHowdhA7FjCc5`;
+  `EP31_B10_images_089-098.zip` `1Mpo9a8ZTDKTNbTJfuAijx31FHfwK_hul`
 - **`clips_work`, valid, use these in the join** (save `<clip>_v3.mp4` as `<clip>.mp4` in `out/renders/`):
   - `TITLE_v3.mp4` `1aFKnOtR71VAb3XgJx8__cckfKO4sXouV`
   - `N01_v3.mp4` `1wUy4qy2Nin7AS1za3vlfEExRQsbY_E26`
