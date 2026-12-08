@@ -29,6 +29,6 @@ old trail looks like.
 | N13 | 1908, Dowling | 3 | A gospel received in meditation |
 | N14–N16 | 1922–1929 | 5 | Swami Abhedananda at Hemis; three readings of his book; Roerich |
 | N17–N18 | 1983, Kersten | 6 | The Bhavishya Purana passage; the best seller that joined the two stories |
-| N19–N22 | 1981–1988, the scholars | 6 | Three tests; why the likeness between the teachings needs no journey |
+| N19–N22 | 1983–1988, the scholars | 6 | Three tests; why the likeness between the teachings needs no journey |
 | N23–N24 | Thomas | 6 | What an old trail looks like: Acts of Thomas, coins, Cosmas, copper plates |
 | N25 | today | 6 | The address of the story |
