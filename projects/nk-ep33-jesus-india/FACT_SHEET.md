@@ -52,6 +52,8 @@ incomplete manuscripts"; and the verses are "scattered through more than one boo
 - N04 said the English edition came "the very next year". Müller (October 1894) says a translation was coming; American
   translations are dated 1894, the London one 1895. Now: "within a few months". **N04 has to be recorded again** (the recording
   made before the correction still has the old sentence).
+- N11 said the signatures attested "a prophet's tomb". The Ahmadiyya account is that 556 townspeople attested the tomb of
+  Jesus (Isa). Now: "the prophet Isa's tomb … so the Ahmadiyya books say". N11 was not yet recorded.
 
 ## Not read in the source by me (search summaries, reference pages, memory)
 
@@ -59,8 +61,17 @@ incomplete manuscripts"; and the verses are "scattered through more than one boo
 - N03: Roman trade with India, Arikamedu, the coin hoards.
 - The count "14 chapters, 244 verses" and Issa's return at 29: widely cited; I read chapters I–VII only and did not count.
 - The Leh letter of 29 June 1894 in Müller's postscript; the toothache at Leh hospital (Goodspeed's summary of JD agrees).
-- N10–N25, all of it: Ghulam Ahmad and Roza Bal, the name Yuz Asaf, Dowling, Abhedananda, Roerich, the Bhavishya Purana,
-  Kersten, Beskow, Klatt and Grönbold, the Acts of Thomas, Gondophares, Cosmas, the Kollam plates. To be read before recording.
+- N10–N18 were compared with reference pages (Wikipedia: "Jesus in India (book)", "Unknown years of Jesus") and agree with
+  them: Ghulam Ahmad's book finished 1899, serialised 1902–03, printed 1908 after his death; the route by Nisibis, Persia and
+  Afghanistan; Nur Din's four months in Srinagar and the 556 signatures; Dowling 1908 and the Akashic records; Abhedananda at
+  Hemis in 1922, the copy and the "original at Marbour near Lhasa"; Roerich 1925; Kersten joining the strands. Reference pages
+  are not sources: the Urdu, Bengali, Sanskrit and German books themselves were not opened.
+- Not compared with anything yet: Didamari 1747; the b/y dot in Arabic script and the Barlaam and Josaphat chain (N12); the
+  "224 verses" and the assistant's share in Abhedananda's book (N14–N15); Roerich's wording (N16); the Bhavishya Purana
+  passage and its later chapters (N17); N19–N25 (Beskow, Klatt, Grönbold, Nag Hammadi, the Acts of Thomas, Gondophares,
+  Cosmas, the Kollam plates, the AD 52 tradition).
+- The statement sometimes made that Notovitch confessed is **not** in the script: the reference pages say "allegedly" and give
+  no document.
 
 ## What the film does not do (policy 13.1)
 

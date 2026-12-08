@@ -15,7 +15,7 @@
 
 ## Not done
 
-- Narration N11–N25 (15 clips) and N04 again. N10–N25 are not yet checked against sources: check, then record.
+- Narration N11–N25 (15 clips) and N04 again. N19–N25 are not yet compared with anything (`FACT_SHEET.md`): check, then record.
 - `film/reg.mjs`, `gen.mjs`, `title.mjs`, `end.mjs`, `fx.mjs` are still EP32's: shelf card, book pages, chain, maps, name plate.
 - `script/fx_table.mjs`; shot list for N07–N25; pictures from 011.
 - Render, join, relay to Drive, `PUBLISH.md`, PR #1 section.
