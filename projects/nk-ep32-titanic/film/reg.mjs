@@ -244,7 +244,7 @@ const B = {
         tx(`${id}-lb`, X + 44, YB - 44, "பிரிட்ஜ்", "rg-b", "font-size:42px") + tx(`${id}-lb2`, X + 44, YB + 16, "அதிகாரிகள் நிற்கும் மேடை", "rg-t", `font-size:24px;color:${K.dim}`) +
         tx(`${id}-lw`, X + 44, YW - 30, "வயர்லெஸ் அறை", "rg-b", "font-size:36px") +
         `<div id="${id}-sl" class="rg-a rg-paper" style="left:${X - 30}px;top:${YW - 20}px;width:60px;height:40px;opacity:0"></div>` +
-        tx(`${id}-r1`, X + 44, mode === "no" || mode === "cut" || mode === "none" ? 396 : mode === "late" ? 318 : YB + 62, lab, "rg-t", `${WR}font-size:30px;color:${mode === "none" ? K.dim : col};opacity:0`) + (lab2 ? tx(`${id}-r2`, X + 44, YB + 62, lab2, "rg-t", `${WR}font-size:30px;color:${col};opacity:0`) : "");
+        tx(`${id}-r1`, X + 44, mode === "cut" ? 336 : mode === "no" || mode === "none" ? 396 : mode === "late" ? 318 : YB + 62, lab, "rg-t", `${WR}font-size:30px;color:${mode === "none" ? K.dim : col};opacity:0`) + (lab2 ? tx(`${id}-r2`, X + 44, YB + 62, lab2, "rg-t", `${WR}font-size:30px;color:${col};opacity:0`) : "");
       js += show(`#${id}-sl`, Math.max(a0 + 0.4, t0_ - 1.2), "scale: 0.4", "scale: 1", 0.3, "back.out(2)");
       const up = (y, tt, d = 1.1) => `      tl.to("#${id}-sl", { y: ${y}, duration: ${d}, ease: "power2.inOut" }, ${r(tt)});\n`;
       const node = (tt, c) => `      tl.to("#${id}-nb", { backgroundColor: "${c}", borderColor: "${c}", duration: 0.3 }, ${r(tt)});\n`;
@@ -321,7 +321,7 @@ const B = {
     const dx0 = bx(5) - 30;
     svg += `<path id="${id}-dm" d="M${X1 - 36} ${YWL + 22}L${f1(dx0)} ${YWL + 22}" fill="none" stroke="${K.red}" stroke-width="7" stroke-dasharray="16 9" pathLength="10000" opacity="0"/>`;
     js += show(`#${id}-dm`, A(tD), "", "", 0.5);
-    html += tx(`${id}-dl`, 340, 98, "சேதம்: சுமார் 90 மீ நீளம் · நீர்மட்டத்துக்குக் கீழே", "rg-b", `font-size:30px;color:${K.red};opacity:0`) + tx(`${id}-bow`, X1 - 96, YD - 60, "முன்பக்கம்", "rg-t", `font-size:24px;color:${K.dim}`) + tx(`${id}-wl`, 60, YWL + 6, "நீர்மட்டம்", "rg-t", `font-size:22px;color:${K.turq}`);
+    html += tx(`${id}-dl`, 1010, 538, "சேதம்: சுமார் 90 மீ நீளம்", "rg-b", `font-size:32px;color:${K.red};opacity:0`) + tx(`${id}-bow`, X1 - 96, YD - 60, "முன்பக்கம்", "rg-t", `font-size:24px;color:${K.dim}`) + tx(`${id}-wl`, 60, YWL + 6, "நீர்மட்டம்", "rg-t", `font-size:22px;color:${K.turq}`);
     js += show(`#${id}-dl`, A(tD) + 0.2, "y: 10", "y: 0");
     html += tx(`${id}-f4`, 120, 530, "முதல் 4 அறை நிறைந்தால்: மிதக்கும்", "rg-b", `font-size:36px;color:${K.gold};opacity:0`) + tx(`${id}-f5`, 120, 588, "5 அறை நிறைந்தால்: மிதக்காது", "rg-b", `font-size:36px;color:${K.red};opacity:0`);
     js += show(`#${id}-f4`, A(t4), "x: -12", "x: 0") + show(`#${id}-f5`, A(t5), "x: -12", "x: 0");
