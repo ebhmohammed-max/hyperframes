@@ -3,7 +3,7 @@
 # Last line: frame times for tools/frames.py (two or three per line).
 #   python3 tools/pl.py N31 N32       (run from the project folder; needs narration/align.json and script/lines.json)
 import json, sys
-YEAR = "N02 N03 N04 N05 N06 N07 N08".split()
+YEAR = [c["id"] for c in json.load(open("script/clips.json", encoding="utf-8")) if c.get("title")]  # clips that open with a chapter card
 A = json.load(open("narration/align.json", encoding="utf-8"))
 L = json.load(open("script/lines.json", encoding="utf-8"))
 for c in sys.argv[1:]:

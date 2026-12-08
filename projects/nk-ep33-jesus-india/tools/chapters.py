@@ -6,7 +6,7 @@ import json, subprocess, re, os
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 C = json.load(open("script/clips.json", encoding="utf8")); ch = {c["id"]: c for c in C}
 order = ["N01", "TITLE"] + [c["id"] for c in C if c["id"] != "N01"] + ["END"]  # the title follows the opening (N01)
-YEAR = "N02 N03 N04 N05 N06 N07 N08".split()  # clips that open with a year card (film/gen.mjs)
+YEAR = [c["id"] for c in C if c.get("title")]  # clips that open with a chapter card (film/gen.mjs)
 A = json.load(open("narration/align.json", encoding="utf8"))
 FF = os.environ.get("HYPERFRAMES_FFMPEG_PATH", "ffmpeg").replace("ffmpeg", "ffprobe")
 def length(c):
