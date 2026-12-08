@@ -1,7 +1,7 @@
 # EP33 status
 
 **Film:** இயேசு இந்தியாவுக்கு வந்தாரா? (Jesus in India: the lost years), asked for at 25–35 minutes.
-**State:** in production. Script built (25 clips, 163 lines, about 32.6 min of voice). All narration recorded and aligned (N01–N25, END). Plates and shot rows written for all 25 clips; all 25 build. Pictures 001–038 of 67 made. Rendered and kept: TITLE, N01–N11, END (see "Renders"). Not rendered: N12–N25. Not joined.
+**State:** in production. Script built (25 clips, 163 lines, about 32.6 min of voice). All narration recorded and aligned (N01–N25, END). Plates and shot rows written for all 25 clips; all 25 build. Pictures 001–048 of 67 made. Rendered and kept: TITLE, N01–N15, END (see "Renders"). Not rendered: N16–N25. Not joined.
 
 ## Done
 
@@ -37,20 +37,29 @@ Turn 4 (8 Dec 2026):
 - Third source check (`FACT_SHEET.md`, "Third check"): six points of N11, N19, N20, N22, N24 compared with reference pages; all hold,
   no change to the script.
 
+Turn 5 (8 Dec 2026):
+- Pictures 039–048 made and looked at (a palace gate with an empty cart, a camel caravan, a scriptorium desk, a writing table, a
+  monk in ochre from behind before a Ladakh monastery, a pony caravan, a monk from behind at the book shelves, two piles of
+  sheets, an easel on a roof, a camp of tents): nobody singled out as a holy figure, no face, nothing readable.
+- Fourth source check (`FACT_SHEET.md`, "Fourth check"): the six points that were still open (N12, N15, N17, N19, N21, N23). All hold;
+  one plate of N21 now says the Tibetan texts came "mainly" from Sanskrit. No change to the spoken script.
+- N12's four plates seen again on stills before the render (the name chain, the dot, the six forms of the name, the two branches).
+- Rendered and looked at on frame sheets: N12, N13, N14, N15. All four kept and on Drive.
+- `tools/fs.sh <clip> <name>`: the frame sheet of a rendered clip in one command.
+
 ## Not done
 
-- Pictures 039–067 (29; ten a turn; `python3 tools/next.py 10`).
-- Render N12–N25 (N12 needs 039–041); join; decide on a re-encode (clips are about 5 Mbit/s, `--crf 18` in `tools/render.sh`:
+- Pictures 049–067 (19; ten a turn; `python3 tools/next.py 10`).
+- Render N16–N25 (N16 needs 049); join; decide on a re-encode (clips are about 5 Mbit/s, `--crf 18` in `tools/render.sh`:
   about 1.2 GB for the film); relay to Drive; `PUBLISH.md`; PR #1 section; `SERIES_LOG.md` row revised.
-- Not compared with anything yet (see `FACT_SHEET.md`): Gospel dating of 40–70 years (N19); Tibetan canon from Sanskrit, not Pali
-  (N21); AD 52 as tradition (N23); the Barlaam and Josaphat chain and the dot in Arabic script (N12); the assistant's share in
-  Abhedananda's book (N15); the British-period dating of the Bhavishya Purana passage (N17).
+- Every point once listed as unchecked has now been compared with at least one reference page (`FACT_SHEET.md`, third and fourth
+  check). Reference pages are not the sources: only Notovitch's text, Müller 1894 and Douglas 1896 were read themselves.
 
 ## After a wipe
 
 1. `git fetch -q origin arena/d486087a-hyperframes && git reset -q --hard FETCH_HEAD`
 2. `bash projects/nk-ep23-hitler/tools/setup.sh` (toolchain; then `. /tmp/hfenv.sh`)
-3. Download from Drive (table below) into `google_drive/`: the narration zip, the picture zips (B01 v2, B02, B03, B04, R1) and
+3. Download from Drive (table below) into `google_drive/`: the narration zip, the picture zips (B01 v2, B02, B03, B04, B05, R1) and
    the rendered clips. `bash tools/restore.sh` unpacks the `EP33_B*` zips and then the `EP33_R*` zips into
    `google_drive/ep33_pics/raw/` (so the remade 021 of R1 lands over the faulty one of B03), links `out/raw` and rebuilds `out/img`.
    Unzip the narration into `narration/`; move the clips to `out/renders/<clip>.mp4`.
@@ -70,6 +79,7 @@ Turn 4 (8 Dec 2026):
 | `EP33_B02_images_011-020.zip` | `1jnHyIUkM-b8SD0ShKz3TNqYx8yNdD_KR` | 2,411,924 |
 | `EP33_B03_images_021-029.zip` (021 is the faulty first version) | `1h9rlva82uOeh3TUdMYJcVEhTYLkdSR_-` | 2,248,280 |
 | `EP33_B04_images_030-038.zip` | `1nSfGvSZOAIRqpNhcQnOjg3ouUySFPyeb` | 1,840,898 |
+| `EP33_B05_images_039-048.zip` | `13s16i0BdO6P0qtZTpwGTgknvB0aaUJa7` | 2,052,055 |
 | `EP33_R1_images_021.zip` (the second 021; unpack after B03) | `1AQJBAwvqFAHkMhnF4wabSJFDZvrwSOt3` | 196,790 |
 | `EP33_clip_TITLE.mp4` (9.0 s) | `1xc226kWIfxUX8RpFlv2drWp61YeWIEBy` | 1,531,931 |
 | `EP33_clip_N01.mp4` (69.1 s) | `17E-4F0WfqYtekOSdHOycFl0BSW7-tYnP` | 38,997,191 |
@@ -84,6 +94,10 @@ Turn 4 (8 Dec 2026):
 | `EP33_clip_N09.mp4` (80.4 s) | `1lCYXY9UgROcglLWQq53qT8upqsRb41Ix` | 19,477,356 |
 | `EP33_clip_N10.mp4` (82.4 s) | `1iVpgHusaoHz6wH6XdhzM1YRgbvUJIp39` | 26,296,286 |
 | `EP33_clip_N11.mp4` (78.8 s) | `1_LsbD_BKtEGjH6gSmzSZfOal2wlseuJH` | 48,163,194 |
+| `EP33_clip_N12.mp4` (92.7 s) | `12zEnalXLnHkfZLc0nzrXbyHhjDovNfHL` | 30,873,342 |
+| `EP33_clip_N13.mp4` (92.9 s) | `105GSgy-nK8SZPxoGNl76vU02YPNkdoHq` | 21,729,082 |
+| `EP33_clip_N14.mp4` (83.7 s) | `1yC2Vx48k7iO6uAMfnXtLUm4UtVoP29Is` | 26,098,746 |
+| `EP33_clip_N15.mp4` (86.1 s) | `1TcgaN2Y_UXY2yqoSpHyjB-sI_voAkOjO` | 14,880,001 |
 | `EP33_clip_END.mp4` (13.0 s) | `1QzpgrTZjuOlxKOC29BMIZXcaU3lINLfL` | 1,160,323 |
 
 ## Renders: what the frame sheets showed
@@ -113,5 +127,15 @@ Turn 4 (8 Dec 2026):
   three belief cards (Ahmadiyya, Muslims "the majority", Christians; note: the film does not say which is right), Srinagar (034). Kept.
 - N11: the corner building (035), the signature book with the "500+" card marked as the Ahmadiyya books' figure, the name cards,
   the 1747 chronicle (marked summary), the line 1747 → 1890s, the caretakers' three statements, the door (038). Kept.
+- N12: the palace gate and the empty cart (039; the prince is not shown), the caravan (040), Bodhisattva → Budasaf, the one dot
+  and the two dots, the six forms of the name, the "Barlaam, Josaphat · in the list of Christian saints" card over the desk (041),
+  the two branches of one story (Josaphat in Europe; Yuz Asaf at Srinagar), marked as the conclusion of the scholars. Kept.
+- N13: chapter card with three books, the route map "as that book tells it" (Jagannath, Kashi, Nepal, Lhasa, then on), the list of
+  what Dowling's book rests on (no monastery, no manuscript, read "in the Akashic records" by his own word), the third book's page,
+  the table of towns in both books, "a book calls a book as witness", picture 043 with the Hemis card. Kept.
+- N14: chapter card with five books (1922–1929), who Abhedananda was, the pony caravan (044), the fourth book put on the shelf,
+  what his book says, the monk at the shelves (045, from behind), the title page, the "3 questions" card. Kept.
+- N15: the three questions put to the swami's book (question and answer plate), 244 against 224 over picture 046, the two sides
+  (doubters, believers) side by side, the two things that can be said for certain. Kept.
 - Size: the five clips run at about 5 Mbit/s (EP32: 2.8). A 33-minute film at this rate is about 1.2 GB; decide at the join
   whether to re-encode before the relay.
