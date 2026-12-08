@@ -173,6 +173,7 @@ export const LEGS = {
   ahmad: via("jer", "nis", "per", "kab", "sri"),                              // Ghulam Ahmad's book: after the cross, by Nisibis, Persia, Afghanistan to Kashmir
   sea: via("alx", "ber", [38.6, 19.0], [42.4, 13.6], [43.5, 12.4], [45.6, 12.0], [51.9, 12.9], "muz"),  // the monsoon trade: Egypt, the Red Sea, the open sea to Malabar
   thomas: via("muz", [77.6, 10.9], "myl"),                                    // the Thomas tradition: from the Malabar coast to Mylapore
+  dw1: via("puri", "ben"), dw2: via("ben", "nep"), dw3: via("nep", "lhasa"), dw4: via("lhasa", "hem"), dw5: via("hem", "per"),  // Dowling's Aquarian Gospel: Orissa, Benares, Nepal, Lhasa, Leh, then Persia
 };
 const PLANE = `<svg width="40" height="40" viewBox="-20 -20 40 40"><circle cx="0" cy="0" r="9" fill="#ffffff" stroke="#1c140e" stroke-width="2.5"/><circle cx="0" cy="0" r="15" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.6"/></svg>`;
 
@@ -341,11 +342,11 @@ const B = {
   // ── two stories side by side, century by century. args: [head, [left name, right name], [[when, left, right, at, k], …], note]
   trail(id, [head, [LN, RN], rows, note = ""], T, a0) {
     const step = Math.min(84, 456 / rows.length), y0 = 176;
-    let html = tx(`${id}-hl`, 330, 104, LN, "rg-b", `width:600px;font-size:36px;color:${K.gold}`) + tx(`${id}-hr`, 990, 104, RN, "rg-b", `width:600px;font-size:36px;color:${K.red}`) + box(`${id}-hx`, 44, 164, 1552, 2, `background:${K.dim}`) + box(`${id}-vx`, 960, 104, 2, 60 + step * rows.length + 8, `background:${K.dim};opacity:0.5`), js = "";
+    let html = tx(`${id}-hl`, 390, 104, LN, "rg-b", `width:600px;font-size:36px;color:${K.gold}`) + tx(`${id}-hr`, 990, 104, RN, "rg-b", `width:600px;font-size:36px;color:${K.red}`) + box(`${id}-hx`, 44, 164, 1552, 2, `background:${K.dim}`) + box(`${id}-vx`, 960, 104, 2, 60 + step * rows.length + 8, `background:${K.dim};opacity:0.5`), js = "";
     rows.forEach(([when, l, rr, at, k = 0], i) => {
       const y = r(y0 + i * step), t = T(at, k);
-      html += `<div id="${id}-r${i}" class="rg-a" style="left:44px;top:${y}px;width:1552px;height:${step}px;opacity:0">` + `<div class="rg-t" style="left:0;top:${(step - 44) / 2}px;width:270px;font:600 30px/1.45 'NK Oswald','NK Sans Tamil',sans-serif;color:${K.sand}">${esc(when)}</div>` +
-        `<div class="rg-t" style="left:286px;top:${(step - 44) / 2}px;width:610px;font-size:30px;color:${l ? K.sand : K.dim}">${esc(l || "—")}</div><div class="rg-t" style="left:946px;top:${(step - 44) / 2}px;width:600px;font-size:30px;color:${rr ? K.red : K.dim}">${esc(rr || "—")}</div>` +
+      html += `<div id="${id}-r${i}" class="rg-a" style="left:44px;top:${y}px;width:1552px;height:${step}px;opacity:0">` + `<div class="rg-t" style="left:0;top:${(step - 44) / 2}px;width:330px;font:600 30px/1.45 'NK Oswald','NK Sans Tamil',sans-serif;color:${K.sand}">${esc(when)}</div>` +
+        `<div class="rg-t" style="left:346px;top:${(step - 44) / 2}px;width:550px;font-size:30px;color:${l ? K.sand : K.dim}">${esc(l || "—")}</div><div class="rg-t" style="left:946px;top:${(step - 44) / 2}px;width:600px;font-size:30px;color:${rr ? K.red : K.dim}">${esc(rr || "—")}</div>` +
         `<div class="rg-a" style="left:0;top:${step - 1}px;width:1552px;height:1px;background:${K.dim};opacity:0.3"></div></div>`;
       js += show(`#${id}-r${i}`, t, "x: -12", "x: 0", 0.35);
     });

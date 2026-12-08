@@ -28,7 +28,7 @@ N05|4|stupa_below_snow_mountains|A|an ancient white hemispherical Buddhist stupa
 N05|6|notebook_and_pen_on_travel_trunk|X|a traveller's leather notebook lying closed on a worn travel trunk with a steel pen, an inkwell, a folded pair of gloves and a brass pocket compass
 # N06 chapter 2: why the book spread
 N06|1|great_library_reading_room_1890s|S|a great domed library reading room of the 1890s: readers in dark coats at long desks under green-shaded lamps, all seen from behind and from above, walls of books rising into shadow
-N06|2|assembly_hall_of_1893_from_gallery|S|a vast crowded assembly hall of 1893 hung with flags, seen from the back of the upper gallery over rows of hats and bonnets, a small distant figure in an orange robe and turban standing at the lectern on the far stage, far too small for any face to be seen
+N06|2|assembly_hall_of_1893_from_gallery|S|a vast crowded assembly hall of 1893 decorated only with plain dark red drapery and green garlands along the gallery rail, no flags of any country anywhere, seen from the back of the upper gallery over rows of hats and bonnets, a small distant figure in an orange robe and turban standing at the lectern on the far stage, far too small for any face to be seen
 N06|4|locked_cabinets_in_vaulted_library|P|a long vaulted Renaissance library corridor with painted ceilings and rows of tall locked wooden cabinets along both walls, polished marble floor, empty, light from high windows
 N06|5|track_leading_up_to_monastery_gate|P|a stony mule track climbing between rows of white chortens to the great wooden gate of {GOMPA}, the gate standing open, afternoon light, nobody in sight
 # N07 chapter 3: the people who went to ask (Max Müller, 1894)
@@ -55,3 +55,42 @@ N11|5|latticed_window_of_shrine|P|close view of the carved wooden lattice window
 N12|0|ancient_indian_palace_gate_at_night|A|the great wooden gate of an ancient Indian palace standing half open at night, an empty chariot with one white horse waiting outside in the moonlight, torches on the wall, no person in view
 N12|1|caravan_on_silk_road_desert|A|a long caravan of two-humped camels crossing a wide stony desert valley of Central Asia toward distant blue mountains, all figures tiny and far away, dust in low sunlight
 N12|4|medieval_scriptorium_desk|X|a sloping wooden writing desk in a medieval European scriptorium with a large closed leather-bound book with metal clasps, quills, an inkhorn and a single candle, stone wall behind
+# N13 the third book: Dowling
+N13|2|writing_table_before_dawn_1900s|X|a plain wooden writing table of the 1900s before dawn: a stack of blank paper, a steel pen, an unlit oil lamp and an empty chair pushed back, the first grey light in a curtained window, nobody in the room
+N13|6|monk_walking_up_to_monastery|S|{SWAMI}, small on a stony path, walking up toward {GOMPA}, prayer flags on the ridge, clear cold morning
+# N14 the swami at Hemis
+N14|1|pony_caravan_on_kashmir_mountain_road|S|a small pony caravan of the 1920s on a narrow mountain road above a river gorge in Kashmir, tall pines, snow peaks ahead, one rider in ochre robes seen from behind and far away
+N14|3|hands_taking_wrapped_book_from_shelf|S|{LAMA}, reaching up to a wall of deep wooden pigeonhole shelves filled with cloth-wrapped books and drawing out {PECHA}, a butter lamp glowing below
+# N15 three questions to the swami's book
+N15|3|two_piles_of_handwritten_sheets|X|two separate piles of handwritten sheets lying side by side on a dark table, one pile clearly a little taller than the other, a wooden ruler across them, the writing too small and blurred to read
+# N16 Roerich
+N16|0|easel_on_terrace_before_peaks|X|a wooden field easel with a small canvas of blue and white mountain shapes standing on a flat mud roof terrace in Ladakh, a box of paints and brushes on a stool, the real snow range behind, nobody there
+N16|3|travellers_tents_in_ladakh_valley|P|a small camp of white canvas travellers' tents of the 1920s beside a stream in a wide bare Ladakh valley, ponies grazing, a village and poplars far off, people small and far away
+N16|5|monk_holding_out_wrapped_book|S|{LAMA}, in a dim monastery room, holding out {PECHA} on both hands toward a visitor whose shoulder is only a dark shape at the edge of the picture
+# N17 the Bhavishya Purana
+N17|0|palm_leaf_manuscript_bundles|X|several old palm-leaf manuscript bundles tied with string between wooden boards, lying on a red cloth beside a brass lamp, the incised lines too fine to read
+N17|1|king_riding_toward_snow_mountains|A|an ancient Indian king on horseback with a few attendants, seen from behind and far away, riding up a wide valley toward a wall of snow mountains, banners in the wind
+N17|4|old_and_new_leaves_in_one_bundle|X|one palm-leaf manuscript bundle lying open like a fan, its lower leaves dark brown with age and its upper leaves pale and new, a stylus beside it, nothing readable
+N17|5|mission_printing_press_in_india|S|a hand-operated iron printing press of the early 1800s in a whitewashed workshop in Bengal, stacks of freshly printed sheets and trays of metal type, two Indian printers seen from behind at work, the print too small to read
+# N18 the sixth book: Kersten
+N18|1|desk_with_books_scissors_and_glue|X|a desk of the early 1980s seen from above: several old books lying open face down, a pair of scissors, a pot of glue, cut paper strips and a portable typewriter, nothing readable
+N18|4|bookshop_table_of_paperbacks_1980s|P|a display table stacked with thick paperback books with plain coloured covers in a bookshop of the 1980s, shelves behind, daylight from the street window, no customers close, nothing readable
+# N19 the scholars and the first test
+N19|0|scholar_in_manuscript_reading_room|S|a scholar of the 1980s in a plain jacket, seen only from behind, his face never visible, at a long table in a quiet library manuscript reading room, grey archive boxes and long narrow oriental manuscripts laid out before him, a desk lamp
+# N20 the second test
+N20|1|sealed_jar_at_foot_of_desert_cliff|P|a tall sealed red earthenware jar standing half dug out of the sand among boulders at the foot of a high desert cliff in Upper Egypt, a mattock lying beside it, harsh morning sun, nobody there
+# N21 the third test
+N21|2|hall_of_wrapped_volumes_in_tibet|P|the inside of a great Tibetan monastery library hall: walls of deep wooden pigeonholes from floor to ceiling filled with hundreds of cloth-wrapped volumes, painted pillars, a shaft of dusty light, nobody there
+# N22 the likeness
+N22|0|two_clay_lamps_on_stone_ledge|X|two small clay oil lamps burning side by side on a stone ledge, one a round Indian saucer lamp and one a moulded Roman lamp with a spout, both flames the same size, dark wall behind
+# N23 the older story: Thomas
+N23|0|kerala_backwater_with_old_church|P|a calm Kerala backwater lined with coconut palms, an old whitewashed church with a plain gabled front and tiled roof standing among the palms on the far bank, a narrow wooden boat moored, soft morning light, nobody close
+N23|1|hill_with_steps_and_small_church|P|a low rocky hill rising out of a flat coastal plain in South India with a long flight of stone steps climbing to a small old whitewashed church on the summit, palmyra palms below, the sea far off, clear evening light
+N23|4|closed_syriac_codex_on_stand|X|a thick ancient parchment codex in a dark worn leather binding lying closed on a plain wooden reading stand in a stone-walled room, a clay lamp beside it
+N23|5|tray_of_worn_ancient_coins_1830s|X|a wooden tray lined with green baize holding rows of small worn ancient silver and copper coins, a magnifying glass, a soft brush and a notebook on a desk of the 1830s, the marks on the coins too worn to read
+# N24 the trail
+N24|2|copper_plates_on_a_ring|X|a set of old oblong copper plates strung together on a thick copper ring, their surfaces covered with fine engraved lines too small to read, lying on a dark cloth in soft light
+N24|6|white_cathedral_by_the_sea_at_dusk|P|a tall white neo-gothic cathedral with a slender spire standing near the beach of a South Indian city at dusk, palms and the sea beyond, lamps coming on, people small and far away
+# N25 the address
+N25|7|monastery_under_clear_sky_today|P|{GOMPA}, seen from across the valley on a clear bright day, long strings of prayer flags, a line of white chortens below, poplars turning yellow, nobody close
+N25|8|paris_rooftops_and_river_1890s|P|the rooftops of Paris in the 1890s seen from a height at dusk: grey zinc roofs and chimney pots, the river with its bridges, gas lamps coming on, a pale sky

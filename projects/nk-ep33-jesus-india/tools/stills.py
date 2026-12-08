@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Stills of every graphic before a render.  $PY tools/stills.py [clips…]  → /tmp/stills/<clip>/ and google_drive/_sheet_<prefix><n>.jpg
-Times: chapter card, each line with a graphic (stat, big, vs: near the end of the line; flash: inside each word), the subscribe pop-up, title."""
+Times: chapter card, each line with a graphic (stat, big, vs: near the end of the line; flash: inside each word), title."""
 import json, os, subprocess, sys, glob, re
 from PIL import Image, ImageDraw
 A = json.load(open("narration/align.json")); L = json.load(open("script/lines.json"))
@@ -27,7 +27,6 @@ for c in clips:
                 ts.append((te, f"q{l['q']} reg {fx['reg'][0]}"))
             for g in ("stat", "big", "vs", "dots", "line", "split", "map"):
                 if g in fx: ts.append((lead + a["a1"] - 0.35, f"q{l['q']} {g}"))
-            if c == "N02" and l["q"] == 2: ts.append((lead + a["a0"] + 2.6, "q2 subscribe"))
     ts = sorted((round(t, 2), n) for t, n in ts)
     d = f"/tmp/stills/{c}"; subprocess.run(["rm", "-rf", d])
     subprocess.run(["hyperframes", "snapshot", "--at", ",".join(str(t) for t, _ in ts), "--no-end", "-o", d], cwd=f"film/{c}", capture_output=True)

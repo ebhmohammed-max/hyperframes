@@ -99,3 +99,20 @@ Museum, the facsimile edition (N20); the Pali original "at Lhasa" in Notovitch's
 - Nobody is shown as Jesus (Isa), and no prophet or founder of a faith is shown. No real person's face is shown.
 - No dead person is made to speak in the first person; quotations are read as quotations, with the source on the plate.
 - No picture pretends to be a photograph of the time. All writing, the shelf, the years and the maps are drawn in code.
+
+## Turn 3 (8 Dec 2026): wording on the plates of N13–N25
+
+- Every plate text repeats its narration line; nothing new is claimed on a plate. Notes say whose word it is
+  ("அவரே சொன்னது", "மரபு சொல்வது", "சுருக்கம்", "எங்கள் சுருக்கம்").
+- N13, plate "the same towns": the row for Ladakh reads "லடாக் · சுவடியின் இடம்" under Notovitch. In Notovitch's *Life of Issa*
+  the journey itself goes to Nepal and the Himalaya; Ladakh enters his book as the place where the manuscript was shown.
+  The spoken line ("the towns that came in Notovitch's book") is true in that sense, and the plate says which sense.
+- N13, map: Dowling's route is drawn as that book tells it (Orissa, Benares, Nepal, Lhasa, Leh, Persia), marked as such.
+- N18, "1984, another book in America": Elizabeth Clare Prophet, *The Lost Years of Jesus* (1984). From memory; the plate
+  gives only year and country, as the narration does.
+- N23: the first plan was a map of the Thomas tradition; it is a list headed "மரபு சொல்வது" instead (a drawn route would
+  look like a surveyed fact).
+- N17: the Bhavishya Purana passage is shown as text, marked "சுருக்கம் · தமிழாக்கம்"; no figure is drawn for it. In the
+  picture for that line only the king is asked for, from behind and far away.
+- Pictures: 008 remade (Roman merchant ship). **021 is wrong and is to be remade**: an assembly hall of 1893 hung with flags
+  that did not exist then (India's flag of 1947 among them).
