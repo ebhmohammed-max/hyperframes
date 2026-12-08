@@ -28,12 +28,12 @@ const css = `    ${FONTS.serifTa}
     ${FONTS.sansTa}
     ${FONTS.oswald}
 ${REG_CSS}
-    #e-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #14293a 0%, #0c1a27 50%, ${K.deep} 86%); }
+    #e-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #2b1f16 0%, #1c140e 50%, ${K.deep} 86%); }
     .e-bar { position: absolute; left: 0; width: 1920px; height: 104px; background: #000; z-index: 60; }
     #e-bar-t { top: 0; } #e-bar-b { bottom: 0; }
     #e-all { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
-    #e-sh { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: linear-gradient(180deg, rgba(5,11,18,0.82) 0%, rgba(5,11,18,0.25) 26%, rgba(5,11,18,0.12) 100%); }
-    #e-sh2 { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: linear-gradient(180deg, rgba(5,11,18,0) 50%, rgba(5,11,18,0.9) 72%, rgba(5,11,18,0.94) 100%); opacity: 0; }
+    #e-sh { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: linear-gradient(180deg, rgba(18,12,8,0.82) 0%, rgba(18,12,8,0.25) 26%, rgba(18,12,8,0.12) 100%); }
+    #e-sh2 { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: linear-gradient(180deg, rgba(18,12,8,0) 50%, rgba(18,12,8,0.9) 72%, rgba(18,12,8,0.94) 100%); opacity: 0; }
     #e-hd0 { position: absolute; left: 560px; top: 916px; width: 1200px; text-align: right; font: 500 25px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; opacity: 0; }
     .e-big { position: absolute; left: 0; width: 1920px; font: 700 50px/1.6 "NK Serif Tamil", serif; color: ${K.gold}; white-space: nowrap; text-align: center; opacity: 0; text-shadow: 0 2px 16px rgba(0,0,0,0.95), 0 0 10px rgba(0,0,0,0.9); }
     #e-b0 { top: 128px; color: ${K.sand}; } #e-b1 { top: 204px; }

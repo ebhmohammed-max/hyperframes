@@ -73,6 +73,24 @@ incomplete manuscripts"; and the verses are "scattered through more than one boo
 - The statement sometimes made that Notovitch confessed is **not** in the script: the reference pages say "allegedly" and give
   no document.
 
+## Second check (turn 2, 8 Dec 2026): N18–N25 against a source
+
+| Clip | Point | Checked against | Result |
+|---|---|---|---|
+| N18 | Roerich's book counted under 1929 | Title page of *Altai-Himalaya: A Travel Diary* (Frederick A. Stokes, New York, "MCMXXIX", copyright 1929; archive.org full text); part V is "Lamayuru-Hemis (1925)" | Holds. (A reference page that gives 1933 is wrong on this.) |
+| N19 | Grönbold: Indologist, Bavarian State Library, the book's title | Reference pages only: Indologist and Tibetologist, head of the Oriental Section of the Bayerische Staatsbibliothek; *Jesus in Indien. Das Ende einer Legende*, Kösel 1985 | Holds. The film says "worked in the oriental manuscripts section"; he headed the Oriental Section. |
+| N19 | "six years of study at Kashi" | Notovitch, Life of Issa V 5: "six years in Djagguernat, in Radjagriha, in Benares, and in other holy cities" | **Corrected** to "at Puri and at Kashi". N19 was already recorded with the old sentence: **record N19 again**. |
+| N21 | "Issa stays among the worshippers of the Jain god" | Life of Issa V 2–3: the devotees of the god Djaïne *asked him to stay*; he left them and went to Djagguernat | **Corrected before recording**: "they ask him to stay". The scholars' point (a "god Jaina") is unchanged. |
+| N21 | "he says a Sudra too has the right to hear the Vedas" | Life of Issa V 5–12: he taught the Sudras; the priests say Sudras may not even look on the Vedas; he preaches against this ("God has made no difference between his children") and denies the Vedas' divine origin | **Corrected before recording**: he condemns the ban, and says God makes no difference between his children. |
+| N23 | Acts of Thomas: Syriac, third century | Reference page: early third century, Syriac, composed at Edessa before 240; the mission is to north-west India; King Gondophares | Holds. |
+| N23 | Gondophares: coins, Greek and Kharoshthi, first half of the first century | Reference page: reign about AD 19–46; known only from coins (and one inscription); names in Greek and Kharoshthi | Holds. The page adds that the king of the Acts may be a later king of the same name: the film says only that the name is real, not that Thomas met him. |
+| N24 | Cosmas: churches in Malabar and Lanka, clergy from Persia | Quotation of the *Christian Topography* (book III) on reference pages: a church in "Malê, where the pepper grows", a bishop at Calliana "appointed from Persia", in Taprobane a church of Persian Christians with a presbyter appointed from Persia | Holds. |
+
+Still not compared with a source by me (general knowledge only): Beskow and Klatt beyond their names and years (N19); the dating of
+the Gospels (N19); the "magic learnt in Egypt" charge (Celsus in Origen, the Talmud) (N19); Nag Hammadi 1945, the jar, the Coptic
+Museum, the facsimile edition (N20); the Pali original "at Lhasa" in Notovitch's own account (N21); Ashoka's thirteenth rock edict
+(N22); the Kollam copper plates and the AD 52 tradition (N23–N24).
+
 ## What the film does not do (policy 13.1)
 
 - It does not say what anyone should believe. Each community's position is given in its own terms: the Gospels as Christians
