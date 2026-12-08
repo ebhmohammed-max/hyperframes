@@ -1,8 +1,10 @@
 # EP33 status
 
 **Film:** இயேசு இந்தியாவுக்கு வந்தாரா? (Jesus in India: the lost years), asked for at 25–35 minutes.
-**State:** in production. Script built (25 clips, 163 lines, about 32.6 min of voice). All narration recorded and aligned (N01–N25, END). Plates and shot rows written for all 25 clips; all 25 build. Pictures 001–058 of 67 made. Rendered and kept: TITLE, N01–N21, END (see "Renders"). Not rendered: N22–N25. Not joined.
-`PUBLISH.md` is a draft written before the join (section 1 and the chapter times are open).
+**State:** finished. The film is joined and on Drive: `EP33_Jesus_India_FULL_1080p.mp4`, 843,047,634 bytes, 2,036.3 s (33 min 56 s),
+md5 `a462fc2c792474888433800aa5e8662c`, https://drive.google.com/file/d/10OE97iHhfmkgMxu0_7V7WJkUe2p80SkD/view
+(25 clips of narration, 163 lines; 67 pictures; 27 rendered clips). What to do before publishing: `PUBLISH.md`.
+Nobody has watched the film from beginning to end or listened to the narration.
 
 ## Done
 
@@ -58,19 +60,29 @@ Turn 6 (8 Dec 2026):
 - `tools/caplines.mjs`: lists every caption that stands on more than two lines (one in 691; fixed).
 - `PUBLISH.md` drafted (upload settings, description, what to check before publishing, the series-log table).
 
+Turn 7 (8 Dec 2026):
+- Pictures 059–067 made and looked at on one sheet (two oil lamps; three generated churches; a closed codex; a coin tray; copper
+  plates; a Ladakh monastery from far away; Paris roofs). No figure, cross, statue or readable writing was made out. Zip B07.
+- Plates of N23–N25 looked at as stills; N22–N25 rendered and looked at on frame sheets; none rendered twice.
+- Joined with `tools/join.sh` (picture copied, not encoded again; sound +3.0 dB with the limiter: -14.0 LUFS, true peak -1.6 dBFS).
+  The file decodes without an error (61,087 frames); twelve frames at the title and the chapter times show the title, the ten
+  chapter cards in order and the end card.
+- Sent to Drive through the relay (`tools/relay/README.md`): nine pieces, two pushes, four calls; Drive reports the same size and
+  md5. The pieces were removed from the branch again and the edge function `ep33-relay` deleted.
+- `PUBLISH.md` finished (section 1, final chapter times, the new pictures under "Known flaws").
+
 ## Not done
 
-- Pictures 059–067 (9; `python3 tools/next.py 10`).
-- Render N22–N25; run `node tools/caplines.mjs` and `node tools/lint_empty.mjs` once more; join; decide on a re-encode (clips are about 5 Mbit/s, `--crf 18` in `tools/render.sh`:
-  about 1.2 GB for the film); relay to Drive; `PUBLISH.md`; PR #1 section; `SERIES_LOG.md` row revised.
-- Every point once listed as unchecked has now been compared with at least one reference page (`FACT_SHEET.md`, third and fourth
-  check). Reference pages are not the sources: only Notovitch's text, Müller 1894 and Douglas 1896 were read themselves.
+- Nobody has watched the whole film or listened to the narration (`PUBLISH.md`, section 4).
+- Only Notovitch's text, Müller 1894 and Douglas 1896 were read themselves; everything else rests on reference pages
+  (`FACT_SHEET.md`, third and fourth check).
+- No thumbnail was made.
 
 ## After a wipe
 
 1. `git fetch -q origin arena/d486087a-hyperframes && git reset -q --hard FETCH_HEAD`
 2. `bash projects/nk-ep23-hitler/tools/setup.sh` (toolchain; then `. /tmp/hfenv.sh`)
-3. Download from Drive (table below) into `google_drive/`: the narration zip, the picture zips (B01 v2, B02, B03, B04, B05, B06, R1) and
+3. Download from Drive (table below) into `google_drive/`: the narration zip, the picture zips (B01 v2, B02, B03, B04, B05, B06, B07, R1) and
    the rendered clips. `bash tools/restore.sh` unpacks the `EP33_B*` zips and then the `EP33_R*` zips into
    `google_drive/ep33_pics/raw/` (so the remade 021 of R1 lands over the faulty one of B03), links `out/raw` and rebuilds `out/img`.
    Unzip the narration into `narration/`; move the clips to `out/renders/<clip>.mp4`.
@@ -82,6 +94,7 @@ Turn 6 (8 Dec 2026):
 | What | Id | Bytes |
 |---|---|---|
 | Folder `EP33_Jesus_India` | `11BQpO4im49YTC6AD6wcf-0fE-bNeEK1h` | |
+| **`EP33_Jesus_India_FULL_1080p.mp4` (the film; md5 `a462fc2c792474888433800aa5e8662c`)** | `10OE97iHhfmkgMxu0_7V7WJkUe2p80SkD` | 843,047,634 |
 | `EP33_narration_N01-N25_END.zip` (current: all clips, END, `align.json`, `end.json`) | `1Lpz_DhFABU1YFV_gqlHrH6fHIc6lgKnm` | 15,751,405 |
 | `EP33_narration_N01-N19.zip` (superseded: old N19) | `1GVm0TRCBLedIfxAMYi2Tk8Z7kfdiZB3l` | 11,802,248 |
 | `EP33_narration_N01-N10.zip` (superseded: old N04) | `1L0HtWzk-4cV9QS7-G8B_FxqUuNFMydRC` | 5,837,371 |
@@ -92,6 +105,7 @@ Turn 6 (8 Dec 2026):
 | `EP33_B04_images_030-038.zip` | `1nSfGvSZOAIRqpNhcQnOjg3ouUySFPyeb` | 1,840,898 |
 | `EP33_B05_images_039-048.zip` | `13s16i0BdO6P0qtZTpwGTgknvB0aaUJa7` | 2,052,055 |
 | `EP33_B06_images_049-058.zip` (049 with the wall hangings blurred) | `15sDmxnd06mKAaAB_4PTFOLoML0iSw_fT` | 1,945,635 |
+| `EP33_B07_images_059-067.zip` | `1R5jZflCV_kg8WYVzyJXvbBhTG-KS2Bnw` | 1,780,401 |
 | `EP33_R1_images_021.zip` (the second 021; unpack after B03) | `1AQJBAwvqFAHkMhnF4wabSJFDZvrwSOt3` | 196,790 |
 | `EP33_clip_TITLE.mp4` (9.0 s) | `1xc226kWIfxUX8RpFlv2drWp61YeWIEBy` | 1,531,931 |
 | `EP33_clip_N01.mp4` (69.1 s) | `17E-4F0WfqYtekOSdHOycFl0BSW7-tYnP` | 38,997,191 |
@@ -116,6 +130,10 @@ Turn 6 (8 Dec 2026):
 | `EP33_clip_N19_v2.mp4` (94.8 s; second render) | `1QYN0ivooCp0R-wIRJ2HyTroo1XmMKn9B` | 19,348,881 |
 | `EP33_clip_N20_v2.mp4` (57.3 s; second render) | `1W0dXmT1AQoEWQMGSXKQFWig6FXt6MYc7` | 20,416,937 |
 | `EP33_clip_N21.mp4` (77.5 s) | `1cL6-XE1dqXHHXRFDXfCXhrEX3qzXzUND` | 14,683,610 |
+| `EP33_clip_N22.mp4` (83.6 s) | `1Xl1W8pZuSedEW5nnsy5OuT8JhSpBUxaM` | 18,739,432 |
+| `EP33_clip_N23.mp4` (90.7 s) | `1UJtg910SjG2LGMlNNSZkGeTxScy9ytk0` | 35,743,689 |
+| `EP33_clip_N24.mp4` (88.8 s) | `1m610plzim0iqjan2NIygteipgzhMgwgT` | 34,783,610 |
+| `EP33_clip_N25.mp4` (88.5 s) | `1onKEfbTXffRCFNKjAcBtRKBlk5T3hCHq` | 44,764,515 |
 | `EP33_clip_END.mp4` (13.0 s) | `1QzpgrTZjuOlxKOC29BMIZXcaU3lINLfL` | 1,160,323 |
 
 ## Renders: what the frame sheets showed
@@ -169,5 +187,12 @@ Turn 6 (8 Dec 2026):
   show the book. First render: the table head touched the second column; shortened and rendered again.
 - N21: "test 3" card, the three things that do not fit (a "Jain god"; a Pali original at Lhasa, with "mainly from Sanskrit" on
   the plate; the style), the three tests failed, and what historians conclude. Kept.
-- Size: the five clips run at about 5 Mbit/s (EP32: 2.8). A 33-minute film at this rate is about 1.2 GB; decide at the join
-  whether to re-encode before the relay.
+- N22: the two lamps (059), the three sayings side by side, the two explanations, the chain "the story travelled, not the man",
+  our reading in four lines. Kept.
+- N23: "part 9" card with six books, the backwater church (060), the tradition in four lines (tagged belief · tradition), "not
+  proven history", the Acts of Thomas, the codex (062), the Gondophares card, the three coin cards. Kept.
+- N24: what the coins do and do not show, the ship (008 again), the Cosmas quotation (marked a summary), the copper plates (064),
+  the comparison table of the two trails (the right column empty until "1894 · one French book"), pictures 065 and 066. Kept.
+- N25: "part 10" card, the Paris street (reused), the two wishes, what the story really says of each, the count (2 sentences;
+  1894), many searched, some wrote, 0 showed, Hemis from far away (066), Paris roofs (067) with "பாரிஸ் · 1894". Kept.
+- Size: the 27 clips came to 843 MB (3.1 Mbit/s over the film), so the film was joined without encoding the picture again.

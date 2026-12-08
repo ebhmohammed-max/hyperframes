@@ -1,11 +1,7 @@
 # EP33 publish sheet
 
-> **DRAFT of 8 Dec 2026, written before the film was joined.** Section 1 and the chapter times are not final (the times below
-> are reckoned from the narration lengths for the clips not yet rendered). Everything else is written from the finished script,
-> the finished narration and the clips rendered so far. `STATUS.md` says what exists.
-
 **இயேசு இந்தியாவுக்கு வந்தாரா? · தொலைந்த 18 வருஷம் · அந்தக் கதை எங்கிருந்து வந்தது, புத்தகம் புத்தகமா** (Did Jesus come to India? ·
-The lost eighteen years · where the story comes from, book by book) · நிலவன் கதைகள் · 1920×1080, 30 fps · about 34 min
+The lost eighteen years · where the story comes from, book by book) · நிலவன் கதைகள் · 1920×1080, 30 fps · 33 min 56 s
 
 Topic as given: "Jesus in India - The Lost Years", 25–35 minutes. The film does not tell the journey. It tells the six books that
 tell the journey, in the order they were printed (1894, 1908, 1908, 1929, 1929, 1983), and asks each the same three questions:
@@ -18,7 +14,21 @@ with reference pages: `FACT_SHEET.md`.
 
 ## 1. The film file
 
-_To be written after the join: name, size, length, md5, Drive link, sound level, what was checked on the joined file._
+`EP33_Jesus_India_FULL_1080p.mp4`: 843 MB (843,047,634 bytes), 2,036.3 s (33 min 56 s), md5 `a462fc2c792474888433800aa5e8662c`.
+**On Drive, in the folder `EP33_Jesus_India`: https://drive.google.com/file/d/10OE97iHhfmkgMxu0_7V7WJkUe2p80SkD/view**
+Drive reports the same size and md5 as the file made here. This is the file to upload to YouTube.
+
+It is the 27 rendered clips joined in film order (N01, TITLE, N02 … N25, END) with `tools/join.sh`. The picture is not encoded again
+(H.264, 1920×1080, 30 fps, about 3.1 Mbit/s, 61,087 frames). The sound has one gain for the whole film (+3.0 dB) and a peak
+limiter, AAC 192k, and measures -14.0 LUFS, true peak -1.6 dBFS.
+
+What was checked on the joined file: it decodes from the first frame to the last without an error; twelve frames taken at the
+title and two seconds after each chapter time below show the title and the ten chapter cards in order (the shelf fills from
+no book to six), and the end card. What was checked before the join: every clip on a sheet of twelve frames (`STATUS.md`,
+"Renders"). **What was not done: nobody has watched the film from beginning to end, and nobody has listened to the narration.**
+
+The 27 clips are in the same Drive folder (for N06, N16, N19 and N20 the valid file ends in `_v2`; the first N06 file there is
+superseded and can be deleted). The 67 pictures are in eight zips (B01 v2, B02–B07, R1), the narration in one.
 
 ## 2. Upload settings
 
@@ -72,7 +82,8 @@ _To be written after the join: name, size, length, md5, Drive link, sound level,
 திருத்தம் இருந்தா சொல்லுங்க: [தொடர்பு]. ஹெமிஸ் சுவடியை யாராவது வெளியிட்டா, இந்த படத்தை நாங்களே மாத்தி எடுப்போம்.
 ```
 
-The chapter times above are **estimates** until the join (`python3 tools/chapters.py`; 17 of 27 lengths from renders on 8 Dec).
+The chapter times above are final: they are the sums of the 27 rendered clips (`python3 tools/chapters.py`), and the joined
+file shows each chapter card two seconds after its time.
 
 **The source lines, as they were really used.** The three under "read" were opened and read for this film: Notovitch's own text
 (Gutenberg 29288: his account of the journey and chapters I–VII of the "Life of Issa"), Müller's article and Douglas's article
@@ -138,6 +149,11 @@ not list unread books at all, delete the second list.
   should compare it.
 - **Known flaws left in:**
   - Picture 009 (N03): the coins of the dig look silver where the line says Roman gold.
+  - Pictures 060, 061 and 065 (N23, N24): generated churches (a backwater church in Kerala, a chapel on a rock hill, a white
+    Gothic church by a beach). They are not the real buildings at Kodungallur, St Thomas Mount or Mylapore, though a viewer may
+    take 061 and 065 for them. No cross or statue could be made out on them at the size of the sheet.
+  - Picture 064 (N24): generated copper plates with scratched marks; they are not the Kollam plates and the marks are no script.
+  - N24 reuses picture 008 (a Roman merchant ship of the first century) on the sentence about Cosmas, a trader of the sixth.
   - The maps are our drawings of the routes "as the book tells it"; they are not surveys, and say so.
   - The Arabic letter shapes in N12 are drawn in code as a diagram of one dot and two dots; they are not set in an Arabic typeface,
     and the plate says so.
