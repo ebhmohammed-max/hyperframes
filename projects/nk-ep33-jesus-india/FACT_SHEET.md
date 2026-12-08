@@ -116,3 +116,21 @@ Museum, the facsimile edition (N20); the Pali original "at Lhasa" in Notovitch's
   picture for that line only the king is asked for, from behind and far away.
 - Pictures: 008 remade (Roman merchant ship). **021 is wrong and is to be remade**: an assembly hall of 1893 hung with flags
   that did not exist then (India's flag of 1947 among them).
+
+## Third check (turn 4, 8 Dec 2026): points that had rested on memory
+
+Compared with reference pages and, where marked, with the text itself. All of these were already recorded; none needed a change.
+
+| Clip | Statement | Compared with | Result |
+|---|---|---|---|
+| N11 | A Kashmir history of 1747 calls it the tomb of a foreign prince and prophet, Yuz Asaf; today's boards name two saints | Reference page "Roza Bal"; a 2016 press report from the shrine | Khwaja Muhammad Azam Didamari, *Waqi'at-i-Kashmir* (1747): tomb of "a foreign prophet and prince, Yuzasuf". Signboards carry two names, Youza Asaf and Syed Naseer-ud-Din, and one board rejects the Jesus story. Holds. |
+| N19 | Beskow (Sweden), Klatt (Germany) and Grönbold examined the story in the 1980s | Library and bookseller records | Per Beskow, *Strange Tales about Jesus* (1983): "the best-known Gospel forgery of modern times". Norbert Klatt, *Lebte Jesus in Indien? Eine religionsgeschichtliche Klärung* (Wallstein, Göttingen, 1988), and an article of 1984. Grönbold 1985. Holds. |
+| N19 | Old opponents wrote that he learned magic in Egypt; none wrote India | Celsus as quoted by Origen, *Contra Celsum* I (text read in translation) | Celsus: he "hired himself out as a servant in Egypt … and having there acquired some miraculous powers … returned to his own country". The same charge is in the Talmud (reference page). Holds. |
+| N20 | Nag Hammadi: 1945, a jar, now in a Cairo museum, every page photographed and printed | Reference pages; Robinson's preface to *The Nag Hammadi Library in English* | Found December 1945 in a buried jar at the foot of the Jabal al-Tarif cliff; all codices are in the Coptic Museum, Cairo; *The Facsimile Edition of the Nag Hammadi Codices* (Brill, 1972–1984) reproduces every leaf. Holds. |
+| N22 | Ashoka's own inscription says he sent people to the lands of kings ruling Syria, Egypt and Greece, about 250 years before Jesus | Reference page on Major Rock Edict XIII | The edict names Antiochus (Syria), Ptolemy (Egypt), Antigonus (Macedon), Magas (Cyrene) and Alexander (Epirus); dated about 257 BC. Holds; "about 250 years" counts to the birth of Jesus. |
+| N24 | Ninth-century copper plates record a grant of land and rights by the local ruler to a Christian church at Kollam; they still exist | Reference page "Quilon Syrian copper plates" | About AD 849, issued by Ayyan Adikal, chieftain of Kollam, for the Tarisa church; land, rights and privileges; the plates are kept today at Kottayam (Devalokam) and Thiruvalla. Holds. |
+
+Still not compared with anything: the dating of the Gospels at 40–70 years after (N19; the usual range in handbooks); the Tibetan
+canon translated from Sanskrit, not Pali (N21); the AD 52 date as the community's tradition (N23); the Barlaam and Josaphat
+chain and the dot in Arabic script (N12); the assistant's share in Abhedananda's book (N15); the British-period dating of the
+Bhavishya Purana passage (N17).

@@ -1,7 +1,7 @@
 # EP33 status
 
 **Film:** இயேசு இந்தியாவுக்கு வந்தாரா? (Jesus in India: the lost years), asked for at 25–35 minutes.
-**State:** in production. Script built (25 clips, 163 lines, about 32.6 min of voice). All narration recorded and aligned (N01–N25, END). Plates and shot rows written for all 25 clips; all 25 build. Pictures 001–029 of 67 made. Rendered and kept: TITLE, N01–N05, N07, N08, END (see "Renders"); N06 rendered but to be done again. Not joined.
+**State:** in production. Script built (25 clips, 163 lines, about 32.6 min of voice). All narration recorded and aligned (N01–N25, END). Plates and shot rows written for all 25 clips; all 25 build. Pictures 001–038 of 67 made. Rendered and kept: TITLE, N01–N11, END (see "Renders"). Not rendered: N12–N25. Not joined.
 
 ## Done
 
@@ -30,24 +30,32 @@ Turn 3 (8 Dec 2026):
 - `film/end.mjs` rewritten for this film (the long shelf: empty from about AD 30 to 1894, then the six books); seen on stills.
 - Rendered and looked at on frame sheets: N03 again (with the new 008), N06 (faulty picture, see below), N07, N08, END.
 
+Turn 4 (8 Dec 2026):
+- Picture 021 made again (the 1893 hall with drapery and garlands, no flags; a small orange-robed speaker far away on the stage,
+  no face) and pictures 030–038 (objects, doors, streets, a village: no holy figure, no signboard). All ten looked at.
+- Rendered and looked at on frame sheets: N06 again (with the new 021), N09, N10, N11. All four kept and on Drive.
+- Third source check (`FACT_SHEET.md`, "Third check"): six points of N11, N19, N20, N22, N24 compared with reference pages; all hold,
+  no change to the script.
+
 ## Not done
 
-- **Picture 021 to remake, then N06 to render again**: the 1893 hall came out hung with flags that did not exist in 1893
-  (among them India's flag of 1947). The row now asks for drapery and garlands with no flags. The N06 on Drive is the faulty one.
-- Pictures 030–067 (38; ten a turn) and the remake of 021.
-- Render N06 again and N09–N25; join; decide on a re-encode (clips are about 5 Mbit/s, `--crf 18` in `tools/render.sh`:
+- Pictures 039–067 (29; ten a turn; `python3 tools/next.py 10`).
+- Render N12–N25 (N12 needs 039–041); join; decide on a re-encode (clips are about 5 Mbit/s, `--crf 18` in `tools/render.sh`:
   about 1.2 GB for the film); relay to Drive; `PUBLISH.md`; PR #1 section; `SERIES_LOG.md` row revised.
-- Still from general knowledge only (see `FACT_SHEET.md`): Beskow, Klatt, Gospel dating, the Egypt charge (N19); Nag Hammadi,
-  Pali at Lhasa, Ashoka's edict, Kollam plates, AD 52 (N20–N24); Didamari 1747 and the Barlaam chain (N10–N17).
+- Not compared with anything yet (see `FACT_SHEET.md`): Gospel dating of 40–70 years (N19); Tibetan canon from Sanskrit, not Pali
+  (N21); AD 52 as tradition (N23); the Barlaam and Josaphat chain and the dot in Arabic script (N12); the assistant's share in
+  Abhedananda's book (N15); the British-period dating of the Bhavishya Purana passage (N17).
 
 ## After a wipe
 
 1. `git fetch -q origin arena/d486087a-hyperframes && git reset -q --hard FETCH_HEAD`
 2. `bash projects/nk-ep23-hitler/tools/setup.sh` (toolchain; then `. /tmp/hfenv.sh`)
-3. Download the zips below from Drive; narration mp3 into `narration/`, pictures into `out/raw/` as `NNN.jpg`
-   (the zip holds the long names of `shots/prompts.json`; `tools/restore.sh` renames them); rendered clips into `out/renders/`.
-4. `node script/build.mjs`, `$PY script/align.py` (all clips), `$PY tools/batch.py 1 1 10`, `$PY tools/batch.py 2 11 20`, `$PY tools/batch.py 3 21 29`;
-   `python3 shots/expand.py`; `node film/title.mjs`, `node film/end.mjs`, `node film/gen.mjs <clip>` before a render.
+3. Download from Drive (table below) into `google_drive/`: the narration zip, the picture zips (B01 v2, B02, B03, B04, R1) and
+   the rendered clips. `bash tools/restore.sh` unpacks the `EP33_B*` zips and then the `EP33_R*` zips into
+   `google_drive/ep33_pics/raw/` (so the remade 021 of R1 lands over the faulty one of B03), links `out/raw` and rebuilds `out/img`.
+   Unzip the narration into `narration/`; move the clips to `out/renders/<clip>.mp4`.
+4. `FX_STRICT=1 node script/build.mjs`, `python3 shots/expand.py`, `node film/gen.mjs <clip>` before a render
+   (`node film/title.mjs`, `node film/end.mjs` only if those two are rendered again).
 
 ## Drive
 
@@ -61,15 +69,21 @@ Turn 3 (8 Dec 2026):
 | `EP33_B01_images_001-010.zip` (superseded: first 008) | `1B-3YKI2J3_NF-XxssSaFGeh9AKPUhH73` | 2,376,935 |
 | `EP33_B02_images_011-020.zip` | `1jnHyIUkM-b8SD0ShKz3TNqYx8yNdD_KR` | 2,411,924 |
 | `EP33_B03_images_021-029.zip` (021 is the faulty first version) | `1h9rlva82uOeh3TUdMYJcVEhTYLkdSR_-` | 2,248,280 |
+| `EP33_B04_images_030-038.zip` | `1nSfGvSZOAIRqpNhcQnOjg3ouUySFPyeb` | 1,840,898 |
+| `EP33_R1_images_021.zip` (the second 021; unpack after B03) | `1AQJBAwvqFAHkMhnF4wabSJFDZvrwSOt3` | 196,790 |
 | `EP33_clip_TITLE.mp4` (9.0 s) | `1xc226kWIfxUX8RpFlv2drWp61YeWIEBy` | 1,531,931 |
 | `EP33_clip_N01.mp4` (69.1 s) | `17E-4F0WfqYtekOSdHOycFl0BSW7-tYnP` | 38,997,191 |
 | `EP33_clip_N02.mp4` (84.2 s) | `1r0BSSwz7d3GD6ewy7MBxuT_SUhp3oIS7` | 64,200,219 |
 | `EP33_clip_N03.mp4` (73.4 s; second render, new 008) | `1ED4GQGdtgvlP8Dz5Dy0FVbWwGDEEeD7w` | 64,722,337 |
 | `EP33_clip_N04.mp4` (74.9 s) | `1LZn4gCOlJn34Mc-8FwGZHX-9ii7hEFgc` | 47,184,697 |
 | `EP33_clip_N05.mp4` (76.7 s; second render) | `1FXBa6rE81zgCToBAT7YKPUzqLOpMCD6H` | 59,067,152 |
-| `EP33_clip_N06.mp4` (70.4 s; **faulty: picture 021; to replace**) | `1Ip-6VOpNNMY-0Hj5WO-EC-JvvAwSyCb0` | 58,686,607 |
+| `EP33_clip_N06_v2.mp4` (70.4 s; current: second 021) | `1fSLoklCWDIVm8GNYf6M2or9KAsw66iEF` | 47,606,543 |
+| `EP33_clip_N06.mp4` (superseded: faulty picture 021) | `1Ip-6VOpNNMY-0Hj5WO-EC-JvvAwSyCb0` | 58,686,607 |
 | `EP33_clip_N07.mp4` (83.7 s) | `1rKEdgLxppcOAT8BwjsIo7oAfd2FZDLBR` | 41,787,073 |
 | `EP33_clip_N08.mp4` (59.5 s) | `1pnoISM53J4huk5znph_bBAOVjwbYCfW0` | 28,235,680 |
+| `EP33_clip_N09.mp4` (80.4 s) | `1lCYXY9UgROcglLWQq53qT8upqsRb41Ix` | 19,477,356 |
+| `EP33_clip_N10.mp4` (82.4 s) | `1iVpgHusaoHz6wH6XdhzM1YRgbvUJIp39` | 26,296,286 |
+| `EP33_clip_N11.mp4` (78.8 s) | `1_LsbD_BKtEGjH6gSmzSZfOal2wlseuJH` | 48,163,194 |
 | `EP33_clip_END.mp4` (13.0 s) | `1QzpgrTZjuOlxKOC29BMIZXcaU3lINLfL` | 1,160,323 |
 
 ## Renders: what the frame sheets showed
@@ -90,5 +104,14 @@ Turn 3 (8 Dec 2026):
 - N08: pictures 027–029, the three Leh findings (came to Leh; treated at the hospital; for toothache), the date card, the list
   of how the statement was taken. Kept.
 - END: the long shelf, empty from about AD 30 to 1894, the six books at its end, then the request to subscribe. Kept.
+- N06 (second render): the hall of 1893 now has drapery and garlands and no flag; the speaker is a small orange figure far away.
+  Reading room, the Vatican shelves, Hemis and the address list as before. Kept.
+- N09: the lama's three answers (question and answer plate), the list of gifts, the "lies, lies, nothing but lies" quotation with
+  its source line, the April 1896 card, pictures 030–031, and the first book's page filled in (seen by others: the lama's denial of
+  1895; written before: nowhere before 1894). Kept.
+- N10: chapter card with two books, the village (032), the second book's title page, the route map "as that book tells it", the
+  three belief cards (Ahmadiyya, Muslims "the majority", Christians; note: the film does not say which is right), Srinagar (034). Kept.
+- N11: the corner building (035), the signature book with the "500+" card marked as the Ahmadiyya books' figure, the name cards,
+  the 1747 chronicle (marked summary), the line 1747 → 1890s, the caretakers' three statements, the door (038). Kept.
 - Size: the five clips run at about 5 Mbit/s (EP32: 2.8). A 33-minute film at this rate is about 1.2 GB; decide at the join
   whether to re-encode before the relay.
