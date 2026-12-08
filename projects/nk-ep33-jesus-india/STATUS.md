@@ -16,7 +16,7 @@ Turn 2 (8 Dec 2026):
 - Second source check, N18–N25 (`FACT_SHEET.md`): three corrections (N19 one phrase, N21 two sentences).
 - Film code is now this film's: `film/reg.mjs` (walnut and ochre; plates `shelf`, `book`, `qa`, `chain`, `name`, `dots`, `trail`,
   `map`, and the kept `line`, `cards`, `quote`, `list`, `bars`), `film/gen.mjs` (shelf card for each chapter), `film/title.mjs`.
-- `script/fx_table.mjs` for N01–N09; plates checked on stills (`tools/platestill.mjs`) and corrected.
+- `script/fx_table.mjs` for N01–N12; every plate of N01–N12 checked on stills (`tools/platestill.mjs`) and corrected.
 - Shot list extended to N12 (41 rows).
 - Rendered: TITLE, N01–N05 (see "Renders" below for what was looked at).
 
@@ -24,7 +24,7 @@ Turn 2 (8 Dec 2026):
 
 - **Record N19 again** (one phrase corrected after it was recorded) and N20–N25, END (`narration/text/`). The speech tool allows
   ten clips a turn; the ten of turn 2 were N04, N11–N19.
-- `script/fx_table.mjs` for N10–N25; plates `chain`, `name`, `dots`, `trail` are written but not yet used or seen on a still.
+- `script/fx_table.mjs` for N13–N25; the plate `trail` is written but not yet used or seen on a still.
 - `film/end.mjs` is still EP32's (imports names that no longer exist); `narration/end.json` for this film.
 - Shot rows for N13–N25; pictures from 021 (ten a turn). To look at again: 004 (the four books read as wooden blocks),
   008 (the ship's prow looks northern, not Roman), 009 (coins look new).

@@ -292,7 +292,7 @@ const B = {
 
   // ── who rests on whom. args: [head, [[key, x, y, w, big, small, colour, at, k], …], [[from, to, at, k, colour, dashed], …], note]
   chain(id, [head, nodes, links, note = ""], T) {
-    const H = 104, N = Object.fromEntries(nodes.map((n) => [n[0], n]));
+    const H = 132, N = Object.fromEntries(nodes.map((n) => [n[0], n]));
     const edge = ([, x, y, w], dx, dy) => { const cx = x + w / 2, cy = y + H / 2, sx = dx ? (w / 2 + 6) / abs(dx) : 1e9, sy = dy ? (H / 2 + 6) / abs(dy) : 1e9, f = Math.min(sx, sy); return [cx + dx * f, cy + dy * f]; };
     let svg = "", html = "", js = "";
     links.forEach(([a, b, at, k = 0, col = "gold", dashed], i) => {
@@ -303,7 +303,7 @@ const B = {
     nodes.forEach(([key, x, y, w, big, small, col = "sand", at, k = 0]) => {
       const c = COL(col);
       html += `<div id="${id}-n${key}" class="rg-a" style="left:${x}px;top:${y}px;width:${w}px;height:${H}px;box-sizing:border-box;border:2px solid ${c};border-left:10px solid ${c};background:rgba(22,15,10,0.8);opacity:0">` +
-        `<div class="rg-b" style="left:18px;top:4px;font-size:${[...big].length > 14 ? 30 : 36}px;color:${c}">${esc(big)}</div><div class="rg-t" style="left:18px;top:56px;font-size:24px;color:${K.dim}">${esc(small)}</div></div>`;
+        `<div class="rg-b" style="left:20px;top:10px;font-size:${[...big].length > 14 ? 34 : 40}px;color:${c}">${esc(big)}</div><div class="rg-t" style="left:20px;top:74px;font-size:27px;color:${K.sand};opacity:0.75">${esc(small)}</div></div>`;
       js += show(`#${id}-n${key}`, T(at, k) - 0.05, "y: 14", "y: 0", 0.4);
     });
     return { head, note, html: `<svg class="rg-a" style="left:0;top:0;overflow:visible" width="1640" height="668" viewBox="0 0 1640 668">${svg}</svg>` + html, js, snd: nodes.map(([, , , , , , , at, k = 0]) => ["click-soft", T(at, k), 0.18]) };
@@ -316,11 +316,11 @@ const B = {
     steps.forEach(([lang, form, at, k = 0, col = "sand", la = ""], i) => {
       const cx = i % per, cy = Math.floor(i / per), x = 44 + cx * (w + gap), y = r(y0 + cy * (H + 50)), c = COL(col), t = T(at, k);
       html += `<div id="${id}-s${i}" class="rg-a" style="left:${x}px;top:${y}px;width:${w}px;height:${H}px;box-sizing:border-box;border:2px solid ${c};border-top:10px solid ${c};background:rgba(22,15,10,0.6);opacity:0">` +
-        `<div class="rg-t" style="left:0;top:10px;width:${w - 4}px;text-align:center;font-size:25px;color:${K.dim}">${esc(lang)}</div>` +
-        `<div class="rg-b" style="left:0;top:${la ? 48 : 62}px;width:${w - 4}px;text-align:center;font-size:${[...form].length > 9 ? 38 : 46}px;color:${c}">${esc(form)}</div>` +
-        (la ? `<div class="rg-t" style="left:0;top:124px;width:${w - 4}px;text-align:center;font:500 26px/1.4 'NK Oswald',sans-serif;color:${K.dim}">${esc(la)}</div>` : "") + `</div>`;
-      if (i) html += cx ? tx(`${id}-a${i}`, x - gap + 12, y + 56, "→", "rg-e", `font-size:48px;opacity:0`) : tx(`${id}-a${i}`, 44, y - 58, "↓ →", "rg-e", `font-size:40px;opacity:0`);
-      js += (i ? show(`#${id}-a${i}`, t - 0.15, "", "", 0.25) : "") + show(`#${id}-s${i}`, t, "x: -16", "x: 0", 0.4);
+        `<div class="rg-t" style="left:0;top:14px;width:${w - 4}px;text-align:center;font-size:25px;color:${K.sand};opacity:0.75">${esc((rows > 1 ? i + 1 + " · " : "") + lang)}</div>` +
+        `<div class="rg-b" style="left:0;top:${la ? 54 : 66}px;width:${w - 4}px;text-align:center;font-size:${[...form].length > 9 ? 38 : 46}px;color:${c}">${esc(form)}</div>` +
+        (la ? `<div class="rg-t" style="left:0;top:128px;width:${w - 4}px;text-align:center;font:500 26px/1.4 'NK Oswald',sans-serif;color:${K.sand};opacity:0.6">${esc(la)}</div>` : "") + `</div>`;
+      if (i && cx) html += tx(`${id}-a${i}`, x - gap + 12, y + 56, "→", "rg-e", `font-size:48px;opacity:0`);
+      js += (i && cx ? show(`#${id}-a${i}`, t - 0.15, "", "", 0.25) : "") + show(`#${id}-s${i}`, t, "x: -16", "x: 0", 0.4);
     });
     return { head, note, html, js, snd: steps.map(([, , at, k = 0]) => ["click-soft", T(at, k), 0.2]) };
   },
