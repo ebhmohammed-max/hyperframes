@@ -1,7 +1,8 @@
 # EP33 status
 
 **Film:** இயேசு இந்தியாவுக்கு வந்தாரா? (Jesus in India: the lost years), asked for at 25–35 minutes.
-**State:** in production. Script built (25 clips, 163 lines, about 32.6 min of voice). All narration recorded and aligned (N01–N25, END). Plates and shot rows written for all 25 clips; all 25 build. Pictures 001–048 of 67 made. Rendered and kept: TITLE, N01–N15, END (see "Renders"). Not rendered: N16–N25. Not joined.
+**State:** in production. Script built (25 clips, 163 lines, about 32.6 min of voice). All narration recorded and aligned (N01–N25, END). Plates and shot rows written for all 25 clips; all 25 build. Pictures 001–058 of 67 made. Rendered and kept: TITLE, N01–N21, END (see "Renders"). Not rendered: N22–N25. Not joined.
+`PUBLISH.md` is a draft written before the join (section 1 and the chapter times are open).
 
 ## Done
 
@@ -47,10 +48,20 @@ Turn 5 (8 Dec 2026):
 - Rendered and looked at on frame sheets: N12, N13, N14, N15. All four kept and on Drive.
 - `tools/fs.sh <clip> <name>`: the frame sheet of a rendered clip in one command.
 
+Turn 6 (8 Dec 2026):
+- Pictures 049–058 made and looked at. In 049 (a monk holding out a wrapped book) two wall hangings showed a small seated figure;
+  both were blurred to dark cloth (`out/old/049_first.jpg` is the first version; the zip B06 holds the corrected one).
+- Rendered and looked at on frame sheets: N16–N21. Three were rendered a second time after their sheets:
+  N16 (one caption stood on three lines and climbed into the plate; it is now set smaller: `SMALLCAP` in `film/gen.mjs`),
+  N19 (the chapter card said "1981–1988"; the three studies are of 1983, 1985 and 1988, so it now says "1983–1988"),
+  N20 (the head of the comparison table ran into the second column; shortened).
+- `tools/caplines.mjs`: lists every caption that stands on more than two lines (one in 691; fixed).
+- `PUBLISH.md` drafted (upload settings, description, what to check before publishing, the series-log table).
+
 ## Not done
 
-- Pictures 049–067 (19; ten a turn; `python3 tools/next.py 10`).
-- Render N16–N25 (N16 needs 049); join; decide on a re-encode (clips are about 5 Mbit/s, `--crf 18` in `tools/render.sh`:
+- Pictures 059–067 (9; `python3 tools/next.py 10`).
+- Render N22–N25; run `node tools/caplines.mjs` and `node tools/lint_empty.mjs` once more; join; decide on a re-encode (clips are about 5 Mbit/s, `--crf 18` in `tools/render.sh`:
   about 1.2 GB for the film); relay to Drive; `PUBLISH.md`; PR #1 section; `SERIES_LOG.md` row revised.
 - Every point once listed as unchecked has now been compared with at least one reference page (`FACT_SHEET.md`, third and fourth
   check). Reference pages are not the sources: only Notovitch's text, Müller 1894 and Douglas 1896 were read themselves.
@@ -59,7 +70,7 @@ Turn 5 (8 Dec 2026):
 
 1. `git fetch -q origin arena/d486087a-hyperframes && git reset -q --hard FETCH_HEAD`
 2. `bash projects/nk-ep23-hitler/tools/setup.sh` (toolchain; then `. /tmp/hfenv.sh`)
-3. Download from Drive (table below) into `google_drive/`: the narration zip, the picture zips (B01 v2, B02, B03, B04, B05, R1) and
+3. Download from Drive (table below) into `google_drive/`: the narration zip, the picture zips (B01 v2, B02, B03, B04, B05, B06, R1) and
    the rendered clips. `bash tools/restore.sh` unpacks the `EP33_B*` zips and then the `EP33_R*` zips into
    `google_drive/ep33_pics/raw/` (so the remade 021 of R1 lands over the faulty one of B03), links `out/raw` and rebuilds `out/img`.
    Unzip the narration into `narration/`; move the clips to `out/renders/<clip>.mp4`.
@@ -80,6 +91,7 @@ Turn 5 (8 Dec 2026):
 | `EP33_B03_images_021-029.zip` (021 is the faulty first version) | `1h9rlva82uOeh3TUdMYJcVEhTYLkdSR_-` | 2,248,280 |
 | `EP33_B04_images_030-038.zip` | `1nSfGvSZOAIRqpNhcQnOjg3ouUySFPyeb` | 1,840,898 |
 | `EP33_B05_images_039-048.zip` | `13s16i0BdO6P0qtZTpwGTgknvB0aaUJa7` | 2,052,055 |
+| `EP33_B06_images_049-058.zip` (049 with the wall hangings blurred) | `15sDmxnd06mKAaAB_4PTFOLoML0iSw_fT` | 1,945,635 |
 | `EP33_R1_images_021.zip` (the second 021; unpack after B03) | `1AQJBAwvqFAHkMhnF4wabSJFDZvrwSOt3` | 196,790 |
 | `EP33_clip_TITLE.mp4` (9.0 s) | `1xc226kWIfxUX8RpFlv2drWp61YeWIEBy` | 1,531,931 |
 | `EP33_clip_N01.mp4` (69.1 s) | `17E-4F0WfqYtekOSdHOycFl0BSW7-tYnP` | 38,997,191 |
@@ -98,6 +110,12 @@ Turn 5 (8 Dec 2026):
 | `EP33_clip_N13.mp4` (92.9 s) | `105GSgy-nK8SZPxoGNl76vU02YPNkdoHq` | 21,729,082 |
 | `EP33_clip_N14.mp4` (83.7 s) | `1yC2Vx48k7iO6uAMfnXtLUm4UtVoP29Is` | 26,098,746 |
 | `EP33_clip_N15.mp4` (86.1 s) | `1TcgaN2Y_UXY2yqoSpHyjB-sI_voAkOjO` | 14,880,001 |
+| `EP33_clip_N16_v2.mp4` (79.2 s; second render) | `1kjcmodh8WF_5kjWg5z7jOtyMyx1DuNSS` | 22,781,788 |
+| `EP33_clip_N17.mp4` (78.8 s) | `196GpCUkBTtAQuka8505EWi3FFa6yqjRd` | 31,176,556 |
+| `EP33_clip_N18.mp4` (86.2 s) | `17ksE3oxhKRDYcMZFrKwYnx0vkzgeqsxL` | 18,578,909 |
+| `EP33_clip_N19_v2.mp4` (94.8 s; second render) | `1QYN0ivooCp0R-wIRJ2HyTroo1XmMKn9B` | 19,348,881 |
+| `EP33_clip_N20_v2.mp4` (57.3 s; second render) | `1W0dXmT1AQoEWQMGSXKQFWig6FXt6MYc7` | 20,416,937 |
+| `EP33_clip_N21.mp4` (77.5 s) | `1cL6-XE1dqXHHXRFDXfCXhrEX3qzXzUND` | 14,683,610 |
 | `EP33_clip_END.mp4` (13.0 s) | `1QzpgrTZjuOlxKOC29BMIZXcaU3lINLfL` | 1,160,323 |
 
 ## Renders: what the frame sheets showed
@@ -137,5 +155,19 @@ Turn 5 (8 Dec 2026):
   what his book says, the monk at the shelves (045, from behind), the title page, the "3 questions" card. Kept.
 - N15: the three questions put to the swami's book (question and answer plate), 244 against 224 over picture 046, the two sides
   (doubters, believers) side by side, the two things that can be said for certain. Kept.
+- N16: the fifth book on the shelf, what Roerich writes, his title page ("heard people talk; did not read the manuscript"; "at the
+  monastery, at first a complete denial"), the line 1894 → 1925 with "30 years", the lama's words of 1895 from Douglas, picture 049
+  with the "0" card (nobody says he read them). First render: one caption on three lines over the plate; rendered again.
+- N17: chapter card with six books, the palm-leaf bundles (050), the king's ride (051, riders from behind), the passage (marked
+  summary), what follows in the same part (Muhammad, the Mughal emperors, British rule: named only), the scholars' dating, the
+  press (053) with the "Isa Masih" card, the two cards "a witness? when?". Kept.
+- N18: the sixth book, the plate of three stories sewn into one, the two unrelated stories side by side, what came after 1983,
+  the bookshop (055, plain covers), the whole shelf, the line AD 30 → 1894 "1,800 years: the shelf is empty". Kept.
+- N19: chapter card "three tests", the three scholars, the list of tests, 40–70 years against 1,860, who wrote in the gap, Egypt
+  against India, the silence on the Indian side. First render: the card said "1981–1988"; corrected and rendered again.
+- N20: "test 2" card, the jar (057) with the 1945 card, where the Nag Hammadi books are today, the comparison table, who has to
+  show the book. First render: the table head touched the second column; shortened and rendered again.
+- N21: "test 3" card, the three things that do not fit (a "Jain god"; a Pali original at Lhasa, with "mainly from Sanskrit" on
+  the plate; the style), the three tests failed, and what historians conclude. Kept.
 - Size: the five clips run at about 5 Mbit/s (EP32: 2.8). A 33-minute film at this rate is about 1.2 GB; decide at the join
   whether to re-encode before the relay.
