@@ -372,7 +372,7 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
 }
 
 // Captions that would wrap to three lines at 52 px (seen on rendered frames or stills): set in 45 px.
-const SMALLCAP = {};
+const SMALLCAP = { N16: ["c20"] }; // captions that would stand on three lines at full size (node tools/caplines.mjs)
 const args = process.argv.slice(2);
 if (args.length) {
   const to = args.includes("--to") ? Number(args[args.indexOf("--to") + 1]) : null;
