@@ -18,6 +18,7 @@ Turn 1 (9 Dec 2026):
 - `script/fx_table.mjs` for all eight clips (32 plates); every plate seen on stills (`tools/platestill.mjs`) and corrected;
   `tools/lint_empty.mjs` and `tools/caplines.mjs` clean.
 - Shot list: 20 rows (`shots/shots.txt`, `SHOTLIST.md`). Pictures 001–010 made, looked at on the sheet, uploaded.
+- Rendered and looked at on frame sheets: TITLE (9 s), N01 (75.5 s), N02 (91.6 s), N03 (62.0 s), END (12 s). On Drive.
 - Row 34 in `projects/SERIES_LOG.md`.
 
 ## To do
@@ -31,8 +32,8 @@ Turn 1 (9 Dec 2026):
 
 1. `git fetch origin arena/d486087a-hyperframes && git reset --hard FETCH_HEAD`; `bash tools/setup.sh` (as a background process).
 2. Download from the Drive folder into `<repo>/google_drive/`: `EP34_narration.zip`, every `EP34_B*_images_*.zip`,
-   `EP34_renders_*.zip`.
-3. `unzip -o ../../google_drive/EP34_narration.zip -d narration/`; `bash tools/restore.sh`; unzip the renders into `out/renders/`.
+   every `EP34_clip_<name>.mp4` (save as `out/renders/<name>.mp4`).
+3. `unzip -o ../../google_drive/EP34_narration.zip -d narration/`; `bash tools/restore.sh`.
 4. `node script/build.mjs && /tmp/nkvenv/bin/python script/align.py`; `node film/gen.mjs <clip>`.
 
 ## Drive
@@ -43,3 +44,8 @@ Folder `EP34_Katchatheevu`: `1Po6CLiyWE652yM-odyLnBCcD-P6BHChM`
 |---|---|
 | `EP34_narration.zip` (N01–N08, END) | `1vPh7diR2qZnHi0PYQcWWlm0npcyNQ76P` |
 | `EP34_B01_images_001-010.zip` | `1WcN7RuXjPNkseodfa-m3CRomAmi6ufNT` |
+| `EP34_clip_TITLE.mp4` | `1_q6V4YI-uMWwZs8-DvPPKTV1ifLeXYr4` |
+| `EP34_clip_N01.mp4` | `1EaYRRkwmkh9Wkiqq07SMXrjXypmMgMkV` |
+| `EP34_clip_N02.mp4` | `15iQ3SO4oCDenxIiEq0DOPbjdsy8rI02x` |
+| `EP34_clip_N03.mp4` | `1Yms6aMWYpAxhkqpseGpycxDG0ohv6AuD` |
+| `EP34_clip_END.mp4` | `1ZpJHZ1ysIWAnwZrRI1F0_je-8TrQKPRb` |

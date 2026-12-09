@@ -176,7 +176,7 @@ export function build(cid, opt = {}) {
   let cardCss = "", cardHtml = "", cardJs = "";
   if (hasCard) {
     const PC = "#d9a441", CH = CLIPS.filter((c) => c.title), no = CH.indexOf(clip) + 1, lit = LIT[clip.id] || [], outside = clip.art === -1;
-    const S = sheetHtml("k-sh", { x: 210, y: 160, w: 700, rh: 62, lit, read: outside ? 7 : undefined, out: outside ? "இந்தப் பகுதி: தாளுக்கு வெளியே" : "" }), tl_ = [...clip.title].length;
+    const S = sheetHtml("k-sh", { x: 160, y: 160, w: 800, rh: 62, lit, read: outside ? 7 : undefined, out: outside ? "இந்தப் பகுதி: தாளுக்கு வெளியே" : "" }), tl_ = [...clip.title].length;
     cardCss = `    ${FONTS.serifTa}
     ${FONTS.sansTa}
     ${FONTS.oswald}
@@ -184,10 +184,10 @@ ${SHEET_CSS}
     #k-card { position: absolute; inset: 0; z-index: 80; }
     #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, #173a46 0%, #0c222b 55%, #050f14 90%); }
     #k-all { position: absolute; inset: 0; }
-    #k-no { position: absolute; left: 990px; top: 300px; width: 760px; font: 600 30px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 3px; color: ${PC}; white-space: nowrap; opacity: 0; }
-    #k-title { position: absolute; left: 990px; top: 366px; width: 760px; font: 700 ${tl_ <= 16 ? 84 : 72}px/1.35 "NK Serif Tamil", serif; color: #f3ead6; text-wrap: balance; opacity: 0; }
-    #k-rule { position: absolute; left: 990px; top: 640px; width: 420px; height: 3px; background: ${PC}; transform-origin: 0% 50%; }
-    #k-stamp { position: absolute; left: 990px; top: 660px; width: 760px; font: 600 38px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }`;
+    #k-no { position: absolute; left: 1040px; top: 300px; width: 730px; font: 600 30px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 3px; color: ${PC}; white-space: nowrap; opacity: 0; }
+    #k-title { position: absolute; left: 1040px; top: 366px; width: 730px; font: 700 ${tl_ <= 16 ? 84 : 72}px/1.35 "NK Serif Tamil", serif; color: #f3ead6; text-wrap: balance; opacity: 0; }
+    #k-rule { position: absolute; left: 1040px; top: 640px; width: 420px; height: 3px; background: ${PC}; transform-origin: 0% 50%; }
+    #k-stamp { position: absolute; left: 1040px; top: 660px; width: 730px; font: 600 38px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }`;
     cardHtml = `    <div id="k-card" class="clip" data-start="0" data-duration="${r(CARD + 0.5)}" data-track-index="4" data-layout-allow-overflow>
       <div id="k-bg"></div>
       <div id="k-all">
