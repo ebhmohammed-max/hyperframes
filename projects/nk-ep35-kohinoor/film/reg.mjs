@@ -228,8 +228,8 @@ const cpn = (s) => [...s].length;
 const wem = (s, ta = 0.68) => [...s].reduce((a, ch) => a + (/[\u0B80-\u0BFF]/.test(ch) ? ta : ch === " " ? 0.3 : 0.5), 0); // rough width in em: Tamil code points and the rest
 const fitpx = (s, w, max, ta) => Math.max(15, Math.min(max, Math.floor(w / Math.max(wem(s, ta), 0.5))));
 /** The ledger at (x, y), w wide, rows of rh px. lit = the row being read (marked; its cells after the year start hidden);
- *  done = rows before this index stand complete (default: lit, or all). chips = [[row, col, text, colour], …] name tags inside a cell. */
-export function ledgerHtml(id, { x, y, w, rh = 62, lit = null, done = lit ?? ROWS.length, chips = [], hide = [], names = [] }) {
+ *  done = rows before this index stand complete (default: lit, or all). chips = [[row, col, text, colour], …] name tags inside a cell; sizes = [[row, col, px], …] sets a cell's font size by hand (the width estimate is by code point and is too small for wide letters next to a long tag). */
+export function ledgerHtml(id, { x, y, w, rh = 62, lit = null, done = lit ?? ROWS.length, chips = [], hide = [], names = [], sizes = [] }) {
   const sc = rh / 62, f = (n) => round(n * sc), hh = f(56), H = hh + rh * ROWS.length + f(14), X = [0]; COLS.forEach(([, fr]) => X.push(X.at(-1) + fr * w));
   const pad = f(22), chipFs = f(18);
   let html = `<div id="${id}" class="lg-p" style="left:${x}px;top:${y}px;width:${w}px;height:${H}px">`;
@@ -241,7 +241,7 @@ export function ledgerHtml(id, { x, y, w, rh = 62, lit = null, done = lit ?? ROW
     html += `<div id="${id}-r${i}" class="lg-r${R.kind === "pencil" ? " lg-pen" : ""}" style="top:${top}px;height:${rh}px">${on ? `<div id="${id}-h${i}" class="lg-h"></div>` : ""}<div id="${id}-u${i}" class="lg-u" style="left:${round(X[3] + 6)}px;width:${round(X[4] - X[3] - 14)}px"></div>`;
     R.c.forEach((s, j) => {
       const cw = X[j + 1] - X[j], chip = chips.map((c, n) => [c, n]).filter(([c]) => c[0] === i && c[1] === j), chipW = chip.reduce((a, [c]) => a + wem(c[2], 0.62) * chipFs + 30, 0);
-      const fs = fitpx(s, cw - pad - 12 - chipW, f(j === 0 ? 32 : 31), j === 3 ? 0.86 : chipW ? 0.73 : 0.7), named = names.includes(i) && j < 3, vis = j === 0 ? (full || on || named ? 1 : 0.45) : (full || named) && !hide.some(([a, b]) => a === i && b === j) ? 1 : 0;
+      const fs = sizes.find(([a, b]) => a === i && b === j)?.[2] ?? fitpx(s, cw - pad - 12 - chipW, f(j === 0 ? 32 : 31), j === 3 ? 0.86 : chipW ? 0.73 : 0.7), named = names.includes(i) && j < 3, vis = j === 0 ? (full || on || named ? 1 : 0.45) : (full || named) && !hide.some(([a, b]) => a === i && b === j) ? 1 : 0;
       html += `<div id="${id}-c${i}${j}" class="lg-c${j === 0 ? " lg-y" : j === 3 ? " lg-how" : ""}" style="left:${round(X[j])}px;width:${round(cw)}px;padding-left:${pad}px;box-sizing:border-box;font-size:${fs}px;opacity:${vis}">${esc(s)}` +
         chip.map(([c, n]) => `<span id="${id}-k${n}" class="lg-chip" style="font-size:${chipFs}px;background:${COL(c[3] || RED)}">${esc(c[2])}</span>`).join("") + `</div>`;
     });
@@ -282,7 +282,7 @@ const B = {
   ledger(id, [S], T, a0) {
     const at = (t, k = 0) => (Array.isArray(t) ? T(t[0], t[1]) + k : T(t, k));
     const cells = (S.cells || []).map(([i, j, t, k = 0]) => [i, j, at(t, k)]), chips = S.chips || [], pulse = (S.pulse || []).map(([i, t, k = 0]) => [i, at(t, k)]);
-    const G = ledgerHtml(id + "-lg", { x: 44, y: 94, w: 1552, rh: 66, lit: S.lit ?? null, done: S.done, names: S.names || [], chips, hide: (S.hide || []).concat(cells.map(([i, j]) => [i, j])) });
+    const G = ledgerHtml(id + "-lg", { x: 44, y: 94, w: 1552, rh: 66, lit: S.lit ?? null, done: S.done, names: S.names || [], sizes: S.sizes || [], chips, hide: (S.hide || []).concat(cells.map(([i, j]) => [i, j])) });
     const chipT = chips.map(([, , , , t, k = 0]) => at(t, k));
     return { head: S.head || "பதிவேடு · கோஹினூர்", note: S.note ?? "எங்கள் வரைவு · எங்கள் சுருக்கம்", html: G.html, js: ledgerJs(G, S.lit ?? null, a0 + 0.1, { tl: a0 + 0.8, cells, chips: chipT, pulse, col: S.col ? at(...[].concat(S.col)) : null }),
       snd: [...cells.map(([, j, t]) => [j === 3 ? "key-press" : "click-soft", t, 0.2]), ...chipT.map((t) => ["pop", t, 0.12]), ...pulse.map(([, t]) => ["click-soft", t, 0.22])] };
