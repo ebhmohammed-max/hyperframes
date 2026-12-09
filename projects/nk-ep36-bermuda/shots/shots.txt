@@ -1,0 +1,19 @@
+# EP36 shot list source. clip|line (0-based)|name|look|subject.  Looks and cast: shots/expand.py ({AVENGER}, {TUDOR}, {COLLIER}).
+# Rules of this film: no real person's face (people are hands, sleeves, backs or far shapes, never portraits); no crash, no explosion
+# at close range, no bodies; nothing supernatural (an ordinary sea, ordinary weather); no writing and no map in any picture (the
+# triangle, the pins and the routes are drawn in code).
+# Rows are only ever added at the end of the file: the running number of a picture is its row number.
+# N01 opening: draw the triangle
+N01|0|blank_chart_paper_pencil_ruler_dividers|X|a large blank sheet of pale blue-grey chart paper spread on a dark wooden chart table, completely empty, on it a long wooden ruler, a sharpened pencil, a pair of brass dividers and a small brass magnetic compass, a brass desk lamp at the side
+N01|2|empty_ocean_under_flat_haze|P|the open Atlantic Ocean seen from just above the water on a still day, a long slow glassy swell, a pale flat haze so that the horizon can hardly be told from the sky, no ship, no land, no bird, nothing on the water
+N01|3|librarian_from_behind_at_microfilm_reader|S|a university library reading room in the early 1970s, a man in a short-sleeved shirt seen from behind sitting at a microfilm reading machine whose screen glows blank white, beside him a trolley stacked with large bound volumes of old newspapers with plain cloth spines and a tray of small microfilm boxes, steel shelves in the background
+# N02 who drew the line
+N02|0|rotary_press_blank_newsprint_running|S|the press hall of an American newspaper in 1950, wide webs of blank white newsprint running at speed through a tall black rotary printing press, the paper blurred by motion, two pressmen in caps and aprons far away seen from behind, hanging lamps
+N02|2|writers_desk_typewriter_blank_sheet_1960s|X|a writer's desk of the 1960s at night, a portable typewriter with a blank white sheet in the roller, a stack of blank typed-paper sheets turned face down, a pipe in an ashtray, a cup of coffee, a rolled-up paper tube and a pair of reading glasses, a desk lamp with a green shade
+# N03 pin 1: Flight 19
+N03|0|five_avengers_on_the_apron|S|five {AVENGER} standing in a row with wings unfolded on the concrete apron of a naval air station in Florida in 1945, palm trees and a low wooden control tower behind, ground crew in overalls small and far away with their backs turned, bright early afternoon sun, short shadows
+N03|1|formation_over_clear_shoals|P|seen from above and behind, five {AVENGER} flying in a loose V formation low over a clear turquoise sea with pale sandbanks, shoals and a few small low sandy islands, fine weather, a few small white clouds
+N03|3|gloved_hand_taps_cockpit_compass|H|inside the cockpit of a 1945 navy aircraft, a pilot's hand in a leather glove tapping the glass of a round magnetic compass set at the top of the instrument panel, the other gloved hand on the control stick, the dial faces blurred and unreadable, through the canopy a chain of small low broken islands in a hazy sea far below
+# N04 the search aircraft, the board
+N04|1|five_aircraft_at_dusk_over_rough_sea|P|five small dark propeller aircraft seen far away as silhouettes flying low and close together over a rough dark grey sea at dusk, heavy rain clouds above, a last thin band of orange light on the horizon, rain squalls slanting down in the distance, whitecaps
+N04|3|tanker_crew_see_glow_on_night_horizon|S|night on the open deck of an oil tanker in 1945, two crewmen in oilskins and woollen caps standing at the rail seen from behind, far away on the black horizon a small orange glow of fire reflected on the low clouds and on the sea, the ship's pipes and valves in the foreground lit by one dim deck lamp
