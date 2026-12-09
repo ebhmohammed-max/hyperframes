@@ -1,7 +1,7 @@
 # EP35 outline · கோஹினூர்
 
 **Asked for:** the Koh-i-Noor diamond, 8–12 minutes. **Script:** 8 clips, 44 lines, 1,006 words; voice 526.9 s; with title (9 s)
-and end card (12 s) about 9 min 30 s.
+and end card (12 s) the film is 9 min 45 s.
 
 ## The form: a ledger of handovers
 
