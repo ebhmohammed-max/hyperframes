@@ -269,12 +269,12 @@ const B = {
     const o = stage(id, merc(-68, 52, 11.5, 900, 556, id, 10), 44, 92), pins = {};
     for (const [n, p] of Object.entries(S.pins || {})) pins[n] = { ...p, at: p.at != null ? at(p.at) : undefined, mark: p.mark != null ? at(p.mark) : undefined, way: p.way == null || p.way === true ? p.way : at(p.way) };
     triMap(o, { t0: a0, tri: S.tri === undefined ? 0 : S.tri === null ? null : at(S.tri), corners: S.corners ? S.corners.map(at) : null, pins });
-    if (S.out != null) { const t = at(S.out); o.lab("out", PINS[3].ll, "முக்கோணத்துக்கு வெளியே", t, -150, 22, `font-size:22px;color:${K.red}`); o.snd.push(["click-soft", t, 0.25]); }
+    if (S.out != null) { const t = at(S.out); o.lab("out", PINS[3].ll, "வெளியே", t, 24, -16, `font-size:22px;color:${K.red}`); o.snd.push(["click-soft", t, 0.25]); }
     if (S.storm != null) { const t = at(S.storm); o.ring("st", VCAPE, t, 20, K.red); o.lab("stl", VCAPE, "புயல் · 10 மார்ச்", t + 0.1, 30, -16, `font-size:22px;color:${K.red}`); o.snd.push(["click-soft", t, 0.25]); }
     let leg = "";
     if (S.legend != null) { leg = LEGEND(id + "-leg", 56, 610); o.js += show(`#${id}-leg`, S.legend === true ? a0 + 0.5 : at(S.legend), "", "", 0.4); }
     const Pn = panel(id, S.items || [], T, 990, 606, 110, 640);
-    return { head: S.head || "வரைபடம் · ஐந்து ஊசி", note: S.note ?? (Object.keys(S.pins || {}).length ? "ஊசி: பதிவில் உள்ள கடைசி இடம் · முனைகள்: காடிஸ், 1964" : "கரைகள்: Natural Earth · முக்கோணம்: காடிஸ் சொன்ன முனைகள் (1964)"), html: o.out() + leg + Pn.html, js: o.js + Pn.js, snd: [...o.snd, ...Pn.snd] };
+    return { head: S.head || "வரைபடம் · ஐந்து ஊசி", note: S.note ?? (Object.keys(S.pins || {}).length ? "ஊசி: பதிவில் உள்ள கடைசி இடம் · முனைகள்: காடிஸ், 1964" : "கரைகள்: Natural Earth · முனைகள்: காடிஸ், 1964"), html: o.out() + leg + Pn.html, js: o.js + Pn.js, snd: [...o.snd, ...Pn.snd] };
   },
 
   // ── Flight 19, close view (Florida and the Bahamas). args: [{ head, note, show: { plan, think, real, turn, fix, mar, fire }, items }]

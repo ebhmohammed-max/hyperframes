@@ -99,7 +99,7 @@ report on the DC-3 themselves. Quotations from them are as Wikipedia gives them,
 - **Pins 1, 4 and 5 fall on or just outside the drawn line near the Miami corner** (pin 1 and pin 5 north of the
   Miami–Bermuda side, pin 4 just south of the Miami–San Juan side). The narration says only of pin 3 that it is outside,
   because only that one is far outside by any writer's triangle. The plates that count the pins (N06 line 3, N08 line 0) say
-  in their note: "pins 1, 4, 5: at the edge of the line · pin 3: more than 500 km outside".
+  in their note: "pins 1, 4, 5: at the edge of the line · pin 3: far outside".
 - Dashed strokes are great-circle lines between places ("from here to there"), not tracks flown or sailed.
 - Flight 19 close view: the planned course is from the Navy's exercise as Wikipedia gives it (091° for 123 nautical miles
   with the bombing run on the way, 346° for 73, 241° for 120). The marks "where he thought he was" (Florida Keys) and "where
