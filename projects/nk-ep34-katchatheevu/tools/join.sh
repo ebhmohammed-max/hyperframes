@@ -1,6 +1,6 @@
 #!/bin/bash
 # Join every rendered clip, in film order, into one file: out/final/EP34_Katchatheevu_FULL_1080p.mp4
-#   bash tools/join.sh            (needs all 27 clips in out/renders/: N01, TITLE, N02 … N25, END; the title follows the opening)
+#   bash tools/join.sh            (needs all 10 clips in out/renders/: N01, TITLE, N02 … N08, END; the title follows the opening)
 # The picture is not encoded again (stream copy). The sound gets ONE gain for the whole film (tools/gain.txt, dB; measured for
 # this film on 8 Dec 2026: the clips sat at about -17 LUFS, +3.0 dB with the limiter gave -14.0, true peak -1.6 dBFS) and a peak limiter, then AAC 192k.
 set -e
