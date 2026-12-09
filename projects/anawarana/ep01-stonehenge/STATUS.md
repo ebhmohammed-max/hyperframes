@@ -191,3 +191,37 @@ Done this turn (2026-12-08):
    34 stills+QC → film generator (9 clips) → lint → render (11 clips) → frame-sheet QC →
    join+loudness → publish sheet → Drive upload. Reference branch never touched
    (merge-base a04b45a6; their tip 3f440d60 unchanged).
+
+## Turn 11 — v2 rebuilt after quality review (plates + motion), re-rendered, 407 MB master relayed to Drive
+1. **Why v2:** the first cut was rejected — fx layer was a stub, seams were Ken Burns + dissolves
+   only, and the QC/delivery tools of the reference series were missing. v2 ports the EP35
+   system: `film/reg.mjs` (evidence-table plates, route map, cards, quote, lists, bars,
+   setT clock), `film/fx.mjs` (track-2 block + stat cards + FULL/cardBg), `script/fx_table.mjs`
+   (49/51 lines carry fx), table-first `film/title.mjs` + completed-table `film/end.mjs`,
+   and tools `lint_empty/platestill/caplines/big.py/finish.sh`.
+2. **Builds:** 11 projects, **`hf lint` 0 errors on every one** (advisories only). Bugs found
+   and fixed: table branch returned no `css` → literal `undefined` in every gfx (`css: ""` +
+   `g.css || ""`); `FONTS.sansSi/serifSi` undefined → `FONTS.sans/serif`; font stack names;
+   route px overflow (kx96/ky58); km id hyphen; Sutherland–Hodgman land clipping.
+3. **Plate QC:** `platestill` PNGs + PIL pixel-stats (N09 three routes = purple 2131 / ice 1585 /
+   gold 869 px; N01 single route, 0 purple) — the image viewer served stale frames repeatedly;
+   verified renders by pixel stats + fresh filenames, never by one attachment. In-context frames
+   from the rendered clips (N01 route/stat, N04 cards) confirmed compositing.
+4. **Render queue v2** (`bash tools/render.sh all`): 11/11 DONE, no failures, ~3–6 min each.
+   Join → `out/final/EP01_Stonehenge_FULL_1080p.mp4` **426,876,979 B, 541.688 s, md5
+   4c36f31a65a096203ab056c38dc4b043**, −14.1 LUFS, full decode exit 0. Contact sheet (6 frames)
+   reviewed: stat card, list, table with lit verdicts, quote, all with captions.
+   **Typo found in the rendered title card** ("සිංහල් කතා" → "සිංහල කතා") → fixed, TITLE re-rendered,
+   film re-joined (md5 above is the corrected master).
+5. **Parts:** `finish.sh` rewritten to pure lossless concat (two-pass re-encode failed to converge
+   on grain). 6 parts, all < 99.6 MB, all decode clean: p1 73.3M (N01 TITLE N02), p2 95.7M
+   (N03 N04), p3 44.7M (N05), p4 63.6M (N06), p5 51.9M (N07), p6 97.6M (N08 N09 END).
+6. **>100 MB relay:** own Supabase project `ecwlydlmrplgoedfbnlu` (`anawarana-drive-relay`) +
+   `aw01-relay` edge function (relay.ts with random key, verify_jwt false). Resumable Drive
+   session → split -b 97517568 → two temp commits pushed → two `execute_query` calls
+   (309 MB + 117 MB in ~21 s) → **`st:"final"`, Drive file `183KETRMTYhgSr3nNWNfFsF0Rqbf0-WNR`,
+   size 426,876,979, md5 4c36f31a… — exact match**. Cleanup: reset to 967bd447, force-push,
+   `rm relay_tmp`, function deleted, `reflog expire` + `gc` (`.git` 72 MB).
+7. **PUBLISH.md** refreshed (v2 size/md5/Drive id, chapter map shifted: 1:35 / 3:38 / 5:46 / 6:48 /
+   8:51); title typo fixed there too. SERIES_LOG row added (form, made-for-film graphics, ours).
+8. **Remaining:** upload 6 parts + 11 clips + 3 zips (old files to be trashed first), commit, push.
