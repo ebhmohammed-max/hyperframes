@@ -119,7 +119,20 @@ Done this turn (2026-12-08):
    data + verdict graphics), film/title.mjs + end.mjs, tools/render.sh + join.sh, 4 remaining
    stills (031–034).
 
-## Next steps (turn 7 continued)
+## Turn 7 — all stills done, fonts + helper library (done)
+
+1. **Stills 031–034 generated → 34/34 complete.** QC: 034 dusk hero and 032 rope still life
+   verified after aggressive-looking but correct autocrops (flat dark margins only). Total
+   autocropped: 15 of 34. All stills reviewed at least by spot-check; hero shots fully checked.
+2. **Fonts**: @fontsource Noto Sans Sinhala (400/500/600/700) + Noto Serif Sinhala (400/700),
+   sinhala + latin subsets as woff2 → shared/fonts/; Oswald-VF.ttf copied from reference.
+   Unicode-ranges captured from fontsource CSS (SIN: U+0964-0965,U+0D81-0DF4,…; LAT: ASCII+…).
+3. **film/land50.json** (299 KB world coastline, 50 m) extracted read-only from reference —
+   base for the route maps (Preseli→Salisbury, Scotland→Salisbury).
+4. **film/lib.mjs written & loads**: r/esc/rng/scene/index/buildShots/sfx/grain/FONTS —
+   Sinhala font faces with unicode-ranges, lang="si", our family names (AW Sans/AW Serif/AW Oswald).
+
+## Next steps (turn 8)
 1. **Shots & pictures** — shots.txt (append-only, one line per shot: clip, span, kind, prompt)
    → expand.py → prompts.json → generated stills (10 per turn max), reviewed on stills.py
    before any video. Full-bleed 16:9, no writing/faces/watermarks (picture rules in OUTLINE.md).
