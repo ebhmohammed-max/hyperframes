@@ -177,3 +177,17 @@ Done this turn (2026-12-08):
    all decode clean) because upload_file caps at 100 MB; zips EP01_images_001-017/018-034
    (34 stills), EP01_narration.zip (9 mp3). Next: upload clips + parts + zips to
    Anawarana_Sinhala/EP01_Stonehenge (1NkU7ngajc3Y-KE-YieZ1vG9sD_6VsfQd), commit, push.
+
+## Turn 10 — published to Drive (deliverables complete)
+1. **All 20 deliverables uploaded and size-verified** in `Anawarana_Sinhala/EP01_Stonehenge`
+   (folder 1NkU7ngajc3Y-KE-YieZ1vG9sD_6VsfQd): 11 clips (EP01_clip_N01…N09, TITLE, END),
+   FULL p1–p6 (keyframe-aligned lossless split of the 447 MB master; Arena upload_file caps at
+   100 MB), EP01_images_001-017/018-034.zip (34 stills), EP01_narration.zip (9 mp3).
+   Drive reports the same byte sizes as the files here for all 20.
+2. **Final master**: `out/final/EP01_Stonehenge_FULL_1080p.mp4` — 468,448,254 B, 541.688 s
+   (9:02), 16,250 frames, −14.1 LUFS / −2.0 dBTP, md5 29e410255a2fbe9ac6bc7629a8a80c46.
+   This is the file for YouTube; PUBLISH.md has settings, description, chapter timestamps.
+3. Pipeline complete end-to-end: fact-check → outline → script+align → narration (voice-00) →
+   34 stills+QC → film generator (9 clips) → lint → render (11 clips) → frame-sheet QC →
+   join+loudness → publish sheet → Drive upload. Reference branch never touched
+   (merge-base a04b45a6; their tip 3f440d60 unchanged).
