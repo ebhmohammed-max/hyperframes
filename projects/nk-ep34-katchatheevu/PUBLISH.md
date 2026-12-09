@@ -1,7 +1,7 @@
 # EP34 publish sheet
 
 **கச்சத்தீவு · ஒரு ஒப்பந்தம், எட்டு விதி · விதி விதியா படிப்போம்** (Katchatheevu · one agreement, eight articles · read article
-by article) · நிலவன் கதைகள் · 1920×1080, 30 fps · @@LEN@@
+by article) · நிலவன் கதைகள் · 1920×1080, 30 fps · 10 min 32 s
 
 Topic as given: "Katchatheevu", 8–12 minutes. The film does not say whose island it is. It reads the agreement that India and Sri
 Lanka signed on 26 and 28 June 1974, in the paper's own order (preamble, Articles 1 to 8), and under each article says what the
@@ -14,15 +14,15 @@ press reports: `FACT_SHEET.md`.
 
 ## 1. The film file
 
-`EP34_Katchatheevu_FULL_1080p.mp4`: @@MB@@ MB (@@BYTES@@ bytes), @@SECS@@ s (@@LEN@@), md5 `@@MD5@@`.
-**On Drive, in the folder `EP34_Katchatheevu`: https://drive.google.com/file/d/@@FILMID@@/view**
-@@DRIVECHECK@@ This is the file to upload to YouTube.
+`EP34_Katchatheevu_FULL_1080p.mp4`: 310 MB (310,231,493 bytes), 631.7 s (10 min 32 s), md5 `0c87967e1bbdad83f92607c7bb3ca30d`.
+**On Drive, in the folder `EP34_Katchatheevu`: https://drive.google.com/file/d/1-rpGL71w8y0akcoFqLARPjoBzv1mGI0I/view**
+Drive reports the same size and md5 as the file made here. This is the file to upload to YouTube.
 
 It is the ten rendered clips joined in film order (N01, TITLE, N02 … N08, END) with `tools/join.sh`. The picture is not encoded
-again (H.264, 1920×1080, 30 fps, about @@MBIT@@ Mbit/s, @@FRAMES@@ frames). The sound has one gain for the whole film
-(+@@GAIN@@ dB) and a peak limiter, AAC, and measures @@LUFS@@ LUFS, true peak @@TP@@ dBFS.
+again (H.264, 1920×1080, 30 fps, about 3.9 Mbit/s, 18,949 frames). The sound has one gain for the whole film
+(+3.0 dB) and a peak limiter, AAC, and measures -14.0 LUFS, true peak -2.1 dBFS.
 
-What was checked on the joined file: @@JOINCHECK@@ What was checked before the join: every clip on a sheet of twelve frames, and
+What was checked on the joined file: it decodes from the first frame to the last without an error; twelve frames taken at the opening, the title, two seconds after each of the seven chapter times below, the last picture and the end card show the seven sheet cards in order (the sheet fills from the preamble to Article 8) and the end card. What was checked before the join: every clip on a sheet of twelve frames, and
 every one of the 32 plates on a still. **What was not done: nobody has watched the film from beginning to end, and nobody has
 listened to the narration.**
 
@@ -51,7 +51,14 @@ narration in one.
 திரையில ஒவ்வொரு வாக்கியத்துக்கும் மேல அது எந்த வகைன்னு ஒரு குறி இருக்கு: ஒப்பந்தத்தில் உள்ளது · பதிவான உண்மை · ஒரு தரப்பின் நிலை · பத்திரிகை செய்தி · எங்க வாசிப்பு.
 
 அத்தியாயங்கள்
-@@CHAPTERS@@
+0:00 தொடக்கம்: திருவிழா படகுகள்
+1:24 1 · ஒரு தீவு, ரெண்டு கணக்கு (முன்னுரை)
+2:56 2 · ஆறு புள்ளி, ஒரு கோடு (விதி 1–3)
+3:58 3 · ஒரு விதி, மூணு வாசிப்பு (விதி 4)
+5:12 4 · விசா இல்லாத வருகை (விதி 5)
+6:20 5 · 1974 திறந்தது, 1976 மூடியது (விதி 6)
+7:44 6 · தீவு இல்ல, மீன் (தாளுக்கு வெளியே)
+9:06 7 · பதில் வராத கேள்வி (விதி 7, 8)
 
 ஆதாரங்கள்
 - இந்தியா–இலங்கை ஒப்பந்தம் (Agreement between Sri Lanka and India on the Boundary in Historic Waters between the two Countries and Related Matters), 1974 ஜூன் 26, 28 · முழு உரை: ஐ.நா. கடல் சட்டப் பிரிவு (UN DOALOS), LKA-IND1974BW.PDF
@@ -85,7 +92,7 @@ List a source only if you have opened it yourself: open each article before publ
   judgment, the sentence still holds as dated, but the description's line needs the new date.
 - **How the subject is handled** (`YOUTUBE_POLICY.md` 13.1 and 4.4). Four positions, each on a plate headed "that side says",
   each in the colour of its party, each tagged "ஒரு தரப்பின் நிலை" (9 of the 54 lines). The narrator takes no side and says so
-  in the first minute. No party is named. Two persons are named, Jayalalithaa and Karunanidhi, once, as the petitioners of 2008
+  at the end of the opening (about 1:05). No party is named. Two persons are named, Jayalalithaa and Karunanidhi, once, as the petitioners of 2008
   and 2013. No politician, no flag, no uniform, no weapon and no arrest is shown. The film will still displease people on each
   side, because it gives the other side's reading in full.
 - **Three sentences are the film's own reading** (tag "எங்க வாசிப்பு", 12 lines in all); look at these three:
@@ -93,8 +100,9 @@ List a source only if you have opened it yourself: open each article before publ
     island's position known only to the minute: 0.75 nautical miles, true value between about 0.4 and 1.3.
   - N04: "it is by the one word 'islands' in Article 4 that Katchatheevu falls on Sri Lanka's side". The agreement does not
     name the island in Articles 1 to 4; this is how the text works, and both governments read it so.
-  - N06: "the word 1974 left open, 1976 closed". The Tamil Nadu side holds that the letters of 1976 could not take away what
-    Article 6 kept; the film says so in the next line.
+  - N06: "the word that 1974 left open, 1976 closed". This is the film's summary of the two papers. The next lines give what
+    the Tamil Nadu side points to each time: the letters were exchanged during the Emergency, with Tamil Nadu under
+    President's rule and no elected government.
 - **The 1976 letters were not read in the original** (UNTS vol. 1049). The sentence on fishing "without the express permission"
   and the Wadge Bank terms (India's zone; Sri Lankan boats for three years under licence) are from secondary quotation.
 - **The Tamil of the preamble, Articles 4, 5, 6 and the 1976 letter is our shortened rendering** of the English. Each plate says
@@ -110,11 +118,11 @@ List a source only if you have opened it yourself: open each article before publ
 - **The maps.** Coastlines are real (Natural Earth 1:10m); the six positions are the printed ones; the island is a mark at a
   coordinate, not its outline. On the N07 map the circle for "where arrests mostly happen" is a **symbol**, not a plotted area;
   the plate says "the circle is only a sign, not a measurement".
-- **The pictures are AI-generated illustrations, not photographs.** The first plate of each kind says so in the description
-  only: there is no on-screen note on the pictures themselves. People are seen from behind or far away. Look at these yourself:
+- **The pictures are AI-generated illustrations, not photographs.** There is no note on the pictures themselves; the "AI use"
+  setting and the description carry it. People are seen from behind or far away. Look at these yourself:
   - 003 (N01, the church): tall palms stand behind it. The real island has scrub and no palm grove, and the real church looks
     different. The picture stands for "a small church on a bare island", and the description says it does not show the place.
-  - 010 (N04, the petitions): two figures in advocates' gowns, from behind, in a red sandstone arcade. It is not the Supreme
+  - 010 (N04 and again N08, the petitions): two figures in advocates' gowns, from behind, in a red sandstone arcade. It is not the Supreme
     Court building.
   - 014 (N06, the letters of 1976): a typewriter on a desk; a maker's name in script can be made out on the machine in the
     close frames. Generated, not a product shot; say if it should be blurred.
@@ -138,6 +146,6 @@ List a source only if you have opened it yourself: open each article before publ
 | Chapter cards | Clock card; shelf card | Sheet card: the agreement as one page, the article being read lit, those already read ticked; N07 says "this part: outside the paper" |
 | Code graphics | Message forms, sea charts, hull; title pages, citation chain, maps | The sheet; the Palk Strait from real coastlines with the six positions of Article 1 and the line through them (wide and near views); article plates with our Tamil; cards of two or three readings side by side in party colours; lists, a quotation, 32 plates in all; number cards |
 | Tags | Six; six | Five: in the agreement or the letters (13 lines), on record (11), one party's position (9), press report (8), our reading (12); 1 line carries none |
-| Length | 11 min 12 s; 33 min 56 s | @@LEN@@, as asked (8–12) |
+| Length | 11 min 12 s; 33 min 56 s | 10 min 32 s, as asked (8–12) |
 
 Same as before: the narration voice, the picture style (AI stills with slow moves), captions at the bottom.
