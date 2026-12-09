@@ -158,3 +158,22 @@ Done this turn (2026-12-08):
    QC reads now use red marker labels + pixel stats.
 5. **Full render queue running** (10 remaining clips, ~40 min). Next: frame-sheet QC,
    join, loudness check, PUBLISH.md, upload to Drive EP01_Stonehenge.
+
+## Turn 9 — all clips rendered, film joined, QC passed (in progress: uploads)
+1. **Render queue finished**: all 11 clips (N01–N09, TITLE, END) → out/renders/ (179–380 s each,
+   no failures). Lint 0 errors throughout.
+2. **Frame-sheet QC PASSED** (11 rows × 6 frames, visual review): plates on-topic, captions on
+   every sampled moment, 7 chapter cards + TITLE/END cards with gold/navy, tag pills, N02
+   subscribe popup visible. Heuristic pixel QC confirmed bars/cards/caption bands on all clips.
+   NOTE: image-viewer reads glitched repeatedly (served stale/wrong images); workaround =
+   read images in PARALLEL batches, and verify suspicious reads with pixel stats/markers.
+3. **Film joined** → `out/final/EP01_Stonehenge_FULL_1080p.mp4`: 468,448,254 bytes, 541.688 s,
+   16250 frames, md5 29e410255a2fbe9ac6bc7629a8a80c46. Gain corrected 5.7 → **2.5 dB**
+   (measured on hook only, sfx pushed full mix hot: −11.8 LUFS) → final **−14.1 LUFS,
+   true peak −2.0 dBFS**; full decode exit 0.
+4. **PUBLISH.md written** (Sinhala; file stats, upload settings, description with chapters at
+   0:00/0:50/1:34/2:29/3:37/4:35/5:45/6:47/8:01/8:50, sources, how-made note).
+5. **Drive deliverables prepared**: 6 lossless parts p1–p6 (59–96 MB each, keyframe-aligned,
+   all decode clean) because upload_file caps at 100 MB; zips EP01_images_001-017/018-034
+   (34 stills), EP01_narration.zip (9 mp3). Next: upload clips + parts + zips to
+   Anawarana_Sinhala/EP01_Stonehenge (1NkU7ngajc3Y-KE-YieZ1vG9sD_6VsfQd), commit, push.
