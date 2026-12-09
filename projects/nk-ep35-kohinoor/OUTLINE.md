@@ -1,47 +1,61 @@
-# EP34 outline · கச்சத்தீவு
+# EP35 outline · கோஹினூர்
 
-**Second line of the title:** ஒரு ஒப்பந்தம், எட்டு விதி · விதி விதியா படிப்போம்.
-**Length:** about 10 min 30 s (8 narration clips, 9.6 min of voice, title, seven sheet cards, end card). Asked for: 8–12 minutes.
+**Asked for:** the Koh-i-Noor diamond, 8–12 minutes. **Script:** 8 clips, 44 lines, 1,006 words; voice 526.9 s; with title (9 s)
+and end card (12 s) about 9 min 30 s.
 
-## The form: an agreement read article by article
+## The form: a ledger of handovers
 
-The film does not argue whose island it is. It reads **the paper both governments signed** on 26 and 28 June 1974, in the paper's
-own order: preamble, Articles 1 to 8. Under each article it says what the sentence says, and then how each side reads it, each in
-its own terms. Every chapter opens on a **sheet card**: the agreement as one page, the article being read marked, the ones already
-read ticked. One chapter (6) puts the paper down and looks at the sea as it is today, because the arrests of today are not about
-the island.
+The film opens a register. Every time the record shows the stone changing hands gets one row, and every row has the same four
+columns: year, from whom, to whom, how. The viewer is told in the opening to watch the fourth column. A chapter reads one row; its
+card is the ledger with that row lit, "from" and "to" written, and the HOW cell empty. The cell is written, like ink, at the
+moment the chapter has told how. The rows:
 
-- Opening type: **LIFE** (the pilgrim boats of the feast in February: no passport, no visa, to another country).
-- Closing type: **OPEN** (two questions of the record, stated and left; no request to the viewer).
-- The narrator takes no side. The script names no political party. The only persons named are Jayalalithaa and Karunanidhi, as
-  the two petitioners in the Supreme Court.
+| Row | Year | From | To | How (as written on screen) |
+|---|---|---|---|---|
+| 0 | 1526? · 1665? | ? | ? | no sure record (a "pencil row") |
+| 1 | 1739 | Muhammad Shah | Nadir Shah | taken by the victor in war |
+| 2 | 1747 | Nadir Shah's family | Ahmad Shah Durrani | after the king was killed |
+| 3 | 1813 | Shah Shuja | Ranjit Singh | from a man who came for shelter |
+| 4 | 1849 | Duleep Singh | Queen Victoria | a state that lost a war · aged 10 |
+| 5 | 1852 | 186 carats | 105.6 carats | no change of hands · the stone changed |
+| 6 | today | Tower of London | — | no change of hands · claims |
+
+In the last chapter each claim is a name tag on the cell where that claim stops the ledger (India on the pencil row, Iran on Nadir
+Shah, Afghanistan on Shah Shuja, Pakistan on Ranjit Singh's Lahore, Britain on Queen Victoria). Then the HOW column is read from
+top to bottom.
+
+**Opening (type EV):** Lahore, 29 March 1849: the one handover with a signed paper. **Closing (type REF):** no row is a sale; each
+time the giver was the loser of a war, the family of a killed king, a refugee, or a child. No question, no request to comment.
 
 ## Evidence tags (top left of the screen)
 
-| tag | on screen | meaning |
+| Tag | On screen | Used for |
 |---|---|---|
-| D | in the agreement or the 1976 letters | the text itself, in our Tamil rendering, shortened |
-| F | on record | dated, public record |
-| G | one side's position | the plate says whose |
-| P | press report | reported by newspapers or agencies |
-| O | our reading or measurement | this film's own inference or measurement on the map |
+| D | ஆவணத்தில் உள்ளது | in a document of the time (Marvi, Elphinstone, the Lahore court chronicle, the terms of 1849) |
+| F | பதிவான உண்மை | on record: a date, an event, a weight, a court order |
+| L | பின்னாளில் எழுதிய கதை | a story first written down long after |
+| U | உறுதியில்லை | an identification the scholars do not agree on |
+| G | ஒரு தரப்பு சொல்வது | what one party says, in its own terms |
+| O | எங்க வாசிப்பு | our reading or our count |
 
 ## Chapters
 
-| clip | chapter | article | title | lines | s |
-|---|---|---|---|---|---|
-| N01 | opening | – | (the feast) | 6 | 74.5 |
-| N02 | 1 | preamble | ஒரு தீவு, ரெண்டு கணக்கு | 7 | 86.4 |
-| N03 | 2 | 1 (2 and 3 in passing) | ஆறு புள்ளி, ஒரு கோடு | 6 | 56.8 |
-| N04 | 3 | 4 | ஒரு விதி, மூணு வாசிப்பு | 7 | 69.7 |
-| N05 | 4 | 5 | விசா இல்லாத வருகை | 7 | 62.8 |
-| N06 | 5 | 6 and the letters of 23 March 1976 | 1974 திறந்தது, 1976 மூடியது | 7 | 78.0 |
-| N07 | 6 | outside the paper | தீவு இல்ல, மீன் | 7 | 76.9 |
-| N08 | 7 | 7 and 8; the two open questions | பதில் வராத கேள்வி | 7 | 68.1 |
-
-Total: 54 lines, 8,921 characters, 1,086 words, 573.1 s of voice; END line 7.4 s. The spoken text is in `SCRIPT_TA.md`.
+| Clip | Card | Row | Content |
+|---|---|---|---|
+| N01 `lahore` | (opening) | | Lahore 1849; the third term; four claimants; "we open a ledger" |
+| TITLE | கோஹினூர் | | the empty ledger; the HOW column framed |
+| N02 `pencil` | பென்சில்ல எழுதின வரிகள் | 0 | Kollur; Babur 1526; Tavernier 1665; Marvi, 1740s |
+| N03 `delhi` | மயில் சிம்மாசனம் | 1 | 1739; the throne; the turban story and where it comes from |
+| N04 `durrani` | மன்னர் செத்த ராத்திரி | 2 | 1747; two accounts; Elphinstone 1808; the flight to Lahore (map) |
+| N05 `ranjit` | அடைக்கலம் கேட்டு வந்தவர் | 3 | 1813; two accounts; the test; forty camels; the will of 1839 |
+| N06 `terms` | மூணாவது நிபந்தனை | 4 | the boy king; Article III read word by word; the voyage |
+| N07 `recut` | எடை குறைஞ்ச கல்லு | 5 | 1851; the recut; three crowns; the Tower's label of 2023 |
+| N08 `claims` | நாலு கோரிக்கை, ஒரு பதில் | 6 | four claims; Britain's answer; the Supreme Court 2017; the ledger read as a whole |
+| END | | | one stone, four handovers, one column that does not change |
 
 ## What differs from the films before it
 
-EP29 (Andaman) was also about territory: it was a hearing of three claims. This film has no hearing and no verdict: its spine is a
-text with numbered articles. EP32 was a wireless log by the clock, EP33 a bookshelf in order of printing, EP31 annals by year.
+- EP33 read a shelf of books in the order of printing; EP34 read an agreement article by article. EP35 is a table that fills:
+  the argument is a column, not a text.
+- Colours: velvet plum, champagne gold and paper (EP34: deep sea blue and lamp amber).
+- New plates: `ledger`, `route` (`film/reg.mjs`); chapter cards are the ledger itself across the screen.
