@@ -2,6 +2,28 @@
 
 STATUS — this file is overwritten every turn. Previous turns: see git log for this file.
 
+## Turn 3 — syllable alignment + film gain (done)
+
+1. **Toolchain** reinstalled in /tmp (cleared between turns): `bash /tmp/nk_setup.sh`,
+   activate with `. /tmp/hfenv.sh` (ffmpeg at /tmp/hfbin, python at $PY=/tmp/nkvenv/bin/python).
+   Re-fetched the reference branch read-only: `git fetch origin arena/d486087a-hyperframes`
+   (tip moved to 3f440d60 — the other agent has since added EP34; FETCH_HEAD may be
+   overwritten by any fetch, re-fetch before using it).
+2. **script/align.py** — port of the reference Tamil DP aligner to Sinhala. Only the syllable
+   estimator changed: Sinhala vowels U+0D85–0D94, consonants U+0D9A–0DBA + U+0DC0–0DC6 +
+   U+0DC5, virama U+0DCA kills the inherent vowel, conjuncts after virama+ZWJ (්‍ර) count 0,
+   digits count 2. Run: `. /tmp/hfenv.sh && $PY script/align.py`.
+   Result: **51 lines, 0 flagged** (all rates within 0.68–1.42× of clip median,
+   5.4–8.7 syl/s). Output: narration/align.json (per-line a0/a1 + phrase segments),
+   narration/align_report.txt. First line starts ~0.3 s, last ends ~0.5 s before clip end
+   on every clip. Total measured narration 482.8 s.
+3. **tools/gain.txt = 5.7 dB** — film-wide voice gain, reference method: measured on hook +
+   chapter-1 narration (N01+N02, integrated −19.7 LUFS) for target −14 LUFS
+   (−14 − (−19.7) = 5.7). Applied once at packaging with
+   `volume=5.7dB,alimiter=limit=0.75:attack=2:release=60:level=false`. Verify final
+   integrated loudness at packaging; adjust gain.txt if the render lands far from −14.
+4. Branch pushed: `arena/024d95a4-hyperframes` → origin (a077e23 + this commit).
+
 ## Turn 2 — fact pass, script freeze, narration recorded
 
 Done this turn (2026-12-08):
@@ -36,11 +58,11 @@ Done this turn (2026-12-08):
 - script/clips.json, script/lines.json, narration/text/N01..N09.txt — build outputs
 - narration/N01..N09.mp3 — voice-00 recordings (git-ignored, see .gitignore)
 
-## Next steps (turn 3)
-1. **Syllable alignment** — port reference `align.py` to Sinhala (Sinhala block U+0D80–U+0DFF,
-   virama U+0DCA, vowel signs; reference counts Tamil block U+0B80–U+0BFF). Outputs align/*.txt
-   per-line boundaries + gain.txt for normalized loudness.
-2. **Shots & pictures** — shots.txt (append-only) per clip → expand.py → prompts.json →
-   generated stills, reviewed on stills.py before any video.
-3. **Plates** — code-drawn evidence plates (plate stills first, checked before render).
-4. **Render & QC** — render.sh, frame-sheet check, lint_empty, publish files.
+## Next steps (turn 4)
+1. **Shots & pictures** — shots.txt (append-only, one line per shot: clip, span, kind, prompt)
+   → expand.py → prompts.json → generated stills (10 per turn max), reviewed on stills.py
+   before any video. Full-bleed 16:9, no writing/faces/watermarks (picture rules in OUTLINE.md).
+2. **Plates** — code-drawn evidence plates for the numbers/maps (plate stills first, checked
+   before render).
+3. **Render & QC** — render.sh (crf 18), frame-sheet check, lint_empty, finish/join with
+   gain.txt, PUBLISH.md.
