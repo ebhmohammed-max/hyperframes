@@ -1,0 +1,7 @@
+# EP01 build artifacts (mirrors reference project conventions)
+
+out/
+*.mp3
+*.wav
+*.bak
+__pycache__/
