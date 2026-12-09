@@ -2,6 +2,7 @@
 // Validates that every digits key appears in its spoken line (throws otherwise).
 import { writeFileSync, mkdirSync } from "node:fs";
 import { CLIPS, TAGS, TITLE, NCH } from "./script.mjs";
+import FX from "./fx_table.mjs";
 mkdirSync("narration/text", { recursive: true });
 const lines = [];
 let md = "# AW EP01 — " + TITLE.join(" · ") + "\n\nNarration script. Spoken Sinhala. Labels in brackets are the on-screen evidence tags: " +
@@ -16,12 +17,13 @@ for (const c of CLIPS) {
   else if (c.title) md += `\n## ${c.sec} / ${NCH} · ${c.stamp} — ${c.title}\n`;
   md += `\n_${c.id}_\n\n`;
   c.lines.forEach((l, q) => {
-    lines.push({ clip: c.id, slug: c.slug, q, say: l[0], cap: l[2] || l[0], tag: l[1] || "", fx: null });
+    lines.push({ clip: c.id, slug: c.slug, q, say: l[0], cap: l[2] || l[0], tag: l[1] || "", fx: (FX[c.id] || {})[q] || null });
     md += `- ${l[2] || l[0]}${l[1] ? "  [" + TAGS[l[1]] + "]" : ""}\n`;
   });
   if (c.id === "N01") md += "\n## TITLE\n\n_No narration. Title: " + TITLE.join(" · ") + "_\n";
 }
 writeFileSync("script/lines.json", JSON.stringify(lines, null, 1));
 writeFileSync("SCRIPT_TA.md", md);
-writeFileSync("script/clips.json", JSON.stringify(CLIPS.map((c) => ({ id: c.id, slug: c.slug, sec: c.sec, title: c.title || "", stamp: c.stamp || "" })), null, 1));
+const ROWOF = { N04: 0, N05: 1, N06: 2, N09: 3 }; // chapter → the evidence table's lit row (3 = all rows done)
+writeFileSync("script/clips.json", JSON.stringify(CLIPS.map((c) => ({ id: c.id, slug: c.slug, sec: c.sec, title: c.title || "", stamp: c.stamp || "", row: ROWOF[c.id] ?? null })), null, 1));
 console.log("total", CLIPS.length, "clips", lines.length, "lines", total, "chars", words, "words", "~" + (total / 13 / 60).toFixed(1) + " min of voice");

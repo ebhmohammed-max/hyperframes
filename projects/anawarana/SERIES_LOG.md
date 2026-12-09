@@ -1,18 +1,8 @@
-# අනාවරණය (Anawarana): series log
+# SERIES_LOG — අනාවරණය | සිංහල් කතා මාලාව සිංහලෙන් (@anawarana_doc)
 
-One row per film. Its purpose is to keep the films from repeating each other's shape
-(the anti-repetition rule borrowed from the reference pipeline and adapted here).
-Fill a row when a script is finished, before narration.
+Anti-repetition log, kept in the Nilavan format: one row per film, its FORM and why it fits, what is
+made for that film only, and what is ours. Read the last row before starting the next film.
 
-**Rule from EP01:** a new film may not use the opening type or the closing type of either of
-the two films before it, and its form must differ from both.
-
-Opening types: **CLAIM** the film's argument stated first, then proved · **EV** plain statement
-of the event · **NUM** a number · **PD** place and date in short fragments · **LIFE** a moment
-of daily life · **CHAR** an invented character.
-Closing types: **FACT** a plain fact that answers the opening, no question, no request ·
-**OPEN** an unsolved question of the record itself, stated and left, not put to the viewer ·
-**Q** a question only · **REF** a reflection, no question.
-
-| EP | Subject | Form | Sections | Words | Opening | Closing |
-| --- | --- | --- | --- | --- | --- | --- |
+| EP | Subject | Form (and why it fits) | Sections | Words | Opening | Closing | Made-for-this-film graphics | What is ours in this film |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Stonehenge bluestones | an evidence table: three theories of transport as three rows (අයිස් / මුහුද / භූමිය), evidence written as each chapter tells it, the verdict column written only when the chapter has told it (a question nobody can settle — "how did the stones move?" — replaced by a table the viewer can read for himself: each theory gets the same three questions, and the empty pages are shown as empty) | hook + title + 7 chapters + verdict | 986 | CLAIM (ගල් ඇවිදින්නේ නැහැ) | REF (ගල් ඇවිද්දේ මිනිසුන්) | the evidence table as the chapter card, the title's empty table with the verdict column framed and the end card's completed table; a route map of Britain drawn in code from real coastlines (Natural Earth 1:50m) carrying the three journeys — 25 km sarsens, 225 km bluestones, 700 km altar stone; number cards (225 km, 40+, 5,400–5,000, 4 tonnes, 60 men, 700 km); the distance line 200→700; cards for the three stones, the two accounts, the experiment; lists for the missing evidence and the empty pages; five tags (fact / study result / not certain / our reading / disputed) in navy, gold and ice-blue; own end card (the table complete + subscribe) | the choice of the evidence table as the film's form; every plate wording checked against the narration line it stands on; the verdicts kept to what the evidence says (ice rejected, sea unproven, land best-but-open, altar stone's journey a blank page); see `ep01-stonehenge/PUBLISH.md` |

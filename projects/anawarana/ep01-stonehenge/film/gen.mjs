@@ -10,6 +10,7 @@ import { fileURLToPath } from "node:url";
 import { r, scene, index, buildShots, rng, esc, sfx, FONTS, grain } from "./lib.mjs";
 import { TAGS, CLIPS } from "../script/script.mjs";
 import { buildFx, FULL } from "./fx.mjs";
+import { tableHtml, tableJs, REG_CSS, SHEET_CSS, K } from "./reg.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const J = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
@@ -155,35 +156,33 @@ export function build(cid, opt = {}) {
     G.html += `    <div id="p-flick" data-layout-ignore></div>\n`;
     G.js += `      { const F = ${JSON.stringify(T)}; for (let f = 0; f < ${Math.ceil(D * 12)}; f++) tl.set("#p-flick", { opacity: F[f % 36] }, f / 12); }\n`; }
 
-  // ── chapter card: chapter number, title, gold rule, stamp. No picture on the card.
+  // ── chapter card: the evidence table of the film arrives, this chapter's row lit, its evidence written;
+  // under it the chapter number, title, gold rule and stamp. No picture on the card.
   let cardCss = "", cardHtml = "", cardJs = "";
   if (hasCard) {
     const CH = CLIPS.filter((c) => c.title), no = CH.indexOf(clip) + 1;
     const tl_ = [...clip.title].length;
-    const tSize = tl_ <= 16 ? 88 : tl_ <= 26 ? 72 : 58;
-    cardCss = `    ${FONTS.serif}
-    ${FONTS.sans}
-    ${FONTS.oswald}
-    #k-card { position: absolute; inset: 0; z-index: 80; }
-    #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #16233c 0%, #0d1524 55%, #070b12 90%); }
-    #k-all { position: absolute; inset: 0; }
-    #k-no { position: absolute; left: 250px; top: 300px; width: 1420px; text-align: center; font: 600 30px/1.5 ${FONTS.stackNum}; letter-spacing: 4px; color: ${C.gold}; white-space: nowrap; opacity: 0; }
-    #k-title { position: absolute; left: 310px; top: 372px; width: 1300px; text-align: center; font: 700 ${tSize}px/1.4 ${FONTS.stackSerif}; color: #f3ead6; opacity: 0; text-shadow: 0 6px 30px rgba(0,0,0,0.7); }
-    #k-rule { position: absolute; left: 760px; top: ${tSize > 72 ? 640 : 596}px; width: 400px; height: 3px; background: ${C.gold}; transform-origin: 50% 50%; }
-    #k-stamp { position: absolute; left: 250px; top: ${tSize > 72 ? 672 : 628}px; width: 1420px; text-align: center; font: 500 27px/1.5 ${FONTS.stack}; color: rgba(243,234,214,0.66); white-space: nowrap; opacity: 0; }`;
+    const tSize = tl_ <= 16 ? 76 : tl_ <= 26 ? 64 : 54;
+    const row = clip.row, done = row === 3 ? [0, 1, 2] : [];
+    const lit = row === 3 ? null : row;
+    const cells = row != null && row !== 3 ? [[row, 1, 1.4]] : [];
+    const TB = tableHtml("k-tb", { x: 160, y: 132, w: 1600, rh: 88, lit, done, cells });
+    const TBJS = tableJs("k-tb", { lit, done, cells }, 0.3, { fixed: true });
+    cardCss = `    ${FONTS.serif}\n    ${FONTS.sans}\n    ${FONTS.oswald}\n${REG_CSS}\n${SHEET_CSS}\n    #k-card { position: absolute; inset: 0; z-index: 80; }\n    #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #16233c 0%, #0d1524 55%, #070b12 90%); }\n    #k-all { position: absolute; inset: 0; }\n    #k-no { position: absolute; left: 160px; top: 600px; width: 1600px; font: 600 28px/1.5 ${FONTS.stackNum}; letter-spacing: 4px; color: ${C.gold}; white-space: nowrap; opacity: 0; }\n    #k-title { position: absolute; left: 160px; top: 646px; width: 1600px; font: 700 ${tSize}px/1.4 ${FONTS.stackSerif}; color: #f3ead6; opacity: 0; text-shadow: 0 6px 30px rgba(0,0,0,0.7); }\n    #k-rule { position: absolute; left: 160px; top: ${tSize > 64 ? 760 : 736}px; width: 420px; height: 3px; background: ${C.gold}; transform-origin: 0% 50%; }\n    #k-stamp { position: absolute; left: 160px; top: ${tSize > 64 ? 782 : 758}px; width: 1600px; font: 500 26px/1.5 ${FONTS.stack}; color: rgba(243,234,214,0.66); white-space: nowrap; opacity: 0; }`;
     cardHtml = `    <div id="k-card" class="clip" data-start="0" data-duration="${r(CARD + 0.5)}" data-track-index="4" data-layout-allow-overflow>
       <div id="k-bg"></div>
       <div id="k-all">
+${TB}
         <div id="k-no">කොටස ${no} / ${CH.length}</div>
         <div id="k-title">${esc(clip.title)}</div>
         <div id="k-rule"></div>
         <div id="k-stamp">${esc(clip.stamp)}</div>
       </div>
     </div>\n`;
-    cardJs = `      tl.fromTo("#k-no", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0.2);
-      tl.fromTo("#k-title", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.6);
-      tl.fromTo("#k-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, 1.1);
-      tl.fromTo("#k-stamp", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.35);
+    cardJs = `${TBJS}      tl.fromTo("#k-no", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0.6);
+      tl.fromTo("#k-title", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 1.0);
+      tl.fromTo("#k-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, 1.5);
+      tl.fromTo("#k-stamp", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.7);
       tl.to("#k-all", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${r(CARD - 0.35)});
       tl.to("#k-card", { opacity: 0, duration: 0.5, ease: "power1.inOut" }, ${CARD});\n`;
   }
