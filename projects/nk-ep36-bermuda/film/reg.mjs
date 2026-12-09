@@ -24,7 +24,7 @@ export const REG_CSS = `
     .rg-fr { position: absolute; left: 0; top: 0; width: 1640px; height: 668px; box-sizing: border-box; border: 2px solid rgba(242,185,80,0.8); }
     .rg-fr2 { position: absolute; left: 8px; top: 8px; width: 1624px; height: 652px; box-sizing: border-box; border: 1px solid rgba(242,185,80,0.35); }
     .rg-h { position: absolute; left: 44px; top: 18px; width: 900px; font: 700 34px/1.5 "NK Serif Tamil", serif; color: ${K.gold}; white-space: nowrap; }
-    .rg-n { position: absolute; right: 44px; top: 28px; width: 760px; text-align: right; font: 500 23px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; }
+    .rg-n { position: absolute; right: 44px; top: 28px; text-align: right; font: 500 23px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; }
     .rg-r { position: absolute; left: 44px; top: 80px; width: 1552px; height: 1px; background: ${K.gold}; opacity: 0.55; }
     .rg-t { position: absolute; font: 600 28px/1.45 "NK Sans Tamil", sans-serif; color: ${K.sand}; white-space: nowrap; }
     .rg-b { position: absolute; font: 700 38px/1.45 "NK Serif Tamil", serif; color: ${K.sand}; white-space: nowrap; }
@@ -273,7 +273,7 @@ const B = {
     if (S.storm != null) { const t = at(S.storm); o.ring("st", VCAPE, t, 20, K.red); o.lab("stl", VCAPE, "புயல் · 10 மார்ச்", t + 0.1, 30, -16, `font-size:22px;color:${K.red}`); o.snd.push(["click-soft", t, 0.25]); }
     let leg = "";
     if (S.legend != null) { leg = LEGEND(id + "-leg", 56, 610); o.js += show(`#${id}-leg`, S.legend === true ? a0 + 0.5 : at(S.legend), "", "", 0.4); }
-    const Pn = panel(id, S.items || [], T, 990, 606, 110, 640);
+    const Pn = panel(id, S.items || [], T, 990, 588, 110, 640);
     return { head: S.head || "வரைபடம் · ஐந்து ஊசி", note: S.note ?? (Object.keys(S.pins || {}).length ? "ஊசி: பதிவில் உள்ள கடைசி இடம் · முனைகள்: காடிஸ், 1964" : "கரைகள்: Natural Earth · முனைகள்: காடிஸ், 1964"), html: o.out() + leg + Pn.html, js: o.js + Pn.js, snd: [...o.snd, ...Pn.snd] };
   },
 
@@ -295,7 +295,7 @@ const B = {
     if (has("fix")) { const t = at(W.fix); o.area("fx", circle(FIX, 185.2), t, FIX, "rgba(111,211,195,0.14)", "rgba(111,211,195,0.9)"); o.dot("fxd", FIX, t + 0.3, "#6fd3c3", 5); L("fxl", FIX, "5:50 · ரேடியோ கணிப்பு", t + 0.3, -120, -64, "#6fd3c3"); if (W.fix !== true) o.snd.push(["click-soft", t, 0.25]); }
     if (has("mar")) { const t = at(W.mar); o.dot("bn", BAN, t, K.sand, 6); o.dash("mr", [BAN, EXP], t + 0.2, K.sand, 3, "6 7", 1); L("mrl", BAN, "மரைனர் · 7:27", t + 0.1, -196, 0); if (W.mar !== true) o.snd.push(["click-soft", t, 0.25]); }
     if (has("fire")) { const t = at(W.fire); o.dot("fi", EXP, t, K.red, 9); o.ring("fir", EXP, t, 20, K.red); L("fil", EXP, "கப்பல் பார்த்த தீ", t + 0.1, 30, -40, K.red); if (W.fire !== true) o.snd.push(["click-soft", t, 0.25]); }
-    const Pn = panel(id, S.items || [], T, 990, 606, 110, 640);
+    const Pn = panel(id, S.items || [], T, 990, 588, 110, 640);
     return { head: S.head || "ஃப்ளைட் 19 · 5 டிசம்பர் 1945", note: S.note ?? "கரைகள்: Natural Earth · குறிகள் பகுதியைக் காட்டும், சரியான இடத்தை அல்ல", html: o.out() + Pn.html, js: o.js + Pn.js, snd: [...o.snd, ...Pn.snd] };
   },
 
