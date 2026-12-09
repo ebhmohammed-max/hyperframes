@@ -140,3 +140,21 @@ Done this turn (2026-12-08):
    before render).
 3. **Render & QC** — render.sh (crf 18), frame-sheet check, lint_empty, finish/join with
    gain.txt, PUBLISH.md.
+
+## Turn 8 — film generator built, first clips rendered (in progress)
+1. **Stills complete (34/34)**; plates staged to `out/img/NNN.jpg`; channel eye-motif logo
+   drawn with PIL → `shared/brand/logo_800.png` (stand-in; real Drive logo can replace it).
+2. **Film build toolchain complete**: `film/lib.mjs` (fonts/scene/grain/sfx/buildShots),
+   `film/gen.mjs` (Sinhala syllable caption timing from align.json, chapter cards, tag pills,
+   subscribe pop, Ken Burns moves), `film/fx.mjs` (stub layers), `film/title.mjs` (9 s),
+   `film/end.mjs` (11 s), `tools/render.sh`, `tools/join.sh` (order N01 TITLE N02…N09 END,
+   gain from tools/gain.txt, limiter 0.75).
+3. **Generated all 11 clip projects** (N01–N09 + TITLE + END). Lint: TITLE/END 0/0; N01/N02
+   0 errors (warnings: dense caption track, duplicate-media discovery — benign, verified).
+   Total film ≈ 9:01 (clips 521.5 s + title 9 + end 11).
+4. **Test render N01 → out/renders/N01.mp4** (179 s work, 41.1 s, 1080p30, AAC).
+   QC passed: plate mapping, caption text/timing vs align.json windows, bars, fonts all
+   correct. One image-viewer delivery glitch produced a phantom "card" frame — safeguard:
+   QC reads now use red marker labels + pixel stats.
+5. **Full render queue running** (10 remaining clips, ~40 min). Next: frame-sheet QC,
+   join, loudness check, PUBLISH.md, upload to Drive EP01_Stonehenge.
