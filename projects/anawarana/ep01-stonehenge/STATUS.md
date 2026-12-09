@@ -93,7 +93,13 @@ Done this turn (2026-12-08):
    directly from shots/prompts.json.
 4. Stills are git-ignored (shots/*.jpg); tool + shots.txt + prompts committed.
 
-## Next steps (turn 6)
+## Turn 6 — stills batch 3 (done)
+
+1. **Stills 021–030 generated** (30/34 total). QC spot-checks pass: 021 rope crew (all from
+   behind), 025 altar slab interior, 029 aerial ditch ring. Autocrop trimmed 4 more
+   (021/022/023/027) — 12 of 30 trimmed overall, all verified or under safe thresholds.
+
+## Next steps (turn 7)
 1. **Shots & pictures** — shots.txt (append-only, one line per shot: clip, span, kind, prompt)
    → expand.py → prompts.json → generated stills (10 per turn max), reviewed on stills.py
    before any video. Full-bleed 16:9, no writing/faces/watermarks (picture rules in OUTLINE.md).
