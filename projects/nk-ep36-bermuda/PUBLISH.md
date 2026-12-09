@@ -15,12 +15,9 @@ second hand, and what the film does not do: `FACT_SHEET.md`. The form and the ch
 
 ## 1. The film file
 
-`EP36_Bermuda_FULL_1080p.mp4`: 216 MB (216,050,780 bytes), 661.0 s (11 min 1 s), md5 `2e1bf79acd19b93ea32ac1200d70b22d`.
-**The film is NOT on Drive yet.** It exists only in the working sandbox (`out/final/`), which is not kept safely between
-turns. On 9 Dec 2026 the Drive connector refused further uploads for that reply ("rate-limiting file uploads … do not upload
-more files in this reply"), and the film's way to Drive (the relay, `tools/relay/README.md`) starts with a Drive upload call,
-so it was not started. Next turn: upload it, compare size and md5 with the line above, and put the link here. If the sandbox
-was emptied in between, the film is made again from the clips (`bash tools/join.sh`, 20 s); the md5 may then differ, so take the md5 of the file that is uploaded.
+`EP36_Bermuda_FULL_1080p.mp4`: 213 MB (213,060,974 bytes), 661.0 s (11 min 1 s), md5 `6c723b5c98df72460e19da5a68e3e43d`.
+**On Drive, in the folder `EP36_Bermuda`: https://drive.google.com/file/d/1Xf5KA-l6bS8FnWKFWliC-SewHzjVKL3A/view**
+Drive reports the same size and md5 as the file made here. This is the file to upload to YouTube.
 
 It is the ten rendered clips joined in film order (N01, TITLE, N02 … N08, END) with `tools/join.sh`. The picture is not encoded
 again (H.264, 1920×1080, 30 fps, about 2.4 Mbit/s, 19,829 frames). The sound has one gain for the whole film (+3.0 dB) and a peak limiter,
@@ -29,10 +26,11 @@ AAC, and measures -14.0 LUFS, true peak -2.1 dBFS.
 What was checked on the joined file: it decodes from the first frame to the last without an error; picture and sound have the same length (19,829 frames = 660.97 s; sound 660.99 s); twelve frames taken at the opening, the title, two seconds after each of the seven chapter times below, two places in the last chapter and the end card show the seven map cards in order (each card has the pins read so far with their marks, and the chapter's pin lit), and the end card. What was checked before the join: every clip on a sheet of twelve frames (N05 and N08 on further frames as well), and every one of the 35 plates on a still.
 **What was not done: nobody has watched the film from beginning to end, and nobody has listened to the narration.**
 
-The ten clips as single files (`EP36_clip_<name>.mp4`): TITLE, END, N01, N02 and N03 are in the Drive folder `EP36_Bermuda`
-(for N03 the valid file is `EP36_clip_N03_v3.mp4`; `EP36_clip_N03.mp4` and `_v2` are earlier renders with faults and can be
-deleted). **N04, N05, N06, N07 and N08 are not on Drive** (same upload limit); they lie in `out/up/`. The 19 pictures are on
-Drive in two zips (B01: 001–010, B02: 011–018 and 020), the narration in one.
+The ten clips are in the same Drive folder as single files (`EP36_clip_<name>.mp4`; for N03 the valid file is
+`EP36_clip_N03_v3.mp4`; `EP36_clip_N03.mp4` and `_v2` are earlier renders with faults and can be deleted), the 20 pictures in
+three zips (B01: 001–010, B02: 011–018 and 020, B03: 019), the narration in one. The clips N04–N08 were rendered a second
+time on 9 Dec 2026, because the working sandbox had been emptied before they could be uploaded; N04–N07 show the same frames
+as the first time, N08 now has picture 019.
 
 ## 2. Upload settings
 
@@ -114,7 +112,7 @@ the time, as the secondary source reports them. List a source only if you have o
   and others are left out; the film does not say that it covers everything.
 - **The Tamil of the radio talk and of the inquiries' sentences is our shortened rendering** of the English, as Wikipedia quotes
   it. Each plate says "தமிழாக்கம்" or "தமிழாக்கம், சுருக்கம்".
-- **The pictures** (19, generated; rules: no real person's face, no crash, nothing supernatural, no writing, no map, no
+- **The pictures** (20, generated; rules: no real person's face, no crash, nothing supernatural, no writing, no map, no
   markings). All were looked at on reduced sheets, not one by one at full size. What a viewer may notice:
   - The aircraft and ships are of the right kind but are **not** exact: the Avengers (006–008), the flying boat (013), the
     collier with its coaling derricks (011), the four-engine airliner (014, 015) and the twin-engine airliner (016) are
@@ -122,9 +120,8 @@ the time, as the secondary source reports them. List a source only if you have o
   - 007 (N03): five aircraft in the picture, four in the film's crop.
   - 003 (N01): a man at a microfilm reader, seen from behind and the side; he stands for Larry Kusche and is not him.
   - 012 (N05): dock workers from behind. 020 (N08): a hand opening a bound volume; no text can be read.
-  - **Picture 019 does not exist.** The picture tool failed once on it and the allowance of the turn was used up. The fourth
-    line of N08 ("this is not a tame sea either"; q03 in the shot list) shows the storm picture of N07 (017) again. The second
-    and third lines of N08 never had pictures of their own; they show the empty sea of N01 (002) and the chart table of N01 (001) again.
+  - The second and third lines of N08 (Lloyd's; Coast Guard and NOAA) have no pictures of their own; before their plates
+    arrive they show the empty sea (002) and the chart table (001) of N01 again.
 - **Known flaws left in:**
   - The colours (deep sea blue, lamp amber) are close to those of EP34. Form, opening and closing differ; the palette does not.
   - Pins 1 and 5 lie so close together that they touch on the map; pin 4 covers the dot of Miami.

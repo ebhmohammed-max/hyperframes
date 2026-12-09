@@ -2,12 +2,10 @@
 
 **Film:** பெர்முடா முக்கோணம் (the Bermuda Triangle), asked for at 8–12 minutes. Voice 602.4 s; the joined film is 661.0 s
 (11 min 1 s).
-**State (9 Dec 2026, end of turn 2): the film is made and joined, but it is not on Drive.** All ten clips are rendered and
-were looked at on frame sheets; the joined file was checked (decode, loudness, frames at the chapter times). The Drive
-connector refused uploads after the first one of turn 2 ("rate-limiting file uploads … do not upload more files in this
-reply"), so **the film and the clips N04–N08 exist only in the sandbox** (`out/final/`, `out/up/`), which may be emptied
-before the next turn. Picture 019 was never made. Nobody has watched a whole clip or listened to the narration.
-`PUBLISH.md` is written and says the same.
+**State (9 Dec 2026, end of turn 3): finished and on Drive.** The film, the ten clips, the 20 pictures and the narration are
+in the Drive folder; Drive reports the film's size and md5 as made here. `PUBLISH.md` is the sheet for the upload.
+**Nobody has watched the film or a whole clip running, and nobody has listened to the narration.** The five doubts in the
+recorded text are open (`PUBLISH.md`, section 4).
 
 ## Done
 
@@ -70,18 +68,26 @@ Frame sheets (twelve frames of each clip; TITLE and END two frames each), not th
 - **Not done: every Drive upload after the batch 2 zip.** `EP36_clip_N05.mp4` was refused (rate limit, with the instruction
   not to upload more in that reply). The relay for the film was therefore not started either.
 
-## To do (turn 3)
+## Turn 3 (9 Dec 2026)
 
-1. If the sandbox was emptied: "After a wipe" below, then `node film/gen.mjs N04 N05 N06 N07 N08` and
-   `bash tools/render.sh N04 N05 N06 N07 N08` (about 35 minutes, as a background process), `bash tools/join.sh`, and check the
-   joined file again (the md5 will differ; correct it in `PUBLISH.md`). Copies of N04, N06 and N08 may still lie in
-   `<repo>/google_drive/ep36_keep/`.
-2. Upload `out/up/EP36_clip_N04.mp4` … `N08.mp4` to the Drive folder, a few at a time.
-3. The film to Drive through the relay (`tools/relay/README.md`); compare size and md5; delete the edge function and the pieces.
-4. Put the film's link and the clip ids into `PUBLISH.md` (section 1) and into the table below; PR #1 "State of EP36".
-5. Optional: make picture 019 (`shots/prompts.json`, row 19), take 19 out of `DROP` in `film/gen.mjs`, remove the `reuse`
-   from N08 line 3 in `script/fx_table.mjs`, render N08 again, join again.
-6. Settle the doubts in `FACT_SHEET.md` if a primary source can be read; a wrong statement means that clip is recorded again.
+- The sandbox had been emptied (also `<repo>/google_drive/`, where copies of three clips had been put). Restored as in
+  "After a wipe"; TITLE, END and N01–N03 came back from Drive.
+- **Picture 019 made** (hurricane sea; looked at: no ship, no writing). `DROP` in `film/gen.mjs` is empty again and N08 q03
+  shows 019, not 017. Zip `EP36_B03_images_019-019.zip` uploaded.
+- N04–N08 rendered again (about 8 min each) and looked at on frame sheets: N04–N07 show the same frames as in turn 2; N08
+  shows 019 on "this is not a tame sea either", and its two late plates arrive filled.
+- Joined: 213,060,974 bytes, 660.99 s, md5 `6c723b5c98df72460e19da5a68e3e43d`; 19,829 frames; decodes without error;
+  -14.0 LUFS, true peak -2.1 dBFS; twelve frames at the chapter times show the seven map cards and the end card. Chapter times unchanged.
+- Uploaded: the clips N04–N08 one by one as each was rendered (no upload was refused this time), and the film through the
+  relay (three pieces, one push, one `execute_query` call, 14 s). Drive `list_files`: same size and md5. The pieces were
+  removed from the branch (`git push -f` back to the commit before them) and the edge function `ep36-relay` was deleted.
+- The figures of turn 2 above (216,050,780 bytes, md5 `2e1b…`) belong to the first join, which was lost with the sandbox.
+
+## To do
+
+1. Watch the film; a Tamil speaker listens to the narration (`PUBLISH.md`, section 4, has the names to listen for).
+2. Settle the doubts in `FACT_SHEET.md` if a primary source can be read; a wrong statement means that clip is recorded again.
+3. The stale files `EP36_clip_N03.mp4` and `EP36_clip_N03_v2.mp4` in the Drive folder can be deleted.
 
 ## After a wipe
 
@@ -107,7 +113,11 @@ Folder `EP36_Bermuda`: `15hkR4UU6UNbnTlBjOcrjzVl_T8_MV3IG`
 | `EP36_clip_N03.mp4` (stale: first render) | `1q9wt0gqqGEMkcqk7vDP7ThcxBiG_SF6o` |
 | `EP36_clip_N03_v2.mp4` (stale: second render) | `1s1MVjgG9M19s_vU-qMeyp7y14ufz_cRv` |
 | `EP36_clip_N03_v3.mp4` (valid) | `1OgR2TeZ7zAd_Ir2LUDRhq70EgHT2T-eF` |
-| `EP36_B02_images_011-020.zip` (9 pictures; there is no 019) | `1eW4uqCykChdvL0EhKQJd0-D0ufXJwPBf` |
-
-**Not on Drive (9 Dec 2026, end of turn 2):** `EP36_clip_N04.mp4`, `_N05`, `_N06`, `_N07`, `_N08` (all valid, in `out/up/`) and the film
-`EP36_Bermuda_FULL_1080p.mp4` (`out/final/`).
+| `EP36_B02_images_011-020.zip` (011–018 and 020) | `1eW4uqCykChdvL0EhKQJd0-D0ufXJwPBf` |
+| `EP36_B03_images_019-019.zip` | `1lkpRpghd7QHemrGMphHztVvORg3YyfaD` |
+| `EP36_clip_N04.mp4` | `1N379nRedsaDkH22_cxH8RfXirhv6Ei2t` |
+| `EP36_clip_N05.mp4` | `11BRW4KwVHRx0HqAsauheJ7bSx05NMHWk` |
+| `EP36_clip_N06.mp4` | `1bpf8gAULrLU5qTZ7fdb67AO-mg7ZAVjr` |
+| `EP36_clip_N07.mp4` | `1nbr5YWoxXjON_wU_nDphx1FLnIvXKo4v` |
+| `EP36_clip_N08.mp4` | `1_JnOq9Jqi5HXYLJpEfwJ-4BMfNC-8jkS` |
+| **`EP36_Bermuda_FULL_1080p.mp4`** (the film; 213,060,974 bytes, md5 `6c723b5c98df72460e19da5a68e3e43d`) | `1Xf5KA-l6bS8FnWKFWliC-SewHzjVKL3A` |
