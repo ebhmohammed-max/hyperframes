@@ -1,8 +1,9 @@
 # EP01 build artifacts (mirrors reference project conventions)
 
 out/
-*.mp3
+narration/*.mp3
 *.wav
 *.bak
 __pycache__/
 shots/*.jpg
+film/N*/

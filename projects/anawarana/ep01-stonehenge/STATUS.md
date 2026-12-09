@@ -99,7 +99,27 @@ Done this turn (2026-12-08):
    behind), 025 altar slab interior, 029 aerial ditch ring. Autocrop trimmed 4 more
    (021/022/023/027) — 12 of 30 trimmed overall, all verified or under safe thresholds.
 
-## Next steps (turn 7)
+## Turn 7 (part 1) — render architecture studied + shared assets staged
+
+1. **Reference pipeline understood** (read-only): `film/gen.mjs` (380 lines) writes one
+   hyperframes project per clip (index.html + compositions pic|cap|ovl|gfx) from lines.json +
+   align.json + prompts.json; helpers in `kit/gen/lib.mjs` (scene/index/buildShots/rng/esc/sfx/
+   FONTS) and `caps.mjs` (grain); BAR=104 letterbox with evidence tag in the top bar, captions
+   above the bottom bar; chapter card (their shelf design — ours will be the suspect card);
+   `tools/render.sh` renders each clip with `hyperframes render --quality looks --crf 18`
+   (~6–7 s work per film second); `tools/join.sh` concats in order N01 TITLE N02… END with
+   stream-copy video + gain.txt on audio.
+2. **Shared assets staged** into projects/anawarana/ep01-stonehenge/shared/: 10 SFX mp3s
+   (Pixabay set), gsap.min.js 3.15.1, grain.png — extracted read-only from FETCH_HEAD.
+   .gitignore fixed: `narration/*.mp3` (not `*.mp3`) so SFX stay tracked; `film/N*/` ignored
+   (generated compositions).
+3. **Still pending for the film build**: Sinhala fonts (npm @fontsource noto-sans/serif-sinhala
+   + Oswald from reference shared), our film/lib.mjs + film/gen.mjs (adapt: Sinhala syllable
+   counter, suspect card instead of shelf), film/fx.mjs (maps via land50.json 299 KB coastline
+   data + verdict graphics), film/title.mjs + end.mjs, tools/render.sh + join.sh, 4 remaining
+   stills (031–034).
+
+## Next steps (turn 7 continued)
 1. **Shots & pictures** — shots.txt (append-only, one line per shot: clip, span, kind, prompt)
    → expand.py → prompts.json → generated stills (10 per turn max), reviewed on stills.py
    before any video. Full-bleed 16:9, no writing/faces/watermarks (picture rules in OUTLINE.md).
