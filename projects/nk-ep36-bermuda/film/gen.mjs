@@ -17,7 +17,7 @@ import { SHEET_CSS, REG_CSS, stage, merc, triMap, LEGEND } from "./reg.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const J = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
-const LINES = J("script/lines.json"), ALIGN = J("narration/align.json"), DROP = new Set([19]) /* 019 (hurricane sea, N08 line 3) was not made: the picture tool failed once and the turn's allowance was used up; the line reuses 017 */, SHOTS = J("shots/prompts.json").filter((x) => !DROP.has(x.n));
+const LINES = J("script/lines.json"), ALIGN = J("narration/align.json"), DROP = new Set([]) /* numbers of pictures that were not made; 019 was missing for one render and was made on 9 Dec 2026 */, SHOTS = J("shots/prompts.json").filter((x) => !DROP.has(x.n));
 
 const C = { gold: "#f3d48a", cream: "#f6efdc", navy: "rgba(8,26,34,0.88)", ink: "#061019" };
 const CARD = 4.4; // object card, silent
