@@ -1,26 +1,28 @@
-// EP34 title (9 s, no voice): an empty shelf; the six books that tell the journey drop onto it one by one in the order of printing
-// (1894 … 1983), then the title over them.
+// EP34 title (9 s, no voice): the Palk Strait from real coastlines; the six positions of Article 1 appear from north to south and the
+// line draws itself through them; the island is marked beside position 4; then the title over the map.
 //   node film/title.mjs → film/TITLE/
 import { mkdirSync, writeFileSync, symlinkSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { r, scene, index, sfx, FONTS } from "../kit/gen/lib.mjs";
-import { K, REG_CSS, SHELF_CSS, shelfHtml, shelfJs } from "./reg.mjs";
+import { K, REG_CSS, chart, stage, POS, ISLE, gc } from "./reg.mjs";
 import { TITLE } from "../script/script.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const D = 9, T = 0.8, GO = 3.6, TN = 5.1, TS = 5.9, TF = 6.6; // length, first book, time for the six, title, second line, foot
-const S = shelfHtml("tg", { x: 330, y: 800, W: 1260, n: 6, sc: 1.7 });
-const o = { out: () => S.html, js: shelfJs(S, 6, 0, 0.4, Array.from({ length: 6 }, (_, i) => r(T + (GO * i) / 5))) };
+const D = 9, T = 0.8, GO = 3.2, TN = 5.1, TS = 5.9, TF = 6.6; // length, first position, time for the line, title, second line, foot
+const o = stage("tg", chart(79.62, 700, 8.97, 1920, 872, "tg", 0.5), 0, 104);
+const LINE = POS.slice(1).flatMap((b, i) => gc(POS[i], b, 30).slice(i ? 1 : 0));
+POS.forEach((p, i) => { const t = r(T + (GO * i) / 5); o.dot("p" + i, p, t, K.gold, 9); o.lab("n" + i, p, String(i + 1), t, i === 0 ? 16 : -40, -26, `font: 600 36px/1.2 "NK Oswald", sans-serif;color:${K.gold}`); });
+o.draw("ln", LINE, T, GO, K.gold, 6);
+o.dot("is", ISLE, T + GO + 0.2, "#f0dfae", 6); o.ring("ir", ISLE, T + GO + 0.3, 24, K.red);
 
 const css = `    ${FONTS.serifTa}
     ${FONTS.sansTa}
     ${FONTS.oswald}
 ${REG_CSS}
-${SHELF_CSS}
-    #t-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, #33241a 0%, #1c140e 55%, #0c0805 90%); }
+    #t-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, #173a46 0%, #0c222b 55%, #050f14 90%); }
     #t-map { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; }
-    #t-sh { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: radial-gradient(ellipse at 50% 50%, rgba(18,12,8,0.78) 0%, rgba(18,12,8,0.55) 45%, rgba(18,12,8,0.2) 80%); opacity: 0; }
+    #t-sh { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: radial-gradient(ellipse at 50% 50%, rgba(6,19,26,0.82) 0%, rgba(6,19,26,0.6) 45%, rgba(6,19,26,0.25) 80%); opacity: 0; }
     .t-bar { position: absolute; left: 0; width: 1920px; height: 104px; background: #000; z-index: 60; }
     #t-bar-t { top: 0; } #t-bar-b { bottom: 0; }
     #t-cov { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 40; }
@@ -44,7 +46,7 @@ const html = `    <div id="t-bg" data-layout-ignore></div>
       <div id="t-name">${TITLE[0]}</div>
       <div id="t-rule"></div>
       <div id="t-sub">${TITLE[1]}</div>
-      <div id="t-foot">அலமாரி: எங்கள் வரைவு · நூல்கள் அச்சான வரிசையில் · 1894–1983</div>
+      <div id="t-foot">வரைபடம்: எங்கள் வரைவு · கரைகள்: Natural Earth · கோடு: 1974 ஒப்பந்தம், விதி 1</div>
     </div>
     <div id="t-fade" class="clip" data-start="0" data-duration="${D}" data-track-index="7" data-layout-ignore></div>`;
 
@@ -57,7 +59,7 @@ ${o.js}      tl.to("#t-sh", { opacity: 1, duration: 0.6, ease: "power2.out" }, $
       tl.fromTo("#t-sub", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, ${TS});
       tl.fromTo("#t-foot", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power1.out" }, ${TF});\n`;
 
-const audio = [{ id: "amb", src: "assets/sfx/room-tone.mp3", start: 0, dur: r(D - 0.02), vol: 0.3, mstart: 0 }, ...Array.from({ length: 6 }, (_, i) => sfx("click-soft", T + (GO * i) / 5 + 0.3, 0.35, D)), sfx("whoosh-short", TN - 0.3, 0.14, D), sfx("impact-bass-1", TN + 0.05, 0.28, D)];
+const audio = [{ id: "amb", src: "assets/sfx/room-tone.mp3", start: 0, dur: r(D - 0.02), vol: 0.3, mstart: 0 }, ...Array.from({ length: 6 }, (_, i) => sfx("click-soft", T + (GO * i) / 5, 0.3, D)), sfx("whoosh-short", TN - 0.3, 0.14, D), sfx("impact-bass-1", TN + 0.05, 0.28, D)];
 
 const dir = join(ROOT, "film", "TITLE");
 mkdirSync(join(dir, "compositions"), { recursive: true });

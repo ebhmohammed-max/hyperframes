@@ -1,5 +1,5 @@
-// EP34 film generator (from EP32; the look is this film's own: walnut, parchment and ochre; shelf cards: the shelf of the books that tell
-// the journey, with the books printed so far; title pages, the three questions, chains, maps from film/reg.mjs): one narration clip → one HyperFrames composition in film/Nxx/.
+// EP34 film generator (from EP33; the look is this film's own: deep sea blue, paper and lamp amber; sheet cards: the agreement as one page
+// with the articles of the chapter marked; the strait map, the sheet and the readings from film/reg.mjs): one narration clip → one HyperFrames composition in film/Nxx/.
 //   node film/gen.mjs N01            → film/N01/ (index.html + compositions/pic|cap|ovl.html)
 //   node film/gen.mjs N01 --to 5     → only lines q00..q05 (preview), fades out after the last one
 // Inputs: script/lines.json, narration/align.json, shots/prompts.json, script/script.mjs.
@@ -12,13 +12,14 @@ import { grain } from "../kit/gen/caps.mjs";
 import { TAGS, CLIPS } from "../script/script.mjs";
 const FACTS = 0; // EP22 counter, unused here
 import { buildFx, cardBg, FULL } from "./fx.mjs"; // EP17 additions: graphics layer and chapter card picture
-import { shelfHtml, shelfJs, SHELF_CSS } from "./reg.mjs";
+import { sheetHtml, sheetJs, SHEET_CSS } from "./reg.mjs";
+const LIT = { N02: [0], N03: [1, 2, 3], N04: [4], N05: [5], N06: [6], N07: [], N08: [7, 8] }; // the articles each chapter reads (0 = preamble)
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const J = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 const LINES = J("script/lines.json"), ALIGN = J("narration/align.json"), DROP = new Set([]), SHOTS = J("shots/prompts.json").filter((x) => !DROP.has(x.n));
 
-const C = { gold: "#f3d48a", cream: "#f6efdc", navy: "rgba(26,18,12,0.88)", ink: "#120c08" };
+const C = { gold: "#f3d48a", cream: "#f6efdc", navy: "rgba(8,26,34,0.88)", ink: "#06131a" };
 const CARD = 4.4; // object card, silent
 
 // spoken weight of a piece of Tamil text (syllables)
@@ -170,42 +171,35 @@ export function build(cid, opt = {}) {
     G.html += `    <div id="p-flick" data-layout-ignore></div>\n`;
     G.js += `      { const F = ${JSON.stringify(T)}; for (let f = 0; f < ${Math.ceil(D * 12)}; f++) tl.set("#p-flick", { opacity: F[f % 36] }, f / 12); }\n`; }
 
-  // shelf card: the shelf of the books that tell the journey, with the books printed by this chapter; the books that are new in this
-  // chapter drop onto the board; under it the chapter's title and its date line. No picture on the card.
+  // sheet card: the agreement as one page, preamble and eight articles; the articles this chapter reads are marked, the ones read
+  // before are ticked. Beside it the chapter's number, title and the article line. No picture on the card.
   let cardCss = "", cardHtml = "", cardJs = "";
   if (hasCard) {
-    const PC = "#d9a441", CH = CLIPS.filter((c) => c.title), no = CH.indexOf(clip) + 1, prev = CH[no - 2], had = prev ? prev.shelf : 0, n = clip.shelf;
-    const S = shelfHtml("k-sh", { x: 250, y: 596, W: 1420, n, sc: 1.28 }), tl_ = [...clip.title].length;
+    const PC = "#d9a441", CH = CLIPS.filter((c) => c.title), no = CH.indexOf(clip) + 1, lit = LIT[clip.id] || [], outside = clip.art === -1;
+    const S = sheetHtml("k-sh", { x: 210, y: 160, w: 700, rh: 62, lit, read: outside ? 7 : undefined, out: outside ? "இந்தப் பகுதி: தாளுக்கு வெளியே" : "" }), tl_ = [...clip.title].length;
     cardCss = `    ${FONTS.serifTa}
     ${FONTS.sansTa}
     ${FONTS.oswald}
-${SHELF_CSS}
+${SHEET_CSS}
     #k-card { position: absolute; inset: 0; z-index: 80; }
-    #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, #33241a 0%, #1c140e 55%, #0c0805 90%); }
+    #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, #173a46 0%, #0c222b 55%, #050f14 90%); }
     #k-all { position: absolute; inset: 0; }
-    #k-no { position: absolute; left: 250px; top: 150px; width: 1420px; font: 600 30px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 3px; color: ${PC}; white-space: nowrap; opacity: 0; }
-    #k-em { position: absolute; left: 250px; top: 400px; width: 1420px; text-align: center; font: 500 40px/1.5 "NK Serif Tamil", serif; color: rgba(243,234,214,0.45); white-space: nowrap; opacity: 0; }
-    #k-lab { position: absolute; left: 250px; top: 628px; width: 1420px; font: 500 25px/1.5 "NK Sans Tamil", sans-serif; color: rgba(243,234,214,0.6); white-space: nowrap; opacity: 0; }
-    #k-cnt { position: absolute; left: 250px; top: 628px; width: 1420px; text-align: right; font: 500 25px/1.5 "NK Sans Tamil", sans-serif; color: rgba(243,234,214,0.6); white-space: nowrap; opacity: 0; }
-    #k-title { position: absolute; left: 250px; top: 706px; width: 1420px; font: 700 ${tl_ <= 18 ? 84 : tl_ <= 26 ? 70 : 58}px/1.4 "NK Serif Tamil", serif; color: #f3ead6; white-space: nowrap; opacity: 0; }
-    #k-rule { position: absolute; left: 250px; top: 846px; width: 420px; height: 3px; background: ${PC}; transform-origin: 0% 50%; }
-    #k-stamp { position: absolute; left: 250px; top: 862px; width: 1420px; font: 600 36px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }`;
+    #k-no { position: absolute; left: 990px; top: 300px; width: 760px; font: 600 30px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 3px; color: ${PC}; white-space: nowrap; opacity: 0; }
+    #k-title { position: absolute; left: 990px; top: 366px; width: 760px; font: 700 ${tl_ <= 16 ? 84 : 72}px/1.35 "NK Serif Tamil", serif; color: #f3ead6; text-wrap: balance; opacity: 0; }
+    #k-rule { position: absolute; left: 990px; top: 640px; width: 420px; height: 3px; background: ${PC}; transform-origin: 0% 50%; }
+    #k-stamp { position: absolute; left: 990px; top: 660px; width: 760px; font: 600 38px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }`;
     cardHtml = `    <div id="k-card" class="clip" data-start="0" data-duration="${r(CARD + 0.5)}" data-track-index="4" data-layout-allow-overflow>
       <div id="k-bg"></div>
       <div id="k-all">
-        <div id="k-no">பகுதி ${no} / ${CH.length}</div>
         ${S.html}
-        ${n === 0 ? '<div id="k-em">இந்தப் பயணத்தைச் சொல்லும் நூல்: இன்னும் ஒன்றும் இல்லை</div>' : ""}
-        <div id="k-lab">இயேசுவின் இந்தியப் பயணத்தைச் சொல்லும் நூல்கள் · அச்சான வரிசையில்</div>
-        <div id="k-cnt">இதுவரை ${n} நூல்</div>
+        <div id="k-no">பகுதி ${no} / ${CH.length}</div>
         <div id="k-title">${esc(clip.title)}</div>
         <div id="k-rule"></div>
         <div id="k-stamp">${esc(clip.stamp)}</div>
       </div>
     </div>\n`;
-    cardJs = shelfJs(S, n, had, 0.15) + `      tl.fromTo("#k-no", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0.2);
-      tl.fromTo(["#k-lab", "#k-cnt"], { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0.7);
-${n === 0 ? '      tl.fromTo("#k-em", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, 0.9);\n' : ""}      tl.fromTo("#k-title", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 1.0);
+    cardJs = sheetJs(S, lit, 0.15, 1.0) + `      tl.fromTo("#k-no", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0.5);
+      tl.fromTo("#k-title", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 1.0);
       tl.fromTo("#k-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, 1.3);
       tl.fromTo("#k-stamp", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.5);
       tl.to("#k-all", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${r(CARD - 0.35)});
@@ -331,7 +325,7 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
     css: `    ${FONTS.sansTa}
     ${FONTS.oswald}${sCss}
     .o-tag { position: absolute; left: 64px; top: 21px; width: 680px; height: 64px; }
-    .o-in { opacity: 0; display: inline-flex; align-items: center; gap: 14px; padding: 7px 24px 7px 16px; background: #22160f; border: 1.5px solid rgba(217,164,65,0.8); }
+    .o-in { opacity: 0; display: inline-flex; align-items: center; gap: 14px; padding: 7px 24px 7px 16px; background: #0c222b; border: 1.5px solid rgba(217,164,65,0.8); }
     .o-dot { width: 12px; height: 12px; background: #d9a441; transform: rotate(45deg); }
     .o-no { font: 600 34px/1.2 "NK Oswald", sans-serif; color: ${C.gold}; letter-spacing: 0.02em; padding-right: 14px; border-right: 1.5px solid rgba(243,212,138,0.45); white-space: nowrap; }
     .o-of { font-size: 24px; color: rgba(243,212,138,0.7); }
@@ -372,7 +366,7 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
 }
 
 // Captions that would wrap to three lines at 52 px (seen on rendered frames or stills): set in 45 px.
-const SMALLCAP = { N16: ["c20"] }; // captions that would stand on three lines at full size (node tools/caplines.mjs)
+const SMALLCAP = {}; // captions that would stand on three lines at full size (node tools/caplines.mjs)
 const args = process.argv.slice(2);
 if (args.length) {
   const to = args.includes("--to") ? Number(args[args.indexOf("--to") + 1]) : null;
