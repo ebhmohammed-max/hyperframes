@@ -1,4 +1,4 @@
-// EP34 picture language beyond the pictures themselves. One more layer ("gfx", between the pictures and the tags), filled only where
+// EP35 picture language beyond the pictures themselves. One more layer ("gfx", between the pictures and the tags), filled only where
 // a script line asks for it in script/fx_table.mjs:
 //   reg   [kind, …]  (+ regFrom, regUntil, regLines)   a code-drawn plate (film/reg.mjs), between the bars, over the pictures
 //   stat  [big, label, source, at?, hold?]             a number card on the left (at = sentence of the line where it appears);
@@ -34,7 +34,7 @@ export function buildFx({ cid, win, lead, D }) {
     for (let si = 0; si < STATS.length; si++) {
       const [big, lab, src = "", at, hold = 0] = STATS[si], id = `x${n}s${si}`, a0 = Math.max(t0, U(w, at ?? w.a.un.length - 1) - 0.05), a1 = si + 1 < STATS.length ? U(w, STATS[si + 1][3]) - 0.15 : fx.reg && fx.regFrom != null ? Math.min(tE + hold, U(w, fx.regFrom) - 0.15) : tE + hold; // a plate that starts later in the line takes the screen from the last card
       css += `
-    #${id}-c { position: absolute; left: 64px; top: 150px; padding: 14px 40px 18px 30px; background: linear-gradient(170deg, rgba(18,48,58,0.95) 0%, rgba(6,19,26,0.95) 100%); border: 2px solid rgba(217,164,65,0.8); border-left: 10px solid ${K.gold}; box-shadow: 0 10px 40px rgba(0,0,0,0.6); opacity: 0; }
+    #${id}-c { position: absolute; left: 64px; top: 150px; padding: 14px 40px 18px 30px; background: linear-gradient(170deg, rgba(58,26,60,0.95) 0%, rgba(18,6,16,0.95) 100%); border: 2px solid rgba(224,184,99,0.8); border-left: 10px solid ${K.gold}; box-shadow: 0 10px 40px rgba(0,0,0,0.6); opacity: 0; }
     #${id}-b { font: 600 108px/1.2 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${K.gold}; white-space: nowrap;${/[\u0B80-\u0BFF]/.test(big) ? " padding-bottom: 14px;" : ""} }
     #${id}-l { font: 600 34px/1.4 "NK Sans Tamil", sans-serif; color: ${K.sand}; white-space: nowrap; }
     #${id}-s { margin-top: 4px; font: 500 25px/1.4 "NK Sans Tamil", sans-serif; color: ${K.turq}; white-space: nowrap; }`;

@@ -1,31 +1,28 @@
-// EP34 graphics, made for this film only. Nothing here is a picture: every plate is drawn in code.
+// EP35 graphics, made for this film only. Nothing here is a picture: every plate is drawn in code.
 // A script line asks for a plate with its fx field (script/fx_table.mjs):   { reg: [kind, ...args], regFrom: sentence, regUntil: sentence | [sentence, line offset], regLines: n }
-//   sheet  lit, [[text, at, k, colour], …], note             the agreement as a sheet: preamble and eight articles, the ones in `lit` marked,
-//                                                            the ones before them ticked as read; beside it, short lines of text
-//   strait { view, pts, line, isle, sides, dist, zone, labs, items }   the Palk Strait from real coastlines (film/palk10.json: Natural Earth
-//                                                            1:10m, public domain, by way of the npm package world-atlas), the six positions of
-//                                                            Article 1 and the line through them; view "near" is the sea round position 4
+//   ledger { lit, done, cells, chips, pulse, col, hide }     the film's form: the register of handovers (year, from whom, to whom, how); a row is
+//                                                            lit, cells are written at their sentence, name tags mark where a claim stops the ledger
+//   route  { done, go, sea, items }                          where the stone went, on a map from real coastlines (film/land50.json: Natural Earth
+//                                                            1:50m, public domain); marks and straight strokes, not roads
 //   line   head, note, [, total], events, gap                years on one line
-//   cards  head, [[title, sub, colour, at, k, boxAt?], …], note     boxes side by side (used for "whose reading": the title names the party)
+//   cards  head, [[title, sub, colour, at, k, boxAt?], …], note     boxes side by side (used for "two accounts" and "whose claim")
 //   quote  head, [[text, at, k?, colour?], …], note         a quoted text, one line per sentence
 //   list   head, [[text, at, k], …], note                   numbered points
 //   bars   head, note, [[label, value, frac, colour, at, k], …], [row, at, text]?    rows with a bar; a line of text under them can follow
 // Every plate sits between the film bars; the captions run on the dark strip under it.
 // T(i, k = 0) = film time at which sentence i of line (this line + k) starts; fractions allowed. Coordinates are px inside the plate (1640 × 668).
-// The map is ours: positions 1–6 are the co-ordinates printed in Article 1; the island is a mark at 9°23′N 79°31′E, not a survey.
-// T(i, k = 0) = film time at which sentence i of line (this line + k) starts; fractions allowed. Coordinates are px inside the plate (1640 × 668).
 import { readFileSync } from "node:fs";
 import { r, esc } from "../kit/gen/lib.mjs";
 
-export const K = { gold: "#d9a441", sand: "#f3ead6", dim: "rgba(243,234,214,0.62)", turq: "#9fc5b0", red: "#e2674f", sea: "#12303a", deep: "#06131a", land: "#566f5c" }; // lamp amber, paper, sea green and coral on deep sea blue
+export const K = { gold: "#e0b863", sand: "#f4ecdc", dim: "rgba(244,236,220,0.62)", turq: "#bcdcea", red: "#e2674f", sea: "#2b1230", deep: "#12060f", land: "#6b5a66" }; // champagne gold, paper, diamond ice and ink red on velvet plum
 const COL = (c) => K[c] || c;
 
 export const REG_CSS = `
-    .rg-w { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: radial-gradient(ellipse at 50% 36%, #143540 0%, #0c222b 52%, ${K.deep} 86%); opacity: 0; overflow: hidden; }
-    .rg-w.rg-dim { background: rgba(5,16,22,0.78); }
+    .rg-w { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: radial-gradient(ellipse at 50% 36%, #3a1a3c 0%, #23102a 52%, ${K.deep} 86%); opacity: 0; overflow: hidden; }
+    .rg-w.rg-dim { background: rgba(16,5,14,0.78); }
     .rg-s { position: absolute; left: 140px; top: 20px; width: 1640px; height: 668px; box-sizing: border-box; }
-    .rg-fr { position: absolute; left: 0; top: 0; width: 1640px; height: 668px; box-sizing: border-box; border: 2px solid rgba(217,164,65,0.8); }
-    .rg-fr2 { position: absolute; left: 8px; top: 8px; width: 1624px; height: 652px; box-sizing: border-box; border: 1px solid rgba(217,164,65,0.35); }
+    .rg-fr { position: absolute; left: 0; top: 0; width: 1640px; height: 668px; box-sizing: border-box; border: 2px solid rgba(224,184,99,0.8); }
+    .rg-fr2 { position: absolute; left: 8px; top: 8px; width: 1624px; height: 652px; box-sizing: border-box; border: 1px solid rgba(224,184,99,0.35); }
     .rg-h { position: absolute; left: 44px; top: 18px; width: 900px; font: 700 34px/1.5 "NK Serif Tamil", serif; color: ${K.gold}; white-space: nowrap; }
     .rg-n { position: absolute; right: 44px; top: 28px; width: 760px; text-align: right; font: 500 23px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; }
     .rg-r { position: absolute; left: 44px; top: 80px; width: 1552px; height: 1px; background: ${K.gold}; opacity: 0.55; }
@@ -122,9 +119,9 @@ export function ortho(lon0, lat0, R, cx, cy, uid) {
   for (let lo = -180; lo < 180; lo += 30) seg(Array.from({ length: 57 }, (_, i) => [lo, -84 + i * 3]));
   for (let la = -60; la <= 60; la += 30) seg(Array.from({ length: 121 }, (_, i) => [-180 + i * 3, la]));
   const base = `<defs><radialGradient id="${uid}-og" cx="42%" cy="36%" r="75%"><stop offset="0" stop-color="#27508f"/><stop offset="0.6" stop-color="#15305f"/><stop offset="1" stop-color="#0a1836"/></radialGradient><clipPath id="${uid}-oc"><circle cx="${cx}" cy="${cy}" r="${R}"/></clipPath></defs>` +
-    `<circle cx="${cx}" cy="${cy}" r="${R + 7}" fill="rgba(159,197,176,0.10)"/><circle cx="${cx}" cy="${cy}" r="${R}" fill="url(#${uid}-og)"/>` +
-    `<g clip-path="url(#${uid}-oc)"><path d="${grat}" fill="none" stroke="rgba(159,197,176,0.16)" stroke-width="1"/><path d="${land}" fill="${K.land}" stroke="rgba(243,234,214,0.55)" stroke-width="1" stroke-linejoin="round"/></g>` +
-    `<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="rgba(159,197,176,0.55)" stroke-width="2"/>`;
+    `<circle cx="${cx}" cy="${cy}" r="${R + 7}" fill="rgba(188,220,234,0.10)"/><circle cx="${cx}" cy="${cy}" r="${R}" fill="url(#${uid}-og)"/>` +
+    `<g clip-path="url(#${uid}-oc)"><path d="${grat}" fill="none" stroke="rgba(188,220,234,0.16)" stroke-width="1"/><path d="${land}" fill="${K.land}" stroke="rgba(243,234,214,0.55)" stroke-width="1" stroke-linejoin="round"/></g>` +
+    `<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="rgba(188,220,234,0.55)" stroke-width="2"/>`;
   const path = (pts) => { let d = "", cur = []; for (const ll of pts) { const s = p(ll); if (s) cur.push(s); else { d += dstr(cur); cur = []; } } return d + dstr(cur); };
   return { p, path, base, W: cx * 2, H: cy * 2, kind: "globe" };
 }
@@ -147,42 +144,14 @@ export function merc(lonC, span, latB, W, H, uid, gstep = 15) {
   let grat = "";
   for (let lo = -180; lo < 180; lo += gstep) { const x = f1(p([lo, 0])[0]); grat += `M${x} 0L${x} ${H}`; }
   for (let la = -75; la <= 75; la += gstep) { const y = f1(p([lonC, la])[1]); if (y > 0 && y < H) grat += `M0 ${y}L${W} ${y}`; }
-  const base = `<defs><clipPath id="${uid}-mc"><rect x="0" y="0" width="${W}" height="${H}"/></clipPath></defs><rect x="0" y="0" width="${W}" height="${H}" fill="#17262a"/>` +
-    `<g clip-path="url(#${uid}-mc)"><path d="${grat}" fill="none" stroke="rgba(159,197,176,0.13)" stroke-width="1"/><path d="${land}" fill="${K.land}" stroke="rgba(243,234,214,0.55)" stroke-width="1" stroke-linejoin="round"/></g>`;
+  const base = `<defs><clipPath id="${uid}-mc"><rect x="0" y="0" width="${W}" height="${H}"/></clipPath></defs><rect x="0" y="0" width="${W}" height="${H}" fill="#1d1220"/>` +
+    `<g clip-path="url(#${uid}-mc)"><path d="${grat}" fill="none" stroke="rgba(188,220,234,0.13)" stroke-width="1"/><path d="${land}" fill="${K.land}" stroke="rgba(243,234,214,0.55)" stroke-width="1" stroke-linejoin="round"/></g>`;
   const path = (pts) => { let d = "", cur = []; for (const ll of pts) { const sp = p(ll); if (cur.length && abs(sp[0] - cur.at(-1)[0]) > W / 2) { d += dstr(cur); cur = []; } cur.push(sp); } return d + dstr(cur); };
-  return { p, path, base, W, H, latT, s, kind: "flat", frame: `<rect x="1" y="1" width="${W - 2}" height="${H - 2}" fill="none" stroke="rgba(217,164,65,0.55)" stroke-width="2"/>` };
+  return { p, path, base, W, H, latT, s, kind: "flat", frame: `<rect x="1" y="1" width="${W - 2}" height="${H - 2}" fill="none" stroke="rgba(224,184,99,0.55)" stroke-width="2"/>` };
 }
 
 // Places [longitude, latitude, name]. Routes are great-circle legs between places: "the route this book tells", never a surveyed road.
 
-// ── the strait. Positions are [longitude, latitude].
-const PALK = JSON.parse(readFileSync(new URL("./palk10.json", import.meta.url), "utf8"));
-const dm = (d, m) => d + m / 60;
-/** Article 1 of the agreement of 26 and 28 June 1974: positions 1 to 6, as printed (latitude north, longitude east). */
-export const POS = [[dm(80, 3), dm(10, 5)], [dm(79, 35), dm(9, 57)], [dm(79, 22.6), dm(9, 40.15)], [dm(79, 30.7), dm(9, 21.8)], [dm(79, 32), dm(9, 13)], [dm(79, 32), dm(9, 6)]];
-export const ISLE = [dm(79, 31), dm(9, 23)]; // Kachchativu, to the minute
-export const PLACES = {
-  ram: [79.31, 9.288, "ராமேஸ்வரம்"], delft: [79.69, 9.515, "நெடுந்தீவு"], jaf: [80.01, 9.665, "யாழ்ப்பாணம்"], tal: [79.73, 9.1, "தலைமன்னார்"],
-  kod: [79.86, 10.29, "கோடியக்கரை"], tn: [79.0, 9.95, "தமிழ்நாடு"], sl: [80.1, 9.2, "இலங்கை"], palk: [79.5, 9.84, "பாக் ஜலசந்தி"], pbay: [79.25, 9.62, "பாக் விரிகுடா"],
-};
-/** Nearest point of the line to a place, and the distance in nautical miles (measured on the sphere). */
-export function nearest(pt) {
-  let best = null;
-  for (let i = 0; i + 1 < POS.length; i++) for (const q of gc(POS[i], POS[i + 1], 400)) { const d = km(pt, q) / 1.852; if (!best || d < best.nm) best = { nm: d, q, leg: i + 1 }; }
-  return best;
-}
-/** Flat chart of a small sea: Mercator, centred on longitude lonC, s px per degree, bottom edge at latitude latB, W × H px. */
-export function chart(lonC, s, latB, W, H, uid, gstep) {
-  const pB = psi(latB), p = ([lo, la]) => [W / 2 + (lo - lonC) * s, H - (psi(la) - pB) * s];
-  let land = "", grat = "";
-  for (const ring of PALK) land += dstr(thin(ring.map(p), 0.6), true);
-  for (let lo = Math.ceil((lonC - W / 2 / s) / gstep) * gstep; lo < lonC + W / 2 / s; lo += gstep) { const x = f1(p([lo, latB])[0]); grat += `M${x} 0L${x} ${H}`; }
-  for (let la = Math.ceil(latB / gstep) * gstep; ; la += gstep) { const y = f1(p([lonC, la])[1]); if (y < 0) break; grat += `M0 ${y}L${W} ${y}`; }
-  const base = `<defs><clipPath id="${uid}-mc"><rect x="0" y="0" width="${W}" height="${H}"/></clipPath></defs><rect x="0" y="0" width="${W}" height="${H}" fill="#0e2b37"/>` +
-    `<g clip-path="url(#${uid}-mc)"><path d="${grat}" fill="none" stroke="rgba(159,197,176,0.13)" stroke-width="1"/><path d="${land}" fill="${K.land}" stroke="rgba(243,234,214,0.6)" stroke-width="1.2" stroke-linejoin="round"/></g>`;
-  const path = (pts) => dstr(pts.map(p));
-  return { p, path, base, W, H, s, kind: "flat", frame: `<rect x="1" y="1" width="${W - 2}" height="${H - 2}" fill="none" stroke="rgba(217,164,65,0.55)" stroke-width="2"/>` };
-}
 const PLANE = "";
 
 export function stage(id, M, MX, MY) {
@@ -197,7 +166,7 @@ export function stage(id, M, MX, MY) {
   o.dot = (k, ll, t, col = K.sand, rad = 6) => { const [x, y] = XY(ll); o.svg += `<circle id="${key(k)}" cx="${f1(x)}" cy="${f1(y)}" r="${rad}" fill="${col}" stroke="${K.deep}" stroke-width="1.5" opacity="0"/>`; o.js += show("#" + key(k), t, "", "", 0.3); return "#" + key(k); };
   o.ring = (k, ll, t, rad = 16, col = K.gold) => { const [x, y] = XY(ll); o.svg += `<circle id="${key(k)}" cx="${f1(x)}" cy="${f1(y)}" r="${rad}" fill="none" stroke="${col}" stroke-width="3" opacity="0"/>`; o.js += `      tl.fromTo("#${key(k)}", { opacity: 0, scale: 2.2, svgOrigin: "${f1(x)} ${f1(y)}" }, { opacity: 1, scale: 1, duration: 0.5, ease: "power2.out" }, ${r(t)});\n`; return "#" + key(k); };
   /** a closed shape (a range circle) */
-  o.area = (k, pts, t, c, fill = "rgba(159,197,176,0.13)", stroke = "rgba(159,197,176,0.8)") => { const [x, y] = XY(c); o.svg += `<path id="${key(k)}" d="${M.path(pts)}Z" fill="${fill}" stroke="${stroke}" stroke-width="2" opacity="0"/>`; o.js += `      tl.fromTo("#${key(k)}", { opacity: 0, scale: 0.4, svgOrigin: "${f1(x)} ${f1(y)}" }, { opacity: 1, scale: 1, duration: 0.7, ease: "power2.out" }, ${r(t)});\n`; return "#" + key(k); };
+  o.area = (k, pts, t, c, fill = "rgba(188,220,234,0.13)", stroke = "rgba(188,220,234,0.8)") => { const [x, y] = XY(c); o.svg += `<path id="${key(k)}" d="${M.path(pts)}Z" fill="${fill}" stroke="${stroke}" stroke-width="2" opacity="0"/>`; o.js += `      tl.fromTo("#${key(k)}", { opacity: 0, scale: 0.4, svgOrigin: "${f1(x)} ${f1(y)}" }, { opacity: 1, scale: 1, duration: 0.7, ease: "power2.out" }, ${r(t)});\n`; return "#" + key(k); };
   /** a name on the map */
   o.lab = (k, ll, s, t, dx = 10, dy = -18, st = "") => { const [x, y] = o.xy(ll); o.html += tx(key(k), x + dx, y + dy, s, "rg-ml", "opacity:0;" + st); o.js += show("#" + key(k), t, "", "", 0.3); return "#" + key(k); };
   /** text in the plate: kind e (large figure), b (serif), t (small) */
@@ -218,39 +187,79 @@ export function stage(id, M, MX, MY) {
   return o;
 }
 
-// ── the sheet: the agreement of 26 and 28 June 1974 as one page, preamble and eight articles
-export const ARTS = [["முன்னுரை", "நியாயமான, சமமான தீர்வு"], ["விதி 1", "எல்லைக் கோடு · ஆறு புள்ளி"], ["விதி 2", "வரைபடத்தில் கோடு"], ["விதி 3", "கடலில் குறிக்கும் முறை"],
-  ["விதி 4", "இறையாண்மை · அவரவர் பக்கம்"], ["விதி 5", "மீனவர், யாத்ரீகர் வருகை"], ["விதி 6", "கலங்களின் பாரம்பரிய உரிமை"], ["விதி 7", "கோட்டுக்குக் குறுக்கே கனிமம்"], ["விதி 8", "உறுதிப்படுத்தல் · அமல்"]];
-export const SHEET_CSS = `
-    .sh-p { position: absolute; background: linear-gradient(175deg, #f1ebdc 0%, #e2dac4 100%); box-shadow: 0 16px 54px rgba(0,0,0,0.65); box-sizing: border-box; opacity: 0; }
-    .sh-t { position: absolute; left: 0; width: 100%; text-align: center; font: 700 30px/1.4 "NK Serif Tamil", serif; color: #1b2530; white-space: nowrap; }
-    .sh-d { position: absolute; left: 0; width: 100%; text-align: center; font: 500 20px/1.4 "NK Sans Tamil", sans-serif; color: #56616c; white-space: nowrap; }
-    .sh-l { position: absolute; left: 6%; width: 88%; height: 2px; background: #1b2530; opacity: 0.55; }
-    .sh-r { position: absolute; left: 0; width: 100%; opacity: 0; }
-    .sh-h { position: absolute; left: 2.5%; top: 3px; width: 95%; bottom: 3px; background: rgba(226,103,79,0.2); border-left: 9px solid #c8452d; box-sizing: border-box; opacity: 0; transform-origin: 0% 50%; }
-    .sh-m { position: absolute; box-sizing: border-box; border: 2px solid #1b2530; }
-    .sh-k { position: absolute; font: 700 26px/1.4 "NK Sans Tamil", sans-serif; color: #1b2530; white-space: nowrap; }
-    .sh-s { position: absolute; font: 500 24px/1.4 "NK Sans Tamil", sans-serif; color: #3d4852; white-space: nowrap; }
-    .sh-out { position: absolute; left: 0; width: 100%; text-align: center; font: 700 26px/1.4 "NK Sans Tamil", sans-serif; color: #c8452d; white-space: nowrap; opacity: 0; }`;
-/** The sheet at (x, y), w wide, rows of rh px. lit = articles being read (0 = preamble); the rows before them are ticked as read. out = a line under the rows. */
-export function sheetHtml(id, { x, y, w, rh = 56, lit = [], read = lit.length ? Math.min(...lit) : 0, out = "" }) {
-  const sc = rh / 56, hh = round(86 * sc), H = hh + rh * ARTS.length + round(out ? 58 * sc : 18 * sc), f = (n) => round(n * sc);
-  let html = `<div id="${id}" class="sh-p" style="left:${x}px;top:${y}px;width:${w}px;height:${H}px"><div class="sh-t" style="top:${f(8)}px;font-size:${f(30)}px">இந்தியா – இலங்கை ஒப்பந்தம்</div><div class="sh-d" style="top:${f(48)}px;font-size:${f(20)}px">26, 28 ஜூன் 1974 · வரலாற்று நீர்ப்பரப்பில் எல்லை</div><div class="sh-l" style="top:${hh - 4}px"></div>`;
-  ARTS.forEach(([k, s], i) => {
-    const on = lit.includes(i), done = i < read && !on, m = f(18);
-    html += `<div id="${id}-r${i}" class="sh-r" style="top:${hh + i * rh}px;height:${rh}px">${on ? `<div id="${id}-h${i}" class="sh-h"></div>` : ""}` +
-      `<div class="sh-m" style="left:${f(34)}px;top:${round((rh - m) / 2)}px;width:${m}px;height:${m}px;${on ? "background:#c8452d;border-color:#c8452d" : done ? "background:#1b2530" : "opacity:0.45"}"></div>` +
-      `<div class="sh-k" style="left:${f(70)}px;top:${round((rh - f(37)) / 2)}px;font-size:${f(26)}px;${on || done ? "" : "opacity:0.55"}">${esc(k)}</div><div class="sh-s" style="left:${f(250)}px;top:${round((rh - f(34)) / 2)}px;font-size:${f(24)}px;${on ? "color:#1b2530;font-weight:700" : done ? "" : "opacity:0.55"}">${esc(s)}</div></div>`;
+// ── places of this film. [longitude, latitude, name]. The marks for Persia and Afghanistan stand at Mashhad and Kandahar (the seats of
+// Nadir Shah and Ahmad Shah) as marks of the country; the film does not say the stone lay in those towns. Legs are straight great-circle
+// strokes between marks: "from here to there", never a road.
+export const STN = [[80.03, 16.72, "கொல்லூர்?"], [77.21, 28.61, "டெல்லி"], [59.6, 36.3, "பாரசீகம்"], [65.7, 31.6, "ஆப்கானிஸ்தான்"], [71.55, 34.01, "பெஷாவர்"], [74.34, 31.55, "லாகூர்"], [72.83, 18.96, "பம்பாய்"]];
+const STN_AT = [[14, -16], [16, -6], [-128, -18], [-150, 22], [-124, -44], [16, -12], [16, -8]]; // label offsets
+
+// ── the ledger: one row for each time the record shows the stone changing hands, the same four columns in every row.
+// Row 0 is a "pencil row" (before the first sure mention, the 1740s); rows 1–4 are the four handovers; rows 5 and 6 are not handovers
+// (the recut of 1852: the stone changed, not the hands; today: claims only) and stand under a double rule.
+export const COLS = [["வருஷம்", 0.13], ["யார்கிட்ட இருந்து", 0.26], ["யாருக்கு", 0.27], ["எப்படி", 0.34]];
+export const ROWS = [
+  { c: ["1526? · 1665?", "?", "?", "உறுதியான பதிவு இல்லை"], kind: "pencil" },
+  { c: ["1739", "முஹம்மது ஷா", "நாதிர் ஷா", "போரில் வென்றவர் எடுத்தார்"] },
+  { c: ["1747", "நாதிர் ஷா குடும்பம்", "அஹ்மத் ஷா துரானி", "மன்னர் கொல்லப்பட்ட பின்"] },
+  { c: ["1813", "ஷா ஷுஜா", "ரஞ்சித் சிங்", "அடைக்கலம் தேடி வந்தவரிடம்"] },
+  { c: ["1849", "துலீப் சிங்", "விக்டோரியா ராணி", "போரில் தோற்ற அரசு · வயது 10"] },
+  { c: ["1852", "186 காரட்", "105.6 காரட்", "கை மாறவில்லை · கல் மாறியது"], kind: "other" },
+  { c: ["இன்று", "லண்டன் டவர்", "—", "கை மாறவில்லை · கோரிக்கை"], kind: "other" },
+];
+const INK = "#1f1a26", RED = "#b23a22";
+export const LEDGER_CSS = `
+    .lg-p { position: absolute; background: linear-gradient(175deg, #f3ecdb 0%, #e4dac2 100%); box-shadow: 0 16px 54px rgba(0,0,0,0.65); box-sizing: border-box; opacity: 0; }
+    .lg-hd { position: absolute; top: 0; font: 700 24px/1.4 "NK Sans Tamil", sans-serif; color: ${INK}; white-space: nowrap; letter-spacing: 0.02em; }
+    .lg-hl { position: absolute; left: 1.2%; width: 97.6%; height: 3px; background: ${INK}; opacity: 0.7; }
+    .lg-vl { position: absolute; width: 1px; background: ${INK}; opacity: 0.28; }
+    .lg-rl { position: absolute; left: 1.2%; width: 97.6%; height: 1px; background: ${INK}; opacity: 0.22; }
+    .lg-r { position: absolute; left: 0; width: 100%; opacity: 0; }
+    .lg-h { position: absolute; left: 0.6%; top: 3px; width: 98.8%; bottom: 3px; background: rgba(178,58,34,0.16); border-left: 10px solid ${RED}; box-sizing: border-box; opacity: 0; transform-origin: 0% 50%; }
+    .lg-u { position: absolute; top: 5px; bottom: 5px; background: rgba(178,58,34,0.2); border-bottom: 3px solid ${RED}; box-sizing: border-box; opacity: 0; }
+    .lg-c { position: absolute; top: 0; height: 100%; display: flex; align-items: center; font: 600 28px/1.4 "NK Sans Tamil", sans-serif; color: ${INK}; white-space: nowrap; }
+    .lg-c.lg-y { font-family: "NK Oswald", "NK Sans Tamil", sans-serif; font-weight: 600; }
+    .lg-c.lg-how { color: ${RED}; font-weight: 700; }
+    .lg-pen .lg-c { color: #7d7888; font-weight: 500; }
+    .lg-pen .lg-c.lg-how { color: #7d7888; }
+    .lg-chip { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); padding: 0 9px 2px; border-radius: 4px; font: 700 18px/1.4 "NK Sans Tamil", sans-serif; color: #f3ecdb; white-space: nowrap; opacity: 0; }
+    .lg-cb { position: absolute; box-sizing: border-box; border: 5px solid ${RED}; opacity: 0; }`;
+export const SHEET_CSS = LEDGER_CSS; // the name the generator and the still tool load
+const cpn = (s) => [...s].length;
+const wem = (s, ta = 0.68) => [...s].reduce((a, ch) => a + (/[\u0B80-\u0BFF]/.test(ch) ? ta : ch === " " ? 0.3 : 0.5), 0); // rough width in em: Tamil code points and the rest
+const fitpx = (s, w, max, ta) => Math.max(15, Math.min(max, Math.floor(w / Math.max(wem(s, ta), 0.5))));
+/** The ledger at (x, y), w wide, rows of rh px. lit = the row being read (marked; its cells after the year start hidden);
+ *  done = rows before this index stand complete (default: lit, or all). chips = [[row, col, text, colour], …] name tags inside a cell. */
+export function ledgerHtml(id, { x, y, w, rh = 62, lit = null, done = lit ?? ROWS.length, chips = [], hide = [], names = [] }) {
+  const sc = rh / 62, f = (n) => round(n * sc), hh = f(56), H = hh + rh * ROWS.length + f(14), X = [0]; COLS.forEach(([, fr]) => X.push(X.at(-1) + fr * w));
+  const pad = f(22), chipFs = f(18);
+  let html = `<div id="${id}" class="lg-p" style="left:${x}px;top:${y}px;width:${w}px;height:${H}px">`;
+  COLS.forEach(([nm], j) => { html += `<div class="lg-hd" style="left:${round(X[j] + pad)}px;top:${f(11)}px;font-size:${f(24)}px;${j === 3 ? `color:${RED}` : "opacity:0.75"}">${esc(nm)}</div>`; if (j) html += `<div class="lg-vl" style="left:${round(X[j])}px;top:${f(8)}px;height:${H - f(18)}px"></div>`; });
+  html += `<div class="lg-hl" style="top:${hh - 4}px"></div>`;
+  ROWS.forEach((R, i) => {
+    const on = i === lit, full = i < done && !on, top = hh + i * rh;
+    if (i) html += `<div class="lg-rl" style="top:${top}px${i === 5 ? ";height:2px;opacity:0.6" : ""}"></div>` + (i === 5 ? `<div class="lg-rl" style="top:${top + 5}px;height:2px;opacity:0.6"></div>` : "");
+    html += `<div id="${id}-r${i}" class="lg-r${R.kind === "pencil" ? " lg-pen" : ""}" style="top:${top}px;height:${rh}px">${on ? `<div id="${id}-h${i}" class="lg-h"></div>` : ""}<div id="${id}-u${i}" class="lg-u" style="left:${round(X[3] + 6)}px;width:${round(X[4] - X[3] - 14)}px"></div>`;
+    R.c.forEach((s, j) => {
+      const cw = X[j + 1] - X[j], chip = chips.map((c, n) => [c, n]).filter(([c]) => c[0] === i && c[1] === j), chipW = chip.reduce((a, [c]) => a + wem(c[2], 0.62) * chipFs + 30, 0);
+      const fs = fitpx(s, cw - pad - 12 - chipW, f(j === 0 ? 32 : 31), j === 3 ? 0.86 : chipW ? 0.73 : 0.7), named = names.includes(i) && j < 3, vis = j === 0 ? (full || on || named ? 1 : 0.45) : (full || named) && !hide.some(([a, b]) => a === i && b === j) ? 1 : 0;
+      html += `<div id="${id}-c${i}${j}" class="lg-c${j === 0 ? " lg-y" : j === 3 ? " lg-how" : ""}" style="left:${round(X[j])}px;width:${round(cw)}px;padding-left:${pad}px;box-sizing:border-box;font-size:${fs}px;opacity:${vis}">${esc(s)}` +
+        chip.map(([c, n]) => `<span id="${id}-k${n}" class="lg-chip" style="font-size:${chipFs}px;background:${COL(c[3] || RED)}">${esc(c[2])}</span>`).join("") + `</div>`;
+    });
+    html += `</div>`;
   });
-  if (out) html += `<div id="${id}-o" class="sh-out" style="top:${hh + rh * ARTS.length + f(6)}px;font-size:${f(26)}px">${esc(out)}</div>`;
-  return { html: html + "</div>", H, sel: "#" + id, row: (i) => `#${id}-r${i}`, hi: (i) => `#${id}-h${i}`, out: out ? `#${id}-o` : null };
+  html += `<div id="${id}-cb" class="lg-cb" style="left:${round(X[3] + 2)}px;top:${f(4)}px;width:${round(X[4] - X[3] - 6)}px;height:${H - f(8)}px"></div></div>`;
+  return { html, H, sel: "#" + id, row: (i) => `#${id}-r${i}`, hi: (i) => `#${id}-h${i}`, cell: (i, j) => `#${id}-c${i}${j}`, pulse: (i) => `#${id}-u${i}`, chip: (n) => `#${id}-k${n}`, col: `#${id}-cb` };
 }
-/** Timeline code: the sheet arrives, its rows follow from the top, then the lit rows are marked (tl = time of the mark). */
-export function sheetJs(S, lit, t0, tl = t0 + 1.0) {
+/** Timeline code: the ledger arrives, its rows follow from the top, the lit row is marked at tl; then cells = [[row, col, t]] are written
+ *  (the HOW column is written from left to right like a pen), chips = [t, …], pulse = [[row, t]] (a HOW cell lights and stays lit), col = t (the HOW column is framed). */
+export function ledgerJs(S, lit, t0, { tl = t0 + 0.9, cells = [], chips = [], pulse = [], col = null } = {}) {
   let js = `      tl.fromTo(${q(S.sel)}, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, ${r(t0)});\n`;
-  ARTS.forEach((_, i) => { js += show(S.row(i), t0 + 0.25 + i * 0.05, "", "", 0.25); });
-  for (const i of lit) js += `      tl.fromTo(${q(S.hi(i))}, { opacity: 0, scaleX: 0 }, { opacity: 1, scaleX: 1, duration: 0.45, ease: "power2.out" }, ${r(tl)});\n`;
-  if (S.out) js += show(S.out, tl, "", "", 0.4);
+  ROWS.forEach((_, i) => { js += show(S.row(i), t0 + 0.25 + i * 0.05, "", "", 0.25); });
+  if (lit != null) js += `      tl.fromTo(${q(S.hi(lit))}, { opacity: 0, scaleX: 0 }, { opacity: 1, scaleX: 1, duration: 0.45, ease: "power2.out" }, ${r(tl)});\n`;
+  for (const [i, j, t] of cells) js += j === 3 ? `      tl.set(${q(S.cell(i, j))}, { opacity: 0, clipPath: "inset(0% 100% 0% 0%)" }, 0);\n      tl.set(${q(S.cell(i, j))}, { opacity: 1 }, ${r(t)});\n      tl.to(${q(S.cell(i, j))}, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.8, ease: "none" }, ${r(t)});\n` : show(S.cell(i, j), t, "x: -10", "x: 0", 0.35);
+  chips.forEach((t, n) => { js += `      tl.fromTo(${q(S.chip(n))}, { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, ${r(t)});\n`; });
+  for (const [i, t] of pulse) js += show(S.pulse(i), t, "", "", 0.3);
+  if (col != null) js += show(S.col, col, "", "", 0.45);
   return js;
 }
 /** Short lines of text beside a sheet or a map: [[text, at, k, colour], …] between y0 and y1. */
@@ -267,35 +276,30 @@ function panel(id, items, T, x, w, y0, y1) {
 }
 
 const B = {
-  // ── the agreement as a sheet. args: [lit articles, [[text, at, k, colour], …], note, mark time (sentence)?, line under the rows?]
-  sheet(id, [lit, items = [], note = "", markAt, out = ""], T, a0) {
-    const S = sheetHtml(id + "-sh", { x: 60, y: 98, w: 660, rh: 50, lit, out });
-    const P = panel(id, items, T, 780, 816, 100, 650);
-    return { head: "ஒப்பந்தம் · 1974", note, html: S.html + P.html, js: sheetJs(S, lit, a0 + 0.1, markAt != null ? T(markAt) : a0 + 0.9) + P.js, snd: [["click-soft", markAt != null ? T(markAt) : a0 + 0.9, 0.25], ...P.snd] };
+  // ── the ledger. args: [{ lit, done, cells: [[row, col, at, k]], chips: [[row, col, text, colour, at, k]], pulse: [[row, at, k]], col: [at, k], hide: [[row, col]], head, note }]
+  //    names: rows whose "from" and "to" stand written from the start.
+  //    A cell of the lit row (and any cell named in `hide`) starts empty and is written at its time; the year of every row is always there.
+  ledger(id, [S], T, a0) {
+    const at = (t, k = 0) => (Array.isArray(t) ? T(t[0], t[1]) + k : T(t, k));
+    const cells = (S.cells || []).map(([i, j, t, k = 0]) => [i, j, at(t, k)]), chips = S.chips || [], pulse = (S.pulse || []).map(([i, t, k = 0]) => [i, at(t, k)]);
+    const G = ledgerHtml(id + "-lg", { x: 44, y: 94, w: 1552, rh: 66, lit: S.lit ?? null, done: S.done, names: S.names || [], chips, hide: (S.hide || []).concat(cells.map(([i, j]) => [i, j])) });
+    const chipT = chips.map(([, , , , t, k = 0]) => at(t, k));
+    return { head: S.head || "பதிவேடு · கோஹினூர்", note: S.note ?? "எங்கள் வரைவு · எங்கள் சுருக்கம்", html: G.html, js: ledgerJs(G, S.lit ?? null, a0 + 0.1, { tl: a0 + 0.8, cells, chips: chipT, pulse, col: S.col ? at(...[].concat(S.col)) : null }),
+      snd: [...cells.map(([, j, t]) => [j === 3 ? "key-press" : "click-soft", t, 0.2]), ...chipT.map((t) => ["pop", t, 0.12]), ...pulse.map(([, t]) => ["click-soft", t, 0.22])] };
   },
 
-  // ── the strait. S = { view: "wide" | "near", head, note, pts: [at, s], line: [at, s, seconds], isle: [at, s], sides: [at, s], dist: [at, s], zone: [at, s, text],
-  //    labs: [[place, at, s, dx, dy]], items: [[text, at, k, colour]] }; a time is (sentence | [sentence, lines further on]) plus seconds
-  strait(id, [S], T, a0) {
-    const at = (t, k = 0) => (t == null ? r(a0 + 0.3 + k) : r(T(...[].concat(t)) + k));
-    const near = S.view === "near", o = stage(id, near ? chart(79.535, 2800, 9.288, 860, 556, id, 0.05) : chart(79.6, 445, 8.96, 860, 556, id, 0.5), 44, 92);
-    (S.labs || []).forEach(([p, t, k = 0, dx = 12, dy = -18], i) => { const [lo, la, nm] = PLACES[p], land = p === "tn" || p === "sl", water = p === "palk" || p === "pbay"; if (!land && !water) o.dot("d" + i, [lo, la], at(t, k), K.sand, 5); o.lab("l" + i, [lo, la], nm, at(t, k) + 0.05, land || water ? 0 : dx, land || water ? 0 : dy, land ? "font-size:30px;font-weight:700;letter-spacing:1px" : water ? `font-size:21px;color:${K.turq};font-weight:500` : ""); });
-    if (S.zone) { const [t, k = 0, text] = S.zone, c = [79.9, 9.52]; o.area("z", circle(c, 30), at(t, k), c, "rgba(226,103,79,0.2)", "rgba(226,103,79,0.9)"); if (text) o.lab("zt", c, text, at(t, k) + 0.3, -150, 62, `color:${K.red};font-size:24px`); }
-    if (S.line) { const [t, k = 0, d = 2.5] = S.line; o.draw("ln", legs(POS, 30), at(t, k), d, K.gold, near ? 6 : 5); o.snd.push(["whoosh-short", at(t, k), 0.12]); }
-    if (S.pts) { const [t, k = 0, gap = 0.22] = S.pts; POS.forEach((p, i) => { const [x, y] = o.M.p(p); if (x < 0 || x > o.M.W || y < 0 || y > o.M.H) return; const t_ = at(t, k) + i * gap; o.dot("p" + i, p, t_, K.gold, near ? 9 : 7); o.lab("n" + i, p, String(i + 1), t_, near ? -44 : i === 0 ? 12 : -30, near ? -8 : -22, `font: 600 ${near ? 34 : 28}px/1.2 "NK Oswald", sans-serif;color:${K.gold}`); }); }
-    if (S.isle) {
-      const [t, k = 0] = S.isle, t_ = at(t, k);
-      if (near) { const [x, y] = o.M.p(ISLE), ry = (0.8 / 111.2) * o.M.s, rx = ry * 0.34; o.svg += `<ellipse id="${id}-is" cx="${f1(x)}" cy="${f1(y)}" rx="${f1(rx)}" ry="${f1(ry)}" transform="rotate(18 ${f1(x)} ${f1(y)})" fill="#d8c79a" stroke="${K.sand}" stroke-width="1.5" opacity="0"/>`; o.js += show(`#${id}-is`, t_, "", "", 0.4); o.ring("ir", ISLE, t_ + 0.1, 44, K.red); o.lab("il", ISLE, "கச்சத்தீவு", t_ + 0.15, 56, -22, `font-size:32px;font-weight:700;color:${K.sand}`); }
-      else { o.dot("is", ISLE, t_, "#f0dfae", 5); o.ring("ir", ISLE, t_ + 0.1, 17, K.red); o.lab("il", ISLE, "கச்சத்தீவு", t_ + 0.15, 22, -20, `font-size:27px;font-weight:700;color:${K.sand}`); }
-      o.snd.push(["click-soft", t_, 0.25]);
-    }
-    if (S.sides) { const [t, k = 0] = S.sides, t_ = at(t, k), mid = near ? [79.5, 9.44] : [79.52, 9.78]; o.lab("sw", mid, "← இந்தியா பக்கம்", t_, near ? -318 : -250, 0, `font-size:24px;color:${K.turq}`); o.lab("se", mid, "இலங்கை பக்கம் →", t_ + 0.2, near ? 110 : 60, 0, `font-size:${near ? 28 : 24}px;color:${K.turq}`); }
-    if (S.dist) { const [t, k = 0] = S.dist, nq = nearest(ISLE), t_ = at(t, k); o.dash("ds", [ISLE, nq.q], t_, K.sand, 3, "6 6", 1); o.lab("dl", ISLE, "கோட்டுக்கு சுமார் 1 கடல் மைல்", t_ + 0.2, 56, 26, `font-size:23px;font-weight:500;color:${K.sand}`); }
-    const P = panel(id, S.items || [], T, 936, 664, 100, 650);
-    return { head: S.head || "", note: S.note || "எங்கள் வரைவு · கரைகள்: Natural Earth", html: o.out() + P.html, js: o.js + P.js, snd: [...o.snd, ...P.snd] };
+  // ── where the stone went. args: [{ head, note, done: n (marks and legs already there: stations 0 … n-1), go: [[station, at, k]], sea: [at, k], items: [[text, at, k, colour]] }]
+  route(id, [S], T, a0) {
+    const at = (t, k = 0) => (Array.isArray(t) ? T(t[0], t[1]) + k : T(t, k));
+    const o = stage(id, merc(69, 56, 8, 900, 556, id, 10), 44, 92), done = S.done || 0, P = STN.map(([lo, la]) => [lo, la]);
+    const mark = (i, t) => { o.dot("d" + i, P[i], t, i === 0 ? "#b9b3a2" : K.gold, 7); o.lab("l" + i, P[i], STN[i][2], t + 0.05, STN_AT[i][0], STN_AT[i][1], `font-size:25px;${i === 0 ? "color:" + K.dim : ""}`); };
+    for (let i = 0; i < done; i++) { mark(i, a0 + 0.3); if (i) (i === 1 ? o.dash("g" + i, gc(P[0], P[1], 20), a0 + 0.3, "#b9b3a2", 3, "5 8", 0.8) : o.draw("g" + i, gc(P[i - 1], P[i], 30), a0 + 0.3, 0.01, K.gold, 4)); }
+    for (const [i, t, k = 0] of S.go || []) { const t_ = at(t, k); if (i === 1) o.dash("g1", gc(P[0], P[1], 20), t_, "#b9b3a2", 3, "5 8", 0.8); else if (i) o.draw("g" + i, gc(P[i - 1], P[i], 30), t_, 0.9, K.gold, 4.5); mark(i, i ? t_ + (i === 1 ? 0.2 : 0.8) : t_); if (i) o.ring("r" + i, P[i], t_ + (i === 1 ? 0.3 : 0.9), 17, K.red); o.snd.push(["whoosh-short", t_, 0.1]); }
+    if (S.sea) { const t_ = at(...[].concat(S.sea)); o.dash("sea", [P[6], [66, 13], [58, 8.4]], t_, K.turq, 4, "10 9", 1); o.lab("sl", [58.5, 11.2], "லண்டனுக்கு · கப்பலில்", t_ + 0.3, 0, 0, `font-size:25px;color:${K.turq}`); }
+    const Pn = panel(id, S.items || [], T, 990, 606, 110, 640);
+    return { head: S.head, note: S.note ?? "கரைகள்: Natural Earth · கோடுகள் குறியீடு மட்டும்", html: o.out() + Pn.html, js: o.js + Pn.js, snd: [...o.snd, ...Pn.snd] };
   },
 
-  // ── years on one line. args: [head, note, [, total years], [[year, label, text, at, k, colour, up], …], [from year, to year, text, at, k]?]
   line(id, [head, note, [, TOT], ev, gapM], T) {
     const X0 = 200, XW = 1250, Y = 372, px = (m) => X0 + (XW * m) / TOT;
     let html = box(`${id}-ax`, X0, Y - 2, XW, 4, `background:${K.dim}`) + box(`${id}-fl`, X0, Y - 5, XW, 10, `background:${K.gold};transform-origin:0% 50%`), js = `      tl.set("#${id}-fl", { scaleX: 0 }, 0);\n`, snd = [];
@@ -317,11 +321,11 @@ const B = {
     let html = "", js = "";
     const MXT = Math.max(...items.map(([a]) => [...a].length));
     items.forEach(([a, b, col, at, k = 0, boxAt], i) => {
-      const x = 44 + i * (w + gap), c = COL(col), sub = boxAt != null, fs = Math.min(MXT > 9 ? (N > 3 ? 38 : 52) : N > 3 ? 46 : 64, Math.floor((w - 36) / (0.72 * MXT)));
-      html += `<div id="${id}-c${i}" class="rg-a" style="left:${x}px;top:120px;width:${w}px;height:470px;box-sizing:border-box;border:2px solid ${c};border-top:14px solid ${c};background:rgba(6,19,26,0.6);opacity:0">` +
+      const x = 44 + i * (w + gap), c = COL(col), sub = boxAt != null, fs = Math.min(MXT > 9 ? (N > 3 ? 38 : 52) : N > 3 ? 46 : 64, Math.floor((w - 36) / ((N > 3 ? 0.84 : 0.72) * MXT)));
+      html += `<div id="${id}-c${i}" class="rg-a" style="left:${x}px;top:120px;width:${w}px;height:470px;box-sizing:border-box;border:2px solid ${c};border-top:14px solid ${c};background:rgba(18,6,16,0.6);opacity:0">` +
         `<div class="rg-b" style="left:0;top:92px;width:${w - 4}px;text-align:center;font-size:${fs}px;color:${c}">${esc(a)}</div>` +
         `<div class="rg-a" style="left:${(w - 120) / 2}px;top:212px;width:120px;height:2px;background:${c};opacity:0.7"></div>` +
-        `<div id="${id}-s${i}" class="rg-t" style="left:24px;top:240px;width:${w - 52}px;text-align:center;font-size:${N > 3 ? 30 : 36}px;line-height:1.5;white-space:normal;text-wrap:balance${sub ? ";opacity:0" : ""}">${esc(b)}</div></div>`;
+        `<div id="${id}-s${i}" class="rg-t" style="left:24px;top:240px;width:${w - 52}px;text-align:center;font-size:${N > 3 ? 27 : 36}px;line-height:1.45;white-space:normal;text-wrap:balance${sub ? ";opacity:0" : ""}">${esc(b)}</div></div>`;
       js += show(`#${id}-c${i}`, (sub ? T(boxAt) : T(at, k)) - 0.05, "y: 20", "y: 0", 0.45) + (sub ? show(`#${id}-s${i}`, T(at, k), "y: 10", "y: 0", 0.4) : "");
     });
     return { head, note, html, js, snd: items.map(([, , , at, k = 0]) => ["click-soft", T(at, k), 0.2]) };
@@ -356,7 +360,7 @@ const B = {
     const snd = [];
     if (mark) {
       const [row, at, text, k = 0] = mark, y = r(y0 + row * step), w = Math.max(6, Math.round(BW * rows[row][2]));
-      html += box(`${id}-m`, 44, y, 1552, step - 8, `box-sizing:border-box;border:3px solid ${K.gold};background:rgba(217,164,65,0.1);opacity:0`) + tx(`${id}-mt`, 44, r(y0 + rows.length * step + 4), text, "rg-b", `width:1552px;text-align:center;font-size:36px;color:${K.gold};opacity:0`);
+      html += box(`${id}-m`, 44, y, 1552, step - 8, `box-sizing:border-box;border:3px solid ${K.gold};background:rgba(224,184,99,0.1);opacity:0`) + tx(`${id}-mt`, 44, r(y0 + rows.length * step + 4), text, "rg-b", `width:1552px;text-align:center;font-size:36px;color:${K.gold};opacity:0`);
       js += show(`#${id}-m`, T(at, k), "", "", 0.3) + show(`#${id}-mt`, T(at, k) + 0.2, "x: -10", "x: 0");
       snd.push(["click-soft", T(at, k), 0.25]);
     }

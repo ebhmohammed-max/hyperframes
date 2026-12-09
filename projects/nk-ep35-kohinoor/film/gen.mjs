@@ -1,4 +1,4 @@
-// EP34 film generator (from EP33; the look is this film's own: deep sea blue, paper and lamp amber; sheet cards: the agreement as one page
+// EP35 film generator (from EP33; the look is this film's own: deep sea blue, paper and lamp amber; sheet cards: the agreement as one page
 // with the articles of the chapter marked; the strait map, the sheet and the readings from film/reg.mjs): one narration clip → one HyperFrames composition in film/Nxx/.
 //   node film/gen.mjs N01            → film/N01/ (index.html + compositions/pic|cap|ovl.html)
 //   node film/gen.mjs N01 --to 5     → only lines q00..q05 (preview), fades out after the last one
@@ -12,14 +12,14 @@ import { grain } from "../kit/gen/caps.mjs";
 import { TAGS, CLIPS } from "../script/script.mjs";
 const FACTS = 0; // EP22 counter, unused here
 import { buildFx, cardBg, FULL } from "./fx.mjs"; // EP17 additions: graphics layer and chapter card picture
-import { sheetHtml, sheetJs, SHEET_CSS } from "./reg.mjs";
-const LIT = { N02: [0], N03: [1, 2, 3], N04: [4], N05: [5], N06: [6], N07: [], N08: [7, 8] }; // the articles each chapter reads (0 = preamble)
+import { ledgerHtml, ledgerJs, SHEET_CSS, ROWS } from "./reg.mjs";
+// chapter cards: the ledger with the row of the chapter lit (clip.row), its year, "from" and "to" written, its HOW cell still empty
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const J = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 const LINES = J("script/lines.json"), ALIGN = J("narration/align.json"), DROP = new Set([]), SHOTS = J("shots/prompts.json").filter((x) => !DROP.has(x.n));
 
-const C = { gold: "#f3d48a", cream: "#f6efdc", navy: "rgba(8,26,34,0.88)", ink: "#06131a" };
+const C = { gold: "#f3d48a", cream: "#f6efdc", navy: "rgba(8,26,34,0.88)", ink: "#12060f" };
 const CARD = 4.4; // object card, silent
 
 // spoken weight of a piece of Tamil text (syllables)
@@ -171,23 +171,23 @@ export function build(cid, opt = {}) {
     G.html += `    <div id="p-flick" data-layout-ignore></div>\n`;
     G.js += `      { const F = ${JSON.stringify(T)}; for (let f = 0; f < ${Math.ceil(D * 12)}; f++) tl.set("#p-flick", { opacity: F[f % 36] }, f / 12); }\n`; }
 
-  // sheet card: the agreement as one page, preamble and eight articles; the articles this chapter reads are marked, the ones read
-  // before are ticked. Beside it the chapter's number, title and the article line. No picture on the card.
+  // ledger card: the register of handovers across the screen; the rows read before stand complete, the row of this chapter is lit and
+  // its "from" and "to" are written, its HOW cell stays empty until the chapter has told it. Under it the chapter's number, title and line.
   let cardCss = "", cardHtml = "", cardJs = "";
   if (hasCard) {
-    const PC = "#d9a441", CH = CLIPS.filter((c) => c.title), no = CH.indexOf(clip) + 1, lit = LIT[clip.id] || [], outside = clip.art === -1;
-    const S = sheetHtml("k-sh", { x: 160, y: 160, w: 800, rh: 62, lit, read: outside ? 7 : undefined, out: outside ? "இந்தப் பகுதி: தாளுக்கு வெளியே" : "" }), tl_ = [...clip.title].length;
+    const PC = "#e0b863", CH = CLIPS.filter((c) => c.title), no = CH.indexOf(clip) + 1, row = clip.row;
+    const S = ledgerHtml("k-sh", { x: 160, y: 132, w: 1600, rh: 54, lit: row, done: row }), tl_ = [...clip.title].length;
     cardCss = `    ${FONTS.serifTa}
     ${FONTS.sansTa}
     ${FONTS.oswald}
 ${SHEET_CSS}
     #k-card { position: absolute; inset: 0; z-index: 80; }
-    #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, #173a46 0%, #0c222b 55%, #050f14 90%); }
+    #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, #3f1d42 0%, #23102a 55%, #0f0510 90%); }
     #k-all { position: absolute; inset: 0; }
-    #k-no { position: absolute; left: 1040px; top: 300px; width: 730px; font: 600 30px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 3px; color: ${PC}; white-space: nowrap; opacity: 0; }
-    #k-title { position: absolute; left: 1040px; top: 366px; width: 730px; font: 700 ${tl_ <= 16 ? 84 : 72}px/1.35 "NK Serif Tamil", serif; color: #f3ead6; text-wrap: balance; opacity: 0; }
-    #k-rule { position: absolute; left: 1040px; top: 640px; width: 420px; height: 3px; background: ${PC}; transform-origin: 0% 50%; }
-    #k-stamp { position: absolute; left: 1040px; top: 660px; width: 730px; font: 600 38px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }`;
+    #k-no { position: absolute; left: 160px; top: 612px; width: 400px; font: 600 30px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 3px; color: ${PC}; white-space: nowrap; opacity: 0; }
+    #k-title { position: absolute; left: 160px; top: 660px; width: 1600px; font: 700 ${tl_ <= 20 ? 84 : 72}px/1.35 "NK Serif Tamil", serif; color: #f4ecdc; white-space: nowrap; opacity: 0; }
+    #k-rule { position: absolute; left: 160px; top: 800px; width: 420px; height: 3px; background: ${PC}; transform-origin: 0% 50%; }
+    #k-stamp { position: absolute; left: 160px; top: 820px; width: 1600px; font: 600 38px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }`;
     cardHtml = `    <div id="k-card" class="clip" data-start="0" data-duration="${r(CARD + 0.5)}" data-track-index="4" data-layout-allow-overflow>
       <div id="k-bg"></div>
       <div id="k-all">
@@ -198,7 +198,7 @@ ${SHEET_CSS}
         <div id="k-stamp">${esc(clip.stamp)}</div>
       </div>
     </div>\n`;
-    cardJs = sheetJs(S, lit, 0.15, 1.0) + `      tl.fromTo("#k-no", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0.5);
+    cardJs = ledgerJs(S, row, 0.15, { tl: 0.9, cells: ROWS[row].kind === "pencil" ? [] : [[row, 1, 1.5], [row, 2, 1.9]] }) + `      tl.fromTo("#k-no", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0.5);
       tl.fromTo("#k-title", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 1.0);
       tl.fromTo("#k-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, 1.3);
       tl.fromTo("#k-stamp", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.5);
@@ -325,8 +325,8 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
     css: `    ${FONTS.sansTa}
     ${FONTS.oswald}${sCss}
     .o-tag { position: absolute; left: 64px; top: 21px; width: 680px; height: 64px; }
-    .o-in { opacity: 0; display: inline-flex; align-items: center; gap: 14px; padding: 7px 24px 7px 16px; background: #0c222b; border: 1.5px solid rgba(217,164,65,0.8); }
-    .o-dot { width: 12px; height: 12px; background: #d9a441; transform: rotate(45deg); }
+    .o-in { opacity: 0; display: inline-flex; align-items: center; gap: 14px; padding: 7px 24px 7px 16px; background: #23102a; border: 1.5px solid rgba(224,184,99,0.8); }
+    .o-dot { width: 12px; height: 12px; background: #e0b863; transform: rotate(45deg); }
     .o-no { font: 600 34px/1.2 "NK Oswald", sans-serif; color: ${C.gold}; letter-spacing: 0.02em; padding-right: 14px; border-right: 1.5px solid rgba(243,212,138,0.45); white-space: nowrap; }
     .o-of { font-size: 24px; color: rgba(243,212,138,0.7); }
     .o-tx { font: 600 30px/1.4 "NK Sans Tamil", sans-serif; color: #f3ead6; white-space: nowrap; }`,
@@ -351,13 +351,13 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
   // ── write
   const dir = join(ROOT, "film", cid);
   mkdirSync(join(dir, "compositions"), { recursive: true });
-  writeFileSync(join(dir, "index.html"), index({ title: `EP34 ${cid} ${clip.slug}`, dur: D, bg: "#000", hosts: [{ id: "pic" }, { id: "gfx" }, { id: "ovl" }, { id: "cap", kind: "captions" }], audio }));
+  writeFileSync(join(dir, "index.html"), index({ title: `EP35 ${cid} ${clip.slug}`, dur: D, bg: "#000", hosts: [{ id: "pic" }, { id: "gfx" }, { id: "ovl" }, { id: "cap", kind: "captions" }], audio }));
   writeFileSync(join(dir, "compositions/pic.html"), pic);
   writeFileSync(join(dir, "compositions/gfx.html"), gfx);
   writeFileSync(join(dir, "compositions/cap.html"), cap);
   writeFileSync(join(dir, "compositions/ovl.html"), ovl);
   writeFileSync(join(dir, "hyperframes.json"), JSON.stringify({ $schema: "https://hyperframes.heygen.com/schema/hyperframes.json", registry: "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry", paths: { blocks: "compositions", components: "compositions/components", assets: "assets" }, media: { autoProxy: true } }, null, 2) + "\n");
-  writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: `nk-ep34-${cid}`, name: `EP34 ${cid}`, createdAt: "2026-12-07T11:00:00.000Z" }, null, 2) + "\n");
+  writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: `nk-ep35-${cid}`, name: `EP35 ${cid}`, createdAt: "2026-12-09T08:00:00.000Z" }, null, 2) + "\n");
   const link = join(dir, "assets");
   rmSync(link, { recursive: true, force: true });
   symlinkSync("../../shared", link);

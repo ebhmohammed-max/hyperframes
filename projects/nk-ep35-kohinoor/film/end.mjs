@@ -1,13 +1,12 @@
-// EP34 end card (own line for this film): on "eight articles" the sheet of the agreement, every row ticked as read; on "one line" a small
-// map of the strait on which the line of Article 1 draws itself; on "a question still without an answer" Article 6 is marked on the
-// sheet with a question mark; then the request to subscribe.
+// EP35 end card (own line for this film): the full ledger; on "one stone" it arrives, on "four handovers" rows 1739, 1747, 1813 and 1849
+// are marked, on "one column that does not change" the HOW column is framed; then the request to subscribe.
 // Timings from narration/end.json ({ dur, s: [[text, a, b], …] }), measured from the pauses in END.mp3 (text: narration/text/END.txt).
 //   node film/end.mjs → film/END/
 import { mkdirSync, writeFileSync, symlinkSync, rmSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { r, scene, index, esc, sfx, FONTS } from "../kit/gen/lib.mjs";
-import { K, REG_CSS, SHEET_CSS, sheetHtml, sheetJs, chart, stage, POS, ISLE, gc } from "./reg.mjs";
+import { K, REG_CSS, SHEET_CSS, ledgerHtml, ledgerJs } from "./reg.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const YT = "#e8201f";
@@ -17,14 +16,11 @@ const S = E.s.map(([text, a, b]) => ({ text, t0: r(L + a), t1: r(L + b) }));
 const ASK = S[3]; // the sentence that asks for the subscription
 const tSub = r(ASK.t1 - 1.0), tBtn = r(ASK.t0 + 0.9); // the press lands on "subscribe"
 const X0 = 160;
-const SH = sheetHtml("es", { x: 160, y: 124, w: 560, rh: 44, lit: [6], read: 9 });
-const M = stage("em", chart(79.6, 400, 8.98, 720, 478, "em", 0.5), 1040, 124);
-M.draw("ln", POS.slice(1).flatMap((b, i) => gc(POS[i], b, 30).slice(i ? 1 : 0)), S[1].t0, 1.2, K.gold, 5);
-POS.forEach((p, i) => M.dot("p" + i, p, r(S[1].t0 + i * 0.2), K.gold, 6));
-M.dot("is", ISLE, S[1].t0 + 1.2, "#f0dfae", 5); M.ring("ir", ISLE, S[1].t0 + 1.3, 15, K.red);
+const LX = 160, LY = 122, LW = 1600, RH = 50, HH = Math.round((56 * RH) / 62);
+const SH = ledgerHtml("es", { x: LX, y: LY, w: LW, rh: RH, done: 7 });
 const o1 = {
-  html: SH.html + M.out() + `<div id="ea-q" class="rg-a" style="left:734px;top:${124 + 68 + 6 * 44 - 22}px;width:80px;text-align:center;font:700 76px/1.2 'NK Oswald',sans-serif;color:${K.red};opacity:0">?</div>`,
-  js: sheetJs(SH, [6], S[0].t0 - 0.3, S[2].t0 + 0.2) + M.js + `      tl.fromTo("#ea-q", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, ${r(S[2].t0 + 0.5)});\n`,
+  html: SH.html + [1, 2, 3, 4].map((i) => `<div id="ea-r${i}" class="rg-a" style="left:${LX + 8}px;top:${LY + HH + i * RH + 3}px;width:${LW - 16}px;height:${RH - 6}px;box-sizing:border-box;border-left:10px solid #b23a22;background:rgba(178,58,34,0.16);opacity:0"></div>`).join(""),
+  js: ledgerJs(SH, null, 0.5, { col: S[2].t0 + 0.15 }) + [1, 2, 3, 4].map((i) => `      tl.fromTo("#ea-r${i}", { opacity: 0, scaleX: 0, transformOrigin: "0% 50%" }, { opacity: 1, scaleX: 1, duration: 0.3, ease: "power2.out" }, ${r(S[1].t0 + 0.1 + (i - 1) * 0.13)});\n`).join(""),
 };
 
 const css = `    ${FONTS.serifTa}
@@ -33,15 +29,15 @@ const css = `    ${FONTS.serifTa}
 ${REG_CSS}
 ${SHEET_CSS}
     .ea-y { font: 600 30px/1.3 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${K.sand}; white-space: nowrap; }
-    #e-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #143540 0%, #0c222b 50%, ${K.deep} 86%); }
+    #e-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #3a1a3c 0%, #23102a 50%, ${K.deep} 86%); }
     .e-bar { position: absolute; left: 0; width: 1920px; height: 104px; background: #000; z-index: 60; }
     #e-bar-t { top: 0; } #e-bar-b { bottom: 0; }
     #e-all { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
-    #e-sh { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: linear-gradient(180deg, rgba(6,19,26,0.82) 0%, rgba(6,19,26,0.25) 26%, rgba(6,19,26,0.12) 100%); }
-    #e-sh2 { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: linear-gradient(180deg, rgba(6,19,26,0) 50%, rgba(6,19,26,0.9) 72%, rgba(6,19,26,0.94) 100%); opacity: 0; }
+    #e-sh { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: linear-gradient(180deg, rgba(18,6,16,0.82) 0%, rgba(18,6,16,0.25) 26%, rgba(18,6,16,0.12) 100%); }
+    #e-sh2 { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: linear-gradient(180deg, rgba(18,6,16,0) 50%, rgba(18,6,16,0.9) 72%, rgba(18,6,16,0.94) 100%); opacity: 0; }
     #e-hd0 { position: absolute; left: 560px; top: 916px; width: 1200px; text-align: right; font: 500 25px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; opacity: 0; }
-    .e-big { position: absolute; top: 604px; font: 700 44px/1.6 "NK Serif Tamil", serif; color: ${K.sand}; white-space: nowrap; text-align: center; opacity: 0; text-shadow: 0 2px 16px rgba(0,0,0,0.95), 0 0 10px rgba(0,0,0,0.9); }
-    #e-b0 { left: 160px; width: 560px; } #e-b1 { left: 1040px; width: 720px; } #e-b2 { left: 560px; width: 800px; top: 674px; color: ${K.gold}; }
+    .e-big { position: absolute; top: 566px; font: 700 44px/1.6 "NK Serif Tamil", serif; color: ${K.sand}; white-space: nowrap; text-align: center; opacity: 0; text-shadow: 0 2px 16px rgba(0,0,0,0.95), 0 0 10px rgba(0,0,0,0.9); }
+    #e-b0 { left: 160px; width: 480px; } #e-b1 { left: 660px; width: 540px; } #e-b2 { left: 1216px; width: 544px; color: ${K.gold}; }
     #e-l3 { position: absolute; left: ${X0}px; top: 752px; width: 1480px; font: 600 32px/1.6 "NK Sans Tamil", sans-serif; color: ${K.sand}; white-space: nowrap; opacity: 0; }
     #e-sub { position: absolute; left: ${X0}px; top: 812px; width: 370px; height: 96px; opacity: 0; }
     .e-face { position: absolute; left: 0; top: 0; width: 370px; height: 96px; border-radius: 48px; display: flex; align-items: center; justify-content: center; gap: 16px; }
@@ -60,7 +56,7 @@ const html = `    <div id="e-bg" data-layout-ignore></div>
     <div id="e-bar-b" class="e-bar" data-layout-ignore></div>
     <div id="e-all" class="clip" data-start="0" data-duration="${D}" data-track-index="2" data-layout-allow-overflow>
       ${o1.html}
-      <div id="e-hd0">தாளும் வரைபடமும்: எங்கள் வரைவு · 1974 ஒப்பந்தம்</div>
+      <div id="e-hd0">பதிவேடு: எங்கள் வரைவு</div>
       <div id="e-b0" class="e-big">${esc(S[0].text.replace(/\.$/, ""))}</div>
       <div id="e-b1" class="e-big">${esc(S[1].text.replace(/\.$/, ""))}</div>
       <div id="e-b2" class="e-big">${esc(S[2].text.replace(/\.$/, ""))}</div>
@@ -92,9 +88,9 @@ let js = `      tl.fromTo("#e-fade", { opacity: 1 }, { opacity: 0, duration: 0.6
 const dir = join(ROOT, "film", "END");
 mkdirSync(join(dir, "compositions"), { recursive: true });
 writeFileSync(join(dir, "compositions/end.html"), scene({ id: "end", css, html, js }));
-writeFileSync(join(dir, "index.html"), index({ title: "EP34 end card", dur: D, bg: "#000", hosts: [{ id: "end" }], audio: [{ id: "vo", src: "assets/vo/END.mp3", start: L, dur: r(VD), vol: 1 }, sfx("whoosh-short", S[0].t0, 0.12, D), sfx("whoosh-short", S[1].t0, 0.1, D), sfx("impact-bass-2", S[2].t0 + 0.4, 0.18, D), sfx("click-soft", tSub, 0.4, D)] }));
+writeFileSync(join(dir, "index.html"), index({ title: "EP35 end card", dur: D, bg: "#000", hosts: [{ id: "end" }], audio: [{ id: "vo", src: "assets/vo/END.mp3", start: L, dur: r(VD), vol: 1 }, sfx("whoosh-short", S[0].t0, 0.12, D), sfx("whoosh-short", S[1].t0, 0.1, D), sfx("impact-bass-2", S[2].t0 + 0.4, 0.18, D), sfx("click-soft", tSub, 0.4, D)] }));
 writeFileSync(join(dir, "hyperframes.json"), JSON.stringify({ $schema: "https://hyperframes.heygen.com/schema/hyperframes.json", registry: "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry", paths: { blocks: "compositions", components: "compositions/components", assets: "assets" }, media: { autoProxy: true } }, null, 2) + "\n");
-writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: "nk-ep34-end", name: "EP34 end card", createdAt: "2026-12-07T11:00:00.000Z" }, null, 2) + "\n");
+writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: "nk-ep35-end", name: "EP35 end card", createdAt: "2026-12-09T08:00:00.000Z" }, null, 2) + "\n");
 rmSync(join(dir, "assets"), { recursive: true, force: true });
 symlinkSync("../../shared", join(dir, "assets"));
 console.log("END:", D, "s");

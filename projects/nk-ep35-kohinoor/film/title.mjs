@@ -1,28 +1,26 @@
-// EP34 title (9 s, no voice): the Palk Strait from real coastlines; the six positions of Article 1 appear from north to south and the
-// line draws itself through them; the island is marked beside position 4; then the title over the map.
+// EP35 title (9 s, no voice): the empty ledger arrives: four columns, seven rows, only the years written; the HOW column is framed;
+// then the title over it.
 //   node film/title.mjs → film/TITLE/
 import { mkdirSync, writeFileSync, symlinkSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { r, scene, index, sfx, FONTS } from "../kit/gen/lib.mjs";
-import { K, REG_CSS, chart, stage, POS, ISLE, gc } from "./reg.mjs";
+import { K, REG_CSS, LEDGER_CSS, ledgerHtml, ledgerJs } from "./reg.mjs";
 import { TITLE } from "../script/script.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const D = 9, T = 0.8, GO = 3.2, TN = 5.1, TS = 5.9, TF = 6.6; // length, first position, time for the line, title, second line, foot
-const o = stage("tg", chart(79.62, 700, 8.97, 1920, 872, "tg", 0.5), 0, 104);
-const LINE = POS.slice(1).flatMap((b, i) => gc(POS[i], b, 30).slice(i ? 1 : 0));
-POS.forEach((p, i) => { const t = r(T + (GO * i) / 5); o.dot("p" + i, p, t, K.gold, 9); o.lab("n" + i, p, String(i + 1), t, i === 0 ? 16 : -40, -26, `font: 600 36px/1.2 "NK Oswald", sans-serif;color:${K.gold}`); });
-o.draw("ln", LINE, T, GO, K.gold, 6);
-o.dot("is", ISLE, T + GO + 0.2, "#f0dfae", 6); o.ring("ir", ISLE, T + GO + 0.3, 24, K.red);
+const D = 9, T = 0.6, TC = 3.4, TN = 5.0, TS = 5.8, TF = 6.5; // length, ledger, HOW column framed, title, second line, foot
+const G = ledgerHtml("tg", { x: 160, y: 196, w: 1600, rh: 74, done: 0 });
+const o = { out: () => G.html, js: ledgerJs(G, null, T, { col: TC }) };
 
 const css = `    ${FONTS.serifTa}
     ${FONTS.sansTa}
     ${FONTS.oswald}
 ${REG_CSS}
-    #t-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, #173a46 0%, #0c222b 55%, #050f14 90%); }
+${LEDGER_CSS}
+    #t-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, #3f1d42 0%, #23102a 55%, #0f0510 90%); }
     #t-map { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; }
-    #t-sh { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: radial-gradient(ellipse at 50% 50%, rgba(6,19,26,0.82) 0%, rgba(6,19,26,0.6) 45%, rgba(6,19,26,0.25) 80%); opacity: 0; }
+    #t-sh { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: radial-gradient(ellipse at 50% 50%, rgba(18,6,16,0.94) 0%, rgba(18,6,16,0.86) 45%, rgba(18,6,16,0.6) 85%); opacity: 0; }
     .t-bar { position: absolute; left: 0; width: 1920px; height: 104px; background: #000; z-index: 60; }
     #t-bar-t { top: 0; } #t-bar-b { bottom: 0; }
     #t-cov { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 40; }
@@ -46,7 +44,7 @@ const html = `    <div id="t-bg" data-layout-ignore></div>
       <div id="t-name">${TITLE[0]}</div>
       <div id="t-rule"></div>
       <div id="t-sub">${TITLE[1]}</div>
-      <div id="t-foot">வரைபடம்: எங்கள் வரைவு · கரைகள்: Natural Earth · கோடு: 1974 ஒப்பந்தம், விதி 1</div>
+      <div id="t-foot">பதிவேடு: எங்கள் வரைவு</div>
     </div>
     <div id="t-fade" class="clip" data-start="0" data-duration="${D}" data-track-index="7" data-layout-ignore></div>`;
 
@@ -59,14 +57,14 @@ ${o.js}      tl.to("#t-sh", { opacity: 1, duration: 0.6, ease: "power2.out" }, $
       tl.fromTo("#t-sub", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, ${TS});
       tl.fromTo("#t-foot", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power1.out" }, ${TF});\n`;
 
-const audio = [{ id: "amb", src: "assets/sfx/room-tone.mp3", start: 0, dur: r(D - 0.02), vol: 0.3, mstart: 0 }, ...Array.from({ length: 6 }, (_, i) => sfx("click-soft", T + (GO * i) / 5, 0.3, D)), sfx("whoosh-short", TN - 0.3, 0.14, D), sfx("impact-bass-1", TN + 0.05, 0.28, D)];
+const audio = [{ id: "amb", src: "assets/sfx/room-tone.mp3", start: 0, dur: r(D - 0.02), vol: 0.3, mstart: 0 }, ...Array.from({ length: 7 }, (_, i) => sfx("click-soft", T + 0.3 + i * 0.05, 0.2, D)), sfx("key-press", TC, 0.25, D), sfx("whoosh-short", TN - 0.3, 0.14, D), sfx("impact-bass-1", TN + 0.05, 0.28, D)];
 
 const dir = join(ROOT, "film", "TITLE");
 mkdirSync(join(dir, "compositions"), { recursive: true });
 writeFileSync(join(dir, "compositions/ttl.html"), scene({ id: "ttl", css, html, js }));
-writeFileSync(join(dir, "index.html"), index({ title: "EP34 title", dur: D, bg: "#000", hosts: [{ id: "ttl" }], audio }));
+writeFileSync(join(dir, "index.html"), index({ title: "EP35 title", dur: D, bg: "#000", hosts: [{ id: "ttl" }], audio }));
 writeFileSync(join(dir, "hyperframes.json"), JSON.stringify({ $schema: "https://hyperframes.heygen.com/schema/hyperframes.json", registry: "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry", paths: { blocks: "compositions", components: "compositions/components", assets: "assets" }, media: { autoProxy: true } }, null, 2) + "\n");
-writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: "nk-ep34-title", name: "EP34 title", createdAt: "2026-12-07T11:00:00.000Z" }, null, 2) + "\n");
+writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: "nk-ep35-title", name: "EP35 title", createdAt: "2026-12-09T08:00:00.000Z" }, null, 2) + "\n");
 rmSync(join(dir, "assets"), { recursive: true, force: true });
 symlinkSync("../../shared", join(dir, "assets"));
 console.log("TITLE:", D, "s");
