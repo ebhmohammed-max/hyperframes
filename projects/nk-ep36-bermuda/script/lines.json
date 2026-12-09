@@ -1444,7 +1444,10 @@
     ],
     ""
    ],
-   "regFrom": 1
+   "regFrom": 2,
+   "reuse": [
+    "empty_ocean_under_flat_haze"
+   ]
   }
  },
  {
@@ -1475,6 +1478,10 @@
      ]
     ],
     "NOAA · தமிழாக்கம், சுருக்கம்"
+   ],
+   "regFrom": 1,
+   "reuse": [
+    "blank_chart_paper_pencil_ruler_dividers"
    ]
   }
  },
@@ -1509,7 +1516,10 @@
     ],
     "NOAA"
    ],
-   "regFrom": 2
+   "regFrom": 2,
+   "reuse": [
+    "coal_steamer_listing_in_storm_far_away"
+   ]
   }
  },
  {

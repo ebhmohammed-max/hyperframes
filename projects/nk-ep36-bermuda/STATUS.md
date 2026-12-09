@@ -1,10 +1,13 @@
 # EP36 status
 
-**Film:** பெர்முடா முக்கோணம் (the Bermuda Triangle), asked for at 8–12 minutes. Voice 602.4 s; with title, cards and end card the
-film will be about 10 min 55 s.
-**State (9 Dec 2026, end of turn 1): half made.** Script and narration are finished and frozen. Pictures 001–010 of 20 exist.
-TITLE, END and N01–N03 are rendered and on Drive. N04 was rendered once and is to be rendered again (see below). N05–N08 are
-written and their plates checked on stills, but have no pictures and are not rendered. Nobody has watched a whole clip or listened to the narration.
+**Film:** பெர்முடா முக்கோணம் (the Bermuda Triangle), asked for at 8–12 minutes. Voice 602.4 s; the joined film is 661.0 s
+(11 min 1 s).
+**State (9 Dec 2026, end of turn 2): the film is made and joined, but it is not on Drive.** All ten clips are rendered and
+were looked at on frame sheets; the joined file was checked (decode, loudness, frames at the chapter times). The Drive
+connector refused uploads after the first one of turn 2 ("rate-limiting file uploads … do not upload more files in this
+reply"), so **the film and the clips N04–N08 exist only in the sandbox** (`out/final/`, `out/up/`), which may be emptied
+before the next turn. Picture 019 was never made. Nobody has watched a whole clip or listened to the narration.
+`PUBLISH.md` is written and says the same.
 
 ## Done
 
@@ -40,20 +43,45 @@ Frame sheets (twelve frames of each clip; TITLE and END two frames each), not th
 - N03: rendered three times. First: two plate notes ran over the frame line (`.rg-n` now grows to the left). Second: one
   item of the Flight 19 plate touched the frame line; its wording was shortened. **`EP36_clip_N03_v3.mp4` is the valid clip.**
   The formation picture (007) is cropped so that four of its five aircraft show.
-- **N04: not valid, render again in turn 2.** Found on the frame sheet: (a) the head and the note of the plate of Taylor's last
+- **N04, first render: not valid (rendered again in turn 2, see there).** Found on the frame sheet: (a) the head and the note of the plate of Taylor's last
   message ran into each other (note shortened); (b) the tanker picture (010) was never seen (the Flight 19 plate of line 3
   now arrives two sentences later); (c) the line about the Mariner showed the picture of the five aircraft, which is wrong
   for it: row 13 of the shot list is now a flying boat for that line. N04 needs picture 013 before it can be made.
 
-## To do (turn 2)
+## Turn 2 (9 Dec 2026)
 
-1. `generate_image` for rows 11–20 of `shots/prompts.json` → `google_drive/ep36_pics/raw/011.jpg` … `020.jpg`
-   (row 13 belongs to N04); `$PY tools/batch.py 2 11 20`; look at `google_drive/_sheet_E36B02.jpg`; upload the zip.
-2. `node film/gen.mjs N04 N05 N06 N07 N08`; `node tools/caplines.mjs`; `rm out/renders/N04.mp4`;
-   `bash tools/render.sh N04 N05 N06 N07 N08` (as a background process, about 33 minutes); frame sheets with `bash tools/fs.sh <clip> <name>`; upload the clips.
-3. `bash tools/join.sh` → `out/final/EP36_Bermuda_FULL_1080p.mp4`; loudness, decode check, twelve frames.
-4. The film to Drive through the relay (`tools/relay/README.md`); `PUBLISH.md`; this file; PR #1 "State of EP36".
-5. Settle the doubts in `FACT_SHEET.md` if a primary source can be read; a wrong statement means that clip is recorded again.
+- Pictures 011–018 and 020 made and looked at on the sheet (no fault); batch 2 zip uploaded. **019 (hurricane sea, N08 q03)
+  was not made:** the picture tool failed once, and the retry was refused because the turn's allowance of ten was used up.
+  `film/gen.mjs` drops 019 (`DROP`); the line shows 017 again.
+- N04–N08 built and rendered (N05 83.8 s, N07 80.0 s, N06 88.5 s, N04 88.1 s, N08 80.5 s). Frame sheets:
+  - N04 (second render): the three faults of the first render are gone (flying boat on the Mariner line, the tanker picture
+    is seen, the quotation plate's note stands clear).
+  - N05, N06, N07: nothing found. In N05 the plate of the Navy's last line stands with its title alone for about 2 s.
+  - **N08: rendered twice.** First render: the Lloyd's plate stood empty for about 3 s and the Coast Guard / NOAA plate for
+    about 6 s, and the storm steamer (017) showed under three lines running. Now both plates arrive one sentence later
+    (`regFrom`), and the two lines show the empty sea (002) and the chart table (001) of N01 again. The second render is the
+    valid one. `tools/lint_empty.mjs 2` would have found this before the render; it was not run on N08. Run it before rendering.
+    (It misreads items that end in a colour name: its "N07 line 4: 3.8 s" is really 1.9 s.)
+- `bash tools/join.sh` → `out/final/EP36_Bermuda_FULL_1080p.mp4`: 216,050,780 bytes, 660.99 s, md5
+  `2e1bf79acd19b93ea32ac1200d70b22d`; 19,829 frames; decodes without error; -14.0 LUFS, true peak -2.1 dBFS (gain +3.0 dB);
+  twelve frames at the chapter times show the seven map cards in order and the end card.
+- Chapter times (`tools/chapters.py`, all ten lengths from renders): 0:00 · 1:19 · 2:34 · 3:48 · 5:16 · 6:40 · 8:08 · 9:28.
+- `PUBLISH.md` written.
+- **Not done: every Drive upload after the batch 2 zip.** `EP36_clip_N05.mp4` was refused (rate limit, with the instruction
+  not to upload more in that reply). The relay for the film was therefore not started either.
+
+## To do (turn 3)
+
+1. If the sandbox was emptied: "After a wipe" below, then `node film/gen.mjs N04 N05 N06 N07 N08` and
+   `bash tools/render.sh N04 N05 N06 N07 N08` (about 35 minutes, as a background process), `bash tools/join.sh`, and check the
+   joined file again (the md5 will differ; correct it in `PUBLISH.md`). Copies of N04, N06 and N08 may still lie in
+   `<repo>/google_drive/ep36_keep/`.
+2. Upload `out/up/EP36_clip_N04.mp4` … `N08.mp4` to the Drive folder, a few at a time.
+3. The film to Drive through the relay (`tools/relay/README.md`); compare size and md5; delete the edge function and the pieces.
+4. Put the film's link and the clip ids into `PUBLISH.md` (section 1) and into the table below; PR #1 "State of EP36".
+5. Optional: make picture 019 (`shots/prompts.json`, row 19), take 19 out of `DROP` in `film/gen.mjs`, remove the `reuse`
+   from N08 line 3 in `script/fx_table.mjs`, render N08 again, join again.
+6. Settle the doubts in `FACT_SHEET.md` if a primary source can be read; a wrong statement means that clip is recorded again.
 
 ## After a wipe
 
@@ -79,5 +107,7 @@ Folder `EP36_Bermuda`: `15hkR4UU6UNbnTlBjOcrjzVl_T8_MV3IG`
 | `EP36_clip_N03.mp4` (stale: first render) | `1q9wt0gqqGEMkcqk7vDP7ThcxBiG_SF6o` |
 | `EP36_clip_N03_v2.mp4` (stale: second render) | `1s1MVjgG9M19s_vU-qMeyp7y14ufz_cRv` |
 | `EP36_clip_N03_v3.mp4` (valid) | `1OgR2TeZ7zAd_Ir2LUDRhq70EgHT2T-eF` |
+| `EP36_B02_images_011-020.zip` (9 pictures; there is no 019) | `1eW4uqCykChdvL0EhKQJd0-D0ufXJwPBf` |
 
-N04 is not on Drive (its only render is not valid).
+**Not on Drive (9 Dec 2026, end of turn 2):** `EP36_clip_N04.mp4`, `_N05`, `_N06`, `_N07`, `_N08` (all valid, in `out/up/`) and the film
+`EP36_Bermuda_FULL_1080p.mp4` (`out/final/`).

@@ -87,6 +87,8 @@ Under water in clear blue-green light, the broken remains of an old steel steams
 
 ## N08
 
+> 019 was never made (the picture tool failed once and the allowance of that turn was used up). `film/gen.mjs` drops it; the line shows 017 again (`reuse` in `script/fx_table.mjs`). N08 q01 and q02 show 002 and 001 again.
+
 **019** `EP36_019_N08q03_hurricane_swell_and_towering_storm_cloud.jpg` [P] (N08 q03: “ஆனா இது சாதுவான கடலும் இல்ல. அட்லாண்டிக் சூறாவளிகள்ல பெரும்பாலானது இந்த வழியாதான் போகுது. வளைகுடா நீரோட்டம் வானிலையை திடீர்னு மாத்தும். மிதக்கற தடயத்தை சீக்கிரமே தூரமா இழுத்துட்டு போயிடும். கப்பலும் விமானமும் ரொம்ப அதிகமா போற பகுதியும் இதுதான்.”)  
 The open Atlantic Ocean under an approaching hurricane seen from just above the water, enormous dark grey swells with wind-torn foam, a towering wall of black storm cloud filling half the sky, a pale yellow light under its edge on the horizon, no ship, no land. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any paper, book, box or sign, no watermark, no map, no flag, no recognisable portrait of any real person, no national insignia, no aircraft or ship markings, no blood, no violence, nothing supernatural, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
 

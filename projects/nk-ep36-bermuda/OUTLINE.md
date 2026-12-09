@@ -38,7 +38,7 @@ reading. It does not say that the open cases are solved.
 | N08 | 7 மொத்த கணக்கு | – | the count; Lloyd's; Coast Guard and NOAA; the sea as it is; the question | 75.2 s |
 | END | – | – | "one map, five pins, the line was drawn by a pen"; subscribe | 7.4 s voice, 12 s |
 
-Voice total 602.4 s. Film length with title, cards and end about 10 min 55 s (measured after the join).
+Voice total 602.4 s. Film length with title, cards and end: 661.0 s = 11 min 1 s (the joined file).
 
 ## Picture language
 
