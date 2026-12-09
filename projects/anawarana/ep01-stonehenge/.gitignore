@@ -5,3 +5,4 @@ out/
 *.wav
 *.bak
 __pycache__/
+shots/*.jpg

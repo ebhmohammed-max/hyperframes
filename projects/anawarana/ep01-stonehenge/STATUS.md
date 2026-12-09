@@ -58,7 +58,27 @@ Done this turn (2026-12-08):
 - script/clips.json, script/lines.json, narration/text/N01..N09.txt — build outputs
 - narration/N01..N09.mp3 — voice-00 recordings (git-ignored, see .gitignore)
 
-## Next steps (turn 4)
+## Turn 4 — Drive folder + shot list + stills batch 1 of 4 (done)
+
+1. **Google Drive** — created channel folder **Anawarana_Sinhala** (My Drive root,
+   id 1Yk_Ln1n5hkcJ1Ph1DiXoqzx1BGPx-AQ1) with child **EP01_Stonehenge**
+   (id 1NkU7ngajc3Y-KE-YieZ1vG9sD_6VsfQd). Sits apart from the nk agent's EP31–34 folders
+   and from "MH370 Documentary — Sinhala Production" (which holds the channel branding).
+   Renders/deliverables go there at publish time.
+2. **Nilavan reference branch — verified untouched**: our branch = a077e239/986279f4 on top
+   of base a04b45a6, merge-base with theirs = a04b45a6, remote shows only our pushes to
+   arena/024d95a4; their tip (3f440d60) advanced by their own work. Read-only `git fetch`
+   only; never push/merge/checkout their branch.
+3. **shots/shots.txt + shots/expand.py** (ported from reference, Sinhala-film rules):
+   34 pictures across 9 clips — N01:4, N02:4, N03:4, N04:5, N05:3, N06:4, N07:3, N08:4, N09:3.
+   Looks P/S/A/X; tokens {STONEHENGE} {PRESELI} {QUARRY}; rules: no real faces, no writing,
+   no modern objects, Neolithic people distant. `$PY shots/expand.py` → shots/prompts.json +
+   SHOTLIST.md (34 images, 0 problems).
+4. **Stills batch 1 (001–010) generated and QC'd**: hero dawn shot, Preseli, tool still lifes,
+   three samples, dolerite crag, sarsens, Altar Stone, 1920s desk, quarry diggers. Spot-checked
+   001/005/010 — pass (no text, no faces, no modern objects).
+
+## Next steps (turn 5)
 1. **Shots & pictures** — shots.txt (append-only, one line per shot: clip, span, kind, prompt)
    → expand.py → prompts.json → generated stills (10 per turn max), reviewed on stills.py
    before any video. Full-bleed 16:9, no writing/faces/watermarks (picture rules in OUTLINE.md).

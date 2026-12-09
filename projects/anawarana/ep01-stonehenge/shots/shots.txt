@@ -1,0 +1,49 @@
+# EP01 shot list source. clip|line (0-based)|name|look|subject.  Looks and tokens: shots/expand.py ({STONEHENGE}, {PRESELI}, {QUARRY}).
+# Rules of this film: no real person's face (every researcher or worker is an invented figure seen from behind, from far away,
+# in shadow, or not shown at all); no writing in any picture (years, maps, verdicts and evidence tags are drawn in code);
+# no modern objects or clothing; Neolithic people are small and distant with no faces; every picture is an illustration made
+# for this film, none is a photograph of the time and none copies one.
+# Rows are only ever added at the end of the file: the running number of a picture is its row number.
+# N01 opening: the claim of the film
+N01|0|stonehenge_at_dawn_in_mist|P|{STONEHENGE} at first light, ground mist lying between the standing stones, a cold pale sky, long shadows over the chalk grass, nobody there
+N01|2|preseli_ridge_at_dusk|P|{PRESELI} at dusk, a long low ridge of moorland with grey rock outcrops breaking through the heather, a thin worn path, deep green valleys beyond
+N01|3|neolithic_tools_on_dark_wood|X|a still life of Neolithic stoneworking tools on dark weathered wood: a stone mallet, an antler pick, flint blades and a coil of rope, one soft warm light from the side, deep shadows
+N01|5|evidence_table_geologist|X|a geologist's field table seen from above: a blank open notebook, a hand lens, a hammer and three unlabelled rock samples in a row on dark wood, single warm light, nothing readable
+# N02 chapter 1: the cast — three kinds of stone
+N02|0|three_stone_samples_row|X|three rough stone samples in a row on a dark wooden table: one blue-grey dolerite, one pale grey sarsen, one greenish sandstone slab, raking light, deep shadow, nothing readable
+N02|1|dolerite_pillars_on_moor|P|{PRESELI} with a crag of natural prismatic dolerite pillars standing on open moorland, lichen and heather, overcast Welsh light
+N02|2|sarsen_uprights_against_sky|P|a close low view of two enormous pale grey sarsen uprights carrying a curved lintel against a moving grey sky, chalk grass at their base, no people
+N02|4|altar_stone_fallen_in_circle|P|a wide flat grey-green stone slab lying fallen at the centre of {STONEHENGE}, framed by the inner trilithons, soft overcast light
+# N03 chapter 2: the quarries — where the stones were cut
+N03|0|geologists_desk_1920s|X|a geologist's desk of the 1920s on dark wood: a brass hand lens, a rock hammer, a closed field notebook with a blank cover and three paper sample bags, one warm lamp, deep shadows, nothing readable
+N03|2|excavation_on_quarry_hillside|S|{QUARRY} with a shallow open trench and a stone loading platform, rope and wooden levers laid out, three diggers in plain working clothes seen from behind and far away, hillside light
+N03|3|wedge_marks_on_rock_face|X|a close view of a worked rock face with parallel wedge scars and a stone platform at its foot, chalky dust in cold daylight, fine detail
+N03|5|bluestone_on_sledge_rope|A|a small blue-grey bluestone block lashed with rope to a wooden sledge on log rollers on a rough track, distant hills, Neolithic workers small and seen from behind, overcast light
+# N04 chapter 3: suspect ICE
+N04|0|glacier_edge_with_boulders|P|the snout of a great ice sheet in a cold northern landscape, dirty grey ice with embedded boulders and meltwater channels, no people
+N04|1|striated_rock_surface|X|a close view of a rock surface scored by deep parallel glacial scratches running across it, glacial polish and one crack, cold even light
+N04|2|chalk_grassland_salisbury|P|the open chalk grassland of Salisbury Plain under an enormous sky, short turf and old trackways, a lone hawthorn far off, no stones, no people
+N04|3|small_rounded_boulder_on_turf|X|a single small rounded grey boulder resting on short green turf, its surface mottled and unlike the surrounding chalk, soft daylight, nothing else in frame
+N04|4|broken_rock_fresh_surface|X|a broken rock fragment on dark wood showing a fresh unweathered interior against its older grey skin, a geologist's hammer beside it, one warm light, deep shadow
+# N05 chapter 4: suspect SEA
+N05|0|river_meeting_sea_at_dawn|P|a wide slow river running into a calm sea at dawn, low wooded banks, mist on the water, a simple dugout canoe pulled up on shingle, nobody close
+N05|1|stone_on_plank_quay|A|a heavy blue-grey stone block resting on wooden planks at a primitive estuary quay, coils of rope and a timber roller, grey estuary water and a beached plank boat beyond, workers small and seen from behind, overcast light
+N05|3|empty_shoreline_grey_sea|P|an empty shoreline under a grey sky, driftwood and shingle in the foreground, a flat cold sea with no boat anywhere, wind ruffling the water
+# N06 chapter 5: suspect LAND
+N06|0|stone_on_rollers_rope_crew|A|a large stone block hauled on log rollers with thick rope lashings, Neolithic workers leaning on the rope seen from behind and far away, open grassland, dust, warm low light
+N06|1|quarry_crag_north_slope|P|{QUARRY} seen from below on its north slope, a wall of prismatic rock pillars with spoil scree at its foot, cold clear light, no people
+N06|2|long_rope_line_pullers|A|a long line of people pulling a stone on a sledge across open grass, seen from far away and slightly above, the rope straining, everyone small, faces never visible
+N06|3|stone_dragging_red_earth|A|several people dragging a heavy stone slab on a rope sled over red earth in a dry land, seen from a distance, dust and long shadows, no faces visible
+# N07 chapter 6: the twist — the Altar Stone
+N07|0|altar_stone_beneath_trilithons|P|a close low view inside {STONEHENGE} of the great fallen altar slab lying beneath the trilithons, bluestones around it, soft grey light through the stones
+N07|1|orcadian_flagstone_coast|P|a dramatic coast of layered grey flagstone cliffs and a cold northern sea, storm light breaking over the strata, no people
+N07|2|northern_ice_landscape|P|a landscape of scoured rock and glacial ice under a low white sky in the far north, bare stone ridges and frozen ground, no people
+# N08 chapter 7: the stone that walked before — Waun Mawn
+N08|0|hilltop_circle_stumps|P|a grassy hilltop in west Wales with a ring of low stone stumps and empty stoneholes, rolling country and a grey sky beyond, no people
+N08|1|circular_ditch_ring_aerial|P|an ancient circular ditch and bank cut into hillside grass seen from high above, the ring complete and empty, heather and bracken around it, soft overcast light
+N08|2|stones_moving_east|A|a line of large stones being hauled east across open country on wooden sledges, a long procession of tiny distant figures and ropes, low sun, nobody near the camera
+N08|4|trowel_notebook_on_turf|X|a steel trowel, a closed blank field notebook and a small stone sample lying on short turf with a brush beside them, one soft light, deep shadow, nothing readable
+# N09 verdict and close
+N09|1|rope_wedge_still_life|X|a still life on dark wood: a coil of thick rope, a stone wedge, a broken blue-grey stone fragment and a hand lens, single warm light, deep shadows, nothing readable
+N09|4|single_blank_page|X|one single blank white page lying open on a dark table under a shaft of soft light, its edges slightly worn, nothing written on it, deep shadow around
+N09|5|stonehenge_at_dusk|P|{STONEHENGE} at dusk, the last light behind the trilithons, a deep blue sky above, chalk grass gone dark, long silhouettes, nobody there
