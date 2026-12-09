@@ -78,7 +78,22 @@ Done this turn (2026-12-08):
    three samples, dolerite crag, sarsens, Altar Stone, 1920s desk, quarry diggers. Spot-checked
    001/005/010 — pass (no text, no faces, no modern objects).
 
-## Next steps (turn 5)
+## Turn 5 — stills batch 2 + auto-crop tool (done)
+
+1. **Stills 011–020 generated** (batch 2 of 4). Added look **D** (close detail) in expand.py for
+   rows 011/014/016 — close-ups must not carry the "on a dark wooden table" still-life suffix.
+   Re-ran expand: 34 prompts, 0 problems.
+2. **QC spot-checks**: 012 sledge crew (all figures from behind ✓), 014 striations ✓, 016 boulder
+   ✓ but returned pillarboxed → wrote **tools/autocrop.py** (trims flat near-black borders,
+   luma<18 & stdev<10, ≤1/3 dimension, ≥8 px only). Ran on all 20 stills: **8 trimmed**,
+   including aggressive-looking but safe trims on 004/009/017 (flat vignette margins).
+   Post-crop visual check of 004/016/017: all pass.
+3. **Image budget**: hit the 10-images-per-turn limit at batch 3 — 021–034 remain (14 images,
+   two turns). prompts for 021–030 are already dumped in the session; regenerate next turn
+   directly from shots/prompts.json.
+4. Stills are git-ignored (shots/*.jpg); tool + shots.txt + prompts committed.
+
+## Next steps (turn 6)
 1. **Shots & pictures** — shots.txt (append-only, one line per shot: clip, span, kind, prompt)
    → expand.py → prompts.json → generated stills (10 per turn max), reviewed on stills.py
    before any video. Full-bleed 16:9, no writing/faces/watermarks (picture rules in OUTLINE.md).

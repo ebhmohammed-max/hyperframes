@@ -22,6 +22,7 @@ LOOK = {
  "S": ("a scene with people", "A scene with the tools and clothing of its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly"),
  "A": ("the ancient world", "Neolithic Britain and Wales: stone, timber, rope, hide and wood, no metal tools, no glass, no printed words; warm dusty or cold grey light; any people small and far away, no face shown"),
  "X": ("one object", "A still life: the things alone on a dark wooden table, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces"),
+ "D": ("a close detail", "A close-up detail of the thing itself filling the frame, natural or single-source light, fine texture and grain, nothing that can be read, no faces"),
 }
 lines = json.load(open("script/lines.json", encoding="utf8"))
 cap = {(l["clip"], l["q"]): l["cap"] for l in lines}

@@ -17,13 +17,13 @@ N02|4|altar_stone_fallen_in_circle|P|a wide flat grey-green stone slab lying fal
 # N03 chapter 2: the quarries — where the stones were cut
 N03|0|geologists_desk_1920s|X|a geologist's desk of the 1920s on dark wood: a brass hand lens, a rock hammer, a closed field notebook with a blank cover and three paper sample bags, one warm lamp, deep shadows, nothing readable
 N03|2|excavation_on_quarry_hillside|S|{QUARRY} with a shallow open trench and a stone loading platform, rope and wooden levers laid out, three diggers in plain working clothes seen from behind and far away, hillside light
-N03|3|wedge_marks_on_rock_face|X|a close view of a worked rock face with parallel wedge scars and a stone platform at its foot, chalky dust in cold daylight, fine detail
+N03|3|wedge_marks_on_rock_face|D|a close view of a worked rock face with parallel wedge scars and a stone platform at its foot, chalky dust in cold daylight, fine detail
 N03|5|bluestone_on_sledge_rope|A|a small blue-grey bluestone block lashed with rope to a wooden sledge on log rollers on a rough track, distant hills, Neolithic workers small and seen from behind, overcast light
 # N04 chapter 3: suspect ICE
 N04|0|glacier_edge_with_boulders|P|the snout of a great ice sheet in a cold northern landscape, dirty grey ice with embedded boulders and meltwater channels, no people
-N04|1|striated_rock_surface|X|a close view of a rock surface scored by deep parallel glacial scratches running across it, glacial polish and one crack, cold even light
+N04|1|striated_rock_surface|D|a close view of a rock surface scored by deep parallel glacial scratches running across it, glacial polish and one crack, cold even light
 N04|2|chalk_grassland_salisbury|P|the open chalk grassland of Salisbury Plain under an enormous sky, short turf and old trackways, a lone hawthorn far off, no stones, no people
-N04|3|small_rounded_boulder_on_turf|X|a single small rounded grey boulder resting on short green turf, its surface mottled and unlike the surrounding chalk, soft daylight, nothing else in frame
+N04|3|small_rounded_boulder_on_turf|D|a single small rounded grey boulder resting on short green turf, its surface mottled and unlike the surrounding chalk, soft daylight, nothing else in frame
 N04|4|broken_rock_fresh_surface|X|a broken rock fragment on dark wood showing a fresh unweathered interior against its older grey skin, a geologist's hammer beside it, one warm light, deep shadow
 # N05 chapter 4: suspect SEA
 N05|0|river_meeting_sea_at_dawn|P|a wide slow river running into a calm sea at dawn, low wooded banks, mist on the water, a simple dugout canoe pulled up on shingle, nobody close
