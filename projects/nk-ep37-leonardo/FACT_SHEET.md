@@ -304,3 +304,24 @@ the script gives it, a folio or date: Codex Forster II (N18 burial list, N20 Las
 Codex Madrid II, 6 June 1505 (N33), Codex on the Flight of Birds, inside of the cover (N37), Codex Atlanticus (N45 three
 plates, N48 the note of 24 June 1518, N49 "dimmi"), Paris MS G, 9 January 1515 (N46), Codex Arundel f. 245 (N48). Each is
 the attribution already in the clip tables above; check them there before upload.
+
+### Looked up in Turn 8 (by search, 10 Dec 2026; the voice was already recorded, nothing had to change)
+
+| Clip | Statement | Found | Result |
+|---|---|---|---|
+| N25 | December 1499: 600 gold florins sent to Santa Maria Nuova | "La Toscana di Leonardo" (600 "fiorini larghi d'oro in oro" on leaving Milan at the end of 1499); a Burlington Magazine article quoted online gives the day, 14 December 1499 | holds |
+| N27 | the pass of 18 August 1502: "our most excellent and well-beloved architect and general engineer Leonardo Vinci"; free passage; to survey the fortresses; other engineers to confer with him and conform to his opinion | Nicholl, *Flights of the Mind*, ch. "Borgia" (drawn up at Pavia); the older English version on Wikiquote | holds; the plate in N27 keeps to these words |
+| N29 | October 1503: the key of a large room for the cartoon | 24 October 1503, keys of the Sala del Papa at Santa Maria Novella (French Wikipedia, "La Bataille d'Anghiari") | holds |
+| N30 | 4 May 1504: 35 florins received, 15 a month, by the end of February 1505 or the money back, the work done to go to the city; Machiavelli | a thesis (Univ. of Montana) and French Wikipedia; the English text of the resolution quoted online | holds, with one nuance: the resolution lets him either finish the cartoon or begin painting on the wall by that date; the film says "the full-size cartoon". Machiavelli witnessed the document as secretary; the film says he signed it |
+| N34 | 30 May 1506: leave of three months against a guarantee of 150 florins; "a small beginning of a great work" | "La Toscana di Leonardo" (Santa Maria Nuova page) | holds |
+| N39 | "a bird is an instrument working according to mathematical law, which it is within the power of man to reproduce with all its movements" | Codex Atlanticus f. 161 r.a, about 1505 (Nicholl; Aeronautical Journal; Richter) | holds: the source line on the plate stays |
+| N08 | the sheet of 1478: "…bre 1478 inchominciai le 2 Vergini Marie" | Uffizi 446 E (McCurdy 1904; Nicholl); the month is one of the last four of the year | holds; the film says only "1478" |
+| N07 | the two anonymous denunciations of 9 April and 7 June 1476 | Museo Galileo, "Itinerario Leonardiano" (Archivio di Stato di Firenze) | holds |
+| N03 | "not being a man of letters…"; experience rather than the words of others | Codex Atlanticus (f. 327v in the old numbering: "omo sanza lettere"); Nicholl in the London Review of Books | holds; the plate's source line "Codex Atlanticus" stays |
+| N23 | 1517, de Beatis: "most excellent, though it is beginning to spoil, whether from the damp of the wall or some other oversight"; Vasari: a blurred stain | de Beatis's diary as quoted in several places; Vasari 1568 ("macchia abbagliata") | holds |
+| N41 | "more than thirty bodies, men and women, of all ages" | de Beatis, 10 October 1517 (Nicholl, "The Cardinal Calls") | holds: the number card in N41 stays. He reports what Leonardo told him |
+| N38 | "board up the upper room… on the roof beside the tower the men on the cathedral dome will not see you" | quoted by Universal Leonardo (University of the Arts London) with the Paris MS B flying machine | holds for the wording; the folio (Codex Atlanticus f. 1006v) was not confirmed |
+| N48 | June 1518: the feast at Cloux under a sky of blue cloth with stars and planets, after the Milan feast of 1490 | Galeazzo Visconti's letter (19 June 1518), quoted on the Clos Lucé site and French Wikipedia | holds |
+
+Still not looked up (rows marked "memory" above): N05 the painters' ledger, N06 the fingerprints, N14, N17 "since ancient
+Rome" (a judgement), N38 Borelli, N41 the two Windsor wordings, N43.

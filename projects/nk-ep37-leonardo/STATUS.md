@@ -163,10 +163,24 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
   `gen.mjs` now reports as MISSING every picture a clip really shows, reused ones too. Free of missing pictures and not
   yet in the queue: N18, N20, N25, N28, N33, N37, N39.
 
+## Turn 8 (10 Dec 2026)
+
+- **Pictures:** ten generated (128, 130, 133, 134, 135, 138, 139, 141, 144, 145), all usable (`EP37_B11_images_128-145.zip`).
+  20 generated pictures are left: 147, 149, 156, 157, 158, 160, 163, 165, 168, 169, 170, 171, 172, 174, 176, 178, 179, 182,
+  184, 185.
+- **The machine only works while a turn is running** (N03 was "rendered in 6,920 s": it stood still between two turns).
+  Rendering therefore costs turn time: about 6 s per second of film, 8 to 10 minutes a clip.
+- **Render settings tried on a 12 s span of N04:** default 86 s; `--workers 2 --no-low-memory-mode` 81 s; `--quality high`
+  (x264 "fast") 82 s; `--quality draft` 56 s but 2.2 times the size (17 Mbit/s). No setting worth changing: `tools/render.sh`
+  stays as it is.
+- **Facts looked up** (the four named in the list and nine more): all hold; one nuance for N30. `FACT_SHEET.md`, "Looked up
+  in Turn 8".
+- Renders and uploads: see "Renders".
+
 ## Not done yet
 
-1. Pictures to generate (30, ten a turn; prompts in `shots/prompts.json`): 128, 130, 133, 134, 135, 138, 139, 141, 144, 145,
-   147, 149, 156, 157, 158, 160, 163, 165, 168, 169, 170, 171, 172, 174, 176, 178, 179, 182, 184, 185.
+1. Pictures to generate (20, ten a turn; prompts in `shots/prompts.json`): 147, 149, 156, 157, 158, 160, 163, 165, 168,
+   169, 170, 171, 172, 174, 176, 178, 179, 182, 184, 185.
 2. Reproductions without a file (13, all manuscript pages): 055, 063 (Codex Forster II); 074, 081 (Paris MS L); 097
    (Madrid II f. 1r); 109 (Flight of Birds, inside of the cover); 146, 148, 150 (Codex Atlanticus); 155 (Paris MS G cover);
    166 (Atlanticus 673r); 167 (Arundel 245r, the soup page); 175 (Atlanticus "dimmi"). Searches so far found nothing usable.
@@ -179,8 +193,8 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
    brief, never in the thumbnail.
 4. Renders of the remaining clips (18 wait for pictures), then `tools/join.sh` (order N01, TITLE, N02…N52, END; its comment
    still says ten clips), `PUBLISH.md` (say that some sources count more surviving pages than the 7,000 used).
-5. Checks before upload: 600 florins in December 1499 (N25), the passport wording (N27), the key of October 1503 (N29), the
-   contract of 4 May 1504 (N30); the rows marked "memory" in `FACT_SHEET.md`; the source lines under the quotation plates.
+5. Checks before upload: the four named ones (N25, N27, N29, N30) and four more were looked up in Turn 8 and hold
+   (`FACT_SHEET.md`, "Looked up in Turn 8"); the remaining rows marked "memory" are listed there.
 6. To look at in the edit: the credit line in the lower bar is small (24/21/18 px); N08 "begun / not begun" against N51.
 
 ## Renders
