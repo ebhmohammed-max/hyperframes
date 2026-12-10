@@ -676,5 +676,268 @@
   "file": "EP37_065_N20q04_w_last_supper_study_windsor.jpg",
   "work": "Leonardo da Vinci, study for the Last Supper, c. 1494–1495, Royal Collection, Windsor, RCIN 912542",
   "prompt": "REPRODUCTION, not generated. Find: Leonardo da Vinci, study for the Last Supper, c. 1494–1495, Royal Collection, Windsor, RCIN 912542"
+ },
+ {
+  "n": 66,
+  "clip": "N21",
+  "q": 0,
+  "k": 0,
+  "name": "painter_back_on_scaffold_covered_wall_dawn",
+  "look": "S",
+  "file": "EP37_066_N21q00_painter_back_on_scaffold_covered_wall_dawn.jpg",
+  "prompt": "The refectory of a convent in Milan about 1496 at dawn, a man in a plain knee-length tunic seen only from behind standing high on a timber scaffold with a brush in his raised hand, the wide end wall in front of him hidden behind hanging linen dust sheets, a lamp and bowls of colour on the planks, cold light from side windows. A scene of its time with correct dress and architecture; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any paper, book, panel or sign, no watermark, no map, no recognisable portrait of any real person, no copy of any famous painting or drawing, no nudity, no blood, nothing modern, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 67,
+  "clip": "N21",
+  "q": 2,
+  "k": 0,
+  "name": "w_study_head_of_judas",
+  "look": "W",
+  "file": "EP37_067_N21q02_w_study_head_of_judas.jpg",
+  "work": "Leonardo da Vinci, study for the head of Judas, c. 1495, red chalk on red prepared paper, Royal Collection, Windsor, RCIN 912547",
+  "prompt": "REPRODUCTION, not generated. Find: Leonardo da Vinci, study for the head of Judas, c. 1495, red chalk on red prepared paper, Royal Collection, Windsor, RCIN 912547"
+ },
+ {
+  "n": 68,
+  "clip": "N22",
+  "q": 1,
+  "k": 0,
+  "name": "w_last_supper_wall",
+  "look": "W",
+  "file": "EP37_068_N22q01_w_last_supper_wall.jpg",
+  "work": "Leonardo da Vinci, The Last Supper, c. 1495–1498, tempera and oil on plaster, refectory of Santa Maria delle Grazie, Milan (the whole wall as it is since the restoration finished in 1999)",
+  "prompt": "REPRODUCTION, not generated. Find: Leonardo da Vinci, The Last Supper, c. 1495–1498, tempera and oil on plaster, refectory of Santa Maria delle Grazie, Milan (the whole wall as it is since the restoration finished in 1999)"
+ },
+ {
+  "n": 69,
+  "clip": "N22",
+  "q": 2,
+  "k": 0,
+  "name": "w_last_supper_copy_giampietrino",
+  "look": "W",
+  "file": "EP37_069_N22q02_w_last_supper_copy_giampietrino.jpg",
+  "work": "NOT by Leonardo. Giampietrino (attributed), copy of the Last Supper, c. 1520, oil on canvas, Royal Academy of Arts, London (it keeps the feet of Christ and the overturned salt cellar)",
+  "prompt": "REPRODUCTION, not generated. Find: NOT by Leonardo. Giampietrino (attributed), copy of the Last Supper, c. 1520, oil on canvas, Royal Academy of Arts, London (it keeps the feet of Christ and the overturned salt cellar)"
+ },
+ {
+  "n": 70,
+  "clip": "N22",
+  "q": 3,
+  "k": 0,
+  "name": "hands_string_nail_plaster_wall",
+  "look": "H",
+  "file": "EP37_070_N22q03_hands_string_nail_plaster_wall.jpg",
+  "prompt": "Two hands in paint-stained linen sleeves of about 1495 pulling a thin chalked string tight from a single iron nail driven into a bare smooth plastered wall, faint straight chalk lines already fanning out from the nail, raking light. Only hands and sleeves in the frame, no face and no head, correct dress of the time, soft warm light, shallow depth of field. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any paper, book, panel or sign, no watermark, no map, no recognisable portrait of any real person, no copy of any famous painting or drawing, no nudity, no blood, nothing modern, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 71,
+  "clip": "N23",
+  "q": 0,
+  "k": 0,
+  "name": "plasterer_hands_float_wet_lime",
+  "look": "H",
+  "file": "EP37_071_N23q00_plasterer_hands_float_wet_lime.jpg",
+  "prompt": "The hands of a plasterer of the 1490s spreading a small patch of wet lime plaster on a rough wall with a wooden float, a bucket of lime and bowls of pigment mixed in water on a plank beside him, the edge of the day's patch clearly visible. Only hands and sleeves in the frame, no face and no head, correct dress of the time, soft warm light, shallow depth of field. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any paper, book, panel or sign, no watermark, no map, no recognisable portrait of any real person, no copy of any famous painting or drawing, no nudity, no blood, nothing modern, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 72,
+  "clip": "N23",
+  "q": 2,
+  "k": 0,
+  "name": "flaking_paint_damp_wall_close",
+  "look": "X",
+  "file": "EP37_072_N23q02_flaking_paint_damp_wall_close.jpg",
+  "prompt": "A very close view of an old damp plaster wall where a thin skin of paint is lifting and flaking away in small curled scales, only abstract patches of faded blue, red and ochre with bare grey plaster between them, no figure and no shape that can be recognised, raking light. A still life: the things alone, a single source of soft warm light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any paper, book, panel or sign, no watermark, no map, no recognisable portrait of any real person, no copy of any famous painting or drawing, no nudity, no blood, nothing modern, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 73,
+  "clip": "N24",
+  "q": 1,
+  "k": 0,
+  "name": "w_photo_refectory_bombed_1943",
+  "look": "W",
+  "file": "EP37_073_N24q01_w_photo_refectory_bombed_1943.jpg",
+  "work": "NOT by Leonardo. Photograph of the refectory of Santa Maria delle Grazie, Milan, after the bombing of August 1943: roof and side wall gone, the painted wall behind sandbags and a scaffold (Wikimedia Commons)",
+  "prompt": "REPRODUCTION, not generated. Find: NOT by Leonardo. Photograph of the refectory of Santa Maria delle Grazie, Milan, after the bombing of August 1943: roof and side wall gone, the painted wall behind sandbags and a scaffold (Wikimedia Commons)"
+ },
+ {
+  "n": 74,
+  "clip": "N25",
+  "q": 1,
+  "k": 0,
+  "name": "w_paris_ms_l_cover_note",
+  "look": "W",
+  "file": "EP37_074_N25q01_w_paris_ms_l_cover_note.jpg",
+  "work": "Leonardo da Vinci, Paris Manuscript L, inside of the cover, with the note on the fall of Ludovico Sforza, c. 1499–1500, Institut de France",
+  "prompt": "REPRODUCTION, not generated. Find: Leonardo da Vinci, Paris Manuscript L, inside of the cover, with the note on the fall of Ludovico Sforza, c. 1499–1500, Institut de France"
+ },
+ {
+  "n": 75,
+  "clip": "N25",
+  "q": 4,
+  "k": 0,
+  "name": "vineyard_outside_city_wall_autumn",
+  "look": "P",
+  "file": "EP37_075_N25q04_vineyard_outside_city_wall_autumn.jpg",
+  "prompt": "A small walled vineyard of a dozen rows just outside the brick walls of Milan about 1499, autumn leaves on the vines, a low wooden gate, a domed brick church beyond the wall in the distance, nobody there. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any paper, book, panel or sign, no watermark, no map, no recognisable portrait of any real person, no copy of any famous painting or drawing, no nudity, no blood, nothing modern, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 76,
+  "clip": "N26",
+  "q": 0,
+  "k": 0,
+  "name": "w_isabella_deste_cartoon",
+  "look": "W",
+  "file": "EP37_076_N26q00_w_isabella_deste_cartoon.jpg",
+  "work": "Leonardo da Vinci, portrait of Isabella d'Este, 1499–1500, black and red chalk, Louvre, Paris",
+  "prompt": "REPRODUCTION, not generated. Find: Leonardo da Vinci, portrait of Isabella d'Este, 1499–1500, black and red chalk, Louvre, Paris"
+ },
+ {
+  "n": 77,
+  "clip": "N26",
+  "q": 1,
+  "k": 0,
+  "name": "venice_lagoon_galleys_grey_morning",
+  "look": "P",
+  "file": "EP37_077_N26q01_venice_lagoon_galleys_grey_morning.jpg",
+  "prompt": "The lagoon of Venice about 1500 on a grey morning seen from the water, low brick and stone palaces, a bell tower, moored galleys with furled sails and small rowing boats, people only as tiny shapes. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any paper, book, panel or sign, no watermark, no map, no recognisable portrait of any real person, no copy of any famous painting or drawing, no nudity, no blood, nothing modern, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 78,
+  "clip": "N26",
+  "q": 1,
+  "k": 1,
+  "name": "w_diving_apparatus_arundel",
+  "look": "W",
+  "file": "EP37_078_N26q01_w_diving_apparatus_arundel.jpg",
+  "work": "Leonardo da Vinci, studies of breathing apparatus for a diver, c. 1508, Codex Arundel f. 24v, British Library, London",
+  "prompt": "REPRODUCTION, not generated. Find: Leonardo da Vinci, studies of breathing apparatus for a diver, c. 1508, Codex Arundel f. 24v, British Library, London"
+ },
+ {
+  "n": 79,
+  "clip": "N27",
+  "q": 0,
+  "k": 0,
+  "name": "w_burlington_house_cartoon",
+  "look": "W",
+  "file": "EP37_079_N27q00_w_burlington_house_cartoon.jpg",
+  "work": "Leonardo da Vinci, The Virgin and Child with Saint Anne and the Infant Saint John the Baptist (the Burlington House Cartoon), c. 1499–1508, charcoal and white chalk, National Gallery, London (the cartoon of 1501 that Vasari describes is lost; this is the surviving cartoon of the same subject)",
+  "prompt": "REPRODUCTION, not generated. Find: Leonardo da Vinci, The Virgin and Child with Saint Anne and the Infant Saint John the Baptist (the Burlington House Cartoon), c. 1499–1508, charcoal and white chalk, National Gallery, London (the cartoon of 1501 that Vasari describes is lost; this is the surviving cartoon of the same subject)"
+ },
+ {
+  "n": 80,
+  "clip": "N27",
+  "q": 1,
+  "k": 0,
+  "name": "dividers_ruler_desk_dusty_brushes",
+  "look": "X",
+  "file": "EP37_080_N27q01_dividers_ruler_desk_dusty_brushes.jpg",
+  "prompt": "A pair of brass dividers, a wooden ruler and a stick of red chalk lying on a desk of about 1501 beside a stack of blank sheets, and behind them, pushed to the back and dusty, a pot of dry paint brushes, window light. A still life: the things alone, a single source of soft warm light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any paper, book, panel or sign, no watermark, no map, no recognisable portrait of any real person, no copy of any famous painting or drawing, no nudity, no blood, nothing modern, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 81,
+  "clip": "N28",
+  "q": 0,
+  "k": 0,
+  "name": "w_ms_l_page_romagna_1502",
+  "look": "W",
+  "file": "EP37_081_N28q00_w_ms_l_page_romagna_1502.jpg",
+  "work": "Leonardo da Vinci, Paris Manuscript L, a page of notes and sketches made in the Romagna in the summer of 1502, Institut de France",
+  "prompt": "REPRODUCTION, not generated. Find: Leonardo da Vinci, Paris Manuscript L, a page of notes and sketches made in the Romagna in the summer of 1502, Institut de France"
+ },
+ {
+  "n": 82,
+  "clip": "N28",
+  "q": 1,
+  "k": 0,
+  "name": "w_plan_of_imola",
+  "look": "W",
+  "file": "EP37_082_N28q01_w_plan_of_imola.jpg",
+  "work": "Leonardo da Vinci, a plan of Imola, 1502, pen, ink and watercolour, Royal Collection, Windsor, RCIN 912284",
+  "prompt": "REPRODUCTION, not generated. Find: Leonardo da Vinci, a plan of Imola, 1502, pen, ink and watercolour, Royal Collection, Windsor, RCIN 912284"
+ },
+ {
+  "n": 83,
+  "clip": "N28",
+  "q": 2,
+  "k": 0,
+  "name": "coast_town_square_winter_night_torches",
+  "look": "P",
+  "file": "EP37_083_N28q02_coast_town_square_winter_night_torches.jpg",
+  "prompt": "The main square of a small walled town on the Adriatic coast on a winter night about 1502, snow on the roofs, two torches burning beside a closed palace door, the square quite empty, fog. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any paper, book, panel or sign, no watermark, no map, no recognisable portrait of any real person, no copy of any famous painting or drawing, no nudity, no blood, nothing modern, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 84,
+  "clip": "N28",
+  "q": 3,
+  "k": 0,
+  "name": "man_from_behind_pacing_town_wall",
+  "look": "S",
+  "file": "EP37_084_N28q03_man_from_behind_pacing_town_wall.jpg",
+  "prompt": "A man in a plain travelling cloak of 1502 seen only from behind walking along the top of a brick town wall counting his paces, a small notebook hanging from his belt, a boy far ahead of him holding the end of a measuring cord, red roofs and a flat plain beyond. A scene of its time with correct dress and architecture; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any paper, book, panel or sign, no watermark, no map, no recognisable portrait of any real person, no copy of any famous painting or drawing, no nudity, no blood, nothing modern, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 85,
+  "clip": "N29",
+  "q": 0,
+  "k": 0,
+  "name": "river_plain_far_walled_city_haze",
+  "look": "P",
+  "file": "EP37_085_N29q00_river_plain_far_walled_city_haze.jpg",
+  "prompt": "A wide brown river winding across a flat plain towards the sea about 1503, reed banks, and very far away on the horizon a walled city with one bell tower as a tiny shape, summer haze. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any paper, book, panel or sign, no watermark, no map, no recognisable portrait of any real person, no copy of any famous painting or drawing, no nudity, no blood, nothing modern, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 86,
+  "clip": "N29",
+  "q": 1,
+  "k": 0,
+  "name": "w_arno_map_canal",
+  "look": "W",
+  "file": "EP37_086_N29q01_w_arno_map_canal.jpg",
+  "work": "Leonardo da Vinci, a map of the Arno west of Florence with a planned canal, c. 1503–1504, Royal Collection, Windsor, RCIN 912279",
+  "prompt": "REPRODUCTION, not generated. Find: Leonardo da Vinci, a map of the Arno west of Florence with a planned canal, c. 1503–1504, Royal Collection, Windsor, RCIN 912279"
+ },
+ {
+  "n": 87,
+  "clip": "N29",
+  "q": 1,
+  "k": 1,
+  "name": "diggers_long_ditch_storm_far",
+  "look": "S",
+  "file": "EP37_087_N29q01_diggers_long_ditch_storm_far.jpg",
+  "prompt": "Hundreds of labourers of 1504 digging a long wide ditch across a flat river plain seen from far away and from above, wheelbarrows, spoil heaps, dark storm clouds coming up, everyone tiny. A scene of its time with correct dress and architecture; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any paper, book, panel or sign, no watermark, no map, no recognisable portrait of any real person, no copy of any famous painting or drawing, no nudity, no blood, nothing modern, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 88,
+  "clip": "N29",
+  "q": 4,
+  "k": 0,
+  "name": "great_council_hall_bare_wall",
+  "look": "P",
+  "file": "EP37_088_N29q04_great_council_hall_bare_wall.jpg",
+  "prompt": "A vast bare council hall of a Florentine town palace about 1503, a plain timber ceiling, a row of high windows, one long empty plastered wall, a low wooden platform, a single small figure far away. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any paper, book, panel or sign, no watermark, no map, no recognisable portrait of any real person, no copy of any famous painting or drawing, no nudity, no blood, nothing modern, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 89,
+  "clip": "N30",
+  "q": 2,
+  "k": 0,
+  "name": "w_anghiari_copy_rubens",
+  "look": "W",
+  "file": "EP37_089_N30q02_w_anghiari_copy_rubens.jpg",
+  "work": "NOT by Leonardo. Peter Paul Rubens, reworking of an earlier copy of the Fight for the Standard from the Battle of Anghiari, c. 1603, Louvre, Paris",
+  "prompt": "REPRODUCTION, not generated. Find: NOT by Leonardo. Peter Paul Rubens, reworking of an earlier copy of the Fight for the Standard from the Battle of Anghiari, c. 1603, Louvre, Paris"
+ },
+ {
+  "n": 90,
+  "clip": "N30",
+  "q": 2,
+  "k": 1,
+  "name": "w_anghiari_head_studies_budapest",
+  "look": "W",
+  "file": "EP37_090_N30q02_w_anghiari_head_studies_budapest.jpg",
+  "work": "Leonardo da Vinci, studies of the heads of two warriors for the Battle of Anghiari, c. 1504–1505, Museum of Fine Arts, Budapest",
+  "prompt": "REPRODUCTION, not generated. Find: Leonardo da Vinci, studies of the heads of two warriors for the Battle of Anghiari, c. 1504–1505, Museum of Fine Arts, Budapest"
  }
 ]

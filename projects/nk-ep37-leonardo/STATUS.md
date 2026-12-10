@@ -65,18 +65,26 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
 - **Narration N31–N40 recorded** (`voice-02`): 44.8, 88.7, 64.1, 63.1, 73.8, 74.1, 59.4, 97.4, 100.8, 89.8 s = 12 min 36 s.
   N01–N40 = **51 min 9 s**. The spoken text of N31–N40 is frozen.
 - **Generated**: 056, 057, 058, 059, 060, 061, 064 (N18–N20): all 37 generated pictures of N01–N20 now exist. Looked at on one
-  sheet. 059: the wrapped shape reads about four metres against the two men, not seven; 064: the spilled wine is a bright red
-  splash on white cloth (keep it short, or make it again darker). No other fault.
+  sheet (at sheet size): no fault seen, nothing made again.
 - **`script/ch04.mjs` written: the script is complete.** Clips N44–N52 (line 11 Rome, line 12 the soup page, the afterword),
   44 lines, 11,433 characters. Looked up before writing: the Roman notes (7 July, the draft letter, "li medici"), the note of
   9 January 1515, the lion, the will, the edict of Saint-Germain, Melzi's letter. **Script total: 52 clips, 231 lines, 62,002
   characters, 7,669 words, about 67 minutes of voice.** Row 37 added to `../SERIES_LOG.md` (opening LIFE, closing FACT).
 
+- **Shot rows for N21–N30 appended** (`shots/shots.txt`, numbers 066–090): 9 generated, 16 reproductions (three of them are
+  not by Leonardo and say so: the Giampietrino copy, the photograph of 1943, the Rubens drawing). The list now has 90
+  pictures. Rows for N31–N52 are not written.
+- **Generated**: 066, 070, 072 (N21–N23). Looked at on one sheet:
+  - 066: the man stands at a long side wall, not the end wall, and the lamp on the planks has a glass chimney (a later kind
+    of lamp). Make it again, or crop the lamp out.
+  - 070: three hands are in the frame (two at the nail, one at the far end of the string); it reads as two people. Usable.
+  - 072: no fault seen.
+
 ## Not done yet
 
 1. Script: written to the end (N52). N41–N52 can still change until they are recorded.
-2. Narration: N41–N50 next, then N51–N52 (look up the "memory" rows first). Shot rows for N21–N52 are not written.
-3. Pictures: all generated pictures of N01–N20 are made. Next: those of N21 onward, once their shot rows exist.
+2. Narration: N41–N50 next, then N51–N52 (look up the "memory" rows first). Shot rows for N31–N52 are not written.
+3. Pictures: all generated pictures of N01–N20 are made. Next: 066 again, then 071, 075, 077, 080, 083, 084, 085, 087, 088; reproductions 067–069, 073, 074, 076, 078, 079, 081, 082, 086, 089, 090 are to be found.
 4. Reproductions: find 053, 055, 063 (V&A, Codex Forster) or let the line card carry those words alone; replace the weak files
    (see `works.tsv`) with Wikimedia Commons or museum files; decide on 044 (the Vitruvian figure is nude: shown whole and
    briefly, never in the thumbnail, unless the user says otherwise).
@@ -114,3 +122,4 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_B04_images_030-054.zip` (030, 032, 041, 042, 045, 046, 047, 049, 051, 054) | `1NHYVoxeBt9MdMkF6oxe9FQLu4xvM81i4` |
 | `EP37_narration_N31-N40.zip` | `1EqGKsMhwNv_PrFDgGrSibmICmd66Jqpv` |
 | `EP37_B05_images_056-064.zip` (056–061, 064) | `1Blllmn2zpbh1wpKmUCglQpRa25R4n7lO` |
+| `EP37_B06_images_066-072.zip` (066, 070, 072) | `1fO0AXFbhtXUukYFBI3O2y33m6twjlK-5` |
