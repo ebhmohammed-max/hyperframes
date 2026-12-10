@@ -9,13 +9,24 @@ import { REG_CSS, SHEET_CSS, K, boardHtml, boardJs, timeline, ladder, plan, regi
 
 export const FULL = () => false;
 
-export function buildFx({ cid, win, lead, D }) {
-  let css = `    ${FONTS.sans}\n    ${FONTS.serif}\n    ${FONTS.oswald}\n    .fxb { position: absolute; inset: 0; }` + REG_CSS + SHEET_CSS;
+export function buildFx({ cid, win, lead, D, pic = [] }) {
+  let css = `    ${FONTS.sans}\n    ${FONTS.serif}\n    ${FONTS.oswald}\n    .fxb { position: absolute; inset: 0; }` + REG_CSS + SHEET_CSS
+    + `\n    .fx-ground { position: absolute; inset: 0; background-image: linear-gradient(rgba(242,232,213,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(242,232,213,0.05) 1px, transparent 1px); background-size: 96px 96px; }`
+    + `\n    .fx-ground::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 38%, rgba(16,14,11,0) 0%, rgba(16,14,11,0.55) 62%, rgba(11,9,6,0.92) 100%); }`;
   let html = "", js = "", n = 0;
   const audio = [];
   const U = (w, i) => { const un = w.a.un; if (!un.length) return w.t0; const k = Math.min(Math.floor(i), un.length - 1), f = i - Math.floor(i); return r(lead + un[k][0] + (un[k][1] - un[k][0]) * f); };
   const blk = (id, t0, t1, inner, track = 1) => { html += `    <div id="${id}" class="fxb clip" data-start="${r(t0)}" data-duration="${r(t1 - t0)}" data-track-index="${track}" data-layout-allow-overflow>\n${inner}\n    </div>\n`; };
   const snd = (name, t, vol) => audio.push(sfx(name, t, vol, D));
+
+  // The board is the film's spine, not a per-line flash: a board state stays on screen until the
+  // next state replaces it, so the case accumulates instead of blinking. (Only board blocks hold;
+  // code-drawn plates belong to the sentence that argues them.)
+  const boardAt = win.map((w, i) => (w.l.fx && w.l.fx.board ? i : -1)).filter((i) => i >= 0);
+  const holdEnd = (wi) => {
+    const nx = boardAt.find((i) => i > wi);
+    return nx === undefined ? D - 0.05 : Math.max(wi === win.length - 1 ? D - 0.05 : 0, win[nx].t0 - 0.12);
+  };
 
   for (let wi = 0; wi < win.length; wi++) {
     const w = win[wi], fx = w.l.fx; if (!fx) continue;
@@ -23,11 +34,18 @@ export function buildFx({ cid, win, lead, D }) {
 
     // ── the case board: this film's form. Cells are written at the sentence that argues them.
     if (fx.board) {
-      const B = fx.board, wEnd = win[Math.min(win.length - 1, wi + (fx.regLines || 2) - 1)];
-      const a0 = t0, a1 = r(wEnd.end - 0.12);
+      const B = fx.board;
+      const a0 = t0, a1 = r(holdEnd(wi));
       const T = (i) => U(win[Math.min(win.length - 1, wi)], i);
-      blk(`${id}bd`, a0, a1, boardHtml(`${id}bd`, { fillA: B.fillA || [], fillB: B.fillB || [], lit: B.lit ?? null, verdict: !!B.verdict }), 2);
+      // a board with no photograph under it sits on the case-file ground: hairline grid, vignette,
+      // the film's limestone dark. Over a plate the board stays transparent so the picture shows.
+      const covered = pic.some(([p0, p1]) => p0 < a1 - 0.05 && p1 > a0 + 0.05);
+      const ground = covered ? "" : `<div class="fx-ground" data-layout-ignore></div>`;
+      blk(`${id}bd`, a0, a1, ground + boardHtml(`${id}bd`, { fillA: B.fillA || [], fillB: B.fillB || [], lit: B.lit ?? null, verdict: !!B.verdict }), 2);
       js += boardJs(`${id}bd`, { cells: B.cells || [], verdict: !!B.verdict }, a0 + 0.1, T);
+      // a held board is not a still: a slow push keeps the frame alive without moving the type
+      // far enough to read as a zoom.
+      js += `      tl.fromTo("#${id}bd", { scale: 1 }, { scale: 1.018, duration: ${r(Math.max(0.5, a1 - a0))}, ease: "none", transformOrigin: "50% 34%" }, ${r(a0)});\n`;
       for (const [row, col, s] of B.cells || []) snd("click-soft", T(s), 0.12);
       if (B.verdict) snd("impact-bass-1", a0 + 1.1, 0.22);
     }

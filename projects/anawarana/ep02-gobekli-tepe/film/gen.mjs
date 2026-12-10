@@ -316,7 +316,7 @@ ${G.html}${cardHtml}${fadeOut ? `    <div id="p-out" class="clip" data-start="${
   audio.push({ id: "amb", src: "assets/sfx/room-tone.mp3", start: 0, dur: r(D - 0.02), vol: 0.3, mstart: 0 });
 
   // ── graphics layer (film/fx.mjs): maps, verdicts, numbers drawn in code
-  const FXR = buildFx({ cid, win, lead, D, plateOf: (name) => { const s_ = SHOTS.find((x) => x.name === name); if (!s_) throw new Error("no shot named " + name); return pad3(s_.n); }, shotsOf: (q) => SHOTS.filter((s) => s.clip === cid && s.q === q).map((s) => ({ plate: pad3(s.n), name: s.name })) });
+  const FXR = buildFx({ cid, win, lead, D, pic: shots.map((s) => [s.t0, s.t1]), plateOf: (name) => { const s_ = SHOTS.find((x) => x.name === name); if (!s_) throw new Error("no shot named " + name); return pad3(s_.n); }, shotsOf: (q) => SHOTS.filter((s) => s.clip === cid && s.q === q).map((s) => ({ plate: pad3(s.n), name: s.name })) });
   const gfx = scene({ id: "gfx", css: FXR.css, html: FXR.html, js: FXR.js });
   audio.push(...FXR.audio);
 
