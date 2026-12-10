@@ -119,7 +119,9 @@ export function build(cid, opt = {}) {
   for (const w of win) {
     const fx = w.l.fx || {}, only = new Set(fx.only || []);
     // EP17: a line under a full-screen graphic has no pictures of its own (the last picture runs on underneath); pictures named in `only` belong to the graphic
-    const own = SHOTS.filter((s) => s.clip === cid && s.q === w.q && !only.has(s.name));
+    // EP37: a reproduction (look W) that could not be found is left out when the line has a plate that carries its words (script/fx_table.mjs:
+    // quote or doc). The page is then not shown at all: nothing is drawn in its place. When the file arrives, the page comes back by itself.
+    const own = SHOTS.filter((s) => s.clip === cid && s.q === w.q && !only.has(s.name) && !(s.look === "W" && (fx.quote || fx.doc) && !existsSync(join(ROOT, "out/img", pad3(s.n) + ".jpg"))));
     // a line with `reuse` shows the reused pictures first, then its own pictures if it has any (N34 line 4: the 1914 square, then the police line 167).
     let S = FULL(fx) ? [] : fx.reuse ? [...fx.reuse.map((nm) => SHOTS.find((s) => s.name === nm)), ...own.filter((o) => !fx.reuse.includes(o.name))] : own; // a picture named in `reuse` is not shown twice (N50 line 2)
     if (fx.after && !FULL(fx)) S.push(...fx.after.map((nm) => SHOTS.find((s) => s.name === nm))); // EP23 maps: a picture of the next line shown after the line's own (N68 line 4: the map ends on it)
@@ -146,6 +148,7 @@ export function build(cid, opt = {}) {
       shots.push({ plate: String(s.n).padStart(3, "0"), t0: r(E[j]), t1: r(E[j + 1]), cut: j > 0 ? 1 : 0, q: w.q, ...(s.look === "W" ? { w: 1, ...WMOVES[wm++ % 2] } : MOVES[mv]) });
     });
   }
+  if (!shots.length) throw new Error(cid + ": no picture in the whole clip; give a line a reuse entry in script/fx_table.mjs");
   shots[0].t0 = 0; shots.at(-1).t1 = D;
   // EP23: long holds become two or three shots of the same picture
   {
@@ -171,7 +174,7 @@ export function build(cid, opt = {}) {
   // pictures whose subject sits high in the frame are moved down behind the top bar (the gap this opens is hidden by the bar)
   for (const s of shots) { const dy = SHIFT[(SHOTS.find((x) => x.n === Number(s.plate)) || {}).name]; if (dy) { s.a = [s.a[0], s.a[1], s.a[2] + dy]; s.b = [s.b[0], s.b[1], s.b[2] + dy]; } }
   { const seen = {}; for (const s of shots) { const nm = (SHOTS.find((x) => x.n === Number(s.plate)) || {}).name, F = FRAME[nm]; if (F) { const j = seen[nm] || 0; seen[nm] = j + 1; Object.assign(s, F[Math.min(j, F.length - 1)]); } } }
-  const missing = SHOTS.filter((s) => s.clip === cid && !existsSync(join(ROOT, "out/img", pad3(s.n) + ".jpg"))).map((s) => pad3(s.n));
+  const missing = [...new Set(shots.map((s) => s.plate))].filter((n) => !existsSync(join(ROOT, "out/img", n + ".jpg"))); // every picture the clip really shows (own and reused) that has no file yet
   // EP17: the hook cuts harder (short zoom-ins inside a line); the chapters keep the soft fades
   const P = buildShots(shots, { trans: (i, s) => (isHook ? (s.cut ? { type: i % 2 ? "zoom" : "fade", d: 0.2 } : { type: "fade", d: 0.32 }) : s.cut ? { type: "fade", d: 0.5 } : { type: "fade", d: 0.9 }) }); // chapters: long film dissolves
   const G = grain("p-grain", D, rng(11 + ci), { opacity: 0.15, fps: 24 });

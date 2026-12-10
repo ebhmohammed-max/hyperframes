@@ -271,3 +271,36 @@ from memory of the standard books; **read this table before recording and look u
   The Ingres picture is labelled as a painting of 1818 after Vasari's story, not as a record.
 - 068 (the Last Supper wall) is at present a CC BY-NC-SA photograph and 073 (the 1943 photograph) has no clear rights:
   neither may be published; both are placeholders for the edit.
+
+### Third batch (Turn 6: 24 files) and what the files really are
+
+- **Not the page the shot row names; the on-screen credit says what the file is** (`shots/credits.json`): 104 is the title
+  page of Vasari's second edition, 1568, not of 1550; 108 a page of the Codex on the Flight of Birds (folio as credited);
+  112 the parachute detail only; 122 RCIN 919058 verso; 125 RCIN 919013; 136 RCIN 912353; 137 a double page of the Codex
+  Arundel, not f. 1r with the note of 22 March 1508; 140 a double page of Paris Manuscript E, not f. 1r with the note of
+  24 September 1513; 142 the central bays of the Sistine ceiling only; 151 and 152 Deluge drawings whose RCIN number was
+  not confirmed. Where the voice reads a note and the picture is another page of the same book (137, 140), the credit
+  says "a double page" and the caption carries the words: the picture must not be taken for the page with the note.
+- **Low resolution or from a shop, blog or news page, to be replaced by the collection's own file:** 094 (Codex Arundel
+  f. 272r, 526 px, Museo Galileo pages), 118 (Lilienthal, c. 1895, public domain; take the Library of Congress file),
+  121 (RCIN 919027 verso, Commons, 500 px copy: take the full file), 127, 131, 143, 153, 154, 164 (Romorantin plan, 500 px
+  black and white), 177, 180, 183. The full list with the page each file came from is in `shots/works.tsv`.
+- **Confirmed by the file:** RCIN 919027 verso is the sheet with the note on the centenarian (N40).
+- **Photographs of things that are not flat** (142 the ceiling, 159 Clos Lucé, 173 the tomb chapel): the photographer has
+  rights; use a Commons file whose licence allows commercial use and name the photographer in the description.
+
+### Plates that carry words (Turn 7)
+
+`script/fx_table.mjs` puts type on the screen for lines without a picture of their own (records, quotations, pairs of
+numbers). The rule: every word on a plate is spoken in that line or the one before; a plate adds no fact. The one
+addition is the source line under a quotation. Those source lines, to be checked with the rows above before upload:
+"Codex Atlanticus, Biblioteca Ambrosiana" (N03 "not a man of letters"; N12 the letter draft; N39 the bird as an
+instrument), "Paris Manuscript G, c. 1515" (N04 the ball), "Paris Manuscript C, 1490" (N16 Salaì). N39 is marked
+"memory for the wording" in the clip table: if the wording cannot be confirmed, drop the source line, not the sentence.
+
+Thirteen manuscript pages could not be found as reproductions (list in `STATUS.md`). Their lines carry a plate with the
+words as spoken and a source line that ends "வாசகம் மட்டும்" (the words only). These plates name a manuscript and, where
+the script gives it, a folio or date: Codex Forster II (N18 burial list, N20 Last Supper notes), Paris MS L (N25, N28),
+Codex Madrid II, 6 June 1505 (N33), Codex on the Flight of Birds, inside of the cover (N37), Codex Atlanticus (N45 three
+plates, N48 the note of 24 June 1518, N49 "dimmi"), Paris MS G, 9 January 1515 (N46), Codex Arundel f. 245 (N48). Each is
+the attribution already in the clip tables above; check them there before upload.

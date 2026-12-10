@@ -131,29 +131,72 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
   are no longer needed.
 - All 52 clips generate (`node film/gen.mjs Nxx`); 21 of them still miss pictures.
 
+## Turn 7 (10 Dec 2026)
+
+- **Pictures:** ten generated (107, 110, 113, 114, 115, 117, 119, 120, 123, 126), all usable. Three more reproductions with
+  a file: 053 (a page of Codex Forster III, not the page with the note), 116 (the page of the Codex on the Flight of Birds
+  already used for 108, larger file), 181 (two pages of Codex Madrid I from a facsimile seller's strip). All three are
+  placeholders; the credit on screen says what the file is (`shots/credits.json`, rows in `shots/works.tsv`).
+- **Voice:** the end card line recorded (`narration/END.mp3`, 9.1 s; timings in `narration/end.json`). Nothing else to record.
+- **Title card** (`film/title.mjs`, 9 s): twelve ruled lines written from the right, each with its year; the last in red; then
+  the title. **End card** (`film/end.mjs`, 13 s): 7,000+ pages, twelve strokes, the soup line in Italian with its source,
+  then the subscribe line. Both rendered (`out/renders/TITLE.mp4`, `END.mp4`).
+- **Found:** 72 of the 231 lines had no picture of their own (1,105 s of 4,112 s); N07 and N52 had none at all and
+  `film/gen.mjs` stopped on them. A line without a picture holds the one before it.
+- **Answer: `script/fx_table.mjs` (new) and `film/fx.mjs` (rewritten for this film).** 68 of the 72 lines now have something:
+  - `doc`: a record read out (source and date on top, its points arriving as the voice says them): the birth note without
+    the mother's name, the tax return of 1457, the accusation of 1476 and its outcome, the monastery's account book, the
+    contract of 1504, the pass of 1502, what happened to the wall, and so on (37 plates);
+  - `quote`: his own words, or a writer's, with the source under them (6);
+  - `pair`: two numbers side by side (begun / not begun in 1478; 7½ months / 25 years);
+  - `stat`: one number card (30+ bodies);
+  - `reuse`: a picture of another line shown again where the voice goes back to it (the letter of 1482 returns five times).
+  The pictures run on under a plate, darkened. Rule kept: every word on a plate is spoken in that line or the one before;
+  only the source line under a quotation is added (listed in `FACT_SHEET.md`, "Plates that carry words").
+  Plate type: one size per plate, 34 to 45 px, set by the longest row (limit 62 letters; `gen.mjs` stops on a longer row).
+  Four short lines still hold the previous picture on purpose (N03 q4, N04 q4, N33 q1, N40 q3: 6 to 14 s each).
+- `film/gen.mjs`: stops with a clear message when a clip has no picture. `film/reg.mjs`, `film/land50.json`,
+  `tools/platestill.mjs` (EP36 leftovers) deleted.
+- **Renders started** (`bash tools/render.sh …`, about 6 s of work per second of film): 34 clips whose pictures are all there
+  are in the queue (N01–N17, N19, N21–N24, N26, N27, N29–N32, N34–N36, N38, N40, N41). See "Renders" below for what is done.
+- Reuse entries that wait for a picture not yet made: N45 q4 (144), N46 q3 (141), N47 q2 (158), N49 q4 (168), N52 q1 (138).
+  `gen.mjs` now reports as MISSING every picture a clip really shows, reused ones too. Free of missing pictures and not
+  yet in the queue: N18, N20, N25, N28, N33, N37, N39.
+
 ## Not done yet
 
-1. Pictures to generate (40, ten a turn; prompts in `shots/prompts.json`): 107, 110, 113, 114, 115, 117, 119, 120, 123, 126,
-   128, 130, 133, 134, 135, 138, 139, 141, 144, 145, 147, 149, 156, 157, 158, 160, 163, 165, 168, 169, 170, 171, 172, 174,
-   176, 178, 179, 182, 184, 185.
-2. Reproductions without a file (16, all manuscript pages): 053, 055, 063, 074, 081, 097, 109, 116, 146, 148, 150, 155, 166,
-   167, 175, 181. If a page cannot be found: a card with the line set in type (Italian and Tamil), marked as a transcription,
-   never a drawn imitation of the page.
+1. Pictures to generate (30, ten a turn; prompts in `shots/prompts.json`): 128, 130, 133, 134, 135, 138, 139, 141, 144, 145,
+   147, 149, 156, 157, 158, 160, 163, 165, 168, 169, 170, 171, 172, 174, 176, 178, 179, 182, 184, 185.
+2. Reproductions without a file (13, all manuscript pages): 055, 063 (Codex Forster II); 074, 081 (Paris MS L); 097
+   (Madrid II f. 1r); 109 (Flight of Birds, inside of the cover); 146, 148, 150 (Codex Atlanticus); 155 (Paris MS G cover);
+   166 (Atlanticus 673r); 167 (Arundel 245r, the soup page); 175 (Atlanticus "dimmi"). Searches so far found nothing usable.
+   **The fallback is built:** each of these lines has a `quote` or `doc` plate with the words as the voice says them and a
+   source line ending "வாசகம் மட்டும்" (the words only), over a picture of the same chapter; `gen.mjs` leaves a missing
+   look-W picture out when its line has such a plate. Nothing is drawn in place of the page. If a file is found later, put
+   it in `works/src/`, add the `works.tsv` row, run `tools/mat.py`: the page then shows by itself (render the clip again).
 3. Before publishing, every file marked PLACEHOLDER, "low resolution" or "replace" in `shots/works.tsv` is to be replaced by
    the Wikimedia Commons or museum file; 068 and 073 must not be published as they are. 044, 091 and 092 show nude figures:
    brief, never in the thumbnail.
-4. Film code: `film/title.mjs` and `film/end.mjs` still hold EP36 content; `film/fx.mjs` and `script/fx_table.mjs` (graphics:
-   the birth note without the mother's name, begun / not begun, the ten points of the letter, the burial list, the journey
-   of the papers); `film/reg.mjs` and `film/land50.json` are EP36 leftovers to delete once nothing reads them.
-5. Renders, the join, `PUBLISH.md` (say that some sources count more surviving pages than the 7,000 used).
-6. Checks before upload: 600 florins in December 1499 (N25), the passport wording (N27), the key of October 1503 (N29), the
-   contract of 4 May 1504 (N30); the rows marked "memory" in `FACT_SHEET.md`.
+4. Renders of the remaining clips (18 wait for pictures), then `tools/join.sh` (order N01, TITLE, N02…N52, END; its comment
+   still says ten clips), `PUBLISH.md` (say that some sources count more surviving pages than the 7,000 used).
+5. Checks before upload: 600 florins in December 1499 (N25), the passport wording (N27), the key of October 1503 (N29), the
+   contract of 4 May 1504 (N30); the rows marked "memory" in `FACT_SHEET.md`; the source lines under the quotation plates.
+6. To look at in the edit: the credit line in the lower bar is small (24/21/18 px); N08 "begun / not begun" against N51.
+
+## Renders
+
+Rendered clips are in `out/renders/` (lost in a wipe) and, in groups, on Drive as `EP37_renders_NN.zip` (table below).
+After a wipe: unzip those into `out/renders/`; `tools/render.sh` skips a clip that is already there.
+**A clip must be rendered again if its lines in `script/fx_table.mjs`, its pictures or `film/gen.mjs` change after the render.**
+
+RENDERLIST
 
 ## After a wipe
 
 1. `git fetch origin arena/d486087a-hyperframes && git reset --hard FETCH_HEAD`; `bash tools/setup.sh` (as a background process).
 2. Download every file of the Drive folder into `<repo>/google_drive/` (the two `EP37_B0x_works_…` zips can be left out).
-3. `for z in ../../google_drive/EP37_narration_*.zip; do unzip -o $z -d narration/; done`
+3. `for z in ../../google_drive/EP37_narration_*.zip; do unzip -o $z -d narration/; done` (this includes `END.mp3`);
+   `mkdir -p out/renders; for z in ../../google_drive/EP37_renders_*.zip; do unzip -o $z -d out/renders/; done`
 4. `bash tools/restore.sh` (generated pictures from the `_images_` zips; reproductions from the `works_src` zips through
    `tools/mat.py`; film copies in `out/img`).
 5. `node script/build.mjs && python3 shots/expand.py`.
@@ -182,3 +225,6 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_narration_N51-N52.zip` | `1gAgX_4EspYmMvvg_nO2Td7WpyWikm7S4` |
 | `EP37_B09_images_084-106.zip` (084 again, 093, 095, 096, 098, 099, 100, 101, 105, 106) | `1egMb18uFyczHxxW-osZ7pEaqeFpOJwhq` |
 | `EP37_works_src_03.zip` (24 source files) | `1gytPikWTOwDe-DCTDBnmOys-md4o5m2K` |
+| `EP37_B10_images_107-126.zip` (107, 110, 113, 114, 115, 117, 119, 120, 123, 126) | `18XU6SLe6S3D3jr0R4e8ftVP-5cIluNF8` |
+| `EP37_narration_END.zip` (`END.mp3`) | `15ciiKPEn8NnGIF6vmE8kCrbrzErxFgEf` |
+| `EP37_works_src_04.zip` (053, 116, 181) | `1fXoFCnRBB0FNS7LKlvzDUZdXigiUkL-2` |
