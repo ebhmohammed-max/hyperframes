@@ -22,11 +22,12 @@
 // The spoken text of a clip is frozen once its narration is recorded (see STATUS.md).
 import ch00 from "./ch00.mjs";
 import ch01 from "./ch01.mjs";
+import ch02 from "./ch02.mjs";
 export const TAGS = { H: "அவர் கையெழுத்தில்", D: "ஆவணத்தில் உள்ளது", F: "பதிவான உண்மை", V: "பிற்கால எழுத்தாளர் சொல்வது", O: "எங்க வாசிப்பு" };
 export const TITLE = ["லியோனார்டோ டா வின்சி", "ஏழாயிரம் தாள்கள் · அவர் கையால் எழுதிய பன்னிரண்டு வரிகள்"];
 export const NCH = 13;
 let FX = {};
 try { FX = (await import("./fx_table.mjs")).default; } catch (e) { if (process.env.FX_STRICT) throw e; }
-export const CLIPS = [...ch00, ...ch01];
+export const CLIPS = [...ch00, ...ch01, ...ch02];
 for (const c of CLIPS) c.lines.forEach((l, q) => { const f = FX[c.id] && FX[c.id][q]; if (f) l[3] = f; }); // picture language, kept apart from the frozen spoken text
 export const CHAPTERS = [["HOOK", "", "தொடக்கம்"], ...CLIPS.filter((c) => c.title).map((c) => [c.sec, c.stamp, c.title])];

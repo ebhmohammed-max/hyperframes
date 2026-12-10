@@ -36,14 +36,14 @@ years between are uneven) and EP27 (police file on the theft of 1911).
 | 3 | "…ber 1478, I began the two Virgin Marys" (Uffizi 446 E) | the anonymous note of 1476, the altarpiece never painted, the hanged man of 1479, the Adoration contract and its firewood and wine, St Jerome | N07–N10 |
 | 4 | "Likewise in painting I can do whatever can be done" (draft letter to Ludovico, c. 1482, Codex Atlanticus) | Milan, the ten points, the Virgin of the Rocks contract and its 25 years, the plague and the ideal city, the Lady with an Ermine | N11–N14 |
 | 5 | "On 23 April 1490 I began this book and began the horse again" (Paris MS C) | notebooks as a habit, the to-do list, Vitruvian Man, Salaì ("thief, liar, obstinate, glutton"), the clay horse, "Caterina came", the bronze goes to Ferrara, "of the horse I will say nothing" | N15–N19 |
-| 6 | "One who was drinking has left the glass and turned his head to the speaker" (Forster II, c. 1494–95) | the Last Supper: the moment chosen, Bandello's account, the prior, the wall and the paint, the decay, 1652, 1943, 1978–1999 | N20–N23 |
-| 7 | "The duke lost his state, his goods and his liberty" (Paris MS L, 1499/1500) | fall of Milan, the horse shot to pieces, Mantua and Venice, Florence 1500, Borgia's passport of 1502 and the map of Imola | N24–N27 |
-| 8 | "On 6 June 1505, Friday, at the stroke of the 13th hour, I began to paint in the palace" (Madrid II) | Anghiari and Michelangelo, the father's death note of 1504, the wall that failed, the portrait begun in 1503 and never delivered | N28–N32 |
-| 9 | "The great bird will take its first flight" (Codex on the Flight of Birds, c. 1505) | flight from the 1480s to 1505: ornithopter, aerial screw, parachute, gliding; nothing flew | N33–N35 |
-| 10 | "…to see the cause of so sweet a death" (Windsor RCIN 919027v, winter 1507–08) | anatomy: skulls 1489, the centenarian, thirty bodies, the heart valve, the foetus; unpublished; Milan again, Melzi | N36–N39 |
-| 11 | "I left Milan for Rome on 24 September 1513" (Paris MS E) | Rome and the Medici, mirrors, the deluge drawings, the lion for the French king | N40–N42 |
-| 12 | "Etcetera, because the soup is getting cold" (Codex Arundel f. 245r, 1518) | Clos Lucé, de Beatis's visit of 1517, the will, 2 May 1519, the king's-arms story | N43–N45 |
-| — | afterword (பிறகு) | Melzi, Orazio, Pompeo Leoni, the scattering, Madrid 1966, fewer than 25 paintings, the grave marked "presumed"; closing FACT | N46–N48 |
+| 6 | "One who was drinking has left the glass and turned his head to the speaker" (Forster II, c. 1494–95) | the Last Supper: the moment chosen, Bandello's account, the prior, the wall and the paint, the decay, 1652, 1943, 1978–1999 | N20–N24 |
+| 7 | "The duke lost his state, his goods and his liberty" (Paris MS L, 1499/1500) | fall of Milan, the horse shot to pieces, Mantua and Venice, Florence 1500, Borgia's passport of 1502 and the map of Imola | N25–N29 |
+| 8 | "On 6 June 1505, Friday, at the stroke of the 13th hour, I began to paint in the palace" (Madrid II) | Anghiari and Michelangelo, the father's death note of 1504, the wall that failed, the portrait begun in 1503 and never delivered | N30–N36 |
+| 9 | "The great bird will take its first flight" (Codex on the Flight of Birds, c. 1505) | flight from the 1480s to 1505: ornithopter, aerial screw, parachute, gliding; nothing flew | N37–N39 |
+| 10 | "…to see the cause of so sweet a death" (Windsor RCIN 919027v, winter 1507–08) | anatomy: skulls 1489, the centenarian, thirty bodies, the heart valve, the foetus; unpublished; Milan again, Melzi | N40–N43 |
+| 11 | "I left Milan for Rome on 24 September 1513" (Paris MS E) | Rome and the Medici, mirrors, the deluge drawings, the lion for the French king | N44–N46 |
+| 12 | "Etcetera, because the soup is getting cold" (Codex Arundel f. 245r, 1518) | Clos Lucé, de Beatis's visit of 1517, the will, 2 May 1519, the king's-arms story | N47–N49 |
+| — | afterword (பிறகு) | Melzi, Orazio, Pompeo Leoni, the scattering, Madrid 1966, fewer than 25 paintings, the grave marked "presumed"; closing FACT | N50–N52 |
 
 Clip numbers after N10 are a plan and may shift as the chapters are written.
 

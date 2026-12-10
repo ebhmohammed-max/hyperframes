@@ -178,5 +178,131 @@
   "stamp": "சுமார் 1494–95 · ஃபோர்ஸ்டர் குறிப்பேடு II · விக்டோரியா அண்ட் ஆல்பர்ட், லண்டன்",
   "pins": null,
   "ch": 6
+ },
+ {
+  "id": "N21",
+  "slug": "supper2",
+  "sec": "6",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "ch": 6
+ },
+ {
+  "id": "N22",
+  "slug": "supper3",
+  "sec": "6",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "ch": 6
+ },
+ {
+  "id": "N23",
+  "slug": "drywall",
+  "sec": "6",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "ch": 6
+ },
+ {
+  "id": "N24",
+  "slug": "supper4",
+  "sec": "6",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "ch": 6
+ },
+ {
+  "id": "N25",
+  "slug": "fall",
+  "sec": "7",
+  "title": "டியூக் நாட்டை இழந்தார்",
+  "stamp": "1499–1500 · பாரிஸ் கையெழுத்துப் பிரதி L, அட்டை · இன்ஸ்டிட்யூட் டி ஃபிரான்ஸ்",
+  "pins": null,
+  "ch": 7
+ },
+ {
+  "id": "N26",
+  "slug": "wander",
+  "sec": "7",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "ch": 7
+ },
+ {
+  "id": "N27",
+  "slug": "florence1500",
+  "sec": "7",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "ch": 7
+ },
+ {
+  "id": "N28",
+  "slug": "borgia",
+  "sec": "7",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "ch": 7
+ },
+ {
+  "id": "N29",
+  "slug": "arno",
+  "sec": "7",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "ch": 7
+ },
+ {
+  "id": "N30",
+  "slug": "anghiari",
+  "sec": "8",
+  "title": "அரண்மனையில் வரையத் தொடங்கினேன்",
+  "stamp": "6 ஜூன் 1505 · மாட்ரிட் கோடெக்ஸ் II · ஸ்பெயின் தேசிய நூலகம்",
+  "pins": null,
+  "ch": 8
+ },
+ {
+  "id": "N31",
+  "slug": "michelangelo",
+  "sec": "8",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "ch": 8
+ },
+ {
+  "id": "N32",
+  "slug": "father",
+  "sec": "8",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "ch": 8
+ },
+ {
+  "id": "N33",
+  "slug": "wall",
+  "sec": "8",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "ch": 8
+ },
+ {
+  "id": "N34",
+  "slug": "soderini",
+  "sec": "8",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "ch": 8
  }
 ]
