@@ -175,7 +175,14 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
   stays as it is.
 - **Facts looked up** (the four named in the list and nine more): all hold; one nuance for N30. `FACT_SHEET.md`, "Looked up
   in Turn 8".
-- Renders and uploads: see "Renders".
+- **Rendered and uploaded: N03–N20** (18 clips, about 24 minutes of film). Six frames of each were looked at (sheets
+  `_sheet_E37S08`–`S16`): pictures, captions, tags, credits and plates are where they belong. Nothing had to be rendered again.
+- `PRODUCER_FORCE_SCREENSHOT=false` (to get the faster capture path) was tried on 8 s of N04: no gain (130 s against 123 s
+  with the queue running beside it). The renderer stays in "screenshot capture" on this machine.
+- **`PUBLISH.md` written as a draft**: upload settings, description, the list of what must be checked or replaced. The film
+  file, the final chapter times and the checks on the joined file are marked "[after the join]".
+- `tools/chapters.py`: times after the first hour as h:mm:ss; `tools/join.sh`: comment and gain for this film.
+- Five more rows looked up (N03, N23, N38, N41, N48): all hold.
 
 ## Not done yet
 
@@ -191,8 +198,9 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
 3. Before publishing, every file marked PLACEHOLDER, "low resolution" or "replace" in `shots/works.tsv` is to be replaced by
    the Wikimedia Commons or museum file; 068 and 073 must not be published as they are. 044, 091 and 092 show nude figures:
    brief, never in the thumbnail.
-4. Renders of the remaining clips (18 wait for pictures), then `tools/join.sh` (order N01, TITLE, N02…N52, END; its comment
-   still says ten clips), `PUBLISH.md` (say that some sources count more surviving pages than the 7,000 used).
+4. Renders of the remaining clips (see "Renders": N21–N44 and N52 are ready, N45–N51 wait for pictures), then
+   `tools/join.sh` (order N01, TITLE, N02…N52, END; about 2.3 GB, upload through `tools/relay/` as for the earlier films),
+   then fill the places marked "[after the join]" in `PUBLISH.md`.
 5. Checks before upload: the four named ones (N25, N27, N29, N30) and four more were looked up in Turn 8 and hold
    (`FACT_SHEET.md`, "Looked up in Turn 8"); the remaining rows marked "memory" are listed there.
 6. To look at in the edit: the credit line in the lower bar is small (24/21/18 px); N08 "begun / not begun" against N51.
@@ -209,11 +217,15 @@ Rendered clips go to Drive one file each, `EP37_clip_<name>.mp4` (about 4.5 Mbit
 | Clip | State |
 |---|---|
 | TITLE, END | rendered, on Drive |
-| N01, N02 | rendered with the plates, frames looked at (plates arrive with the sentences), on Drive |
-| N03–N17, N19, N21–N24, N26, N27, N29–N32, N34–N36, N38, N40, N41 | in the queue started in Turn 7 (`tools/render.sh`); if the queue did not survive, start it again: it skips what is in `out/renders/` |
-| N18, N20, N25, N28, N33, N37, N39 | ready (no missing picture), not queued yet |
-| N42–N52 | wait for generated pictures |
+| N01–N20 | rendered, on Drive (`EP37_clip_<name>.mp4`); six frames of each looked at |
+| N21–N44, N52 | ready: every picture is there. A queue was left running at the end of Turn 8 (N21 begun); if it is gone, start `bash tools/render.sh N21 N22 … N44 N52` with `start_process`; it skips what is in `out/renders/` |
+| N45–N51 | wait for the last 20 generated pictures; then `node film/gen.mjs <clip>` and render |
 
+Timing on this machine (2 cores): 6 to 7 s of rendering per second of film, 5 to 10 minutes a clip. **The queue only moves
+while a turn is running.** About 14 clips fit in a turn of two hours. Left after Turn 8: 32 clips, about 43 minutes of film,
+roughly four and a half hours of rendering.
+
+Sound: N02, N06 and N10 measure -16.5 LUFS, peak -1.5 dBFS; `tools/gain.txt` is set to +2.5 dB for the join.
 
 ## After a wipe
 
@@ -267,3 +279,11 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_clip_N10.mp4` | `10fe72u2Wmotg6XNY2cjciwGFMsv8g2ba` |
 | `EP37_clip_N11.mp4` | `1xIECt_w5OMaPxPNsyLoaMFpqrbSAes9T` |
 | `EP37_clip_N12.mp4` | `17iV80Z_ZNpynYdAnKeZ3gJOrHYSKcqcA` |
+| `EP37_clip_N13.mp4` | `1F3QRSNxFlfRWjmxt5LoRebtnoTYhBrPM` |
+| `EP37_clip_N14.mp4` | `1lKKpx7KzCmOQuMAWRj5LImKs_nEj6LAC` |
+| `EP37_clip_N15.mp4` | `1uXYdMgmuTcNykNj7YKmnt9iNpHMbBJyN` |
+| `EP37_clip_N16.mp4` | `1ai3RMWgERagpzIMhyzRFJVmp_f-9GX9B` |
+| `EP37_clip_N17.mp4` | `1gfVzz98SxtXeCY2ixBKWJpzRpQ43aIUC` |
+| `EP37_clip_N18.mp4` | `1fMloxQyVceSTWMsDCCtxmi3ZbF5sBRVL` |
+| `EP37_clip_N19.mp4` | `1uUOvTrHA9C1vDffWlyDZPmH99RwE8CIl` |
+| `EP37_clip_N20.mp4` | `1kpQ7Rwa8wMgR21tqbvGlDKb5CGQr0lrc` |
