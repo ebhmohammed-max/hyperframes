@@ -37,6 +37,18 @@ print("restored redo", sys.argv[1], len(z.namelist()))
 PY
   rm -f "$z"
 done
+# Reproductions (look W): the source files come from EP37_works_src_*.zip; the mats are made again from them by tools/mat.py
+# (so the zips EP37_B03_works_… and EP37_B08_works_…, which hold mats of the first, larger box, are not needed).
+mkdir -p works/src
+for WZ in $(ls $GD/EP37_works_src_*.zip 2>/dev/null | sort); do python3 - "$WZ" <<'PY'
+import sys, zipfile, os
+z = zipfile.ZipFile(sys.argv[1])
+for n in z.namelist():
+    if not n.endswith("/") and not n.endswith(".tsv"): open("works/src/" + os.path.basename(n), "wb").write(z.read(n))
+print("restored sources", sys.argv[1], len(z.namelist()))
+PY
+rm -f "$WZ"; done
+/tmp/nkvenv/bin/python tools/mat.py | grep -c . | sed 's/^/mats made: /'
 # cast zips: EP37_cast.zip, then EP37_cast_v2.zip ... (the later one wins)
 for CZ in $(ls $GD/EP37_cast*.zip 2>/dev/null | sort); do python3 - "$CZ" "$ST" <<'PY'
 import sys, zipfile, os
