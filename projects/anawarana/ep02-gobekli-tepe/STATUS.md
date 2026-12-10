@@ -8,8 +8,8 @@ STATUS — overwritten every turn. Previous turns: `git log -p -- projects/anawa
 |---|---|
 | Script | 16 clips, 139 lines, 10,908 spoken chars — frozen (`node script/build.mjs` clean) |
 | Narration | N01–N16 recorded, voice-01, **867.6 s = 14:28**; aligned (`narration/align.json`, 139 lines, 1 soft flag N15 q01) |
-| Film | all 16 clips build; N01 + N05 + N06 + TITLE rendered and QC'd; N01–N04 complete |
-| Plates | **20 of 36** — `shared/plates/001–020.jpg`; 16 still to generate (021–036) |
+| Film | **13 of 18 rendered** — N01–N08, N10–N13, TITLE, END (10:32 of picture). N09, N14, N15, N16 wait on the last 6 plates |
+| Plates | **30 of 36** — `shared/plates/001–030.jpg`; 6 still to generate (031–036) |
 | Loudness | clip renders −16.6 LUFS → `tools/gain.txt` +2.5 dB → −14.1 LUFS at packaging |
 
 Film length once complete: 947 s of clips + 16 chapter cards (4.4 s) + TITLE 9 s + END 11 s ≈ **18 min**.
@@ -57,12 +57,26 @@ Film length once complete: 947 s of clips + 16 chapter cards (4.4 s) + TITLE 9 s
   picture stays visible around the graphic and the type reads. Verified at 20.5 s (map) and 76 s
   (board over the canopy).
 
+## Turn after that (plates 021–030)
+
+- **Plates 021–030 generated**: feasting debris, the fill section, the backfilled enclosure, the
+  carved skull fragment, Karahan Tepe's pillar ring, Nevali Çori under the reservoir, the GPR survey,
+  the mound from the air, grinding stones and vats, the rock-cut cistern channels. N08, N10, N11,
+  N12, N13 are now complete.
+- **Rendered 13 of 18 clips** (N01–N08, N10–N13, TITLE, END) — 10:32 of picture, about 45 min of
+  rendering at ~2.5 s per film second. `out/renders/` is not in Git; if the sandbox resets these
+  have to be rendered again, which is why the last four clips are worth doing in one pass with the
+  join and the upload.
+- QC'd from the renders: N13's register (four entries, lime rules for the building/food pair, teal
+  for the water pair), N10's strata section, N08's board filling column A over the enclosure.
+  The end card reads: completed board dimmed behind the eye mark, @anawarana_doc, the closing line,
+  SUBSCRIBE.
+
 ## Next
 
-1. Generate the **16 missing plates** (10 per turn — 021–036), then
+1. Generate the **6 missing plates** (031–036: flint knife, canopy detail, visitors, two pillars at dusk, gathering, rebuilding)
    `PYTHONPATH=/tmp/pylibs python3 shots/ingest.py` to normalise them to ≤1920 px / q86.
-2. `node film/gen.mjs N01 … N16` then `bash tools/render.sh all` (~2.5 s per film second,
-   ~40 min for the whole film).
+2. `node film/gen.mjs N09 N14 N15 N16` then `bash tools/render.sh N09 N14 N15 N16` (~8 min).
 3. QC every clip at 4–6 frames (captions 2–3 lines, tags inside the top bar, no clipped type),
    `tools/lint_empty.mjs`, then `bash tools/join.sh` for the master at −14 LUFS.
 4. Drive delivery under `Anawarana_Sinhala` (EP02 folder), one upload per call, relay above 100 MB.
