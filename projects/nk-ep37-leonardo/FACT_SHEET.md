@@ -162,6 +162,51 @@ from memory of the standard books; **read this table before recording and look u
 | N34 | May 1506: three months' leave for Milan, 150 florins' penalty; October: the head of the government: "he has not behaved as he should towards this republic; he has taken a good sum of money and made a small beginning of a great work" | agreement of 30 May 1506; Piero Soderini, 9 Oct 1506 | memory for both dates |
 | N34 | Michelangelo called to Rome; the centre group stayed on the wall for years and was copied; about sixty years later Vasari repainted the hall; whether anything is left underneath is not known | W; Seracini's search stopped in 2012 | "about sixty" = 1505 to the 1560s |
 
+## Clip by clip (written 10 Dec 2026, NOT recorded yet: N35–N43)
+
+"Looked up" = checked by search on 10 Dec; "memory" = to look up before the clip is recorded.
+
+| Clip | What is said | Source | Note |
+|---|---|---|---|
+| N35 | October 1503: a chancery clerk's note in the margin of a printed book, beside the passage on a painter who finished only the head and bust: "Leonardo da Vinci does this in all his pictures, like the head of Lisa del Giocondo"; found in 2005 in a German university library | Agostino Vespucci, in Cicero, *Epistulae ad familiares* (Bologna 1477), Heidelberg University Library; found by Armin Schlechter | looked up. The note also names "Anne, the mother of the Virgin" and the council hall; shortened |
+| N35 | Lisa, wife of a Florentine silk merchant, 24 years old; "Mona" = madam; no contract and no payment record survive | Lisa Gherardini, born June 1479; Francesco del Giocondo | memory (standard) |
+| N35 | Vasari: four years' work, left unfinished; Vasari never saw it | Vasari 1550 | label V |
+| N35 | never delivered; he took it with him (Milan, Rome, France); he went on adding thin layers for years | scholarly consensus; de Beatis 1517 saw "a certain Florentine lady" at Cloux; technical studies | "what scholars accept", said so in the line |
+| N36 | glaze layers of one or two thousandths of a millimetre | Walter and others, *Angewandte Chemie*, 15 July 2010 (X-ray fluorescence on seven Louvre paintings, nine faces): glazes 1–2 µm, in all at most 30–40 µm | looked up |
+| N36 | "light and shade should blend without lines or borders, like smoke" | Treatise on Painting (Codex Urbinas) | memory; label H though the treatise is Melzi's compilation of his notes |
+| N36 | the wall had a contract, a deadline and a penalty; the panel had none and he kept it till he died; "he finished nothing that had someone else's deadline" | — | label O. "abandoned within a year" counts from 6 June 1505 to his leave of May 1506 |
+| N36 | "how it became the most looked-at painting is told in another film of ours" | `../nk-ep27-monalisa` | — |
+| N37 | the line: "The great bird will take its first flight from the back of its great Swan, filling the universe with amazement, filling all writings with its fame, and bringing eternal glory to the nest where it was born"; a notebook of 18 leaves at Turin, about 1505, inside the cover | Codex on the Flight of Birds, Biblioteca Reale, Turin (written at Florence, March–April 1505) | looked up (text also in *Nature* 105, 1920) |
+| N37 | "Swan" = Monte Ceceri near Florence ("cecero" = swan); the great bird = the machine; the nest is usually read as the place where it was made | commentators | "usually read" is said |
+| N38 | Milan, 1480s: a man lying prone working two wings with legs and arms; the screw of starched linen that "will screw itself into the air" | Paris MS B, about 1487–90 | memory |
+| N38 | the parachute note: a tent of sealed linen 12 braccia wide and 12 high, "he can throw himself from any great height without harm" | Codex Atlanticus, about 1485 | looked up (Britannica gives the Italian) |
+| N38 | 2000: built to that size of cloth and wood, dropped from 3,000 m; it let him down slowly; near the ground he cut it away, because of its weight, and landed under a modern parachute | Adrian Nicholas, Mpumalanga, 26 June 2000; cut away at 600 m; 85 kg (BBC, 27 June 2000; Britannica) | looked up |
+| N38 | "board up the upper room… on the roof beside the tower the men on the cathedral dome will not see you"; "try this machine over a lake, with a long wineskin as a belt" | Codex Atlanticus f. 1006v; Paris MS B f. 74v | memory |
+| N38 | human muscle cannot lift a man and a wooden machine by flapping; shown by calculation about 160 years after his death | G. A. Borelli, *De motu animalium*, 1680 | memory |
+| N39 | by 1505 the question is how a bird stays up without flapping; centre of gravity and of pressure; "a bird is an instrument working by mathematical law, which it is in man's power to make with all its motions" | Codex on the Flight of Birds; Codex Atlanticus f. 161r | memory for the wording |
+| N39 | "to write so fully of the kite seems to be my destiny, because in my first memory, when I was in the cradle, a kite came to me…"; written at about 53 | Codex Atlanticus f. 186v, about 1505 | keeps the promise of N03. The age is "about" |
+| N39 | the story that a helper jumped from the hill and broke a leg has no proof; no line in his papers records a trial; thirty years after his death a writer whose father knew him: "Vinci tried to fly and failed; he was an excellent painter" | the Zoroastro legend; Girolamo Cardano, *De subtilitate*, 1550 (his father Fazio knew Leonardo) | looked up for Cardano (McCurdy in *Nature*, 1920); label V |
+| N39 | a man with wings glided from a hill again and again, on record, at the end of the 19th century; the notebook was first printed in those same years | Lilienthal, from 1891; Sabachnikoff and Piumati, Paris 1893 | looked up for 1893 |
+| N40 | 1507: in Florence for the lawsuit over his uncle's land; that winter he is often at the hospital of Santa Maria Nuova, "where his savings were" | Nicholl; RCT | memory for the months; the savings: N25 |
+| N40 | the line: the old man "told me a few hours before his death that he was more than a hundred… and sitting on a bed in the hospital… he passed from this life. And I made an anatomy to see the cause of so sweet a death" | Windsor RCIN 919027v | checked in the third pass (Royal Collection Trust) |
+| N40 | the artery that feeds the heart "dry, shrunk and withered"; vessels twisted like a snake, thick walls; a child of two "the opposite"; among the earliest descriptions of what is now called hardening of the arteries | the same sheet; RCT; W | — |
+| N40 | the eye of 1479 (the list of the hanged man's clothes) and this one | N09 | label O; keeps the promise of N09 ("thirty years later, in a hospital") |
+| N41 | 1489: a skull sawn in two, measured and drawn; some painters dissected for the muscles; the Church did not forbid it | Windsor skull sheets, 1489; RCT | — |
+| N41 | "…you may be put off by your stomach; if not, by the fear of living through the night hours in the company of these corpses, quartered and flayed and horrible to see; if not, you may lack the skill to draw" | Windsor RCIN 919070v | memory for the wording; shortened |
+| N41 | "more than ten bodies" for the veins alone; a visitor in his last years: more than thirty, men and women of all ages | the same sheet; de Beatis, 10 Oct 1517 | — |
+| N41 | winter 1510: bones from four sides, the shoulder in layers; "this winter of 1510 I hope to finish all this anatomy" | Windsor, Anatomical Manuscript A | memory for the wording |
+| N41 | Vasari: worked with a young professor of anatomy, who died of plague the next year | Marcantonio della Torre, Pavia, died 1511 | label V |
+| N42 | hot wax poured into the ventricles of an ox brain; "the sculptor's way of casting, learned for the horse" | Windsor, about 1508–09 | the link to the horse is our reading inside an F line: better O in the edit |
+| N42 | a glass model of the root of the aorta, water with grass seed, the eddies that close the valve; tested and found right in the 20th century | Windsor, about 1512–13; Bellhouse and Bellhouse, *Nature*, 1968 | looked up. He writes how to make the model; that he built it is inferred, so the line says "he writes the way to make" |
+| N42 | his errors: the womb round the foetus drawn from a cow; the heart as a place that heats the blood; he did not know the circulation | Windsor RCIN 919102; Harvey 1628 | memory |
+| N42 | more than 240 drawings, 13,000 words; meant to publish, did not; 1543 another man's printed anatomy changed medicine and its author never saw these sheets; in a royal library, almost unknown to medicine until about 1900 | W; Vesalius, *Fabrica*, 1543; Windsor (facsimiles 1898–1916) | a few plates were engraved earlier (Chamberlaine, 1796 and 1812), hence "almost" |
+| N43 | Milan again under the French; the French king's letter: "our dear and well-beloved Leonardo da Vinci, our painter and engineer" | Louis XII to the Signoria, 1507 | memory |
+| N43 | Francesco Melzi, 15 or 16, of a noble family near Milan, educated, a good hand; never leaves him | W "Francesco Melzi" (born 1491/93, joined about 1507–08) | — |
+| N43 | a second horse: the tomb of the commander who took Milan; drawings and an estimate (metal, charcoal, earth, wages); never cast | Gian Giacomo Trivulzio; Codex Atlanticus f. 492r; Windsor studies | memory |
+| N43 | 22 March 1508: "a collection without order, drawn from many papers… hoping to arrange them later, each in its place" | Codex Arundel f. 1r | checked in the third pass. He was 55 |
+| N43 | books on painting, water, flight and the body promised in many places; none put in order | the notebooks | label O |
+| N43 | 1512: the French leave Milan, the old duke's son returns; he is sixty | Massimiliano Sforza, December 1512 | memory |
+
 ## Reproductions and rights (look W)
 
 - Leonardo died in 1519; Ghirlandaio in 1494. The works themselves are in the public domain everywhere.

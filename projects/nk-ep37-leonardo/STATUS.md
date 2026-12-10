@@ -49,14 +49,20 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
 - **Generated**: 030, 032, 041, 042, 045, 046, 047, 049, 051, 054 (N11–N18). Looked at on one sheet: no fault that needs a
   remake. 046: the spilled wine is dark on the cloth; keep the shot short and after the word "wine". 051: the man who
   measures is crouching in profile, small; no face is clear.
-- Script total 34 clips, 143 lines, 38,771 characters.
+- `script/ch03.mjs` written, **not recorded**: clips N35–N43 (the portrait begun in 1503; line 9, flight; line 10, anatomy,
+  with Milan under the French and Melzi), 44 lines, about 11,800 characters. Looked up before writing the fact rows:
+  Vespucci's margin note, the parachute jump of 2000, Cardano, the first printing of the flight notebook (1893), the glass
+  aorta and the paint layers. Fact rows for N35–N43 are in `FACT_SHEET.md`; the rows marked "memory" are to be looked up
+  before the recording.
+- Script total 43 clips, 187 lines, about 50,560 characters, about 55 minutes of voice. Left to write: lines 11 and 12 and
+  the afterword (N44–N52).
 
 ## Not done yet
 
-1. Script: the end of line 8 (the portrait begun in 1503: N35–N36), lines 9–12, the afterword: about 18 clips, about 22,000
-   characters; `script/ch03.mjs` onward (next clip N35); new years into AUTO in `script/d.mjs`; import in `script/script.mjs`.
-2. Narration: N31–N34 next (text written; look up the "memory" rows first), then N35 onward, ten clips a turn. Shot rows
-   for N21–N34 are not written.
+1. Script: lines 11 and 12 and the afterword: nine clips (N44–N52), about 11,000 characters; `script/ch04.mjs`; new years
+   into AUTO in `script/d.mjs`; import in `script/script.mjs`.
+2. Narration: N31–N40 next (text written; look up the "memory" rows first), then N41 onward, ten clips a turn. Shot rows
+   for N21–N43 are not written.
 3. Pictures to generate (prompts in `shots/prompts.json`): 056, 057, 058, 059, 060, 061, 064, then those of later clips.
 4. Reproductions: find 053, 055, 063 (V&A, Codex Forster) or let the line card carry those words alone; replace the weak files
    (see `works.tsv`) with Wikimedia Commons or museum files; decide on 044 (the Vitruvian figure is nude: shown whole and
