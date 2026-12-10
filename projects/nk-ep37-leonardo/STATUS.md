@@ -32,12 +32,16 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
   065. Pages, crops and faults are in `shots/works.tsv`. Low resolution or to replace: 004, 017, 023, 027, 034, 037, 040, 043,
   050, 062. Not found: 053, 055, 063 (the three Codex Forster pages).
 - 040 is an opening of Paris MS C, not the page with the note of 23 April 1490.
+- `script/ch02.mjs` written, **not recorded**: clips N21–N34 (rest of line 6, line 7, line 8 as far as Soderini's letter),
+  50 lines, 15,772 characters. Script total 34 clips, 38,722 characters, about 42 minutes. The clip numbers of `OUTLINE.md` were
+  moved (line 8 ends at N36; the film now runs to about N52). Fact rows for N21–N34 are in `FACT_SHEET.md`; several are from
+  memory and are to be looked up before the recording.
 
 ## Not done yet
 
-1. Script: the rest of line 6 (the Last Supper) and lines 7–12, the afterword: about 28 clips, about 34,000 characters;
-   `script/ch02.mjs` onward (next clip N21); new years into AUTO in `script/d.mjs`; import in `script/script.mjs`.
-2. Narration: N21 onward, ten clips a turn.
+1. Script: the end of line 8 (the portrait begun in 1503: N35–N36), lines 9–12, the afterword: about 18 clips, about 22,000
+   characters; `script/ch03.mjs` onward (next clip N35); new years into AUTO in `script/d.mjs`; import in `script/script.mjs`.
+2. Narration: N21–N30 next (text written), then N31 onward, ten clips a turn. Shot rows for N21–N34 are not written.
 3. Pictures to generate (prompts in `shots/prompts.json`): 030, 032, 041, 042, 045, 046, 047, 049, 051, 054, 056, 057, 058,
    059, 060, 061, 064, then those of later clips.
 4. Reproductions: find 053, 055, 063 (V&A, Codex Forster) or let the line card carry those words alone; replace the weak files

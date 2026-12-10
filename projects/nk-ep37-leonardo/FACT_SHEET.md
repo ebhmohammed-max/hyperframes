@@ -114,6 +114,54 @@ standard books and not looked up again on the day.
 | N20 | his written notes: one who was drinking sets down the cup and turns his head to the speaker; another twists his fingers together and turns with a frown to his neighbour; another shows his palms and lifts his shoulders to his ears, mouth open in wonder; another whispers, the listener leans to him with a knife in one hand and a half-cut loaf in the other; another, turning, knocks over a cup | Codex Forster II ff. 62v–63r; R 665–666 | shortened and joined from the two notes; checked earlier |
 | N20 | "One of you will betray me" | Matthew 26:21; the usual reading of the painting | whether he painted this moment or the moment of the bread and wine is discussed; the narration takes the usual reading |
 
+## Clip by clip (written 10 Dec 2026, NOT recorded yet: N21–N34)
+
+Checked by search on the day: Bandello and his uncle the prior, the letter of 29 June 1497, Pacioli's dedication of February
+1498, the hole at Christ's right temple (N; W), the 1501 letter about the clay horse. The rest is from `RESEARCH_NOTES.md` and
+from memory of the standard books; **read this table before recording and look up the rows marked "memory"**.
+
+| Clip | Statement | Source | Doubt |
+|---|---|---|---|
+| N21 | begun about 1495; Matteo Bandello, a boy in the convent whose relative (uncle Vincenzo) was prior, wrote decades later: dawn to dusk without eating; then days without touching it but hours in front of it; at midday from the workshop of the clay horse, one or two strokes, and away | Bandello, *Novelle* (1554) I.58, in N | N: Bandello "telescopes" (the horse was shown in 1493; the wall was begun about 1495). The narration says "the workshop where the clay horse stood", label V |
+| N21 | the prior complains to the duke; "men of genius do most when they work least"; two heads missing; Judas could have the prior's face | Vasari | told as Vasari's story, "there is no proof" is implied by "this is the story Vasari tells" |
+| N22 | 29 June 1497: Ludovico to his secretary: urge Leonardo the Florentine to finish the work begun in the refectory | letter to Marchesino Stanga (Kemp's wording; N: "hopes he will soon finish") | the two translations differ in force |
+| N22 | named as finished in a friend's dedication the next February; about three years | Luca Pacioli, *De divina proportione*, dedication of 9 February 1498 | "one of the large works he did finish" |
+| N22 | Christ alone in the middle before a window; twelve in four groups of three; Judas in the row, leaning back, in shadow, with the purse; the overturned salt is seen in old copies | the painting; the Giampietrino copy (Royal Academy) | — |
+| N22 | all lines run to Christ's right temple; a hole found there | N; Brambilla restoration | "a nail and a string" is the usual explanation of the hole |
+| N23 | fresco: wet plaster, a day's patch, no changes; he painted on a dry wall over a ground, in tempera and oil | W; N | the wall "takes up damp": de Beatis already gives damp as a possible cause |
+| N23 | 1517: a cardinal's secretary: "most excellent, though it is beginning to spoil, whether from the damp of the wall or some other oversight"; Vasari: "a blurred stain" | Antonio de Beatis (diary, Milan, 29 Dec 1517); Vasari, 1568 edition (seen 1566) | memory for both wordings |
+| N24 | 1652 a door cut through, Christ's feet lost; repainted several times; 1796 French troops used the room as an armoury and stable | W | "to the kitchen" is not said |
+| N24 | August 1943: a bomb destroyed the roof and a side wall; sandbags and scaffolding had been put in front of the painted wall; it stood | W (night of 15 August 1943) | — |
+| N24 | 1978–1999: 21 years; later layers removed; what is left of his paint is "less than half by every estimate" | W; N (unveiled 1999) | estimates run from about a fifth to under a half |
+| N24 | Christ's feet and the salt cellar survive in copies by his pupils; Milan fell the year after the painting was finished | Giampietrino, c. 1520; 1498 → 1499 | — |
+| N25 | 1499: Louis XII claims Milan; the army enters in September; Ludovico flees, returns in 1500, is taken in April, dies after eight years in a French castle | W (Novara, 10 April 1500; Loches, 1508) | — |
+| N25 | cover of a pocket notebook: "the castellan made prisoner… [another] robbed of his money… the duke lost the state, his goods and his liberty, and none of his works was finished for him" | Paris MS L, inside cover; R 1414 | the other scraps on the cover are from memory; the last clause is also translated "none of his enterprises was completed by him" |
+| N25 | the clay horse: French archers used it as a target (a later writer); 1501: the duke of Ferrara has the model asked for, "it is going to ruin day by day for want of care"; nothing after | Sabba da Castiglione (1549); Ercole d'Este to Giovanni Valla, 19 Sept 1501 | checked 10 Dec |
+| N25 | December 1499: 600 gold florins sent to Florence (hospital of Santa Maria Nuova); the vineyard given by Ludovico, kept until his death | N; his will | memory for the sum and month (14 Dec 1499) |
+| N26 | leaves with Salaì and Luca Pacioli; Mantua: Isabella d'Este's portrait drawn, never painted, years of letters | W; the Louvre cartoon | — |
+| N26 | Venice: report on damming a river at the border against a Turkish army; sketches of breathing gear; "I do not publish my way of staying under water… because of the evil nature of men, who would use it for murder at the bottom of the sea" | Codex Atlanticus (Isonzo draft; f. 909v); Codex Leicester | memory; the diving sheets are only loosely tied to Venice ("in the sheets of that time") |
+| N27 | April 1500 Florence after eighteen years, aged 48; lodges at a convent; the St Anne cartoon; Vasari: two days of crowds "as to a festival" | W; Vasari | label V |
+| N27 | April 1501, a friar to Isabella: his life is irregular, "he seems to live from day to day"; given over to geometry, "cannot bear the brush" | Fra Pietro da Novellara, 3 and 14 April 1501 | two letters joined |
+| N27 | Cesare Borgia, the pope's son; passport of 18 August 1502: "our most excellent and well-beloved architect and general engineer Leonardo Vinci"; free passage; to inspect the fortresses; other engineers to confer and conform | N | shortened |
+| N28 | pocket-book notes of that summer: Urbino (dovecote, stairs), Rimini (the music of the fountain), Cesena (how grapes are carried), a harbour plan (Cesenatico); "Where is Valentino?" | Paris MS L | memory; "almost nothing about the war" |
+| N28 | the plan of Imola: seen from straight above, measured, coloured; one of the earliest surviving of its kind | Windsor RCIN 912284 | "nobody had seen a town from that height" is rhetoric, label F → better O in the edit |
+| N28 | Machiavelli at Imola in the same months; at the year's end Borgia had some of his own captains killed after calling them to a meeting; one was known to Leonardo and had promised him a book | Senigallia, 31 Dec 1502; Vitellozzo Vitelli and the Archimedes (MS L) | memory; told, not shown |
+| N28 | war as "most bestial madness" | "pazzia bestialissima", Treatise on Painting | memory |
+| N29 | July 1503: sent to the camp before Pisa; the plan to turn the Arno; work in 1504 under another engineer, shallower ditches, a storm, abandoned; Machiavelli among its backers | N; R. Masters | memory; his share in the failed execution is disputed, the narration says only that another ran it |
+| N29 | the canal from Florence to the sea, with a reckoning of the yearly gain | Codex Atlanticus; Windsor maps | memory |
+| N29 | October 1503: the key of a large room for making a cartoon | Sala del Papa, Santa Maria Novella, 24 Oct 1503 | memory |
+| N30 | the republic; the new council hall; Anghiari, 1440, Florence against Milan | W | — |
+| N30 | 4 May 1504: 35 florins received, 15 a month, cartoon by the end of February 1505 or the money back; signed by Machiavelli as secretary | `RESEARCH_NOTES.md` (third pass) | — |
+| N30 | the fight for the standard; his note on how to paint a battle: smoke mixed with dust, the beaten pale with knit brows | Rubens's copy; Paris MS A / R 601–602 | shortened |
+| N31 | Michelangelo, 29, given the opposite wall; Leonardo 52; the David just finished; in the committee on its place Leonardo said: in the loggia, against the back wall | W; minutes of 25 January 1504 | "with decent ornament" left out |
+| N31 | the quarrel over Dante: "explain it yourself, you who modelled a horse to cast in bronze and could not cast it and left it in shame" | Anonimo Gaddiano | label V |
+| N32 | the father's death note; Wednesday was a Tuesday; 80 was 78; "at the seventh hour" twice; ten sons and two daughters, counting himself; no will, nothing for Leonardo; the uncle's bequest and the brothers' lawsuit | R 1372; N | uncle Francesco is called "சித்தப்பா" (the father's younger brother, as in N03) |
+| N33 | 6 June 1505: the note of the bad beginning | Madrid II (`RESEARCH_NOTES.md`) | — |
+| N33 | he mocked omens and astrologers; such an entry is rare in his papers | general | a judgement, label O |
+| N33 | oil on the wall; a recipe from an ancient Roman book (Pliny); tried on a panel; the coal fire dried the lower part only; the colours ran | Anonimo Gaddiano; Giovio | label V |
+| N34 | May 1506: three months' leave for Milan, 150 florins' penalty; October: the head of the government: "he has not behaved as he should towards this republic; he has taken a good sum of money and made a small beginning of a great work" | agreement of 30 May 1506; Piero Soderini, 9 Oct 1506 | memory for both dates |
+| N34 | Michelangelo called to Rome; the centre group stayed on the wall for years and was copied; about sixty years later Vasari repainted the hall; whether anything is left underneath is not known | W; Seracini's search stopped in 2012 | "about sixty" = 1505 to the 1560s |
+
 ## Reproductions and rights (look W)
 
 - Leonardo died in 1519; Ghirlandaio in 1494. The works themselves are in the public domain everywhere.
