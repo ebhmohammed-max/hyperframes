@@ -80,11 +80,26 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
   - 070: three hands are in the frame (two at the nail, one at the far end of the string); it reads as two people. Usable.
   - 072: no fault seen.
 
+## Turn 5 (10 Dec 2026)
+
+- N46 softened before recording: "the news must have reached Rome just then" (the draft stated it as a fact).
+- **Narration N41–N50 recorded** (`voice-02`): 87.2, 98.4, 93.6, 84.1, 88.1, 93.4, 96.1, 86.6, 94.7, 91.1 s = 15 min 13 s.
+  N01–N50 = **66 min 22 s**. Only N51 and N52 are left. The spoken text of N41–N50 is frozen.
+- **Generated**: 066 (made again: end wall, a candle), 071, 075, 077, 080, 083, 084, 085, 087, 088. Looked at on one sheet:
+  - 084: the town below the wall has half-timbered houses, a northern look, wrong for the Romagna. Make it again.
+  - 087: the diggers are nearer than asked, faces small but there. Usable.
+  - the rest: no fault seen.
+- **Shot rows for N31–N52 appended** (numbers 091–185). The list is complete: **185 pictures, 98 generated, 87 reproductions**
+  (19 of them not by Leonardo and marked so). 49 generated pictures are made; 49 are left, and 084 again.
+
 ## Not done yet
 
 1. Script: written to the end (N52). N41–N52 can still change until they are recorded.
-2. Narration: N41–N50 next, then N51–N52 (look up the "memory" rows first). Shot rows for N31–N52 are not written.
-3. Pictures: all generated pictures of N01–N20 are made. Next: 066 again, then 071, 075, 077, 080, 083, 084, 085, 087, 088; reproductions 067–069, 073, 074, 076, 078, 079, 081, 082, 086, 089, 090 are to be found.
+2. Narration: N51 and N52 (two clips), then `script/align.py`.
+3. Pictures to generate (prompts in `shots/prompts.json`): 084 again, then 093, 095, 096, 098, 099, 100, 101, 105, 106, 107,
+   110, 113, 114, 115, 117, 119, 120, 123, 126, 128, 130, 133, 134, 135, 138, 139, 141, 144, 145, 147, 149, 156, 157, 158,
+   160, 163, 165, 168, 169, 170, 171, 172, 174, 176, 178, 179, 182, 184, 185 (49 pictures, ten a turn).
+   Reproductions to find: every W row from 067 on (59 works), each with its source page in `shots/works.tsv`.
 4. Reproductions: find 053, 055, 063 (V&A, Codex Forster) or let the line card carry those words alone; replace the weak files
    (see `works.tsv`) with Wikimedia Commons or museum files; decide on 044 (the Vitruvian figure is nude: shown whole and
    briefly, never in the thumbnail, unless the user says otherwise).
@@ -123,3 +138,5 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_narration_N31-N40.zip` | `1EqGKsMhwNv_PrFDgGrSibmICmd66Jqpv` |
 | `EP37_B05_images_056-064.zip` (056–061, 064) | `1Blllmn2zpbh1wpKmUCglQpRa25R4n7lO` |
 | `EP37_B06_images_066-072.zip` (066, 070, 072) | `1fO0AXFbhtXUukYFBI3O2y33m6twjlK-5` |
+| `EP37_narration_N41-N50.zip` | `11Hg3nlTnqRfTrGOS3nSQYioIu8DT5TK3` |
+| `EP37_B07_images_066-088.zip` (066 again, 071, 075, 077, 080, 083, 084, 085, 087, 088) | `1LHkIoEXWCL7Oyb8hFROCtqchMuJXCSh8` |

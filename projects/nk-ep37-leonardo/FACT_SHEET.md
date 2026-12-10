@@ -162,7 +162,7 @@ from memory of the standard books; **read this table before recording and look u
 | N34 | May 1506: three months' leave for Milan, 150 florins' penalty; October: the head of the government: "he has not behaved as he should towards this republic; he has taken a good sum of money and made a small beginning of a great work" | agreement of 30 May 1506; Piero Soderini, 9 Oct 1506 | memory for both dates |
 | N34 | Michelangelo called to Rome; the centre group stayed on the wall for years and was copied; about sixty years later Vasari repainted the hall; whether anything is left underneath is not known | W; Seracini's search stopped in 2012 | "about sixty" = 1505 to the 1560s |
 
-## Clip by clip (written 10 Dec 2026: N35–N43; N35–N40 recorded and frozen, N41–N43 not recorded)
+## Clip by clip (written 10 Dec 2026: N35–N43, recorded and frozen)
 
 "Looked up" = checked by search on 10 Dec; "memory" = to look up before the clip is recorded.
 
@@ -210,7 +210,7 @@ from memory of the standard books; **read this table before recording and look u
 | N43 | books on painting, water, flight and the body promised in many places; none put in order | the notebooks | label O |
 | N43 | 1512: the French leave Milan, the old duke's son returns; he is sixty | Massimiliano Sforza, December 1512 | memory |
 
-## Clip by clip (written 10 Dec 2026, NOT recorded yet: N44–N52)
+## Clip by clip (written 10 Dec 2026: N44–N52; N44–N50 recorded and frozen, N51–N52 not recorded)
 
 | Clip | What is said | Source | Note |
 |---|---|---|---|
@@ -224,7 +224,7 @@ from memory of the standard books; **read this table before recording and look u
 | N45 | "more than twenty-five years of anatomy stopped at a mirror-maker's complaint; no record of a dissection after it" | 1489 to 1515 | label O |
 | N45 | "li medici mi crearono e distrussono": the Medici, or the physicians; he was ill in those months; nobody knows which he meant | Codex Atlanticus, about 1515 | looked up (Nicholl reads it as "physicians"); the film leaves it open |
 | N46 | the Deluge drawings: more than ten sheets in black chalk | Windsor, about 1515–18 | "nobody asked for them" is label O |
-| N46 | the line of 9 January 1515: "The Magnifico Giuliano left Rome at dawn to marry a wife in Savoy; and on the same day occurred the death of the King of France" | Paris MS G | looked up. Louis XII died on 1 January; the film says "some days earlier" |
+| N46 | the line of 9 January 1515: "The Magnifico Giuliano left Rome at dawn to marry a wife in Savoy; and on the same day occurred the death of the King of France" | Paris MS G | looked up. Louis XII died on 1 January; the film says "some days earlier" and "the news must have reached Rome just then" (our inference, said as one) |
 | N46 | Giuliano died the next year | 17 March 1516 | — |
 | N46 | Francis I, 20; at a feast of welcome a mechanical lion walked, stopped and opened its breast to show lilies; "a later writer says Leonardo made it" | Lyon, 12 July 1515; G. P. Lomazzo | looked up; label V. Leonardo was not there |
 | N46 | autumn 1516, aged 64, over the Alps with the notebooks and some paintings, with Melzi and Salaì; never returns | Nicholl | — |
