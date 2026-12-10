@@ -262,3 +262,12 @@ from memory of the standard books; **read this table before recording and look u
 - A photograph that shows more than the flat work (a frame, a wall, an open book) is a photograph with its own author: 023
   (press photograph, cut down to the painted surface), 062 (a wall painting in its room). Both are marked for replacement.
 - On screen every W picture carries the artist, the title and the collection.
+- The second batch (067 onward) adds works that are **not by Leonardo** and are shown to make a point the narration makes:
+  copies of his lost or damaged works (069 Giampietrino, 089 Rubens), Michelangelo and Raphael (091, 092, the Sistine
+  ceiling, the School of Athens), printed books (Vasari 1550, Vesalius 1543, the Trattato of 1651), the Vespucci note, the
+  Ingres painting of 1818, and photographs (the refectory in 1943, Lilienthal, Clos Lucé, the tomb). Each must say on screen
+  whose work it is. The photographs of three-dimensional things (the David, Clos Lucé, the tomb, the refectory wall) have a
+  photographer with rights: only a Commons file with a licence that allows commercial use, credited in the description.
+  The Ingres picture is labelled as a painting of 1818 after Vasari's story, not as a record.
+- 068 (the Last Supper wall) is at present a CC BY-NC-SA photograph and 073 (the 1943 photograph) has no clear rights:
+  neither may be published; both are placeholders for the edit.

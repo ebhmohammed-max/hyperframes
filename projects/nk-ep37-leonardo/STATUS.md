@@ -92,6 +92,19 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
 - **Shot rows for N31–N52 appended** (numbers 091–185). The list is complete: **185 pictures, 98 generated, 87 reproductions**
   (19 of them not by Leonardo and marked so). 49 generated pictures are made; 49 are left, and 084 again.
 
+- **Reproductions**: 22 more found and matted (067, 068, 069, 073, 076, 078, 079, 082, 086, 089, 090, 091, 102, 103, 108,
+  111, 112, 122, 151, 161, 162, 173); source page and a note for each in `shots/works.tsv`. 47 of the 87 have a file now.
+  The candidates were looked at on three sheets; the mats themselves have not been looked at.
+  - **Not to be published as they are:** 068 (the wall: the photograph found is CC BY-NC-SA, non-commercial), 073 (the 1943
+    photograph: rights not clear), 103 (Mona Lisa: a 250 px thumbnail), 151 (a Deluge sheet: 400 px, sheet not identified).
+  - 122: the sheet found is RCIN 919058 verso, not 919057 as the shot row says; the label must follow the file.
+  - 091 (the Cascina copy) shows nude bathers: same handling as 044.
+  - Searched and not found: 081 (a page of Manuscript L), 053 (Forster III f. 88r), the soup page (Arundel f. 245r),
+    the famous fetus sheet (RCIN 919102; the file returned was 919101 verso and was not used).
+  - Still without a file (40): 053, 055, 063, 074, 081, 092, 094, 097, 104, 109, 116, 118, 121, 124, 125, 127, 129, 131, 132, 136, 137, 140, 142, 143, 146, 148, 150, 152, 153, 154, 155, 159, 164, 166, 167, 175, 177, 180, 181, 183.
+- To unpack the works zips with `tools/restore.sh`, rename them first to `EP37_B03_images_004-065.zip` and
+  `EP37_B08_images_067-173.zip`; `works/src/` comes from the two `EP37_works_src_0?.zip` files.
+
 ## Not done yet
 
 1. Script: written to the end (N52). N41–N52 can still change until they are recorded.
@@ -99,7 +112,8 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
 3. Pictures to generate (prompts in `shots/prompts.json`): 084 again, then 093, 095, 096, 098, 099, 100, 101, 105, 106, 107,
    110, 113, 114, 115, 117, 119, 120, 123, 126, 128, 130, 133, 134, 135, 138, 139, 141, 144, 145, 147, 149, 156, 157, 158,
    160, 163, 165, 168, 169, 170, 171, 172, 174, 176, 178, 179, 182, 184, 185 (49 pictures, ten a turn).
-   Reproductions to find: every W row from 067 on (59 works), each with its source page in `shots/works.tsv`.
+   Reproductions to find: 40 works (list in the Turn 5 log), and better files for those marked PLACEHOLDER or
+   "low resolution" in `shots/works.tsv`.
 4. Reproductions: find 053, 055, 063 (V&A, Codex Forster) or let the line card carry those words alone; replace the weak files
    (see `works.tsv`) with Wikimedia Commons or museum files; decide on 044 (the Vitruvian figure is nude: shown whole and
    briefly, never in the thumbnail, unless the user says otherwise).
@@ -140,3 +154,5 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_B06_images_066-072.zip` (066, 070, 072) | `1fO0AXFbhtXUukYFBI3O2y33m6twjlK-5` |
 | `EP37_narration_N41-N50.zip` | `11Hg3nlTnqRfTrGOS3nSQYioIu8DT5TK3` |
 | `EP37_B07_images_066-088.zip` (066 again, 071, 075, 077, 080, 083, 084, 085, 087, 088) | `1LHkIoEXWCL7Oyb8hFROCtqchMuJXCSh8` |
+| `EP37_B08_works_067-173.zip` (22 mats + `works.tsv`) | `1wa5Rw5tF-E-CWjPOPAXe5XLU1xzvCucw` |
+| `EP37_works_src_02.zip` (22 source files) | `1-sLX4HVsKrMNpmWP05tP7jLxVtYMJ8FM` |
