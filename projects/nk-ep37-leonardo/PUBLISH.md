@@ -178,6 +178,10 @@ form. The estimate that three quarters or more were lost is one scholar's and is
     views in the right landscape. Italian houses were asked for in brick and plaster with low tile roofs; 084 was remade
     because it came out with northern timber houses.
   - Four short lines keep the picture of the line before on purpose (N03, N04, N33, N40; 37 s in all).
+  - N16 (Salaì at supper) and N20 (the notes for the Last Supper): a tablecloth with spilt red wine. It is wine, said so
+    by the voice; on a small screen the stain can be taken for something else.
+  - N19, last line ("in those same years the duke gives him a wall"): the Lady with an Ermine is shown again, as the
+    duke's other commission of those years; the wall itself comes in N20.
   - [after the last 20 pictures are made: add what is odd in them.]
 - **Known flaws left in:**
   - A reproduction can stay on screen for a long time where several lines speak about one sheet (in N05 the drawing of
