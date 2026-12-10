@@ -201,3 +201,7 @@ chrome/
 # Python bytecode from running skill scripts
 __pycache__/
 *.pyc
+
+# Anawarana episode renders and delivered media (kept on Drive, not in Git)
+projects/anawarana/**/out/
+projects/anawarana/**/relay_tmp/

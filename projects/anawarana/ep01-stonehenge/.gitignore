@@ -7,3 +7,6 @@ narration/*.mp3
 __pycache__/
 shots/*.jpg
 film/N*/
+film/TITLE/
+film/END/
+narration/text/

@@ -1,0 +1,362 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "gobekli_hill_at_dawn",
+  "look": "P",
+  "file": "EP02_001_N01q00_gobekli_hill_at_dawn.jpg",
+  "prompt": "The tell of Göbekli Tepe in south-eastern Anatolia: a low rounded limestone hill above the wide Harran plain at first light, dry grass and pale rock, a long shadow across the plain, nobody there, the hill still and unremarkable from a distance so it reads as an ordinary mound. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 1,
+  "k": 0,
+  "name": "tpillar_tops_in_ploughed_soil",
+  "look": "P",
+  "file": "EP02_002_N01q01_tpillar_tops_in_ploughed_soil.jpg",
+  "prompt": "The broken tops of T-shaped limestone pillars standing in a ploughed field, smooth flat caps of pale weathered stone level with the dark turned earth, turned clods around them, low raking light, a farmer's furrows running past, nobody visible. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 3,
+  "clip": "N01",
+  "q": 3,
+  "k": 0,
+  "name": "excavation_trench_1990s",
+  "look": "P",
+  "file": "EP02_003_N01q03_excavation_trench_1990s.jpg",
+  "prompt": "An archaeological excavation trench cut into a dry mound: pale limestone rubble, dark soil layers, timber shoring, a trowel and a bucket on the edge, canvas shade above, worked by people whose faces are turned away or hidden by hats, dusty afternoon light. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 4,
+  "clip": "N01",
+  "q": 5,
+  "k": 0,
+  "name": "site_under_canopy_at_dusk",
+  "look": "P",
+  "file": "EP02_004_N01q05_site_under_canopy_at_dusk.jpg",
+  "prompt": "The megalithic enclosure of Göbekli Tepe under its modern timber-and-membrane canopy at dusk: the enormous white roof on steel legs above the excavated circle, warm lights low under the canopy, the dark plain beyond. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 5,
+  "clip": "N02",
+  "q": 0,
+  "k": 0,
+  "name": "harran_plain_wide",
+  "look": "P",
+  "file": "EP02_005_N02q00_harran_plain_wide.jpg",
+  "prompt": "The wide flat Harran plain of south-eastern Turkey under a huge pale sky, dry summer grass, a distant low ridge of limestone hills, heat haze at the horizon, no buildings, no people, emptiness and distance. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 6,
+  "clip": "N02",
+  "q": 2,
+  "k": 0,
+  "name": "flint_blades_macro",
+  "look": "P",
+  "file": "EP02_006_N02q02_flint_blades_macro.jpg",
+  "prompt": "A macro still life of Neolithic flint blades and a limestone core on dark cloth: grey-brown struck flakes with sharp edges, the scars of knapping running along them, one soft warm light raking across the stone, deep shadow, fine detail. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 7,
+  "clip": "N03",
+  "q": 0,
+  "k": 0,
+  "name": "two_central_pillars_tower",
+  "look": "P",
+  "file": "EP02_007_N03q00_two_central_pillars_tower.jpg",
+  "prompt": "Two enormous T-shaped limestone pillars standing side by side at the centre of a stone enclosure, seen from below so they tower over the viewer, their surfaces pitted and weathered, warm low light on one face and deep shadow on the other. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N03",
+  "q": 2,
+  "k": 0,
+  "name": "limestone_quarry_face",
+  "look": "P",
+  "file": "EP02_008_N03q02_limestone_quarry_face.jpg",
+  "prompt": "A limestone quarry face in a hillside: pale cream rock cut back in stepped terraces, chisel-dressed vertical surfaces, spoil of broken stone at the foot, dry grass on the top edge, hard afternoon light. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N04",
+  "q": 0,
+  "k": 0,
+  "name": "enclosure_from_above",
+  "look": "P",
+  "file": "EP02_009_N04q00_enclosure_from_above.jpg",
+  "prompt": "A circular Stone Age enclosure seen from directly above: a ring of twelve T-shaped stone pillars standing in a low wall of unworked stones, two taller pillars at the centre, the floor between them bare bedrock and dust, sharp raking light casting long pillar shadows across the circle. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 10,
+  "clip": "N04",
+  "q": 3,
+  "k": 0,
+  "name": "pillar_socket_in_bedrock",
+  "look": "P",
+  "file": "EP02_010_N04q03_pillar_socket_in_bedrock.jpg",
+  "prompt": "A close view of the base of a standing limestone pillar set into a socket cut down into the living bedrock, the rough rim of the socket chiselled around the stone, pale dust and small chips on the floor, low side light. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N05",
+  "q": 0,
+  "k": 0,
+  "name": "wild_gazelle_on_plain",
+  "look": "P",
+  "file": "EP02_011_N05q00_wild_gazelle_on_plain.jpg",
+  "prompt": "A small herd of wild gazelle grazing on open dry grassland at dawn, slim sandy animals with dark flanks, heads down in the grass, soft warm backlight, the plain empty to the horizon. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 12,
+  "clip": "N05",
+  "q": 1,
+  "k": 0,
+  "name": "wild_wheat_grasses",
+  "look": "P",
+  "file": "EP02_012_N05q01_wild_wheat_grasses.jpg",
+  "prompt": "Wild einkorn wheat and wild barley growing as tall grasses on a dry hillside, slender stalks with fragile nodding ears, backlit by low sun so the awns glow, shallow focus, a limestone slope behind. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 13,
+  "clip": "N05",
+  "q": 2,
+  "k": 0,
+  "name": "bone_tools_still_life",
+  "look": "P",
+  "file": "EP02_013_N05q02_bone_tools_still_life.jpg",
+  "prompt": "A still life of worked bone and stone on dark cloth: a pointed bone awl, a scraper, a handful of wild grain, a broken flint blade, one warm side light, deep shadows, museum detail, nothing readable. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 14,
+  "clip": "N06",
+  "q": 0,
+  "k": 0,
+  "name": "carved_fox_relief_macro",
+  "look": "P",
+  "file": "EP02_014_N06q00_carved_fox_relief_macro.jpg",
+  "prompt": "An extreme close view of a fox carved in low relief on the pitted surface of a limestone pillar: the animal's body and tail cut into the pale stone, the shallow relief catching a raking light so every tool mark shows, dust in the hollows. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 15,
+  "clip": "N06",
+  "q": 1,
+  "k": 0,
+  "name": "carved_snake_relief_macro",
+  "look": "P",
+  "file": "EP02_015_N06q01_carved_snake_relief_macro.jpg",
+  "prompt": "An extreme close view of a snake coiled in low relief on weathered limestone: the carved body winding across the stone, scales suggested by fine chisel lines, a raking light across the surface, the stone pitted and ancient. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 16,
+  "clip": "N06",
+  "q": 5,
+  "k": 0,
+  "name": "vulture_stone_pillar",
+  "look": "P",
+  "file": "EP02_016_N06q05_vulture_stone_pillar.jpg",
+  "prompt": "A tall limestone slab covered in carved animals — vultures with spread wings, a scorpion, a crane — seen straight on in low warm light, the shallow relief casting its own shadows, the stone surface cracked and pitted, the carvings ancient and worn. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 17,
+  "clip": "N06",
+  "q": 3,
+  "k": 0,
+  "name": "carved_arms_on_pillar",
+  "look": "P",
+  "file": "EP02_017_N06q03_carved_arms_on_pillar.jpg",
+  "prompt": "The lower half of a T-shaped limestone pillar with a human arm and hand carved in low relief on its side: the fingers long and stylised, a belt suggested at the waist, raking light revealing every mark, the stone pale and ancient. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 18,
+  "clip": "N07",
+  "q": 0,
+  "k": 0,
+  "name": "unfinished_pillar_in_quarry",
+  "look": "P",
+  "file": "EP02_018_N07q00_unfinished_pillar_in_quarry.jpg",
+  "prompt": "An enormous T-shaped limestone pillar still attached to the bedrock in an ancient quarry, lying on its side half-cut from the rock, a wide trench of chisel marks around its outline, broken stone chips on the floor, hard afternoon light. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 19,
+  "clip": "N07",
+  "q": 1,
+  "k": 0,
+  "name": "quarry_terraces_wide",
+  "look": "P",
+  "file": "EP02_019_N07q01_quarry_terraces_wide.jpg",
+  "prompt": "Ancient limestone quarry terraces cut into a dry hillside, stepped faces of pale rock, long shadows in the cuts, dry grass on the upper edges, the plain beyond, nobody there. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 20,
+  "clip": "N08",
+  "q": 0,
+  "k": 0,
+  "name": "site_golden_hour_wide",
+  "look": "P",
+  "file": "EP02_020_N08q00_site_golden_hour_wide.jpg",
+  "prompt": "The excavated enclosures of Göbekli Tepe at golden hour, seen from a low ridge: circular rings of standing pillars in their trenches, warm low sun raking across the limestone, the mound rising behind, the plain flat to the horizon. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 21,
+  "clip": "N08",
+  "q": 5,
+  "k": 0,
+  "name": "feasting_debris_detail",
+  "look": "P",
+  "file": "EP02_021_N08q05_feasting_debris_detail.jpg",
+  "prompt": "A dense heap of broken wild animal bones and flint fragments in dark excavation soil, close up: long bone shafts, split ribs, sharp flint flakes mixed through the earth, one raking light, the texture of a refuse layer. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 22,
+  "clip": "N10",
+  "q": 0,
+  "k": 0,
+  "name": "fill_strata_section",
+  "look": "P",
+  "file": "EP02_022_N10q00_fill_strata_section.jpg",
+  "prompt": "A vertical section through an excavated mound showing layered fill: pale limestone chips at the top, darker soil with stones below, then a band of crushed bone and flint, then bedrock at the base, a trowel resting on the section face for scale, hard side light. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 23,
+  "clip": "N10",
+  "q": 1,
+  "k": 0,
+  "name": "backfilled_enclosure",
+  "look": "P",
+  "file": "EP02_023_N10q01_backfilled_enclosure.jpg",
+  "prompt": "A Stone Age enclosure whose interior has been filled to the top with earth and rubble, the tops of its pillars just showing above the fill, the surrounding wall standing free, dry grass on the mound, late light. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 24,
+  "clip": "N10",
+  "q": 4,
+  "k": 0,
+  "name": "carved_skull_fragment",
+  "look": "P",
+  "file": "EP02_024_N10q04_carved_skull_fragment.jpg",
+  "prompt": "A close view of a fragment of human skull bone lying in dark soil, its surface carrying fine deliberate carved lines, a small drilled hole near one edge, one soft light, museum detail, nothing else in frame. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 25,
+  "clip": "N11",
+  "q": 1,
+  "k": 0,
+  "name": "karahan_tepe_pillars",
+  "look": "P",
+  "file": "EP02_025_N11q01_karahan_tepe_pillars.jpg",
+  "prompt": "A ring of T-shaped limestone pillars standing in a dry excavation at Karahan Tepe, their surfaces carved with animals, the ground pale dust, strong low sun casting long shadows, the hill rising behind. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 26,
+  "clip": "N11",
+  "q": 2,
+  "k": 0,
+  "name": "nevali_cori_under_reservoir",
+  "look": "P",
+  "file": "EP02_026_N11q02_nevali_cori_under_reservoir.jpg",
+  "prompt": "A drowned archaeological site seen beneath shallow reservoir water: the tops of stone pillars and wall stumps visible through green-blue water, ripples on the surface above, a still and strange half-world, no people. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 27,
+  "clip": "N12",
+  "q": 0,
+  "k": 0,
+  "name": "geophysical_survey_on_mound",
+  "look": "P",
+  "file": "EP02_027_N12q00_geophysical_survey_on_mound.jpg",
+  "prompt": "Two archaeologists walking across a dry mound carrying a ground-penetrating radar rig on a low trolley, seen from behind at a distance, their faces not visible, the grass short and dry, morning light, the plain beyond. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 28,
+  "clip": "N12",
+  "q": 1,
+  "k": 0,
+  "name": "mound_from_air",
+  "look": "P",
+  "file": "EP02_028_N12q01_mound_from_air.jpg",
+  "prompt": "An aerial view of the mound of Göbekli Tepe: a low rounded hill with a modern white canopy over one part, excavation rectangles cut into its slope, tracks across the dry plain around it, the land pale gold, early light. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 29,
+  "clip": "N13",
+  "q": 0,
+  "k": 0,
+  "name": "grinding_stones_and_vats",
+  "look": "P",
+  "file": "EP02_029_N13q00_grinding_stones_and_vats.jpg",
+  "prompt": "A group of large shallow stone basins and grinding stones set into the bedrock floor of a ruined Stone Age building, their interiors worn smooth and hollowed, dust and chippings around them, low warm light across the stone. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 30,
+  "clip": "N13",
+  "q": 1,
+  "k": 0,
+  "name": "cistern_channels_in_rock",
+  "look": "P",
+  "file": "EP02_030_N13q01_cistern_channels_in_rock.jpg",
+  "prompt": "Channels cut into living limestone bedrock to collect rainwater, leading to a deep rock-cut cistern, the carved grooves worn smooth, dry dust in the hollows, hard side light showing every cut. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 31,
+  "clip": "N14",
+  "q": 0,
+  "k": 0,
+  "name": "flint_knife_carving_limestone",
+  "look": "P",
+  "file": "EP02_031_N14q00_flint_knife_carving_limestone.jpg",
+  "prompt": "An extreme close view of a flint blade being worked along the edge of a soft limestone block: fine white stone dust curling away from the cut, the flint's sharp edge against the pale rock, one raking light, the surface of both stones in fine detail. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 32,
+  "clip": "N15",
+  "q": 1,
+  "k": 0,
+  "name": "canopy_structure_detail",
+  "look": "P",
+  "file": "EP02_032_N15q01_canopy_structure_detail.jpg",
+  "prompt": "The underside of a modern timber-and-membrane canopy over an archaeological site: pale membrane stretched on a lattice of steel and timber, the excavated pillars below in shadow, visitors' walkway rails crossing the frame, late afternoon light through the membrane. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 33,
+  "clip": "N15",
+  "q": 2,
+  "k": 0,
+  "name": "visitors_on_walkway",
+  "look": "P",
+  "file": "EP02_033_N15q02_visitors_on_walkway.jpg",
+  "prompt": "Visitors on a raised walkway looking down at excavated Stone Age pillars, seen from a distance and from behind, small in the frame, their faces not visible, the walkway curving over the trench, warm afternoon light. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 34,
+  "clip": "N16",
+  "q": 6,
+  "k": 0,
+  "name": "two_pillars_at_dusk",
+  "look": "P",
+  "file": "EP02_034_N16q06_two_pillars_at_dusk.jpg",
+  "prompt": "Two T-shaped limestone pillars standing close together at dusk in an excavated enclosure, the sky deep blue above them, the stone still holding a little warm light, the ground dark, nobody there, a quiet and unresolved image. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 35,
+  "clip": "N09",
+  "q": 1,
+  "k": 0,
+  "name": "gathering_at_dusk",
+  "prompt": "A wide view at dusk of a great crowd of Stone Age people gathered around a ring of standing stones on a hilltop: hundreds of small dark figures, some standing, some seated on the ground, small fires burning between them, smoke drifting, the stones black against a deep orange sky, the plain below in shadow. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges",
+  "look": "P",
+  "file": "EP02_035_N09q01_gathering_at_dusk.jpg"
+ },
+ {
+  "n": 36,
+  "clip": "N09",
+  "q": 3,
+  "k": 0,
+  "name": "rebuilding_the_enclosure",
+  "prompt": "Neolithic people rebuilding a stone enclosure: a group hauling a T-shaped limestone pillar upright with ropes and wooden levers, others carrying baskets of soil on their backs up a ramp of earth, dust in the air, bare torsos and simple hide garments, low warm light across the works. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no readable text on any page or object, no watermark, no map, no modern objects, no modern clothing, no cars, no fences, no signposts, no face shown clearly, no real person's face, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges",
+  "look": "P",
+  "file": "EP02_036_N09q03_rebuilding_the_enclosure.jpg"
+ }
+]
