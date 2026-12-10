@@ -8,8 +8,8 @@ STATUS — overwritten every turn. Previous turns: `git log -p -- projects/anawa
 |---|---|
 | Script | 16 clips, 139 lines, 10,908 spoken chars — frozen (`node script/build.mjs` clean) |
 | Narration | N01–N16 recorded, voice-01, **867.6 s = 14:28**; aligned (`narration/align.json`, 139 lines, 1 soft flag N15 q01) |
-| Film | all 16 clips build; N05 + N06 + TITLE rendered and QC'd |
-| Plates | **10 of 36** — `shared/plates/011–020.jpg`; 26 still to generate |
+| Film | all 16 clips build; N01 + N05 + N06 + TITLE rendered and QC'd; N01–N04 complete |
+| Plates | **20 of 36** — `shared/plates/001–020.jpg`; 16 still to generate (021–036) |
 | Loudness | clip renders −16.6 LUFS → `tools/gain.txt` +2.5 dB → −14.1 LUFS at packaging |
 
 Film length once complete: 947 s of clips + 16 chapter cards (4.4 s) + TITLE 9 s + END 11 s ≈ **18 min**.
@@ -44,9 +44,22 @@ Film length once complete: 947 s of clips + 16 chapter cards (4.4 s) + TITLE 9 s
 8. `shots/prompts.json` 34 → **36 shots**: N09 had no plates at all (it is the board chapter), so
    two were added — 035 gathering at dusk, 036 rebuilding the enclosure.
 
+## Turn after that
+
+- **Plates 001–010 generated** (hook, chapters 1–3) and verified: the tell at dawn, T-pillar tops in
+  ploughed soil, the 1990s trench, the canopy at dusk, the Harran plain, flint blades, the central
+  pillar pair, the quarry face, the aerial enclosure, the bedrock socket. N01–N04 now build with no
+  missing plates; N01 (the hook, 85.7 s) is rendered and frame-checked.
+- **A graphic over a bright plate was unreadable.** The region map at N01 q2 sat on ploughed soil:
+  hairline box and 24 px labels at ~30% contrast, effectively invisible. Every code-drawn plate
+  (timeline, ladder, plan, register, strata, region) and every board that sits over a photograph now
+  gets `.fx-scrim` — a radial dark field, 0.86 at the centre fading to 0.05 at the edges — so the
+  picture stays visible around the graphic and the type reads. Verified at 20.5 s (map) and 76 s
+  (board over the canopy).
+
 ## Next
 
-1. Generate the **26 missing plates** (10 per turn — 001–010, 021–036), then
+1. Generate the **16 missing plates** (10 per turn — 021–036), then
    `PYTHONPATH=/tmp/pylibs python3 shots/ingest.py` to normalise them to ≤1920 px / q86.
 2. `node film/gen.mjs N01 … N16` then `bash tools/render.sh all` (~2.5 s per film second,
    ~40 min for the whole film).
