@@ -33,7 +33,7 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
   050, 062. Not found: 053, 055, 063 (the three Codex Forster pages).
 - 040 is an opening of Paris MS C, not the page with the note of 23 April 1490.
 - `script/ch02.mjs` written, **not recorded**: clips N21–N34 (rest of line 6, line 7, line 8 as far as Soderini's letter),
-  50 lines, 15,772 characters. Script total 34 clips, 38,722 characters, about 42 minutes. The clip numbers of `OUTLINE.md` were
+  50 lines, 15,779 characters. Script total 34 clips, 38,729 characters, about 42 minutes. The clip numbers of `OUTLINE.md` were
   moved (line 8 ends at N36; the film now runs to about N52). Fact rows for N21–N34 are in `FACT_SHEET.md`; several are from
   memory and are to be looked up before the recording.
 
