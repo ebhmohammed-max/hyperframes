@@ -1,0 +1,20 @@
+// Line helper. L(say, tag, digits) → [say, tag, cap]
+//   say    = what the voice reads (numbers and years as words)
+//   digits = { "number words": "digits" } for this line only; a key that is not in `say` is an error
+//   AUTO   = number words that are always shown as digits in the caption (years of this film), longest first
+//   A digit that touches a Tamil letter gets a hyphen in the caption ("1452ல" → "1452-ல").
+const E4 = "ஆயிரத்தி நானூத்தி ", E5 = "ஆயிரத்தி ஐநூத்தி ", E9 = "ஆயிரத்தி தொள்ளாயிரத்தி ";
+export const AUTO = {
+  [E4 + "ஐம்பத்திரெண்டு"]: "1452", [E4 + "ஐம்பத்தேழு"]: "1457", [E4 + "எழுபத்தொண்ணு"]: "1471", [E4 + "எழுபத்திரெண்டு"]: "1472",
+  [E4 + "எழுபத்திமூணு"]: "1473", [E4 + "எழுபத்தாறு"]: "1476", [E4 + "எழுபத்தெட்டு"]: "1478", [E4 + "எழுபத்தொம்பது"]: "1479",
+  [E4 + "எண்பத்தொண்ணு"]: "1481", [E4 + "எண்பத்திரெண்டு"]: "1482", [E4 + "எண்பத்திமூணு"]: "1483",
+  [E5 + "பதினெட்டு"]: "1518", [E5 + "பத்தொம்பது"]: "1519",
+};
+export const L = (say, tag = "", digits = null) => {
+  let cap = say;
+  if (digits) for (const k of Object.keys(digits)) if (!say.includes(k)) throw new Error(`"${k}" is not in: ${say}`);
+  const all = { ...AUTO, ...(digits || {}) };
+  for (const [k, v] of Object.entries(all).sort((a, b) => b[0].length - a[0].length)) if (cap.includes(k)) cap = cap.replaceAll(k, v);
+  cap = cap.replace(/(\d)(?=[\u0B80-\u0BFF])/g, "$1-");
+  return [say, tag, cap === say ? "" : cap];
+};
