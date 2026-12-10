@@ -12,7 +12,10 @@ export const FULL = () => false;
 export function buildFx({ cid, win, lead, D, pic = [] }) {
   let css = `    ${FONTS.sans}\n    ${FONTS.serif}\n    ${FONTS.oswald}\n    .fxb { position: absolute; inset: 0; }` + REG_CSS + SHEET_CSS
     + `\n    .fx-ground { position: absolute; inset: 0; background-image: linear-gradient(rgba(242,232,213,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(242,232,213,0.05) 1px, transparent 1px); background-size: 96px 96px; }`
-    + `\n    .fx-ground::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 38%, rgba(16,14,11,0) 0%, rgba(16,14,11,0.55) 62%, rgba(11,9,6,0.92) 100%); }`;
+    + `\n    .fx-ground::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 38%, rgba(16,14,11,0) 0%, rgba(16,14,11,0.55) 62%, rgba(11,9,6,0.92) 100%); }`
+    // a graphic drawn over a photograph needs its own dark field: without it a bright plate
+    // (ploughed soil, sunset canopy) swallows hairline rules and 24 px labels.
+    + `\n    .fx-scrim { position: absolute; inset: 0; background: radial-gradient(ellipse 64% 60% at 50% 46%, rgba(11,9,6,0.86) 0%, rgba(11,9,6,0.66) 52%, rgba(11,9,6,0.05) 100%); }`;
   let html = "", js = "", n = 0;
   const audio = [];
   const U = (w, i) => { const un = w.a.un; if (!un.length) return w.t0; const k = Math.min(Math.floor(i), un.length - 1), f = i - Math.floor(i); return r(lead + un[k][0] + (un[k][1] - un[k][0]) * f); };
@@ -40,7 +43,7 @@ export function buildFx({ cid, win, lead, D, pic = [] }) {
       // a board with no photograph under it sits on the case-file ground: hairline grid, vignette,
       // the film's limestone dark. Over a plate the board stays transparent so the picture shows.
       const covered = pic.some(([p0, p1]) => p0 < a1 - 0.05 && p1 > a0 + 0.05);
-      const ground = covered ? "" : `<div class="fx-ground" data-layout-ignore></div>`;
+      const ground = covered ? `<div class="fx-scrim" data-layout-ignore></div>` : `<div class="fx-ground" data-layout-ignore></div>`;
       blk(`${id}bd`, a0, a1, ground + boardHtml(`${id}bd`, { fillA: B.fillA || [], fillB: B.fillB || [], lit: B.lit ?? null, verdict: !!B.verdict }), 2);
       js += boardJs(`${id}bd`, { cells: B.cells || [], verdict: !!B.verdict }, a0 + 0.1, T);
       // a held board is not a still: a slow push keeps the frame alive without moving the type
@@ -56,7 +59,7 @@ export function buildFx({ cid, win, lead, D, pic = [] }) {
       const wEnd = win[Math.min(win.length - 1, wi + (fx.regLines || 1) - 1)];
       const a0 = t0, a1 = r(wEnd.end - 0.12);
       const g = PLATE[kind](id, args, { t0: a0, U: (i) => U(w, i) });
-      blk(`${id}pl`, a0, a1, g.html, 2);
+      blk(`${id}pl`, a0, a1, `<div class="fx-scrim" data-layout-ignore></div>` + g.html, 2);
       js += g.js; css += g.css || "";
       snd(kind === "strata" ? "impact-bass-2" : "whoosh", a0 + 0.2, 0.12);
     }
