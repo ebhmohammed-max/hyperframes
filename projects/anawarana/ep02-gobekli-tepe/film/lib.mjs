@@ -29,9 +29,15 @@ const sansW = (w) =>
 const serifW = (w) =>
   FF("AW Serif", `noto-serif-sinhala-sinhala-${w}-normal.woff2`, w, SIN) +
   FF("AW Serif", `noto-serif-sinhala-latin-${w}-normal.woff2`, w, LAT);
+// The stacks name "Noto Sans Sinhala" / "Noto Serif Sinhala" as fallbacks. hyperframes lint treats
+// a family with no @font-face as an error (a cloud renderer has no OS copy), so the same files are
+// declared again under those names: the fallback is real and the lint is clean.
+const alias = (name, file) => (w) => FF(name, file(w), w);
+const sansAlias = [400, 500, 600, 700].map(alias("Noto Sans Sinhala", (w) => `noto-sans-sinhala-sinhala-${w}-normal.woff2`)).join("\n    ");
+const serifAlias = [400, 700].map(alias("Noto Serif Sinhala", (w) => `noto-serif-sinhala-sinhala-${w}-normal.woff2`)).join("\n    ");
 export const FONTS = {
-  sans: [400, 500, 600, 700].map(sansW).join("\n    "),
-  serif: [400, 700].map(serifW).join("\n    "),
+  sans: [400, 500, 600, 700].map(sansW).join("\n    ") + "\n    " + sansAlias,
+  serif: [400, 700].map(serifW).join("\n    ") + "\n    " + serifAlias,
   oswald: FF("AW Oswald", "Oswald-VF.ttf", "200 700"),
   stack: '"AW Sans", "Noto Sans Sinhala", sans-serif',
   stackSerif: '"AW Serif", "Noto Serif Sinhala", serif',
