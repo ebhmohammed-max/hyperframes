@@ -16,3 +16,8 @@ on 1 Dec 2026, in about ten minutes; the EP23 film went the same way.
    Each answer gives `st` and `off`; the last one gives `st: "final"` and the Drive file id. `"mode":"query"` only asks how far it is.
 5. Check size and md5 with Drive `list_files`. Then clean up: `git reset --hard <sha before the pieces>`, `rm -rf relay_tmp`,
    `git push -f`, `delete_edge_function`, `git reflog expire --expire=now --all && git gc --prune=now`.
+
+6. Schema differs per project: in `ep23-drive-relay-temp` the http functions are in `extensions`; in
+   `anawarana-drive-relay` (`ecwlydlmrplgoedfbnlu`, used for EP01 and EP02) they are in **`public`** — use
+   `public.http_set_curlopt` / `public.http_post` (check `select proname from pg_proc where proname like 'http%'`).
+   EP02 (673 MB, 7 pieces, three calls of 15 s budget) went through in about 40 s of relay time.
