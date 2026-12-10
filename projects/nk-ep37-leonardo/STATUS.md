@@ -105,34 +105,57 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
 - To unpack the works zips with `tools/restore.sh`, rename them first to `EP37_B03_images_004-065.zip` and
   `EP37_B08_images_067-173.zip`; `works/src/` comes from the two `EP37_works_src_0?.zip` files.
 
+## Turn 6 (10 Dec 2026)
+
+- Narration finished: N51 (76.3 s) and N52 (54.2 s). All 52 clips are recorded: 4,112.4 s = 68 min 32 s. The script is frozen.
+- `script/align.py`: 231 lines, 0 flagged → `narration/align.json`, `narration/align_report.txt` (in git).
+- Pictures generated (10): 084 again (now an Italian town: brick, plaster, terracotta roofs), 093, 095, 096, 098, 099, 100, 101,
+  105, 106. All viewed, all usable. 58 of the 98 generated pictures are made.
+- Film code (`film/gen.mjs`), first EP37 version:
+  - line card for every chapter: "வரி n / 12" at the left, the line itself (it turns over once as it appears, as mirror
+    writing does when it is read), date, manuscript, collection, and twelve ticks (read / this one / to come). The afterword
+    card ("பிறகு") has no number. The EP36 map card is gone; `film/reg.mjs` is no longer imported.
+  - a reproduction (look W) is never cut into and never moved across: the camera only breathes 4% around the work.
+  - credit line in the lower bar while a reproduction is on screen (artist, work, collection, from the shot row; works not by
+    Leonardo carry "லியோனார்டோவின் வேலை அல்ல"; a photograph of a place does not).
+  - `shots/credits.json`: the credit for a file that is not exactly the work the shot row names (another sheet, another
+    edition, a detail, a double page). Shot rows stay as they are.
+  - evidence tags: no box, a short stroke and the words (red chalk for "அவர் கையெழுத்தில்").
+- `tools/mat.py`: the box of the work is now 1660×676 with its centre at y = 458, so that no caption is ever written over a
+  work. All mats were made again and viewed.
+- Reproductions: 24 more found and matted (092, 094, 104, 118, 121, 124, 125, 127, 129, 131, 132, 136, 137, 140, 142, 143,
+  152, 153, 154, 159, 164, 177, 180, 183). 71 of 87 have a file. Sheets differ from the shot row for 104 (1568 edition),
+  125 (RCIN 919013), 136 (RCIN 912353), 137 and 140 (a double page, not f. 1r), 152 (number not confirmed): see `works.tsv`.
+  RCIN 919027 (N40) is confirmed by the Commons file title.
+- `tools/restore.sh` now unpacks `EP37_works_src_*.zip` into `works/src/` and runs `tools/mat.py`; the two `…_works_…` mat zips
+  are no longer needed.
+- All 52 clips generate (`node film/gen.mjs Nxx`); 21 of them still miss pictures.
+
 ## Not done yet
 
-1. Script: written to the end (N52). N41–N52 can still change until they are recorded.
-2. Narration: N51 and N52 (two clips), then `script/align.py`.
-3. Pictures to generate (prompts in `shots/prompts.json`): 084 again, then 093, 095, 096, 098, 099, 100, 101, 105, 106, 107,
-   110, 113, 114, 115, 117, 119, 120, 123, 126, 128, 130, 133, 134, 135, 138, 139, 141, 144, 145, 147, 149, 156, 157, 158,
-   160, 163, 165, 168, 169, 170, 171, 172, 174, 176, 178, 179, 182, 184, 185 (49 pictures, ten a turn).
-   Reproductions to find: 40 works (list in the Turn 5 log), and better files for those marked PLACEHOLDER or
-   "low resolution" in `shots/works.tsv`.
-4. Reproductions: find 053, 055, 063 (V&A, Codex Forster) or let the line card carry those words alone; replace the weak files
-   (see `works.tsv`) with Wikimedia Commons or museum files; decide on 044 (the Vitruvian figure is nude: shown whole and
-   briefly, never in the thumbnail, unless the user says otherwise).
-5. Film code: `film/reg.mjs`, `fx.mjs`, `gen.mjs`, `title.mjs`, `end.mjs` still draw the EP36 map and pins. To write: the line
-   card ("வரி n / 12", the line, date, manuscript), the collection label for W pictures, plates (the birth note with the name
-   that is missing, the tax return line, the 1476 note, begun/not begun, the Adoration contract and account entries, a map of
-   his cities, the ten points of the letter, 7½ months against 25 years, the burial list, letter → what became of each offer),
-   `script/fx_table.mjs`.
-6. `narration/align.json` (`script/align.py`) for N01–N20; first renders; `PUBLISH.md`; row 37 in `../SERIES_LOG.md` when the
-   script is finished.
+1. Pictures to generate (40, ten a turn; prompts in `shots/prompts.json`): 107, 110, 113, 114, 115, 117, 119, 120, 123, 126,
+   128, 130, 133, 134, 135, 138, 139, 141, 144, 145, 147, 149, 156, 157, 158, 160, 163, 165, 168, 169, 170, 171, 172, 174,
+   176, 178, 179, 182, 184, 185.
+2. Reproductions without a file (16, all manuscript pages): 053, 055, 063, 074, 081, 097, 109, 116, 146, 148, 150, 155, 166,
+   167, 175, 181. If a page cannot be found: a card with the line set in type (Italian and Tamil), marked as a transcription,
+   never a drawn imitation of the page.
+3. Before publishing, every file marked PLACEHOLDER, "low resolution" or "replace" in `shots/works.tsv` is to be replaced by
+   the Wikimedia Commons or museum file; 068 and 073 must not be published as they are. 044, 091 and 092 show nude figures:
+   brief, never in the thumbnail.
+4. Film code: `film/title.mjs` and `film/end.mjs` still hold EP36 content; `film/fx.mjs` and `script/fx_table.mjs` (graphics:
+   the birth note without the mother's name, begun / not begun, the ten points of the letter, the burial list, the journey
+   of the papers); `film/reg.mjs` and `film/land50.json` are EP36 leftovers to delete once nothing reads them.
+5. Renders, the join, `PUBLISH.md` (say that some sources count more surviving pages than the 7,000 used).
+6. Checks before upload: 600 florins in December 1499 (N25), the passport wording (N27), the key of October 1503 (N29), the
+   contract of 4 May 1504 (N30); the rows marked "memory" in `FACT_SHEET.md`.
 
 ## After a wipe
 
 1. `git fetch origin arena/d486087a-hyperframes && git reset --hard FETCH_HEAD`; `bash tools/setup.sh` (as a background process).
-2. Download every file of the Drive folder into `<repo>/google_drive/`.
+2. Download every file of the Drive folder into `<repo>/google_drive/` (the two `EP37_B0x_works_…` zips can be left out).
 3. `for z in ../../google_drive/EP37_narration_*.zip; do unzip -o $z -d narration/; done`
-4. Rename `EP37_B03_works_004-065.zip` to `EP37_B03_images_004-065.zip` (the name `tools/restore.sh` looks for), then
-   `bash tools/restore.sh`. `unzip -o ../../google_drive/EP37_works_src_01.zip -d .` puts the source files of the reproductions
-   back into `works/src/` (needed only to run `tools/mat.py` again).
+4. `bash tools/restore.sh` (generated pictures from the `_images_` zips; reproductions from the `works_src` zips through
+   `tools/mat.py`; film copies in `out/img`).
 5. `node script/build.mjs && python3 shots/expand.py`.
 
 ## Drive
@@ -156,3 +179,6 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_B07_images_066-088.zip` (066 again, 071, 075, 077, 080, 083, 084, 085, 087, 088) | `1LHkIoEXWCL7Oyb8hFROCtqchMuJXCSh8` |
 | `EP37_B08_works_067-173.zip` (22 mats + `works.tsv`) | `1wa5Rw5tF-E-CWjPOPAXe5XLU1xzvCucw` |
 | `EP37_works_src_02.zip` (22 source files) | `1-sLX4HVsKrMNpmWP05tP7jLxVtYMJ8FM` |
+| `EP37_narration_N51-N52.zip` | `1gAgX_4EspYmMvvg_nO2Td7WpyWikm7S4` |
+| `EP37_B09_images_084-106.zip` (084 again, 093, 095, 096, 098, 099, 100, 101, 105, 106) | `1egMb18uFyczHxxW-osZ7pEaqeFpOJwhq` |
+| `EP37_works_src_03.zip` (24 source files) | `1gytPikWTOwDe-DCTDBnmOys-md4o5m2K` |

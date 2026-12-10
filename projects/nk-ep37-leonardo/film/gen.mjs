@@ -79,7 +79,10 @@ const PUNCH = [
 ];
 const WMOVES = [{ o: "50% 42.4%", a: [1.0, 0, 0], b: [1.04, 0, 0] }, { o: "50% 42.4%", a: [1.04, 0, 0], b: [1.0, 0, 0] }]; // centre of the mat box (tools/mat.py)
 /** Credit line of a reproduction: artist, work, collection (the shot row without its working notes). `not` = not by Leonardo. */
-const credit = (w) => {
+// shots/credits.json: the credit of a picture whose file is not exactly the work the shot row names (another sheet, another edition, a detail)
+const CREDITS = existsSync(join(ROOT, "shots/credits.json")) ? JSON.parse(readFileSync(join(ROOT, "shots/credits.json"), "utf8")) : {};
+const credit = (w0, n) => {
+  const w = CREDITS[n] ? (/^NOT by Leonardo/.test(w0) ? "NOT by Leonardo. " : "") + CREDITS[n] : w0;
   const not = /^NOT by Leonardo/.test(w) && !/^NOT by Leonardo[^.:]*[.:]\s*Photograph/.test(w); // a photograph of a place needs no such mark
   const t = w.replace(/^NOT by Leonardo[^.:]*[.:]\s*/, "").replace(/\s*\((?!attributed|Cecilia|the Vitruvian|the Mona Lisa|the Burlington|Château|Bill Gates|lunes|Benois)[^)]*\)/g, "").trim();
   return { not, t };
@@ -249,7 +252,7 @@ ${BG.html}      <div id="k-all">
     .p-cred-in { font: 500 24px/1.4 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.04em; color: rgba(246,239,220,0.82); white-space: nowrap; opacity: 0; }
     .p-cred-not { color: #e0a35a; padding-right: 14px; }`;
     runs.forEach((rn, k) => {
-      const row = SHOTS.find((x) => x.n === Number(rn.plate)), c_ = credit(row.work), n_ = [...c_.t].length, fs = n_ <= 125 ? 24 : n_ <= 150 ? 21 : 18;
+      const row = SHOTS.find((x) => x.n === Number(rn.plate)), c_ = credit(row.work, row.n), n_ = [...c_.t].length, fs = n_ <= 125 ? 24 : n_ <= 150 ? 21 : 18;
       const a0 = r(Math.max(hasCard ? CARD + 0.3 : 0.2, rn.t0 + 0.25)), a1 = r(Math.min(D - 0.1, rn.t1 - 0.1));
       if (a1 - a0 < 0.8) return;
       credHtml += `    <div id="cr${k}" class="p-cred clip" data-start="${a0}" data-duration="${r(a1 - a0)}" data-track-index="6" data-layout-allow-overflow><div id="cr${k}-in" class="p-cred-in" style="font-size: ${fs}px">${c_.not ? `<span class="p-cred-not">லியோனார்டோவின் வேலை அல்ல ·</span>` : ""}${esc(c_.t)}</div></div>\n`;
