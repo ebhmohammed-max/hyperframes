@@ -15,27 +15,51 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
 - **Pictures 001, 002, 003, 005–011 generated** and looked at on one sheet: no face, no writing that can be read (006 shows
   scribble on the book page), no fault seen. In 011 the ball hangs beside the lantern and looks smaller than 2.5 m.
 
+## Turn 2 (10 Dec 2026)
+
+- `script/ch01.mjs`: lines 4–6 begun, clips N11–N20 (the letter to Ludovico; the book and the horse; the notes for the Last
+  Supper), 46 lines, 11,022 characters. Script total: 20 clips, 22,950 characters.
+- **Narration N11–N20 recorded** (`voice-02`): 95.5, 86.5, 56.4, 79.0, 81.8, 65.0, 82.9, 53.0, 52.6, 80.0 s = 12 min 13 s.
+  N01–N20 = **25 min 24 s**. The spoken text of N11–N20 is frozen.
+- Checked on the day after recording: the Virgin of the Rocks dates and sums (N12, N13) and the horse (N17, N19). Nothing
+  spoken had to change. Three points for the edit are in `FACT_SHEET.md`: Ludovico is called "duke" before 1494 (label);
+  "no halo" is true of the Louvre panel only (keep that line on picture 034); "since ancient Rome" in N17 is a judgement.
+- `shots/shots.txt`: 40 rows added for N11–N20 (pictures 026–065: 22 generated, 18 reproductions). Total 65.
+- **Generated**: 016, 019, 020, 022, 025 (N06–N10) and 026, 031, 033, 036, 038 (N11–N14). Looked at on one sheet: no fault.
+  016 shows a small chest on a bracket rather than a box built into the wall.
+- **Reproductions**: `tools/mat.py` written (the whole work on a dark mat, never cropped into); 25 works found by image search,
+  looked at, matted: 004, 012–015, 017, 018, 021, 023, 024, 027–029, 034, 035, 037, 039, 040, 043, 044, 048, 050, 052, 062,
+  065. Pages, crops and faults are in `shots/works.tsv`. Low resolution or to replace: 004, 017, 023, 027, 034, 037, 040, 043,
+  050, 062. Not found: 053, 055, 063 (the three Codex Forster pages).
+- 040 is an opening of Paris MS C, not the page with the note of 23 April 1490.
+
 ## Not done yet
 
-1. Script: lines 4–12 and the afterword (about 38 clips, about 45,000 characters); `script/ch01.mjs` onward; add each new
-   year to AUTO in `script/d.mjs`; import the new files in `script/script.mjs`.
-2. Narration: N11 onward, ten clips a turn.
-3. Pictures: generated 016, 019, 020, 022, 025 and those of later clips; reproductions 004, 012–015, 017, 018, 021, 023, 024
-   (find with `image_search`, look at each, record the page it came from in `shots/works.tsv`, save as `out/raw/NNN.jpg`).
-   `tools/sheet.py` crops to 16:9: a tall work (a portrait, a notebook page) needs a mat, not a crop; that tool is not written.
-4. Film code: `film/reg.mjs`, `fx.mjs`, `gen.mjs`, `title.mjs`, `end.mjs` still draw the EP36 map and pins. To write: the line
+1. Script: the rest of line 6 (the Last Supper) and lines 7–12, the afterword: about 28 clips, about 34,000 characters;
+   `script/ch02.mjs` onward (next clip N21); new years into AUTO in `script/d.mjs`; import in `script/script.mjs`.
+2. Narration: N21 onward, ten clips a turn.
+3. Pictures to generate (prompts in `shots/prompts.json`): 030, 032, 041, 042, 045, 046, 047, 049, 051, 054, 056, 057, 058,
+   059, 060, 061, 064, then those of later clips.
+4. Reproductions: find 053, 055, 063 (V&A, Codex Forster) or let the line card carry those words alone; replace the weak files
+   (see `works.tsv`) with Wikimedia Commons or museum files; decide on 044 (the Vitruvian figure is nude: shown whole and
+   briefly, never in the thumbnail, unless the user says otherwise).
+5. Film code: `film/reg.mjs`, `fx.mjs`, `gen.mjs`, `title.mjs`, `end.mjs` still draw the EP36 map and pins. To write: the line
    card ("வரி n / 12", the line, date, manuscript), the collection label for W pictures, plates (the birth note with the name
    that is missing, the tax return line, the 1476 note, begun/not begun, the Adoration contract and account entries, a map of
-   his cities, the ten points of the letter, a timeline of commissions), `script/fx_table.mjs`.
-5. `narration/align.json` (`script/align.py`) for N01–N10; first renders; `PUBLISH.md`; row 37 in `../SERIES_LOG.md` when the
+   his cities, the ten points of the letter, 7½ months against 25 years, the burial list, letter → what became of each offer),
+   `script/fx_table.mjs`.
+6. `narration/align.json` (`script/align.py`) for N01–N20; first renders; `PUBLISH.md`; row 37 in `../SERIES_LOG.md` when the
    script is finished.
 
 ## After a wipe
 
 1. `git fetch origin arena/d486087a-hyperframes && git reset --hard FETCH_HEAD`; `bash tools/setup.sh` (as a background process).
-2. Download from the Drive folder into `<repo>/google_drive/`: every `EP37_narration_*.zip`, every `EP37_B*_images_*.zip`.
-3. `unzip -o ../../google_drive/EP37_narration_N01-N10.zip -d narration/`; `bash tools/restore.sh`.
-4. `node script/build.mjs && python3 shots/expand.py`.
+2. Download every file of the Drive folder into `<repo>/google_drive/`.
+3. `for z in ../../google_drive/EP37_narration_*.zip; do unzip -o $z -d narration/; done`
+4. Rename `EP37_B03_works_004-065.zip` to `EP37_B03_images_004-065.zip` (the name `tools/restore.sh` looks for), then
+   `bash tools/restore.sh`. `unzip -o ../../google_drive/EP37_works_src_01.zip -d .` puts the source files of the reproductions
+   back into `works/src/` (needed only to run `tools/mat.py` again).
+5. `node script/build.mjs && python3 shots/expand.py`.
 
 ## Drive
 
@@ -45,3 +69,7 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 |---|---|
 | `EP37_narration_N01-N10.zip` | `1EimG8ZU0oSe4eDw-K3rY3ju6dpZ5VsE-` |
 | `EP37_B01_images_001-011.zip` (001–003, 005–011) | `1FeP2EjMluLrZKIVXSNJRnnmkCtnxXKah` |
+| `EP37_narration_N11-N20.zip` | `1lD64aRPlfAlNQ1qIIwDGMvI9qGSZ5ho6` |
+| `EP37_B02_images_012-038.zip` (016, 019, 020, 022, 025, 026, 031, 033, 036, 038) | `1R68axxYnr_3VFZ2CYE6SG_b0d7ZKpWhN` |
+| `EP37_B03_works_004-065.zip` (the 25 matted reproductions and `works.tsv`) | `1nuUiS9EPWUC3Xiihuh3qaE4KQdkWMOpj` |
+| `EP37_works_src_01.zip` (the files as found, for `tools/mat.py`) | `1hfxjlksigjfeebeCmVzP2PL6kijcUfXK` |

@@ -16,3 +16,6 @@ shared/vo
 film/N[0-9][0-9]/
 film/TITLE/
 film/END/
+
+# source files of the reproductions (tools/mat.py); kept in the EP37_works_src zip on Drive
+works/src/

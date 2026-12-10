@@ -64,3 +64,65 @@ transcription and put into spoken Tamil, shortened. The label on screen says so 
 | N10 | entries of 1481: firewood for painting the clock, grain on account, 28 September a barrel of red wine: the last entry | Nicholl | — |
 | N10 | Adoration about 2.5 m square, underdrawing only; St Jerome unfinished | W | — |
 | N10 | 1481: leading Florentine painters called to the Sistine Chapel; he was not among them | general (Botticelli, Ghirlandaio, Rosselli, Perugino) | from memory; Perugino was Umbrian, hence "some of Florence's leading painters" |
+
+## Clip by clip (recorded 10 Dec 2026, second sitting: N11–N20)
+
+Sources named below: **N** = Nicholl, *The Flights of the Mind* (chapters "The Virgin of the Rocks", "The Sforza Horse", read
+in search extracts on 10 Dec); **W** = Wikipedia ("Virgin of the Rocks", "Leonardo's horse", "Leonardo da Vinci"); **R** =
+Richter, *Literary Works*; **Z** = F. Zöllner, as excerpted by Artnet News (2018). "memory" = written from memory of the
+standard books and not looked up again on the day.
+
+| Clip | Statement | Source | Doubt |
+|---|---|---|---|
+| N11 | Milan much larger than Florence; ruled by Ludovico Sforza; his father a mercenary captain who became duke | W; general | Ludovico was regent for his nephew until 1494 and duke only from then. The narration says "the one who runs it" here but calls him "the duke" from N13 on. **A known simplification**: the label on screen in N13–N17 should read "Ludovico Sforza, regent (duke from 1494)" |
+| N11 | the letter draft: not in his mirror hand, written out by someone else; ten numbered paragraphs; bridges, draining moats, destroying any fortress not built on rock, bombards that throw small stones like hail, silent tunnels even under rivers, covered wagons, guns, catapults, ships; tenth: architecture, moving water, sculpture in marble, bronze and clay; "in painting I can do everything that can be done, as well as any other" | Codex Atlanticus f. 1082r; R 1340; W | the points are shortened and the order of the draft (which was renumbered on the sheet) is simplified; "seven, eight, nine: guns, catapults, a ship for sea fights" compresses three paragraphs |
+| N11 | no evidence that he had built any of these weapons by then | N; general judgement of the biographers | a negative statement: "no evidence", not "he had not" |
+| N12 | the letter ends by offering the bronze horse in memory of the father, and a trial "in your park" | same letter | — |
+| N12 | later writers: sent by Lorenzo de' Medici with a silver lyre shaped like a horse's skull, which he made and played | Anonimo Gaddiano; Vasari | told as a later account ("another story"), label V |
+| N12 | not known whether the letter was sent; in Milan by about 1482; seventeen years there | N; W | the year of arrival is given as 1481, 1482 or 1483 → "about 1482" |
+| N12 | first Milan document: contract of 25 April 1483 with the Confraternity of the Immaculate Conception; Leonardo ("master") and the brothers de Predis; 800 lire; due 8 December | N ("the earliest record of Leonardo's presence in Milan"); W | checked 10 Dec |
+| N12 | the picture: a dark cave of rocks, Mary, two children, an angel; no gold ground; "no halo above the heads" | the Louvre panel | true of the Louvre version; **the London version has halos** (added later, it is thought). The line is spoken over the Louvre panel (034); the edit must not put it over 035 |
+| N13 | the painters' petition: the 800 lire went on the frame; a separate price for the centre panel; the confraternity offered 100 lire | N (about 1492; they asked 1,200 lire) | W says the petition claimed "the centrepiece had cost the whole 800"; N says the work on the frame. The narration follows N |
+| N13 | two versions, Louvre and National Gallery; many scholars think the first was given or sold elsewhere and the second painted for the confraternity | N; W | told as what "many researchers think" |
+| N13 | 1506: the arbitrators find the picture unfinished; set in place in August 1508; last payment in October | W (27 April 1506; 18 August 1508; 23 October 1508) | checked 10 Dec |
+| N13 | "seven and a half months" in the contract, twenty-five years in the event | 25 April to 8 December 1483; 1483 to 1508 | W says "seven months", N "less than eight" |
+| N14 | plague in Milan 1484–85; thousands dead | memory (the usual figure is about 50,000, a third of the city) | the figure is not said; "thousands" |
+| N14 | the city on two levels; street as wide as the houses are high; light and air | Paris MS B ff. 16r, 36r and others; R 741–746 | memory; shortened |
+| N14 | court festivals: a half-dome with turning planets, actors dressed as planets coming down to sing: the "Feast of Paradise" | Festa del Paradiso, 13 January 1490, for the wedding of Gian Galeazzo Sforza and Isabella of Aragon (Bellincioni's text) | memory; the date is not said in the narration |
+| N14 | Cecilia Gallerani, the young mistress of Ludovico; body one way, head the other; the ermine | Lady with an Ermine, Kraków | "as if someone had just come into the room" is description, label F should read as such |
+| N15 | 23 April 1490: "I began this book and began the horse again" | Paris MS C f. 15v; R 720; N | checked earlier |
+| N15 | he began to keep notes steadily only after thirty; MS C is on light and shadow | W; N | — |
+| N15 | the to-do list: measure Milan and its suburbs; ask the arithmetic master how to square a triangle; ask Benedetto Portinari how they go on the ice in Flanders; find a master of hydraulics for locks, canals and mills | Codex Atlanticus (R 1448), **through secondary pages quoting Isaacson** | weak source for the exact wording; the list is dated "about 1489–95" by different writers → "in those years" |
+| N15 | he began to teach himself Latin after thirty-five; pages of words in a notebook | Codex Trivulzianus; Paris MSS H and I (grammar) | the Trivulzianus lists are mostly learned Italian words taken from Latin, copied from printed books, not a Latin vocabulary as such. **"wrote out words page after page" is right; "Latin words" would overstate**: the narration says only "words" |
+| N15 | the Vitruvian sheet: a man in a circle and a square; arm span equals height; after Vitruvius; in Venice | Gallerie dell'Accademia; W | "about 1490" → "in the same years" |
+| N16 | 22 July 1490: Giacomo came to live with me, aged ten; shirts, hose and jerkin; the money (4 lire) stolen from the purse; "thief, liar, obstinate, glutton"; the supper: ate for two, did mischief for four, broke three cruets, spilled the wine; 7 September, a silverpoint stolen from another pupil; then another | Paris MS C f. 15v; R 1458 | shortened; checked earlier against R |
+| N16 | named Salaì, "little devil"; stayed nearly thirty years | W; N | 1490 to 1518–19 |
+| N16 | "one of the longest entries he wrote about any one person" | memory (the biographers' remark) | a judgement; said as "one of" |
+| N17 | the monument: Francesco Sforza on horseback, bronze, the horse alone about seven metres | W ("approached 8 m"); Z ("over seven metres"); 12 braccia ≈ 7.2 m | — |
+| N17 | "since ancient Rome nobody in western Europe had cast a bronze so large" | memory; general | **a judgement, not looked up**; no surviving ancient bronze is that large either. Safer wording for the label: "larger than any bronze horse then known" |
+| N17 | 1489: the Florentine envoy writes to Lorenzo de' Medici that Ludovico has given the work to Leonardo but is not confident he can do it, and asks for one or two masters | Pietro Alamanni, 22 July 1489 (N; Z) | checked 10 Dec |
+| N17 | he measures horses in the stables | Windsor sheets of measured horses | — |
+| N17 | 1493: full-size clay model shown in November at a Sforza wedding; court poets praised it | wedding of Bianca Maria Sforza and Maximilian, 30 November 1493 (N; W; Z) | checked 10 Dec |
+| N17 | casting in one pour from several furnaces; iron frames for the mould; 20 December: "I have decided to cast the horse without the tail and lying on its side" | Codex Madrid II ff. 141–157 (f. 151v for the note) | the folio of the note is from memory; Z connects the decision with ground water in the pit, which the narration does not mention |
+| N18 | "Caterina came on 16 July 1493", the date written twice | Codex Forster III f. 88r; R 1384 | — |
+| N18 | Caterina was his mother's name; she would have been about sixty; most scholars think it was she; some think a servant | N; W | her year of birth is given between 1427 and 1436 → "about sixty" |
+| N18 | the list "expenses of Caterina's burial": wax, bier, four priests and four clerks, bell, gravediggers, doctor, sugar and candles | Codex Forster II f. 64v; R 1522 | items shortened; the sums are not said. "Too much for a servant, too little for a mother" is the biographers' remark, label O |
+| N19 | 1494: the French king crosses the Alps; in November the bronze set aside for the horse goes to Ferrara and becomes cannon | W; Grierson 1959 (abstract); N | to Ercole d'Este, Ludovico's father-in-law. "There it became cannon" is the purpose stated; which guns were cast from it is not documented |
+| N19 | draft letter to Ludovico some years later: "of the horse I say nothing, because I know the times" | Codex Atlanticus f. 914r (old 335v-a); R 1345 | memory for the folio; "fifteen years after the first letter" counts from about 1482 to about 1497 |
+| N20 | Santa Maria delle Grazie, meant by Ludovico as the burial church of his family; the end wall of the refectory, about 4.5 by 9 m | W "The Last Supper (Leonardo)" (460 × 880 cm) | — |
+| N20 | the older way: thirteen in a row, calm, Judas alone on the near side | e.g. Castagno (Sant'Apollonia), Ghirlandaio (Ognissanti, 1480) | "usually"; not every earlier Last Supper does this |
+| N20 | his written notes: one who was drinking sets down the cup and turns his head to the speaker; another twists his fingers together and turns with a frown to his neighbour; another shows his palms and lifts his shoulders to his ears, mouth open in wonder; another whispers, the listener leans to him with a knife in one hand and a half-cut loaf in the other; another, turning, knocks over a cup | Codex Forster II ff. 62v–63r; R 665–666 | shortened and joined from the two notes; checked earlier |
+| N20 | "One of you will betray me" | Matthew 26:21; the usual reading of the painting | whether he painted this moment or the moment of the bread and wine is discussed; the narration takes the usual reading |
+
+## Reproductions and rights (look W)
+
+- Leonardo died in 1519; Ghirlandaio in 1494. The works themselves are in the public domain everywhere.
+- A plain photograph of a flat old work has no copyright of its own in the United States and, since 2021, in the EU; some
+  museums and picture agencies still claim one (the Royal Collection Trust does for the Windsor drawings).
+- The files used so far came from an image search and from whatever page the search found (print shops, blogs, news sites,
+  Wikimedia Commons). Each page is recorded in `shots/works.tsv`. **Before the film is published every W file should be
+  replaced by the Wikimedia Commons file or the museum's own open-access file of the same work**, and the list in
+  `PUBLISH.md` should name the collection for each. Rows marked LOW RESOLUTION or REPLACE in `works.tsv` come first.
+- A photograph that shows more than the flat work (a frame, a wall, an open book) is a photograph with its own author: 023
+  (press photograph, cut down to the painted surface), 062 (a wall painting in its room). Both are marked for replacement.
+- On screen every W picture carries the artist, the title and the collection.
