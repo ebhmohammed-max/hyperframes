@@ -1,8 +1,10 @@
 #!/bin/bash
 # Join every rendered clip, in film order, into one file: out/final/EP37_Leonardo_FULL_1080p.mp4
-#   bash tools/join.sh            (needs all 10 clips in out/renders/: N01, TITLE, N02 … N08, END; the title follows the opening)
-# The picture is not encoded again (stream copy). The sound gets ONE gain for the whole film (tools/gain.txt, dB; measured for
-# this film on 8 Dec 2026: the clips sat at about -17 LUFS, +3.0 dB with the limiter gave -14.0, true peak -1.6 dBFS) and a peak limiter, then AAC 192k.
+#   bash tools/join.sh            (needs all 54 clips in out/renders/: N01, TITLE, N02 … N52, END; the title follows the opening)
+# The picture is not encoded again (stream copy). The sound gets ONE gain for the whole film (tools/gain.txt, dB) and a peak
+# limiter, then AAC 192k. Measured on 10 Dec 2026 on N02, N06 and N10: -16.5 LUFS, peak -1.5 dBFS, so the gain is +2.5 dB for
+# about -14 LUFS. Measure the joined file again (ffmpeg -af ebur128=peak=true) and correct gain.txt if it is off by 0.5 or more.
+# The result is about 2.3 GB; it takes a few minutes and needs that much free disk.
 set -e
 . /tmp/hfenv.sh
 cd "$(dirname "$0")/.."
