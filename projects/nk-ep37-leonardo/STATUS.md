@@ -37,13 +37,27 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
   moved (line 8 ends at N36; the film now runs to about N52). Fact rows for N21–N34 are in `FACT_SHEET.md`; several are from
   memory and are to be looked up before the recording.
 
+## Turn 3 (10 Dec 2026)
+
+- Looked up before recording: the Last Supper witnesses (de Beatis 1517, Vasari), the cover of MS L, the Borgia notebook,
+  Venice and the diving note, the Arno. Two lines changed in `script/ch02.mjs` before they were spoken: N26 (Venice: a sluice
+  dam on a border river, not a flooded valley) and N28 ("Where is Valentino?" is on another sheet, not in the pocket book).
+- **Narration N21–N30 recorded** (`voice-02`): 74.5, 91.9, 70.8, 82.5, 87.7, 60.5, 79.1, 89.6, 90.0, 62.6 s = 13 min 9 s.
+  N01–N30 = **38 min 33 s**. The spoken text of N21–N30 is frozen. Still from memory in what was spoken: 600 florins in
+  December 1499 (N25), the passport wording of 18 Aug 1502 (N27), the key of October 1503 (N29), the contract of 4 May 1504
+  (N30). All four are standard in the biographies; look them up once more before the upload.
+- **Generated**: 030, 032, 041, 042, 045, 046, 047, 049, 051, 054 (N11–N18). Looked at on one sheet: no fault that needs a
+  remake. 046: the spilled wine is dark on the cloth; keep the shot short and after the word "wine". 051: the man who
+  measures is crouching in profile, small; no face is clear.
+- Script total 34 clips, 143 lines, 38,771 characters.
+
 ## Not done yet
 
 1. Script: the end of line 8 (the portrait begun in 1503: N35–N36), lines 9–12, the afterword: about 18 clips, about 22,000
    characters; `script/ch03.mjs` onward (next clip N35); new years into AUTO in `script/d.mjs`; import in `script/script.mjs`.
-2. Narration: N21–N30 next (text written), then N31 onward, ten clips a turn. Shot rows for N21–N34 are not written.
-3. Pictures to generate (prompts in `shots/prompts.json`): 030, 032, 041, 042, 045, 046, 047, 049, 051, 054, 056, 057, 058,
-   059, 060, 061, 064, then those of later clips.
+2. Narration: N31–N34 next (text written; look up the "memory" rows first), then N35 onward, ten clips a turn. Shot rows
+   for N21–N34 are not written.
+3. Pictures to generate (prompts in `shots/prompts.json`): 056, 057, 058, 059, 060, 061, 064, then those of later clips.
 4. Reproductions: find 053, 055, 063 (V&A, Codex Forster) or let the line card carry those words alone; replace the weak files
    (see `works.tsv`) with Wikimedia Commons or museum files; decide on 044 (the Vitruvian figure is nude: shown whole and
    briefly, never in the thumbnail, unless the user says otherwise).
@@ -77,3 +91,5 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_B02_images_012-038.zip` (016, 019, 020, 022, 025, 026, 031, 033, 036, 038) | `1R68axxYnr_3VFZ2CYE6SG_b0d7ZKpWhN` |
 | `EP37_B03_works_004-065.zip` (the 25 matted reproductions and `works.tsv`) | `1nuUiS9EPWUC3Xiihuh3qaE4KQdkWMOpj` |
 | `EP37_works_src_01.zip` (the files as found, for `tools/mat.py`) | `1hfxjlksigjfeebeCmVzP2PL6kijcUfXK` |
+| `EP37_narration_N21-N30.zip` | `1sy2EhwvPk7kp3ToFIzVMEEzAAsgFX2Z7` |
+| `EP37_B04_images_030-054.zip` (030, 032, 041, 042, 045, 046, 047, 049, 051, 054) | `1NHYVoxeBt9MdMkF6oxe9FQLu4xvM81i4` |
