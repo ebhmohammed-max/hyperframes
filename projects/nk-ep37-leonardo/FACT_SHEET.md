@@ -114,7 +114,7 @@ standard books and not looked up again on the day.
 | N20 | his written notes: one who was drinking sets down the cup and turns his head to the speaker; another twists his fingers together and turns with a frown to his neighbour; another shows his palms and lifts his shoulders to his ears, mouth open in wonder; another whispers, the listener leans to him with a knife in one hand and a half-cut loaf in the other; another, turning, knocks over a cup | Codex Forster II ff. 62v–63r; R 665–666 | shortened and joined from the two notes; checked earlier |
 | N20 | "One of you will betray me" | Matthew 26:21; the usual reading of the painting | whether he painted this moment or the moment of the bread and wine is discussed; the narration takes the usual reading |
 
-## Clip by clip (written 10 Dec 2026; N21–N30 recorded and frozen, N31–N34 not recorded)
+## Clip by clip (written 10 Dec 2026; N21–N34 recorded and frozen)
 
 Checked by search on the day: Bandello and his uncle the prior, the letter of 29 June 1497, Pacioli's dedication of February
 1498, the hole at Christ's right temple (N; W), the 1501 letter about the clay horse. The rest is from `RESEARCH_NOTES.md` and
@@ -162,13 +162,16 @@ from memory of the standard books; **read this table before recording and look u
 | N34 | May 1506: three months' leave for Milan, 150 florins' penalty; October: the head of the government: "he has not behaved as he should towards this republic; he has taken a good sum of money and made a small beginning of a great work" | agreement of 30 May 1506; Piero Soderini, 9 Oct 1506 | memory for both dates |
 | N34 | Michelangelo called to Rome; the centre group stayed on the wall for years and was copied; about sixty years later Vasari repainted the hall; whether anything is left underneath is not known | W; Seracini's search stopped in 2012 | "about sixty" = 1505 to the 1560s |
 
-## Clip by clip (written 10 Dec 2026, NOT recorded yet: N35–N43)
+## Clip by clip (written 10 Dec 2026: N35–N43; N35–N40 recorded and frozen, N41–N43 not recorded)
 
 "Looked up" = checked by search on 10 Dec; "memory" = to look up before the clip is recorded.
 
 | Clip | What is said | Source | Note |
 |---|---|---|---|
 | N35 | October 1503: a chancery clerk's note in the margin of a printed book, beside the passage on a painter who finished only the head and bust: "Leonardo da Vinci does this in all his pictures, like the head of Lisa del Giocondo"; found in 2005 in a German university library | Agostino Vespucci, in Cicero, *Epistulae ad familiares* (Bologna 1477), Heidelberg University Library; found by Armin Schlechter | looked up. The note also names "Anne, the mother of the Virgin" and the council hall; shortened |
+| N32 | (changed before recording) "his father's property went to the children born in wedlock; Leonardo got nothing" | Nicholl, "A Death and a Journey" | the draft said Ser Piero left no will; sources differ on whether there was a will, so the sentence was removed. Uncle Francesco's will 12 Aug 1504, death 1507, the lawsuit: looked up |
+| N34 | leave of 30 May 1506, three months, 150 florins; Soderini's letter of 9 Oct 1506 | Nicholl, "The Governor" | looked up; wording matches |
+| N36 | (changed before recording) "he kept it with him until his last years" | de Beatis saw it at Cloux in 1517 | the draft said "until he died"; where the panel was in 1519 is disputed (Salaì's inventory of 1525) |
 | N35 | Lisa, wife of a Florentine silk merchant, 24 years old; "Mona" = madam; no contract and no payment record survive | Lisa Gherardini, born June 1479; Francesco del Giocondo | memory (standard) |
 | N35 | Vasari: four years' work, left unfinished; Vasari never saw it | Vasari 1550 | label V |
 | N35 | never delivered; he took it with him (Milan, Rome, France); he went on adding thin layers for years | scholarly consensus; de Beatis 1517 saw "a certain Florentine lady" at Cloux; technical studies | "what scholars accept", said so in the line |
@@ -206,6 +209,46 @@ from memory of the standard books; **read this table before recording and look u
 | N43 | 22 March 1508: "a collection without order, drawn from many papers… hoping to arrange them later, each in its place" | Codex Arundel f. 1r | checked in the third pass. He was 55 |
 | N43 | books on painting, water, flight and the body promised in many places; none put in order | the notebooks | label O |
 | N43 | 1512: the French leave Milan, the old duke's son returns; he is sixty | Massimiliano Sforza, December 1512 | memory |
+
+## Clip by clip (written 10 Dec 2026, NOT recorded yet: N44–N52)
+
+| Clip | What is said | Source | Note |
+|---|---|---|---|
+| N44 | the line: "I left Milan for Rome on 24 September 1513, with Giovan, Francesco de' Melzi, Salaì, Lorenzo and il Fanfoia" | Paris MS E f. 1r | checked in the third pass |
+| N44 | Leo X (a Medici, son of Lorenzo) elected that year; his brother Giuliano gives him rooms in the Belvedere and a monthly wage | Vatican building list of 1 Dec 1513; account "A Ldo da Vinci per sua provisione d. XXXIII" (Richter) | looked up (Nicholl, "At the Belvedere") |
+| N44 | Michelangelo's ceiling finished a year before; Raphael, 30, painting the pope's rooms; no large papal commission for Leonardo | Sistine ceiling Oct 1512; Raphael born 1483 | memory (standard) |
+| N44 | Vasari: the pope gave him a picture; he began by distilling oils and herbs for the varnish; "this man will never do anything, for he thinks of the end before the beginning" | Vasari | label V |
+| N45 | burning mirrors; pages of geometry; "finished on 7 July at the 23rd hour at the Belvedere" (1514): a geometry problem | Codex Atlanticus | looked up (Nicholl) |
+| N45 | Vasari: the lizard with wings of scales, eyes, horns and a beard, kept in a box | Vasari | label V |
+| N45 | draft letter to Giuliano: the German assistant who would not work and went shooting birds in the ruins with the guard; the German mirror-maker who watched and talked; "he hindered me in anatomy, blaming it before the Pope and at the hospital" | Codex Atlanticus, 1515 (Richter 1351–1353) | looked up; shortened |
+| N45 | "more than twenty-five years of anatomy stopped at a mirror-maker's complaint; no record of a dissection after it" | 1489 to 1515 | label O |
+| N45 | "li medici mi crearono e distrussono": the Medici, or the physicians; he was ill in those months; nobody knows which he meant | Codex Atlanticus, about 1515 | looked up (Nicholl reads it as "physicians"); the film leaves it open |
+| N46 | the Deluge drawings: more than ten sheets in black chalk | Windsor, about 1515–18 | "nobody asked for them" is label O |
+| N46 | the line of 9 January 1515: "The Magnifico Giuliano left Rome at dawn to marry a wife in Savoy; and on the same day occurred the death of the King of France" | Paris MS G | looked up. Louis XII died on 1 January; the film says "some days earlier" |
+| N46 | Giuliano died the next year | 17 March 1516 | — |
+| N46 | Francis I, 20; at a feast of welcome a mechanical lion walked, stopped and opened its breast to show lilies; "a later writer says Leonardo made it" | Lyon, 12 July 1515; G. P. Lomazzo | looked up; label V. Leonardo was not there |
+| N46 | autumn 1516, aged 64, over the Alps with the notebooks and some paintings, with Melzi and Salaì; never returns | Nicholl | — |
+| N47 | Cloux, within walking distance of the castle of Amboise; the royal accounts: 2,000 gold écus for two years, Melzi 400 a year, Salaì 100; "first painter, engineer and architect of the king" | Archives nationales (accounts); looked up | "nobody asked him to finish anything" is label O |
+| N47 | the king's words, reported more than twenty years later by a sculptor | Benvenuto Cellini | label V |
+| N47 | 10 October 1517: the cardinal's secretary, the same who wrote that the wall in Milan was beginning to spoil: "an old man of more than seventy"; three pictures (a Florentine lady, a young St John, the Madonna and Child on St Anne's lap); "a paralysis in the right hand"; "an infinity of volumes, in the vernacular, which if brought to light will be useful and delightful" | Antonio de Beatis, diary | checked in the third pass. He was 65; the palsy was in the right hand and he wrote with the left |
+| N48 | plans for a new palace town with canals, not built; June 1518: a night feast in the garden of Cloux, a sky of blue cloth with planets and stars, a new form of a feast he made in Milan 28 years before | Romorantin; 19 June 1518 (Galeazzo Visconti's letter); Festa del Paradiso, 13 Jan 1490 | memory for the blue cloth |
+| N48 | the last dated line: "24 June 1518, St John's day, at Amboise, in the palace of Cloux" | Codex Atlanticus f. 673r | looked up (one page says it mentions Romorantin) |
+| N48 | the soup page: geometry, triangles, a proof that breaks off: "etcetera, because the soup is getting cold" | Codex Arundel f. 245r | checked in the third pass |
+| N48 | "the sheet does not say who called him"; the will names a serving woman, Maturina: a cloak of good black cloth lined with fur, and two ducats | will, 23 April 1519 | looked up. The film does not say she called him |
+| N49 | the will: "considering the certainty of death and the uncertainty of its hour"; Melzi: all books, instruments and pictures; Salaì and another servant: half each of the vineyard at Milan (the one Ludovico gave); the brothers in Florence: 400 gold coins at the hospital; sixty poor men with sixty tapers, to be paid | will, 23 April 1519 (Richter 1566) | looked up. "the same brothers who sued him" |
+| N49 | died 2 May, aged 67 | — | — |
+| N49 | Vasari: the king held his head; Vasari is the only source; a royal order dated the next day was issued two days' ride away; whether the king had to be there for it is unsettled | edict of Saint-Germain-en-Laye, 3 May 1519 ("Par le Roy", unsigned) | looked up (Nicholl, "The Great Sea") |
+| N49 | Melzi to the brothers a month later: "he was like the best of fathers to me… as long as I have breath I shall feel this grief… the loss of such a man is mourned by all, for nature cannot make another"; no word of the king | letter of 1 June 1519 | looked up |
+| N49 | the phrase written again and again when trying a pen: "tell me if anything was ever done" | "dimmi se mai fu fatta cosa alcuna", many sheets | secondary source only (see RESEARCH_NOTES) |
+| N50 | Melzi kept the papers fifty years near Milan, showed them, compiled the book on painting; printed 130 years after Leonardo's death | Vaprio d'Adda; Codex Urbinas; Paris 1651 | — |
+| N50 | Melzi's son took no interest; a tutor carried off thirteen notebooks; the sculptor of the king of Spain took the notebooks apart, cut sheets and pasted them by subject into large albums | Orazio Melzi; Lelio Gavardi, 1587; Pompeo Leoni | W |
+| N50 | where they are: Milan, Paris (taken by Napoleon), London, Windsor, Turin, Madrid; one notebook privately owned, bought at auction in 1994 | Codex Leicester | — |
+| N50 | 1960s: two notebooks found in the National Library at Madrid, shelved under a wrong number; about 700 pages; one holds the plan for casting the horse | Madrid Codices I and II (192 and 157 leaves) | sources give 1965 or 1966 for the find, 1967 for the announcement, so "in the 1960s" |
+| N50 | more than 7,000 pages survive; one scholar's estimate of the loss: three quarters | Reti 1967 | W gives a higher count of surviving pages: say so in `PUBLISH.md` |
+| N51 | fewer than 25 paintings generally accepted; no sure sculpture, no building | W | — |
+| N51 | the church of his burial pulled down after the Revolution; 1863 a dig, a skeleton, stone pieces with letters of his name; the bones now in a chapel of the castle; the plaque says they are presumed to be his | Saint-Florentin; Arsène Houssaye; chapel of Saint-Hubert | W |
+| N51–N52 | the twelve lines are beginnings, not completions; the boy without Latin who lists questions; he did not change the course of science, he changed painting with a handful of pictures; the papers as forty years of daily looking | — | label O. "forty years": the surviving notebooks run from the late 1470s to 1518 |
+| N52 | the soup page is in the British Library, London, Arundel MS 263, f. 245 | British Library | closing FACT |
 
 ## Reproductions and rights (look W)
 

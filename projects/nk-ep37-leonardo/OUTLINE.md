@@ -26,7 +26,7 @@ years between are uneven) and EP27 (police file on the theft of 1911).
 - Standing limits: no first-person narration as Leonardo (his lines are quoted as documents, introduced as "he wrote"); no generated
   face of a real person; his own works are shown as reproductions with the holding collection named on screen.
 
-## Chapters (target about 48 clips, about 57,000 characters, 62–68 minutes)
+## Chapters (as written: 52 clips, 62,002 characters, about 67 minutes of voice)
 
 | # | Line (date, manuscript) | What the chapter tells | Clips |
 |---|---|---|---|

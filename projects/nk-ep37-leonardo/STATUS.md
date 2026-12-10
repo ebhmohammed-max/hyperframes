@@ -57,13 +57,26 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
 - Script total 43 clips, 187 lines, about 50,560 characters, about 55 minutes of voice. Left to write: lines 11 and 12 and
   the afterword (N44–N52).
 
+## Turn 4 (10 Dec 2026)
+
+- Looked up before recording: Ser Piero's estate and the uncle's will, the leave of 30 May 1506 and Soderini's letter. Two
+  sentences softened before they were spoken: N32 (no claim that Ser Piero left no will) and N36 ("until his last years", not
+  "until he died").
+- **Narration N31–N40 recorded** (`voice-02`): 44.8, 88.7, 64.1, 63.1, 73.8, 74.1, 59.4, 97.4, 100.8, 89.8 s = 12 min 36 s.
+  N01–N40 = **51 min 9 s**. The spoken text of N31–N40 is frozen.
+- **Generated**: 056, 057, 058, 059, 060, 061, 064 (N18–N20): all 37 generated pictures of N01–N20 now exist. Looked at on one
+  sheet. 059: the wrapped shape reads about four metres against the two men, not seven; 064: the spilled wine is a bright red
+  splash on white cloth (keep it short, or make it again darker). No other fault.
+- **`script/ch04.mjs` written: the script is complete.** Clips N44–N52 (line 11 Rome, line 12 the soup page, the afterword),
+  44 lines, 11,433 characters. Looked up before writing: the Roman notes (7 July, the draft letter, "li medici"), the note of
+  9 January 1515, the lion, the will, the edict of Saint-Germain, Melzi's letter. **Script total: 52 clips, 231 lines, 62,002
+  characters, 7,669 words, about 67 minutes of voice.** Row 37 added to `../SERIES_LOG.md` (opening LIFE, closing FACT).
+
 ## Not done yet
 
-1. Script: lines 11 and 12 and the afterword: nine clips (N44–N52), about 11,000 characters; `script/ch04.mjs`; new years
-   into AUTO in `script/d.mjs`; import in `script/script.mjs`.
-2. Narration: N31–N40 next (text written; look up the "memory" rows first), then N41 onward, ten clips a turn. Shot rows
-   for N21–N43 are not written.
-3. Pictures to generate (prompts in `shots/prompts.json`): 056, 057, 058, 059, 060, 061, 064, then those of later clips.
+1. Script: written to the end (N52). N41–N52 can still change until they are recorded.
+2. Narration: N41–N50 next, then N51–N52 (look up the "memory" rows first). Shot rows for N21–N52 are not written.
+3. Pictures: all generated pictures of N01–N20 are made. Next: those of N21 onward, once their shot rows exist.
 4. Reproductions: find 053, 055, 063 (V&A, Codex Forster) or let the line card carry those words alone; replace the weak files
    (see `works.tsv`) with Wikimedia Commons or museum files; decide on 044 (the Vitruvian figure is nude: shown whole and
    briefly, never in the thumbnail, unless the user says otherwise).
@@ -99,3 +112,5 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_works_src_01.zip` (the files as found, for `tools/mat.py`) | `1hfxjlksigjfeebeCmVzP2PL6kijcUfXK` |
 | `EP37_narration_N21-N30.zip` | `1sy2EhwvPk7kp3ToFIzVMEEzAAsgFX2Z7` |
 | `EP37_B04_images_030-054.zip` (030, 032, 041, 042, 045, 046, 047, 049, 051, 054) | `1NHYVoxeBt9MdMkF6oxe9FQLu4xvM81i4` |
+| `EP37_narration_N31-N40.zip` | `1EqGKsMhwNv_PrFDgGrSibmICmd66Jqpv` |
+| `EP37_B05_images_056-064.zip` (056–061, 064) | `1Blllmn2zpbh1wpKmUCglQpRa25R4n7lO` |
