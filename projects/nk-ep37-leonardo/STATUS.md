@@ -185,18 +185,28 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
 
 ## Renders
 
-Rendered clips are in `out/renders/` (lost in a wipe) and, in groups, on Drive as `EP37_renders_NN.zip` (table below).
-After a wipe: unzip those into `out/renders/`; `tools/render.sh` skips a clip that is already there.
+Rendered clips are in `out/renders/` (lost in a wipe). After a wipe: download the `EP37_clip_*.mp4` files and move them
+there (step 3 of "After a wipe"); `tools/render.sh` skips a clip that is already there.
 **A clip must be rendered again if its lines in `script/fx_table.mjs`, its pictures or `film/gen.mjs` change after the render.**
 
-RENDERLIST
+Rendered clips go to Drive one file each, `EP37_clip_<name>.mp4` (about 4.5 Mbit/s: a clip is 50 to 75 MB, under the
+100 MB limit of the upload tool; the joined film will be about 2.3 GB and needs the relay of the earlier films).
+
+| Clip | State |
+|---|---|
+| TITLE, END | rendered, on Drive |
+| N01, N02 | rendered with the plates, frames looked at (plates arrive with the sentences), on Drive |
+| N03–N17, N19, N21–N24, N26, N27, N29–N32, N34–N36, N38, N40, N41 | in the queue started in Turn 7 (`tools/render.sh`); if the queue did not survive, start it again: it skips what is in `out/renders/` |
+| N18, N20, N25, N28, N33, N37, N39 | ready (no missing picture), not queued yet |
+| N42–N52 | wait for generated pictures |
+
 
 ## After a wipe
 
 1. `git fetch origin arena/d486087a-hyperframes && git reset --hard FETCH_HEAD`; `bash tools/setup.sh` (as a background process).
 2. Download every file of the Drive folder into `<repo>/google_drive/` (the two `EP37_B0x_works_…` zips can be left out).
 3. `for z in ../../google_drive/EP37_narration_*.zip; do unzip -o $z -d narration/; done` (this includes `END.mp3`);
-   `mkdir -p out/renders; for z in ../../google_drive/EP37_renders_*.zip; do unzip -o $z -d out/renders/; done`
+   `mkdir -p out/renders; for f in ../../google_drive/EP37_clip_*.mp4; do n=${f##*EP37_clip_}; mv $f out/renders/$n; done`
 4. `bash tools/restore.sh` (generated pictures from the `_images_` zips; reproductions from the `works_src` zips through
    `tools/mat.py`; film copies in `out/img`).
 5. `node script/build.mjs && python3 shots/expand.py`.
@@ -228,3 +238,7 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_B10_images_107-126.zip` (107, 110, 113, 114, 115, 117, 119, 120, 123, 126) | `18XU6SLe6S3D3jr0R4e8ftVP-5cIluNF8` |
 | `EP37_narration_END.zip` (`END.mp3`) | `15ciiKPEn8NnGIF6vmE8kCrbrzErxFgEf` |
 | `EP37_works_src_04.zip` (053, 116, 181) | `1fXoFCnRBB0FNS7LKlvzDUZdXigiUkL-2` |
+| `EP37_clip_TITLE.mp4` | `1teaU8RLz40nvAA_i4TZ95u7U0nObwlMU` |
+| `EP37_clip_END.mp4` | `1n5QNdmMljt37DnzD4BAourJpG2Au2V5G` |
+| `EP37_clip_N01.mp4` | `1CN8WGmQ1XMpaLckhAEA1cw7-x79RpvSL` |
+| `EP37_clip_N02.mp4` | `1txvu3smnccn7ffVva3IgUmIYy4EYy4wV` |
