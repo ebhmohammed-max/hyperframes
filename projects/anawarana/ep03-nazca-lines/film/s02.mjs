@@ -28,7 +28,7 @@ export default function N02({ A, L, dur }) {
     #deep .bar i { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: ${P.terra}; }
     #deep .t { display: flex; justify-content: space-between; font: 500 22px/1 "AW Sans"; color: rgba(246,238,218,0.75); margin-bottom: 10px; }
     #deep .t b { color: ${P.bone}; font-weight: 600; }
-    ${cp.html}
+    
     #capwrap { width: 1120px; }`,
     html: `
     <div id="bg"></div>

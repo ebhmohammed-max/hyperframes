@@ -44,7 +44,7 @@ export default function N04({ A, L, dur }) {
     #face .nm { position: absolute; left: 0; right: 0; bottom: -70px; text-align: center; }
     #face .nm .a { font: 700 40px/1.2 "AW Serif"; color: ${P.bone}; }
     #face .nm .b { font: 500 21px/1 "AW Plex Mono"; letter-spacing: 3px; color: rgba(246,238,218,0.6); margin-top: 10px; }
-    ${cp.html}`,
+    `,
     html: `
     <div id="bg"></div>
     ${S.html}

@@ -37,7 +37,7 @@ export default function N06({ A, L, dur }) {
     #walk .a { font: 600 96px/1.2 "AW Serif"; color: ${P.bone}; text-shadow: 0 6px 40px rgba(0,0,0,0.7); }
     #walk .a em { color: ${P.terra}; font-style: normal; }
     #walk .b { font: 500 28px/1.4 "AW Sans"; color: rgba(246,238,218,0.85); margin-top: 18px; }
-    ${cp.html}`,
+    `,
     html: `
     ${pl.html}
     <div id="shade"></div>

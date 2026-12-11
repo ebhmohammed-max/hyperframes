@@ -34,7 +34,7 @@ export default function N08({ A, L, dur }) {
     #gnd { position: absolute; left: 0; right: 0; top: 330px; z-index: 34; text-align: center; opacity: 0; }
     #gnd .a { font: 600 120px/1.15 "AW Serif"; color: ${P.bone}; text-shadow: 0 8px 46px rgba(0,0,0,0.75); }
     #gnd .a em { color: ${P.terra}; font-style: normal; }
-    ${cp.html}`,
+    `,
     html: `
     ${pl.html}
     <div id="shade"></div>

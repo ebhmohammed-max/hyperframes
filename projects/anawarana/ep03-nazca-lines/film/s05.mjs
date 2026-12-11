@@ -38,7 +38,7 @@ export default function N05({ A, L, dur }) {
     #hill .ln { position: absolute; inset: 0; }
     #hill .c { position: absolute; width: 13px; height: 13px; margin: -6.5px 0 0 -6.5px; border-radius: 50%; background: ${P.sand}; box-shadow: 0 0 14px 3px rgba(205,184,148,0.55); }
     #hill .c:after { content: ""; position: absolute; left: 50%; top: 13px; width: 1.5px; height: 46px; background: linear-gradient(rgba(111,179,173,0), #6fb3ad); transform: translateX(-50%); }
-    ${cp.html}`,
+    `,
     html: `
     <div id="bg"></div>
     ${S.html}

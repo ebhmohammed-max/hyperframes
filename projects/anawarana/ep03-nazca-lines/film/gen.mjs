@@ -28,7 +28,7 @@ for (const c of JOBS) {
   mkdirSync(join(OUT, "compositions"), { recursive: true });
   writeFileSync(join(OUT, "compositions", c.id + ".html"), scene({ id: c.id, css: s.css, html: s.html, js: s.js }));
   writeFileSync(join(OUT, "index.html"), index({ title: `AW EP03 — ${c.id}`, dur, hosts: [{ id: c.id, dur }], audio: s.audio }));
-  writeFileSync(join(OUT, "_still.html"), `<!doctype html><html lang="si"><head><meta charset="utf-8"><script src="assets/vendor/gsap.min.js"></script><style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1920px;height:1080px;overflow:hidden;background:#0b0908}#root{position:relative;width:1920px;height:1080px;overflow:hidden}${s.css}</style></head><body><div id="root" data-composition-id="${c.id}" data-width="1920" data-height="1080">${s.html}</div><script>const tl = gsap.timeline({ paused: true });${s.js}\nwindow.tl = tl;</script></body></html>`);
+  writeFileSync(join(OUT, "_still.html"), `<!doctype html><html lang="si"><head><meta charset="utf-8"><script src="assets/vendor/gsap.min.js"></script><style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1920px;height:1080px;overflow:hidden;background:#0b0908}#root{position:relative;width:1920px;height:1080px;overflow:hidden}${s.css}</style></head><body><div id="root" data-width="1920" data-height="1080">${s.html}</div><script>const tl = gsap.timeline({ paused: true });${s.js}\nwindow.tl = tl;</script></body></html>`);
   if (!existsSync(join(OUT, "assets")) || process.env.FRESH) {
     rmSync(join(OUT, "assets"), { recursive: true, force: true });
     cpSync(join(ROOT, "shared"), join(OUT, "assets"), { recursive: true });

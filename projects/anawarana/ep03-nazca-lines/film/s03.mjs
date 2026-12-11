@@ -44,7 +44,7 @@ export default function N03({ A, L, dur }) {
     #rain .n { font: 600 150px/1 "AW Cormorant"; color: ${P.bone}; }
     #rain .n small { font: 500 40px/1 "AW Sans"; color: ${P.terra}; }
     #rain .l { font: 500 27px/1.5 "AW Sans"; color: rgba(246,238,218,0.8); margin-top: 8px; }
-    ${cp.html}`,
+    `,
     html: `
     ${pl1.html}${pl2.html}
     <div id="shade"></div>

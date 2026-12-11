@@ -40,7 +40,7 @@ export default function N07({ A, L, dur }) {
     #big { position: absolute; left: 0; right: 0; top: 250px; z-index: 34; text-align: center; opacity: 0; }
     #big .a, #big .a span { font: 600 300px/1 "AW Cormorant"; color: ${P.bone}; text-shadow: 0 10px 60px rgba(0,0,0,0.6); }
     #big .b { font: 500 30px/1 "AW Plex Mono"; letter-spacing: 5px; color: ${P.terra}; margin-top: 10px; }
-    ${cp.html}`,
+    `,
     html: `
     <div id="bg"></div>
     ${S.html}

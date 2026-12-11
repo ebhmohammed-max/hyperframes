@@ -31,7 +31,7 @@ export default function N09({ A, L, dur }) {
     #q .a { font: 600 84px/1.35 "AW Serif"; color: ${P.bone}; text-shadow: 0 8px 46px rgba(0,0,0,0.8); }
     #q .a em { color: ${P.terra}; font-style: normal; }
     #q .b { font: 500 30px/1.4 "AW Sans"; color: rgba(246,238,218,0.8); margin-top: 20px; }
-    ${cp.html}`,
+    `,
     html: `
     ${pl.html}
     <div id="shade"></div>
