@@ -198,6 +198,9 @@ form. The estimate that three quarters or more were lost is one scholar's and is
     modern rucksacks on the path behind the tree. The zip on Drive holds the full picture; do not use it uncropped.
   - N45 (Roman ruins): two small figures with crossbows far off stand for the "bird-catchers" of the note; N46 (the
     feast): a gilded lion stands in the hall, a stage figure, not the automaton reconstructed.
+  - N38 ("in 2000 someone built it at that size and jumped"): the picture of a pyramid parachute with a figure hanging
+    under it is generated. It is not a photograph of the jump of 2000 and is not labelled as one; the label on screen
+    says "established fact", which is true of the jump, not of the picture.
   - [after the last 10 pictures are made (N47 to N49): add what is odd in them.]
 - **Known flaws left in:**
   - A reproduction can stay on screen for a long time where several lines speak about one sheet (in N05 the drawing of
