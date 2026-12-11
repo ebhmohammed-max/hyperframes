@@ -235,13 +235,13 @@ Rendered clips go to Drive one file each, `EP37_clip_<name>.mp4` (about 4.5 Mbit
 | Clip | State |
 |---|---|
 | TITLE, END | rendered, on Drive |
-| N01–N20 | rendered, on Drive (`EP37_clip_<name>.mp4`); six frames of each looked at |
-| N21–N44, N52 | ready: every picture is there. A queue was left running at the end of Turn 8 (N21 begun); if it is gone, start `bash tools/render.sh N21 N22 … N44 N52` with `start_process`; it skips what is in `out/renders/` |
-| N45–N51 | wait for the last 20 generated pictures; then `node film/gen.mjs <clip>` and render |
+| N01–N44, N52 | rendered, on Drive (`EP37_clip_<name>.mp4`); six frames of each looked at (Turn 9: N21–N44, N52) |
+| N22, N24 | rendered a second time in Turn 9 after pictures 068 and 073 were exchanged: the valid files are `EP37_clip_N22_v2.mp4` and `EP37_clip_N24_v2.mp4`; the first files of those names on Drive are out of date |
+| N45, N46, N50, N51 | every picture is there (Turn 9); in queue 4 of Turn 9, see the Drive table for what was uploaded |
+| N47, N48, N49 | wait for the last 10 generated pictures; then `node film/gen.mjs N47 N48 N49` and `bash tools/render.sh N47 N48 N49` |
 
 Timing on this machine (2 cores): 6 to 7 s of rendering per second of film, 5 to 10 minutes a clip. **The queue only moves
-while a turn is running.** About 14 clips fit in a turn of two hours. Left after Turn 8: 32 clips, about 43 minutes of film,
-roughly four and a half hours of rendering.
+while a turn is running.** In Turn 9 the queue ran N21 to N44 and N52 in one turn of about three hours.
 
 Sound: N02, N06 and N10 measure -16.5 LUFS, peak -1.5 dBFS; `tools/gain.txt` is set to +2.5 dB for the join.
 
@@ -334,3 +334,4 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_clip_N42.mp4` | `1c0YnBe0U-CPQG32wApnS0Fky66Tfo09M` |
 | `EP37_clip_N43.mp4` | `1A9WH6rY2Dt6G0LEMzTzPJFZAwAmxRtHE` |
 | `EP37_clip_N44.mp4` | `10neGDQ1ieWr-9R3S8al94yy_8WGTB38J` |
+| `EP37_clip_N52.mp4` | `1RR_Jo030D6dwmeeSL0ocKWAezIth8Be8` |
