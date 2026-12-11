@@ -8,6 +8,7 @@ STATUS — overwritten every turn. Build history: `git log -p -- projects/anawar
 |---|---|
 | Master | `out/final/EP03_NazcaLines_FULL_1080p.mp4` — 253,915,154 B (242 MB), 489.688 s (8:10), h264 1920×1080 30 fps + AAC 192k stereo, **−13.9 LUFS, true peak −2.1 dBFS**, LRA 4.1 LU, md5 `0367a587d6f586a85362f23c7815bd21` |
 | Drive | `Anawarana_Sinhala/EP03 — නාස්කා රේඛා (Nazca Lines)` — folder `1HxR5Yu48T8zgdoMttsnerMb7xkCy7sSV`. Master as **5 contiguous parts** (the connector moves at most 100 MB per file), plus all 11 scene clips in `EP03 clips (scene masters, 1080p30)` (`1Om4fCQwmlNhcriT7kE1tphGs4sS9GU02`). 16 files, every size and md5 read back from Drive and matched to the workspace copies |
+| Review copy | `EP03 — REVIEW COPY (720p, single file, watch online).mp4` — Drive id `1xAdOMs5RaoPSUf5u066O9o1XzYUoK1aT`, 93,564,684 B, 1280×720, same cut and same audio as the master. For watching and giving feedback only — publish the 1080p master, not this |
 | Publish sheet | `PUBLISH.md` — file/md5/Drive id table, checked-vs-not-checked, YouTube settings, description with chapters, tags |
 | Series log | `anawarana/SERIES_LOG.md` — EP03 row added (form, made-for-film graphics, what is ours) |
 | Script | 9 clips, 61 lines, 868 spoken words / 5,327 chars; narration N01–N09, 462.6 s of voice |
