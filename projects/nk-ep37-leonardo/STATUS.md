@@ -229,6 +229,11 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
   **Not on Drive.** Next: upload through `tools/relay/` (27 pieces of 97,517,568 bytes), then the Drive link into `PUBLISH.md`
   section 1 and the note at its top removed.
 
+## Turn 11 (11 Dec 2026)
+
+- The upload tool worked again: `EP37_clip_N47.mp4`, `N48`, `N49`, `EP37_B13_images_158-174.zip` and
+  `EP37_untouched_163_174.zip` are on Drive (ids in the table at the end). `hold/` is deleted.
+
 ## Not done yet
 
 1. Pictures to generate: none left (Turn 10). To upload: `hold/` (two zips), `EP37_clip_N47.mp4`, `N48`, `N49`, the joined film.
@@ -265,7 +270,7 @@ Rendered clips go to Drive one file each, `EP37_clip_<name>.mp4` (about 4.5 Mbit
 | N01–N44, N52 | rendered, on Drive (`EP37_clip_<name>.mp4`); six frames of each looked at (Turn 9: N21–N44, N52) |
 | N22, N24, N45, N51 | rendered a second time in Turn 9 (N22, N24: pictures 068 and 073 exchanged; N45: a source line ran off the frame; N51: the woodpecker window). The valid files are `EP37_clip_<name>_v2.mp4`; the files without `_v2` on Drive are out of date |
 | N46, N50 | rendered in Turn 9, on Drive; six frames of each looked at |
-| N47, N48, N49 | rendered in Turn 10; six frames of each looked at; **not on Drive yet** (upload limit) |
+| N47, N48, N49 | rendered in Turn 10; six frames of each looked at; on Drive since Turn 11 |
 
 Timing on this machine (2 cores): 6 to 7 s of rendering per second of film, 5 to 10 minutes a clip. **The queue only moves
 while a turn is running.** In Turn 9 the queue ran N21 to N44 and N52 in one turn of about three hours.
@@ -370,3 +375,8 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_clip_N51.mp4` | `1i6jQ3JvBn-mhne0ozD7aznPwzQGmtHv6` |
 | `EP37_clip_N45_v2.mp4` | `1xRrPfCDy6HeYGnAyF5J4OUJnbecqIIh8` |
 | `EP37_clip_N51_v2.mp4` | `1lIHAVxkVSJblxLzIWmxNw4fT7_kBxyP4` |
+| `EP37_clip_N47.mp4` | `1XSSZoJS0qZ07xP5oMOrde4rscGuoIMOu` |
+| `EP37_clip_N48.mp4` | `1IVjD1xxZRtn2a-lU5xO-hBPtdjPGkLli` |
+| `EP37_clip_N49.mp4` | `1hXjLDTiwVIm9Osqpxj38EIDgotFXOi4F` |
+| `EP37_B13_images_158-174.zip` | `1hhJqsTZBxq0oWkhRnEGkEi_y7wdDF_Ue` |
+| `EP37_untouched_163_174.zip` | `1CN3-TXNxoBVmm4i73HW-PGt5wQK7HULW` |
