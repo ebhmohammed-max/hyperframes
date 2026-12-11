@@ -203,7 +203,14 @@ form. The estimate that three quarters or more were lost is one scholar's and is
   - N38 ("in 2000 someone built it at that size and jumped"): the picture of a pyramid parachute with a figure hanging
     under it is generated. It is not a photograph of the jump of 2000 and is not labelled as one; the label on screen
     says "established fact", which is true of the jump, not of the picture.
-  - [after the last 10 pictures are made (N47 to N49): add what is odd in them.]
+  - N47 (the old man's hands): the picture is mirrored, so that the left hand holds the chalk and the right hand lies
+    still, as the line says. N49 (a young hand folding the letter): the picture came back with lines of handwriting on the
+    inside of the sheet; they were wiped by hand, and that side of the paper now looks smoother than the rest. It can be
+    generated again and N49 rendered again if it shows.
+  - N48 (the feast of June 1518): the canopy with stars, sun and moon follows the description of the feast; the manor and
+    its timber-framed wing are invented. N49 (the procession with tapers): the dark castle on the hill is invented and
+    does not look like Amboise. N47 (the castle above the river): it looks much like Amboise, but it is a generated picture,
+    not a photograph; the photograph of Clos Lucé that follows it is real.
 - **Known flaws left in:**
   - A reproduction can stay on screen for a long time where several lines speak about one sheet (in N05 the drawing of
     1473 stands for about 50 s, with one plate over it).

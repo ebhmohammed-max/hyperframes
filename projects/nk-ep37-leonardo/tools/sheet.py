@@ -10,7 +10,7 @@ S = Image.new("RGB", (cols * tw, rows * th), (20, 20, 20)); d = ImageDraw.Draw(S
 # pictures that came back upright: top edge of the 16:9 window, chosen by hand (108: the dog and the hands, not the face)
 TOP = {}
 # pictures whose subject came out too small: a 16:9 window of the raw picture (left, top, right, bottom), chosen by hand
-CROP = {185: (205, 176, 1005, 626)}  # the woodpecker on the trunk; two walkers with rucksacks on the path are left out
+CROP = {185: (205, 176, 1005, 626), 163: (15, 120, 1041, 697)}  # 185: the woodpecker on the trunk; two walkers with rucksacks on the path are left out. 163: the raw picture is already mirrored (so that the LEFT hand holds the chalk); the window leaves out a sheet of print at the edge
 for i, n in enumerate(range(a, b + 1)):
     p = f"out/raw/{n:03d}.jpg"
     if not os.path.exists(p): print("missing", n); continue

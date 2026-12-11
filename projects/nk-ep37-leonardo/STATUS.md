@@ -208,9 +208,24 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
   `EP37_clip_N45_v2.mp4`, `EP37_clip_N51_v2.mp4`.
 - Renders and uploads of this turn: see "Renders".
 
+## Turn 10 (11 Dec 2026)
+
+- **The last ten generated pictures are made** (158, 160, 163, 165, 168, 169, 170, 171, 172, 174): every shot now has its
+  picture or its plate. Two were corrected by hand, because the limit of ten generations a turn was used up:
+  - **163** (the old man's hands): it came back with the chalk in the RIGHT hand, and the line says the right hand is still
+    and the left one draws. `out/raw/163.jpg` is the picture mirrored; the film copy is a window of it (`CROP` in
+    `tools/sheet.py`) that leaves out a sheet of print lying at the edge of the table.
+  - **174** (a young hand folding the letter): the inner side of the sheet showed lines of handwriting. `tools/fix174.py`
+    wipes the strokes inside that face (the untouched picture is `out/orig/174.jpg`). It can be generated again instead.
+  - The pictures as generated are in `EP37_untouched_163_174.zip`.
+- **Drive upload limit:** the upload tool answered "rate-limiting file uploads, do not upload more files in this reply" at
+  the first upload of the turn. Nothing was uploaded in Turn 10. Waiting: the two zips in `hold/` (in git), the clips N47,
+  N48, N49 and the joined film (those are NOT in git: after a wipe, render N47 to N49 again and join again).
+- N47, N48, N49 rendered; the film joined: see "Renders" and `PUBLISH.md` section 1.
+
 ## Not done yet
 
-1. Pictures to generate (10; prompts in `shots/prompts.json`): 158, 160, 163, 165, 168, 169, 170, 171, 172, 174.
+1. Pictures to generate: none left (Turn 10). To upload: `hold/` (two zips), `EP37_clip_N47.mp4`, `N48`, `N49`, the joined film.
 2. Reproductions without a file (13, all manuscript pages): 055, 063 (Codex Forster II); 074, 081 (Paris MS L); 097
    (Madrid II f. 1r); 109 (Flight of Birds, inside of the cover); 146, 148, 150 (Codex Atlanticus); 155 (Paris MS G cover);
    166 (Atlanticus 673r); 167 (Arundel 245r, the soup page); 175 (Atlanticus "dimmi"). Searches so far found nothing usable.
