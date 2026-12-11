@@ -184,10 +184,19 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
 - `tools/chapters.py`: times after the first hour as h:mm:ss; `tools/join.sh`: comment and gain for this film.
 - Five more rows looked up (N03, N23, N38, N41, N48): all hold.
 
+## Turn 9 (11 Dec 2026)
+
+- **Pictures:** ten generated (147, 149, 156, 157, 176, 178, 179, 182, 184, 185), all usable (`EP37_B12_images_147-185.zip`).
+  185 (the woodpecker) came back with the bird small and two walkers with rucksacks on the path: the film copy is a window
+  of the picture (`CROP` in `tools/sheet.py`), the zip holds the whole picture. **N45, N46, N50 and N51 now have every
+  picture.** Ten generated pictures are left: 158, 160, 163 (N47); 165, 168, 169 (N48); 170, 171, 172, 174 (N49).
+- The queue left running in Turn 8 was still alive and went on (N21 finished as soon as the turn began).
+- `tools/chk/`: `mf.sh` (six frames of each rendered clip on one sheet) and `addid.sh` (adds a row to the Drive table).
+- Renders and uploads of this turn: see "Renders".
+
 ## Not done yet
 
-1. Pictures to generate (20, ten a turn; prompts in `shots/prompts.json`): 147, 149, 156, 157, 158, 160, 163, 165, 168,
-   169, 170, 171, 172, 174, 176, 178, 179, 182, 184, 185.
+1. Pictures to generate (10; prompts in `shots/prompts.json`): 158, 160, 163, 165, 168, 169, 170, 171, 172, 174.
 2. Reproductions without a file (13, all manuscript pages): 055, 063 (Codex Forster II); 074, 081 (Paris MS L); 097
    (Madrid II f. 1r); 109 (Flight of Birds, inside of the cover); 146, 148, 150 (Codex Atlanticus); 155 (Paris MS G cover);
    166 (Atlanticus 673r); 167 (Arundel 245r, the soup page); 175 (Atlanticus "dimmi"). Searches so far found nothing usable.
@@ -287,3 +296,5 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_clip_N18.mp4` | `1fMloxQyVceSTWMsDCCtxmi3ZbF5sBRVL` |
 | `EP37_clip_N19.mp4` | `1uUOvTrHA9C1vDffWlyDZPmH99RwE8CIl` |
 | `EP37_clip_N20.mp4` | `1kpQ7Rwa8wMgR21tqbvGlDKb5CGQr0lrc` |
+| `EP37_B12_images_147-185.zip (147, 149, 156, 157, 176, 178, 179, 182, 184, 185)` | `1gC-LczmaD7DmaO9Nb7frlDTFx6gV3R6s` |
+| `EP37_clip_N21.mp4` | `1N2ZJQjsXpZOBlSFMPZTvzKL7mwPjCJoJ` |

@@ -9,6 +9,8 @@ rows = (b - a + 1 + cols - 1) // cols
 S = Image.new("RGB", (cols * tw, rows * th), (20, 20, 20)); d = ImageDraw.Draw(S)
 # pictures that came back upright: top edge of the 16:9 window, chosen by hand (108: the dog and the hands, not the face)
 TOP = {}
+# pictures whose subject came out too small: a 16:9 window of the raw picture (left, top, right, bottom), chosen by hand
+CROP = {185: (100, 20, 1000, 526)}  # the woodpecker on the trunk; two walkers with rucksacks on the path are left out
 for i, n in enumerate(range(a, b + 1)):
     p = f"out/raw/{n:03d}.jpg"
     if not os.path.exists(p): print("missing", n); continue
@@ -20,6 +22,7 @@ for i, n in enumerate(range(a, b + 1)):
     lf = next((k for k, v in enumerate(colsm) if v > 6), 0); rt = next((k for k, v in enumerate(reversed(colsm)) if v > 6), 0)
     if max(t, bt) > 12 or max(lf, rt) > 12:
         print("trim", n, t, bt, lf, rt); im = im.crop((lf + (2 if lf else 0), t + (2 if t else 0), gw - rt - (2 if rt else 0), gh - bt - (2 if bt else 0)))
+    if n in CROP: im = im.crop(CROP[n])
     w, h = im.size
     if i == 0: print("size", w, h, os.path.getsize(p))
     # centre-crop to 16:9, 1920x1080
