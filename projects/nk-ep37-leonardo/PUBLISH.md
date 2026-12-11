@@ -52,7 +52,7 @@ Three points that only you can decide (they were put to you three times; the fil
    boxes named four men and a youth of 17; the case came up twice and both times they were released on condition that no
    further complaint came. The film says that nobody knows whether the complaint was true or was aimed at the Medici
    family, and draws no conclusion about his life from it.
-3. **The Vitruvian Man is shown whole, for a few seconds** (N15), as are the David and the copy of Michelangelo's bathers (N31; the bathers again in N34). If you want
+3. **The Vitruvian Man is shown whole, for a few seconds** (N15), as are the copy of Michelangelo's bathers (N31, and again in N34) and the David (N31, about 10 seconds). If you want
    none of the three in the film, say so before the join: N15, N31 and N34 can be rendered again with a crop.
 
 ## 3. Description (adapt it, and fill the brackets)
@@ -133,7 +133,7 @@ form. The estimate that three quarters or more were lost is one scholar's and is
   - Photographs of things that are not flat (the David 092, the Sistine ceiling 142, Clos Lucé 159, the tomb slab 183):
     only a Commons file with a licence that allows commercial use, with the photographer credited in the description.
     142 and 183 are still files from web articles. No Commons photograph of the tomb slab was found by search.
-  - **The David (092, N31, a few seconds).** The file is the Commons photograph by the user "Commonists", CC BY-SA 4.0 (read
+  - **The David (092, N31, about 10 seconds: seen in the frames at 12 s and 20 s of the clip).** The file is the Commons photograph by the user "Commonists", CC BY-SA 4.0 (read
     on its file page): the description must carry "Photo: Commonists, CC BY-SA 4.0, via Wikimedia Commons". Separately, and
     from memory, not looked up: Italian heritage law asks for permission and a fee for commercial use of images of the
     David, and the Galleria dell'Accademia has taken publishers to court over it. On a monetised channel the safer course
