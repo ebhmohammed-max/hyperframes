@@ -1,4 +1,5 @@
 // AW EP03 — title card. Paper, one line, the series mark, a figure drawn in code.
+import { r } from "./lib.mjs";
 import { P, chrome, glyph, draw, sfx } from "./base.mjs";
 import { GLYPH } from "./glyphs.mjs";
 
@@ -35,6 +36,10 @@ export default function TITLE({ dur = 13 }) {
     ${draw("tg", 1.4, 2.6)}
     tl.to("#tt", { opacity: 0, y: -14, duration: 0.6, ease: "power2.in" }, ${dur - 1.1});
     tl.to("#tg", { opacity: 0, duration: 0.6 }, ${dur - 1.0});`,
-    audio: [sfx("impact-bass-1", 0.9, 0.22), sfx("whoosh-cinematic", 0.2, 0.18), sfx("pop", 1.5, 0.16), sfx("whoosh-short", dur - 1.0, 0.2)],
+    audio: [
+      { id: "amb", src: "assets/sfx/room-tone.mp3", start: 0, dur: r(dur - 0.02), vol: 0.3, mstart: 0 },
+      sfx("impact-bass-1", 0.9, 0.22), sfx("whoosh-cinematic", 0.2, 0.18), sfx("pop", 1.5, 0.16),
+      sfx("riser", 1.2, 0.08), sfx("whoosh-short", dur - 1.0, 0.2),
+    ],
   };
 }

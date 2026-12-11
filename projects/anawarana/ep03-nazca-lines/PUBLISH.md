@@ -20,24 +20,25 @@
 (Nazca Lines)` (id `1HxR5Yu48T8zgdoMttsnerMb7xkCy7sSV`).
 
 **වැදගත්:** Drive කනෙක්ටරයේ එක් ගොනුවක උපරිම ප්‍රමාණය 100 MB බැවින්, මාස්ටරය **දර්ශන
-සීමාවලින් කැපූ කොටස් 4ක්** ලෙස බහාලී ඇත (stream copy — නැවත encode නොකෙරේ):
+සීමාවලින් කැපූ කොටස් 5ක්** ලෙස බහාලී ඇත (stream copy — නැවත encode නොකෙරේ):
 
 | කොටස | කාලය | බයිට | md5 | Drive id |
 |---|---|---|---|---|
-| p1 | 00:00–02:30 | 94,036,219 | `1ed80f1427669fdfdb2e8d54a9d6a275` | `1N_hBOHmtHySKrspFB4Rp9HRtV-7ZCkT9` |
-| p2 | 02:30–05:16 | 59,962,168 | `8058f8e4ad3b5df024a8cbb06f55f910` | `1gzo3H0-PlOe1pFEY856WlEvbOjQFXQLq` |
-| p3 | 05:16–07:09 | 60,529,645 | `f4321c9e2ac612676228a51a60b010ff` | `1t1LZsYzsbVFrUUPYlmqmY87dzYFW2q1T` |
-| p4 | 07:09–08:10 | 47,364,244 | `00584ea24fc7840f37f13c6c5eb4a853` | `1Y4LQFiF3RJr1gzNVjN0-sOl5cG5hcWMA` |
+| p1 | 00:00–00:51 | 63,097,067 | `affeabdd9249a3553877b559a5909f39` | `1VXPW20DOfZW6VcKC3CGgCHgMeqlb3RPN` |
+| p2 | 00:51–02:30 | 45,898,714 | `c36e66f393945b8e2d43a2dbecedcc28` | `1NEBg9cXq0EXGGVYh2kvW9IgBqjvTQ4dt` |
+| p3 | 02:30–05:16 | 57,191,280 | `7a352f777fd0cdd0ce558df4c54f6143` | `1kH88sn9gR2Gb_3nHhPoh1H4sVscHmAI4` |
+| p4 | 05:16–07:09 | 52,846,236 | `22ee0a1d988c4ece9af98eac3e96dd56` | `1wRn_ScIH2nq32a3n0OGFcAnEP0JwCi1K` |
+| p5 | 07:09–08:10 | 34,882,209 | `c8c92a90cf4ccef34fa697a1417c3e4f` | `1tv8ckqQlvv_jCIWAUNh4je9MfEV_0J2E` |
 
-YouTube වෙත යවන මුල් කොටස් 4 එක් කරන්න (`ffmpeg -f concat -c copy` — තත්පර ගණනකින් හරියටම
-මාස්ටරය නැවත හැදේ). එසේ නොකළ හැකි නම්, `EP03 clips (broadcast masters, one per scene)`
-(`1skK6Fa40KUmLgY_OVJy1cPE6QdkMPskD`) තුළ දර්ශන 11ම වෙන වෙනම ඇත — එක් දර්ශනයක් නැවත යැවීමට
+YouTube වෙත යවන මුල් කොටස් 5 එක් කරන්න (`ffmpeg -f concat -c copy` — තත්පර ගණනකින් හරියටම
+මාස්ටරය නැවත හැදේ). එසේ නොකළ හැකි නම්, `EP03 clips (scene masters, 1080p30)`
+(`1Om4fCQwmlNhcriT7kE1tphGs4sS9GU02`) තුළ දර්ශන 11ම වෙන වෙනම ඇත — එක් දර්ශනයක් නැවත යැවීමට
 පුළුවන්.
 
 චිත්‍රපටය චිත්‍රපට අනුපිළිවෙලට එක් කළ ක්ලිප් 11කින් සෑදුණකි (`tools/join.sh`): N01 (හුක්), TITLE,
 N02–N09 (පරිච්ඡේද 1–8), END. පින්තූරය නැවත encode නොකෙරේ (H.264, 1920×1080, 30 fps). ශබ්දයට
 මුළු චිත්‍රපටයටම එක අතිරේකයක් (+2.3 dB) සහ peak limiter ඇත, AAC 192k, මැනීම
-**−13.9 LUFS, true peak −2.1 dBFS, LRA 3.8 LU**.
+**−13.9 LUFS, true peak −2.1 dBFS, LRA 4.1 LU**.
 
 **පරීක්ෂා කළ දේ:** ගොනුව පළමු රාමුවේ සිට අවසාන රාමුව දක්වා දෝෂ නැතිව decode වේ
 (`ffmpeg -f null`, දෝෂ 0). ක්ලිප් 11ටම `blackdetect` ධාවනය කළා — කළු රාමු ඛණ්ඩ නොමැත.
@@ -80,11 +81,15 @@ Reinhard 1985 (Aveni: "ජලය හොයන්න නෙවෙයි — ජ�
 
 පරිච්ඡේද:
 00:00 කවුද? ඇයි?
-02:30 රේඛා 800 · රූප 300 · සතුන් 70
-03:46 කළේ කොහොමද?
-05:16 ලෝකේ විශාලතම තාරකා විද්‍යා පොත
-06:18 තාරකා විද්‍යාවේ අවසානය
-07:09 යන්ත්‍රය බිමට බසිනවා
+00:38 මාතෘකාව
+01:34 රේඛා 800 · රූප 300 · සතුන් 70
+02:30 කළේ කොහොමද?
+03:33 ලෝකේ විශාලතම තාරකා විද්‍යා පොත
+04:22 තාරකා විද්‍යාවේ අවසානය
+05:16 ජලය
+06:27 යන්ත්‍රය බිමට බසිනවා
+07:10 රූප වර්ග දෙක
+07:56 තවමත් අවදානමේ
 08:10 අවසානය
 
 මූලාශ්‍ර: UNESCO World Heritage List 700 · PNAS 2024 · Yamagata University Institute of Nazca

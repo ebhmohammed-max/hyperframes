@@ -6,8 +6,8 @@ STATUS — overwritten every turn. Build history: `git log -p -- projects/anawar
 
 | | |
 |---|---|
-| Master | `out/final/EP03_NazcaLines_FULL_1080p.mp4` — 261,862,364 B (250 MB), 489.688 s (8:10), h264 1920×1080 30 fps + AAC 192k stereo, **−13.9 LUFS, true peak −2.1 dBFS**, LRA 3.8 LU, md5 `df5fd62f102f78dc32bbeff1cecbed2a` |
-| Drive | `Anawarana_Sinhala/EP03 — නාස්කා රේඛා (Nazca Lines)` — folder `1HxR5Yu48T8zgdoMttsnerMb7xkCy7sSV`. Master as **4 contiguous parts** (the connector moves at most 100 MB per file), plus all 11 scene clips in `EP03 clips (broadcast masters, one per scene)` (`1skK6Fa40KUmLgY_OVJy1cPE6QdkMPskD`). 15 files, every size and md5 read back from Drive and matched to the workspace copies |
+| Master | `out/final/EP03_NazcaLines_FULL_1080p.mp4` — 253,915,154 B (242 MB), 489.688 s (8:10), h264 1920×1080 30 fps + AAC 192k stereo, **−13.9 LUFS, true peak −2.1 dBFS**, LRA 4.1 LU, md5 `0367a587d6f586a85362f23c7815bd21` |
+| Drive | `Anawarana_Sinhala/EP03 — නාස්කා රේඛා (Nazca Lines)` — folder `1HxR5Yu48T8zgdoMttsnerMb7xkCy7sSV`. Master as **5 contiguous parts** (the connector moves at most 100 MB per file), plus all 11 scene clips in `EP03 clips (scene masters, 1080p30)` (`1Om4fCQwmlNhcriT7kE1tphGs4sS9GU02`). 16 files, every size and md5 read back from Drive and matched to the workspace copies |
 | Publish sheet | `PUBLISH.md` — file/md5/Drive id table, checked-vs-not-checked, YouTube settings, description with chapters, tags |
 | Series log | `anawarana/SERIES_LOG.md` — EP03 row added (form, made-for-film graphics, what is ours) |
 | Script | 9 clips, 61 lines, 868 spoken words / 5,327 chars; narration N01–N09, 462.6 s of voice |
@@ -16,9 +16,9 @@ STATUS — overwritten every turn. Build history: `git log -p -- projects/anawar
 **Not done by design:** thumbnails and the YouTube title — the user makes them himself.
 
 **One thing to know before uploading:** the master is 250 MB and the Drive connector refuses any single
-file over 100 MB, so it sits on Drive as four parts cut at scene boundaries (00:00–02:30, 02:30–05:16,
-05:16–07:09, 07:09–08:10). For YouTube, join them first — they are a pure stream copy, so
-`ffmpeg -f concat -c copy` rebuilds the exact master (md5 `df5fd62f…`) in seconds. Every scene clip is
+file over 100 MB, so it sits on Drive as five parts cut at scene boundaries (00:00–00:51, 00:51–02:30,
+02:30–05:16, 05:16–07:09, 07:09–08:10). For YouTube, join them first — they are a pure stream copy, so
+`ffmpeg -f concat -c copy` rebuilds the exact master (md5 `0367a587…`) in seconds. Every scene clip is
 also on its own, so a single scene can be re-uploaded without touching the rest.
 
 ## Final QC (this turn)
@@ -31,11 +31,16 @@ also on its own, so a single scene can be re-uploaded without touching the rest.
   **0** black segments. A 52-frame sweep of the joined film (every 10 s) reports no frame darker than
   luma 12.
 - **Decode:** `ffmpeg -f null` over the whole master — 0 errors.
-- **Loudness:** −13.9 LUFS integrated, true peak −2.1 dBFS, LRA 3.8 LU (target −14).
+- **Loudness:** −13.9 LUFS integrated, true peak −2.1 dBFS, LRA 4.1 LU (target −14).
+- **The defect this turn fixed — silence between sentences.** EP02 had a room-tone bed under every
+  clip at 0.3; EP03 had none, so every pause between lines was digital silence and the title and end
+  cards were completely mute (−91 dB). Every clip now carries `room-tone.mp3` for its full length,
+  and the title and end cards carry it plus a soft riser. All 11 clips were re-rendered, re-joined,
+  re-cut into parts and re-uploaded; the Drive read-back below is against those files.
 - **Contact sheets:** 52 frames across the film reviewed, plus full-resolution checks at 168 s, 245 s
   and 355 s (the three stretches that had been black).
 - **Stills during the build:** every clip checked at 4–6 points at 1920×1080 before rendering.
-- **Drive read-back:** all 15 md5s and byte sizes match the workspace files exactly.
+- **Drive read-back:** all 16 md5s and byte sizes match the workspace files exactly.
 
 ## What the film is
 

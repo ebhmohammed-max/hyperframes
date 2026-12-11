@@ -1,4 +1,5 @@
 // AW EP03 — end card: the question left open, the mark, the sources.
+import { r } from "./lib.mjs";
 import { P, chrome, sfx } from "./base.mjs";
 
 export default function END({ dur = 14 }) {
@@ -32,6 +33,9 @@ export default function END({ dur = 14 }) {
     tl.fromTo("#mk .t", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.6 }, 2.5);
     tl.fromTo("#src", { opacity: 0 }, { opacity: 1, duration: 0.8 }, 3.2);
     tl.to("#fade", { opacity: 1, duration: 1.6, ease: "power1.in" }, ${dur - 2.0});`,
-    audio: [sfx("impact-bass-2", 0.6, 0.2), sfx("whoosh-cinematic", 0.3, 0.16)],
+    audio: [
+      { id: "amb", src: "assets/sfx/room-tone.mp3", start: 0, dur: r(dur - 0.02), vol: 0.3, mstart: 0 },
+      sfx("impact-bass-2", 0.6, 0.2), sfx("whoosh-cinematic", 0.3, 0.16), sfx("riser", 0.9, 0.07),
+    ],
   };
 }

@@ -7,7 +7,7 @@
 import { mkdirSync, writeFileSync, cpSync, rmSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { scene, index } from "./lib.mjs";
+import { scene, index, r } from "./lib.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const LINES = (await import("../script/lines.json", { with: { type: "json" } })).default;
@@ -24,6 +24,9 @@ for (const c of JOBS) {
   const dur = isClip ? ALIGN[c.id].dur : c.dur;
   const mod = await import(`./${isClip ? "s" + c.id.slice(1) : c.id.toLowerCase()}.mjs`);
   const s = mod.default({ A, L, dur, clip: c });
+  // One room-tone bed under every clip: without it the pauses between sentences are dead silence,
+  // which is the single cheapest-sounding thing a film can do. EP02 did the same at 0.3.
+  s.audio.push({ id: "amb", src: "assets/sfx/room-tone.mp3", start: 0, dur: r(dur - 0.02), vol: 0.3, mstart: 0 });
   const OUT = join(ROOT, "film", c.id);
   mkdirSync(join(OUT, "compositions"), { recursive: true });
   writeFileSync(join(OUT, "compositions", c.id + ".html"), scene({ id: c.id, css: s.css, html: s.html, js: s.js }));
