@@ -337,3 +337,5 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_clip_N52.mp4` | `1RR_Jo030D6dwmeeSL0ocKWAezIth8Be8` |
 | `EP37_clip_N22_v2.mp4` | `1vtWqHvIEbaRCthCGXZ-DkWeeNmAYucnD` |
 | `EP37_clip_N24_v2.mp4` | `1PPQM3XDnYMOjjgP2WVKPJUXzvI2oQFPH` |
+| `EP37_clip_N45.mp4` | `1gC_2f3wSpKzRAicRko3-wGsqvYc0zGg3` |
+| `EP37_clip_N46.mp4` | `1TDffN8TApjK3ee59k5GADbTfDguPPx-c` |

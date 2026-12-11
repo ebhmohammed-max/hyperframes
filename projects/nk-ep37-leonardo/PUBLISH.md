@@ -126,7 +126,8 @@ form. The estimate that three quarters or more were lost is one scholar's and is
     public-domain files: 068 is the Wikipedia copy (960 px) of a plain reproduction of the painting, 073 is the Wikimedia
     Commons photograph "Santa Maria delle Grazie (Milan) - bombardamento del 1943.jpg" (photographer unknown; tagged public
     domain in Italy and in the United States). Both are small: 068 should be exchanged for the full Commons file. 073 shows
-    the church, the cloister and the refectory side in ruins; the protected wall itself is not in the picture.
+    the church, the cloister and the refectory side in ruins; the protected wall itself is not in the picture, although the
+    voice speaks of the sandbags and the scaffold while it is on screen (N24, from about 0:20 to 0:40 of the clip).
   - 38 of the 74 rows in `shots/works.tsv` carry the word PLACEHOLDER, "low resolution" or "replace" in their note: 004, 017,
     023, 027, 034, 037, 044, 050, 053, 062, 068, 076, 079, 094, 103, 104, 108, 111, 112, 116, 124, 127, 131,
     137, 140, 142, 143, 151, 152, 153, 154, 161, 162, 164, 173, 180, 181, 183. The note says what to take instead.
