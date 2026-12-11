@@ -3,9 +3,9 @@
 **லியோனார்டோ டா வின்சி · ஏழாயிரம் தாள்கள் · அவர் கையால் எழுதிய பன்னிரண்டு வரிகள்** (Leonardo da Vinci · seven thousand pages ·
 twelve lines written in his own hand) · நிலவன் கதைகள் · 1920×1080, 30 fps · about 70 min 40 s
 
-> **State of this sheet.** Written while the clips were still rendering, so that nothing has to be remembered later.
-> Sections 2 to 5 are complete as far as they can be before the join. Section 1 has no film file yet. Every place that must
-> be filled after the join is marked **[after the join]**. Where this sheet and `STATUS.md` disagree about what is rendered,
+> **State of this sheet (11 Dec 2026, Turn 10).** All 54 clips are rendered and the film is joined, but **the joined film
+> and the clips N47, N48, N49 are not on Drive yet**: the upload tool refused uploads in that turn (rate limit). Until they
+> are uploaded they exist only on the work machine, which can be emptied between turns; then they have to be made again. Where this sheet and `STATUS.md` disagree about what is rendered,
 > `STATUS.md` is right.
 
 Topic as given: "Leonardo da Vinci: The Genius Who Defined the Renaissance | Full Documentary", 60+ minutes. Leonardo left more
@@ -21,17 +21,32 @@ second hand, and what the film does not do: `FACT_SHEET.md`. The form and the ch
 
 ## 1. The film file
 
-**There is no film file yet.** [after the join: file name `EP37_Leonardo_FULL_1080p.mp4`, size, length, md5, Drive link, and
-what was checked on the joined file.]
+**The film is joined but not yet on Drive** (see the note at the top).
+
+| | |
+|---|---|
+| File | `EP37_Leonardo_FULL_1080p.mp4` |
+| Length | 1:10:40 (4,240.5 s) |
+| Size | 2,594,266,812 bytes (2.42 GiB) |
+| md5 | `3fe15dcbbcd4f74b8686fa95322bdcf4` |
+| Picture | H.264, 1920×1080, 30 fps, yuv420p, 127,215 frames |
+| Sound | AAC 192 kbit/s, 48 kHz stereo; **−14.7 LUFS** integrated, true peak −2.9 dBFS, loudness range 3.3 LU |
+| Drive link | not uploaded yet |
+
+Checked on the joined file: the stream data above; picture and sound have the same length (4,240.50 s and 4,240.52 s); the
+length equals the sum of the 54 clips; one still frame at the start of each of the 13 chapters (each chapter card is where
+the chapter list in section 3 says), and four more (opening, title, last plate, end card). Loudness was measured over the
+whole file. A first join measured −14.4 LUFS but a true peak of −0.2 dBFS, so the limiter was set lower and the film joined
+again; it is 0.7 below the target of −14 LUFS, which YouTube plays as it is.
 
 What exists: the narration (52 clips and the end card, 68 min 32 s of voice), the title card, the end card, and the clips
 listed as rendered in `STATUS.md`, each uploaded to the Drive folder `EP37_Leonardo` as `EP37_clip_<name>.mp4`. Four clips
 were rendered twice (N22, N24, N45, N51): the valid file is the one ending `_v2`; the older file of the same clip is out of date. The film
-will be 54 clips joined in the order N01, TITLE, N02 … N52, END with `tools/join.sh`, about 2.3 GB (H.264, 1920×1080, 30 fps,
+is the 54 clips joined in the order N01, TITLE, N02 … N52, END with `tools/join.sh` (H.264, 1920×1080, 30 fps,
 4 to 6 Mbit/s; the picture is not encoded again in the join; the sound gets one gain for the whole film and a peak limiter).
 
-**What was not done: nobody has watched any clip from beginning to end, and nobody has listened to the narration.** Each
-rendered clip was checked on six still frames only.
+**What was not done: nobody has watched any clip or the film from beginning to end, and nobody has listened to the
+narration or to the joined sound.** Each rendered clip was checked on six still frames only, the joined film on seventeen.
 
 ## 2. Upload settings
 
@@ -66,7 +81,6 @@ Three points that only you can decide (they were put to you three times; the fil
 திரையில ஒவ்வொரு வாக்கியத்துக்கும் மேல அது எந்த வகைன்னு ஒரு குறி இருக்கு: அவர் கையெழுத்தில் · ஆவணத்தில் உள்ளது · பதிவான உண்மை · பிற்கால எழுத்தாளர் சொல்வது · எங்க வாசிப்பு.
 
 அத்தியாயங்கள்
-[after the join: paste the output of tools/chapters.py here. The times below are estimates from the narration lengths and will move by a few seconds.]
 0:00 தொடக்கம்: ஆறிப்போற சூப்
 1:35 வரி 1 · எனக்கு ஒரு பேரன் பிறந்தான் (1452)
 4:35 வரி 2 · பனி மாதா திருநாள், ஆகஸ்ட் அஞ்சு (1473)
@@ -217,7 +231,7 @@ form. The estimate that three quarters or more were lost is one scholar's and is
   - A plate sometimes stands with its title alone for two or three seconds before its first row arrives.
   - The credit line under a reproduction is small (18 to 24 px). It can be read on a monitor, hardly on a phone.
   - The sound of each clip was levelled by measurement, not by ear.
-  - [after the join: anything found on the joined file.]
+  - On the joined file nothing new was found in the seventeen frames looked at. The cuts between clips were not watched.
 - **Policy check** (`YOUTUBE_POLICY.md`, section 14): the form (twelve lines in his hand), the opening (a moment of life:
   the sum broken off for the soup) and the closing (a plain fact: where that page is today) differ from EP35 and EP36, and
   the row is in `SERIES_LOG.md`. What only you can do: read the script (`SCRIPT_TA.md`), watch the film, write your role into

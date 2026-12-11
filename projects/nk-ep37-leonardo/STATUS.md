@@ -221,7 +221,13 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
 - **Drive upload limit:** the upload tool answered "rate-limiting file uploads, do not upload more files in this reply" at
   the first upload of the turn. Nothing was uploaded in Turn 10. Waiting: the two zips in `hold/` (in git), the clips N47,
   N48, N49 and the joined film (those are NOT in git: after a wipe, render N47 to N49 again and join again).
-- N47, N48, N49 rendered; the film joined: see "Renders" and `PUBLISH.md` section 1.
+- **N47, N48, N49 rendered** (588 s, 486 s, 555 s; 101.3 s, 87.5 s, 95.7 s of film); six frames of each looked at: plates,
+  captions, labels and credits are right. **All 54 clips are rendered.**
+- **The film is joined:** `out/final/EP37_Leonardo_FULL_1080p.mp4`, 2,594,266,812 bytes, 4,240.5 s (1:10:40), md5
+  `3fe15dcbbcd4f74b8686fa95322bdcf4`, −14.7 LUFS, true peak −2.9 dBFS. First join (limiter 0.75): −14.4 LUFS but true peak
+  −0.2 dBFS; `tools/join.sh` now has limiter 0.66. Chapter cards checked on the joined file at the 13 chapter times.
+  **Not on Drive.** Next: upload through `tools/relay/` (27 pieces of 97,517,568 bytes), then the Drive link into `PUBLISH.md`
+  section 1 and the note at its top removed.
 
 ## Not done yet
 
@@ -236,9 +242,10 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
 3. Before publishing, every file marked PLACEHOLDER, "low resolution" or "replace" in `shots/works.tsv` is to be replaced by
    the Wikimedia Commons or museum file. 068 and 073 were exchanged for public-domain files in Turn 9 (both low resolution). 044, 091 and 092 show nude figures:
    brief, never in the thumbnail.
-4. Renders of the last three clips (N47, N48, N49, after their ten pictures are made; everything else is rendered), then
-   `tools/join.sh` (order N01, TITLE, N02…N52, END; about 2.3 GB, upload through `tools/relay/` as for the earlier films),
-   then fill the places marked "[after the join]" in `PUBLISH.md`.
+4. Upload: `EP37_clip_N47.mp4`, `N48`, `N49`, the two zips in `hold/`, and the joined film (2.6 GB, through `tools/relay/`
+   as for the earlier films). If the work machine was emptied first: restore the clips, render N47 to N49 again
+   (`bash tools/render.sh N47 N48 N49`, about 27 minutes), `bash tools/join.sh` (5 minutes), and write the new md5 into
+   `PUBLISH.md` section 1.
 5. Checks before upload: the four named ones (N25, N27, N29, N30) and four more were looked up in Turn 8 and hold
    (`FACT_SHEET.md`, "Looked up in Turn 8"); the remaining rows marked "memory" are listed there.
 6. To look at in the edit: the credit line in the lower bar is small (24/21/18 px); N08 "begun / not begun" against N51.
@@ -250,7 +257,7 @@ there (step 3 of "After a wipe"); `tools/render.sh` skips a clip that is already
 **A clip must be rendered again if its lines in `script/fx_table.mjs`, its pictures or `film/gen.mjs` change after the render.**
 
 Rendered clips go to Drive one file each, `EP37_clip_<name>.mp4` (about 4.5 Mbit/s: a clip is 50 to 75 MB, under the
-100 MB limit of the upload tool; the joined film will be about 2.3 GB and needs the relay of the earlier films).
+100 MB limit of the upload tool; the joined film is 2.6 GB and needs the relay of the earlier films).
 
 | Clip | State |
 |---|---|
@@ -258,7 +265,7 @@ Rendered clips go to Drive one file each, `EP37_clip_<name>.mp4` (about 4.5 Mbit
 | N01–N44, N52 | rendered, on Drive (`EP37_clip_<name>.mp4`); six frames of each looked at (Turn 9: N21–N44, N52) |
 | N22, N24, N45, N51 | rendered a second time in Turn 9 (N22, N24: pictures 068 and 073 exchanged; N45: a source line ran off the frame; N51: the woodpecker window). The valid files are `EP37_clip_<name>_v2.mp4`; the files without `_v2` on Drive are out of date |
 | N46, N50 | rendered in Turn 9, on Drive; six frames of each looked at |
-| N47, N48, N49 | wait for the last 10 generated pictures; then `node film/gen.mjs N47 N48 N49` and `bash tools/render.sh N47 N48 N49` |
+| N47, N48, N49 | rendered in Turn 10; six frames of each looked at; **not on Drive yet** (upload limit) |
 
 Timing on this machine (2 cores): 6 to 7 s of rendering per second of film, 5 to 10 minutes a clip. **The queue only moves
 while a turn is running.** In Turn 9 the queue ran N21 to N44 and N52 in one turn of about three hours.

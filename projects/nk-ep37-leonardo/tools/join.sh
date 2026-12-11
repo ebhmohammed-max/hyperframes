@@ -4,7 +4,9 @@
 # The picture is not encoded again (stream copy). The sound gets ONE gain for the whole film (tools/gain.txt, dB) and a peak
 # limiter, then AAC 192k. Measured on 10 Dec 2026 on N02, N06 and N10: -16.5 LUFS, peak -1.5 dBFS, so the gain is +2.5 dB for
 # about -14 LUFS. Measure the joined file again (ffmpeg -af ebur128=peak=true) and correct gain.txt if it is off by 0.5 or more.
-# The result is about 2.3 GB; it takes a few minutes and needs that much free disk.
+# Limiter: with limit=0.75 the joined file measured -14.4 LUFS but a true peak of -0.2 dBFS (11 Dec 2026), so it is 0.66 now:
+# -14.7 LUFS, true peak -2.9 dBFS.
+# The result is about 2.6 GB; it takes a few minutes and needs that much free disk.
 set -e
 . /tmp/hfenv.sh
 cd "$(dirname "$0")/.."
@@ -15,7 +17,7 @@ ORDER="N01 TITLE $(python3 -c "import json;print(' '.join(c['id'] for c in json.
 for c in $ORDER; do [ -s out/renders/$c.mp4 ] || { echo "MISSING $c"; exit 1; }; echo "file '../renders/$c.mp4'" >> out/final/join.txt; done
 o=out/final/EP37_Leonardo_FULL_1080p.mp4
 ffmpeg -nostdin -hide_banner -loglevel warning -y -f concat -safe 0 -i out/final/join.txt -map 0:v:0 -map 0:a:0 -c:v copy \
-  -af "volume=${G}dB,alimiter=limit=0.75:attack=2:release=60:level=false" -c:a aac -b:a 192k -ar 48000 -movflags +faststart $o
+  -af "volume=${G}dB,alimiter=limit=0.66:attack=2:release=60:level=false" -c:a aac -b:a 192k -ar 48000 -movflags +faststart $o
 echo "ORDER $ORDER"
 echo "FILM $o $(stat -c %s $o) $(ffprobe -v error -show_entries format=duration -of csv=p=0 $o) $(md5sum $o | cut -c1-32)"
 echo JOIN-END
