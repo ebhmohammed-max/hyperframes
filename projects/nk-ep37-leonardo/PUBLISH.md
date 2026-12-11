@@ -94,7 +94,8 @@ Three points that only you can decide (they were put to you three times; the fil
 
 ஓவியங்கள், வரைபடங்கள், குறிப்பேட்டுப் பக்கங்கள்
 லியோனார்டோவோட படைப்புகள் எல்லாம் உண்மையான படைப்புகளோட மறுபதிப்புகள்; ஒவ்வொண்ணுக்கும் கீழ அது இருக்கற அருங்காட்சியகம் அல்லது நூலகத்தோட பேர் இருக்கு: Gallerie degli Uffizi (Florence); Musée du Louvre, Institut de France (Paris); National Gallery, British Library, British Museum, Victoria and Albert Museum, Royal Academy of Arts (London); Royal Collection Trust (Windsor); Biblioteca Ambrosiana, Biblioteca Trivulziana, Santa Maria delle Grazie (Milan); Biblioteca Reale (Turin); Gallerie dell'Accademia (Venice); Pinacoteca Vaticana; Biblioteca Nacional de España (Madrid); National Gallery of Art (Washington); State Hermitage Museum (St Petersburg); Czartoryski Museum (Kraków); Szépművészeti Múzeum (Budapest).
-[after the files are replaced: one line for each photograph that has a photographer and a licence, in the form "name, licence, Wikimedia Commons".]
+Michelangelo's David (photo): Commonists, CC BY-SA 4.0, via Wikimedia Commons
+[after the files are replaced: one more line for each photograph that has a photographer and a licence, in the same form.]
 பதிமூணு குறிப்பேட்டுப் பக்கங்களோட படம் எங்களுக்குக் கிடைக்கல. அந்த இடங்கள்ல பக்கத்தை வரைஞ்சு காட்டாம, அதோட வாசகத்தை மட்டும் திரையில போட்டிருக்கோம் ("வாசகம் மட்டும்").
 
 இந்த படம் எப்படி செய்யப்பட்டது
@@ -126,12 +127,19 @@ form. The estimate that three quarters or more were lost is one scholar's and is
     Commons photograph "Santa Maria delle Grazie (Milan) - bombardamento del 1943.jpg" (photographer unknown; tagged public
     domain in Italy and in the United States). Both are small: 068 should be exchanged for the full Commons file. 073 shows
     the church, the cloister and the refectory side in ruins; the protected wall itself is not in the picture.
-  - 41 of the 74 rows in `shots/works.tsv` carry the word PLACEHOLDER, "low resolution" or "replace" in their note: 004, 017,
-    023, 027, 034, 037, 044, 050, 053, 062, 068, 076, 079, 091, 094, 103, 104, 108, 111, 112, 116, 118, 124, 127, 131,
-    137, 140, 142, 143, 151, 152, 153, 154, 161, 162, 164, 173, 177, 180, 181, 183. The note says what to take instead.
-  - Photographs of things that are not flat (the David 092, the Sistine ceiling 142, Clos Lucé 159, the tomb slab 183, the
-    refectory in 1943, 073): only a Commons file with a licence that allows commercial use, with the photographer credited in
-    the description.
+  - 38 of the 74 rows in `shots/works.tsv` carry the word PLACEHOLDER, "low resolution" or "replace" in their note: 004, 017,
+    023, 027, 034, 037, 044, 050, 053, 062, 068, 076, 079, 094, 103, 104, 108, 111, 112, 116, 124, 127, 131,
+    137, 140, 142, 143, 151, 152, 153, 154, 161, 162, 164, 173, 180, 181, 183. The note says what to take instead.
+  - Photographs of things that are not flat (the David 092, the Sistine ceiling 142, Clos Lucé 159, the tomb slab 183):
+    only a Commons file with a licence that allows commercial use, with the photographer credited in the description.
+    142 and 183 are still files from web articles. No Commons photograph of the tomb slab was found by search.
+  - **The David (092, N31, a few seconds).** The file is the Commons photograph by the user "Commonists", CC BY-SA 4.0 (read
+    on its file page): the description must carry "Photo: Commonists, CC BY-SA 4.0, via Wikimedia Commons". Separately, and
+    from memory, not looked up: Italian heritage law asks for permission and a fee for commercial use of images of the
+    David, and the Galleria dell'Accademia has taken publishers to court over it. On a monetised channel the safer course
+    is to leave this picture out (the line then holds the copy of the bathers).
+  - Exchanged on 11 Dec 2026 for Commons or library files, nothing left to do: 091 (copy of Michelangelo's bathers,
+    1689 px), 118 (Lilienthal, Library of Congress), 177 (title page of 1651, a university scan).
   - The Royal Collection Trust claims copyright in its photographs of the Windsor drawings (18 files). Wikimedia Commons
     hosts them as public domain. This is a known disagreement; the choice to use them is yours.
   - How to replace one: put the new file in `works/src/` under the same number, correct the row in `works.tsv`, run

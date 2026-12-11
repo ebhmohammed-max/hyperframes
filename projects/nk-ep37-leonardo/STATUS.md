@@ -196,6 +196,11 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
   960x480; the Commons photograph of the bombed convent, 676x395, licence read on its Commons page). New source files in
   `EP37_works_src_05.zip`. `works.tsv` and `credits.json` corrected. **N22 and N24 are rendered again** (`_v2` on Drive;
   the first renders stay there as `EP37_clip_N22.mp4` and `EP37_clip_N24.mp4` and can be deleted).
+- **118 and 177 exchanged** before their clips were rendered: 118 is now the Commons / Library of Congress file of the
+  Lilienthal photograph (2316x1604, public domain, licence read on the Commons page); 177 is a 1400x2055 scan of the 1651
+  title page from treatiseonpainting.org. Both are in `EP37_works_src_06.zip`.
+- **091 exchanged** (Commons file of the Sangallo copy, 1689x1000) before N31 and N34 were rendered. The licence of 092
+  (David) was read: photograph by "Commonists", CC BY-SA 4.0; the note in `works.tsv` and `PUBLISH.md` say what to credit.
 - Renders and uploads of this turn: see "Renders".
 
 ## Not done yet
@@ -309,3 +314,5 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_clip_N25.mp4` | `1_ALaAHPk53kQMPNwxFxIqPQ67Y2Oid0q` |
 | `EP37_works_src_05.zip (068, 073: new files; unpack after 01–04)` | `1zNFjt_DXo_yvddsIYGBcIYiORmjnlZ9S` |
 | `EP37_clip_N26.mp4` | `1GN2I60R-GmZ9Enbw0eoLX3K4cFfqJDlg` |
+| `EP37_works_src_06.zip` | `1N6OmUBPlnGF-z4KeKMl4mF1fBwrdbFZu` |
+| `EP37_clip_N27.mp4` | `1Z9o7__umG2kLh48LG7uYyFIh1ubgkYnu` |
