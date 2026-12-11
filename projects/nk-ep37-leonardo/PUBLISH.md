@@ -194,7 +194,11 @@ form. The estimate that three quarters or more were lost is one scholar's and is
     knocked over); on a small screen the stain can be taken for something else.
   - N19, last line ("in those same years the duke gives him a wall"): the Lady with an Ermine is shown again, as the
     duke's other commission of those years; the wall itself comes in N20.
-  - [after the last 20 pictures are made: add what is odd in them.]
+  - N51 (the woodpecker): the film shows a cut-out window of the picture, because the full picture has two walkers with
+    modern rucksacks on the path behind the tree. The zip on Drive holds the full picture; do not use it uncropped.
+  - N45 (Roman ruins): two small figures with crossbows far off stand for the "bird-catchers" of the note; N46 (the
+    feast): a gilded lion stands in the hall, a stage figure, not the automaton reconstructed.
+  - [after the last 10 pictures are made (N47 to N49): add what is odd in them.]
 - **Known flaws left in:**
   - A reproduction can stay on screen for a long time where several lines speak about one sheet (in N05 the drawing of
     1473 stands for about 50 s, with one plate over it).
