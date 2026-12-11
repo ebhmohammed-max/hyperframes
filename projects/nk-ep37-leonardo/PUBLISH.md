@@ -1,12 +1,11 @@
-# EP37 publish sheet (DRAFT: the film is not finished)
+# EP37 publish sheet
 
 **லியோனார்டோ டா வின்சி · ஏழாயிரம் தாள்கள் · அவர் கையால் எழுதிய பன்னிரண்டு வரிகள்** (Leonardo da Vinci · seven thousand pages ·
 twelve lines written in his own hand) · நிலவன் கதைகள் · 1920×1080, 30 fps · about 70 min 40 s
 
-> **State of this sheet (11 Dec 2026, Turn 10).** All 54 clips are rendered and the film is joined, but **the joined film
-> and the clips N47, N48, N49 are not on Drive yet**: the upload tool refused uploads in that turn (rate limit). Until they
-> are uploaded they exist only on the work machine, which can be emptied between turns; then they have to be made again. Where this sheet and `STATUS.md` disagree about what is rendered,
-> `STATUS.md` is right.
+> **State of this sheet (11 Dec 2026, Turn 11).** The film is joined and on Drive, and so is every clip. The film is
+> **not ready to publish as it is**: section 4 lists what has to happen first (38 reproductions are placeholder files,
+> nobody has watched or listened to the film, and three decisions are yours).
 
 Topic as given: "Leonardo da Vinci: The Genius Who Defined the Renaissance | Full Documentary", 60+ minutes. Leonardo left more
 than 7,000 pages of notes and almost nothing in them about himself. In a few margins he wrote a dated line: a work begun, an
@@ -21,7 +20,7 @@ second hand, and what the film does not do: `FACT_SHEET.md`. The form and the ch
 
 ## 1. The film file
 
-**The film is joined but not yet on Drive** (see the note at the top).
+**The film is on Drive**, folder `EP37_Leonardo`. The size and md5 that Drive reports are the same as those of the joined file.
 
 | | |
 |---|---|
@@ -31,7 +30,7 @@ second hand, and what the film does not do: `FACT_SHEET.md`. The form and the ch
 | md5 | `3fe15dcbbcd4f74b8686fa95322bdcf4` |
 | Picture | H.264, 1920×1080, 30 fps, yuv420p, 127,215 frames |
 | Sound | AAC 192 kbit/s, 48 kHz stereo; **−14.7 LUFS** integrated, true peak −2.9 dBFS, loudness range 3.3 LU |
-| Drive link | not uploaded yet |
+| Drive link | https://drive.google.com/file/d/1rix4szEZ9CjaMNjg_8AhOo15AKikIcM4/view (file id `1rix4szEZ9CjaMNjg_8AhOo15AKikIcM4`) |
 
 Checked on the joined file: the stream data above; picture and sound have the same length (4,240.50 s and 4,240.52 s); the
 length equals the sum of the 54 clips; one still frame at the start of each of the 13 chapters (each chapter card is where

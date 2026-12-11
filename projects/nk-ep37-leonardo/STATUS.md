@@ -233,10 +233,17 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
 
 - The upload tool worked again: `EP37_clip_N47.mp4`, `N48`, `N49`, `EP37_B13_images_158-174.zip` and
   `EP37_untouched_163_174.zip` are on Drive (ids in the table at the end). `hold/` is deleted.
+- **The joined film is on Drive:** `EP37_Leonardo_FULL_1080p.mp4`, id `1rix4szEZ9CjaMNjg_8AhOo15AKikIcM4`; Drive reports
+  2,594,266,812 bytes and md5 `3fe15dcbbcd4f74b8686fa95322bdcf4`, the same as the joined file. It went through the relay
+  (`tools/relay/`): 27 pieces, 6 pushes, edge function `ep37-relay` (deleted again), 17 `execute_query` calls. The first
+  seven calls took 290 MB each; after about 2.1 GB Google answered 429 ("Sorry…") and from then on let through about 100 MB
+  per call with a wait of three minutes between calls. The temporary commits are gone from the branch (reset to `d14e72a5`,
+  forced push).
+- **EP37 is delivered.** What is left is for the person who publishes: `PUBLISH.md` section 4.
 
 ## Not done yet
 
-1. Pictures to generate: none left (Turn 10). To upload: `hold/` (two zips), `EP37_clip_N47.mp4`, `N48`, `N49`, the joined film.
+1. Pictures to generate: none left. To upload: nothing left (Turn 11).
 2. Reproductions without a file (13, all manuscript pages): 055, 063 (Codex Forster II); 074, 081 (Paris MS L); 097
    (Madrid II f. 1r); 109 (Flight of Birds, inside of the cover); 146, 148, 150 (Codex Atlanticus); 155 (Paris MS G cover);
    166 (Atlanticus 673r); 167 (Arundel 245r, the soup page); 175 (Atlanticus "dimmi"). Searches so far found nothing usable.
@@ -247,10 +254,8 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
 3. Before publishing, every file marked PLACEHOLDER, "low resolution" or "replace" in `shots/works.tsv` is to be replaced by
    the Wikimedia Commons or museum file. 068 and 073 were exchanged for public-domain files in Turn 9 (both low resolution). 044, 091 and 092 show nude figures:
    brief, never in the thumbnail.
-4. Upload: `EP37_clip_N47.mp4`, `N48`, `N49`, the two zips in `hold/`, and the joined film (2.6 GB, through `tools/relay/`
-   as for the earlier films). If the work machine was emptied first: restore the clips, render N47 to N49 again
-   (`bash tools/render.sh N47 N48 N49`, about 27 minutes), `bash tools/join.sh` (5 minutes), and write the new md5 into
-   `PUBLISH.md` section 1.
+4. Renders, join and uploads: done (Turn 11). If a clip is rendered again (a replaced reproduction, the David decision),
+   the film has to be joined again (`bash tools/join.sh`, 5 minutes) and uploaded again through `tools/relay/`.
 5. Checks before upload: the four named ones (N25, N27, N29, N30) and four more were looked up in Turn 8 and hold
    (`FACT_SHEET.md`, "Looked up in Turn 8"); the remaining rows marked "memory" are listed there.
 6. To look at in the edit: the credit line in the lower bar is small (24/21/18 px); N08 "begun / not begun" against N51.
@@ -380,3 +385,4 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_clip_N49.mp4` | `1hXjLDTiwVIm9Osqpxj38EIDgotFXOi4F` |
 | `EP37_B13_images_158-174.zip` | `1hhJqsTZBxq0oWkhRnEGkEi_y7wdDF_Ue` |
 | `EP37_untouched_163_174.zip` | `1CN3-TXNxoBVmm4i73HW-PGt5wQK7HULW` |
+| `EP37_Leonardo_FULL_1080p.mp4` (the joined film) | `1rix4szEZ9CjaMNjg_8AhOo15AKikIcM4` |

@@ -14,5 +14,8 @@ on 3 Dec 2026 in about four minutes; the EP23, EP24 and EP25 films went the same
    extensions.http_post('https://<ref>.supabase.co/functions/v1/<slug>', '{"key":…,"budget":15,"piece":97517568,"total":<bytes>,
    "base":"https://raw.githubusercontent.com/<owner>/<repo>/<sha>/relay_tmp","up":"<session_uri>"}', 'application/json') r`
    Each answer gives `st` and `off`; the last one gives `st: "final"` and the Drive file id. `"mode":"query"` only asks how far it is.
-5. Check size and md5 with Drive `list_files`. Then clean up: `git reset --hard <sha before the pieces>`, `rm -rf relay_tmp`,
+   A film over about 2 GB (EP37, 2.6 GB, 11 Dec 2026): after 2.1 GB Google answered 429 with a "Sorry…" page, also to the
+   query. Wait three minutes and call again; each call then moves about 100 MB before the next 429. Nothing is lost: the
+   function asks Google for the offset every time.
+5. Check size and md5 with Drive `list_files` (`q`: `name = '…' and '<folder id>' in parents`; `fields`: `files(id,name,size,md5Checksum)`). Then clean up: `git reset --hard <sha before the pieces>`, `rm -rf relay_tmp`,
    `git push -f`, `delete_edge_function` (`project_ref`, `function_slug`), `git reflog expire --expire=now --all && git gc --prune=now`.
