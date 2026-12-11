@@ -192,6 +192,10 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
   picture.** Ten generated pictures are left: 158, 160, 163 (N47); 165, 168, 169 (N48); 170, 171, 172, 174 (N49).
 - The queue left running in Turn 8 was still alive and went on (N21 finished as soon as the turn began).
 - `tools/chk/`: `mf.sh` (six frames of each rendered clip on one sheet) and `addid.sh` (adds a row to the Drive table).
+- **068 and 073 exchanged** for public-domain files found by search (the Wikipedia copy of the Last Supper reproduction,
+  960x480; the Commons photograph of the bombed convent, 676x395, licence read on its Commons page). New source files in
+  `EP37_works_src_05.zip`. `works.tsv` and `credits.json` corrected. **N22 and N24 are rendered again** (`_v2` on Drive;
+  the first renders stay there as `EP37_clip_N22.mp4` and `EP37_clip_N24.mp4` and can be deleted).
 - Renders and uploads of this turn: see "Renders".
 
 ## Not done yet
@@ -205,7 +209,7 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
    look-W picture out when its line has such a plate. Nothing is drawn in place of the page. If a file is found later, put
    it in `works/src/`, add the `works.tsv` row, run `tools/mat.py`: the page then shows by itself (render the clip again).
 3. Before publishing, every file marked PLACEHOLDER, "low resolution" or "replace" in `shots/works.tsv` is to be replaced by
-   the Wikimedia Commons or museum file; 068 and 073 must not be published as they are. 044, 091 and 092 show nude figures:
+   the Wikimedia Commons or museum file. 068 and 073 were exchanged for public-domain files in Turn 9 (both low resolution). 044, 091 and 092 show nude figures:
    brief, never in the thumbnail.
 4. Renders of the remaining clips (see "Renders": N21–N44 and N52 are ready, N45–N51 wait for pictures), then
    `tools/join.sh` (order N01, TITLE, N02…N52, END; about 2.3 GB, upload through `tools/relay/` as for the earlier films),
@@ -241,7 +245,8 @@ Sound: N02, N06 and N10 measure -16.5 LUFS, peak -1.5 dBFS; `tools/gain.txt` is 
 1. `git fetch origin arena/d486087a-hyperframes && git reset --hard FETCH_HEAD`; `bash tools/setup.sh` (as a background process).
 2. Download every file of the Drive folder into `<repo>/google_drive/` (the two `EP37_B0x_works_…` zips can be left out).
 3. `for z in ../../google_drive/EP37_narration_*.zip; do unzip -o $z -d narration/; done` (this includes `END.mp3`);
-   `mkdir -p out/renders; for f in ../../google_drive/EP37_clip_*.mp4; do n=${f##*EP37_clip_}; mv $f out/renders/$n; done`
+   `mkdir -p out/renders; for f in ../../google_drive/EP37_clip_*.mp4; do n=${f##*EP37_clip_}; mv $f out/renders/$n; done`;
+   then `cd out/renders; for f in *_v2.mp4; do mv $f ${f%_v2.mp4}.mp4; done` (N22 and N24 were rendered twice; `_v2` is the valid one)
 4. `bash tools/restore.sh` (generated pictures from the `_images_` zips; reproductions from the `works_src` zips through
    `tools/mat.py`; film copies in `out/img`).
 5. `node script/build.mjs && python3 shots/expand.py`.
@@ -298,3 +303,9 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_clip_N20.mp4` | `1kpQ7Rwa8wMgR21tqbvGlDKb5CGQr0lrc` |
 | `EP37_B12_images_147-185.zip (147, 149, 156, 157, 176, 178, 179, 182, 184, 185)` | `1gC-LczmaD7DmaO9Nb7frlDTFx6gV3R6s` |
 | `EP37_clip_N21.mp4` | `1N2ZJQjsXpZOBlSFMPZTvzKL7mwPjCJoJ` |
+| `EP37_clip_N22.mp4` | `1eNIKHX9sevS5WxIDMMmMzSVMOPxvdJc1` |
+| `EP37_clip_N23.mp4` | `1RX260DLr1iHvpD971UqwXIYO1ZQq6Fnh` |
+| `EP37_clip_N24.mp4` | `1xR_tcUYCC-6JVplJ6BTg1aILHIEJ764y` |
+| `EP37_clip_N25.mp4` | `1_ALaAHPk53kQMPNwxFxIqPQ67Y2Oid0q` |
+| `EP37_works_src_05.zip (068, 073: new files; unpack after 01–04)` | `1zNFjt_DXo_yvddsIYGBcIYiORmjnlZ9S` |
+| `EP37_clip_N26.mp4` | `1GN2I60R-GmZ9Enbw0eoLX3K4cFfqJDlg` |

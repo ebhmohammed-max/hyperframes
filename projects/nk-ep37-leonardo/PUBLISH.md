@@ -121,13 +121,16 @@ form. The estimate that three quarters or more were lost is one scholar's and is
   வின்ட்சர், அருண்டெல், மாட்ரிட், ஃபெராரா; and for the numbers and dates, which are spoken in full.
 - **Replace the reproduction files before publishing.** The 74 files came from an image search (print shops, blogs, news
   sites, Wikimedia Commons). The works are in the public domain; the files are not all free to use.
-  - **068** (the Last Supper on its wall) is a CC BY-NC-SA photograph and **073** (the refectory in 1943) has no clear rights.
-    **Neither may be published as it is.**
-  - 42 of the 74 rows in `shots/works.tsv` carry the word PLACEHOLDER, "low resolution" or "replace" in their note: 004, 017,
-    023, 027, 034, 037, 044, 050, 053, 062, 068, 073, 076, 079, 091, 094, 103, 104, 108, 111, 112, 116, 118, 124, 127, 131,
+  - **068** (the Last Supper) and **073** (the convent after the bombing of 1943) were replaced on 11 Dec 2026 by
+    public-domain files: 068 is the Wikipedia copy (960 px) of a plain reproduction of the painting, 073 is the Wikimedia
+    Commons photograph "Santa Maria delle Grazie (Milan) - bombardamento del 1943.jpg" (photographer unknown; tagged public
+    domain in Italy and in the United States). Both are small: 068 should be exchanged for the full Commons file. 073 shows
+    the church, the cloister and the refectory side in ruins; the protected wall itself is not in the picture.
+  - 41 of the 74 rows in `shots/works.tsv` carry the word PLACEHOLDER, "low resolution" or "replace" in their note: 004, 017,
+    023, 027, 034, 037, 044, 050, 053, 062, 068, 076, 079, 091, 094, 103, 104, 108, 111, 112, 116, 118, 124, 127, 131,
     137, 140, 142, 143, 151, 152, 153, 154, 161, 162, 164, 173, 177, 180, 181, 183. The note says what to take instead.
   - Photographs of things that are not flat (the David 092, the Sistine ceiling 142, Clos Lucé 159, the tomb slab 183, the
-    refectory wall 068): only a Commons file with a licence that allows commercial use, with the photographer credited in
+    refectory in 1943, 073): only a Commons file with a licence that allows commercial use, with the photographer credited in
     the description.
   - The Royal Collection Trust claims copyright in its photographs of the Windsor drawings (18 files). Wikimedia Commons
     hosts them as public domain. This is a known disagreement; the choice to use them is yours.

@@ -269,8 +269,8 @@ from memory of the standard books; **read this table before recording and look u
   whose work it is. The photographs of three-dimensional things (the David, Clos Lucé, the tomb, the refectory wall) have a
   photographer with rights: only a Commons file with a licence that allows commercial use, credited in the description.
   The Ingres picture is labelled as a painting of 1818 after Vasari's story, not as a record.
-- 068 (the Last Supper wall) is at present a CC BY-NC-SA photograph and 073 (the 1943 photograph) has no clear rights:
-  neither may be published; both are placeholders for the edit.
+- (Changed on 11 Dec 2026: both were exchanged for public-domain files, see `works.tsv`.) Until then: 068 (the Last Supper wall) was a CC BY-NC-SA photograph and 073 (the 1943 photograph) had no clear rights:
+  neither could have been published.
 
 ### Third batch (Turn 6: 24 files) and what the files really are
 
