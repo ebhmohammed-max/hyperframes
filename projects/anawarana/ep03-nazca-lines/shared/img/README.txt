@@ -1,0 +1,1 @@
+AI stills for EP03 live here as n01-01.jpg … (1920×1080). The 117 stills of the delivered imagery pass were lost in a sandbox reset before they were pushed; regenerate per PLAYBOOK §12 before re-rendering EP03 with imagery.

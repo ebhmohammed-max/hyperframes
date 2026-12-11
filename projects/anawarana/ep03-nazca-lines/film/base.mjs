@@ -87,7 +87,7 @@ export function card(id, { n, stamp, title, sub = "", t = 0, dark = false }) {
     #${id} .in { position: relative; width: 1240px; padding: 54px 64px 58px; background: ${P.paper}; color: ${P.ink};
       box-shadow: 0 40px 90px rgba(0,0,0,0.5); transform: rotate(-0.5deg); }
     #${id} .in:before { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(23,19,16,0.18); }
-    #${id} .n { font: 600 30px/1 "AW Plex Mono"; letter-spacing: 4px; color: ${P.terra2}; }
+    #${id} .n { font: 600 30px/1 "AW Sans"; letter-spacing: 4px; color: ${P.terra2}; }
     #${id} .st { font: 600 27px/1 "AW Sans"; letter-spacing: 0.5px; color: ${P.ink2}; margin-top: 10px; }
     #${id} .ti { font: 700 82px/1.12 "AW Serif"; margin-top: 22px; letter-spacing: -0.5px; }
     #${id} .su { font: 500 30px/1.5 "AW Sans"; color: ${P.ink2}; margin-top: 14px; }

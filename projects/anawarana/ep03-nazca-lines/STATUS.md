@@ -2,7 +2,34 @@
 
 STATUS — overwritten every turn. Build history: `git log -p -- projects/anawarana/ep03-nazca-lines/STATUS.md`.
 
-## DELIVERED — 11 Dec 2026
+## REVISED CUT DELIVERED — imagery pass, 11 Dec 2026
+
+| | |
+|---|---|
+| Master | `out/final/EP03_NazcaLines_FULL_1080p.mp4` — 528,607,542 B (504 MB), 489.688 s (8:10), h264 1920×1080 30 fps + AAC 192k stereo, **−13.9 LUFS, true peak −2.1 dBFS**, md5 `b403a06eec15dfc75ab0acdd467549cf` |
+| Drive | folder `1HxR5Yu48T8zgdoMttsnerMb7xkCy7sSV` holds **one file**: `EP03_NazcaLines_FULL_1080p.mp4`, id `1Qm7eSwGnacVCOzLBacopw4ZPBL7Nlgm-`, 528,607,542 B, md5 read back from Drive = `b403a06eec15dfc75ab0acdd467549cf`. Link: https://drive.google.com/file/d/1Qm7eSwGnacVCOzLBacopw4ZPBL7Nlgm-/view |
+| Imagery | 117 AI-generated, story-aligned stills (≈14.3 per minute) layered under the approved animation via `film/imgbed.mjs`: Ken Burns, 0.8 s dissolves, caption veil (N02/N06/N07/N09 left-weighted), standing credit "AI නිරූපණය". Motion design, script, narration, captions and timings unchanged. Three Sinhala strings that had been set in a Latin-only mono font (tofu) now use AW Sans: chapter-card label, N07 kicker, END heading |
+| Superseded (trash, recoverable) | pre-imagery master `10eVjFVLhJREugIZistpKR_AKTAuuVusE`, 5-part folder `17I6PDXeJ1llID1q7fe-y8_F6xKCEjJ-0`, clips folder `1Om4fCQwmlNhcriT7kE1tphGs4sS9GU02` |
+| QC | blackdetect: no black segment in any clip except END's own fade (master: 489.22–489.65 s); silencedetect −45 dB/1.2 s: none; 22-frame contact sheet + full-res checks at 97 s and 353 s |
+
+**How it got into Drive:** six raw chunks (5 × 90,000,000 + 78,607,542 B) uploaded with the connector
+into a temporary folder, made public, then `tools/drive_relay_fn.ts` (v3) fed Drive's resumable
+session via Supabase `public.http(...)` — ≈4.2 MB/s. Chunk folder deleted permanently, edge function
+deleted, folder read back to one file.
+
+## Sandbox reset after delivery — what this repository holds now
+
+The reset wiped the local workspace before the imagery-pass commit was pushed. The **delivered film
+on Drive is complete**; the repository was restored to the last pushed commit (`29daf5d`, the
+pre-imagery cut) and then re-equipped: `film/imgbed.mjs` (reference implementation, tolerant of a
+missing stills folder), `tools/imgnorm.py`, `tools/imgderive.py`, `tools/drive_relay_fn.ts` (v3),
+the three font fixes, and `projects/anawarana/PLAYBOOK.md` (the full method). **Not in the
+repository: the 117 stills and the per-clip `imageBed(...)` wiring in s01–s09/end.** To re-render
+EP03 with imagery: regenerate the stills per PLAYBOOK §12 (n01-01… per clip, 10 per turn), run
+`imgnorm.py`, then wire each clip per the veil table (N01 .46 · N02 .90 left · N03 .62 · N04 .58 ·
+N05 .56 · N06 .80 left · N07 .88 left · N08 .66 · N09 .80 left · END .42), rebuild, render, join.
+
+## DELIVERED (pre-imagery cut, superseded on Drive) — 11 Dec 2026
 
 | | |
 |---|---|

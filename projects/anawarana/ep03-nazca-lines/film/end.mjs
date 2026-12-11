@@ -15,7 +15,7 @@ export default function END({ dur = 14 }) {
     #mk .m { font: 500 27px/1 "AW Sans"; letter-spacing: 5px; color: ${P.terra}; }
     #mk .t { font: 700 58px/1.2 "AW Serif"; color: ${P.bone}; margin-top: 16px; }
     #src { position: absolute; left: 300px; right: 300px; bottom: 96px; z-index: 20; text-align: center; }
-    #src .h { font: 500 19px/1 "AW Plex Mono"; letter-spacing: 3px; color: rgba(246,238,218,0.45); }
+    #src .h { font: 500 19px/1 "AW Sans"; letter-spacing: 3px; color: rgba(246,238,218,0.45); }
     #src .s { font: 400 21px/1.7 "AW Sans"; color: rgba(246,238,218,0.62); margin-top: 12px; }
     #fade { position: absolute; inset: 0; z-index: 80; background: #000; opacity: 0; }`,
     html: `
