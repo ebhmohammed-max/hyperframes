@@ -1,0 +1,12 @@
+# EP03 build artifacts. Plates, fonts, sfx and narration stay in Git on purpose: they cost a
+# generation turn each and the sandbox is wiped between sessions.
+# Everything the render can rebuild from code is ignored.
+out/
+*.wav
+*.bak
+__pycache__/
+film/N*/
+film/TITLE/
+film/END/
+narration/text/
+relay_tmp/
