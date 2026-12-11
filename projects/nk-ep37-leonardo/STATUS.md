@@ -221,7 +221,7 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
 3. Before publishing, every file marked PLACEHOLDER, "low resolution" or "replace" in `shots/works.tsv` is to be replaced by
    the Wikimedia Commons or museum file. 068 and 073 were exchanged for public-domain files in Turn 9 (both low resolution). 044, 091 and 092 show nude figures:
    brief, never in the thumbnail.
-4. Renders of the remaining clips (see "Renders": N21–N44 and N52 are ready, N45–N51 wait for pictures), then
+4. Renders of the last three clips (N47, N48, N49, after their ten pictures are made; everything else is rendered), then
    `tools/join.sh` (order N01, TITLE, N02…N52, END; about 2.3 GB, upload through `tools/relay/` as for the earlier films),
    then fill the places marked "[after the join]" in `PUBLISH.md`.
 5. Checks before upload: the four named ones (N25, N27, N29, N30) and four more were looked up in Turn 8 and hold
@@ -256,7 +256,7 @@ Sound: N02, N06 and N10 measure -16.5 LUFS, peak -1.5 dBFS; `tools/gain.txt` is 
 2. Download every file of the Drive folder into `<repo>/google_drive/` (the two `EP37_B0x_works_…` zips can be left out).
 3. `for z in ../../google_drive/EP37_narration_*.zip; do unzip -o $z -d narration/; done` (this includes `END.mp3`);
    `mkdir -p out/renders; for f in ../../google_drive/EP37_clip_*.mp4; do n=${f##*EP37_clip_}; mv $f out/renders/$n; done`;
-   then `cd out/renders; for f in *_v2.mp4; do mv $f ${f%_v2.mp4}.mp4; done` (N22 and N24 were rendered twice; `_v2` is the valid one)
+   then `cd out/renders; for f in *_v2.mp4; do mv $f ${f%_v2.mp4}.mp4; done` (N22, N24, N45 and N51 were rendered twice; `_v2` is the valid one)
 4. `bash tools/restore.sh` (generated pictures from the `_images_` zips; reproductions from the `works_src` zips through
    `tools/mat.py`; film copies in `out/img`).
 5. `node script/build.mjs && python3 shots/expand.py`.
@@ -347,3 +347,4 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_clip_N50.mp4` | `1O0pkGiiYgd99CDVtOM62lNSBRcp8Mk7x` |
 | `EP37_clip_N51.mp4` | `1i6jQ3JvBn-mhne0ozD7aznPwzQGmtHv6` |
 | `EP37_clip_N45_v2.mp4` | `1xRrPfCDy6HeYGnAyF5J4OUJnbecqIIh8` |
+| `EP37_clip_N51_v2.mp4` | `1lIHAVxkVSJblxLzIWmxNw4fT7_kBxyP4` |

@@ -25,7 +25,8 @@ second hand, and what the film does not do: `FACT_SHEET.md`. The form and the ch
 what was checked on the joined file.]
 
 What exists: the narration (52 clips and the end card, 68 min 32 s of voice), the title card, the end card, and the clips
-listed as rendered in `STATUS.md`, each uploaded to the Drive folder `EP37_Leonardo` as `EP37_clip_<name>.mp4`. The film
+listed as rendered in `STATUS.md`, each uploaded to the Drive folder `EP37_Leonardo` as `EP37_clip_<name>.mp4`. Four clips
+were rendered twice (N22, N24, N45, N51): the valid file is the one ending `_v2`; the older file of the same clip is out of date. The film
 will be 54 clips joined in the order N01, TITLE, N02 … N52, END with `tools/join.sh`, about 2.3 GB (H.264, 1920×1080, 30 fps,
 4 to 6 Mbit/s; the picture is not encoded again in the join; the sound gets one gain for the whole film and a peak limiter).
 
