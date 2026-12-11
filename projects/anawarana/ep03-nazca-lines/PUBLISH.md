@@ -19,8 +19,9 @@
 `df5fd62f102f78dc32bbeff1cecbed2a`. Drive ෆෝල්ඩරය `Anawarana_Sinhala/EP03 — නාස්කා රේඛා
 (Nazca Lines)` (id `1HxR5Yu48T8zgdoMttsnerMb7xkCy7sSV`).
 
-**වැදගත්:** Drive කනෙක්ටරයේ එක් ගොනුවක උපරිම ප්‍රමාණය 100 MB බැවින්, මාස්ටරය **දර්ශන
-සීමාවලින් කැපූ කොටස් 5ක්** ලෙස බහාලී ඇත (stream copy — නැවත encode නොකෙරේ):
+**මාස්ටරය එක් ගොනුවක් ලෙස ඇත:** `EP03_NazcaLines_FULL_1080p.mp4` — Drive id
+`10eVjFVLhJREugIZistpKR_AKTAuuVusE`, 253,915,154 B, md5 `0367a587d6f586a85362f23c7815bd21` (වැඩබිමේ මාස්ටරයට
+බයිට් අනුව සමානයි). පහත කොටස් 5 ඒ මාස්ටරයේම විකල්ප පිටපතකි (stream copy):
 
 | කොටස | කාලය | බයිට | md5 | Drive id |
 |---|---|---|---|---|
