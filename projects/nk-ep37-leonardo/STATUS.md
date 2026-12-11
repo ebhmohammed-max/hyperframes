@@ -201,6 +201,11 @@ Form: twelve lines in his own hand (see `OUTLINE.md`). Opening LIFE, closing FAC
   title page from treatiseonpainting.org. Both are in `EP37_works_src_06.zip`.
 - **091 exchanged** (Commons file of the Sangallo copy, 1689x1000) before N31 and N34 were rendered. The licence of 092
   (David) was read: photograph by "Commonists", CC BY-SA 4.0; the note in `works.tsv` and `PUBLISH.md` say what to credit.
+- **Two faults found in the frames and mended, both clips rendered again:** N45, the source line under the quote "he
+  hindered me in anatomy" ran off the right edge of the frame (104 letters on one line): shortened in
+  `script/fx_table.mjs`, and `film/fx.mjs` now stops with an error at more than 90 letters. N51, the woodpecker sat at the
+  lower right and half under the caption: new window `CROP` (205, 176, 1005, 626) in `tools/sheet.py`. Valid files:
+  `EP37_clip_N45_v2.mp4`, `EP37_clip_N51_v2.mp4`.
 - Renders and uploads of this turn: see "Renders".
 
 ## Not done yet
@@ -236,8 +241,8 @@ Rendered clips go to Drive one file each, `EP37_clip_<name>.mp4` (about 4.5 Mbit
 |---|---|
 | TITLE, END | rendered, on Drive |
 | N01–N44, N52 | rendered, on Drive (`EP37_clip_<name>.mp4`); six frames of each looked at (Turn 9: N21–N44, N52) |
-| N22, N24 | rendered a second time in Turn 9 after pictures 068 and 073 were exchanged: the valid files are `EP37_clip_N22_v2.mp4` and `EP37_clip_N24_v2.mp4`; the first files of those names on Drive are out of date |
-| N45, N46, N50, N51 | every picture is there (Turn 9); in queue 4 of Turn 9, see the Drive table for what was uploaded |
+| N22, N24, N45, N51 | rendered a second time in Turn 9 (N22, N24: pictures 068 and 073 exchanged; N45: a source line ran off the frame; N51: the woodpecker window). The valid files are `EP37_clip_<name>_v2.mp4`; the files without `_v2` on Drive are out of date |
+| N46, N50 | rendered in Turn 9, on Drive; six frames of each looked at |
 | N47, N48, N49 | wait for the last 10 generated pictures; then `node film/gen.mjs N47 N48 N49` and `bash tools/render.sh N47 N48 N49` |
 
 Timing on this machine (2 cores): 6 to 7 s of rendering per second of film, 5 to 10 minutes a clip. **The queue only moves
@@ -339,3 +344,6 @@ Folder `EP37_Leonardo`: `1kh_y6v1u-mOx8LpdyFerKiWk24LYueiN`
 | `EP37_clip_N24_v2.mp4` | `1PPQM3XDnYMOjjgP2WVKPJUXzvI2oQFPH` |
 | `EP37_clip_N45.mp4` | `1gC_2f3wSpKzRAicRko3-wGsqvYc0zGg3` |
 | `EP37_clip_N46.mp4` | `1TDffN8TApjK3ee59k5GADbTfDguPPx-c` |
+| `EP37_clip_N50.mp4` | `1O0pkGiiYgd99CDVtOM62lNSBRcp8Mk7x` |
+| `EP37_clip_N51.mp4` | `1i6jQ3JvBn-mhne0ozD7aznPwzQGmtHv6` |
+| `EP37_clip_N45_v2.mp4` | `1xRrPfCDy6HeYGnAyF5J4OUJnbecqIIh8` |

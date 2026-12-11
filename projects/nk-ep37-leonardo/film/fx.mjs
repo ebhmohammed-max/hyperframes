@@ -74,6 +74,7 @@ ${d.rows.map(([t, , cls = ""], k) => `        <div id="${id}-w${k}" class="fx-ro
       snd("click-soft", T[0], 0.12);
     }
     if (fx.quote) {
+      if ([...(fx.quote.src || "")].length > 90) throw new Error(`quote source line over 90 letters (it is one line and runs off the frame): ${fx.quote.src}`);
       const q = fx.quote, len = [...q.t].length, fs = len <= 70 ? 56 : len <= 120 ? 50 : len <= 170 ? 44 : 39;
       blk(id, a0, a1, `      <div id="${id}-q" class="fx-q"><div id="${id}-m" class="fx-qm">“</div><div id="${id}-t" class="fx-qt" style="font-size: ${fs}px">${esc(q.t)}</div><div id="${id}-s" class="fx-qs">${esc(q.src)}</div></div>`, 2);
       js += fin(`#${id}-m`, a0 + 0.2, "", 0.3) + `      tl.fromTo("#${id}-t", { opacity: 0, scaleX: -1 }, { opacity: 1, scaleX: 1, duration: 0.8, ease: "power2.inOut" }, ${r(a0 + 0.25)});\n` + fin(`#${id}-s`, a0 + 1.1) + fout(`#${id}-q`, a1);
