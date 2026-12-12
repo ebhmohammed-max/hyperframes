@@ -25,6 +25,26 @@
         background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='240' height='240' filter='url(%23n)' opacity='0.9'/></svg>");
       }
       #fadeout { position: absolute; inset: 0; z-index: 99; background: #000; opacity: 0; pointer-events: none; }
+
+      /* ---- Anawarana chrome + captions ---- */
+      #chrome { position:absolute; left:118px; top:54px; right:118px; z-index:91; pointer-events:none;
+        display:flex; justify-content:space-between; align-items:flex-start; opacity:1; }
+      #chrome .mark { font:500 22px "Source Sans 3", sans-serif; letter-spacing:.18em; color:#A9B5AE;
+        text-transform:uppercase; display:flex; align-items:center; gap:14px; }
+      #chrome .mark .ring { width:12px; height:12px; border:2px solid #C9A227; border-radius:50%; display:inline-block; }
+      #chrome .cwrap { position:relative; width:120px; height:26px; }
+      #chrome .cnum { position:absolute; right:0; top:0; font:500 21px "IBM Plex Mono", monospace;
+        letter-spacing:.14em; color:#A9B5AE; opacity:0; white-space:nowrap; }
+      #chrome .cnum.on { opacity:1; }
+      #chrome .hrule { position:absolute; left:0; right:0; top:40px; height:1px; background:rgba(169,181,174,.28); }
+      #capwrap { position:absolute; left:118px; bottom:96px; width:1460px; z-index:92; pointer-events:none; }
+      .capline { position:absolute; left:0; bottom:0; width:100%; opacity:0; }
+      .capline .tag { display:flex; align-items:center; gap:10px; margin-bottom:10px;
+        font:600 23px "Source Sans 3", sans-serif; letter-spacing:.16em; color:#A9B5AE; text-transform:uppercase; }
+      .capline .tag i { width:10px; height:10px; display:inline-block; flex:none; }
+      .capline .ctxt { font:500 47px/1.42 "Source Sans 3", sans-serif; color:#F0E8D8;
+        text-shadow:0 2px 16px rgba(0,0,0,.8); }
+      .capline .ctxt b { color:#E8C97A; font-weight:600; }
     </style>
   </head>
   <body>
@@ -55,6 +75,80 @@
       <div id="vignette"></div>
       <div id="grain"></div>
       <div id="fadeout"></div>
+
+      <div id="chrome">
+        <div class="mark"><span class="ring"></span>Atlas Understory · AU001</div>
+        <div class="cwrap">
+          <span class="cnum on" id="cn-1">01 / 07</span>
+          <span class="cnum" id="cn-2">02 / 07</span>
+          <span class="cnum" id="cn-3">03 / 07</span>
+          <span class="cnum" id="cn-4">04 / 07</span>
+          <span class="cnum" id="cn-5">05 / 07</span>
+          <span class="cnum" id="cn-6">06 / 07</span>
+          <span class="cnum" id="cn-7">07 / 07</span>
+        </div>
+        <div class="hrule"></div>
+      </div>
+      <div id="capwrap"><!-- CAPS:START -->
+      <div class="capline" id="cap-0"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">In the 12th century BCE, a Syrian port sent a letter that never arrived.</div></div>
+      <div class="capline" id="cap-1"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">The city was burned before the courier could leave — and the fire baked the message into permanence.</div></div>
+      <div class="capline" id="cap-2"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">80 clay tablets were swallowed by the same conflagration.</div></div>
+      <div class="capline" id="cap-3"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">They are still being read today.</div></div>
+      <div class="capline" id="cap-4"><div class="tag"><i style="background:#6fb3ad"></i>OUR VERDICT</div><div class="ctxt">This is the story the ashes kept.</div></div>
+      <div class="capline" id="cap-5"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">Before it fell, the Late Bronze Age was the first truly connected world.</div></div>
+      <div class="capline" id="cap-6"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">Ports from Cyprus to the Nile exchanged tin from Afghanistan, copper from Cyprus, glass and ivory from Egypt.</div></div>
+      <div class="capline" id="cap-7"><div class="tag"><i style="background:#8ea872"></i>MEASURED</div><div class="ctxt">A single shipwreck off southern Turkey — Uluburun, c.1300 BCE — carried the inventory of at least 7 kingdoms in one hull</div></div>
+      <div class="capline" id="cap-8"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">Palaces ran on this network.</div></div>
+      <div class="capline" id="cap-9"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">When harvest failed, kings wrote to each other across borders:</div></div>
+      <div class="capline" id="cap-10"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">the Hittite court demanded grain from Egypt in ships, and the pharaoh answered.</div></div>
+      <div class="capline" id="cap-11"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">Ugarit's own king wrote: “With me, plenty has become famine.”</div></div>
+      <div class="capline" id="cap-12"><div class="tag"><i style="background:#6fb3ad"></i>OUR VERDICT</div><div class="ctxt">The system worked — right up until the moment it didn't.</div></div>
+      <div class="capline" id="cap-13"><div class="tag"><i style="background:#c1663d"></i>RESEARCHER'S VIEW</div><div class="ctxt">The cracks came from three directions at once.</div></div>
+      <div class="capline" id="cap-14"><div class="tag"><i style="background:#8ea872"></i>MEASURED</div><div class="ctxt">Pollen cores: deep drought across the Levant from c.1250 BCE</div></div>
+      <div class="capline" id="cap-15"><div class="tag"><i style="background:#8ea872"></i>MEASURED</div><div class="ctxt">The ground itself remembers the failing harvests.</div></div>
+      <div class="capline" id="cap-16"><div class="tag"><i style="background:#8ea872"></i>MEASURED</div><div class="ctxt">A 50-year earthquake storm, 1225–1175 BCE</div></div>
+      <div class="capline" id="cap-17"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">Cities were damaged — but many were rebuilt.</div></div>
+      <div class="capline" id="cap-18"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">And the letters turned desperate: grain for Hatti, ships for Ugarit, famine inland at Emar</div></div>
+      <div class="capline" id="cap-19"><div class="tag"><i style="background:#6fb3ad"></i>OUR VERDICT</div><div class="ctxt">No single wound killed this world.</div></div>
+      <div class="capline" id="cap-20"><div class="tag"><i style="background:#6fb3ad"></i>OUR VERDICT</div><div class="ctxt">It was bleeding from three.</div></div>
+      <div class="capline" id="cap-21"><div class="tag"><i style="background:#c1663d"></i>RESEARCHER'S VIEW</div><div class="ctxt">Ask the record who did it, and the record refuses to answer neatly.</div></div>
+      <div class="capline" id="cap-22"><div class="tag"><i style="background:#c1663d"></i>RESEARCHER'S VIEW</div><div class="ctxt">“Sea Peoples” was coined in 1855 by Emmanuel de Rougé — it appears nowhere in the inscriptions</div></div>
+      <div class="capline" id="cap-23"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">What those inscriptions say is specific:</div></div>
+      <div class="capline" id="cap-24"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">Year 5 of Merneptah, c.1207 BCE — Ekwesh, Teresh, Lukka, Sherden, Shekelesh marched with Libya</div></div>
+      <div class="capline" id="cap-25"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">Year 8 of Ramesses III, c.1177 BCE — a different coalition:</div></div>
+      <div class="capline" id="cap-26"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">Peleset, Tjeker, Shekelesh, Denyen, Weshesh — came “from the midst of the sea,”</div></div>
+      <div class="capline" id="cap-27"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">and Egypt's scribes carved the victory at Medinet Habu.</div></div>
+      <div class="capline" id="cap-28"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">But look closely at the reliefs:</div></div>
+      <div class="capline" id="cap-29"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">ox-carts carry women and children behind the warriors.</div></div>
+      <div class="capline" id="cap-30"><div class="tag"><i style="background:#6fb3ad"></i>OUR VERDICT</div><div class="ctxt">Not only an invasion — a migration: people fleeing a world coming apart</div></div>
+      <div class="capline" id="cap-31"><div class="tag"><i style="background:#6fb3ad"></i>OUR VERDICT</div><div class="ctxt">What the evidence will not let us say: that one year, one enemy, ended it all</div></div>
+      <div class="capline" id="cap-32"><div class="tag"><i style="background:#8ea872"></i>MEASURED</div><div class="ctxt">Tell Tweini ash layer: destruction c.1192 BCE — 15 years before Ramesses' battle</div></div>
+      <div class="capline" id="cap-33"><div class="tag"><i style="background:#8ea872"></i>MEASURED</div><div class="ctxt">Ugarit fell c.1185 BCE; Emar the same year (legal document)</div></div>
+      <div class="capline" id="cap-34"><div class="tag"><i style="background:#c1663d"></i>RESEARCHER'S VIEW</div><div class="ctxt">“The ships of the enemy have come” — may not have been found in a kiln at all;</div></div>
+      <div class="capline" id="cap-35"><div class="tag"><i style="background:#c1663d"></i>RESEARCHER'S VIEW</div><div class="ctxt">it may have fallen from an upper floor after the city was abandoned</div></div>
+      <div class="capline" id="cap-36"><div class="tag"><i style="background:#c1663d"></i>RESEARCHER'S VIEW</div><div class="ctxt">Scholars speak of a “perfect storm”: drought, quake, famine, migration, severed trade —</div></div>
+      <div class="capline" id="cap-37"><div class="tag"><i style="background:#c1663d"></i>RESEARCHER'S VIEW</div><div class="ctxt">each shock amplifying the next.</div></div>
+      <div class="capline" id="cap-38"><div class="tag"><i style="background:#6fb3ad"></i>OUR VERDICT</div><div class="ctxt">There is no smoking gun.</div></div>
+      <div class="capline" id="cap-39"><div class="tag"><i style="background:#6fb3ad"></i>OUR VERDICT</div><div class="ctxt">That is not a gap in the story.</div></div>
+      <div class="capline" id="cap-40"><div class="tag"><i style="background:#6fb3ad"></i>OUR VERDICT</div><div class="ctxt">That is the story.</div></div>
+      <div class="capline" id="cap-41"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">Ugarit's last king was Ammurapi.</div></div>
+      <div class="capline" id="cap-42"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">His letters survive because the enemy burned the archive that received them.</div></div>
+      <div class="capline" id="cap-43"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">His army and chariots stranded abroad, his fleet away in Lukka —</div></div>
+      <div class="capline" id="cap-44"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">and then: “Our city is sacked, and may you know it.”</div></div>
+      <div class="capline" id="cap-45"><div class="tag"><i style="background:#8ea872"></i>MEASURED</div><div class="ctxt">Eclipse tablet fixes January 1192 BCE —</div></div>
+      <div class="capline" id="cap-46"><div class="tag"><i style="background:#8ea872"></i>MEASURED</div><div class="ctxt">an Egyptian chancellor executed in 1191 BCE writes into an archive not yet destroyed</div></div>
+      <div class="capline" id="cap-47"><div class="tag"><i style="background:#8ea872"></i>MEASURED</div><div class="ctxt">The city fell between those anchors — never rebuilt for 600 years</div></div>
+      <div class="capline" id="cap-48"><div class="tag"><i style="background:#6fb3ad"></i>OUR VERDICT</div><div class="ctxt">The courier never left.</div></div>
+      <div class="capline" id="cap-49"><div class="tag"><i style="background:#6fb3ad"></i>OUR VERDICT</div><div class="ctxt">The message outlived the kingdom that wrote it.</div></div>
+      <div class="capline" id="cap-50"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">Egypt survived — smaller, poorer, but standing.</div></div>
+      <div class="capline" id="cap-51"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">Some “Sea Peoples” settled in Canaan — named in an Egyptian work list, c.1100 BCE</div></div>
+      <div class="capline" id="cap-52"><div class="tag"><i style="background:#c9a962"></i>ON RECORD</div><div class="ctxt">The Hittite empire vanished.</div></div>
+      <div class="capline" id="cap-53"><div class="tag"><i style="background:#8ea872"></i>MEASURED</div><div class="ctxt">Ugarit's harbor silted over.</div></div>
+      <div class="capline" id="cap-54"><div class="tag"><i style="background:#6fb3ad"></i>OUR VERDICT</div><div class="ctxt">The connected world of the Bronze Age did not fall in a single year —</div></div>
+      <div class="capline" id="cap-55"><div class="tag"><i style="background:#6fb3ad"></i>OUR VERDICT</div><div class="ctxt">it came apart strand by strand, the way a system always does.</div></div>
+      <div class="capline" id="cap-56"><div class="tag"><i style="background:#6fb3ad"></i>OUR VERDICT</div><div class="ctxt">The letters were the last thing it wrote.</div></div>
+      <div class="capline" id="cap-57"><div class="tag"><i style="background:#6fb3ad"></i>OUR VERDICT</div><div class="ctxt">We are still reading them.</div></div>
+      <!-- CAPS:END --></div>
     </div>
 
     <script>
@@ -66,5 +160,6 @@
       tl.to("#fadeout", { opacity: 1, duration: 2.2, ease: "power2.in" }, 357.8);
       window.__timelines["main"] = tl;
     </script>
+    <script src="caps.js"></script>
   </body>
 </html>

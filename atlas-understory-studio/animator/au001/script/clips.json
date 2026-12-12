@@ -1,0 +1,79 @@
+[
+ {
+  "id": "N01",
+  "slug": "s0",
+  "title": "The last letter",
+  "stamp": "COLD OPEN",
+  "filmStart": 0.6,
+  "audio": "audio/vo1_cold.wav",
+  "dur": 22.576916,
+  "lines": 5,
+  "chars": 315
+ },
+ {
+  "id": "N02",
+  "slug": "s2",
+  "title": "The world that fell",
+  "stamp": "THE LATE BRONZE AGE",
+  "filmStart": 26.5,
+  "audio": "audio/vo2_world.wav",
+  "dur": 46.10322,
+  "lines": 8,
+  "chars": 634
+ },
+ {
+  "id": "N03",
+  "slug": "s3",
+  "title": "Three kinds of evidence",
+  "stamp": "THE CRACKS",
+  "filmStart": 76.5,
+  "audio": "audio/vo3_cracks.wav",
+  "dur": 38.603175,
+  "lines": 8,
+  "chars": 568
+ },
+ {
+  "id": "N04",
+  "slug": "s5",
+  "title": "Ask the record",
+  "stamp": "MIDDLE POINT",
+  "filmStart": 133,
+  "audio": "audio/vo4_sea.wav",
+  "dur": 52.291338,
+  "lines": 10,
+  "chars": 822
+ },
+ {
+  "id": "N05",
+  "slug": "s6",
+  "title": "Four stresses",
+  "stamp": "A PERFECT STORM",
+  "filmStart": 196,
+  "audio": "audio/vo5_storm.wav",
+  "dur": 49.470113,
+  "lines": 10,
+  "chars": 757
+ },
+ {
+  "id": "N06",
+  "slug": "s7",
+  "title": "The last letter",
+  "stamp": "THE LETTER",
+  "filmStart": 266,
+  "audio": "audio/vo6_letter.wav",
+  "dur": 42.097778,
+  "lines": 9,
+  "chars": 621
+ },
+ {
+  "id": "N07",
+  "slug": "s8",
+  "title": "Coda",
+  "stamp": "CODA",
+  "filmStart": 324.5,
+  "audio": "audio/vo7_coda.wav",
+  "dur": 32.085488,
+  "lines": 8,
+  "chars": 435
+ }
+]

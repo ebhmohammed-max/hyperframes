@@ -1,0 +1,466 @@
+[
+ {
+  "clip": "N01",
+  "slug": "s0",
+  "filmStart": 0.6,
+  "say": "In the twelfth century before Christ, a Syrian port sent a letter that never arrived.",
+  "cap": "In the 12th century BCE, a Syrian port sent a letter that never arrived.",
+  "tag": "F"
+ },
+ {
+  "clip": "N01",
+  "slug": "s0",
+  "filmStart": 0.6,
+  "say": "The city was burned before the courier could leave — and the fire baked the message into permanence.",
+  "cap": "The city was burned before the courier could leave — and the fire baked the message into permanence.",
+  "tag": "F"
+ },
+ {
+  "clip": "N01",
+  "slug": "s0",
+  "filmStart": 0.6,
+  "say": "Eighty clay tablets were swallowed by the same conflagration.",
+  "cap": "80 clay tablets were swallowed by the same conflagration.",
+  "tag": "F"
+ },
+ {
+  "clip": "N01",
+  "slug": "s0",
+  "filmStart": 0.6,
+  "say": "They are still being read today.",
+  "cap": "They are still being read today.",
+  "tag": "F"
+ },
+ {
+  "clip": "N01",
+  "slug": "s0",
+  "filmStart": 0.6,
+  "say": "This is the story the ashes kept.",
+  "cap": "This is the story the ashes kept.",
+  "tag": "O"
+ },
+ {
+  "clip": "N02",
+  "slug": "s2",
+  "filmStart": 26.5,
+  "say": "Before it fell, the Late Bronze Age was the first truly connected world.",
+  "cap": "Before it fell, the Late Bronze Age was the first truly connected world.",
+  "tag": "F"
+ },
+ {
+  "clip": "N02",
+  "slug": "s2",
+  "filmStart": 26.5,
+  "say": "Ports from Cyprus to the Nile exchanged tin from Afghanistan, copper from Cyprus, glass and ivory from Egypt.",
+  "cap": "Ports from Cyprus to the Nile exchanged tin from Afghanistan, copper from Cyprus, glass and ivory from Egypt.",
+  "tag": "F"
+ },
+ {
+  "clip": "N02",
+  "slug": "s2",
+  "filmStart": 26.5,
+  "say": "A single shipwreck off southern Turkey — Uluburun, about thirteen hundred BCE — carried the inventory of at least seven kingdoms in one hull.",
+  "cap": "A single shipwreck off southern Turkey — Uluburun, c.1300 BCE — carried the inventory of at least 7 kingdoms in one hull",
+  "tag": "T"
+ },
+ {
+  "clip": "N02",
+  "slug": "s2",
+  "filmStart": 26.5,
+  "say": "Palaces ran on this network.",
+  "cap": "Palaces ran on this network.",
+  "tag": "F"
+ },
+ {
+  "clip": "N02",
+  "slug": "s2",
+  "filmStart": 26.5,
+  "say": "When harvest failed, kings wrote to each other across borders:",
+  "cap": "When harvest failed, kings wrote to each other across borders:",
+  "tag": "F"
+ },
+ {
+  "clip": "N02",
+  "slug": "s2",
+  "filmStart": 26.5,
+  "say": "the Hittite court demanded grain from Egypt in ships, and the pharaoh answered.",
+  "cap": "the Hittite court demanded grain from Egypt in ships, and the pharaoh answered.",
+  "tag": "F"
+ },
+ {
+  "clip": "N02",
+  "slug": "s2",
+  "filmStart": 26.5,
+  "say": "Ugarit's own king wrote to a correspondent: 'With me, plenty has become famine.'",
+  "cap": "Ugarit's own king wrote: “With me, plenty has become famine.”",
+  "tag": "F"
+ },
+ {
+  "clip": "N02",
+  "slug": "s2",
+  "filmStart": 26.5,
+  "say": "The system worked — right up until the moment it didn't.",
+  "cap": "The system worked — right up until the moment it didn't.",
+  "tag": "O"
+ },
+ {
+  "clip": "N03",
+  "slug": "s3",
+  "filmStart": 76.5,
+  "say": "The cracks came from three directions at once.",
+  "cap": "The cracks came from three directions at once.",
+  "tag": "C"
+ },
+ {
+  "clip": "N03",
+  "slug": "s3",
+  "filmStart": 76.5,
+  "say": "Pollen cores from the Sea of Galilee and the Syrian coast record a deep drought spreading across the Levant from around twelve-fifty BCE.",
+  "cap": "Pollen cores: deep drought across the Levant from c.1250 BCE",
+  "tag": "T"
+ },
+ {
+  "clip": "N03",
+  "slug": "s3",
+  "filmStart": 76.5,
+  "say": "The ground itself remembers the failing harvests.",
+  "cap": "The ground itself remembers the failing harvests.",
+  "tag": "T"
+ },
+ {
+  "clip": "N03",
+  "slug": "s3",
+  "filmStart": 76.5,
+  "say": "A fifty-year 'earthquake storm' walked the same coastline from Greece to Ugarit between twelve-twenty-five and eleven-seventy-five.",
+  "cap": "A 50-year earthquake storm, 1225–1175 BCE",
+  "tag": "T"
+ },
+ {
+  "clip": "N03",
+  "slug": "s3",
+  "filmStart": 76.5,
+  "say": "Cities were damaged — but many were rebuilt.",
+  "cap": "Cities were damaged — but many were rebuilt.",
+  "tag": "F"
+ },
+ {
+  "clip": "N03",
+  "slug": "s3",
+  "filmStart": 76.5,
+  "say": "And the letters turned desperate: grain for Hatti, ships for Ugarit, a famine inland at Emar.",
+  "cap": "And the letters turned desperate: grain for Hatti, ships for Ugarit, famine inland at Emar",
+  "tag": "F"
+ },
+ {
+  "clip": "N03",
+  "slug": "s3",
+  "filmStart": 76.5,
+  "say": "No single wound killed this world.",
+  "cap": "No single wound killed this world.",
+  "tag": "O"
+ },
+ {
+  "clip": "N03",
+  "slug": "s3",
+  "filmStart": 76.5,
+  "say": "It was bleeding from three.",
+  "cap": "It was bleeding from three.",
+  "tag": "O"
+ },
+ {
+  "clip": "N04",
+  "slug": "s5",
+  "filmStart": 133,
+  "say": "Ask the record who did it, and the record refuses to answer neatly.",
+  "cap": "Ask the record who did it, and the record refuses to answer neatly.",
+  "tag": "C"
+ },
+ {
+  "clip": "N04",
+  "slug": "s5",
+  "filmStart": 133,
+  "say": "The phrase 'Sea Peoples' was coined in eighteen-fifty-five by the French Egyptologist Emmanuel de Rougé — it appears nowhere in the Egyptian inscriptions themselves.",
+  "cap": "“Sea Peoples” was coined in 1855 by Emmanuel de Rougé — it appears nowhere in the inscriptions",
+  "tag": "C"
+ },
+ {
+  "clip": "N04",
+  "slug": "s5",
+  "filmStart": 133,
+  "say": "What those inscriptions say is specific:",
+  "cap": "What those inscriptions say is specific:",
+  "tag": "F"
+ },
+ {
+  "clip": "N04",
+  "slug": "s5",
+  "filmStart": 133,
+  "say": "in the fifth year of Merneptah, around twelve-oh-seven, northerners — Ekwesh, Teresh, Lukka, Sherden, Shekelesh — marched with Libya against the Delta.",
+  "cap": "Year 5 of Merneptah, c.1207 BCE — Ekwesh, Teresh, Lukka, Sherden, Shekelesh marched with Libya",
+  "tag": "F"
+ },
+ {
+  "clip": "N04",
+  "slug": "s5",
+  "filmStart": 133,
+  "say": "In year eight of Ramesses III, about eleven-seventy-seven, a different coalition —",
+  "cap": "Year 8 of Ramesses III, c.1177 BCE — a different coalition:",
+  "tag": "F"
+ },
+ {
+  "clip": "N04",
+  "slug": "s5",
+  "filmStart": 133,
+  "say": "Peleset, Tjeker, Shekelesh, Denyen, Weshesh — came 'from the midst of the sea,'",
+  "cap": "Peleset, Tjeker, Shekelesh, Denyen, Weshesh — came “from the midst of the sea,”",
+  "tag": "F"
+ },
+ {
+  "clip": "N04",
+  "slug": "s5",
+  "filmStart": 133,
+  "say": "and Egypt's scribes carved the victory at Medinet Habu.",
+  "cap": "and Egypt's scribes carved the victory at Medinet Habu.",
+  "tag": "F"
+ },
+ {
+  "clip": "N04",
+  "slug": "s5",
+  "filmStart": 133,
+  "say": "But look closely at the reliefs:",
+  "cap": "But look closely at the reliefs:",
+  "tag": "F"
+ },
+ {
+  "clip": "N04",
+  "slug": "s5",
+  "filmStart": 133,
+  "say": "ox-carts carry women and children behind the warriors.",
+  "cap": "ox-carts carry women and children behind the warriors.",
+  "tag": "F"
+ },
+ {
+  "clip": "N04",
+  "slug": "s5",
+  "filmStart": 133,
+  "say": "This was not only an invasion. It was a migration — people fleeing a world coming apart.",
+  "cap": "Not only an invasion — a migration: people fleeing a world coming apart",
+  "tag": "O"
+ },
+ {
+  "clip": "N05",
+  "slug": "s6",
+  "filmStart": 196,
+  "say": "Here is what the evidence will not let us say: that one year, one enemy, ended it all.",
+  "cap": "What the evidence will not let us say: that one year, one enemy, ended it all",
+  "tag": "O"
+ },
+ {
+  "clip": "N05",
+  "slug": "s6",
+  "filmStart": 196,
+  "say": "Radiocarbon from the ash layer at Tell Tweini dates the northern Levant's destruction to about eleven-ninety-two — fifteen years before Ramesses fought his 'Sea Peoples' battle.",
+  "cap": "Tell Tweini ash layer: destruction c.1192 BCE — 15 years before Ramesses' battle",
+  "tag": "T"
+ },
+ {
+  "clip": "N05",
+  "slug": "s6",
+  "filmStart": 196,
+  "say": "Ugarit fell around eleven-eighty-five; Emar the same year, by the date on a legal document.",
+  "cap": "Ugarit fell c.1185 BCE; Emar the same year (legal document)",
+  "tag": "T"
+ },
+ {
+  "clip": "N05",
+  "slug": "s6",
+  "filmStart": 196,
+  "say": "The famous letter — 'the ships of the enemy have come' — may not even have been found in a kiln at all;",
+  "cap": "“The ships of the enemy have come” — may not have been found in a kiln at all;",
+  "tag": "C"
+ },
+ {
+  "clip": "N05",
+  "slug": "s6",
+  "filmStart": 196,
+  "say": "a reexamination suggests it fell from an upper floor after the city was already abandoned.",
+  "cap": "it may have fallen from an upper floor after the city was abandoned",
+  "tag": "C"
+ },
+ {
+  "clip": "N05",
+  "slug": "s6",
+  "filmStart": 196,
+  "say": "Scholars now speak of a 'perfect storm': drought, earthquakes, famine, migration, severed trade —",
+  "cap": "Scholars speak of a “perfect storm”: drought, quake, famine, migration, severed trade —",
+  "tag": "C"
+ },
+ {
+  "clip": "N05",
+  "slug": "s6",
+  "filmStart": 196,
+  "say": "each shock amplifying the next.",
+  "cap": "each shock amplifying the next.",
+  "tag": "C"
+ },
+ {
+  "clip": "N05",
+  "slug": "s6",
+  "filmStart": 196,
+  "say": "There is no smoking gun.",
+  "cap": "There is no smoking gun.",
+  "tag": "O"
+ },
+ {
+  "clip": "N05",
+  "slug": "s6",
+  "filmStart": 196,
+  "say": "That is not a gap in the story.",
+  "cap": "That is not a gap in the story.",
+  "tag": "O"
+ },
+ {
+  "clip": "N05",
+  "slug": "s6",
+  "filmStart": 196,
+  "say": "That is the story.",
+  "cap": "That is the story.",
+  "tag": "O"
+ },
+ {
+  "clip": "N06",
+  "slug": "s7",
+  "filmStart": 266,
+  "say": "Ugarit's last king was Ammurapi.",
+  "cap": "Ugarit's last king was Ammurapi.",
+  "tag": "F"
+ },
+ {
+  "clip": "N06",
+  "slug": "s7",
+  "filmStart": 266,
+  "say": "His letters survive because the enemy burned the archive that received them.",
+  "cap": "His letters survive because the enemy burned the archive that received them.",
+  "tag": "F"
+ },
+ {
+  "clip": "N06",
+  "slug": "s7",
+  "filmStart": 266,
+  "say": "He reported his army and chariots stranded abroad, his fleet away in Lukka —",
+  "cap": "His army and chariots stranded abroad, his fleet away in Lukka —",
+  "tag": "F"
+ },
+ {
+  "clip": "N06",
+  "slug": "s7",
+  "filmStart": 266,
+  "say": "and then: 'Our city is sacked, and may you know it.'",
+  "cap": "and then: “Our city is sacked, and may you know it.”",
+  "tag": "F"
+ },
+ {
+  "clip": "N06",
+  "slug": "s7",
+  "filmStart": 266,
+  "say": "Modern dating brackets the end: an eclipse recorded on a tablet fixes January, eleven-ninety-two —",
+  "cap": "Eclipse tablet fixes January 1192 BCE —",
+  "tag": "T"
+ },
+ {
+  "clip": "N06",
+  "slug": "s7",
+  "filmStart": 266,
+  "say": "and an Egyptian chancellor executed in eleven-ninety-one sends his letter into an archive that could not yet be destroyed.",
+  "cap": "an Egyptian chancellor executed in 1191 BCE writes into an archive not yet destroyed",
+  "tag": "T"
+ },
+ {
+  "clip": "N06",
+  "slug": "s7",
+  "filmStart": 266,
+  "say": "The city fell between those anchors, and was never rebuilt — not for six hundred years.",
+  "cap": "The city fell between those anchors — never rebuilt for 600 years",
+  "tag": "T"
+ },
+ {
+  "clip": "N06",
+  "slug": "s7",
+  "filmStart": 266,
+  "say": "The courier never left.",
+  "cap": "The courier never left.",
+  "tag": "O"
+ },
+ {
+  "clip": "N06",
+  "slug": "s7",
+  "filmStart": 266,
+  "say": "The message outlived the kingdom that wrote it.",
+  "cap": "The message outlived the kingdom that wrote it.",
+  "tag": "O"
+ },
+ {
+  "clip": "N07",
+  "slug": "s8",
+  "filmStart": 324.5,
+  "say": "Egypt survived — smaller, poorer, but standing.",
+  "cap": "Egypt survived — smaller, poorer, but standing.",
+  "tag": "F"
+ },
+ {
+  "clip": "N07",
+  "slug": "s8",
+  "filmStart": 324.5,
+  "say": "Some of the 'Sea Peoples' were settled in Canaan, and their names appear in an Egyptian work list from about eleven-hundred BCE.",
+  "cap": "Some “Sea Peoples” settled in Canaan — named in an Egyptian work list, c.1100 BCE",
+  "tag": "F"
+ },
+ {
+  "clip": "N07",
+  "slug": "s8",
+  "filmStart": 324.5,
+  "say": "The Hittite empire vanished.",
+  "cap": "The Hittite empire vanished.",
+  "tag": "F"
+ },
+ {
+  "clip": "N07",
+  "slug": "s8",
+  "filmStart": 324.5,
+  "say": "Ugarit's harbor silted over.",
+  "cap": "Ugarit's harbor silted over.",
+  "tag": "T"
+ },
+ {
+  "clip": "N07",
+  "slug": "s8",
+  "filmStart": 324.5,
+  "say": "The connected world of the Bronze Age did not fall in a single year —",
+  "cap": "The connected world of the Bronze Age did not fall in a single year —",
+  "tag": "O"
+ },
+ {
+  "clip": "N07",
+  "slug": "s8",
+  "filmStart": 324.5,
+  "say": "it came apart strand by strand, the way a system always does.",
+  "cap": "it came apart strand by strand, the way a system always does.",
+  "tag": "O"
+ },
+ {
+  "clip": "N07",
+  "slug": "s8",
+  "filmStart": 324.5,
+  "say": "The letters were the last thing it wrote.",
+  "cap": "The letters were the last thing it wrote.",
+  "tag": "O"
+ },
+ {
+  "clip": "N07",
+  "slug": "s8",
+  "filmStart": 324.5,
+  "say": "We are still reading them.",
+  "cap": "We are still reading them.",
+  "tag": "O"
+ }
+]

@@ -1,0 +1,11 @@
+N01 <<< check:  line 4 sps 7.59 (med 5.26) — They are still being read today.
+N01: dur 22.577 med_sps 5.26 segs 18 lines 5 first 0.72 last 22.77
+N02 <<< check:  line 1 sps 6.57 (med 4.85) — Before it fell, the Late Bronze Age was  ; line 8 sps 9.33 (med 4.85) — The system worked — right up until the m
+N02: dur 46.103 med_sps 4.85 segs 33 lines 8 first 26.57 last 72.33
+N03: dur 38.603 med_sps 4.84 segs 30 lines 8 first 76.65 last 114.80
+N04 <<< check:  line 3 sps 10.43 (med 6.8) — What those inscriptions say is specific:
+N04: dur 52.291 med_sps 6.8 segs 38 lines 10 first 133.05 last 185.00
+N05: dur 49.47 med_sps 6.26 segs 40 lines 10 first 196.12 last 245.12
+N06: dur 42.098 med_sps 6.64 segs 33 lines 9 first 266.07 last 307.70
+N07 <<< check:  line 8 sps 7.40 (med 5.48) — We are still reading them.
+N07: dur 32.086 med_sps 5.48 segs 23 lines 8 first 324.62 last 356.35
