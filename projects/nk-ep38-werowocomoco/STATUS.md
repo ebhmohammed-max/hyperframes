@@ -98,11 +98,29 @@ people", 20–30 minutes. Form: one trench read from the top down, four layers (
   early end); to be looked at on the rendered clip.
 - **Done so far:** title, N01–N12, end card = 14 of 20 parts, 16 min 27 s of about 24 min.
 
+## Turn 5 (12 Dec 2026)
+
+- **Pictures:** 042 and 043 made again (`shots/redo.json`; zip `EP38_B93_images_042-043.zip`): the soldiers now wear
+  dress of 1609 and the town in the distance has barrel-roofed houses; the empty frames are arched saplings. New: 052–059
+  (zip `EP38_B05_images_052-059.zip`). All ten looked at at 1100 or 900 px (`_sheet_E38S5`, `S6`); nothing rejected. Small
+  things noted in `PUBLISH.md`, section 4 (052 three far figures in white coats, 054 a northern-looking forest, 056 a dark
+  pot by the fire).
+- **More pictures per line.** In N13–N18 many lines had no picture of their own, so one picture stood for up to 55 s.
+  22 lines now bring back a picture from earlier in the film that fits what is said (`script/fx_table.mjs`, key `reuse`;
+  N12 lines 4 and 5 were done the turn before). The narration is unchanged.
+- **Renders:** N10 again (new 042 and 043), N13, N14, N15, N16 (65.3, 68.7, 67.5, 89.3, 53.3 s; −16.4 to −16.5 LUFS, peaks
+  −1.3 to −1.7 dBFS). Frames looked at (`_sheet_E38F18`–`F22`): nothing found. On Drive: `EP38_N10_v2.mp4` (the valid one),
+  `EP38_N13.mp4`, `EP38_N14.mp4`, `EP38_N15.mp4`, `EP38_N16.mp4`.
+- **`PUBLISH.md` drafted** (five sections, as for EP37); section 1 and the chapter times wait for the join.
+- **Done so far:** title, N01–N16, end card = 18 of 20 parts, 21 min 5 s of about 24 min.
+- **Out of date on Drive (not deleted):** `EP38_N02.mp4`, `EP38_N03.mp4`, `EP38_N10.mp4`, `EP38_N12.mp4`; the first 008 and
+  012 inside B01, the first 042 and 043 inside B04.
+
 ## Next
 
-1. Pictures: make 042 and 043 again (`shots/redo.json`), then 052–059 (ten a turn); the turn after: 060–064.
-   For 054 (the first town of about 1200) add to the prompt: houses with rounded barrel roofs of bent saplings and mats, no
-   gables, no thatch, no chimneys. Look at every new picture at 1280 px, not only on the small sheet.
-2. Render N10 again when 042 and 043 are right (delete `out/renders/N10.mp4` first), then N13–N18 as their pictures arrive
-   (`node film/gen.mjs <clip>`, `bash tools/render.sh <clips>`, `bash tools/frames.sh`), upload to Drive.
-3. `bash tools/join.sh`, upload the film, `PUBLISH.md` (model: `../nk-ep37-leonardo/PUBLISH.md`).
+1. Pictures 060–064 (five; prompts in `shots/prompts.json`; for 060 and 062–064 write "coastal Virginia, loblolly pines,
+   flat low land"). Look at each at 1100 px.
+2. `node film/gen.mjs N17`, `N18`; `bash tools/render.sh N17 N18`; frames; on N18 look at the last line: the "95%" card
+   must be gone before the closing sentence, and the plates with `until` (N17 lines 0, 1, 3; N18 line 1). Upload.
+3. `bash tools/join.sh` → `out/final/EP38_Werowocomoco_FULL_1080p.mp4`; frames at the chapter starts; `$PY tools/chapters.py`;
+   upload (over 100 MB: `tools/relay/`); fill section 1 and the chapters of `PUBLISH.md`; final report.
