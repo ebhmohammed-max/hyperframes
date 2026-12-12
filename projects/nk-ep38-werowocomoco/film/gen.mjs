@@ -194,7 +194,7 @@ export function build(cid, opt = {}) {
   if (hasCard) {
     const PC = "#e0a35a", RED = "#cf6a3f", no = Number(clip.sec), up = no > 4;
     const [date = "", sub = ""] = clip.stamp.split(" · ");
-    const tl_ = [...clip.title].length, fs = tl_ <= 14 ? 104 : tl_ <= 22 ? 86 : tl_ <= 34 ? 70 : 58;
+    const tl_ = [...clip.title].length, two = tl_ > 20, fs = tl_ <= 14 ? 104 : tl_ <= 20 ? 86 : 74; // a long title takes two balanced lines
     const first = SHOTS.find((x) => x.clip === cid && x.look !== "W" && existsSync(join(ROOT, "out/img", pad3(x.n) + ".jpg")));
     const BG = first ? cardBg(pad3(first.n), CARD) : { css: "", html: "", js: "" };
     const LY = CLIPS.filter((c) => c.title && Number(c.sec) <= 4).map((c) => c.stamp.split(" · ")[0]); // the years of the four layers
@@ -223,7 +223,7 @@ ${BG.css}
     #k-lab { font: 600 44px/1.4 "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }
     #k-lab b { font: 600 62px/1 "NK Oswald", sans-serif; padding: 0 6px 0 12px; color: #f6efdc; }
     #k-lab i { font: 500 40px/1 "NK Oswald", sans-serif; font-style: normal; color: rgba(246,239,220,0.6); }
-    #k-title { margin-top: 8px; font: 700 ${fs}px/1.42 "NK Serif Tamil", serif; color: #f4ecdc; white-space: nowrap; opacity: 0; }
+    #k-title { margin-top: 8px; width: 1130px; font: 700 ${fs}px/${two ? 1.34 : 1.42} "NK Serif Tamil", serif; color: #f4ecdc; ${two ? "text-wrap: balance" : "white-space: nowrap"}; opacity: 0; }
     #k-rule { margin-top: 22px; width: 380px; height: 3px; background: ${RED}; transform-origin: 0% 50%; }
     #k-date { margin-top: 20px; font: 600 50px/1.4 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.03em; color: ${PC}; white-space: nowrap; opacity: 0; }
     #k-sub { font: 500 33px/1.5 "NK Sans Tamil", sans-serif; color: rgba(244,236,220,0.82); white-space: nowrap; opacity: 0; }`;

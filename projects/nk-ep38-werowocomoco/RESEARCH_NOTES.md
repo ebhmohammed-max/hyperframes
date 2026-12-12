@@ -56,9 +56,18 @@ some dates and sizes; the film ties each date to its ditch or post and uses the 
   search extracts): 523.8 acres; 2,770 housing units approved on 11 December 2007, then with tribal support; a buyer under
   contract since 2024; first archaeology found tens of thousands of artefacts; six tribal nations ask for it to be preserved.
 
+## Used with a warning
+
+- "Why will you take by force what you may have quietly by love … why will you destroy them that supply you with food":
+  recorded by Smith as Powhatan's words at the meeting of January 1609 (Proceedings, 1612; Generall Historie, 1624).
+  Whether the words are his is in doubt. N10 quotes them as "what Smith wrote down that he said" and the next line says
+  that every word of his reaches us through an English pen.
+- Jamestown: William Kelso began digging in 1994 and found the fort that was thought lost to the river (Historic
+  Jamestowne). A Virginia Indian cooking pot from the fort with residue of meat and maize: said from the same pages'
+  account of Indian pottery in the fort; **the residue analysis was not checked against a page.**
+
 ## Not used, and why
 
 - The burial of a child found at the site: the film shows and tells no burial.
-- "Why will you take by force what you may have quietly by love": recorded by Smith, authenticity in doubt; not quoted.
 - The exact words of Lynn Ripley and of Chief William Miles: no page with their words was read, so the film reports the
   owners' condition and the chief's reservation without quotation.
