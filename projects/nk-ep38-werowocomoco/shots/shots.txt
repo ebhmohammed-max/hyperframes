@@ -1,0 +1,87 @@
+# EP38 shot list source. clip|line (0-based)|name|look|subject.  Looks and cast: shots/expand.py ({TOWN}, {PEOPLE}, {ENGLISH}, {DIG}, {CREW}).
+# Looks P S X H are generated; look W is a reproduction (the subject field names the thing, its maker, date and collection).
+# Rules: no generated face of a real person; no human remains; no tipis or feather bonnets; no violence; no writing in generated pictures.
+# Rows are only ever added at the end of the file: the running number of a picture is its row number.
+# N01 opening: one and a half feet
+N01|0|field_dawn|P|a flat ploughed farm field beside a wide calm tidal river in coastal Virginia at dawn, low mist over the brown furrows, a line of dark woods at the far edge, nobody there
+N01|0|ditch_section|P|the clean vertical wall of a shallow archaeological trench cut into yellow-brown clay, and in that wall a dark brown bowl-shaped band of soil, knee deep and an arm wide, the filled-in cross-section of an ancient ditch under a thin layer of dark plough soil, a steel trowel stuck in the floor for scale
+N01|1|charcoal_bag|H|a hand in a thin work glove using steel tweezers to lift a small black piece of charcoal out of dark soil, a small clear plastic sample bag with no label held ready in the other hand
+N01|2|w_smith_map|W|John Smith, map of Virginia, engraved by William Hole, 1612 (Library of Congress, Geography and Map Division)
+N01|3|w_smith_map_powhatan|W|John Smith, map of Virginia, 1612: the corner picture of Powhatan in his house (detail) (Library of Congress)
+N01|5|trench_layers|P|looking down into a deep square archaeological trench whose four straight walls show clear horizontal layers of soil in different colours, dark brown at the top, then grey-brown, then yellow clay, then orange sand, a wooden ladder leaning in one corner, a bucket on the grass at the edge
+N01|6|river_today|P|the low shore of a wide tidal river in coastal Virginia today in late afternoon light, marsh grass, a small plain wooden pier, an open green field behind, far woods, nobody there
+# N02 layer 1: Lynn Ripley's walks
+N02|1|walk_dog|S|a woman in a plain jacket and boots seen from behind, walking slowly along the edge of a freshly ploughed field beside a river with a brown retriever dog at her side, her head bent to look at the ground, overcast light after rain
+N02|1|sherds_ground|X|small broken pieces of plain brown pottery and one small triangular stone arrow point lying half washed out on wet ploughed clay after rain, seen close from above
+N02|3|chimney|P|a lone old chimney of rough grey stone standing by itself among tall trees near a small creek, ivy on it, no house left around it, soft morning light
+N02|4|drawers|H|two hands pulling open a wide shallow steel drawer in which rows of brown pottery sherds, stone arrow points and broken clay pipe stems lie sorted on grey foam, a garage workbench behind out of focus
+# N03 layer 1: 603 holes, the tribes invited, the announcement
+N03|0|pier_view|S|a man in a plain coat seen from behind standing at the end of a small wooden pier, looking out over a wide shallow bay of a tidal river where the mouths of three small creeks open between marsh and woods, winter light
+N03|1|shovel_tests|P|a wide flat winter farm field in which a long straight row of small round holes, each with a little heap of soil beside it and a thin plain orange pin flag, runs away to the distance, two small figures far away with a shovel and a sieve
+N03|2|blue_bead|H|an open palm with soil on the fingers holding one tiny sky-blue glass bead, the dark earth of a field out of focus below
+N03|3|meeting_field|S|about fifteen people in ordinary modern winter coats standing together in a loose circle on a brown winter farm field beside a wide river, seen from far away and from behind, grey sky
+N03|4|w_site_photo|W|Werowocomoco today, the field and the York River at Purtan Bay, Gloucester County, Virginia (photograph, National Park Service)
+# N04 layer 2: what the English wrote
+N04|0|three_ships|S|three small English sailing ships of 1607 at anchor close to the wooded shore of a wide river, and on the low bank a small triangular fort of upright logs being built, tiny figures far away, hazy spring light
+N04|2|w_white_secotan|W|John White, the town of Secotan, watercolour, 1585 (British Museum). An Algonquian town in North Carolina, not Werowocomoco
+N04|2|canoes_tribute|S|three dugout log canoes loaded with baskets of maize and bundles of deerskins coming in to the shore of {TOWN}; {PEOPLE} waiting on the bank
+N04|3|winter_march|S|a line of small figures walking in single file through a bare winter forest dusted with snow, {PEOPLE}, and among them one man in English dress of 1607, all far away
+N04|4|w_pocahontas_1616|W|Simon van de Passe, Matoaka alias Rebecca (Pocahontas), engraving, London 1616 (National Portrait Gallery, Smithsonian Institution)
+N04|4|w_generall_historie|W|John Smith, The Generall Historie of Virginia, New-England, and the Summer Isles, London 1624, engraved title page
+# N05 layer 2: thirty score, and the copper
+N05|0|w_true_relation|W|John Smith, A True Relation of such occurrences and accidents of noate as hath hapned in Virginia, London 1608, title page
+N05|1|path_inland|P|a worn footpath leading away from the river shore, past mat-covered houses and through bare winter garden plots, toward one very long mat-covered house standing by itself at the edge of the woods far inland, {TOWN}, cold clear light, nobody close
+N05|2|copper_trade|H|two pairs of hands meeting over a woven mat: one pair in dark wool sleeves holding out small bright squares of sheet copper, the other pair under the edge of a deerskin mantle holding a basket of dried maize ears
+N05|3|copper_scraps|X|about twenty small flat scraps of old sheet copper, green and brown with corrosion, laid in neat rows on a plain white laboratory tray under a desk lamp
+# N06 layer 2: the long house
+N06|1|post_molds|P|a wide flat excavation floor of scraped yellow clay in which two long rows of small dark round soil stains, each marked by a plain pin flag, outline the shape of a very long narrow building with rounded ends; {CREW} kneeling with trowels far away; {DIG}
+N06|1|longhouse_frame|S|the frame of a very long barrel-roofed house under construction: rows of bent saplings tied into arches, the first woven reed mats being fastened over one end, small figures far away, {PEOPLE}, tall woods behind, soft light
+# N07 layer 2: the crown of 1608
+N07|0|gifts|X|English royal gifts of 1608 set out on a wooden chest in a dim room: a pewter basin and ewer, a folded scarlet wool cloak, a plain small gilt crown resting on the cloak, the carved post of a wooden bedstead behind
+N07|1|great_house_inside|S|the inside of a very long house of bent saplings and reed mats lit by a row of small fires down the middle, smoke in the roof, and at the far end a low raised platform piled with mats and furs, empty, nobody on it, a few figures in deerskin mantles sitting along the walls in deep shadow
+N07|2|crown_hands|H|the hands and dark wool sleeves of two men holding a small plain gilt crown in the air above the shoulder of a tall figure wrapped in a scarlet cloak who stands upright and is seen only from behind, head out of frame, firelight
+N07|4|w_powhatan_mantle|W|Powhatan's Mantle, deerskin with shell beadwork, Virginia, before 1638 (Ashmolean Museum, Oxford)
+# N08 layer 2: the well at James Fort
+N08|0|w_james_fort|W|James Fort at Jamestown, Virginia: the site of the 1607 fort with the rebuilt line of the palisade (photograph)
+N08|1|well_shaft|P|looking straight down into an old square timber-lined well shaft in an archaeological excavation, wet dark soil at the bottom, a bucket on a rope, planks around the edge
+N08|1|shell_beads|X|hundreds of very small pale flat disc beads cut from shell lying on dark cloth, a few of them threaded on a short string, seen close
+N08|2|bead_making|H|two hands under the fringed edge of a deerskin sleeve turning a thin wooden drill with a stone point into a tiny disc of shell on a flat stone, with broken mussel shells and half-made shell discs lying around it
+N08|3|w_white_cooking|W|John White, cooking in a pot (The seething of their meate in Potts of earth), watercolour, 1585 (British Museum). North Carolina Algonquians
+N08|4|fort_inside|S|inside a small triangular fort of upright logs in 1608: low mud-walled thatched huts, a well with a wooden frame, and beside one hut two women wrapped in deerskin mantles sitting on the ground seen from behind, bent over their work; {ENGLISH} far in the background
+# N09 layer 2: the drought in the tree rings
+N09|2|cypress_swamp|P|very old bald cypress trees standing in still dark swamp water, wide buttressed trunks, cypress knees rising from the water, grey light, no people
+N09|3|tree_core|X|a thin pencil-wide core of pale wood with very fine dark growth rings, glued into a grooved wooden mount, lying under a magnifying lamp on a laboratory bench
+N09|4|dry_field|P|a garden plot of maize in a summer of drought: short yellow stalks with shrivelled leaves in cracked dry earth, mat-covered houses behind, {TOWN}, hard white light, nobody there
+# N10 layer 2: 1609, the town is left
+N10|0|armed_boat|S|a small open English boat of 1609 run up on a frozen river shore in winter, {ENGLISH} stepping out with matchlock muskets on their shoulders, bare woods and a few mat-covered houses beyond
+N10|4|empty_town|P|an abandoned town at dusk: the bare frames of long houses, bent saplings with the mats taken off, cold ash where fires were, weeds in the garden plots, the wide river behind, nobody there
+# N11 layer 3: the two ditches
+N11|0|two_stains|P|a square archaeological trench with a flat scraped floor of yellow clay across which two straight dark brown bands of soil, each an arm wide, run side by side a few steps apart, a trowel and a brush lying beside one of them, string lines at the edges
+N11|1|long_trench_aerial|P|a high aerial view of a green farm field beside a wide river in which a very long narrow strip of opened ground runs straight across the field, and inside the strip two thin dark parallel lines of soil run its whole length; a few tiny figures; {DIG}
+N11|3|w_white_pomeiooc|W|John White, the town of Pomeiooc inside its palisade, watercolour, 1585 (British Museum). An Algonquian town in North Carolina
+N11|4|ditch_recon|P|two long shallow ditches freshly dug side by side in a straight line across an open clearing, low banks of earth beside them, on the near side mat-covered houses by the river and on the far side a quiet stand of tall trees, morning mist, nobody there, {TOWN}
+# N12 layer 3: the map sent to Spain
+N12|0|w_zuniga_map|W|The Zúñiga map: a sketch map of Virginia sent by the Spanish ambassador Pedro de Zúñiga to Philip III in September 1608 (Archivo General de Simancas)
+N12|0|spy_desk|X|a dark wooden desk of 1608 by candlelight: a folded sheet of paper tied with cord and closed with red wax, a quill, an inkwell, a second folded sheet with its blank side up
+N12|1|w_zuniga_detail|W|The Zúñiga map, 1608: the mark at Werowocomoco (detail) (Archivo General de Simancas)
+# N13 layer 3: the date
+N13|0|charred_maize|X|a few black charred maize kernels and small pieces of charcoal lying in damp soil on the fine wire mesh of a sieve, seen close
+N13|1|lab_machine|P|a radiocarbon dating laboratory: a long accelerator of polished steel tubes, tanks and magnets filling a clean bright hall, no people, no screens
+# N14 layer 4: the first ditch, about 1200
+N14|2|hearth|X|an excavated ancient hearth: a round patch of reddened burnt clay with black charcoal at its centre in a scraped yellow clay floor, with small dark post stains in an oval around it
+N14|3|first_town|S|a small new settlement of about the year 1200 on a low river bank: four mat-covered barrel-roofed houses, newly cleared garden plots with young maize, two dugout canoes on the shore, thick old forest close behind, tiny figures far away, early summer light
+# N15 layer 4: the place of the antler wearers
+N15|0|sherds_two_kinds|X|two groups of ancient potsherds on a plain grey table: on the left thick coarse brown sherds with rough cord-marked surfaces, on the right thin fine smooth sherds with delicate incised lines
+N15|2|antlers|X|a pair of large deer antlers lying on a woven reed mat beside a small fire in a dark mat-walled room
+N15|6|temple_town|P|an old South Indian temple town at dawn: a tall carved stone gateway tower rising over low tiled roofs and a temple tank, soft golden light, a few tiny figures far away
+# N16 layer 4: what is not known
+N16|0|stone_points|X|five ancient chipped stone spear points of different sizes and stone colours lying in a row on dark soil
+# N17 back up: 1609 to today
+N17|0|tobacco_farm|P|a colonial Virginia farm of the 1700s on a low river shore: a tobacco field with a split-rail fence, a small wooden farmhouse and a tobacco barn, the wide river behind, nobody close
+N17|1|river_homes|P|a quiet bend of a tidal river in Virginia today: a few modest houses and a small white church among trees on the bank, fishing skiffs tied at a wooden landing, evening light, nobody close
+N17|3|backfill|S|the end of a dig season: {CREW} shovelling soil back into a long excavation trench in a green field by a river, a wheelbarrow, evening light
+N17|6|gpr|S|a person in a sun hat seen from behind pushing a three-wheeled ground-penetrating radar cart in a straight line across a mown green field beside a river, thin plain marker flags in rows
+# N18 back up: the birthplace, and the close
+N18|0|tree_hill|P|open rolling farmland on a bluff above a wide river with a few old trees, and far away on the horizon the towers of a modern American city, early summer evening
+N18|5|field_dusk|P|a wide green field beside a river at dusk, and in the grass a long faint rectangle of slightly different green where a trench was filled in again, far woods, the first stars, nobody there
+N04|0|w_smith_map_wero|W|John Smith, map of Virginia, 1612: Werowocomoco and Jamestown (detail) (Library of Congress)

@@ -1,0 +1,666 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "field_dawn",
+  "look": "P",
+  "file": "EP38_001_N01q00_field_dawn.jpg",
+  "prompt": "A flat ploughed farm field beside a wide calm tidal river in coastal Virginia at dawn, low mist over the brown furrows, a line of dark woods at the far edge, nobody there. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 0,
+  "k": 1,
+  "name": "ditch_section",
+  "look": "P",
+  "file": "EP38_002_N01q00_ditch_section.jpg",
+  "prompt": "The clean vertical wall of a shallow archaeological trench cut into yellow-brown clay, and in that wall a dark brown bowl-shaped band of soil, knee deep and an arm wide, the filled-in cross-section of an ancient ditch under a thin layer of dark plough soil, a steel trowel stuck in the floor for scale. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 3,
+  "clip": "N01",
+  "q": 1,
+  "k": 0,
+  "name": "charcoal_bag",
+  "look": "H",
+  "file": "EP38_003_N01q01_charcoal_bag.jpg",
+  "prompt": "A hand in a thin work glove using steel tweezers to lift a small black piece of charcoal out of dark soil, a small clear plastic sample bag with no label held ready in the other hand. Only hands and sleeves in the frame, no face and no head, soft light, shallow depth of field. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 4,
+  "clip": "N01",
+  "q": 2,
+  "k": 0,
+  "name": "w_smith_map",
+  "look": "W",
+  "file": "EP38_004_N01q02_w_smith_map.jpg",
+  "work": "John Smith, map of Virginia, engraved by William Hole, 1612 (Library of Congress, Geography and Map Division)",
+  "prompt": "REPRODUCTION, not generated. Find: John Smith, map of Virginia, engraved by William Hole, 1612 (Library of Congress, Geography and Map Division)"
+ },
+ {
+  "n": 5,
+  "clip": "N01",
+  "q": 3,
+  "k": 0,
+  "name": "w_smith_map_powhatan",
+  "look": "W",
+  "file": "EP38_005_N01q03_w_smith_map_powhatan.jpg",
+  "work": "John Smith, map of Virginia, 1612: the corner picture of Powhatan in his house (detail) (Library of Congress)",
+  "prompt": "REPRODUCTION, not generated. Find: John Smith, map of Virginia, 1612: the corner picture of Powhatan in his house (detail) (Library of Congress)"
+ },
+ {
+  "n": 6,
+  "clip": "N01",
+  "q": 5,
+  "k": 0,
+  "name": "trench_layers",
+  "look": "P",
+  "file": "EP38_006_N01q05_trench_layers.jpg",
+  "prompt": "Looking down into a deep square archaeological trench whose four straight walls show clear horizontal layers of soil in different colours, dark brown at the top, then grey-brown, then yellow clay, then orange sand, a wooden ladder leaning in one corner, a bucket on the grass at the edge. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 7,
+  "clip": "N01",
+  "q": 6,
+  "k": 0,
+  "name": "river_today",
+  "look": "P",
+  "file": "EP38_007_N01q06_river_today.jpg",
+  "prompt": "The low shore of a wide tidal river in coastal Virginia today in late afternoon light, marsh grass, a small plain wooden pier, an open green field behind, far woods, nobody there. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N02",
+  "q": 1,
+  "k": 0,
+  "name": "walk_dog",
+  "look": "S",
+  "file": "EP38_008_N02q01_walk_dog.jpg",
+  "prompt": "A woman in a plain jacket and boots seen from behind, walking slowly along the edge of a freshly ploughed field beside a river with a brown retriever dog at her side, her head bent to look at the ground, overcast light after rain. A scene with correct dress and buildings for its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N02",
+  "q": 1,
+  "k": 1,
+  "name": "sherds_ground",
+  "look": "X",
+  "file": "EP38_009_N02q01_sherds_ground.jpg",
+  "prompt": "Small broken pieces of plain brown pottery and one small triangular stone arrow point lying half washed out on wet ploughed clay after rain, seen close from above. A still life: the things alone, a single source of soft light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 10,
+  "clip": "N02",
+  "q": 3,
+  "k": 0,
+  "name": "chimney",
+  "look": "P",
+  "file": "EP38_010_N02q03_chimney.jpg",
+  "prompt": "A lone old chimney of rough grey stone standing by itself among tall trees near a small creek, ivy on it, no house left around it, soft morning light. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N02",
+  "q": 4,
+  "k": 0,
+  "name": "drawers",
+  "look": "H",
+  "file": "EP38_011_N02q04_drawers.jpg",
+  "prompt": "Two hands pulling open a wide shallow steel drawer in which rows of brown pottery sherds, stone arrow points and broken clay pipe stems lie sorted on grey foam, a garage workbench behind out of focus. Only hands and sleeves in the frame, no face and no head, soft light, shallow depth of field. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 12,
+  "clip": "N03",
+  "q": 0,
+  "k": 0,
+  "name": "pier_view",
+  "look": "S",
+  "file": "EP38_012_N03q00_pier_view.jpg",
+  "prompt": "A man in a plain coat seen from behind standing at the end of a small wooden pier, looking out over a wide shallow bay of a tidal river where the mouths of three small creeks open between marsh and woods, winter light. A scene with correct dress and buildings for its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 13,
+  "clip": "N03",
+  "q": 1,
+  "k": 0,
+  "name": "shovel_tests",
+  "look": "P",
+  "file": "EP38_013_N03q01_shovel_tests.jpg",
+  "prompt": "A wide flat winter farm field in which a long straight row of small round holes, each with a little heap of soil beside it and a thin plain orange pin flag, runs away to the distance, two small figures far away with a shovel and a sieve. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 14,
+  "clip": "N03",
+  "q": 2,
+  "k": 0,
+  "name": "blue_bead",
+  "look": "H",
+  "file": "EP38_014_N03q02_blue_bead.jpg",
+  "prompt": "An open palm with soil on the fingers holding one tiny sky-blue glass bead, the dark earth of a field out of focus below. Only hands and sleeves in the frame, no face and no head, soft light, shallow depth of field. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 15,
+  "clip": "N03",
+  "q": 3,
+  "k": 0,
+  "name": "meeting_field",
+  "look": "S",
+  "file": "EP38_015_N03q03_meeting_field.jpg",
+  "prompt": "About fifteen people in ordinary modern winter coats standing together in a loose circle on a brown winter farm field beside a wide river, seen from far away and from behind, grey sky. A scene with correct dress and buildings for its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 16,
+  "clip": "N03",
+  "q": 4,
+  "k": 0,
+  "name": "w_site_photo",
+  "look": "W",
+  "file": "EP38_016_N03q04_w_site_photo.jpg",
+  "work": "Werowocomoco today, the field and the York River at Purtan Bay, Gloucester County, Virginia (photograph, National Park Service)",
+  "prompt": "REPRODUCTION, not generated. Find: Werowocomoco today, the field and the York River at Purtan Bay, Gloucester County, Virginia (photograph, National Park Service)"
+ },
+ {
+  "n": 17,
+  "clip": "N04",
+  "q": 0,
+  "k": 0,
+  "name": "three_ships",
+  "look": "S",
+  "file": "EP38_017_N04q00_three_ships.jpg",
+  "prompt": "Three small English sailing ships of 1607 at anchor close to the wooded shore of a wide river, and on the low bank a small triangular fort of upright logs being built, tiny figures far away, hazy spring light. A scene with correct dress and buildings for its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 18,
+  "clip": "N04",
+  "q": 2,
+  "k": 0,
+  "name": "w_white_secotan",
+  "look": "W",
+  "file": "EP38_018_N04q02_w_white_secotan.jpg",
+  "work": "John White, the town of Secotan, watercolour, 1585 (British Museum). An Algonquian town in North Carolina, not Werowocomoco",
+  "prompt": "REPRODUCTION, not generated. Find: John White, the town of Secotan, watercolour, 1585 (British Museum). An Algonquian town in North Carolina, not Werowocomoco"
+ },
+ {
+  "n": 19,
+  "clip": "N04",
+  "q": 2,
+  "k": 1,
+  "name": "canoes_tribute",
+  "look": "S",
+  "file": "EP38_019_N04q02_canoes_tribute.jpg",
+  "prompt": "Three dugout log canoes loaded with baskets of maize and bundles of deerskins coming in to the shore of a Virginia Algonquian town of about 1600 on the low bank of a wide tidal river: long barrel-roofed houses with rounded ends, built of bent saplings and covered with woven reed mats and sheets of bark, thin smoke rising from the roofs, small garden plots between the houses, dugout log canoes drawn up on the shore, tall oak and pine woods behind; Virginia Algonquian people of about 1600, wrapped in long fringed deerskin mantles, dark hair, seen only from behind or small and far away so that no face is visible waiting on the bank. A scene with correct dress and buildings for its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 20,
+  "clip": "N04",
+  "q": 3,
+  "k": 0,
+  "name": "winter_march",
+  "look": "S",
+  "file": "EP38_020_N04q03_winter_march.jpg",
+  "prompt": "A line of small figures walking in single file through a bare winter forest dusted with snow, Virginia Algonquian people of about 1600, wrapped in long fringed deerskin mantles, dark hair, seen only from behind or small and far away so that no face is visible, and among them one man in English dress of 1607, all far away. A scene with correct dress and buildings for its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 21,
+  "clip": "N04",
+  "q": 4,
+  "k": 0,
+  "name": "w_pocahontas_1616",
+  "look": "W",
+  "file": "EP38_021_N04q04_w_pocahontas_1616.jpg",
+  "work": "Simon van de Passe, Matoaka alias Rebecca (Pocahontas), engraving, London 1616 (National Portrait Gallery, Smithsonian Institution)",
+  "prompt": "REPRODUCTION, not generated. Find: Simon van de Passe, Matoaka alias Rebecca (Pocahontas), engraving, London 1616 (National Portrait Gallery, Smithsonian Institution)"
+ },
+ {
+  "n": 22,
+  "clip": "N04",
+  "q": 4,
+  "k": 1,
+  "name": "w_generall_historie",
+  "look": "W",
+  "file": "EP38_022_N04q04_w_generall_historie.jpg",
+  "work": "John Smith, The Generall Historie of Virginia, New-England, and the Summer Isles, London 1624, engraved title page",
+  "prompt": "REPRODUCTION, not generated. Find: John Smith, The Generall Historie of Virginia, New-England, and the Summer Isles, London 1624, engraved title page"
+ },
+ {
+  "n": 23,
+  "clip": "N05",
+  "q": 0,
+  "k": 0,
+  "name": "w_true_relation",
+  "look": "W",
+  "file": "EP38_023_N05q00_w_true_relation.jpg",
+  "work": "John Smith, A True Relation of such occurrences and accidents of noate as hath hapned in Virginia, London 1608, title page",
+  "prompt": "REPRODUCTION, not generated. Find: John Smith, A True Relation of such occurrences and accidents of noate as hath hapned in Virginia, London 1608, title page"
+ },
+ {
+  "n": 24,
+  "clip": "N05",
+  "q": 1,
+  "k": 0,
+  "name": "path_inland",
+  "look": "P",
+  "file": "EP38_024_N05q01_path_inland.jpg",
+  "prompt": "A worn footpath leading away from the river shore, past mat-covered houses and through bare winter garden plots, toward one very long mat-covered house standing by itself at the edge of the woods far inland, a Virginia Algonquian town of about 1600 on the low bank of a wide tidal river: long barrel-roofed houses with rounded ends, built of bent saplings and covered with woven reed mats and sheets of bark, thin smoke rising from the roofs, small garden plots between the houses, dugout log canoes drawn up on the shore, tall oak and pine woods behind, cold clear light, nobody close. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 25,
+  "clip": "N05",
+  "q": 2,
+  "k": 0,
+  "name": "copper_trade",
+  "look": "H",
+  "file": "EP38_025_N05q02_copper_trade.jpg",
+  "prompt": "Two pairs of hands meeting over a woven mat: one pair in dark wool sleeves holding out small bright squares of sheet copper, the other pair under the edge of a deerskin mantle holding a basket of dried maize ears. Only hands and sleeves in the frame, no face and no head, soft light, shallow depth of field. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 26,
+  "clip": "N05",
+  "q": 3,
+  "k": 0,
+  "name": "copper_scraps",
+  "look": "X",
+  "file": "EP38_026_N05q03_copper_scraps.jpg",
+  "prompt": "About twenty small flat scraps of old sheet copper, green and brown with corrosion, laid in neat rows on a plain white laboratory tray under a desk lamp. A still life: the things alone, a single source of soft light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 27,
+  "clip": "N06",
+  "q": 1,
+  "k": 0,
+  "name": "post_molds",
+  "look": "P",
+  "file": "EP38_027_N06q01_post_molds.jpg",
+  "prompt": "A wide flat excavation floor of scraped yellow clay in which two long rows of small dark round soil stains, each marked by a plain pin flag, outline the shape of a very long narrow building with rounded ends; students and archaeologists in sun hats and plain work clothes, seen only from behind or far away so that no face is visible kneeling with trowels far away; a modern archaeological excavation in a flat grassy farm field near a wide tidal river in coastal Virginia: neat square trenches with straight vertical walls cut into yellow-brown clay, string lines and wooden pegs, trowels, buckets, wooden sieve frames, summer light. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 28,
+  "clip": "N06",
+  "q": 1,
+  "k": 1,
+  "name": "longhouse_frame",
+  "look": "S",
+  "file": "EP38_028_N06q01_longhouse_frame.jpg",
+  "prompt": "The frame of a very long barrel-roofed house under construction: rows of bent saplings tied into arches, the first woven reed mats being fastened over one end, small figures far away, Virginia Algonquian people of about 1600, wrapped in long fringed deerskin mantles, dark hair, seen only from behind or small and far away so that no face is visible, tall woods behind, soft light. A scene with correct dress and buildings for its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 29,
+  "clip": "N07",
+  "q": 0,
+  "k": 0,
+  "name": "gifts",
+  "look": "X",
+  "file": "EP38_029_N07q00_gifts.jpg",
+  "prompt": "English royal gifts of 1608 set out on a wooden chest in a dim room: a pewter basin and ewer, a folded scarlet wool cloak, a plain small gilt crown resting on the cloak, the carved post of a wooden bedstead behind. A still life: the things alone, a single source of soft light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 30,
+  "clip": "N07",
+  "q": 1,
+  "k": 0,
+  "name": "great_house_inside",
+  "look": "S",
+  "file": "EP38_030_N07q01_great_house_inside.jpg",
+  "prompt": "The inside of a very long house of bent saplings and reed mats lit by a row of small fires down the middle, smoke in the roof, and at the far end a low raised platform piled with mats and furs, empty, nobody on it, a few figures in deerskin mantles sitting along the walls in deep shadow. A scene with correct dress and buildings for its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 31,
+  "clip": "N07",
+  "q": 2,
+  "k": 0,
+  "name": "crown_hands",
+  "look": "H",
+  "file": "EP38_031_N07q02_crown_hands.jpg",
+  "prompt": "The hands and dark wool sleeves of two men holding a small plain gilt crown in the air above the shoulder of a tall figure wrapped in a scarlet cloak who stands upright and is seen only from behind, head out of frame, firelight. Only hands and sleeves in the frame, no face and no head, soft light, shallow depth of field. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 32,
+  "clip": "N07",
+  "q": 4,
+  "k": 0,
+  "name": "w_powhatan_mantle",
+  "look": "W",
+  "file": "EP38_032_N07q04_w_powhatan_mantle.jpg",
+  "work": "Powhatan's Mantle, deerskin with shell beadwork, Virginia, before 1638 (Ashmolean Museum, Oxford)",
+  "prompt": "REPRODUCTION, not generated. Find: Powhatan's Mantle, deerskin with shell beadwork, Virginia, before 1638 (Ashmolean Museum, Oxford)"
+ },
+ {
+  "n": 33,
+  "clip": "N08",
+  "q": 0,
+  "k": 0,
+  "name": "w_james_fort",
+  "look": "W",
+  "file": "EP38_033_N08q00_w_james_fort.jpg",
+  "work": "James Fort at Jamestown, Virginia: the site of the 1607 fort with the rebuilt line of the palisade (photograph)",
+  "prompt": "REPRODUCTION, not generated. Find: James Fort at Jamestown, Virginia: the site of the 1607 fort with the rebuilt line of the palisade (photograph)"
+ },
+ {
+  "n": 34,
+  "clip": "N08",
+  "q": 1,
+  "k": 0,
+  "name": "well_shaft",
+  "look": "P",
+  "file": "EP38_034_N08q01_well_shaft.jpg",
+  "prompt": "Looking straight down into an old square timber-lined well shaft in an archaeological excavation, wet dark soil at the bottom, a bucket on a rope, planks around the edge. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 35,
+  "clip": "N08",
+  "q": 1,
+  "k": 1,
+  "name": "shell_beads",
+  "look": "X",
+  "file": "EP38_035_N08q01_shell_beads.jpg",
+  "prompt": "Hundreds of very small pale flat disc beads cut from shell lying on dark cloth, a few of them threaded on a short string, seen close. A still life: the things alone, a single source of soft light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 36,
+  "clip": "N08",
+  "q": 2,
+  "k": 0,
+  "name": "bead_making",
+  "look": "H",
+  "file": "EP38_036_N08q02_bead_making.jpg",
+  "prompt": "Two hands under the fringed edge of a deerskin sleeve turning a thin wooden drill with a stone point into a tiny disc of shell on a flat stone, with broken mussel shells and half-made shell discs lying around it. Only hands and sleeves in the frame, no face and no head, soft light, shallow depth of field. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 37,
+  "clip": "N08",
+  "q": 3,
+  "k": 0,
+  "name": "w_white_cooking",
+  "look": "W",
+  "file": "EP38_037_N08q03_w_white_cooking.jpg",
+  "work": "John White, cooking in a pot (The seething of their meate in Potts of earth), watercolour, 1585 (British Museum). North Carolina Algonquians",
+  "prompt": "REPRODUCTION, not generated. Find: John White, cooking in a pot (The seething of their meate in Potts of earth), watercolour, 1585 (British Museum). North Carolina Algonquians"
+ },
+ {
+  "n": 38,
+  "clip": "N08",
+  "q": 4,
+  "k": 0,
+  "name": "fort_inside",
+  "look": "S",
+  "file": "EP38_038_N08q04_fort_inside.jpg",
+  "prompt": "Inside a small triangular fort of upright logs in 1608: low mud-walled thatched huts, a well with a wooden frame, and beside one hut two women wrapped in deerskin mantles sitting on the ground seen from behind, bent over their work; English men of 1607 in plain wool doublets and breeches, a few in steel morion helmets and breastplates, seen only from behind or far away so that no face is visible far in the background. A scene with correct dress and buildings for its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 39,
+  "clip": "N09",
+  "q": 2,
+  "k": 0,
+  "name": "cypress_swamp",
+  "look": "P",
+  "file": "EP38_039_N09q02_cypress_swamp.jpg",
+  "prompt": "Very old bald cypress trees standing in still dark swamp water, wide buttressed trunks, cypress knees rising from the water, grey light, no people. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 40,
+  "clip": "N09",
+  "q": 3,
+  "k": 0,
+  "name": "tree_core",
+  "look": "X",
+  "file": "EP38_040_N09q03_tree_core.jpg",
+  "prompt": "A thin pencil-wide core of pale wood with very fine dark growth rings, glued into a grooved wooden mount, lying under a magnifying lamp on a laboratory bench. A still life: the things alone, a single source of soft light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 41,
+  "clip": "N09",
+  "q": 4,
+  "k": 0,
+  "name": "dry_field",
+  "look": "P",
+  "file": "EP38_041_N09q04_dry_field.jpg",
+  "prompt": "A garden plot of maize in a summer of drought: short yellow stalks with shrivelled leaves in cracked dry earth, mat-covered houses behind, a Virginia Algonquian town of about 1600 on the low bank of a wide tidal river: long barrel-roofed houses with rounded ends, built of bent saplings and covered with woven reed mats and sheets of bark, thin smoke rising from the roofs, small garden plots between the houses, dugout log canoes drawn up on the shore, tall oak and pine woods behind, hard white light, nobody there. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 42,
+  "clip": "N10",
+  "q": 0,
+  "k": 0,
+  "name": "armed_boat",
+  "look": "S",
+  "file": "EP38_042_N10q00_armed_boat.jpg",
+  "prompt": "A small open English boat of 1609 run up on a frozen river shore in winter, English men of 1607 in plain wool doublets and breeches, a few in steel morion helmets and breastplates, seen only from behind or far away so that no face is visible stepping out with matchlock muskets on their shoulders, bare woods and a few mat-covered houses beyond. A scene with correct dress and buildings for its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 43,
+  "clip": "N10",
+  "q": 4,
+  "k": 0,
+  "name": "empty_town",
+  "look": "P",
+  "file": "EP38_043_N10q04_empty_town.jpg",
+  "prompt": "An abandoned town at dusk: the bare frames of long houses, bent saplings with the mats taken off, cold ash where fires were, weeds in the garden plots, the wide river behind, nobody there. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 44,
+  "clip": "N11",
+  "q": 0,
+  "k": 0,
+  "name": "two_stains",
+  "look": "P",
+  "file": "EP38_044_N11q00_two_stains.jpg",
+  "prompt": "A square archaeological trench with a flat scraped floor of yellow clay across which two straight dark brown bands of soil, each an arm wide, run side by side a few steps apart, a trowel and a brush lying beside one of them, string lines at the edges. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 45,
+  "clip": "N11",
+  "q": 1,
+  "k": 0,
+  "name": "long_trench_aerial",
+  "look": "P",
+  "file": "EP38_045_N11q01_long_trench_aerial.jpg",
+  "prompt": "A high aerial view of a green farm field beside a wide river in which a very long narrow strip of opened ground runs straight across the field, and inside the strip two thin dark parallel lines of soil run its whole length; a few tiny figures; a modern archaeological excavation in a flat grassy farm field near a wide tidal river in coastal Virginia: neat square trenches with straight vertical walls cut into yellow-brown clay, string lines and wooden pegs, trowels, buckets, wooden sieve frames, summer light. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 46,
+  "clip": "N11",
+  "q": 3,
+  "k": 0,
+  "name": "w_white_pomeiooc",
+  "look": "W",
+  "file": "EP38_046_N11q03_w_white_pomeiooc.jpg",
+  "work": "John White, the town of Pomeiooc inside its palisade, watercolour, 1585 (British Museum). An Algonquian town in North Carolina",
+  "prompt": "REPRODUCTION, not generated. Find: John White, the town of Pomeiooc inside its palisade, watercolour, 1585 (British Museum). An Algonquian town in North Carolina"
+ },
+ {
+  "n": 47,
+  "clip": "N11",
+  "q": 4,
+  "k": 0,
+  "name": "ditch_recon",
+  "look": "P",
+  "file": "EP38_047_N11q04_ditch_recon.jpg",
+  "prompt": "Two long shallow ditches freshly dug side by side in a straight line across an open clearing, low banks of earth beside them, on the near side mat-covered houses by the river and on the far side a quiet stand of tall trees, morning mist, nobody there, a Virginia Algonquian town of about 1600 on the low bank of a wide tidal river: long barrel-roofed houses with rounded ends, built of bent saplings and covered with woven reed mats and sheets of bark, thin smoke rising from the roofs, small garden plots between the houses, dugout log canoes drawn up on the shore, tall oak and pine woods behind. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 48,
+  "clip": "N12",
+  "q": 0,
+  "k": 0,
+  "name": "w_zuniga_map",
+  "look": "W",
+  "file": "EP38_048_N12q00_w_zuniga_map.jpg",
+  "work": "The Zúñiga map: a sketch map of Virginia sent by the Spanish ambassador Pedro de Zúñiga to Philip III in September 1608 (Archivo General de Simancas)",
+  "prompt": "REPRODUCTION, not generated. Find: The Zúñiga map: a sketch map of Virginia sent by the Spanish ambassador Pedro de Zúñiga to Philip III in September 1608 (Archivo General de Simancas)"
+ },
+ {
+  "n": 49,
+  "clip": "N12",
+  "q": 0,
+  "k": 1,
+  "name": "spy_desk",
+  "look": "X",
+  "file": "EP38_049_N12q00_spy_desk.jpg",
+  "prompt": "A dark wooden desk of 1608 by candlelight: a folded sheet of paper tied with cord and closed with red wax, a quill, an inkwell, a second folded sheet with its blank side up. A still life: the things alone, a single source of soft light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 50,
+  "clip": "N12",
+  "q": 1,
+  "k": 0,
+  "name": "w_zuniga_detail",
+  "look": "W",
+  "file": "EP38_050_N12q01_w_zuniga_detail.jpg",
+  "work": "The Zúñiga map, 1608: the mark at Werowocomoco (detail) (Archivo General de Simancas)",
+  "prompt": "REPRODUCTION, not generated. Find: The Zúñiga map, 1608: the mark at Werowocomoco (detail) (Archivo General de Simancas)"
+ },
+ {
+  "n": 51,
+  "clip": "N13",
+  "q": 0,
+  "k": 0,
+  "name": "charred_maize",
+  "look": "X",
+  "file": "EP38_051_N13q00_charred_maize.jpg",
+  "prompt": "A few black charred maize kernels and small pieces of charcoal lying in damp soil on the fine wire mesh of a sieve, seen close. A still life: the things alone, a single source of soft light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 52,
+  "clip": "N13",
+  "q": 1,
+  "k": 0,
+  "name": "lab_machine",
+  "look": "P",
+  "file": "EP38_052_N13q01_lab_machine.jpg",
+  "prompt": "A radiocarbon dating laboratory: a long accelerator of polished steel tubes, tanks and magnets filling a clean bright hall, no people, no screens. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 53,
+  "clip": "N14",
+  "q": 2,
+  "k": 0,
+  "name": "hearth",
+  "look": "X",
+  "file": "EP38_053_N14q02_hearth.jpg",
+  "prompt": "An excavated ancient hearth: a round patch of reddened burnt clay with black charcoal at its centre in a scraped yellow clay floor, with small dark post stains in an oval around it. A still life: the things alone, a single source of soft light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 54,
+  "clip": "N14",
+  "q": 3,
+  "k": 0,
+  "name": "first_town",
+  "look": "S",
+  "file": "EP38_054_N14q03_first_town.jpg",
+  "prompt": "A small new settlement of about the year 1200 on a low river bank: four mat-covered barrel-roofed houses, newly cleared garden plots with young maize, two dugout canoes on the shore, thick old forest close behind, tiny figures far away, early summer light. A scene with correct dress and buildings for its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 55,
+  "clip": "N15",
+  "q": 0,
+  "k": 0,
+  "name": "sherds_two_kinds",
+  "look": "X",
+  "file": "EP38_055_N15q00_sherds_two_kinds.jpg",
+  "prompt": "Two groups of ancient potsherds on a plain grey table: on the left thick coarse brown sherds with rough cord-marked surfaces, on the right thin fine smooth sherds with delicate incised lines. A still life: the things alone, a single source of soft light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 56,
+  "clip": "N15",
+  "q": 2,
+  "k": 0,
+  "name": "antlers",
+  "look": "X",
+  "file": "EP38_056_N15q02_antlers.jpg",
+  "prompt": "A pair of large deer antlers lying on a woven reed mat beside a small fire in a dark mat-walled room. A still life: the things alone, a single source of soft light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 57,
+  "clip": "N15",
+  "q": 6,
+  "k": 0,
+  "name": "temple_town",
+  "look": "P",
+  "file": "EP38_057_N15q06_temple_town.jpg",
+  "prompt": "An old South Indian temple town at dawn: a tall carved stone gateway tower rising over low tiled roofs and a temple tank, soft golden light, a few tiny figures far away. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 58,
+  "clip": "N16",
+  "q": 0,
+  "k": 0,
+  "name": "stone_points",
+  "look": "X",
+  "file": "EP38_058_N16q00_stone_points.jpg",
+  "prompt": "Five ancient chipped stone spear points of different sizes and stone colours lying in a row on dark soil. A still life: the things alone, a single source of soft light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 59,
+  "clip": "N17",
+  "q": 0,
+  "k": 0,
+  "name": "tobacco_farm",
+  "look": "P",
+  "file": "EP38_059_N17q00_tobacco_farm.jpg",
+  "prompt": "A colonial Virginia farm of the 1700s on a low river shore: a tobacco field with a split-rail fence, a small wooden farmhouse and a tobacco barn, the wide river behind, nobody close. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 60,
+  "clip": "N17",
+  "q": 1,
+  "k": 0,
+  "name": "river_homes",
+  "look": "P",
+  "file": "EP38_060_N17q01_river_homes.jpg",
+  "prompt": "A quiet bend of a tidal river in Virginia today: a few modest houses and a small white church among trees on the bank, fishing skiffs tied at a wooden landing, evening light, nobody close. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 61,
+  "clip": "N17",
+  "q": 3,
+  "k": 0,
+  "name": "backfill",
+  "look": "S",
+  "file": "EP38_061_N17q03_backfill.jpg",
+  "prompt": "The end of a dig season: students and archaeologists in sun hats and plain work clothes, seen only from behind or far away so that no face is visible shovelling soil back into a long excavation trench in a green field by a river, a wheelbarrow, evening light. A scene with correct dress and buildings for its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 62,
+  "clip": "N17",
+  "q": 6,
+  "k": 0,
+  "name": "gpr",
+  "look": "S",
+  "file": "EP38_062_N17q06_gpr.jpg",
+  "prompt": "A person in a sun hat seen from behind pushing a three-wheeled ground-penetrating radar cart in a straight line across a mown green field beside a river, thin plain marker flags in rows. A scene with correct dress and buildings for its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 63,
+  "clip": "N18",
+  "q": 0,
+  "k": 0,
+  "name": "tree_hill",
+  "look": "P",
+  "file": "EP38_063_N18q00_tree_hill.jpg",
+  "prompt": "Open rolling farmland on a bluff above a wide river with a few old trees, and far away on the horizon the towers of a modern American city, early summer evening. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 64,
+  "clip": "N18",
+  "q": 5,
+  "k": 0,
+  "name": "field_dusk",
+  "look": "P",
+  "file": "EP38_064_N18q05_field_dusk.jpg",
+  "prompt": "A wide green field beside a river at dusk, and in the grass a long faint rectangle of slightly different green where a trench was filled in again, far woods, the first stars, nobody there. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 65,
+  "clip": "N04",
+  "q": 0,
+  "k": 1,
+  "name": "w_smith_map_wero",
+  "look": "W",
+  "file": "EP38_065_N04q00_w_smith_map_wero.jpg",
+  "work": "John Smith, map of Virginia, 1612: Werowocomoco and Jamestown (detail) (Library of Congress)",
+  "prompt": "REPRODUCTION, not generated. Find: John Smith, map of Virginia, 1612: Werowocomoco and Jamestown (detail) (Library of Congress)"
+ }
+]
