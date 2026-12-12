@@ -10,8 +10,8 @@ mkdir -p out/parts
 p=$1; shift
 rm -f /tmp/finlist.txt
 for c in "$@"; do echo "file '$PWD/out/renders/$c.mp4'" >> /tmp/finlist.txt; done
-ffmpeg -y -v error -f concat -safe 0 -i /tmp/finlist.txt -c copy "out/parts/EP03_NazcaLines_part_$p.mp4"
-sz=$(stat -c %s "out/parts/EP03_NazcaLines_part_$p.mp4")
+ffmpeg -y -v error -f concat -safe 0 -i /tmp/finlist.txt -c copy "out/parts/EP04_RapaNui_part_$p.mp4"
+sz=$(stat -c %s "out/parts/EP04_RapaNui_part_$p.mp4")
 if [ "$sz" -gt 99600000 ]; then echo "PART $p OVER CAP ($sz) — split the group"; exit 1; fi
-echo "PART $p out/parts/EP03_NazcaLines_part_$p.mp4 $sz $(ffprobe -v error -show_entries format=duration -of csv=p=0 "out/parts/EP03_NazcaLines_part_$p.mp4") $(md5sum "out/parts/EP03_NazcaLines_part_$p.mp4" | cut -d' ' -f1)"
+echo "PART $p out/parts/EP04_RapaNui_part_$p.mp4 $sz $(ffprobe -v error -show_entries format=duration -of csv=p=0 "out/parts/EP04_RapaNui_part_$p.mp4") $(md5sum "out/parts/EP04_RapaNui_part_$p.mp4" | cut -d' ' -f1)"
 echo FINISH-END
