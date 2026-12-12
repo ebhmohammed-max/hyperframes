@@ -26,7 +26,8 @@ print("restored", sys.argv[1], len(z.namelist()))
 PY
   rm -f "$z"
 done
-# Redo zips (EP38_R1_..., EP38_R2_...) hold pictures made again later: unpack them after the batch zips so they win.
+# Pictures made again are in EP38_B90_..., EP38_B91_..., EP38_B92_...: the loop above takes the zips in name order, so they are
+# unpacked after B01-B08 and win. (The loop below is for zips named EP38_R*, which this film does not have.)
 for z in $(ls $GD/EP38_R*_images_*.zip 2>/dev/null | sort); do
   python3 - "$z" "$ST" <<'PY'
 import sys, zipfile

@@ -74,10 +74,35 @@ people", 20–30 minutes. Form: one trench read from the top down, four layers (
   `EP38_N03_v2.mp4` (**`EP38_N03.mp4` is the old render: out of date**).
 - **Ten of the twenty parts are rendered: title, N01–N08, end card (11 min 43 s of about 24 min).**
 
+## Turn 4 (12 Dec 2026)
+
+- **Pictures:** ten generated: 039, 040, 041, 042, 043, 044, 045, 047, 049, 051 (zip `EP38_B04_images_039-051.zip` on Drive).
+  **Two of them are wrong and must be made again: 042 and 043** (seen only on the rendered frames of N10, not on the small
+  sheet). 042: two of the English soldiers wear twentieth-century clothes (a knitted cap, a flat cap, a tweed jacket, a canvas
+  bag), and the town behind them is thatched gabled huts with chimneys. 043: the empty house frames are square carpentry with
+  roof trusses, not arched saplings. New prompts are ready in `shots/redo.json`. The limit of ten pictures a turn was used up.
+- **Renders:** N09, N10, N11, N12 (62.6, 65.3, 75.9, 79.5 s; −16.4 to −16.5 LUFS, peaks −1.1 to −1.5 dBFS). Frames looked at for
+  all four (`_sheet_E38F12`–`F17`). On Drive: `EP38_N09.mp4`, `EP38_N10.mp4` (**holds the wrong 042 and 043: to be replaced**),
+  `EP38_N11.mp4`, `EP38_N12.mp4` (**out of date**), `EP38_N12_v2.mp4`.
+- **N12 changed after its first render.** The detail of the 1608 chart (050, the D-shaped mark) was a 175 px crop: on screen
+  it was a small white card, and it stayed for 29 s at the end of the clip. Now: a larger file of the same detail (400 px,
+  enlarged 3.8 times, lines cleaned; `works/src/050.jpg`, zip `EP38_works_src_2.zip`, mat in `EP38_B92_images_050-050.zip`), and
+  the last two lines show the mark, then the whole chart, then the long trench from the air (`script/fx_table.mjs`, N12
+  lines 4 and 5). The narration is unchanged.
+- **Facts checked a second time** (five doubts of `FACT_SHEET.md`; sources in `RESEARCH_NOTES.md`, last section): the old
+  chimney (N02), the width of the long house (N06), the beads and the pot from the well (N08), the list of what Powhatan
+  asked for (N10), the Park Service and the tribes (N17). All five hold. Four points go into the description: scholars had
+  pointed to Purtan Bay before 2001; the bead count is now "over 5,000"; the pot may have been carried into the fort with
+  food in it; the site is not open to visitors. Still a reading without a page: N07, what kneeling meant to Powhatan.
+- **N18, last line:** the "95%" card ends 6.3 s before the end of the line (`film/fx.mjs` reads the fifth value as an
+  early end); to be looked at on the rendered clip.
+- **Done so far:** title, N01–N12, end card = 14 of 20 parts, 16 min 27 s of about 24 min.
+
 ## Next
 
-1. Pictures left to generate (23): 039–045, 047, 049, 051–064. Ten a turn; prompts in `shots/prompts.json`.
-   Next ten: 039–045, 047, 049, 051 (N09, N10, N11, N12 complete; N13 needs 052 too).
-2. Render each clip when its pictures exist (`node film/gen.mjs <clip>`, `bash tools/render.sh <clips>`), look at frames
-   (`bash tools/frames.sh`), upload to Drive.
+1. Pictures: make 042 and 043 again (`shots/redo.json`), then 052–059 (ten a turn); the turn after: 060–064.
+   For 054 (the first town of about 1200) add to the prompt: houses with rounded barrel roofs of bent saplings and mats, no
+   gables, no thatch, no chimneys. Look at every new picture at 1280 px, not only on the small sheet.
+2. Render N10 again when 042 and 043 are right (delete `out/renders/N10.mp4` first), then N13–N18 as their pictures arrive
+   (`node film/gen.mjs <clip>`, `bash tools/render.sh <clips>`, `bash tools/frames.sh`), upload to Drive.
 3. `bash tools/join.sh`, upload the film, `PUBLISH.md` (model: `../nk-ep37-leonardo/PUBLISH.md`).

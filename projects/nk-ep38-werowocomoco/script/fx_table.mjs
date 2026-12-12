@@ -48,7 +48,8 @@ export default {
   },
   N12: {
     3: { reuse: ["two_stains"], dd: { from: 1, at: [1, 3], k: "வரைபடத்தின் குறி · மண்ணின் பள்ளம்", a: "1608 வரைபடத்தில்", b: "மண்ணில்", s: "நேராகப் போகிறது", c: "பிறகு வளைந்திருக்கும் என்று நினைக்கிறார்கள்", foot: "விளக்கப் படம் · அளவுப்படி அல்ல" } },
-    4: { reuse: ["w_zuniga_detail"] },
+    4: { reuse: ["w_zuniga_detail", "w_zuniga_map"] }, // the mark, then the whole chart (the sentence about the fort at Jamestown)
+    5: { reuse: ["long_trench_aerial"] }, // "the ditch is in the soil": not 29 s of one small drawing
   },
   N13: {
     2: { pair: { k: "இப்போது கணக்கு", a: ["1400–1460", "பள்ளம் வெட்டியது"], b: ["1540-கள்", "பவ்ஹாட்டன் பிறந்தது"], at: [0, 2] } },
