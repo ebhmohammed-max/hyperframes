@@ -24,7 +24,7 @@ for c in order:
     elif c in ch and ch[c].get("title"):
         h, m, sec = int(t // 3600), int(t % 3600 // 60), int(t % 60)  # YouTube wants h:mm:ss after the first hour
         stamp = f"{h}:{m:02d}:{sec:02d}" if h else f"{m}:{sec:02d}"
-        lab = ch[c]["title"] if ch[c]["title"] == "பிறகு" else f"வரி {ch[c]['ch']} · {ch[c]['title']}"
+        lab = ch[c]["title"] if int(ch[c]["ch"]) > 4 else f"அடுக்கு {ch[c]['ch']} · {ch[c]['title']}"
         print(f"{stamp} {lab}")
     t += d
 print(f"total {t:.1f} s = {int(t // 60)} min {int(t % 60)} s; {n} of {len(order)} lengths from renders")

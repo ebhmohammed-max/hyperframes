@@ -1,5 +1,6 @@
-// EP38 end card (own line for this film): on "seven thousand sheets" the number, on "twelve lines" twelve strokes are written from right to
-// left, on "a page that stopped because the soup was getting cold" the words of that page; then the request to subscribe.
+// EP38 end card (own line for this film): on "one and a half feet deep" the depth, on "four hundred years" the four layers of the
+// profile are laid one under the other, on "a field of which not five parts in a hundred are dug" a field of a hundred squares with four
+// of them opened; then the request to subscribe.
 // Timings from narration/end.json ({ dur, s: [[text, a, b], …] }), measured from the pauses in END.mp3 (text: narration/text/END.txt).
 //   node film/end.mjs → film/END/
 import { mkdirSync, writeFileSync, symlinkSync, rmSync, readFileSync } from "node:fs";
@@ -17,8 +18,9 @@ const S = E.s.map(([text, a, b]) => ({ text, t0: r(L + a), t1: r(L + b) }));
 const ASK = S[3]; // the sentence that asks for the subscription
 const tSub = r(ASK.t1 - 1.0), tBtn = r(ASK.t0 + 0.9); // the press lands on "subscribe"
 const X0 = 160;
-const LEN = [300, 240, 340, 270, 360, 380, 220, 280, 350, 320, 300, 360]; // the twelve lines, written from the right
-const STEP = Math.min(0.09, (S[1].t1 - S[1].t0) / 12);
+const COL = ["#4b3625", "#6d5338", "#a9803d", "#8d532c"], YRS = ["2003", "1607", "1400", "1200"]; // the four layers of the profile (film/gen.mjs)
+const STEP = Math.min(0.22, (S[1].t1 - S[1].t0) / 4);
+const DUG = new Set([23, 24, 47, 68]); // four squares of a hundred: "not even five in a hundred"
 
 const css = `    ${FONTS.serifTa}
     ${FONTS.sansTa}
@@ -27,12 +29,11 @@ const css = `    ${FONTS.serifTa}
     .e-bar { position: absolute; left: 0; width: 1920px; height: 104px; background: #000; z-index: 60; }
     #e-bar-t { top: 0; } #e-bar-b { bottom: 0; }
     #e-all { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
-    #e-num { position: absolute; left: 160px; top: 300px; width: 400px; text-align: center; font: 600 130px/1.1 "NK Oswald", sans-serif; color: ${K.gold}; white-space: nowrap; opacity: 0; }
-    .e-ln { position: absolute; height: 3px; background: ${K.gold}; opacity: 0.85; transform-origin: 100% 50%; }
-    .e-ln.e-last { background: ${K.red}; opacity: 1; }
-    #e-q { position: absolute; left: 1040px; top: 320px; width: 720px; text-align: center; opacity: 0; }
-    #e-q-it { font: italic 500 33px/1.5 "NK Serif Tamil", serif; color: ${K.sand}; white-space: nowrap; }
-    #e-q-src { margin-top: 14px; font: 500 23px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; color: ${K.dim}; white-space: nowrap; }
+    #e-num { position: absolute; left: 160px; top: 318px; width: 400px; text-align: center; font: 600 104px/1.1 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${K.gold}; white-space: nowrap; opacity: 0; }
+    .e-ln { position: absolute; left: 640px; width: 320px; height: 70px; transform-origin: 50% 0%; display: flex; align-items: center; box-sizing: border-box; padding-left: 20px; border-bottom: 2px solid rgba(18,11,6,0.55); font: 600 28px/1 "NK Oswald", sans-serif; letter-spacing: 0.03em; color: rgba(246,239,220,0.9); white-space: nowrap; }
+    #e-q { position: absolute; left: 1250px; top: 236px; width: 300px; height: 300px; opacity: 0; }
+    .e-sq { position: absolute; width: 26px; height: 26px; background: rgba(140,154,85,0.3); }
+    .e-sq.e-dug { background: ${K.gold}; }
     .e-big { position: absolute; top: 566px; font: 700 31px/1.6 "NK Serif Tamil", serif; color: ${K.sand}; white-space: nowrap; text-align: center; opacity: 0; text-shadow: 0 2px 16px rgba(0,0,0,0.95), 0 0 10px rgba(0,0,0,0.9); }
     #e-b0 { left: 160px; width: 400px; } #e-b1 { left: 600px; width: 400px; } #e-b2 { left: 1040px; width: 720px; color: ${K.gold}; }
     #e-l3 { position: absolute; left: ${X0}px; top: 752px; width: 1480px; font: 600 32px/1.6 "NK Sans Tamil", sans-serif; color: ${K.sand}; white-space: nowrap; opacity: 0; }
@@ -52,9 +53,9 @@ const html = `    <div id="e-bg" data-layout-ignore></div>
     <div id="e-bar-t" class="e-bar" data-layout-ignore></div>
     <div id="e-bar-b" class="e-bar" data-layout-ignore></div>
     <div id="e-all" class="clip" data-start="0" data-duration="${D}" data-track-index="2" data-layout-allow-overflow>
-      <div id="e-num">7,000+</div>
-      ${LEN.map((w, k) => `<div id="e-n${k}" class="e-ln${k === 11 ? " e-last" : ""}" style="left: ${990 - w}px; top: ${232 + k * 26}px; width: ${w}px"></div>`).join("")}
-      <div id="e-q"><div id="e-q-it">“eccetera, perché la minestra si fredda”</div><div id="e-q-src">கோடெக்ஸ் அருண்டெல், தாள் 245 · 1518 · பிரிட்டிஷ் நூலகம்</div></div>
+      <div id="e-num">1½ அடி</div>
+      ${COL.map((c, k) => `<div id="e-n${k}" class="e-ln" style="top: ${250 + k * 70}px; background: ${c}">${YRS[k]}</div>`).join("")}
+      <div id="e-q">${Array.from({ length: 100 }, (_, k) => `<div class="e-sq${DUG.has(k) ? " e-dug" : ""}" style="left: ${(k % 10) * 30}px; top: ${Math.floor(k / 10) * 30}px"></div>`).join("")}</div>
       <div id="e-b0" class="e-big">${esc(S[0].text.replace(/\.$/, ""))}</div>
       <div id="e-b1" class="e-big">${esc(S[1].text.replace(/\.$/, ""))}</div>
       <div id="e-b2" class="e-big">${esc(S[2].text.replace(/\.$/, ""))}</div>
@@ -72,7 +73,7 @@ const html = `    <div id="e-bg" data-layout-ignore></div>
 const f = (sel, t, from = "", to = "", d = 0.4, ease = "power2.out") => `      tl.fromTo("${sel}", { opacity: 0${from ? ", " + from : ""} }, { opacity: 1${to ? ", " + to : ""}, duration: ${d}, ease: "${ease}" }, ${r(t)});\n`;
 let js = `      tl.fromTo("#e-fade", { opacity: 1 }, { opacity: 0, duration: 0.6, ease: "power1.out" }, 0);
       tl.to("#e-fade", { opacity: 1, duration: 0.8, ease: "power2.in" }, ${D - 0.85});\n` + f("#e-num", S[0].t0 + 0.05, "scale: 1.15", "scale: 1", 0.4, "power3.out") + f("#e-q", S[2].t0 + 0.05, "y: 14", "y: 0", 0.45) +
-  LEN.map((w, k) => `      tl.fromTo("#e-n${k}", { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.out" }, ${r(S[1].t0 + k * STEP)});\n`).join("") +
+  COL.map((c, k) => `      tl.fromTo("#e-n${k}", { scaleY: 0, opacity: 0 }, { scaleY: 1, opacity: 1, duration: 0.3, ease: "power2.out" }, ${r(S[1].t0 + k * STEP)});\n`).join("") +
   f("#e-b0", S[0].t0 + 0.1, "y: 12", "y: 0", 0.35) + f("#e-b1", S[1].t0 + 0.1, "y: 12", "y: 0", 0.35) + f("#e-b2", S[2].t0 + 0.1, "y: 12", "y: 0", 0.35) +
   f("#e-l3", ASK.t0 - 0.05, "y: 10", "y: 0", 0.3) + f("#e-sub", tBtn, "scale: 0.7", "scale: 1", 0.4, "back.out(1.8)") + f("#e-ch", tBtn + 0.25, "x: -12", "x: 0") + f("#e-hd", tBtn + 0.45) +
   `      tl.fromTo("#e-cur", { x: ${X0 + 760}, y: 960, opacity: 0 }, { x: ${X0 + 290}, y: 860, opacity: 1, duration: 0.7, ease: "power2.inOut" }, ${r(tSub - 0.8)});

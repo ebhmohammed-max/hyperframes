@@ -6,11 +6,11 @@ from PIL import Image, ImageDraw
 A = json.load(open("narration/align.json")); L = json.load(open("script/lines.json"))
 CL = {c["id"]: c for c in json.load(open("script/clips.json"))}
 clips = [c for c in sys.argv[1:] if not c.startswith("--")] or ["TITLE"] + list(CL)
-prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--")), "E32S")
+prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--")), "E38S")
 shots = []
 for c in clips:
-    if c == "TITLE": ts = [(2.6, "chips"), (4.4, "title"), (7.6, "full")]
-    elif c == "END": ts = [(1.7, "claims"), (4.4, "outcome"), (9.6, "full, pressed")]
+    if c == "TITLE": ts = [(2.6, "layers"), (4.4, "all four"), (7.6, "title")]
+    elif c == "END": ts = [(1.9, "depth"), (4.6, "field"), (9.6, "full, pressed")]
     else:
         card = bool(CL[c]["title"]); lead = 4.65 if card else 0.4; ts = [(3.4, "card")] if card else [(0.6, "first")]
         for l in [x for x in L if x["clip"] == c]:
@@ -25,7 +25,7 @@ for c in clips:
                     k = int(ru); f = ru - k; u = au["un"][min(k, len(au["un"]) - 1)]; te = lead + u[0] + (u[1] - u[0]) * f - 0.55
                 else: te = lead + aE["a1"] - 0.6 + fx.get("regHold", 0)
                 ts.append((te, f"q{l['q']} reg {fx['reg'][0]}"))
-            for g in ("stat", "big", "vs", "dots", "line", "split", "map"):
+            for g in ("stat", "doc", "quote", "pair"):
                 if g in fx: ts.append((lead + a["a1"] - 0.35, f"q{l['q']} {g}"))
     ts = sorted((round(t, 2), n) for t, n in ts)
     d = f"/tmp/stills/{c}"; subprocess.run(["rm", "-rf", d])

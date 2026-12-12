@@ -1,5 +1,6 @@
-// EP38 film generator (from EP36; the look is this film's own: brown ink, paper cream, red chalk; line cards: "வரி n / 12", the line
-// itself, its date, the manuscript and where it is today; Leonardo's works as matted reproductions with a credit in the lower bar):
+// EP38 film generator (from EP37; the look is this film's own: soil brown, clay ochre, paper cream; layer cards: a soil profile of
+// four layers of time, the layer of this chapter lit, its years, "அடுக்கு n / 4"; maps, book pages and drawings of the time as matted
+// reproductions with a credit in the lower bar):
 // one narration clip → one HyperFrames composition in film/Nxx/.
 //   node film/gen.mjs N01            → film/N01/ (index.html + compositions/pic|cap|ovl.html)
 //   node film/gen.mjs N01 --to 5     → only lines q00..q05 (preview), fades out after the last one
@@ -78,13 +79,14 @@ const PUNCH = [
   { o: "50% 38%", a: [1.24, 0, 0], b: [1.31, 0, 0] },
 ];
 const WMOVES = [{ o: "50% 42.4%", a: [1.0, 0, 0], b: [1.04, 0, 0] }, { o: "50% 42.4%", a: [1.04, 0, 0], b: [1.0, 0, 0] }]; // centre of the mat box (tools/mat.py)
-/** Credit line of a reproduction: artist, work, collection (the shot row without its working notes). `not` = not by Leonardo. */
-// shots/credits.json: the credit of a picture whose file is not exactly the work the shot row names (another sheet, another edition, a detail)
+/** Credit line of a reproduction: maker, work, date, collection (the shot row, or shots/credits.json when the file is not exactly the
+ *  work the row names). `not` = a picture of another Algonquian town or people (John White's North Carolina drawings of 1585), shown
+ *  because nothing was drawn at Werowocomoco: the line then opens with "வெரோவோகோமோகோ அல்ல". */
 const CREDITS = existsSync(join(ROOT, "shots/credits.json")) ? JSON.parse(readFileSync(join(ROOT, "shots/credits.json"), "utf8")) : {};
 const credit = (w0, n) => {
-  const w = CREDITS[n] ? (/^NOT by Leonardo/.test(w0) ? "NOT by Leonardo. " : "") + CREDITS[n] : w0;
-  const not = /^NOT by Leonardo/.test(w) && !/^NOT by Leonardo[^.:]*[.:]\s*Photograph/.test(w); // a photograph of a place needs no such mark
-  const t = w.replace(/^NOT by Leonardo[^.:]*[.:]\s*/, "").replace(/\s*\((?!attributed|Cecilia|the Vitruvian|the Mona Lisa|the Burlington|Château|Bill Gates|lunes|Benois)[^)]*\)/g, "").trim();
+  const w = CREDITS[n] || w0;
+  const not = /North Carolina/.test(w0);
+  const t = w.replace(/\)\.\s+[^()]*$/, ")").trim(); // the remark after the collection is said by the mark, not printed
   return { not, t };
 };
 const pad3 = (n) => String(n).padStart(3, "0");
@@ -184,16 +186,23 @@ export function build(cid, opt = {}) {
     G.html += `    <div id="p-flick" data-layout-ignore></div>\n`;
     G.js += `      { const F = ${JSON.stringify(T)}; for (let f = 0; f < ${Math.ceil(D * 12)}; f++) tl.set("#p-flick", { opacity: F[f % 36] }, f / 12); }\n`; }
 
-  // line card: "வரி n / 12" on the left, then the line itself (it turns over once, as his mirror writing does when it is read), its date,
-  // the manuscript and where it is today; twelve ticks along the bottom: the lines already read, the one of this chapter in red chalk.
+  // layer card: on the left a soil profile of four layers, drawn top down, each with its years; the layer of this chapter is lit and a
+  // marker comes down to it. On the right "அடுக்கு n / 4", the chapter title, its years and a line of what lies in it. The last chapter
+  // ("back up") lights the surface instead and the marker rises. The profile is a drawing of time, not the section of the real trench:
+  // the card says so in small letters, as the narration does (N01).
   let cardCss = "", cardHtml = "", cardJs = "";
   if (hasCard) {
-    const PC = "#e0a35a", RED = "#cf6a3f", no = Number(clip.sec), after = no > 12;
-    const [date = "", ms = "", coll = ""] = clip.stamp.split(" · ");
-    const tl_ = [...clip.title].length, fs = tl_ <= 22 ? 80 : tl_ <= 34 ? 68 : tl_ <= 48 ? 58 : 52;
+    const PC = "#e0a35a", RED = "#cf6a3f", no = Number(clip.sec), up = no > 4;
+    const [date = "", sub = ""] = clip.stamp.split(" · ");
+    const tl_ = [...clip.title].length, fs = tl_ <= 14 ? 104 : tl_ <= 22 ? 86 : tl_ <= 34 ? 70 : 58;
     const first = SHOTS.find((x) => x.clip === cid && x.look !== "W" && existsSync(join(ROOT, "out/img", pad3(x.n) + ".jpg")));
     const BG = first ? cardBg(pad3(first.n), CARD) : { css: "", html: "", js: "" };
-    const ticks = Array.from({ length: 12 }, (_, k) => `<div class="k-tk ${k + 1 < no ? "k-done" : k + 1 === no ? "k-now" : ""}"></div>`).join("");
+    const LY = CLIPS.filter((c) => c.title && Number(c.sec) <= 4).map((c) => c.stamp.split(" · ")[0]); // the years of the four layers
+    if (LY.length !== 4) throw new Error("four layers expected, got " + LY.length);
+    const HS = [116, 150, 150, 150], COL = ["#4b3625", "#6d5338", "#a9803d", "#8d532c"], TOP = 244, X = 170, W = 340;
+    const ys = HS.map((_, k) => TOP + HS.slice(0, k).reduce((a_, b_) => a_ + b_, 0));
+    const yNow = up ? TOP - 3 : ys[no - 1] + HS[no - 1] / 2, yFrom = up ? ys[3] + HS[3] / 2 : TOP - 3;
+    const layers = HS.map((h, k) => `<div id="k-ly${k}" class="k-ly" style="top: ${ys[k]}px; height: ${h}px; background: ${COL[k]}"><span class="k-yr">${esc(LY[k])}</span><span class="k-lno">${k + 1}</span></div>`).join("\n        ");
     cardCss = `    ${FONTS.serifTa}
     ${FONTS.sansTa}
     ${FONTS.oswald}
@@ -201,46 +210,53 @@ export function build(cid, opt = {}) {
     #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #3b2a1b 0%, #24180e 55%, #120b06 92%); }
 ${BG.css}
     #k-all { position: absolute; inset: 0; }
-    #k-num { position: absolute; left: 150px; top: 300px; width: 320px; text-align: center; opacity: 0; }
-    #k-vari { font: 600 46px/1.4 "NK Sans Tamil", sans-serif; color: #f4ecdc; white-space: nowrap; }
-    #k-n { font: 600 230px/1.05 "NK Oswald", sans-serif; color: ${PC}; white-space: nowrap; }
-    #k-of { font: 500 44px/1.3 "NK Oswald", sans-serif; letter-spacing: 3px; color: rgba(244,236,220,0.6); white-space: nowrap; }
-    #k-bar { position: absolute; left: 520px; top: 290px; width: 3px; height: 460px; background: ${RED}; transform-origin: 50% 0%; }
-    #k-tx { position: absolute; left: ${after ? 360 : 590}px; top: 190px; width: ${after ? 1200 : 1180}px; height: 640px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
-    #k-q { height: 56px; font: 700 150px/1 "NK Serif Tamil", serif; color: ${RED}; opacity: 0; }
-    #k-title { display: inline-block; font: 700 ${after ? 120 : fs}px/1.45 "NK Serif Tamil", serif; color: #f4ecdc; opacity: 0; }
-    #k-rule { margin-top: 26px; width: 380px; height: 3px; background: ${PC}; transform-origin: 0% 50%; }
-    #k-date { margin-top: 18px; font: 600 42px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }
-    #k-ms { font: 500 31px/1.5 "NK Sans Tamil", sans-serif; color: rgba(244,236,220,0.9); white-space: nowrap; opacity: 0; }
-    #k-coll { font: 500 27px/1.5 "NK Sans Tamil", sans-serif; color: rgba(244,236,220,0.6); white-space: nowrap; opacity: 0; }
-    #k-ticks { position: absolute; left: ${after ? 360 : 590}px; top: 872px; height: 40px; display: flex; align-items: flex-end; gap: 16px; opacity: 0; }
-    .k-tk { width: 6px; height: 20px; background: rgba(244,236,220,0.2); }
-    .k-tk.k-done { background: ${PC}; }
-    .k-tk.k-now { height: 38px; background: ${RED}; }`;
+    #k-surf { position: absolute; left: ${X - 26}px; top: ${TOP - 6}px; width: ${W + 52}px; height: 6px; background: ${up ? PC : "#8c9a55"}; transform-origin: 0% 50%; }
+    .k-ly { position: absolute; left: ${X}px; width: ${W}px; transform-origin: 50% 0%; display: flex; align-items: center; justify-content: space-between; box-sizing: border-box; padding: 0 22px; border-bottom: 2px solid rgba(18,11,6,0.55); }
+    .k-yr { font: 600 33px/1.2 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.03em; color: #f6efdc; white-space: nowrap; text-shadow: 0 2px 8px rgba(0,0,0,0.7); }
+    .k-lno { font: 500 26px/1.2 "NK Oswald", sans-serif; color: rgba(246,239,220,0.55); white-space: nowrap; }
+    #k-dim { position: absolute; left: ${X}px; top: ${TOP}px; width: ${W}px; height: ${HS.reduce((a_, b_) => a_ + b_, 0)}px; opacity: 0; }
+    .k-dm { position: absolute; left: 0; width: ${W}px; background: rgba(14,9,5,0.72); }
+    #k-now { position: absolute; left: ${X - 5}px; top: ${up ? TOP - 12 : ys[no - 1] - 3}px; width: ${W + 4}px; height: ${up ? 12 : HS[no - 1]}px; border: 3px solid ${PC}; box-shadow: 0 0 34px rgba(224,163,90,0.5); opacity: 0; }
+    #k-mark { position: absolute; left: ${X + W + 18}px; top: ${yFrom - 2}px; width: 58px; height: 4px; background: ${RED}; opacity: 0; }
+    #k-note { position: absolute; left: ${X - 26}px; top: ${ys[3] + HS[3] + 22}px; width: ${W + 52}px; text-align: center; font: 500 22px/1.4 "NK Sans Tamil", sans-serif; color: rgba(246,239,220,0.5); white-space: nowrap; opacity: 0; }
+    #k-tx { position: absolute; left: 650px; top: 190px; width: 1130px; height: 640px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+    #k-lab { font: 600 44px/1.4 "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }
+    #k-lab b { font: 600 62px/1 "NK Oswald", sans-serif; padding: 0 6px 0 12px; color: #f6efdc; }
+    #k-lab i { font: 500 40px/1 "NK Oswald", sans-serif; font-style: normal; color: rgba(246,239,220,0.6); }
+    #k-title { margin-top: 8px; font: 700 ${fs}px/1.42 "NK Serif Tamil", serif; color: #f4ecdc; white-space: nowrap; opacity: 0; }
+    #k-rule { margin-top: 22px; width: 380px; height: 3px; background: ${RED}; transform-origin: 0% 50%; }
+    #k-date { margin-top: 20px; font: 600 50px/1.4 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.03em; color: ${PC}; white-space: nowrap; opacity: 0; }
+    #k-sub { font: 500 33px/1.5 "NK Sans Tamil", sans-serif; color: rgba(244,236,220,0.82); white-space: nowrap; opacity: 0; }`;
     cardHtml = `    <div id="k-card" class="clip" data-start="0" data-duration="${r(CARD + 0.5)}" data-track-index="4" data-layout-allow-overflow>
       <div id="k-bg"></div>
 ${BG.html}      <div id="k-all">
-        ${after ? "" : `<div id="k-num"><div id="k-vari">வரி</div><div id="k-n">${no}</div><div id="k-of">/ 12</div></div>
-        <div id="k-bar"></div>`}
+        <div id="k-surf"></div>
+        ${layers}
+        <div id="k-dim">${HS.map((h, k) => (!up && k === no - 1 ? "" : `<div class="k-dm" style="top: ${ys[k] - TOP}px; height: ${h}px"></div>`)).join("")}</div>
+        <div id="k-now"></div>
+        <div id="k-mark"></div>
+        <div id="k-note">காலத்தின் வரைபடம் · குழியின் உண்மையான சுவர் அல்ல</div>
         <div id="k-tx">
-        ${after ? "" : `<div id="k-q">“</div>`}
+        <div id="k-lab">${up ? "மேற்பரப்பு" : `அடுக்கு<b>${no}</b><i>/ 4</i>`}</div>
         <div id="k-title">${esc(clip.title)}</div>
         <div id="k-rule"></div>
         <div id="k-date">${esc(date)}</div>
-        <div id="k-ms">${esc(ms)}</div>
-        <div id="k-coll">${esc(coll)}</div>
+        <div id="k-sub">${esc(sub)}</div>
         </div>
-        <div id="k-ticks">${ticks}</div>
       </div>
     </div>\n`;
-    cardJs = BG.js + (after ? "" : `      tl.fromTo("#k-num", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, 0.3);
-      tl.fromTo("#k-bar", { scaleY: 0 }, { scaleY: 1, duration: 0.5, ease: "expo.out" }, 0.5);
-      tl.fromTo("#k-q", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 0.7);\n`) + `      tl.fromTo("#k-title", { opacity: 0, scaleX: -1 }, { opacity: 1, scaleX: 1, duration: 0.8, ease: "power2.inOut" }, 0.75);
-      tl.fromTo("#k-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, 1.45);
-      tl.fromTo("#k-date", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.65);
-      tl.fromTo("#k-ms", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.85);
-      tl.fromTo("#k-coll", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 2.0);
-      tl.fromTo("#k-ticks", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0.6);
+    cardJs = BG.js + `      tl.fromTo("#k-surf", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "expo.out" }, 0.25);\n` +
+      HS.map((_, k) => `      tl.fromTo("#k-ly${k}", { scaleY: 0, opacity: 0 }, { scaleY: 1, opacity: 1, duration: 0.32, ease: "power2.out" }, ${r(0.4 + k * 0.16)});\n`).join("") +
+      `      tl.fromTo("#k-mark", { opacity: 0, y: 0 }, { opacity: 1, y: 0, duration: 0.2, ease: "power1.out" }, 1.05);
+      tl.to("#k-mark", { y: ${r(yNow - yFrom)}, duration: ${r(0.35 + Math.abs(yNow - yFrom) / 900)}, ease: "power2.inOut" }, 1.15);
+      tl.fromTo("#k-dim", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, 1.55);
+      tl.fromTo("#k-now", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.7);
+      tl.fromTo("#k-note", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.2);
+      tl.fromTo("#k-lab", { opacity: 0, x: -18 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 0.55);
+      tl.fromTo("#k-title", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 0.8);
+      tl.fromTo("#k-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, 1.3);
+      tl.fromTo("#k-date", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.6);
+      tl.fromTo("#k-sub", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.85);
       tl.to("#k-all", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${r(CARD - 0.35)});
       tl.to("#k-card", { opacity: 0, duration: 0.5, ease: "power1.inOut" }, ${CARD});\n`;
   }
@@ -258,7 +274,7 @@ ${BG.html}      <div id="k-all">
       const row = SHOTS.find((x) => x.n === Number(rn.plate)), c_ = credit(row.work, row.n), n_ = [...c_.t].length, fs = n_ <= 125 ? 24 : n_ <= 150 ? 21 : 18;
       const a0 = r(Math.max(hasCard ? CARD + 0.3 : 0.2, rn.t0 + 0.25)), a1 = r(Math.min(D - 0.1, rn.t1 - 0.1));
       if (a1 - a0 < 0.8) return;
-      credHtml += `    <div id="cr${k}" class="p-cred clip" data-start="${a0}" data-duration="${r(a1 - a0)}" data-track-index="6" data-layout-allow-overflow><div id="cr${k}-in" class="p-cred-in" style="font-size: ${fs}px">${c_.not ? `<span class="p-cred-not">லியோனார்டோவின் வேலை அல்ல ·</span>` : ""}${esc(c_.t)}</div></div>\n`;
+      credHtml += `    <div id="cr${k}" class="p-cred clip" data-start="${a0}" data-duration="${r(a1 - a0)}" data-track-index="6" data-layout-allow-overflow><div id="cr${k}-in" class="p-cred-in" style="font-size: ${fs}px">${c_.not ? `<span class="p-cred-not">வெரோவோகோமோகோ அல்ல ·</span>` : ""}${esc(c_.t)}</div></div>\n`;
       credJs += `      tl.fromTo("#cr${k}-in", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, ${a0});
       tl.to("#cr${k}-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${r(a1 - 0.32)});\n`;
     });

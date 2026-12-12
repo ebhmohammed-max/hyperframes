@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reproductions of Leonardo's own works (look W) -> out/raw/NNN.jpg, 1920x1080, the whole work on a dark mat.
+"""Reproductions (look W: maps, book pages, drawings of the time, museum objects, photographs of the place) -> out/raw/NNN.jpg, 1920x1080, the whole work on a dark mat.
   $PY tools/mat.py            every row of shots/works.tsv whose source file is in works/src/
   $PY tools/mat.py 12 21      only these picture numbers
 A work is never cropped into (a tall panel or a notebook page keeps its shape) and nothing is drawn on it; the 'crop' column only
