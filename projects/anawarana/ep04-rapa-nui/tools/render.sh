@@ -1,7 +1,7 @@
 #!/bin/bash
-# Render EP03 clips that are not yet in out/renders/ (about 2.5 s of work per film second).
+# Render EP04 clips that are not yet in out/renders/ (about 2.5 s of work per film second).
 #   bash tools/render.sh [clips…]   e.g.  bash tools/render.sh N01 TITLE
-#   bash tools/render.sh all        every clip: N01 … N09 TITLE END
+#   bash tools/render.sh all        every clip: N01 … N12 TITLE END
 # Before: . /tmp/hfenv.sh (browser + ffprobe + hyperframes on PATH); narration in narration/;
 # plates in shared/plates; node film/gen.mjs <clips>.
 #
@@ -11,7 +11,7 @@ set -u
 cd "$(dirname "$0")/.."
 mkdir -p out/renders
 if [ "${1:-all}" = all ]; then
-  set -- N01 N02 N03 N04 N05 N06 N07 N08 N09 TITLE END
+  set -- N01 N02 N03 N04 N05 N06 N07 N08 N09 N10 N11 N12 TITLE END
 fi
 for c in "$@"; do
   o=$PWD/out/renders/$c.mp4

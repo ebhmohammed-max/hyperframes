@@ -5,6 +5,7 @@
 // argument is a red story line replaced by a sea-green measured line, so the two colours carry it.
 import { FONTS, grain, r, sfx, rng } from "./lib.mjs";
 export { sfx };
+export { chip } from "./reg.mjs";
 
 export const P = {
   basalt: "#14171c", basalt2: "#1d2127", basalt3: "#2a2f37", ash: "#6f7a87", ash2: "#98a2ad",
@@ -72,7 +73,7 @@ export function caps(L, A, { dark = true, hold = 0.28 } = {}) {
     }
   });
   const html = `    <div id="capwrap">` + "\n" + blocks.map((b, i) => {
-    return `    <div class="cb" id="cb${i}">${b.tag ? `<div class="ct"><i style="background:${b.col[1]}"></i>${b.col[0]}</div>` : ""}<div class="cc">${b.text}</div></div>`;
+    return `    <div class="cb" id="cb${i}">${b.tag ? `<div class="ct" style="color:${b.col[1]}"><i style="background:${b.col[1]}"></i>${b.col[0]}</div>` : ""}<div class="cc">${b.text}</div></div>`;
   }).join("\n") + `\n    </div>`;
   const js = blocks.map((b, i) => {
     const out = i + 1 < blocks.length ? Math.min(b.a1 + hold, blocks[i + 1].a0 - 0.12) : b.a1 + hold;
@@ -121,7 +122,9 @@ export function plate(id, src, { z = 5, kb = [1.06, 0, 0, 1.12, 0, -10], t0 = 0,
 }
 
 /** A single-stroke glyph drawn on demand. `d` = svg path, `w` = stroke width in viewBox units. */
-export function glyph(id, d, { vb = "0 0 200 200", w = 3.2, color = P.tuff, opacity = 1, x = 0, y = 0, wpx = 700, hpx = 700, z = 20 } = {}) {
+export function glyph(id, g, { w = 3.2, color = P.tuff, opacity = 1, x = 0, y = 0, wpx = 700, hpx = 700, z = 20, vb = "0 0 200 200" } = {}) {
+  const d = typeof g === "string" ? g : g.d;
+  if (typeof g === "object" && g.vb) vb = g.vb;
   const css = `
     #${id} { position: absolute; left: ${x}px; top: ${y}px; width: ${wpx}px; height: ${hpx}px; z-index: ${z}; opacity: ${opacity}; }
     #${id} path { fill: none; stroke: ${color}; stroke-width: ${w}; stroke-linecap: round; stroke-linejoin: round; }`;

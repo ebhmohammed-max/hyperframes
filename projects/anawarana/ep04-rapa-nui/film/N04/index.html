@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="si">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>AW EP04 — N04</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="48" data-width="1920" data-height="1080">
+      <div
+        id="N04"
+        data-composition-id="N04"
+        data-composition-src="compositions/N04.html"
+        data-start="0"
+        data-duration="48"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 1"
+      ></div>
+      <audio id="vo" class="clip" src="assets/vo/N04.mp3" data-start="0" data-duration="48" data-track-index="2" data-volume="1"></audio>
+      <audio id="fx31-pop" class="clip" src="assets/sfx/pop.mp3" data-start="0.485" data-duration="0.7" data-track-index="3" data-volume="0.16"></audio>
+      <audio id="fx32-click-soft" class="clip" src="assets/sfx/click-soft.mp3" data-start="6.172" data-duration="0.36" data-track-index="4" data-volume="0.14"></audio>
+      <audio id="fx33-riser" class="clip" src="assets/sfx/riser.mp3" data-start="18.575" data-duration="4.3" data-track-index="5" data-volume="0.1"></audio>
+      <audio id="fx34-impact-bass-2" class="clip" src="assets/sfx/impact-bass-2.mp3" data-start="25.615" data-duration="2.59" data-track-index="6" data-volume="0.18"></audio>
+      <audio id="fx35-whoosh-short" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="32.898" data-duration="0.57" data-track-index="7" data-volume="0.16"></audio>
+      <audio id="amb" class="clip" src="assets/sfx/room-tone.mp3" data-start="0" data-duration="47.98" data-track-index="8" data-volume="0.3"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

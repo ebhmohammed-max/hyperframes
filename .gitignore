@@ -204,4 +204,6 @@ __pycache__/
 
 # Anawarana episode renders and delivered media (kept on Drive, not in Git)
 projects/anawarana/**/out/
+projects/anawarana/**/film/*/assets/
+projects/anawarana/**/film/*/_still.html
 projects/anawarana/**/relay_tmp/
