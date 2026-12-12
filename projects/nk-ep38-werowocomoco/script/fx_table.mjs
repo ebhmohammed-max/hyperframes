@@ -1,4 +1,4 @@
-// EP38 picture language, kept apart from the frozen spoken text: { clip: { line: fx } }. Kinds: film/fx.mjs (doc, quote, pair, stat) and
+// EP38 picture language, kept apart from the frozen spoken text: { clip: { line: fx } }. Kinds: film/fx.mjs (doc, quote, pair, dd, stat) and
 // film/gen.mjs (reuse: pictures of other lines shown again, by name). Sentence numbers count from 0 within the line (split at . ? ! :).
 // Rule: every word on a plate is said by the voice in that line or the line before it (set in written Tamil). A plate adds no fact,
 // no date, no name. The only addition allowed is the source line under a quotation, and that must stand in FACT_SHEET.md.
@@ -47,7 +47,7 @@ export default {
     2: { doc: { k: "இது பள்ளம் · மனிதர்கள் வெட்டியது", from: 2, rows: [["அகலம்: 2–3 அடி", 2], ["ஆழம்: ஒன்றரை அடி", 3, "hi"], ["உள்ளே கிடைத்தது எல்லாமே பூர்வகுடி மக்களின் பொருள்", 4]] } },
   },
   N12: {
-    3: { reuse: ["two_stains"], doc: { k: "வரைபடத்தில் D · மண்ணில் பள்ளம்", from: 2, rows: [["நேராகப் போகிறது · D எழுத்தின் நேர்க் கோடு போல", 2, "hi"], ["பிறகு ஓடைகளை ஒட்டி வளைந்திருக்கும் என்று நினைக்கிறார்கள்", 3, "dim"], ["D எழுத்தின் வளைவு போல", 4, "dim"]] } },
+    3: { reuse: ["two_stains"], dd: { from: 1, at: [1, 3], k: "வரைபடத்தின் குறி · மண்ணின் பள்ளம்", a: "1608 வரைபடத்தில்", b: "மண்ணில்", s: "நேராகப் போகிறது", c: "பிறகு வளைந்திருக்கும் என்று நினைக்கிறார்கள்", foot: "விளக்கப் படம் · அளவுப்படி அல்ல" } },
     4: { reuse: ["w_zuniga_detail"] },
   },
   N13: {

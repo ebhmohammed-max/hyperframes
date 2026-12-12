@@ -4,6 +4,9 @@
 //         arriving with the sentence that says it (at = sentence of the line; cls: "hi" ochre, "red" red chalk, "dim", "x" struck out)
 //   quote { t, src, from?, until? }                                     his own words (or another writer's), turned over once as they appear
 //   pair  { a: [big, label], b: [big, label], at: [i, j], k?, from?, until? }   two numbers side by side
+//   dd    { k, a, b, s, c, foot, at: [i, j], from?, until? }                  EP38, N12: the mark on the map of 1608 (a D inside a D) beside the
+//         plan of the ditches: what was found (two straight lines, drawn solid, at sentence i) and what the excavators expect (the curve,
+//         drawn dashed, at sentence j). A diagram, not to scale: the foot line says so.
 //   stat  [big, label, source, at?, hold?]                              a number card on the left; or a list of such cards in turn
 // from / until = sentence of the line where the plate comes and goes (default: the whole line).
 // Handled in film/gen.mjs: reuse [names], after [names], cuts [sentences].
@@ -34,7 +37,17 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-pn { font: 600 150px/1.2 "NK Oswald", "NK Sans Tamil", sans-serif; white-space: nowrap; }
     .fx-pa .fx-pn { color: ${K.ink}; } .fx-pb .fx-pn { color: ${K.ochre}; }
     .fx-pl { margin-top: 6px; font: 600 36px/1.5 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; }
-    .fx-pv { position: absolute; left: 699px; top: 120px; width: 3px; height: 240px; background: ${K.red}; transform-origin: 50% 0%; }`;
+    .fx-pv { position: absolute; left: 699px; top: 120px; width: 3px; height: 240px; background: ${K.red}; transform-origin: 50% 0%; }
+    .fx-dd { position: absolute; left: 260px; top: 140px; width: 1400px; height: 660px; }
+    .fx-ddk { position: absolute; left: 0; top: 0; width: 1400px; text-align: center; font: 600 29px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.05em; color: ${K.ochre}; white-space: nowrap; opacity: 0; }
+    .fx-dda, .fx-ddb { position: absolute; top: 64px; width: 600px; height: 560px; opacity: 0; }
+    .fx-dda { left: 60px; } .fx-ddb { left: 740px; }
+    .fx-dd svg { position: absolute; left: 150px; top: 0; width: 300px; height: 400px; overflow: visible; }
+    .fx-ddl { position: absolute; left: 0; top: 408px; width: 600px; text-align: center; font: 600 36px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; color: ${K.ink}; white-space: nowrap; }
+    .fx-ddg { position: absolute; left: 0; width: 600px; text-align: center; font: 500 28px/1.5 "NK Sans Tamil", sans-serif; white-space: nowrap; opacity: 0; }
+    .fx-ddg.s { top: 466px; color: ${K.ochre}; } .fx-ddg.c { top: 510px; color: ${K.dim}; }
+    .fx-ddv { position: absolute; left: 699px; top: 110px; width: 3px; height: 300px; background: ${K.red}; transform-origin: 50% 0%; }
+    .fx-ddf { position: absolute; left: 0; top: 626px; width: 1400px; text-align: center; font: 500 23px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; opacity: 0; }`;
   let html = "", js = "", n = 0;
   const audio = [], spans = [];
   // U(w, i): when sentence i of the line begins (i may carry a fraction: 2.5 = the middle of sentence 2). The sentences are those of the spoken
@@ -56,7 +69,7 @@ export function buildFx({ cid, win, lead, D }) {
   for (let wi = 0; wi < win.length; wi++) {
     const w = win[wi], fx = w.l.fx; if (!fx) continue;
     const id = `x${++n}`, t0 = r(Math.max(0.05, w.t0 - 0.1)), tE = r(Math.min(D - 0.05, w.end - 0.12));
-    const P = fx.doc || fx.quote || fx.pair;
+    const P = fx.doc || fx.quote || fx.pair || fx.dd;
     const a0 = P && P.from != null ? Math.max(t0, U(w, P.from) - 0.1) : t0, a1 = P && P.until != null ? Math.min(tE, U(w, P.until) - 0.1) : tE;
     if (P) { if (a1 - a0 < 1.5) throw new Error(`${cid} line ${w.q}: plate shorter than 1.5 s`); spans.push([a0, a1]); }
 
@@ -89,6 +102,20 @@ ${d.rows.map(([t, , cls = ""], k) => `        <div id="${id}-w${k}" class="fx-ro
       </div>`, 2);
       js += (p.k ? fin(`#${id}-k`, a0 + 0.15) : "") + fin(`#${id}-a`, ta, "y: 16|y: 0") + `      tl.fromTo("#${id}-v", { scaleY: 0 }, { scaleY: 1, duration: 0.4, ease: "expo.out" }, ${r(tb - 0.2)});\n` + fin(`#${id}-b`, tb, "y: 16|y: 0") + fout(`#${id}-p`, a1);
       snd("pop", ta, 0.08); snd("pop", tb, 0.1);
+    }
+
+    if (fx.dd) {
+      const d = fx.dd, ts = Math.max(a0 + 0.9, U(w, d.at[0]) - 0.05), tc = Math.max(ts + 0.8, U(w, d.at[1]) - 0.05);
+      const DO = "M60 30 L60 370 A170 170 0 0 0 60 30 Z", DI = "M104 84 L104 316 A116 116 0 0 0 104 84 Z"; // the outer and the inner D
+      blk(id, a0, a1, `      <div id="${id}-p" class="fx-dd"><div id="${id}-k" class="fx-ddk">${esc(d.k)}</div>
+        <div id="${id}-a" class="fx-dda"><svg viewBox="0 0 300 400"><path d="${DO}" fill="none" stroke="${K.ink}" stroke-width="5" stroke-linejoin="round"/><path d="${DI}" fill="none" stroke="${K.ink}" stroke-width="5" stroke-linejoin="round"/></svg><div class="fx-ddl">${esc(d.a)}</div></div>
+        <div id="${id}-v" class="fx-ddv"></div>
+        <div id="${id}-b" class="fx-ddb"><svg viewBox="0 0 300 400"><g id="${id}-c"><path d="M60 30 A170 170 0 0 1 60 370" fill="none" stroke="rgba(244,236,220,0.55)" stroke-width="4" stroke-dasharray="12 12"/><path d="M104 84 A116 116 0 0 1 104 316" fill="none" stroke="rgba(244,236,220,0.55)" stroke-width="4" stroke-dasharray="12 12"/></g><g id="${id}-s"><path d="M60 30 L60 370" fill="none" stroke="${K.ochre}" stroke-width="7" stroke-linecap="round"/><path d="M104 84 L104 316" fill="none" stroke="${K.ochre}" stroke-width="7" stroke-linecap="round"/></g></svg><div class="fx-ddl">${esc(d.b)}</div><div id="${id}-gs" class="fx-ddg s">━━ ${esc(d.s)}</div><div id="${id}-gc" class="fx-ddg c">╌╌ ${esc(d.c)}</div></div>
+        <div id="${id}-f" class="fx-ddf">${esc(d.foot)}</div>
+      </div>`, 2);
+      js += fin(`#${id}-k`, a0 + 0.15) + fin(`#${id}-a`, a0 + 0.3, "y: 14|y: 0") + `      tl.fromTo("#${id}-v", { scaleY: 0 }, { scaleY: 1, duration: 0.4, ease: "expo.out" }, ${r(ts - 0.3)});
+      tl.set("#${id}-c", { opacity: 0 }, 0);\n` + fin(`#${id}-b`, ts, "y: 14|y: 0") + fin(`#${id}-gs`, ts + 0.3) + fin(`#${id}-c`, tc, "", 0.7) + fin(`#${id}-gc`, tc + 0.2) + fin(`#${id}-f`, Math.min(a1 - 0.9, tc + 0.8)) + fout(`#${id}-p`, a1);
+      snd("pop", ts, 0.1); snd("click-soft", tc, 0.12);
     }
 
     // ── number card

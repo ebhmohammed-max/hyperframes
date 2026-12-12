@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Zip a picture batch for Drive and build a review sheet.
   $PY tools/batch.py <batch no> <first> <last> [big picture numbers ...]
-Writes google_drive/ep38_up/EP38_Bnn_images_aaa-bbb.zip (and a copy in out/up/) and google_drive/_sheet_E37Bnn.jpg
+Writes google_drive/ep38_up/EP38_Bnn_images_aaa-bbb.zip (and a copy in out/up/) and google_drive/_sheet_E38Bnn.jpg
 (4 thumbnails per row, the 'big' pictures at half size underneath). Run tools/restore.sh first."""
 import json, zipfile, os, shutil, sys
 from PIL import Image, ImageDraw
@@ -25,4 +25,4 @@ for i, n in enumerate(ns):
     d.rectangle([x, y, x + 34, y + 14], fill=(0, 0, 0)); d.text((x + 4, y + 1), f"{n:03d}", fill=(255, 255, 255))
     for yy in (y + 26, y + 244): d.line([x, yy, x + 479, yy], fill=(255, 60, 60), width=1)  # the film's top and bottom bars (104 of 1080 px): a head above the upper line needs an entry in SHIFT (film/gen.mjs)
 for i, n in enumerate(big[:2]): S.paste(Image.open(f"out/img/{n:03d}.jpg").resize((960, 540)), (i * 960, rows * 270))
-S.save(f"{G}/_sheet_E37B{B:02d}.jpg", quality=88)  # a new name per batch: the viewer can show an old copy of a reused name
+S.save(f"{G}/_sheet_E38B{B:02d}.jpg", quality=88)  # a new name per batch: the viewer can show an old copy of a reused name

@@ -25,7 +25,7 @@ for c in clips:
                     k = int(ru); f = ru - k; u = au["un"][min(k, len(au["un"]) - 1)]; te = lead + u[0] + (u[1] - u[0]) * f - 0.55
                 else: te = lead + aE["a1"] - 0.6 + fx.get("regHold", 0)
                 ts.append((te, f"q{l['q']} reg {fx['reg'][0]}"))
-            for g in ("stat", "doc", "quote", "pair"):
+            for g in ("stat", "doc", "quote", "pair", "dd"):
                 if g in fx: ts.append((lead + a["a1"] - 0.35, f"q{l['q']} {g}"))
     ts = sorted((round(t, 2), n) for t, n in ts)
     d = f"/tmp/stills/{c}"; subprocess.run(["rm", "-rf", d])
