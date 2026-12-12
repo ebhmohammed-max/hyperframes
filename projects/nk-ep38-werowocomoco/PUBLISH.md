@@ -4,7 +4,7 @@
 capital · what the paper said, what the ground said) · நிலவன் கதைகள் · 1920×1080, 30 fps · 23 min 59 s
 
 > **State of this sheet (12 Dec 2026, Turn 6).** The film is joined and on Drive (section 1). It is **not ready to publish
-> as it is**: section 4 lists what has to happen first (nobody has watched it; ten reproductions are placeholders, two of
+> as it is**: section 4 lists what has to happen first (nobody has watched it; eleven of the fourteen reproductions are placeholders, two of
 > them copyright photographs; nine doubts about facts).
 
 Topic as given: "Archaeologists Unearthed Something in Virginia That Doesn't Match What We Know About Powhatan people",
