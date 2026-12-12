@@ -1,0 +1,11 @@
+{
+  "code": "AU001",
+  "topic": "",
+  "duration_tier": "15+",
+  "runtime_target_s": [900, 1200],
+  "narration_words": [2000, 2700],
+  "min_independent_sources": 20,
+  "rehook_cadence_s": [60, 90],
+  "unique_visual_budget": [110, 160],
+  "render_segments": [10, 15]
+}

@@ -1,0 +1,9 @@
+export PATH=/tmp/hf/node_modules/.bin:/tmp/bin:$PATH
+export LD_LIBRARY_PATH=/tmp/al2023/lib:/tmp
+export PYTHONPATH=/tmp/pylibs
+export FONTCONFIG_PATH=/tmp/fonts
+export VK_ICD_FILENAMES=/tmp/vk_swiftshader_icd.json
+export HYPERFRAMES_BROWSER_PATH=/tmp/chromium
+export CHROME_PATH=/tmp/chromium
+export PUPPETEER_EXECUTABLE_PATH=/tmp/chromium
+export HYPERFRAMES_FFMPEG=/tmp/bin/ffmpeg

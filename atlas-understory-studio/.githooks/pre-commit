@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Pre-commit secret scan: refuses commits that look like they carry credentials.
+# Install: git config core.hooksPath .githooks
+set -euo pipefail
+fail=0
+while IFS= read -r f; do
+  [ -f "$f" ] || continue
+  case "$f" in
+    *.png|*.jpg|*.jpeg|*.webp|*.mp4|*.mp3|*.wav|*.bin|*.ttf|*.woff*) continue ;;
+  esac
+  if git grep -nIE \
+    -e 'AKIA[0-9A-Z]{16}' \
+    -e 'ghp_[A-Za-z0-9]{36}' \
+    -e 'github_pat_[A-Za-z0-9_]{22,}' \
+    -e 'sk-[A-Za-z0-9]{20,}' \
+    -e '-----BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY' \
+    -e '"(api_key|apikey|access_token|refresh_token|client_secret)"[[:space:]]*[:=][[:space:]]*"[^"]{16,}"' \
+    -- "$f" 2>/dev/null; then
+    echo "SECRET SCAN FAILED: pattern found in $f" >&2
+    fail=1
+  fi
+done < <(git diff --cached --name-only --diff-filter=ACM)
+if [ "$fail" -ne 0 ]; then
+  echo "Commit blocked. Remove the secret, rotate it, and use environment variables instead." >&2
+  exit 1
+fi
+echo "secret scan: clean"

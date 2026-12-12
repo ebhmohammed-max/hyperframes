@@ -1,0 +1,88 @@
+{
+  "channel": {
+    "name": "Atlas Understory",
+    "language": "en",
+    "locale": "en-US",
+    "audience": "global",
+    "genre": "cinematic historical documentary",
+    "voice": {
+      "policy": "audition at audio phase; natural, authoritative, warm",
+      "direction": "per-sentence pace/emphasis; pronunciation lexicon for foreign names"
+    },
+    "spec": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 30,
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "color": "bt709",
+      "video_bitrate_mbps": 15,
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 48000,
+        "bitrate_kbps": 320,
+        "channels": 2
+      },
+      "loudness_lufs": -14,
+      "true_peak_dbtp": -1.0
+    },
+    "render": {
+      "engine": "hyperframes",
+      "cli_version_pin": "0.10.34",
+      "quality": "looks",
+      "crf": 18,
+      "benchmark_render_per_second": 3.14,
+      "segment_seconds": [
+        60,
+        180
+      ]
+    },
+    "typography": {
+      "display": "Playfair Display (700/900)",
+      "text": "Source Sans 3 (400/600)",
+      "document_faces": [
+        "EB Garamond (400/500, italic)",
+        "Special Elite (typewriter/telegram)"
+      ],
+      "mono": "IBM Plex Mono (500)",
+      "safe_area_margin_px": 96,
+      "min_caption_px": 34,
+      "license": "OFL/Apache-2.0, files in assets/fonts, logged in Licence Log"
+    },
+    "palette": {
+      "base": "#0B1410",
+      "moss": "#1E3A2F",
+      "parchment": "#F0E8D8",
+      "brass": "#C9A227",
+      "ember": "#D96C3F",
+      "fog": "#A9B5AE",
+      "ink": "#12100C",
+      "grade": "gentle S-curve, lifted blacks toward green, warm highlights, no teal-orange push"
+    },
+    "motion_language": {
+      "signature_transition": "peel-back (hero, max once per film)",
+      "signature_easing": "expo.out/power3.out arrivals; power1-2.inOut camera; power4.in impacts; elastic only for physical settle",
+      "linear_allowed": "mechanical motion only",
+      "depth_layers_min": 3,
+      "stagger_ms": [
+        60,
+        120
+      ],
+      "binding": "narration timestamps (word-level preferred)",
+      "rule": "no identical move on consecutive shots"
+    },
+    "legal": {
+      "synthetic_content_disclosure": "user sets in YouTube Studio; flagged in delivery report",
+      "licence_log_required": true
+    },
+    "sound": {
+      "music": "chapter cues, motif returns, duck 12-18 dB under VO",
+      "foley": "material-matched for every on-screen object",
+      "impacts": "restrained low short",
+      "whoosh_budget": "max 1 per 90s",
+      "room_tone": "always present"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atlas Understory — AU001: The Last Letter from Ugarit</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      @font-face { font-family: "Playfair Display"; src: url("assets/fonts/PlayfairDisplay[wght].ttf"); font-weight: 400 900; font-display: block; }
+      @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3[wght].ttf"); font-weight: 200 900; font-display: block; }
+      @font-face { font-family: "EB Garamond"; src: url("assets/fonts/EBGaramond[wght].ttf"); font-weight: 400 800; font-display: block; }
+      @font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite-Regular.ttf"); font-display: block; }
+      @font-face { font-family: "IBM Plex Mono"; src: url("assets/fonts/IBMPlexMono-Medium.ttf"); font-weight: 500; font-display: block; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0B1410; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #0B1410; }
+      #root .host { position: absolute; inset: 0; }
+      #vignette {
+        position: absolute; inset: 0; z-index: 90; pointer-events: none;
+        background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 56%, rgba(0,0,0,0.34) 100%);
+      }
+      #grain {
+        position: absolute; left: -300px; top: -300px; width: 2520px; height: 1680px;
+        z-index: 95; pointer-events: none; mix-blend-mode: overlay; opacity: 0.11;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='240' height='240' filter='url(%23n)' opacity='0.9'/></svg>");
+      }
+      #fadeout { position: absolute; inset: 0; z-index: 99; background: #000; opacity: 0; pointer-events: none; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="360" data-width="1920" data-height="1080">
+      <div class="host" id="h-s0" data-composition-id="s0" data-composition-src="compositions/s0_cold.html"
+           data-start="0" data-duration="20" data-track-index="1" data-width="1920" data-height="1080" style="z-index:1"></div>
+      <div class="host" id="h-s1" data-composition-id="s1" data-composition-src="compositions/s1_title.html"
+           data-start="19.5" data-duration="7" data-track-index="1" data-width="1920" data-height="1080" style="z-index:2"></div>
+      <div class="host" id="h-s2" data-composition-id="s2" data-composition-src="compositions/s2_world.html"
+           data-start="26" data-duration="49.5" data-track-index="1" data-width="1920" data-height="1080" style="z-index:3"></div>
+      <div class="host" id="h-s3" data-composition-id="s3" data-composition-src="compositions/s3_cracks.html"
+           data-start="75" data-duration="51" data-track-index="1" data-width="1920" data-height="1080" style="z-index:4"></div>
+      <div class="host" id="h-s4" data-composition-id="s4" data-composition-src="compositions/s4_ashmid.html"
+           data-start="124.5" data-duration="7.5" data-track-index="1" data-width="1920" data-height="1080" style="z-index:5"></div>
+      <div class="host" id="h-s5" data-composition-id="s5" data-composition-src="compositions/s5_seapeoples.html"
+           data-start="131.5" data-duration="64" data-track-index="1" data-width="1920" data-height="1080" style="z-index:6"></div>
+      <div class="host" id="h-s6" data-composition-id="s6" data-composition-src="compositions/s6_storm.html"
+           data-start="194.5" data-duration="71" data-track-index="1" data-width="1920" data-height="1080" style="z-index:7"></div>
+      <div class="host" id="h-s7" data-composition-id="s7" data-composition-src="compositions/s7_letter.html"
+           data-start="264.5" data-duration="61" data-track-index="1" data-width="1920" data-height="1080" style="z-index:8"></div>
+      <div class="host" id="h-s8" data-composition-id="s8" data-composition-src="compositions/s8_coda.html"
+           data-start="324.5" data-duration="31" data-track-index="1" data-width="1920" data-height="1080" style="z-index:9"></div>
+      <div class="host" id="h-s9" data-composition-id="s9" data-composition-src="compositions/s9_end.html"
+           data-start="354.5" data-duration="5.5" data-track-index="1" data-width="1920" data-height="1080" style="z-index:10"></div>
+
+      <audio id="a-mix" class="clip" src="audio/au001_mix.wav" data-start="0" data-duration="360" data-track-index="30" data-volume="1"></audio>
+
+      <div id="vignette"></div>
+      <div id="grain"></div>
+      <div id="fadeout"></div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const GX = [40, 130, 210, 90, 170, 30, 190, 110, 60, 200, 80, 150, 20, 160, 100, 180, 50, 120, 70, 140];
+      const GY = [70, 20, 160, 110, 40, 190, 90, 130, 10, 150, 100, 60, 170, 30, 120, 80, 200, 50, 180, 140];
+      for (let f = 0; f < 360 * 12; f++) tl.set("#grain", { x: GX[f % 20], y: GY[f % 20] }, f / 12);
+      tl.to("#fadeout", { opacity: 1, duration: 2.2, ease: "power2.in" }, 357.8);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atlas Understory — Capability Proof Reel</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      @font-face { font-family: "Playfair Display"; src: url("assets/fonts/PlayfairDisplay[wght].ttf"); font-weight: 400 900; font-display: block; }
+      @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3[wght].ttf"); font-weight: 200 900; font-display: block; }
+      @font-face { font-family: "EB Garamond"; src: url("assets/fonts/EBGaramond[wght].ttf"); font-weight: 400 800; font-display: block; }
+      @font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite-Regular.ttf"); font-display: block; }
+      @font-face { font-family: "IBM Plex Mono"; src: url("assets/fonts/IBMPlexMono-Medium.ttf"); font-weight: 500; font-display: block; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0b1410; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #0b1410; }
+      #root .host { position: absolute; inset: 0; }
+      #vignette {
+        position: absolute; inset: 0; z-index: 90; pointer-events: none;
+        background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 54%, rgba(0,0,0,0.36) 100%);
+      }
+      #grain {
+        position: absolute; left: -300px; top: -300px; width: 2520px; height: 1680px;
+        z-index: 95; pointer-events: none; mix-blend-mode: overlay; opacity: 0.12;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='240' height='240' filter='url(%23n)' opacity='0.9'/></svg>");
+      }
+      #fadeout { position: absolute; inset: 0; z-index: 99; background: #000; opacity: 0; pointer-events: none; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="71" data-width="1920" data-height="1080">
+      <div class="host" id="h-map" data-composition-id="map" data-composition-src="compositions/map.html"
+           data-start="11" data-duration="17.2" data-track-index="1" data-width="1920" data-height="1080" style="z-index:1"></div>
+      <div class="host" id="h-doc" data-composition-id="doc" data-composition-src="compositions/doc.html"
+           data-start="0" data-duration="12" data-track-index="1" data-width="1920" data-height="1080" style="z-index:2"></div>
+      <div class="host" id="h-page" data-composition-id="page" data-composition-src="compositions/page.html"
+           data-start="27.9" data-duration="13.1" data-track-index="1" data-width="1920" data-height="1080" style="z-index:3"></div>
+      <div class="host" id="h-object" data-composition-id="object" data-composition-src="compositions/object.html"
+           data-start="40.8" data-duration="10.7" data-track-index="1" data-width="1920" data-height="1080" style="z-index:4"></div>
+      <div class="host" id="h-data" data-composition-id="data" data-composition-src="compositions/data.html"
+           data-start="51" data-duration="14.5" data-track-index="1" data-width="1920" data-height="1080" style="z-index:5"></div>
+      <div class="host" id="h-title" data-composition-id="title" data-composition-src="compositions/title.html"
+           data-start="64.3" data-duration="6.7" data-track-index="1" data-width="1920" data-height="1080" style="z-index:6"></div>
+
+      <audio id="a-mix" class="clip" src="audio/reel_mix.wav" data-start="0" data-duration="71" data-track-index="8" data-volume="1"></audio>
+
+      <div id="vignette"></div>
+      <div id="grain"></div>
+      <div id="fadeout"></div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const GX = [40, 130, 210, 90, 170, 30, 190, 110, 60, 200, 80, 150, 20, 160, 100, 180, 50, 120, 70, 140];
+      const GY = [70, 20, 160, 110, 40, 190, 90, 130, 10, 150, 100, 60, 170, 30, 120, 80, 200, 50, 180, 140];
+      for (let f = 0; f < 71 * 12; f++) tl.set("#grain", { x: GX[f % 20], y: GY[f % 20] }, f / 12);
+      tl.to("#fadeout", { opacity: 1, duration: 1.4, ease: "power2.in" }, 69.4);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

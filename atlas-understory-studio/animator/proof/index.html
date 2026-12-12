@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atlas Understory — Capability Proof (segment)</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0c0a08; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #0c0a08; }
+      #root .host { position: absolute; inset: 0; }
+
+      /* finishing layers */
+      #vignette {
+        position: absolute; inset: 0; z-index: 90; pointer-events: none;
+        background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 52%, rgba(0,0,0,0.38) 100%);
+      }
+      #grain {
+        position: absolute; left: -300px; top: -300px; width: 2520px; height: 1680px;
+        z-index: 95; pointer-events: none; mix-blend-mode: overlay; opacity: 0.13;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='240' height='240' filter='url(%23n)' opacity='0.9'/></svg>");
+      }
+      #fadeout { position: absolute; inset: 0; z-index: 99; background: #000; opacity: 0; pointer-events: none; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1920" data-height="1080">
+      <div class="host" id="h-map" data-composition-id="map" data-composition-src="compositions/map.html"
+           data-start="4.9" data-duration="5.8" data-track-index="1" data-width="1920" data-height="1080" style="z-index:1"></div>
+      <div class="host" id="h-doc" data-composition-id="doc" data-composition-src="compositions/doc.html"
+           data-start="0" data-duration="5.6" data-track-index="1" data-width="1920" data-height="1080" style="z-index:2"></div>
+      <div class="host" id="h-type" data-composition-id="type" data-composition-src="compositions/type.html"
+           data-start="10.4" data-duration="4.6" data-track-index="1" data-width="1920" data-height="1080" style="z-index:3"></div>
+
+      <audio id="a-room" class="clip" src="assets/audio/room_tone.wav" data-start="0" data-duration="15" data-track-index="8" data-volume="0.45"></audio>
+      <audio id="a-t1" class="clip" src="assets/audio/tick.wav" data-start="1.4" data-duration="0.07" data-track-index="9" data-volume="0.5"></audio>
+      <audio id="a-t2" class="clip" src="assets/audio/tick.wav" data-start="2.2" data-duration="0.07" data-track-index="9" data-volume="0.5"></audio>
+      <audio id="a-t3" class="clip" src="assets/audio/tick.wav" data-start="3.0" data-duration="0.07" data-track-index="9" data-volume="0.5"></audio>
+      <audio id="a-stamp" class="clip" src="assets/audio/stamp.wav" data-start="4.18" data-duration="0.4" data-track-index="9" data-volume="0.9"></audio>
+      <audio id="a-hit" class="clip" src="assets/audio/hit.wav" data-start="7.68" data-duration="0.5" data-track-index="9" data-volume="0.75"></audio>
+      <audio id="a-whoosh" class="clip" src="assets/audio/whoosh.wav" data-start="10.3" data-duration="0.7" data-track-index="9" data-volume="0.7"></audio>
+      <audio id="a-whoosh2" class="clip" src="assets/audio/whoosh.wav" data-start="10.55" data-duration="0.55" data-track-index="10" data-volume="0.55"></audio>
+
+      <div id="vignette"></div>
+      <div id="grain"></div>
+      <div id="fadeout"></div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      // master: grain step at 12fps (deterministic table), final fade
+      const tl = gsap.timeline({ paused: true });
+      const GX = [40, 130, 210, 90, 170, 30, 190, 110, 60, 200, 80, 150, 20, 160, 100, 180, 50, 120, 70, 140];
+      const GY = [70, 20, 160, 110, 40, 190, 90, 130, 10, 150, 100, 60, 170, 30, 120, 80, 200, 50, 180, 140];
+      for (let f = 0; f < 15 * 12; f++) tl.set("#grain", { x: GX[f % 20], y: GY[f % 20] }, f / 12);
+      tl.to("#fadeout", { opacity: 1, duration: 0.4, ease: "power2.in" }, 14.6);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

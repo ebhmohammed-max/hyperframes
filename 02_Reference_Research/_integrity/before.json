@@ -1,0 +1,40 @@
+{
+  "timestamp_utc": "2026-12-11T11:40:50Z",
+  "repo": "https://github.com/ebhmohammed-max/hyperframes",
+  "method": "git ls-remote (read-only)",
+  "refs": [
+    {
+      "ref": "HEAD",
+      "sha": "a04b45a6db0d1f724be9cf1985c3b13657195f0d"
+    },
+    {
+      "ref": "refs/heads/arena/024d95a4-hyperframes",
+      "sha": "eba95afb43a70daf792e9140cd88cde593102125"
+    },
+    {
+      "ref": "refs/heads/arena/8b130014-hyperframes",
+      "sha": "6379d16568155a6076fdeb325ceeaea61767d830"
+    },
+    {
+      "ref": "refs/heads/arena/b4519075-hyperframes",
+      "sha": "ecb51f9f0b0e83be32e703ff48fe5c0d8e12bec0"
+    },
+    {
+      "ref": "refs/heads/arena/d486087a-hyperframes",
+      "sha": "d5ede7ce5684de85478f9c01d3256d05c3caf9f4"
+    },
+    {
+      "ref": "refs/heads/main",
+      "sha": "a04b45a6db0d1f724be9cf1985c3b13657195f0d"
+    },
+    {
+      "ref": "refs/pull/1/head",
+      "sha": "d5ede7ce5684de85478f9c01d3256d05c3caf9f4"
+    },
+    {
+      "ref": "refs/pull/1/merge",
+      "sha": "ea1c9c400d2c086f64cddab1d2993f7f158926b9"
+    }
+  ],
+  "ref_count": 8
+}

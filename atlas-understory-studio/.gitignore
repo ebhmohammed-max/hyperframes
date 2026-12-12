@@ -1,0 +1,57 @@
+# secrets and credentials — never commit
+.env
+*.pem
+*.key
+*credentials*
+*token*
+secrets/
+tokens/
+
+# heavy intermediates (kept on disk, cleaned after verified upload)
+renders/
+out/
+node_modules/
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.webp
+!docs/**/*.png
+!docs/**/*.jpg
+# voice takes and final mixes are sources, not intermediates — keep in repo
+!animator/reel/audio/*.wav
+!animator/proof/assets/audio/*.wav
+!animator/au001/audio/vo*.wav
+
+# relay / upload temp
+relay_tmp/
+*.bin
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# editor
+.DS_Store
+*.swp
+
+# hyperframes render workdirs
+work-*/
+
+# QC scratch + tool artifacts
+animator/au001/qc_*.png
+animator/au001/diag_*.png
+animator/au001/full_*.png
+animator/au001/fix_*.png
+animator/au001/.au_scratch/
+.hyperframes/
+.hf-transaction-*/
+
+# AI stills are the film — kept in git on purpose (Anawarana §3)
+!animator/au001/assets/img/*.jpg

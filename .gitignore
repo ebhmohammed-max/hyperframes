@@ -201,3 +201,8 @@ chrome/
 # Python bytecode from running skill scripts
 __pycache__/
 *.pyc
+
+# --- Atlas Understory workspace rules ---
+google_drive/
+.au_scratch/
+.hf-transaction*
