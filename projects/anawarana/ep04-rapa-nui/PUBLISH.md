@@ -17,7 +17,17 @@ statues were walked upright: two readings, a ledger of rats, soils and radiocarb
 
 ## 1. චිත්‍රපට ගොනුව
 
-_status: හඬ 12ම ලැබී ඇත (align 100 lines / 0 flagged). සම්පූර්ණ render එක ගල්වා ඇත — 13 කොටස් ඉතිරිය._
+| | |
+|---|---|
+| Master | `out/final/EP04_RapaNui_FULL_1080p.mp4` — 421,035,794 B (402 MB), 639.588 s (10:39), h264 1920×1080 30 fps 5.27 Mbps + AAC 192k stereo, **−14.1 LUFS, true peak −2.1 dBFS**, md5 `d9a58f94a4622df386844d5304a24ab0` |
+| Drive | folder `1uyzHoZbApGyAnDCdkP5bg9FksqMxsYj3` holds **one file**: `EP04_RapaNui_FULL_1080p.mp4`, id `12obTTPbjVPTExqN27JVRp-Mfkz9vn9Hg`, 421,035,794 B, md5 read back from Drive = `d9a58f94a4622df386844d5304a24ab0`. Link: https://drive.google.com/file/d/12obTTPbjVPTExqN27JVRp-Mfkz9vn9Hg/view |
+| QC | decode clean; blackdetect: only END's own fade (639.15–639.55 s); silencedetect −45 dB/1.2 s: none; LRA 3.3 LU |
+
+**How it got into Drive:** five raw pieces (4 × 90,000,000 + 61,035,794 B) uploaded with the connector
+into a temporary folder, made public, then a Supabase edge function (`ep-drive-upload`, deleted
+afterwards) fed Drive's resumable session from them — ≈4.2 MB/s, the SQL call timing out at 5 s
+while the function kept running, so the committed offset was re-read between calls. Chunk folder
+deleted permanently. md5 read back from Drive equals the local master's.
 
 
 | piece | dur (s) | status |
@@ -29,11 +39,11 @@ _status: හඬ 12ම ලැබී ඇත (align 100 lines / 0 flagged). සම�
 | N05 walking | 53.36 | rendered |
 | N06 the roads | 54.32 | rendered |
 | N07 the quarry | 40.44 | rendered |
-| N08 the gardens | 61.52 | rendering |
+| N08 the gardens | 61.52 | rendered |
 | N09 the war | 46.16 | rendered |
 | N10 the genes | 41.64 | rendered |
-| N11 1862 | 44.60 | rendering |
-| N12 now | 60.68 | rendering |
+| N11 1862 | 44.60 | rendered |
+| N12 now | 60.68 | rendered |
 | TITLE | 13.00 | rendered |
 | END | 14.00 | rendered |
 
