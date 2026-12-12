@@ -137,6 +137,21 @@ people", 20–30 minutes. Form: one trench read from the top down, four layers (
 - **`PUBLISH.md`** filled in (section 1, chapter times, picture notes). `SERIES_LOG.md` row 38 has the length.
 - **Not done by anyone: watching the film or listening to it.** See `PUBLISH.md`, section 4.
 
+## Turn 7 (12 Dec 2026): N17 changed, the film joined again; three facts looked up
+
+- **N17, line 5** (the voice names the Pamunkey chief of that time): the picture that came back there was a lone man seen
+  from behind on a pier (012), whom a viewer could take for the chief. Now the row of test holes in the winter field (013)
+  stands there (`script/fx_table.mjs`, N17, line 5). N17 rendered again (96.4 s, −16.5 LUFS, peak −1.6 dBFS; frames
+  `_sheet_E38F26`), on Drive as `EP38_N17_v2.mp4`.
+- **Film joined again:** `EP38_Werowocomoco_FULL_1080p_v2.mp4`, 23 min 59 s, 970,988,761 bytes, md5
+  `90c0e8e5cd9e4d7f9dda7ffe412f7e18`, −14.7 LUFS, true peak −3.1 dBFS; six frames looked at (`_sheet_E38J2`). On Drive
+  through the relay (ten pieces, three calls), size and md5 equal; pieces, temporary commits and the function removed.
+  **The first film file on Drive (without `_v2`) is out of date and was not deleted.**
+- **Looked up (search extracts; `RESEARCH_NOTES.md`, last section; `FACT_SHEET.md`; `PUBLISH.md`, doubts 1, 4, 8):**
+  the six tribes of the Act of 2018 are right (Public Law 115-121); the ordinary house of 23 × 14 ft is in the William &
+  Mary report (its hearth is of the 1400s); the reading that Powhatan knew what kneeling meant is held by some modern
+  writers and not by all, so the film's "historians" is stronger than the sources.
+
 ## After a wipe
 
 Everything outside git is lost between sessions (`out/`, the narration mp3 files, `works/src/`, `<repo>/google_drive/`, `/tmp`).
@@ -144,7 +159,7 @@ Everything outside git is lost between sessions (`out/`, the narration mp3 files
 1. `git fetch origin arena/d486087a-hyperframes && git merge --ff-only FETCH_HEAD`; `bash tools/setup.sh` as a background
    process (about two minutes; then `. /tmp/hfenv.sh`).
 2. Drive connector `download_file` (`{"input": {"file_id": …, "acknowledge_abuse": null, "supports_all_drives": true}}`)
-   for every id of the table below except the film; the files land in `<repo>/google_drive/` under their Drive names.
+   for every id of the table below except the two film files; the files land in `<repo>/google_drive/` under their Drive names.
 3. `for z in ../../google_drive/EP38_narration_*.zip; do unzip -o -q $z -d narration/; done`
 4. `bash tools/place_clips.sh` (moves the parts of `tools/clip_ids.tsv` to `out/renders/<part>.mp4`, unpacks
    `EP38_TITLE_END.zip`, lists what is missing).
@@ -159,7 +174,8 @@ Folder `EP38_Werowocomoco`: `1B_lCcBWDkyLPQr8TL4CDTkDI35yUDKmB`
 
 | File | Id |
 |---|---|
-| **`EP38_Werowocomoco_FULL_1080p.mp4`** (the film) | `1tl3naUMbRiojpMSgOxyv2K-X_URbzCVm` |
+| **`EP38_Werowocomoco_FULL_1080p_v2.mp4`** (the film) | `1nEMztQNYVi7yDXDSk5frjWA2dP2dDSdk` |
+| `EP38_Werowocomoco_FULL_1080p.mp4` (first join, out of date) | `1tl3naUMbRiojpMSgOxyv2K-X_URbzCVm` |
 | `EP38_narration_N01-N10.zip` | `13Sl0Lb4q9IW3gPtzF8rWGrsOXsL-EFFK` |
 | `EP38_narration_N11-N18_END.zip` | `1Q8bKBLdPXfhuzCrEU0TjJbMG019uTNl-` |
 | `EP38_B01_images_001-012.zip` | `1T1vj-z-VmeA2Aq1lHRhd440cr7EEMgif` |
@@ -178,7 +194,7 @@ Folder `EP38_Werowocomoco`: `1B_lCcBWDkyLPQr8TL4CDTkDI35yUDKmB`
 | `EP38_TITLE_END.zip` | `1DjB7k9iBxtF_9p8_vaHr3upsaWnTOUYm` |
 | The 18 parts N01–N18 | `tools/clip_ids.tsv` (part, Drive name, id) |
 
-**Out of date on Drive, not deleted:** `EP38_N02.mp4`, `EP38_N03.mp4`, `EP38_N10.mp4`, `EP38_N12.mp4`, `EP38_N15.mp4` (the
+**Out of date on Drive, not deleted:** `EP38_N02.mp4`, `EP38_N03.mp4`, `EP38_N10.mp4`, `EP38_N12.mp4`, `EP38_N15.mp4`, `EP38_N17.mp4`, `EP38_Werowocomoco_FULL_1080p.mp4` (the
 `_v2` file of each is the valid one); the first 008 and 012 inside B01, the first 042, 043 and 050 inside B04, the first
 056 inside B05.
 

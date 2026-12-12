@@ -7,7 +7,7 @@
 # Limiter: with limit=0.75 the EP37 film measured -14.4 LUFS but a true peak of -0.2 dBFS (11 Dec 2026), so it is 0.66 now:
 # EP37 -14.7 LUFS, true peak -2.9 dBFS. EP38 (12 Dec 2026): -14.7 LUFS, range 3.3 LU, true peak -3.1 dBFS; left there, the
 # same as EP37 (a higher gain would only push the voice further into the limiter).
-# The result is about 1 GB (968,237,933 bytes, 23 min 59 s); the join takes about a minute.
+# The result is about 1 GB (970,988,761 bytes, 23 min 59 s); the join takes about a minute.
 set -e
 . /tmp/hfenv.sh
 cd "$(dirname "$0")/.."

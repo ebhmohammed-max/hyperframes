@@ -3,7 +3,7 @@
 **ஒன்றரை அடி ஆழத்தில் · பவ்ஹாட்டனின் தலைநகரம் · காகிதம் சொன்னது, மண் சொன்னது** (One and a half feet down · Powhatan's
 capital · what the paper said, what the ground said) · நிலவன் கதைகள் · 1920×1080, 30 fps · 23 min 59 s
 
-> **State of this sheet (12 Dec 2026, Turn 6).** The film is joined and on Drive (section 1). It is **not ready to publish
+> **State of this sheet (12 Dec 2026, Turn 7).** The film is joined and on Drive (section 1; the valid file ends `_v2`). It is **not ready to publish
 > as it is**: section 4 lists what has to happen first (nobody has watched it; eleven of the fourteen reproductions are placeholders, two of
 > them copyright photographs; nine doubts about facts).
 
@@ -23,20 +23,20 @@ narration: `SCRIPT_TA.md`.
 
 | | |
 |---|---|
-| File | `EP38_Werowocomoco_FULL_1080p.mp4` |
-| Drive | folder `EP38_Werowocomoco`; https://drive.google.com/file/d/1tl3naUMbRiojpMSgOxyv2K-X_URbzCVm/view |
+| File | `EP38_Werowocomoco_FULL_1080p_v2.mp4` (the first file, without `_v2`, is out of date: it has the older N17) |
+| Drive | folder `EP38_Werowocomoco`; https://drive.google.com/file/d/1nEMztQNYVi7yDXDSk5frjWA2dP2dDSdk/view |
 | Length | 23 min 59 s (1439.0 s) |
-| Size | 968,237,933 bytes (0.97 GB) |
-| md5 | `635310129829c0930513fb0b5c1dade2` (the same on Drive as on the machine that made it) |
+| Size | 970,988,761 bytes (0.97 GB) |
+| md5 | `90c0e8e5cd9e4d7f9dda7ffe412f7e18` (the same on Drive as on the machine that made it) |
 | Picture | H.264 High, 1920×1080, 30 fps, yuv420p, about 5.2 Mbit/s; the picture of the parts is copied, not encoded again |
 | Sound | AAC-LC, 48 kHz, stereo, 192 kbit/s |
 | Loudness | −14.7 LUFS integrated, loudness range 3.3 LU, true peak −3.1 dBFS (measured on the joined file; one gain of +2.5 dB and a peak limiter for the whole film, the same as EP37, which also measured −14.7) |
 
-Twelve frames of the joined file were looked at (the opening, the title, the five chapter cards, two joins between parts,
-the end card): each is the right picture at the right time.
+Twelve frames of the first joined file were looked at (the opening, the title, the five chapter cards, two joins between
+parts, the end card), and six of the second around the part that changed (N17): each is the right picture at the right time.
 
 The film is 20 parts joined in the order N01, TITLE, N02 … N18, END with `tools/join.sh`. Each part is also on Drive in
-the folder `EP38_Werowocomoco` as `EP38_<part>.mp4`. Five parts were rendered twice (N02, N03, N10, N12, N15): the valid file
+the folder `EP38_Werowocomoco` as `EP38_<part>.mp4`. Six parts were rendered twice (N02, N03, N10, N12, N15, N17): the valid file
 is the one ending `_v2`; the older file of the same part is out of date.
 
 **What was not done: nobody has watched any part or the film from beginning to end, and nobody has listened to the
@@ -139,19 +139,27 @@ gives the source and the doubt for every clip.
   - How to replace one: put the new file in `works/src/` under the same number, correct the row in `works.tsv`, run
     `$PY tools/mat.py <number>`, render the clips that show it again.
 - **Doubts in the recorded text.** A wrong one means recording that clip again and rendering it again.
-  1. **N07: "he knew what kneeling meant".** A modern reading with no page behind it; the film tags it as a reading.
+  1. **N07: "today historians read it differently: he knew well what kneeling meant".** Looked up on 12 Dec (search
+     extracts): the reading exists. One reference work says, citing J. Kicza (1994), that Powhatan "understood the true
+     meaning of this gesture"; Wikipedia ("Powhatan Confederacy") gives the rule of rank behind it (who keeps his head
+     higher ranks higher). But it is not every historian's reading: Encyclopedia Virginia writes only "possibly out of
+     pride", and World History Encyclopedia that he "either pretended to or truly did not understand". The film's
+     sentence is tagged as a reading, yet "historians" without "some" is stronger than the sources. Smith's own words
+     are the opposite ("neither knowing the majesty nor meaning of a crown"), and the film says that.
   2. **N02: "nobody knew for certain where the town was".** Alexander Brown (1890) and Daniel Mouer (1977) had pointed to
      this bay. True with the word "certain"; the description says so.
   3. **N08: "more than 3,700 beads".** The same source now says "over 5,000". Still true, but an older count. The cooking
      pot is told as a sign of women cooking in the fort; the source also allows that it was carried in with food.
   4. **N06: "over 70 ft long, about 20 ft wide".** Two sources give 72 × 20 ft; a figure given during the dig was 15 ft wide.
-     "An ordinary house 23 × 14 ft" was not checked a second time.
+     "An ordinary house 23 × 14 ft": checked on 12 Dec in the William & Mary report of 2004–2010 (a house pattern of
+     about 23 by 14 feet near the Ripleys' house; its hearth is dated to the 1400s, so it is not a house of 1608; the
+     report also has one of 15 feet).
   5. **N11: "longer than two football fields".** The Smithsonian's comparison, meant for American football fields. For
      700 ft and football as Tamil viewers know it, "two fields" is about right, "longer than" is generous.
   6. **N12: the match of the D-shaped mark with the ditches** is a hypothesis; the film says so.
   7. **N13: Powhatan "about sixty" in 1608.** Smith's guess. Strachey made him older; the ditches are older either way.
   8. **N17: "six more tribes in 2018".** By the Act signed on 29 January 2018 (Chickahominy, Eastern Chickahominy, Upper
-     Mattaponi, Rappahannock, Monacan, Nansemond; the list is from memory). The Monacan were not part of Powhatan's
+     Mattaponi, Rappahannock, Monacan, Nansemond; checked on 12 Dec against the text of Public Law 115-121). The Monacan were not part of Powhatan's
      polity, and the Mattaponi, whom the film names among the descendants, are recognised by the state, not by the
      federal government. The film's sentence does not say otherwise, but a viewer may hear it so.
   9. **N18: Tree Hill Farm.** "Believed to be" his birthplace; 2,770 homes approved in 2007, the developer now speaks of
@@ -180,9 +188,10 @@ gives the source and the doubt for every clip.
     far off under hat brims.
   - 063 (N18), Tree Hill Farm: invented farmland with a city on the horizon; the real land and the real skyline of
     Richmond look different. The hills are steeper than the land there.
-  - **N17, 76–86 s: while the voice names the Pamunkey chief of that time, the picture is a man seen from behind on a
-    pier (picture 012 shown again).** He is an invented figure and no face is shown, but a viewer can take him for the
-    chief. If that troubles you, another picture can stand there (one line in `script/fx_table.mjs`, then N17 again).
+  - N17, 76–86 s, where the voice names the Pamunkey chief of that time: the first version showed a man seen from behind
+    on a pier (picture 012 again), whom a viewer could take for the chief. It now shows the winter field with the row of
+    test holes (picture 013 again; two small dark figures dig at its far end), which goes with "some said: do not dig
+    at all". N17 was rendered again (`EP38_N17_v2.mp4`) and the film joined again.
   - 003 and 011 were never looked at larger than on the sheet; 010 and 060 are smaller files (1536×688) than the others.
   - Five pictures were made twice (008, 012, 042, 043, 056) and so was the mat 050: the first versions showed an English farmhouse,
     a New England harbour, soldiers in twentieth-century clothes before thatched huts, house frames with roof

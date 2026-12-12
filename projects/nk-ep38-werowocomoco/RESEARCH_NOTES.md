@@ -113,4 +113,21 @@ Longer search extracts, no full page:
   to the Park Service; planning began in January 2017 with seven tribes (Chickahominy, Eastern Chickahominy, Mattaponi,
   Nansemond, Pamunkey, Rappahannock, Upper Mattaponi); annual consultations; "not yet open to public visitation".
 
-Still open: N07, the modern reading that Powhatan understood what kneeling meant (tagged as a reading in the film).
+## Checks after the film was joined (12 Dec 2026, search extracts only)
+
+- **N17, the Act of 2018:** congress.gov, Public Law 115-121 of 29 January 2018 (Thomasina E. Jordan Indian Tribes of
+  Virginia Federal Recognition Act of 2017): Chickahominy Indian Tribe, Chickahominy Indian Tribe–Eastern Division, Upper
+  Mattaponi Tribe, Rappahannock Tribe, Monacan Indian Nation, Nansemond Indian Tribe. Six, as the film says.
+  `https://www.congress.gov/115/plaws/publ121/PLAW-115publ121.pdf`
+- **N06, the ordinary house:** William & Mary, "The Werowocomoco Research Project: 2004–2010 Seasons"
+  (`https://www.dhr.virginia.gov/pdf_files/Wero%2004-10.pdf`): an elliptical pattern of post molds "approximately 23 feet
+  by 14 feet" in the block by the Ripley residence, a feature inside dated to the first half of the 1400s; "the 23-foot
+  long structure … is considerably longer than the 15-foot long house pattern in the Riverfront South block and
+  significantly smaller than the 72-foot long structure in the site interior". NOVA (2007): "a typical Powhatan longhouse
+  was about 15 to 30 feet long".
+- **N07, the kneeling:** Smith: "he neither knowing the majesty nor meaning of a crown, nor bending of the knee". Modern
+  writers differ. "Powhatan himself understood the true meaning of this gesture and refused" (American Myths, Legends, and
+  Tall Tales, citing Kicza 1994); Wikipedia, "Powhatan Confederacy": he followed the rule "he who keeps his head higher
+  than others ranks higher"; Encyclopedia Virginia, "Powhatan (d. 1618)": "again, possibly out of pride, Powhatan
+  refused"; World History Encyclopedia: he "either pretended to or truly did not understand what the ritual was about".
+  So the film's "historians read it differently today" holds for some, not for all.
