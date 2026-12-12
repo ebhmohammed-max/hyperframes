@@ -91,3 +91,26 @@ Longer search extracts of six reports, none a full page:
 
 What N18 says stands. Not said in the film, to be said in the description: "believed to be" the birthplace; the developer's
 figure of 2,300 homes and its answer (open space, a commemorative site, meetings offered).
+
+## Second check of five doubts in the recorded text (12 Dec 2026)
+
+Longer search extracts, no full page:
+
+- **N02, "Powhatan's Chimney":** virginiaplaces.org and Wikipedia ("Powhatan's Chimney", "Werowocomoco"): local tradition
+  placed the town at Wicomico on Timberneck Creek, by an old chimney said to be from the house built for Powhatan; it fell
+  in 1888 and was rebuilt in the 1930s. Also there: Alexander Brown (1890) placed the town on Purtan Bay from the old maps,
+  and Daniel Mouer (1977) pointed to the same place from surface finds. The film's "nobody knew for certain" needs the
+  word "certain".
+- **N06, width of the long house:** virginiaplaces.org "20' wide by at least 70' long"; USA Today, 20 June 2013, "72-foot-long-
+  by-20-foot-wide"; NOVA "Pocahontas Revealed" (2007), during the dig: "fifteen feet wide, 60 to 70 feet long".
+- **N08, the pot:** Historic Jamestowne teaching sheets: "molecular analysis showed that it still contained food residue
+  likely from meat and maize"; "the Powhatan may have brought the pot holding a prepared stew into Jamestown". Beads: the
+  artifact page now says "over 5,000 of the beads" and "made by Indian women living and working at James Fort".
+- **N10, what Powhatan asked for:** two retellings of Smith: "a grindstone, fifty swords, some guns, a cock and a hen,
+  copper and beads, and some men to build him an English-style house", asked in December 1608; Smith reached
+  Werowocomoco on 12 January 1609.
+- **N17, the Park Service:** nps.gov "Werowocomoco Planning": The Conservation Fund bought 264 acres in 2016 and sold them
+  to the Park Service; planning began in January 2017 with seven tribes (Chickahominy, Eastern Chickahominy, Mattaponi,
+  Nansemond, Pamunkey, Rappahannock, Upper Mattaponi); annual consultations; "not yet open to public visitation".
+
+Still open: N07, the modern reading that Powhatan understood what kneeling meant (tagged as a reading in the film).
