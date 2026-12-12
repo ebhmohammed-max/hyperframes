@@ -627,10 +627,10 @@
   "clip": "N17",
   "q": 6,
   "k": 0,
-  "name": "gpr",
-  "look": "S",
-  "file": "EP38_062_N17q06_gpr.jpg",
-  "prompt": "A person in a sun hat seen from behind pushing a three-wheeled ground-penetrating radar cart in a straight line across a mown green field beside a river, thin plain marker flags in rows. A scene with correct dress and buildings for its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+  "name": "park_field",
+  "look": "P",
+  "file": "EP38_062_N17q06_park_field.jpg",
+  "prompt": "A mown green field on a wooded point of land beside a wide tidal river in Virginia on a summer morning, a plain wooden post-and-rail fence and a closed farm gate in the foreground, tall trees, nobody there. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
  },
  {
   "n": 63,

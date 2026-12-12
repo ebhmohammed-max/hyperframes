@@ -80,7 +80,7 @@ N16|0|stone_points|X|five ancient chipped stone spear points of different sizes 
 N17|0|tobacco_farm|P|a colonial Virginia farm of the 1700s on a low river shore: a tobacco field with a split-rail fence, a small wooden farmhouse and a tobacco barn, the wide river behind, nobody close
 N17|1|river_homes|P|a quiet bend of a tidal river in Virginia today: a few modest houses and a small white church among trees on the bank, fishing skiffs tied at a wooden landing, evening light, nobody close
 N17|3|backfill|S|the end of a dig season: {CREW} shovelling soil back into a long excavation trench in a green field by a river, a wheelbarrow, evening light
-N17|6|gpr|S|a person in a sun hat seen from behind pushing a three-wheeled ground-penetrating radar cart in a straight line across a mown green field beside a river, thin plain marker flags in rows
+N17|6|park_field|P|a mown green field on a wooded point of land beside a wide tidal river in Virginia on a summer morning, a plain wooden post-and-rail fence and a closed farm gate in the foreground, tall trees, nobody there
 # N18 back up: the birthplace, and the close
 N18|0|tree_hill|P|open rolling farmland on a bluff above a wide river with a few old trees, and far away on the horizon the towers of a modern American city, early summer evening
 N18|5|field_dusk|P|a wide green field beside a river at dusk, and in the grass a long faint rectangle of slightly different green where a trench was filled in again, far woods, the first stars, nobody there
