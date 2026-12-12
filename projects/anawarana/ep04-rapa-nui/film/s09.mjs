@@ -6,7 +6,7 @@ import { P, chrome, caps, glyph, draw, sfx } from "./base.mjs";
 import { GLYPH } from "./glyphs.mjs";
 import { dateline } from "./reg.mjs";
 
-const BED = { side: null, veil: 0.6, seed: 97 };
+const BED = { side: null, veil: 0.6, seed: 97, dim: 0.42 };
 
 export default function N09({ A, L, dur }) {
   const C = chrome({ dark: true, chapter: [8, 11], dur, seed: 97 });

@@ -17,7 +17,7 @@ statues were walked upright: two readings, a ledger of rats, soils and radiocarb
 
 ## 1. චිත්‍රපට ගොනුව
 
-_status: 11 / 14 කොටස් render වෙමින්; N08, N11, N12 සඳහා හඬ මෙතෙක් නොමැත (speech quota)._
+_status: හඬ 12ම ලැබී ඇත (align 100 lines / 0 flagged). සම්පූර්ණ render එක ගල්වා ඇත — 13 කොටස් ඉතිරිය._
 
 
 | piece | dur (s) | status |
@@ -29,16 +29,15 @@ _status: 11 / 14 කොටස් render වෙමින්; N08, N11, N12 සඳ
 | N05 walking | 53.36 | rendered |
 | N06 the roads | 54.32 | rendered |
 | N07 the quarry | 40.44 | rendered |
-| N08 the gardens | — | **pending narration** |
+| N08 the gardens | 61.52 | rendering |
 | N09 the war | 46.16 | rendered |
 | N10 the genes | 41.64 | rendered |
-| N11 1862 | — | **pending narration** |
-| N12 now | — | **pending narration** |
+| N11 1862 | 44.60 | rendering |
+| N12 now | 60.68 | rendering |
 | TITLE | 13.00 | rendered |
 | END | 14.00 | rendered |
 
-Rendered total so far: 422.6 s (7:03). With the three missing chapters (~145 s) the film lands
-near 9:50–10:20 — inside the 10–12 minute brief once the card holds are added.
+Chapters 612.4 s + title 13 + end 14 = **639.4 s (10:39)**, inside the 10–12 minute brief.
 
 ## 2. හඬ සහ ගණන්
 
@@ -69,10 +68,12 @@ assessment [S2][S3]; Diamond's *Collapse* (2005) as "the story" [S19].
 
 ## 5. දැනගත යුතු දේ
 
-- **N08, N11, N12 හඬ නොමැත.** The speech tool's per-turn quota was exhausted; the three clips are
-  written (`narration/text/N08.txt` … `N12.txt`) and their scene modules (`film/s08.mjs`, `s11.mjs`,
-  `s12.mjs`) are built and linted. They need one `generate_speech` call each with `voice_id: "voice-03"`,
-  then `python3 script/align.py N08 N11 N12`, `node film/gen.mjs N08 N11 N12`, and a render.
+- **AI-still bed is thin**: 19 stills for 10:39 (≈1.8 per minute) against the playbook's 10–20.
+  EP03 shipped with 117 stills. The bed is wired into every chapter through `film/imgbed.mjs` and
+  picks up new files automatically from `shared/img/<clip>-NN.jpg`; each chapter must be re-rendered
+  after its stills land (4–6 min each).
+- On-screen numbers were audited against `script/lines.json`: `#fish` now reads 35–45 % (was 25–45 %),
+  and the earlier model's 16,000 appears as a struck chip beside the 3,900 pin.
 - **AI-still bed is thin**: 10 stills (≈1 per minute) against the playbook's 10–20 per minute. The bed
   is wired into every chapter through `film/imgbed.mjs` and appears automatically as stills land in
   `shared/img/<clip>-NN.jpg`; add more there and rebuild with `FRESH=1`.

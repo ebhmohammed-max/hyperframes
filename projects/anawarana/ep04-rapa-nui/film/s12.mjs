@@ -8,7 +8,7 @@ import { AXES, STORY, chart, curve } from "./reg.mjs";
 
 const NOW = [[800, 150], [1200, 1200], [1600, 3000], [1722, 3000], [1877, 111], [2026, 7750]];
 
-const BED = { side: null, veil: 0.6, seed: 127 };
+const BED = { side: null, veil: 0.6, seed: 127, dim: 0.52 };
 
 export default function N12({ A, L, dur }) {
   const C = chrome({ dark: true, chapter: [11, 11], dur, seed: 127 });
@@ -29,7 +29,7 @@ export default function N12({ A, L, dur }) {
     ["90%", "මුහුද අයිනේ ඉන්න නැංගත් මෝආයි", P.sea],
   ];
   const cells = facts.map(([v, c, col], i) => `
-    <div class="fc" id="fc${i}" style="left:${118 + (i % 4) * 440}px;top:${640 + Math.floor(i / 4) * 150}px">
+    <div class="fc" id="fc${i}" style="left:${118 + (i % 4) * 440}px;top:${588 + Math.floor(i / 4) * 126}px">
       <div class="v" style="color:${col}">${v}</div><div class="c">${c}</div></div>`).join("");
   return {
     css: `
@@ -38,8 +38,8 @@ export default function N12({ A, L, dur }) {
     ${ch.css}${now.css}${m.css}
     #facts { position: absolute; inset: 0; z-index: 32; }
     #facts .fc { position: absolute; width: 400px; opacity: 0; }
-    #facts .fc .v { font: 600 64px/1 "AW Sans"; letter-spacing: -1px; }
-    #facts .fc .c { font: 500 22px/1.3 "AW Sans"; color: rgba(244,236,220,0.7); margin-top: 6px; }
+    #facts .fc .v { font: 600 56px/1 "AW Sans"; letter-spacing: -1px; }
+    #facts .fc .c { font: 500 21px/1.3 "AW Sans"; color: rgba(244,236,220,0.7); margin-top: 6px; }
     #q { position: absolute; left: 0; right: 0; top: 380px; z-index: 45; text-align: center; opacity: 0; }
     #q .a { font: 700 116px/1.2 "AW Serif"; color: ${P.bone}; text-shadow: 0 8px 54px rgba(0,0,0,0.8); }
     #q .b { font: 500 34px/1.5 "AW Serif"; font-style: italic; color: rgba(244,236,220,0.7); margin-top: 24px; }

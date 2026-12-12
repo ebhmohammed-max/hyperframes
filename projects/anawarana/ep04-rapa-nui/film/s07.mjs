@@ -11,7 +11,7 @@ const S = 0.475;   // island.png 1600x1348 drawn into 760x640
 const IX = (lon) => ((lon + 109.55) / 0.4 * 1600 * S).toFixed(1);
 const IY = (lat) => ((-26.95 - lat) / 0.3 * 1348 * S).toFixed(1);
 
-const BED = { side: null, veil: 0.58, seed: 71 };
+const BED = { side: null, veil: 0.58, seed: 71, dim: 0.42 };
 
 export default function N07({ A, L, dur }) {
   const C = chrome({ dark: true, chapter: [6, 11], dur, seed: 71 });

@@ -5,7 +5,7 @@ import { imageBed } from "./imgbed.mjs";
 import { P, chrome, caps, sfx } from "./base.mjs";
 import { AXES, STORY, chart, curve, pin, band } from "./reg.mjs";
 
-const BED = { side: null, veil: 0.55, seed: 31 };
+const BED = { side: null, veil: 0.55, seed: 31, dim: 0.42 };
 
 export default function N03({ A, L, dur }) {
   const C = chrome({ dark: true, chapter: [2, 11], dur, seed: 31 });

@@ -6,7 +6,7 @@ import { P, chrome, caps, glyph, draw, chip, sfx } from "./base.mjs";
 import { GLYPH } from "./glyphs.mjs";
 import { AXES, STORY, chart, curve, pin, strike } from "./reg.mjs";
 
-const BED = { side: "left", veil: 0.6, seed: 83 };
+const BED = { side: "left", veil: 0.6, seed: 83, dim: 0.52 };
 
 export default function N08({ A, L, dur }) {
   const C = chrome({ dark: true, chapter: [7, 11], dur, seed: 83 });
@@ -23,9 +23,11 @@ export default function N08({ A, L, dur }) {
     ${C.css}
     ${bed.css}
     ${ch.css}${story.css}${p15.css}${st.css}${p39.css}${nut.css}
-    ${chip("c076", { x: 118, y: 690, w: 460, num: "0.76", cap: "වර්ග කිලෝමීටර්", sub: "ගල් වගාව — දූපතෙන් 1%කටත් අඩුයි", color: P.sea, size: 76 }).css}
-    ${chip("c5", { x: 620, y: 690, w: 420, num: "5 – 21", cap: "වර්ග කිලෝමීටර්", sub: "කලින් හිතාගෙන හිටිය ගණන", color: P.tuff, size: 60 }).css}
-    #fish { position: absolute; left: 1180px; top: 660px; z-index: 32; opacity: 0; }
+    ${chip("c16", { x: 1560, y: 620, w: 300, num: "16,000", cap: "කලින් කිව්වේ", sub: "මේ වගාවෙන් කියලා", color: P.tuff, size: 52 }).css}
+    ${chip("c076", { x: 118, y: 620, w: 460, num: "0.76", cap: "වර්ග කිලෝමීටර්", sub: "ගල් වගාව — දූපතෙන් 1%කටත් අඩුයි", color: P.sea, size: 76 }).css}
+    ${chip("c5", { x: 620, y: 620, w: 420, num: "5 – 21", cap: "වර්ග කිලෝමීටර්", sub: "කලින් හිතාගෙන හිටිය ගණන", color: P.tuff, size: 60 }).css}
+    #c16x { position: absolute; left: 1584px; top: 672px; width: 252px; height: 4px; z-index: 33; background: ${P.scoria}; transform-origin: left center; }
+    #fish { position: absolute; left: 1180px; top: 592px; z-index: 32; opacity: 0; }
     #fish .n { font: 600 66px/1 "AW Sans"; color: ${P.sea}; letter-spacing: -1px; }
     #fish .c { font: 500 23px/1.3 "AW Sans"; color: rgba(244,236,220,0.7); margin-top: 8px; white-space: nowrap; }
     #st2 { position: absolute; left: 118px; top: 150px; z-index: 32; opacity: 0; }
@@ -40,9 +42,11 @@ export default function N08({ A, L, dur }) {
       <div class="a">2024 · චන්ද්‍රිකා රූප + යන්ත්‍ර ඉගෙනුම</div>
       <div class="b">මුළු දූපතේම ගල් වගාව මනිනා ලදවා</div>
     </div>
-    ${chip("c5", { x: 620, y: 690, w: 420, num: "5 – 21", cap: "වර්ග කිලෝමීටර්", sub: "කලින් හිතාගෙන හිටිය ගණන", color: P.tuff, size: 60 }).html}
-    ${chip("c076", { x: 118, y: 690, w: 460, num: "0.76", cap: "වර්ග කිලෝමීටර්", sub: "ගල් වගාව — දූපතෙන් 1%කටත් අඩුයි", color: P.sea, size: 76 }).html}
-    <div id="fish"><div class="n">25 – 45%</div><div class="c">ආහාරය මුහුදෙන්</div></div>
+    ${chip("c5", { x: 620, y: 620, w: 420, num: "5 – 21", cap: "වර්ග කිලෝමීටර්", sub: "කලින් හිතාගෙන හිටිය ගණන", color: P.tuff, size: 60 }).html}
+    ${chip("c076", { x: 118, y: 620, w: 460, num: "0.76", cap: "වර්ග කිලෝමීටර්", sub: "ගල් වගාව — දූපතෙන් 1%කටත් අඩුයි", color: P.sea, size: 76 }).html}
+    ${chip("c16", { x: 1560, y: 620, w: 300, num: "16,000", cap: "කලින් කිව්වේ", sub: "මේ වගාවෙන් කියලා", color: P.tuff, size: 52 }).html}
+    <div id="c16x"></div>
+    <div id="fish"><div class="n">35 – 45%</div><div class="c">ආහාරය මුහුදෙන්</div></div>
     ${nut.html}
     ${C.html}
     ${cp.html}`,
@@ -60,7 +64,8 @@ export default function N08({ A, L, dur }) {
     tl.fromTo("#c076", { opacity: 0, x: -18 }, { opacity: 1, x: 0, duration: 0.6, ease: "power3.out" }, ${r(A[5].a0)});
     ${draw("nut", A[1].a0 + 0.4, 1.4)}
     tl.fromTo("#fish", { opacity: 0, x: 16 }, { opacity: 1, x: 0, duration: 0.6 }, ${r(A[7].a0)});
-    tl.to("#c5, #c076, #fish", { opacity: 0.3, duration: 0.8 }, ${r(A[9].a0)});
+    tl.fromTo("#c16x", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power2.inOut" }, ${r(A[6].a0 + 3.2)});
+    tl.to("#c5, #c076, #c16, #fish", { opacity: 0.3, duration: 0.8 }, ${r(A[9].a0)});
     tl.to("#ax-story", { opacity: 0.22, duration: 0.8 }, ${r(A[6].a0)});`,
     audio: [
       { id: "vo", src: "assets/vo/N08.mp3", start: 0, dur: r(dur), vol: 1 },

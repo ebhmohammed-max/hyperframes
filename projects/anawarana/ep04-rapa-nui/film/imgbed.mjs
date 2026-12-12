@@ -12,7 +12,7 @@ import { rng, r } from "./lib.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
-export function imageBed(id, clip, dur, { veil = 0.6, side = null, seed = 7, z = 7, credit = "AI නිරූපණය", X = 0.8 } = {}) {
+export function imageBed(id, clip, dur, { veil = 0.6, dim = 0.38, side = null, seed = 7, z = 7, credit = "AI නිරූපණය", X = 0.8 } = {}) {
   const dir = join(ROOT, "shared", "img");
   const pre = clip.toLowerCase() + "-";
   const files = existsSync(dir) ? readdirSync(dir).filter((f) => f.toLowerCase().startsWith(pre) && /\.(jpe?g|png)$/i.test(f)).sort() : [];
@@ -25,11 +25,12 @@ export function imageBed(id, clip, dur, { veil = 0.6, side = null, seed = 7, z =
     #${id} { position: absolute; inset: 0; z-index: ${z}; overflow: hidden; }
     #${id} .sh { position: absolute; inset: 0; opacity: 0; }
     #${id} .sh img { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; }
+    #${id} .dm { position: absolute; inset: 0; background: rgba(13,11,9,${r(dim)}); }
     #${id} .veil { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13,11,9,0) 42%, rgba(13,11,9,${r(veil * 0.55)}) 68%, rgba(13,11,9,${veil}) 100%); }
     ${side === "left" ? `#${id} .vl { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(13,11,9,${r(veil * 0.85)}) 0%, rgba(13,11,9,${r(veil * 0.45)}) 38%, rgba(13,11,9,0) 62%); }` : ""}
     #${id} .cr { position: absolute; right: 118px; bottom: 52px; font: 500 18px/1 "AW Sans"; letter-spacing: 1px; color: rgba(246,238,218,0.45); }`;
   const html = `    <div id="${id}">\n` + shots.map((s, i) => `      <div class="sh" id="${id}-${i}"><img src="${s.src}" alt="" /></div>\n`).join("")
-    + `      <div class="veil"></div>${side === "left" ? `<div class="vl"></div>` : ""}<div class="cr">${credit}</div>\n    </div>\n`;
+    + `      <div class="dm"></div><div class="veil"></div>${side === "left" ? `<div class="vl"></div>` : ""}<div class="cr">${credit}</div>\n    </div>\n`;
   let js = "";
   shots.forEach((s, i) => {
     const zoomIn = i % 2 === 0;                                   // alternate in/out so cuts never look alike
