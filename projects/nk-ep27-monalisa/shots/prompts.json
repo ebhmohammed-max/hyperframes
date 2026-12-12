@@ -1,0 +1,392 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "gallery_crowd_today_glass",
+  "look": "M",
+  "file": "EP27_001_N01q00_gallery_crowd_today_glass.jpg",
+  "prompt": "A dense crowd of museum visitors seen from behind in a large modern gallery, many arms raised holding phones, all facing one small picture far away on a big pale wall behind a thick sheet of glass and a wooden barrier, the small picture tiny, dark and out of focus. A museum in the present day: soft even light, ordinary visitors in everyday clothes seen only from behind, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 2,
+  "k": 0,
+  "name": "salon_wall_many_paintings_1911",
+  "look": "P",
+  "file": "EP27_002_N01q02_salon_wall_many_paintings_1911.jpg",
+  "prompt": "A tall wall of a grand museum gallery crowded from floor to ceiling with gilt-framed old paintings hung in rows, the paintings dark and indistinct, three or four visitors in the dress of 1911 walking past far away without stopping, daylight from a glass roof. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 3,
+  "clip": "N01",
+  "q": 4,
+  "k": 0,
+  "name": "police_file_on_desk",
+  "look": "X",
+  "file": "EP27_003_N01q04_police_file_on_desk.jpg",
+  "prompt": "A thick old cardboard police dossier bulging with papers and tied with a faded cloth tape, lying on a worn wooden desk beside an inkwell, a dip pen and a brass desk lamp, the cover of the dossier blank. A still life: the objects on a plain surface in a quiet room, a single source of soft light, deep shadows, no people's faces, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 4,
+  "clip": "N02",
+  "q": 0,
+  "k": 0,
+  "name": "copyist_painter_easel_gallery",
+  "look": "P",
+  "file": "EP27_004_N02q00_copyist_painter_easel_gallery.jpg",
+  "prompt": "An invented elderly painter with white hair in a dark coat, seen strictly from behind, setting up a wooden easel and a small blank canvas on the polished floor of a grand museum gallery in the morning, a folding stool and a paintbox beside him. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 5,
+  "clip": "N02",
+  "q": 1,
+  "k": 0,
+  "name": "four_pegs_empty_wall",
+  "look": "P",
+  "file": "EP27_005_N02q01_four_pegs_empty_wall.jpg",
+  "prompt": "A close view of a museum wall covered in dark red fabric: between two large gilded frames whose pictures are cut off by the edges of the image there is an empty space with four small iron hooks in the wall and a rectangle of slightly cleaner fabric where a picture used to hang. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 6,
+  "clip": "N02",
+  "q": 4,
+  "k": 0,
+  "name": "photo_studio_1911_empty_stand",
+  "look": "P",
+  "file": "EP27_006_N02q04_photo_studio_1911_empty_stand.jpg",
+  "prompt": "A museum photography studio of 1911 with nobody in it: a large wooden plate camera on a heavy stand with a black cloth, glass skylight above, and in front of the camera an empty wooden easel with nothing on it. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 7,
+  "clip": "N03",
+  "q": 0,
+  "k": 0,
+  "name": "police_enter_museum_1911",
+  "look": "P",
+  "file": "EP27_007_N03q00_police_enter_museum_1911.jpg",
+  "prompt": "A group of plain-clothes detectives in dark overcoats and bowler hats and policemen in short capes and kepis, all seen from behind, walking quickly down a long grand museum gallery lined with paintings. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N03",
+  "q": 1,
+  "k": 0,
+  "name": "frame_and_glass_on_staircase",
+  "look": "P",
+  "file": "EP27_008_N03q01_frame_and_glass_on_staircase.jpg",
+  "prompt": "The corner of a narrow stone service staircase inside an old palace: an empty ornate gilded picture frame and a heavy glass-fronted wooden box, both empty, leaning against the wall on the landing, dusty light from a small window. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N03",
+  "q": 3,
+  "k": 0,
+  "name": "plumber_white_smock_door",
+  "look": "P",
+  "file": "EP27_009_N03q03_plumber_white_smock_door.jpg",
+  "prompt": "The bottom of a dim stone stairwell with a heavy closed wooden door: an invented short, slight man of about thirty with dark hair, in a white knee-length workman's smock over dark trousers, seen strictly from behind so that no part of his face is visible, standing facing the door, a flat parcel wrapped in white cloth leaning against the wall beside him, while an invented workman with a leather tool bag, also seen from behind, comes down the last steps towards him. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 10,
+  "clip": "N03",
+  "q": 4,
+  "k": 0,
+  "name": "workers_white_smocks_gallery",
+  "look": "P",
+  "file": "EP27_010_N03q04_workers_white_smocks_gallery.jpg",
+  "prompt": "A grand museum gallery on cleaning day with no visitors: many workmen and cleaners in identical white smocks, seen from behind and from far away, with ladders, buckets and mops, dust sheets on the benches. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N04",
+  "q": 0,
+  "k": 0,
+  "name": "customs_officers_open_trunks_station",
+  "look": "P",
+  "file": "EP27_011_N04q00_customs_officers_open_trunks_station.jpg",
+  "prompt": "A railway platform of 1911 beside a steam train: uniformed customs officers seen from behind opening travellers' trunks and suitcases on trestle tables, steam drifting under the iron roof. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 12,
+  "clip": "N04",
+  "q": 3,
+  "k": 0,
+  "name": "queue_outside_museum_1911",
+  "look": "P",
+  "file": "EP27_012_N04q03_queue_outside_museum_1911.jpg",
+  "prompt": "A very long queue of men, women and children in the dress of 1911, seen from behind and from the side at a distance, waiting outside the entrance of a great stone palace museum on a late summer morning. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 13,
+  "clip": "N04",
+  "q": 4,
+  "k": 0,
+  "name": "crowd_before_empty_wall",
+  "look": "P",
+  "file": "EP27_013_N04q04_crowd_before_empty_wall.jpg",
+  "prompt": "A crowd of visitors in the dress of 1911 seen from behind, standing still and silent in a museum gallery and staring at an empty space on the red wall between two large gilded paintings, four small iron hooks in the empty space, a small bunch of flowers lying on the floor below it. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 14,
+  "clip": "N04",
+  "q": 5,
+  "k": 0,
+  "name": "newspaper_kiosk_paris_1911",
+  "look": "P",
+  "file": "EP27_014_N04q05_newspaper_kiosk_paris_1911.jpg",
+  "prompt": "A Paris newspaper kiosk on a boulevard in 1911 hung with rows of newspapers whose pages are blurred and unreadable, people in hats seen from behind buying and reading papers, a newsboy with a bundle under his arm. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 15,
+  "clip": "N05",
+  "q": 0,
+  "k": 0,
+  "name": "stone_statuette_on_editor_desk",
+  "look": "P",
+  "file": "EP27_015_N05q00_stone_statuette_on_editor_desk.jpg",
+  "prompt": "A small ancient carved stone head, rough and weathered, the size of a fist, standing on the cluttered desk of a newspaper office of 1911 among proofs and an inkstand, the hands of a young man in a dark jacket just letting go of it. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 16,
+  "clip": "N05",
+  "q": 2,
+  "k": 0,
+  "name": "poet_led_away_paris_street",
+  "look": "P",
+  "file": "EP27_016_N05q02_poet_led_away_paris_street.jpg",
+  "prompt": "An invented heavy-set man in a dark overcoat and bowler hat, seen strictly from behind, being led away along a grey Paris street at dawn by two policemen in capes, also seen from behind. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 17,
+  "clip": "N05",
+  "q": 3,
+  "k": 0,
+  "name": "painter_studio_montmartre",
+  "look": "P",
+  "file": "EP27_017_N05q03_painter_studio_montmartre.jpg",
+  "prompt": "A cluttered artist's studio under a sloping roof in Paris in 1911, canvases stacked with their faces turned to the wall, jars of brushes, and an invented short young man with black hair in a workman's blue jacket, seen strictly from behind, standing at the window. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 18,
+  "clip": "N05",
+  "q": 4,
+  "k": 0,
+  "name": "magistrate_office_two_men",
+  "look": "P",
+  "file": "EP27_018_N05q04_magistrate_office_two_men.jpg",
+  "prompt": "An examining magistrate's office in Paris in 1911: two invented men seen strictly from behind, sitting side by side on wooden chairs with their heads bowed, facing a large desk piled with files, the chair behind the desk hidden by a lamp. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 19,
+  "clip": "N05",
+  "q": 5,
+  "k": 0,
+  "name": "two_stone_heads_in_cupboard",
+  "look": "X",
+  "file": "EP27_019_N05q05_two_stone_heads_in_cupboard.jpg",
+  "prompt": "Two small ancient carved stone heads, rough and weathered, half wrapped in cloth at the bottom of an old wooden wardrobe among shoes and folded clothes. A still life: the objects on a plain surface in a quiet room, a single source of soft light, deep shadows, no people's faces, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 20,
+  "clip": "N06",
+  "q": 1,
+  "k": 0,
+  "name": "identification_bureau_card_drawers",
+  "look": "P",
+  "file": "EP27_020_N06q01_identification_bureau_card_drawers.jpg",
+  "prompt": "A police identification office of 1911: walls of small wooden card-index drawers from floor to ceiling, and an invented man in a dark suit, seen strictly from behind, at a tall desk holding a card under a magnifying glass, the card blurred. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 21,
+  "clip": "N06",
+  "q": 3,
+  "k": 0,
+  "name": "detective_knocks_tenement_door",
+  "look": "P",
+  "file": "EP27_021_N06q03_detective_knocks_tenement_door.jpg",
+  "prompt": "An invented detective in a dark overcoat and bowler hat, seen strictly from behind, knocking at a plain door on the dark top landing of a poor tenement staircase. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 22,
+  "clip": "N06",
+  "q": 4,
+  "k": 0,
+  "name": "small_room_table_trunk",
+  "look": "P",
+  "file": "EP27_022_N06q04_small_room_table_trunk.jpg",
+  "prompt": "A poor single rented room in Paris in 1911 with nobody in it: an iron bed, a small table with a cloth and an oil lamp, a stove, and a plain white-wood trunk pushed half under the table, grey light from one small window. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 23,
+  "clip": "N07",
+  "q": 0,
+  "k": 0,
+  "name": "antique_dealer_reads_letter",
+  "look": "F",
+  "file": "EP27_023_N07q00_antique_dealer_reads_letter.jpg",
+  "prompt": "An antique dealer's gallery in Florence in 1913 full of old furniture, bronzes and gilded frames, and an invented dealer in a dark suit, seen strictly from behind, standing at a desk reading a letter. Florence, Italy, in the winter of 1913: the clothes and rooms of that year, pale stone and warm low light, muted colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 24,
+  "clip": "N07",
+  "q": 1,
+  "k": 0,
+  "name": "handwritten_letter_closeup",
+  "look": "X",
+  "file": "EP27_024_N07q01_handwritten_letter_closeup.jpg",
+  "prompt": "Two hands holding a single sheet of a handwritten letter in brown ink, the handwriting blurred and impossible to read, an opened envelope on the desk below. A still life: the objects on a plain surface in a quiet room, a single source of soft light, deep shadows, no people's faces, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 25,
+  "clip": "N07",
+  "q": 3,
+  "k": 0,
+  "name": "thin_man_enters_shop",
+  "look": "F",
+  "file": "EP27_025_N07q03_thin_man_enters_shop.jpg",
+  "prompt": "An invented short, thin man of about thirty with dark hair, in a modest dark suit and a hat, seen strictly from behind so that no part of his face is visible, standing in the doorway of an antique dealer's shop, a dark figure against the bright winter street behind him. Florence, Italy, in the winter of 1913: the clothes and rooms of that year, pale stone and warm low light, muted colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 26,
+  "clip": "N07",
+  "q": 4,
+  "k": 0,
+  "name": "trunk_under_bed_opened",
+  "look": "F",
+  "file": "EP27_026_N07q04_trunk_under_bed_opened.jpg",
+  "prompt": "A small cheap hotel room in Florence in 1913: a plain white-wood trunk pulled out from under an iron bed and standing open and empty, and thrown on the floor around it a pair of worn-out shoes, a crushed hat, pliers, paint brushes, a folded white smock and a mandolin. Florence, Italy, in the winter of 1913: the clothes and rooms of that year, pale stone and warm low light, muted colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 27,
+  "clip": "N07",
+  "q": 5,
+  "k": 0,
+  "name": "red_silk_bundle_on_bed",
+  "look": "F",
+  "file": "EP27_027_N07q05_red_silk_bundle_on_bed.jpg",
+  "prompt": "A flat rectangular object about the size of a small window shutter, wrapped in red silk, lying on the plain blanket of a hotel bed, two hands starting to fold back one corner of the silk, the object inside not yet visible. Florence, Italy, in the winter of 1913: the clothes and rooms of that year, pale stone and warm low light, muted colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 28,
+  "clip": "N07",
+  "q": 6,
+  "k": 0,
+  "name": "back_of_old_panel",
+  "look": "X",
+  "file": "EP27_028_N07q06_back_of_old_panel.jpg",
+  "prompt": "The back of an old painting on a thick wooden panel, held upright by two hands: bare dark poplar wood with old wooden cross-braces, a round red wax seal and a faded stamped mark that cannot be read. A still life: the objects on a plain surface in a quiet room, a single source of soft light, deep shadows, no people's faces, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 29,
+  "clip": "N08",
+  "q": 0,
+  "k": 0,
+  "name": "house_painter_from_behind",
+  "look": "P",
+  "file": "EP27_029_N08q00_house_painter_from_behind.jpg",
+  "prompt": "An invented short, slight man of about thirty with dark hair, in a white knee-length workman's smock over dark trousers, seen strictly from behind so that no part of his face is visible, on a ladder painting the wall of an empty Paris apartment, a glazier's wooden carrying frame with panes of glass leaning in the corner. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 30,
+  "clip": "N08",
+  "q": 2,
+  "k": 0,
+  "name": "workers_entrance_morning",
+  "look": "P",
+  "file": "EP27_030_N08q02_workers_entrance_morning.jpg",
+  "prompt": "Early morning at a side door of a great palace museum: a loose line of workmen in white smocks, seen from behind, walking in through the door, among them an invented short, slight man of about thirty with dark hair, in a white knee-length workman's smock over dark trousers, seen strictly from behind so that no part of his face is visible,. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 31,
+  "clip": "N08",
+  "q": 2,
+  "k": 1,
+  "name": "closet_door_ajar_dark",
+  "look": "P",
+  "file": "EP27_031_N08q02_closet_door_ajar_dark.jpg",
+  "prompt": "The inside of a small dark storage closet in a museum crowded with folded easels, copyists' boards and paintboxes, the door open a hand's width with a strip of morning light falling in. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 32,
+  "clip": "N08",
+  "q": 3,
+  "k": 0,
+  "name": "hands_lifting_frame_from_wall",
+  "look": "P",
+  "file": "EP27_032_N08q03_hands_lifting_frame_from_wall.jpg",
+  "prompt": "An invented short, slight man of about thirty with dark hair, in a white knee-length workman's smock over dark trousers, seen strictly from behind so that no part of his face is visible, in an empty museum gallery, reaching up with both arms to lift a small heavy framed picture off the red wall, his body hiding the picture. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 33,
+  "clip": "N08",
+  "q": 6,
+  "k": 0,
+  "name": "man_with_bundle_omnibus_street",
+  "look": "P",
+  "file": "EP27_033_N08q06_man_with_bundle_omnibus_street.jpg",
+  "prompt": "A Paris street on a hot summer morning in 1911 with a horse-drawn omnibus and an early motor taxi: an invented short, slight man of about thirty with dark hair, in a white knee-length workman's smock over dark trousers, seen strictly from behind so that no part of his face is visible, now in shirt and waistcoat, walking away along the pavement with a flat parcel wrapped in white cloth under his arm. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 34,
+  "clip": "N09",
+  "q": 0,
+  "k": 0,
+  "name": "courtroom_florence_1914",
+  "look": "F",
+  "file": "EP27_034_N09q00_courtroom_florence_1914.jpg",
+  "prompt": "An Italian courtroom in 1914: an invented short man in a dark suit, seen strictly from behind, standing in the dock between two carabinieri in cocked hats, the judges' bench far away and out of focus. Florence, Italy, in the winter of 1913: the clothes and rooms of that year, pale stone and warm low light, muted colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 35,
+  "clip": "N09",
+  "q": 2,
+  "k": 0,
+  "name": "london_dealer_showroom_1913",
+  "look": "O",
+  "file": "EP27_035_N09q02_london_dealer_showroom_1913.jpg",
+  "prompt": "A grand art dealer's showroom in London in 1913 with dark panelled walls, gilt-framed paintings turned away or lost in shadow and a heavy desk, and an invented stout dealer in a dark morning coat, seen strictly from behind, turning away from a small man in a cheap suit who stands at the door, also seen from behind. A plain, real-looking photograph, muted colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 36,
+  "clip": "N09",
+  "q": 5,
+  "k": 0,
+  "name": "crowd_uffizi_1913",
+  "look": "F",
+  "file": "EP27_036_N09q05_crowd_uffizi_1913.jpg",
+  "prompt": "A huge crowd of people in the dress of 1913, seen from behind, pressing up a broad stone staircase and through the arcades of a Renaissance gallery building in Florence, policemen holding the line. Florence, Italy, in the winter of 1913: the clothes and rooms of that year, pale stone and warm low light, muted colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 37,
+  "clip": "N10",
+  "q": 1,
+  "k": 0,
+  "name": "crowd_louvre_1914_return",
+  "look": "P",
+  "file": "EP27_037_N10q01_crowd_louvre_1914_return.jpg",
+  "prompt": "A dense crowd in the dress of 1914 seen from behind, filling a museum gallery and all facing one small gilded frame far away on the red wall between two large paintings, the small picture too far away and too blurred to make out, guards on either side of it. Paris in 1911: the clothes, hats and uniforms of that year, daylight through tall windows and glass roofs, the muted colour of early colour photography, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 38,
+  "clip": "N10",
+  "q": 3,
+  "k": 0,
+  "name": "six_covered_panels_studio",
+  "look": "O",
+  "file": "EP27_038_N10q03_six_covered_panels_studio.jpg",
+  "prompt": "A dim attic studio with six wooden easels in a row, each holding a small panel of the same size covered with a grey cloth, a table with jars and brushes, nobody in the room. A plain, real-looking photograph, muted colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ },
+ {
+  "n": 39,
+  "clip": "N10",
+  "q": 4,
+  "k": 0,
+  "name": "italian_soldiers_alpine_trench",
+  "look": "O",
+  "file": "EP27_039_N10q04_italian_soldiers_alpine_trench.jpg",
+  "prompt": "Italian soldiers of the First World War in grey-green uniforms and helmets, seen from behind, in a rocky trench high in the Alps under a grey sky. A plain, real-looking photograph, muted colour, no signboards, no logos, no brand names, no lettering of any kind. Cinematic film still from a period crime drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, any painting in view is far away, turned away, covered or out of focus so that its subject cannot be made out, no signboards, no logos, no brand names, no lettering of any kind, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key action stay clear of the top and bottom edges"
+ }
+]
