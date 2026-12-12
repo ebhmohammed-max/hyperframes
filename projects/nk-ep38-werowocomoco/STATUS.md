@@ -116,11 +116,73 @@ people", 20–30 minutes. Form: one trench read from the top down, four layers (
 - **Out of date on Drive (not deleted):** `EP38_N02.mp4`, `EP38_N03.mp4`, `EP38_N10.mp4`, `EP38_N12.mp4`; the first 008 and
   012 inside B01, the first 042 and 043 inside B04.
 
+## Turn 6 (12 Dec 2026): the film is finished and on Drive
+
+- **The work files were gone at the start of this turn** (everything not in git). Brought back from Drive as written under
+  "After a wipe" below; the 18 parts had the lengths noted before.
+- **Pictures:** the last five, 060–064 (zip `EP38_B06_images_060-064.zip`), each looked at at 1100 px; nothing rejected.
+  The wording really used names the place ("coastal Virginia, loblolly pines, flat low land"); it is in `shots/redo.json`.
+  **056 changed**: looked at large, the dark pot behind the fire did read as an iron kettle, which is wrong for about 1200.
+  The picture was edited (clay pot with a pointed base instead; zip `EP38_B94_images_056-056.zip`) and N15 rendered again.
+- **Renders:** N17 (96.4 s, −16.5 LUFS, peak −1.6 dBFS), N18 (76.9 s, −16.4 LUFS, peak −1.6 dBFS), N15 again (89.3 s,
+  −16.5 LUFS, peak −1.3 dBFS). Frames looked at (`_sheet_E38F23`, `F24`, `F25`): the plates with `until` leave in time;
+  on N18 the "95%" card is gone at 71.5 s, before the closing sentence; the pictures that come back fit the words.
+  One doubt, noted in `PUBLISH.md`: N17, 76–86 s, a man from behind on a pier (012 again) while the voice names the
+  Pamunkey chief of that time.
+- **Join:** `bash tools/join.sh` → `EP38_Werowocomoco_FULL_1080p.mp4`, 23 min 59 s (1439.0 s), 968,237,933 bytes, md5
+  `635310129829c0930513fb0b5c1dade2`; −14.7 LUFS, range 3.3 LU, true peak −3.1 dBFS (gain +2.5 dB and the limiter, as
+  for EP37; left there). Twelve frames of the joined file looked at (`_sheet_E38J1`): right.
+- **On Drive** through the relay (`tools/relay/README.md`; ten pieces, two pushes, four calls; the pieces, the temporary
+  commits and the edge function `ep38-relay` are removed again). Size and md5 on Drive equal the local file.
+- **`PUBLISH.md`** filled in (section 1, chapter times, picture notes). `SERIES_LOG.md` row 38 has the length.
+- **Not done by anyone: watching the film or listening to it.** See `PUBLISH.md`, section 4.
+
+## After a wipe
+
+Everything outside git is lost between sessions (`out/`, the narration mp3 files, `works/src/`, `<repo>/google_drive/`, `/tmp`).
+
+1. `git fetch origin arena/d486087a-hyperframes && git merge --ff-only FETCH_HEAD`; `bash tools/setup.sh` as a background
+   process (about two minutes; then `. /tmp/hfenv.sh`).
+2. Drive connector `download_file` (`{"input": {"file_id": …, "acknowledge_abuse": null, "supports_all_drives": true}}`)
+   for every id of the table below except the film; the files land in `<repo>/google_drive/` under their Drive names.
+3. `for z in ../../google_drive/EP38_narration_*.zip; do unzip -o -q $z -d narration/; done`
+4. `bash tools/place_clips.sh` (moves the parts of `tools/clip_ids.tsv` to `out/renders/<part>.mp4`, unpacks
+   `EP38_TITLE_END.zip`, lists what is missing).
+5. `bash tools/restore.sh` (pictures from the `_images_` zips in name order, so B90–B94 win over B01–B06; reproductions
+   from the `works_src` zips through `tools/mat.py`; film copies in `out/img`).
+6. `node script/build.mjs && python3 shots/expand.py`. To render a part again: `node film/gen.mjs <part>`, delete
+   `out/renders/<part>.mp4`, `bash tools/render.sh <part>` (about 8 minutes), then `bash tools/join.sh`.
+
+## Drive
+
+Folder `EP38_Werowocomoco`: `1B_lCcBWDkyLPQr8TL4CDTkDI35yUDKmB`
+
+| File | Id |
+|---|---|
+| **`EP38_Werowocomoco_FULL_1080p.mp4`** (the film) | `1tl3naUMbRiojpMSgOxyv2K-X_URbzCVm` |
+| `EP38_narration_N01-N10.zip` | `13Sl0Lb4q9IW3gPtzF8rWGrsOXsL-EFFK` |
+| `EP38_narration_N11-N18_END.zip` | `1Q8bKBLdPXfhuzCrEU0TjJbMG019uTNl-` |
+| `EP38_B01_images_001-012.zip` | `1T1vj-z-VmeA2Aq1lHRhd440cr7EEMgif` |
+| `EP38_B02_images_013-026.zip` | `1uYbV8jrcOYWqNGBjDJDJPpCZlc9KlEGt` |
+| `EP38_B03_images_027-038.zip` | `1bEQ7RQN1AOT_10wrEUTZT-8KWPf9O8oK` |
+| `EP38_B04_images_039-051.zip` | `1sX0dwwqgWDPDkX6a0hND79Coc2wV_-Uz` |
+| `EP38_B05_images_052-059.zip` | `17eyuONfrjm4CmWgPdov_ID29odnTeBlr` |
+| `EP38_B06_images_060-064.zip` | `1JoWmUCpKZhnFbu8u3rNte5M3WXtfBnTY` |
+| `EP38_B90_images_008-008.zip` | `1Qqisy6owkk8IJZs1Z7RIt1xrF0VC7Pjo` |
+| `EP38_B91_images_012-012.zip` | `1bWJyKLlKFh4zWEH3L0HrW-ZT0UfLQhQx` |
+| `EP38_B92_images_050-050.zip` | `1-bXnO3wpt-9Zmw5Ig__C_rT5xU4ijETC` |
+| `EP38_B93_images_042-043.zip` | `17eq0VRu8k749Kk-qIroHnFWuIj8E_r8t` |
+| `EP38_B94_images_056-056.zip` | `1yQ54MS_-VmdPUhatZDFC-j1E8EZpC4CK` |
+| `EP38_works_src_1.zip` | `1CLnuUCK48xP2n2i1vangTnCMe-L1luYM` |
+| `EP38_works_src_2.zip` | `1PwrDiYBNMR1CxI12FmdBBME2O9UEr5kW` |
+| `EP38_TITLE_END.zip` | `1DjB7k9iBxtF_9p8_vaHr3upsaWnTOUYm` |
+| The 18 parts N01–N18 | `tools/clip_ids.tsv` (part, Drive name, id) |
+
+**Out of date on Drive, not deleted:** `EP38_N02.mp4`, `EP38_N03.mp4`, `EP38_N10.mp4`, `EP38_N12.mp4`, `EP38_N15.mp4` (the
+`_v2` file of each is the valid one); the first 008 and 012 inside B01, the first 042, 043 and 050 inside B04, the first
+056 inside B05.
+
 ## Next
 
-1. Pictures 060–064 (five; prompts in `shots/prompts.json`; for 060 and 062–064 write "coastal Virginia, loblolly pines,
-   flat low land"). Look at each at 1100 px.
-2. `node film/gen.mjs N17`, `N18`; `bash tools/render.sh N17 N18`; frames; on N18 look at the last line: the "95%" card
-   must be gone before the closing sentence, and the plates with `until` (N17 lines 0, 1, 3; N18 line 1). Upload.
-3. `bash tools/join.sh` → `out/final/EP38_Werowocomoco_FULL_1080p.mp4`; frames at the chapter starts; `$PY tools/chapters.py`;
-   upload (over 100 MB: `tools/relay/`); fill section 1 and the chapters of `PUBLISH.md`; final report.
+Nothing is left to make. What is open is for the channel owner (`PUBLISH.md`, section 4): watch the film; replace the
+placeholder reproductions; decide on the nine doubts; look up Tree Hill Farm again on the day of upload.

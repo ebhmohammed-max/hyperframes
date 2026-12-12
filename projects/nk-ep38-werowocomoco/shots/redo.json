@@ -10,5 +10,41 @@
   "name": "empty_town",
   "why": "first version: square gabled timber frames with roof trusses, not arched sapling frames; two walkers on a path",
   "prompt": "An abandoned Algonquian town of the Powhatan people in coastal Virginia in 1609 at dusk, beside a wide tidal river, flat low land, loblolly pines far off. The bare skeleton frames of long houses stand empty: each frame is a row of thin bent saplings set in the ground on both sides and arched over to meet at the top, lashed with bark cord, making a long rounded tunnel shape like the ribs of an upturned basket, about twice as tall as a person, the reed mats that covered them taken away, a few torn mats hanging. No straight roof beams, no triangular trusses, no gables, no squared timber, no posts and rails, no carpentry, no barns. Cold grey ash in a ring where a fire was, weeds in the old garden plots, a dugout canoe left on the bank, nobody there at all, no people. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 56,
+  "name": "antlers",
+  "why": "first version: a dark pot behind the fire that read as an iron kettle (wrong for about 1200). Made by EDITING the first picture (the picture given as `images`), not from text alone",
+  "prompt": "Keep this photograph exactly as it is (the deer antlers on the woven reed mat, the small fire among hearth stones, the dark reed-mat walls, the light, the framing) and change only one thing: replace the dark metal pot behind the fire with a hand-made unglazed brown earthenware cooking pot of Native American Late Woodland type: tall, with a rounded cone-shaped base propped between the hearth stones, a wide open mouth, a rough cord-marked matte clay surface, no handles, no lid, no metal, no shine. Photographic realism, no writing, no lettering, no people, full-bleed 16:9 image with no black bars."
+ },
+ {
+  "n": 60,
+  "name": "river_homes",
+  "why": "not a redo: the wording used, with the place named (the wording in prompts.json gave English or New England landscapes for 008 and 012)",
+  "prompt": "A quiet bend of a wide tidal river in coastal Virginia today, flat low land, loblolly pines and marsh grass: a few modest white wooden houses and a small white wooden church among trees on the bank, fishing skiffs tied at a wooden landing, evening light, nobody close. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 61,
+  "name": "backfill",
+  "why": "not a redo: the wording used",
+  "prompt": "The end of a dig season in coastal Virginia: students and archaeologists in sun hats and plain present-day work clothes, seen only from behind or far away so that no face is visible, shovelling soil back into a long shallow excavation trench in a flat green field by a wide tidal river, a wheelbarrow, loblolly pines, evening light. A scene with correct dress and buildings for its time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 62,
+  "name": "park_field",
+  "why": "not a redo: the wording used",
+  "prompt": "A mown green field on a wooded point of flat low land beside a wide tidal river in coastal Virginia on a summer morning, a plain wooden post-and-rail fence and a closed farm gate in the foreground, loblolly pines and old oaks, marsh grass at the water's edge, no buildings, no houses, nobody there. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 63,
+  "name": "tree_hill",
+  "why": "not a redo: the wording used",
+  "prompt": "Open gently rolling farmland in Virginia on a low bluff above a wide brown river, hay fields with a few old oak trees and a line of woods, no buildings on the land, and far away on the horizon the small towers of a modern American city, early summer evening. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 64,
+  "name": "field_dusk",
+  "why": "not a redo: the wording used",
+  "prompt": "A wide flat green field beside a wide tidal river in coastal Virginia at dusk, and in the grass a long faint rectangle of slightly different green where a trench was filled in again, far loblolly pine woods, the first stars, no buildings, no houses, nobody there. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no readable text on any paper, sign, tag or screen, no watermark, no recognisable portrait of any real person, no human bones, no graves, no nudity, no blood, no tipis, no feather headdresses, no totem poles, no horses, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
  }
 ]

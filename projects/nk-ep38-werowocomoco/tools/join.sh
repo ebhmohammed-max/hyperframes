@@ -1,12 +1,13 @@
 #!/bin/bash
 # Join every rendered clip, in film order, into one file: out/final/EP38_Werowocomoco_FULL_1080p.mp4
-#   bash tools/join.sh            (needs all 54 clips in out/renders/: N01, TITLE, N02 … N52, END; the title follows the opening)
+#   bash tools/join.sh            (needs all 20 parts in out/renders/: N01, TITLE, N02 … N18, END; the title follows the opening)
 # The picture is not encoded again (stream copy). The sound gets ONE gain for the whole film (tools/gain.txt, dB) and a peak
 # limiter, then AAC 192k. Measured on 10 Dec 2026 on N02, N06 and N10: -16.5 LUFS, peak -1.5 dBFS, so the gain is +2.5 dB for
 # about -14 LUFS. Measure the joined file again (ffmpeg -af ebur128=peak=true) and correct gain.txt if it is off by 0.5 or more.
-# Limiter: with limit=0.75 the joined file measured -14.4 LUFS but a true peak of -0.2 dBFS (11 Dec 2026), so it is 0.66 now:
-# -14.7 LUFS, true peak -2.9 dBFS.
-# The result is about 2.6 GB; it takes a few minutes and needs that much free disk.
+# Limiter: with limit=0.75 the EP37 film measured -14.4 LUFS but a true peak of -0.2 dBFS (11 Dec 2026), so it is 0.66 now:
+# EP37 -14.7 LUFS, true peak -2.9 dBFS. EP38 (12 Dec 2026): -14.7 LUFS, range 3.3 LU, true peak -3.1 dBFS; left there, the
+# same as EP37 (a higher gain would only push the voice further into the limiter).
+# The result is about 1 GB (968,237,933 bytes, 23 min 59 s); the join takes about a minute.
 set -e
 . /tmp/hfenv.sh
 cd "$(dirname "$0")/.."

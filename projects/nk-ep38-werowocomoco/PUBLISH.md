@@ -1,11 +1,11 @@
 # EP38 publish sheet
 
 **ஒன்றரை அடி ஆழத்தில் · பவ்ஹாட்டனின் தலைநகரம் · காகிதம் சொன்னது, மண் சொன்னது** (One and a half feet down · Powhatan's
-capital · what the paper said, what the ground said) · நிலவன் கதைகள் · 1920×1080, 30 fps · about 24 min
+capital · what the paper said, what the ground said) · நிலவன் கதைகள் · 1920×1080, 30 fps · 23 min 59 s
 
-> **State of this sheet (12 Dec 2026, Turn 5).** DRAFT, written before the film is joined. 18 of the 20 parts are rendered
-> and on Drive; N17 and N18 wait for five pictures. Section 1 and the chapter times in section 3 are filled in after the
-> join. The film will **not be ready to publish as it is**: section 4 lists what has to happen first.
+> **State of this sheet (12 Dec 2026, Turn 6).** The film is joined and on Drive (section 1). It is **not ready to publish
+> as it is**: section 4 lists what has to happen first (nobody has watched it; ten reproductions are placeholders, two of
+> them copyright photographs; nine doubts about facts).
 
 Topic as given: "Archaeologists Unearthed Something in Virginia That Doesn't Match What We Know About Powhatan people",
 20–30 minutes. Werowocomoco was the town where Wahunsenacawh, whom the English called Powhatan, lived when they reached
@@ -21,10 +21,22 @@ narration: `SCRIPT_TA.md`.
 
 ## 1. The film file
 
-[after the join: file name, length, size, md5, picture and sound data, loudness, Drive link]
+| | |
+|---|---|
+| File | `EP38_Werowocomoco_FULL_1080p.mp4` |
+| Drive | folder `EP38_Werowocomoco`; https://drive.google.com/file/d/1tl3naUMbRiojpMSgOxyv2K-X_URbzCVm/view |
+| Length | 23 min 59 s (1439.0 s) |
+| Size | 968,237,933 bytes (0.97 GB) |
+| md5 | `635310129829c0930513fb0b5c1dade2` (the same on Drive as on the machine that made it) |
+| Picture | H.264 High, 1920×1080, 30 fps, yuv420p, about 5.2 Mbit/s; the picture of the parts is copied, not encoded again |
+| Sound | AAC-LC, 48 kHz, stereo, 192 kbit/s |
+| Loudness | −14.7 LUFS integrated, loudness range 3.3 LU, true peak −3.1 dBFS (measured on the joined file; one gain of +2.5 dB and a peak limiter for the whole film, the same as EP37, which also measured −14.7) |
+
+Twelve frames of the joined file were looked at (the opening, the title, the five chapter cards, two joins between parts,
+the end card): each is the right picture at the right time.
 
 The film is 20 parts joined in the order N01, TITLE, N02 … N18, END with `tools/join.sh`. Each part is also on Drive in
-the folder `EP38_Werowocomoco` as `EP38_<part>.mp4`. Four parts were rendered twice (N02, N03, N10, N12): the valid file
+the folder `EP38_Werowocomoco` as `EP38_<part>.mp4`. Five parts were rendered twice (N02, N03, N10, N12, N15): the valid file
 is the one ending `_v2`; the older file of the same part is out of date.
 
 **What was not done: nobody has watched any part or the film from beginning to end, and nobody has listened to the
@@ -57,13 +69,12 @@ anything. A title or thumbnail that hints at any of these would promise what the
 திரையில ஒவ்வொரு வாக்கியத்துக்கும் மேல அது எந்த வகைன்னு ஒரு குறி இருக்கு: காகிதத்தில் உள்ளது · மண்ணில் கிடைத்தது · ஆய்வாளர் வாசிப்பு · பதிவான உண்மை · எங்க வாசிப்பு. நாலு அடுக்குங்கறது காலத்தைக் காட்ட நாங்க வரைஞ்ச வரைபடம்; உண்மையான குழியோட சுவர் அப்படி இல்ல. அந்த வயல் ஆழம் குறைஞ்சது, உழுது கலந்தது.
 
 அத்தியாயங்கள்
-[after the join, from tools/chapters.py]
 0:00 தொடக்கம்: ஒன்றரை அடி
-x:xx அடுக்கு 1 · மேல் மண் (1996–2003)
-x:xx அடுக்கு 2 · விருந்தாளிகள் வந்த இரண்டு வருஷம் (1607–1609)
-xx:xx அடுக்கு 3 · இரண்டு பள்ளங்கள் (1400-கள்)
-xx:xx அடுக்கு 4 · முதல் பள்ளம் (சுமார் 1200)
-xx:xx மறுபடி மேலே (1609–2026)
+1:40 அடுக்கு 1 · மேல் மண் (1996–2003)
+4:33 அடுக்கு 2 · விருந்தாளிகள் வந்த இரண்டு வருஷம் (1607–1609)
+13:37 அடுக்கு 3 · இரண்டு பள்ளங்கள் (1400-கள்)
+17:21 அடுக்கு 4 · முதல் பள்ளம் (சுமார் 1200)
+20:51 மறுபடி மேலே (1609–2026)
 
 படத்துல சொன்னதுக்கு மேல தெரிஞ்சுக்க வேண்டியது
 - பவ்ஹாட்டனோட ஊர் இந்த இடத்துலதான் இருந்திருக்கும்னு 1890-லயும் 1977-லயும் ரெண்டு ஆய்வாளர்கள் சொல்லியிருந்தாங்க. 2003-ல நடந்தது அதை மண்ணுல உறுதி செஞ்சது.
@@ -159,12 +170,24 @@ gives the source and the doubt for every clip.
   - 038 (N08, about 40 s on screen): two of the women making beads wear head-cloths that look English.
   - 052 (N13), the laboratory: three small figures in white coats stand far back.
   - 054 (N14), the first town: the forest behind looks more northern (spruce and birch) than coastal Virginia.
-  - 056 (N15), the antlers: a dark pot by the fire could be taken for an iron kettle.
+  - 056 (N15), the antlers: the first version had a dark pot by the fire that read as an iron kettle, which would be wrong
+    for about 1200. The pot was changed to a hand-made clay pot with a pointed base, and N15 was rendered again
+    (`EP38_N15_v2.mp4`). The pot stands large and upright in the fire; its exact shape is the picture tool's, not a
+    drawing of a pot from the site.
   - 057 (N15), the temple town: an invented South Indian temple town of today, no particular place.
-  - 003 and 011 were never looked at larger than on the sheet; 010 is a smaller file (1536×688) than the others.
-  - Four pictures were made twice (008, 012, 042, 043) and so was the mat 050: the first versions showed an English farmhouse,
-    a New England harbour, soldiers in twentieth-century clothes before thatched huts, and house frames with roof
-    trusses. The first versions are still inside the zips B01 and B04 on Drive; the zips B90–B93 hold the right ones.
+  - 060 (N17), the river bend with a church and houses: an invented place, not a real Pamunkey or Mattaponi town.
+  - 061 (N17), the trench being filled in: invented people in present-day work clothes; two of them face the camera from
+    far off under hat brims.
+  - 063 (N18), Tree Hill Farm: invented farmland with a city on the horizon; the real land and the real skyline of
+    Richmond look different. The hills are steeper than the land there.
+  - **N17, 76–86 s: while the voice names the Pamunkey chief of that time, the picture is a man seen from behind on a
+    pier (picture 012 shown again).** He is an invented figure and no face is shown, but a viewer can take him for the
+    chief. If that troubles you, another picture can stand there (one line in `script/fx_table.mjs`, then N17 again).
+  - 003 and 011 were never looked at larger than on the sheet; 010 and 060 are smaller files (1536×688) than the others.
+  - Five pictures were made twice (008, 012, 042, 043, 056) and so was the mat 050: the first versions showed an English farmhouse,
+    a New England harbour, soldiers in twentieth-century clothes before thatched huts, house frames with roof
+    trusses, and a dark metal-looking pot. The first versions are still inside the zips B01, B04 and B05 on Drive; the
+    zips B90–B94 hold the right ones.
 - **Known flaws left in:**
   - Where a line has no picture of its own, a picture from earlier in the film comes back (N12–N18, 22 lines; the table is in `script/fx_table.mjs`, key `reuse`).
   - A plate sometimes stands with its title alone for two or three seconds before its first row arrives.
@@ -185,7 +208,7 @@ gives the source and the doubt for every clip.
 | Chapter cards | Map card; line card | Layer card: a soil profile of four layers with their years, the layer of the chapter lit, "அடுக்கு n / 4"; each card says it is a drawing of time, not the wall of the real trench |
 | Pictures | Generated stills only; reproductions, generated scenes and plates | 14 reproductions on a dark mat with the collection named; 51 generated scenes; plates drawn in code (lists, pairs of figures, one quotation, one diagram of the D-shaped mark) |
 | Tags | Five; five | Five: on paper (16 lines), found in the ground (23), the researchers' reading (21), recorded fact (28), our reading (18) |
-| Length | 11 min 1 s; 70 min 40 s | About 24 min, as asked (20–30) |
+| Length | 11 min 1 s; 70 min 40 s | 23 min 59 s, as asked (20–30) |
 | New rule | A plate shows only words the voice says | Paper against ground in every layer; a living people is spoken of in the present tense, and the film ends with them |
 
 Same as before: the narration voice, generated stills with slow moves, captions at the bottom.
