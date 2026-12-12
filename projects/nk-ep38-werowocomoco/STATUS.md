@@ -62,9 +62,22 @@ people", 20–30 minutes. Form: one trench read from the top down, four layers (
   To do: generate 012 again without buildings (as was done for 008), then render N03 again.
 - **Seven of the twenty parts of the film are rendered: title, N01–N05, end card (7 min 41 s of about 24 min).**
 
+## Turn 3 (12 Dec 2026)
+
+- **Pictures 027–031, 034–036, 038 generated, and 012 generated again** (no buildings; marsh and pines). Looked at on
+  one sheet: no face, no writing. 031: the crown is drawn as a plain gilt hoop. 038: the two women beside the hut wear
+  light head-cloths and are small in the frame; the English men in front are seen from behind. On Drive:
+  `EP38_B03_images_027-038.zip`, `EP38_B91_images_012-012.zip` (replaces the 012 of B01).
+- Plates of N08 and N09 looked at on stills: no fault.
+- **Rendered, frames looked at, on Drive: N06, N07, N08, and N03 again (with the new 012).** N06 −16.5 LUFS, peak −1.0 dB;
+  the others −16.4 LUFS, peak −1.5 to −1.6 dB. Drive names: `EP38_N06.mp4`, `EP38_N07.mp4`, `EP38_N08.mp4`,
+  `EP38_N03_v2.mp4` (**`EP38_N03.mp4` is the old render: out of date**).
+- **Ten of the twenty parts are rendered: title, N01–N08, end card (11 min 43 s of about 24 min).**
+
 ## Next
 
-1. Pictures left to generate (32): 027–031, 034–036, 038–045, 047, 049, 051–064. Ten a turn; prompts in `shots/prompts.json`.
+1. Pictures left to generate (23): 039–045, 047, 049, 051–064. Ten a turn; prompts in `shots/prompts.json`.
+   Next ten: 039–045, 047, 049, 051 (N09, N10, N11, N12 complete; N13 needs 052 too).
 2. Render each clip when its pictures exist (`node film/gen.mjs <clip>`, `bash tools/render.sh <clips>`), look at frames
-   (`bash tools/frames.sh`), upload to Drive. The end card (`film/END/`) is ready to render.
+   (`bash tools/frames.sh`), upload to Drive.
 3. `bash tools/join.sh`, upload the film, `PUBLISH.md` (model: `../nk-ep37-leonardo/PUBLISH.md`).
