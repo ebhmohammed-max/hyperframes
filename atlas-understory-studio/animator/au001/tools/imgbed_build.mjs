@@ -53,7 +53,7 @@ for (const sc of SCENES) {
     .join("");
   const bedHtml = `<!-- BED:START --><div class="bed">${framesHtml}` +
     `<div class="bedveil"></div>` +
-    (sc.credit ? `<div class="bedcredit">AI imaging — Atlas Understory Studio</div>` : "") +
+    (sc.credit ? `<div class="bedcredit" data-layout-ignore>AI imaging — Atlas Understory Studio</div>` : "") +
     `</div><!-- BED:END -->`;
   html = html.replace(bgRe, `$1$2${bedHtml}`);
 

@@ -37,7 +37,9 @@ const caps = flat.map((l, i) => ({ i, f0: l.film0, f1: l.film1, out: 0 }));
 for (let i = 0; i < caps.length; i++) {
   const next = caps[i + 1];
   const lim = next ? next.f0 - 0.12 : 1e9;
-  caps[i].out = Math.min(caps[i].f1 + 0.28, lim);
+  const words = (flat[i].cap.match(/[A-Za-z0-9'\u2019]+/g) || []).length;
+  const floorOut = caps[i].f0 - 0.12 + Math.max(2.2, words * 0.30);
+  caps[i].out = Math.min(Math.max(caps[i].f1 + 0.28, floorOut), lim);
   if (caps[i].out < caps[i].f0 + 0.4) caps[i].out = caps[i].f0 + 0.4;
 }
 
