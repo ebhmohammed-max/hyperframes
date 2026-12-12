@@ -35,7 +35,7 @@ const css = `    ${FONTS.serifTa}
     .e-sq { position: absolute; width: 26px; height: 26px; background: rgba(140,154,85,0.3); }
     .e-sq.e-dug { background: ${K.gold}; }
     .e-big { position: absolute; top: 566px; font: 700 31px/1.6 "NK Serif Tamil", serif; color: ${K.sand}; white-space: nowrap; text-align: center; opacity: 0; text-shadow: 0 2px 16px rgba(0,0,0,0.95), 0 0 10px rgba(0,0,0,0.9); }
-    #e-b0 { left: 160px; width: 400px; } #e-b1 { left: 600px; width: 400px; } #e-b2 { left: 1040px; width: 720px; color: ${K.gold}; }
+    #e-b0 { left: 160px; width: 400px; } #e-b1 { left: 600px; width: 400px; } #e-b2 { left: 1120px; width: 560px; color: ${K.gold}; white-space: normal; text-wrap: balance; line-height: 1.45; } /* a long sentence: two lines under the grid */
     #e-l3 { position: absolute; left: ${X0}px; top: 752px; width: 1480px; font: 600 32px/1.6 "NK Sans Tamil", sans-serif; color: ${K.sand}; white-space: nowrap; opacity: 0; }
     #e-sub { position: absolute; left: ${X0}px; top: 812px; width: 370px; height: 96px; opacity: 0; }
     .e-face { position: absolute; left: 0; top: 0; width: 370px; height: 96px; border-radius: 48px; display: flex; align-items: center; justify-content: center; gap: 16px; }

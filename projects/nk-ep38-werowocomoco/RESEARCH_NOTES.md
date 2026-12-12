@@ -71,3 +71,23 @@ some dates and sizes; the film ties each date to its ditch or post and uses the 
 - The burial of a child found at the site: the film shows and tells no burial.
 - The exact words of Lynn Ripley and of Chief William Miles: no page with their words was read, so the film reports the
   owners' condition and the chief's reservation without quotation.
+
+## Tree Hill Farm, second check (12 Dec 2026, after N18 was recorded)
+
+Longer search extracts of six reports, none a full page:
+
+- Preservation Virginia, press release of 19 May 2026: "Powhatan's Birthplace, Henrico County. Threatened by a 2,700-home
+  development … Six Virginia Indian Tribes have united to save the site."
+- Richmond Times-Dispatch, 12 Dec 2007: the board approved 2,770 homes on 531 acres; Stephen Adkins, chief of the
+  Chickahominy, praised the developers ("an opportunity to tell our story"); the report says "the possible birthplace".
+- Henrico Citizen, 22 May 2026: 523.8 acres; in 2007 the plan "had earned the endorsement of … Native American tribes";
+  "initial archaeological work uncovered tens of thousands of artifacts" (as told by the Southern Environmental Law Center);
+  the site "believed to have been" the birthplace.
+- VPM, 17 June 2026; SELC, 20 July 2026: approved in 2007, before federal recognition; up to 2,770 units.
+- Richmond BizSense, 30 July 2026: a 6.5-acre commemorative site in the 2007 conditions; the six tribes named (Pamunkey,
+  Chickahominy, Chickahominy Eastern Division, Mattaponi, Upper Mattaponi, Rappahannock); their aim is to stop the development.
+- WTVR, 7 Aug 2026: the developer now plans 2,300 homes and says 325 acres stay open; the Pamunkey chief: "This place must
+  be sheltered from development."
+
+What N18 says stands. Not said in the film, to be said in the description: "believed to be" the birthplace; the developer's
+figure of 2,300 homes and its answer (open space, a commemorative site, meetings offered).

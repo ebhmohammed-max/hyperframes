@@ -38,9 +38,26 @@ people", 20–30 minutes. Form: one trench read from the top down, four layers (
   `EP38_works_src_1.zip`, `EP38_N01.mp4`, `EP38_N02.mp4`.
 - `../SERIES_LOG.md` row 38 added; PR #1 retitled "…EP11–EP38".
 
+## Turn 2 (12 Dec 2026)
+
+- **Narration N11–N18 and END recorded** (`voice-02`): 70.7, 78.6, 67.7, 62.2, 88.3, 52.3, 91.2, 75.9 s and 10.4 s.
+  Aligned: 47 lines, none flagged. **The whole narration is recorded: 18 clips, 22 min 57 s of voice. The script is frozen.**
+  Zip on Drive (`EP38_narration_N11-N18_END.zip`).
+- **Pictures 013, 014, 015, 017, 019, 020, 024, 025, 026 generated, and 008 generated again** (no building now; flat
+  river land with pines). Looked at on one sheet: no face, no writing. 017: the fort on the bank is drawn round, not
+  three-sided, and is small in the frame. On Drive: `EP38_B02_images_013-026.zip`, `EP38_B90_images_008-008.zip`
+  (the corrected 008; unpacked last, so it replaces the one in B01).
+- Plates of N03 and N11–N18 and the end card looked at on stills. Corrected: the third caption of the end card ran off
+  the frame (now two lines); the foot line of the drawn plate in N12 sat too close to its legend; the "95%" card of N18
+  now leaves before the closing sentence. Plates that end before their line ends (`until`) show empty on the stills
+  sheet, which samples the end of a line: N14 line 1, N17 lines 0, 1, 3, N18 line 1 are to be looked at on rendered frames.
+- **N18 checked again** against longer extracts of six reports on Tree Hill Farm (`RESEARCH_NOTES.md`, last section):
+  the spoken figures hold. Two points go into the description (`FACT_SHEET.md`, row N18).
+- Renders started: N03, N04, N05, and N02 again (with the new 008). `EP38_N02.mp4` on Drive is the old render: out of date.
+
 ## Next
 
-1. Record N11–N18 and END; zip to Drive; align N11–N18; `$PY tools/endjson.py`; `node film/end.mjs`.
-2. Pictures 013–015, 017, 019, 020, 024–031, 034–036, 038–045, 047, 049, 051–064 (41 to generate, ten a turn).
-3. After alignment: stills of every plate of N11–N18 (`$PY tools/stills.py N11 … N18 --E38T`), the drawn plate of N12 first.
-4. Render clip by clip as their pictures arrive, upload each to Drive, join, `PUBLISH.md`.
+1. Pictures left to generate (32): 027–031, 034–036, 038–045, 047, 049, 051–064. Ten a turn; prompts in `shots/prompts.json`.
+2. Render each clip when its pictures exist (`node film/gen.mjs <clip>`, `bash tools/render.sh <clips>`), look at frames
+   (`bash tools/frames.sh`), upload to Drive. The end card (`film/END/`) is ready to render.
+3. `bash tools/join.sh`, upload the film, `PUBLISH.md` (model: `../nk-ep37-leonardo/PUBLISH.md`).

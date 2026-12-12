@@ -44,10 +44,10 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-dda { left: 60px; } .fx-ddb { left: 740px; }
     .fx-dd svg { position: absolute; left: 150px; top: 0; width: 300px; height: 400px; overflow: visible; }
     .fx-ddl { position: absolute; left: 0; top: 408px; width: 600px; text-align: center; font: 600 36px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; color: ${K.ink}; white-space: nowrap; }
-    .fx-ddg { position: absolute; left: 0; width: 600px; text-align: center; font: 500 28px/1.5 "NK Sans Tamil", sans-serif; white-space: nowrap; opacity: 0; }
+    .fx-ddg { position: absolute; left: 0; width: 600px; text-align: center; font: 500 30px/1.5 "NK Sans Tamil", sans-serif; white-space: nowrap; opacity: 0; }
     .fx-ddg.s { top: 466px; color: ${K.ochre}; } .fx-ddg.c { top: 510px; color: ${K.dim}; }
     .fx-ddv { position: absolute; left: 699px; top: 110px; width: 3px; height: 300px; background: ${K.red}; transform-origin: 50% 0%; }
-    .fx-ddf { position: absolute; left: 0; top: 626px; width: 1400px; text-align: center; font: 500 23px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; opacity: 0; }`;
+    .fx-ddf { position: absolute; left: 0; top: 644px; width: 1400px; text-align: center; font: 500 23px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; opacity: 0; }`;
   let html = "", js = "", n = 0;
   const audio = [], spans = [];
   // U(w, i): when sentence i of the line begins (i may carry a fraction: 2.5 = the middle of sentence 2). The sentences are those of the spoken
