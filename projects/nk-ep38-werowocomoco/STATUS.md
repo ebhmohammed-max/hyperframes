@@ -30,9 +30,12 @@ people", 20–30 minutes. Form: one trench read from the top down, four layers (
 - Plates for N15–N18 written too (48 of 106 lines carry a plate); a drawn plate for N12 (`dd` in `film/fx.mjs`): the mark
   of the 1608 map beside the plan of the ditches, the found part solid, the expected curve dashed, marked "not to scale".
   The plates of N11–N18 are not tested on a frame: that needs the recorded voice.
-- Renders: TITLE (9 s) and **N01 (91.7 s, −16.4 LUFS, peak −1.7 dB) done, ten frames looked at, on Drive.** N02 running.
+- Renders: TITLE (9 s) and **N01 (91.7 s, −16.4 LUFS, peak −1.7 dB) done, ten frames looked at, on Drive.** **N02 (84.1 s, −16.4 LUFS, peak −1.5 dB) done, nine frames looked at, on Drive.**
+- **Fault seen in N02:** picture 008 (the woman walking the field edge) has a stone farmhouse behind her that looks
+  English, not Virginian, and it is on screen for about 30 s. To do: generate 008 again (a white wooden farmhouse far off,
+  or none), then render N02 again. 011 (the drawer of finds): two people's hands hold the drawer; acceptable.
 - On Drive (folder `EP38_Werowocomoco`): `EP38_narration_N01-N10.zip`, `EP38_B01_images_001-012.zip`,
-  `EP38_works_src_1.zip`, `EP38_N01.mp4`.
+  `EP38_works_src_1.zip`, `EP38_N01.mp4`, `EP38_N02.mp4`.
 - `../SERIES_LOG.md` row 38 added; PR #1 retitled "…EP11–EP38".
 
 ## Next
