@@ -27,12 +27,17 @@ people", 20–30 minutes. Form: one trench read from the top down, four layers (
 - Plates written for N01–N14 (`script/fx_table.mjs`); stills of the cards and plates of N01, N02, N04–N07, N10 looked at.
   Two faults found and corrected: the long title of layer 2 ran off the card (now two lines); a label of the "5 against 0"
   plate in N07 ran off the frame (shortened).
-- Renders: TITLE (9 s) done; N01 and N02 started.
+- Plates for N15–N18 written too (48 of 106 lines carry a plate); a drawn plate for N12 (`dd` in `film/fx.mjs`): the mark
+  of the 1608 map beside the plan of the ditches, the found part solid, the expected curve dashed, marked "not to scale".
+  The plates of N11–N18 are not tested on a frame: that needs the recorded voice.
+- Renders: TITLE (9 s) and **N01 (91.7 s, −16.4 LUFS, peak −1.7 dB) done, ten frames looked at, on Drive.** N02 running.
+- On Drive (folder `EP38_Werowocomoco`): `EP38_narration_N01-N10.zip`, `EP38_B01_images_001-012.zip`,
+  `EP38_works_src_1.zip`, `EP38_N01.mp4`.
 - `../SERIES_LOG.md` row 38 added; PR #1 retitled "…EP11–EP38".
 
 ## Next
 
 1. Record N11–N18 and END; zip to Drive; align N11–N18; `$PY tools/endjson.py`; `node film/end.mjs`.
 2. Pictures 013–015, 017, 019, 020, 024–031, 034–036, 038–045, 047, 049, 051–064 (41 to generate, ten a turn).
-3. Plates for N15–N18; a drawn plate for N12 (the D of the map beside the plan of the ditches: found straight, expected curved).
+3. After alignment: stills of every plate of N11–N18 (`$PY tools/stills.py N11 … N18 --E38T`), the drawn plate of N12 first.
 4. Render clip by clip as their pictures arrive, upload each to Drive, join, `PUBLISH.md`.
