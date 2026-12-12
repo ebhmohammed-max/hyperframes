@@ -1,7 +1,7 @@
 # AU001 STATUS (rebuilt every turn — Anawarana playbook §18)
 
-**State:** **MASTER DELIVERED — VIDEO LINK LIVE (2026-12-12)** — render (236.4 MB, 360.000000 s) → playbook gates ALL PASS → `hyperframes check` ALL GREEN → Drive split parts (md5 read back) → **Supabase delivery per user directive:** 6 sha256-verified storage objects + public streaming endpoint **`https://ecwlydlmrplgoedfbnlu.supabase.co/functions/v1/video-au001`** (Range/seek supported; spot hexes byte-identical to local master). Quality untouched — no re-encode anywhere. See `docs/REASSEMBLY.md`.
-**Next:** boundary-spanning Range retest (pg_net DNS transient) → commit/push → milestone note → wait for "Let's move on to the next" (Two-Question Protocol §22). Optional leftovers: s7-12 still, stills_plan.md.
+**State:** **MASTER DELIVERED — SINGLE DRIVE FILE, md5 VERIFIED (2026-12-12)** — playbook gates ALL PASS → `hyperframes check` ALL GREEN → **user directed Google Drive (not Supabase)** → resumable upload streamed via edge function → `AU001_The_Last_Letter_from_Ugarit_MASTER.mp4` id `1wbvH60tL17cNZEyc_tORKdyGLgeeSUaE`, size 247,856,278, **md5 read back `97d14046462314b6e922fc86f6e56dca` = local master** → transport parts trashed. Link + evidence: `docs/REASSEMBLY.md`. Supabase = transport only; its6 staging objects pending cleanup (connector unavailable post-delivery).
+**Next:** commit/push → milestone note with the Drive link → wait for "Let's move on to the next" (Two-Question Protocol §22). Pending: Supabase bucket `au001` cleanup when connector recovers; optional s7-12 still, stills_plan.md.
 
 ## Rebuild recipe (post-reset, verified)
 ```bash

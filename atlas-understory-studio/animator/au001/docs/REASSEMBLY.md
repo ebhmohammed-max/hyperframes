@@ -1,56 +1,23 @@
-# AU001 — MASTER FILE DELIVERY (Supabase link + split relay)
+# AU001 — MASTER FILE DELIVERY (Google Drive, single file)
 
-## PRIMARY: single video link (Supabase, full quality) [VERIFIED 2026-12-12]
+## PRIMARY: full-quality master on Google Drive [VERIFIED 2026-12-12]
 
-**Watch/stream:** `https://ecwlydlmrplgoedfbnlu.supabase.co/functions/v1/video-au001`
+**Video link:** https://drive.google.com/file/d/1wbvH60tL17cNZEyc_tORKdyGLgeeSUaE/view
 
-- One endpoint, HTTP Range support (206 + Content-Range, seeking works), `Content-Type: video/mp4`.
-- Backed by 6 storage objects in bucket `au001` (`parts/AU001_MASTER.mp4.p0..p5`) because the
-  Supabase free-plan tenant file-size cap blocks any single object ≥ this file (TUS create → 413).
-- **Integrity (all verified):** every object sha256-checked at upload against local splits;
-  endpoint `?verify=1` returned spot hexes at offsets 0 / 123928128 / 247856262 — byte-identical
-  to the local master; `Range: bytes=0-15` → 206, `Content-Range: bytes 0-15/247856278`.
-- Master md5 `97d14046462314b6e922fc86f6e56dca`, sha256 `f20a6301355a7920aef303af83c9ab3f53bf028508ca25b849cd09d144d2b8bf` — quality untouched, no re-encode anywhere in the path.
+- File: `AU001_The_Last_Letter_from_Ugarit_MASTER.mp4` (folder `11_Rendered_Videos`)
+- Drive file id: `1wbvH60tL17cNZEyc_tORKdyGLgeeSUaE`
+- size: **247,856,278 bytes** (236.4 MiB) · 360.000000 s · h264 1920×1080p30 · aac 48 kHz stereo
+- **md5 read back from Drive: `97d14046462314b6e922fc86f6e56dca` — byte-identical to the gated local master** (sha256 `f20a6301355a7920aef303af83c9ab3f53bf028508ca25b849cd09d144d2b8bf`)
+- Quality untouched — no re-encode anywhere in the path; transport only.
 
-Object map (bucket `au001`, Supabase project `ecwlydlmrplgoedfbnlu`):
+### How it got there (transport only, playbook §16 spirit)
+1. Playbook gates passed on the local render (bottom of this file).
+2. Single-shot upload blocked (100 MB connector cap) → byte-lossless 3-part split parked on Drive (each md5 read back and matched).
+3. User directed: Google Drive, not Supabase. A Drive resumable session was initiated by the Drive connector; a Supabase edge function streamed the bytes as 256 KiB chunks (`X-Goog-Upload-Offset/Command/Total-Size` protocol, resume-capable) into that session; finalize returned the file; **md5 read back from Drive matched the master**; the 3 transport parts were then trashed (recoverable).
+4. Supabase was transport only — not the delivery (see note below).
 
-| object | size | sha256 (verified at upload) |
-|---|---|---|
-| p0 | 41943040 | `0431996d14cad88dc66be23b4617df76f4398c230bf2703db6a334f4500ce06a` |
-| p1 | 41943040 | `babf86555ace1115ba2d603084d77ff4a94a5314ebc353319c288bfac9d3e252` |
-| p2 | 41943040 | `4a7f26a27dba1b9c25a30ba110033d37b80a483785ac4981baffc7dd94099a45` |
-| p3 | 41943040 | `2ce643d5f9235c0128e92c433d81acde091c4cbb9fb9caf6e2ad2261a2a91d8d` |
-| p4 | 41943040 | `b643d9a71dabb68376b88299184c5d4872b2a15350bbcf623e527447ade94846` |
-| p5 | 38141078 | `d1681678bc7cae953f46b8e209dce7f528da6e6b9d983e7e7d75d97068674ebd` |
-
-Edge functions (project `ecwlydlmrplgoedfbnlu`): `video-au001` (public stream endpoint,
-verify_jwt=false), `relay-au001` (Drive→storage assembler, verify_jwt=true, invoked via pg_net).
-
-## BACKUP: byte-lossless split on Google Drive (reassembly)
-
-The full-quality master (`AU001_The_Last_Letter_from_Ugarit`, 360.000000 s, 1920×1080p30,
-h264+aac) is **236.4 MB**, above the 100 MB single-file transport limit of this pipeline.
-Per the Anawarana Production Playbook §16 (">100 MB delivery via split + relay"), it is
-stored on Google Drive as **3 byte-lossless parts** (no re-encode, quality untouched).
-
-## Parts (folder: `11_Rendered_Videos`)
-
-| Drive file | file id | size | md5 |
-|---|---|---|---|
-| `AU001_MASTER.mp4.part0` | `1No3QuuT5nhz-FzQ_SVXCJowT9ejfaBG1` | 83,886,080 | `85a84a22e6152f88d1dd8eed617ad2da` |
-| `AU001_MASTER.mp4.part1` | `16B04a__7pSJXK2-ktATsyvYR54zEpend` | 83,886,080 | `c3bdc08399563c3ed577d0083553a321` |
-| `AU001_MASTER.mp4.part2` | `10UtUtUCDE0E4KWsss4bWGwGheOq8Ur9q` | 80,084,118 | `fd5a23e87c6c49ba571dbd8a9dfd5e57` |
-
-All three md5 values were **read back from Drive after upload** and match the local parts.
-
-## Reassemble (any machine)
-
-```sh
-# download the three parts into one folder, then:
-cat AU001_MASTER.mp4.part0 AU001_MASTER.mp4.part1 AU001_MASTER.mp4.part2 > AU001_MASTER.mp4
-md5sum AU001_MASTER.mp4
-# expected: 97d14046462314b6e922fc86f6e56dca
-```
+### Supabase note (per user directive)
+Supabase is NOT the delivery target. The 6 staging objects in bucket `au001` (project `ecwlydlmrplgoedfbnlu`) are marked for deletion via `drive-send-au001 {"cleanup":true}`; the Supabase connector went unavailable immediately after delivery and cleanup is pending its recovery. Nothing on the Drive file depends on them.
 
 ## Master QC gates (all PASS, 2026-12-12) [VERIFIED]
 
