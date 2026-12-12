@@ -1,16 +1,67 @@
 #!/usr/bin/env python3
-"""imgderive.py — a new 1920x1080 still from a crop of an existing one (no generation budget spent).
-   PYTHONPATH=/tmp/pylibs python3 tools/imgderive.py shared/img/src.jpg shared/img/dst.jpg cx cy zoom
-   cx, cy = fractional centre of the crop (0-1); zoom 1.0 = whole frame … 2.2 = a tight detail."""
+"""Derive extra stills from an existing one — a new shot without a generation call.
+
+The generator is capped at 10 images per turn; a detail of a still already in the film (the hands,
+the rope, the stones) is a different shot to the eye and costs nothing. Crops around a fractional
+centre (0-1, 0-1) with a zoom of 1.0-2.2, then resizes to 1920x1080 with the same sharpening as
+`imgnorm.py`.
+
+  python3 tools/imgderive.py shared/img/n05-01.jpg shared/img/n05-04.jpg 0.32 0.61 1.7
+  python3 tools/imgderive.py --all            # derive two details from every still
+"""
+from __future__ import annotations
+
 import sys
+from pathlib import Path
+
 from PIL import Image, ImageFilter
-src, dst, cx, cy, zoom = sys.argv[1], sys.argv[2], float(sys.argv[3]), float(sys.argv[4]), float(sys.argv[5])
+
+ROOT = Path(__file__).resolve().parent.parent
+IMG = ROOT / "shared" / "img"
 W, H = 1920, 1080
-im = Image.open(src).convert("RGB"); w, h = im.size
-cw, ch = w / zoom, h / zoom
-if cw / ch > W / H: ch = cw * H / W
-else: cw = ch * W / H
-x0 = min(max(cx * w - cw / 2, 0), w - cw); y0 = min(max(cy * h - ch / 2, 0), h - ch)
-crop = im.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.LANCZOS)
-crop = crop.filter(ImageFilter.UnsharpMask(radius=1.2, percent=55, threshold=3))
-crop.save(dst, quality=92, optimize=True); print(dst, "<-", src, "zoom", zoom)
+
+# (fractional centre x, y, zoom) — read as "camera moves in on this part of the frame"
+RECIPES = [
+    (0.30, 0.62, 1.65),
+    (0.68, 0.38, 1.95),
+]
+
+
+def derive(src: Path, dst: Path, cx: float, cy: float, zoom: float) -> None:
+    im = Image.open(src).convert("RGB")
+    ow, oh = im.size
+    cw, ch = int(ow / zoom), int(oh / zoom)
+    x0 = max(0, min(ow - cw, int(cx * ow - cw / 2)))
+    y0 = max(0, min(oh - ch, int(cy * oh - ch / 2)))
+    im = im.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, H), Image.LANCZOS)
+    im = im.filter(ImageFilter.UnsharpMask(radius=2.0, percent=55, threshold=2))
+    im.save(dst, "JPEG", quality=92, optimize=True, progressive=True)
+
+
+def main(argv: list[str]) -> int:
+    if "--all" in argv:
+        files = sorted(IMG.glob("n*-??.jpg"))
+        made = 0
+        for f in files:
+            stem, idx = f.stem.rsplit("-", 1)
+            base = int(idx)
+            for k, (cx, cy, zoom) in enumerate(RECIPES, start=1):
+                dst = IMG / f"{stem}-{base + 20 + k:02d}.jpg"
+                if dst.exists():
+                    continue
+                derive(f, dst, cx, cy, zoom)
+                print(f"DERIVED {dst.name} <- {f.name} @{cx},{cy} x{zoom}")
+                made += 1
+        print(f"DERIVE {made} stills")
+        return 0
+    if len(argv) < 5:
+        print(__doc__)
+        return 1
+    src, dst = Path(argv[0]), Path(argv[1])
+    derive(src, dst, float(argv[2]), float(argv[3]), float(argv[4]))
+    print(f"DERIVED {dst.name} <- {src.name}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv[1:]))

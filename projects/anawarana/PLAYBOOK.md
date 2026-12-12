@@ -290,8 +290,10 @@ Verify: `. /tmp/hfenv.sh && hyperframes --version && ffmpeg -version | head -1 &
 && /tmp/chromium --headless --no-sandbox --dump-dom about:blank | head -1`.
 Observed 2026-12-08: hyperframes 0.10.29, Chromium 158.0.8127.0, ffmpeg n9.0.2, ffprobe 4.0.2-static,
 numpy 2.4.6, PIL 13.0.0. The VK_ICD json (`/tmp/vk_swiftshader_icd.json`) is written by
-`@sparticuz/chromium` when it unpacks — check it exists after the bootstrap; if not, write
-`{"file_format_version":"1.0.0","ICD":{"library_path":"/tmp/libvk_swiftshader.so","api_version":"1.2.0"}}`.
+`@sparticuz/chromium` when it unpacks — check it exists after the bootstrap; if not, write exactly
+`{"file_format_version": "1.0.0", "ICD": {"library_path": "./libvk_swiftshader.so", "api_version": "1.0.5"}}`
+(relative `library_path`, `api_version` **1.0.5** — this is what the unpacked file contains on
+2026-12-08; an absolute path with `1.2.0` is accepted by the loader but is not what the library ships).
 
 Facts that cost time:
 - hyperframes 0.10 serves assets over HTTP and does **not follow symlinks** → every composition
