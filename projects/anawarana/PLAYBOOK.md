@@ -251,28 +251,47 @@ Run: `. /tmp/hfenv.sh && python3 script/align.py` → `narration/align.json`, `n
 
 No sudo, no apt. Everything under `/tmp`, wired by one env file.
 
+Run the one idempotent script instead of typing the steps (the steps below are what it does; ~2 min):
+
+```bash
+bash projects/anawarana/tools/bootstrap.sh     # prints BOOTSTRAP-DONE
+. /tmp/hfenv.sh                                # in EVERY later build/render command
+```
+
+What it does, in order (keep these exact details — each one was a failure once):
 ```bash
 mkdir -p /tmp/hf && cd /tmp/hf && npm init -y >/dev/null
 npm i hyperframes@0.10.29 @sparticuz/chromium puppeteer-core ffprobe-static
-pip install --target /tmp/pylibs numpy pillow imageio-ffmpeg brotli
-# Chromium binary + its shared libs (libnss3/libnspr4 are missing in the sandbox image)
-node -e "const c=require('@sparticuz/chromium');(async()=>{require('fs').writeFileSync('/tmp/chromium.br',await c.executablePath?Buffer.from([]):Buffer.from([])))()" 2>/dev/null
-# simpler: let the package unpack itself once, then copy the binary and the al2023 libs it ships:
-node -e "const c=require('@sparticuz/chromium');c.executablePath().then(p=>{require('fs').copyFileSync(p,'/tmp/chromium');require('fs').chmodSync('/tmp/chromium',0o755)})"
-# the libs: @sparticuz/chromium ships al2023.tar.br (or similar) → unpack to /tmp/al2023/lib
+python3 -m pip install --target /tmp/pylibs numpy pillow imageio-ffmpeg brotli
+# Chromium binary. NOTE: @sparticuz/chromium >= 158 exports `.default` — `c.executablePath()`
+# without `.default` throws "executablePath is not a function" (the old recipe is obsolete).
+node -e 'const c=require("@sparticuz/chromium").default;const fs=require("fs");
+(async()=>{fs.copyFileSync(await c.executablePath(),"/tmp/chromium");fs.chmodSync("/tmp/chromium",0o755)})()'
+# Shared libs (libnss3, libnspr4, libatk … are missing from the sandbox image). The package ships
+# them brotli-compressed as bin/al2023.tar.br — inflate with node zlib, then untar:
+node -e 'const z=require("zlib"),f=require("fs");f.writeFileSync("/tmp/al2023.tar",
+  z.brotliDecompressSync(f.readFileSync("/tmp/hf/node_modules/@sparticuz/chromium/bin/al2023.tar.br")))'
+mkdir -p /tmp/al2023libs && tar -xf /tmp/al2023.tar -C /tmp/al2023libs   # libs land in /tmp/al2023libs/lib
+# ffmpeg: imageio-ffmpeg's binary has a versioned name (ffmpeg-linux-x86_64-v9.0.2) and is NOT on
+# PATH as `ffmpeg` — symlink it. ffprobe comes from ffprobe-static (a static 4.0.2 build).
+mkdir -p /tmp/hfbin
+ln -sf /tmp/pylibs/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-* /tmp/hfbin/ffmpeg
+ln -sf /tmp/hf/node_modules/ffprobe-static/bin/linux/x64/ffprobe /tmp/hfbin/ffprobe
 cat > /tmp/hfenv.sh <<'SH'
-export PATH=/tmp/hf/node_modules/.bin:/tmp/pylibs/imageio_ffmpeg/binaries:$PATH
+export PATH=/tmp/hf/node_modules/.bin:/tmp/hfbin:$PATH
 export PYTHONPATH=/tmp/pylibs
 export CHROME_PATH=/tmp/chromium
 export PUPPETEER_EXECUTABLE_PATH=/tmp/chromium
-export LD_LIBRARY_PATH=/tmp/al2023/lib:/tmp
+export LD_LIBRARY_PATH=/tmp/al2023libs/lib:/tmp
 export VK_ICD_FILENAMES=/tmp/vk_swiftshader_icd.json   # swiftshader for WebGL; create the json once
 SH
 ```
 Verify: `. /tmp/hfenv.sh && hyperframes --version && ffmpeg -version | head -1 && ffprobe -version | head -1
 && /tmp/chromium --headless --no-sandbox --dump-dom about:blank | head -1`.
-`ffmpeg` comes from `imageio-ffmpeg` (its binary directory is on PATH); if `ffmpeg` is not found,
-use `python3 -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())"` and symlink it.
+Observed 2026-12-08: hyperframes 0.10.29, Chromium 158.0.8127.0, ffmpeg n9.0.2, ffprobe 4.0.2-static,
+numpy 2.4.6, PIL 13.0.0. The VK_ICD json (`/tmp/vk_swiftshader_icd.json`) is written by
+`@sparticuz/chromium` when it unpacks — check it exists after the bootstrap; if not, write
+`{"file_format_version":"1.0.0","ICD":{"library_path":"/tmp/libvk_swiftshader.so","api_version":"1.2.0"}}`.
 
 Facts that cost time:
 - hyperframes 0.10 serves assets over HTTP and does **not follow symlinks** → every composition
