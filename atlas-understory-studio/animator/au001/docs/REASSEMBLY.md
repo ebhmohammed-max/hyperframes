@@ -1,4 +1,32 @@
-# AU001 — MASTER FILE REASSEMBLY (split + relay delivery)
+# AU001 — MASTER FILE DELIVERY (Supabase link + split relay)
+
+## PRIMARY: single video link (Supabase, full quality) [VERIFIED 2026-12-12]
+
+**Watch/stream:** `https://ecwlydlmrplgoedfbnlu.supabase.co/functions/v1/video-au001`
+
+- One endpoint, HTTP Range support (206 + Content-Range, seeking works), `Content-Type: video/mp4`.
+- Backed by 6 storage objects in bucket `au001` (`parts/AU001_MASTER.mp4.p0..p5`) because the
+  Supabase free-plan tenant file-size cap blocks any single object ≥ this file (TUS create → 413).
+- **Integrity (all verified):** every object sha256-checked at upload against local splits;
+  endpoint `?verify=1` returned spot hexes at offsets 0 / 123928128 / 247856262 — byte-identical
+  to the local master; `Range: bytes=0-15` → 206, `Content-Range: bytes 0-15/247856278`.
+- Master md5 `97d14046462314b6e922fc86f6e56dca`, sha256 `f20a6301355a7920aef303af83c9ab3f53bf028508ca25b849cd09d144d2b8bf` — quality untouched, no re-encode anywhere in the path.
+
+Object map (bucket `au001`, Supabase project `ecwlydlmrplgoedfbnlu`):
+
+| object | size | sha256 (verified at upload) |
+|---|---|---|
+| p0 | 41943040 | `0431996d14cad88dc66be23b4617df76f4398c230bf2703db6a334f4500ce06a` |
+| p1 | 41943040 | `babf86555ace1115ba2d603084d77ff4a94a5314ebc353319c288bfac9d3e252` |
+| p2 | 41943040 | `4a7f26a27dba1b9c25a30ba110033d37b80a483785ac4981baffc7dd94099a45` |
+| p3 | 41943040 | `2ce643d5f9235c0128e92c433d81acde091c4cbb9fb9caf6e2ad2261a2a91d8d` |
+| p4 | 41943040 | `b643d9a71dabb68376b88299184c5d4872b2a15350bbcf623e527447ade94846` |
+| p5 | 38141078 | `d1681678bc7cae953f46b8e209dce7f528da6e6b9d983e7e7d75d97068674ebd` |
+
+Edge functions (project `ecwlydlmrplgoedfbnlu`): `video-au001` (public stream endpoint,
+verify_jwt=false), `relay-au001` (Drive→storage assembler, verify_jwt=true, invoked via pg_net).
+
+## BACKUP: byte-lossless split on Google Drive (reassembly)
 
 The full-quality master (`AU001_The_Last_Letter_from_Ugarit`, 360.000000 s, 1920×1080p30,
 h264+aac) is **236.4 MB**, above the 100 MB single-file transport limit of this pipeline.

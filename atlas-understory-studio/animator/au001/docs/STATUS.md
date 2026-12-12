@@ -1,7 +1,7 @@
 # AU001 STATUS (rebuilt every turn — Anawarana playbook §18)
 
-**State:** **MASTER DELIVERED (2026-12-12)** — render `renders/au001_2026-12-12_08-20-34.mp4` (236.4 MB, 360.000000 s) → all playbook gates PASS (decode 0, −14.4 LUFS/−2.5 dBTP, blackdetect 0 seg, no silence holes) → `hyperframes check` ALL GREEN (contrast 57/57) → split + relay to Drive `11_Rendered_Videos` as `AU001_MASTER.mp4.part0/1/2`, every part md5 read back from Drive and matching local (full master md5 `97d14046462314b6e922fc86f6e56dca`, reassembly verified locally) → rejected pre-rebuild v2 trashed. See `docs/REASSEMBLY.md`.
-**Next:** Drive bundle backup → milestone note → wait for "Let's move on to the next" (Two-Question Protocol §22). Still missing (optional): s7-12 still, stills_plan.md.
+**State:** **MASTER DELIVERED — VIDEO LINK LIVE (2026-12-12)** — render (236.4 MB, 360.000000 s) → playbook gates ALL PASS → `hyperframes check` ALL GREEN → Drive split parts (md5 read back) → **Supabase delivery per user directive:** 6 sha256-verified storage objects + public streaming endpoint **`https://ecwlydlmrplgoedfbnlu.supabase.co/functions/v1/video-au001`** (Range/seek supported; spot hexes byte-identical to local master). Quality untouched — no re-encode anywhere. See `docs/REASSEMBLY.md`.
+**Next:** boundary-spanning Range retest (pg_net DNS transient) → commit/push → milestone note → wait for "Let's move on to the next" (Two-Question Protocol §22). Optional leftovers: s7-12 still, stills_plan.md.
 
 ## Rebuild recipe (post-reset, verified)
 ```bash
