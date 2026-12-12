@@ -53,7 +53,14 @@ people", 20–30 minutes. Form: one trench read from the top down, four layers (
   sheet, which samples the end of a line: N14 line 1, N17 lines 0, 1, 3, N18 line 1 are to be looked at on rendered frames.
 - **N18 checked again** against longer extracts of six reports on Tree Hill Farm (`RESEARCH_NOTES.md`, last section):
   the spoken figures hold. Two points go into the description (`FACT_SHEET.md`, row N18).
-- Renders started: N03, N04, N05, and N02 again (with the new 008). `EP38_N02.mp4` on Drive is the old render: out of date.
+- **Rendered, frames looked at, on Drive: N02 again (with the new 008), N03, N04, N05 and the end card.** Each clip
+  −16.4 LUFS, peak −1.5 to −1.6 dB (the end card −16.0); the join sets the film's loudness. Drive names: `EP38_N01.mp4`,
+  `EP38_N02_v2.mp4` (**`EP38_N02.mp4` is the old render with the wrong picture: out of date**), `EP38_N03.mp4`,
+  `EP38_N04.mp4`, `EP38_N05.mp4`, `EP38_TITLE_END.zip` (title and end card).
+- Seen on the frames of N03: picture 012 (a man in a coat and cap seen from behind at a pier, standing for the call to
+  the state archaeologist) is on screen about 30 s and its harbour and houses look like New England, not the York River.
+  To do: generate 012 again without buildings (as was done for 008), then render N03 again.
+- **Seven of the twenty parts of the film are rendered: title, N01–N05, end card (7 min 41 s of about 24 min).**
 
 ## Next
 
