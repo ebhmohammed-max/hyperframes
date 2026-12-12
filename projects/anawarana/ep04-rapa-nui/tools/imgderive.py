@@ -44,9 +44,11 @@ def main(argv: list[str]) -> int:
         made = 0
         for f in files:
             stem, idx = f.stem.rsplit("-", 1)
+            if idx.startswith("d"):
+                continue                      # never derive from a derived still
             base = int(idx)
             for k, (cx, cy, zoom) in enumerate(RECIPES, start=1):
-                dst = IMG / f"{stem}-{base + 20 + k:02d}.jpg"
+                dst = IMG / f"{stem}-d{base}{k}.jpg"
                 if dst.exists():
                     continue
                 derive(f, dst, cx, cy, zoom)
