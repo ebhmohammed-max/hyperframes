@@ -1,7 +1,7 @@
 # AU001 STATUS (rebuilt every turn — Anawarana playbook §18)
 
-**State:** imagery pass COMPLETE (72/72 stills, beds in 9 scenes) · caption/alignment layer restored · lint 0/0 · mix 360.000 s.
-**Next:** FACT/STATUS/PUBLISH/SERIES docs (this) → full render `--quality looks --crf 18` → gates → Drive supersede → fresh bundle.
+**State:** **MASTER DELIVERED (2026-12-12)** — render `renders/au001_2026-12-12_08-20-34.mp4` (236.4 MB, 360.000000 s) → all playbook gates PASS (decode 0, −14.4 LUFS/−2.5 dBTP, blackdetect 0 seg, no silence holes) → `hyperframes check` ALL GREEN (contrast 57/57) → split + relay to Drive `11_Rendered_Videos` as `AU001_MASTER.mp4.part0/1/2`, every part md5 read back from Drive and matching local (full master md5 `97d14046462314b6e922fc86f6e56dca`, reassembly verified locally) → rejected pre-rebuild v2 trashed. See `docs/REASSEMBLY.md`.
+**Next:** Drive bundle backup → milestone note → wait for "Let's move on to the next" (Two-Question Protocol §22). Still missing (optional): s7-12 still, stills_plan.md.
 
 ## Rebuild recipe (post-reset, verified)
 ```bash

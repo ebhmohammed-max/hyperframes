@@ -206,3 +206,6 @@ __pycache__/
 google_drive/
 .au_scratch/
 .hf-transaction*
+
+# split-relay delivery artifacts (re-derivable from the render; see docs/REASSEMBLY.md)
+AU001_MASTER_part*
