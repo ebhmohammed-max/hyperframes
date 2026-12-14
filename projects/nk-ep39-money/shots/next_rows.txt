@@ -1,15 +1,5 @@
 # EP39: rows planned for pictures 021–050, NOT yet in shots.txt (nothing reads this file). Each turn: move the next ten rows, in
 # this order, to the end of shots/shots.txt, run python3 shots/expand.py, generate, then delete them here.
-N11|0|atm_queue|S|a short queue of people seen from behind waiting at a cash machine booth on a town street in the evening, the booth lit from inside, its front plain with no signs
-N11|1|festival_market|S|a street market at night before a festival in Tamil Nadu: strings of small lights, heaps of flower garlands and clay lamps on stalls, a crowd seen from behind and far away
-N11|2|tea_stall_phone|H|at a roadside tea stall, a hand holding a smartphone seen from behind so that only its plain back shows, held out towards the counter, the hand of the tea seller passing a glass of tea
-N12|0|govt_block|P|a long generic government office building of red sandstone with a colonnade and wide lawns, seen from far away in morning haze, with no flag, no emblem and no lettering, a few people small on the path
-N12|1|accounts_office|P|a government accounts office of the 1980s in India: rows of wooden desks, tall stacks of plain files tied with string, typewriters, ceiling fans, light through high windows, nobody there
-N12|3|bolted_door|X|a heavy old wooden double door of an office, closed, a brass bolt slid shut across it, a thin line of light under the door, plain plaster walls
-N13|0|empty_shelves|P|a small grocery shop in a southern African town with almost empty shelves, only a few plain tins and bottles left, a shopkeeper seen from behind looking at the shelves
-N13|1|wheelbarrow_paper|S|on a dusty market street in southern Africa, a wheelbarrow piled with banded bricks of {NOTE} standing beside a table with a single loaf of bread, a figure seen from behind
-N13|2|trampled_slips|X|{NOTE} scattered and trampled on a dry dirt road, the wind lifting a few of them, late afternoon light
-N14|0|statute_book|X|a thick bound statute book with a completely blank dark green cover and a red ribbon marker lying on the green leather top of a parliament desk, a brass lamp beside it
 N14|1|door_ajar|X|a heavy old wooden double door of an office standing slightly ajar, its brass bolt drawn back, a narrow blade of bright light falling through the gap onto a stone floor
 N15|1|workshop_busy|S|a small tailoring workshop busy at work: four women in cotton saris seen from behind at sewing machines, one large new industrial machine among them, finished garments hanging on a rail, daylight
 N15|2|last_instalment|H|the hand of a woman with glass bangles handing a small plain closed passbook with a blank cover across a bank counter, the hand of an officer in a white shirt sleeve closing a plain cardboard file

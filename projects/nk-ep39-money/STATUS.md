@@ -16,6 +16,23 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Doub
 - Pictures 001–010 generated (clips N01, N02), sheet looked at: no writing, no note design, no face.
 - Row 39 added to `../SERIES_LOG.md`.
 
+## Turn 3 (14 Dec 2026)
+
+- Pictures 021–030 (N07–N10) generated and looked at on the sheet. Nothing that can be read, no clear face. Kept with a note:
+  022 has an empty yellow signboard band on one building, 023 blurred notices behind the counter, 027 a vendor's face in deep
+  shadow, 025 is a modern glass boardroom.
+- The planned row `N10|2|port_containers` was dropped: the film has **49 pictures**, not 50.
+- `script/fx_table.mjs`: a `REUSE` table at the end names, for lines without a picture of their own, which earlier pictures
+  they show. Filled for N07–N18.
+- `film/fx.mjs`: a label of a number pair now shrinks by itself to fit its half of the screen (the build stops if it would
+  fall under 27 px); an entry struck out in an account is less faint and its strike is thicker.
+- Stills of N07–N10 looked at (`_sheet_E39SB1`, `_sheet_E39SB2`), two faults mended (a pair label ran off the edge in N07;
+  struck-out entries too faint in N08 and N10).
+- Rendered, frames looked at, uploaded: N07–N10 (77.9, 58.2, 65.1, 87.2 s). With the earlier parts: 799 s of the film.
+- Rows 31–40 (N11–N14) moved into `shots/shots.txt`; their prompts are in `shots/prompts.json`. **Not generated yet**: the
+  limit of ten pictures a turn was used for 021–030. Row 38 (`wheelbarrow_paper`) was changed from look S to P, because
+  look S says "present-day India" and the scene is in southern Africa.
+
 ## Turn 2 (14 Dec 2026)
 
 - Narration complete: N11–N18 and END recorded (`voice-02`). All 18 clips aligned: 92 lines, none flagged. Voice total 1,361 s
@@ -43,12 +60,13 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Doub
 
 ## Next
 
-1. `script/fx_table.mjs` holds plates for all 18 clips (76 of 92 lines); thin them out if the pictures are seen too little.
-2. Pictures for N07–N18, ten a turn: the 30 rows are planned in `shots/next_rows.txt` (move ten at a time to the end of
-   `shots/shots.txt`). Then `reuse` entries in `script/fx_table.mjs` for lines without a picture of their own.
-3. Render N07–N18 (one queue at a time: `bash tools/render.sh N07 N08 …` as a background process), look at frames of each
-   (`bash tools/frames.sh <clip> <sheet> <times>`), upload each part, add its id to `tools/clip_ids.tsv`.
-4. Join, relay upload, `PUBLISH.md` (read `YOUTUBE_POLICY.md` 13.2 onwards and 14 first), confirm series log row 39.
+1. Generate pictures 031–040 from `shots/prompts.json` → `google_drive/ep39_pics/raw/031.jpg`…, `tools/batch.py 4 31 40`,
+   `bash tools/restore.sh`, look at the sheet, upload the zip.
+2. `node film/gen.mjs N11 N12 N13`, stills, render, frames, upload. (N14 needs picture 041, `door_ajar`.)
+3. Move the last nine rows of `shots/next_rows.txt` to `shots/shots.txt`, `python3 shots/expand.py`, pictures 041–049,
+   `tools/batch.py 5 41 49`; then N14–N18 the same way.
+4. Join (`bash tools/join.sh`), relay upload, `PUBLISH.md` (read `YOUTUBE_POLICY.md` 13.2 onwards and 14 first), confirm
+   series log row 39.
 
 ## After a wipe
 
@@ -72,4 +90,5 @@ Folder `EP39_Money`, id `1p8NvpZbi_EqqIlmmiGqG8OB2Jbq8doWP`.
 | `EP39_B01_images_001-010.zip` | `1J2-KWPYTQZiQMD4HIm2HwXCLb1UzUcE0` | 1,498,239 |
 | `EP39_narration_N11-N18_END.zip` | `1WDSKynCf9he4Sec9kHY9X41gu4mSBp34` | 4,960,961 |
 | `EP39_B02_images_011-020.zip` | `13xC-Fr6a6K_rj8zKS4CtYUC41aS7xH6E` | 1,810,304 |
-| film parts `EP39_TITLE.mp4`, `EP39_END.mp4`, `EP39_N01.mp4`–`EP39_N06.mp4` | see `tools/clip_ids.tsv` | |
+| `EP39_B03_images_021-030.zip` | `1CwXe5s7FTxZrLwvXMrRIjCLZWw-NNY-8` | 1,887,978 |
+| film parts `EP39_TITLE.mp4`, `EP39_END.mp4`, `EP39_N01.mp4`–`EP39_N10.mp4` | see `tools/clip_ids.tsv` | |

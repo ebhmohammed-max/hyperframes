@@ -298,5 +298,105 @@
   "look": "X",
   "file": "EP39_030_N10q01_bond_papers.jpg",
   "prompt": "A stack of thick cream-coloured certificates with completely blank faces tied with a red ribbon, lying on the green baize of an old desk beside a brass paperweight. A still life: the things alone, a single source of soft light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no digits, no readable text on any paper, sign, screen, banknote or coin, no watermark text, no logos, no brand names, no portraits printed on money, no recognisable banknote design of any country, no recognisable portrait of any real person, no flags, no nudity, no blood, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 31,
+  "clip": "N11",
+  "q": 0,
+  "k": 0,
+  "name": "atm_queue",
+  "look": "S",
+  "file": "EP39_031_N11q00_atm_queue.jpg",
+  "prompt": "A short queue of people seen from behind waiting at a cash machine booth on a town street in the evening, the booth lit from inside, its front plain with no signs. A scene of everyday life in present-day India; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no digits, no readable text on any paper, sign, screen, banknote or coin, no watermark text, no logos, no brand names, no portraits printed on money, no recognisable banknote design of any country, no recognisable portrait of any real person, no flags, no nudity, no blood, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 32,
+  "clip": "N11",
+  "q": 1,
+  "k": 0,
+  "name": "festival_market",
+  "look": "S",
+  "file": "EP39_032_N11q01_festival_market.jpg",
+  "prompt": "A street market at night before a festival in Tamil Nadu: strings of small lights, heaps of flower garlands and clay lamps on stalls, a crowd seen from behind and far away. A scene of everyday life in present-day India; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly, nobody recognisable. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no digits, no readable text on any paper, sign, screen, banknote or coin, no watermark text, no logos, no brand names, no portraits printed on money, no recognisable banknote design of any country, no recognisable portrait of any real person, no flags, no nudity, no blood, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 33,
+  "clip": "N11",
+  "q": 2,
+  "k": 0,
+  "name": "tea_stall_phone",
+  "look": "H",
+  "file": "EP39_033_N11q02_tea_stall_phone.jpg",
+  "prompt": "At a roadside tea stall, a hand holding a smartphone seen from behind so that only its plain back shows, held out towards the counter, the hand of the tea seller passing a glass of tea. Only hands and sleeves in the frame, no face and no head, soft light, shallow depth of field. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no digits, no readable text on any paper, sign, screen, banknote or coin, no watermark text, no logos, no brand names, no portraits printed on money, no recognisable banknote design of any country, no recognisable portrait of any real person, no flags, no nudity, no blood, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 34,
+  "clip": "N12",
+  "q": 0,
+  "k": 0,
+  "name": "govt_block",
+  "look": "P",
+  "file": "EP39_034_N12q00_govt_block.jpg",
+  "prompt": "A long generic government office building of red sandstone with a colonnade and wide lawns, seen from far away in morning haze, with no flag, no emblem and no lettering, a few people small on the path. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no digits, no readable text on any paper, sign, screen, banknote or coin, no watermark text, no logos, no brand names, no portraits printed on money, no recognisable banknote design of any country, no recognisable portrait of any real person, no flags, no nudity, no blood, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 35,
+  "clip": "N12",
+  "q": 1,
+  "k": 0,
+  "name": "accounts_office",
+  "look": "P",
+  "file": "EP39_035_N12q01_accounts_office.jpg",
+  "prompt": "A government accounts office of the 1980s in India: rows of wooden desks, tall stacks of plain files tied with string, typewriters, ceiling fans, light through high windows, nobody there. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no digits, no readable text on any paper, sign, screen, banknote or coin, no watermark text, no logos, no brand names, no portraits printed on money, no recognisable banknote design of any country, no recognisable portrait of any real person, no flags, no nudity, no blood, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 36,
+  "clip": "N12",
+  "q": 3,
+  "k": 0,
+  "name": "bolted_door",
+  "look": "X",
+  "file": "EP39_036_N12q03_bolted_door.jpg",
+  "prompt": "A heavy old wooden double door of an office, closed, a brass bolt slid shut across it, a thin line of light under the door, plain plaster walls. A still life: the things alone, a single source of soft light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no digits, no readable text on any paper, sign, screen, banknote or coin, no watermark text, no logos, no brand names, no portraits printed on money, no recognisable banknote design of any country, no recognisable portrait of any real person, no flags, no nudity, no blood, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 37,
+  "clip": "N13",
+  "q": 0,
+  "k": 0,
+  "name": "empty_shelves",
+  "look": "P",
+  "file": "EP39_037_N13q00_empty_shelves.jpg",
+  "prompt": "A small grocery shop in a southern African town with almost empty shelves, only a few plain tins and bottles left, a shopkeeper seen from behind looking at the shelves. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no digits, no readable text on any paper, sign, screen, banknote or coin, no watermark text, no logos, no brand names, no portraits printed on money, no recognisable banknote design of any country, no recognisable portrait of any real person, no flags, no nudity, no blood, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 38,
+  "clip": "N13",
+  "q": 1,
+  "k": 0,
+  "name": "wheelbarrow_paper",
+  "look": "P",
+  "file": "EP39_038_N13q01_wheelbarrow_paper.jpg",
+  "prompt": "On a dusty market street in southern Africa, a wheelbarrow piled with banded bricks of plain blank banknote-sized slips of pale lilac and grey-green security paper with no printing at all on them, completely blank surfaces standing beside a table with a single loaf of bread, a figure seen from behind. The place itself in clear natural light, people only small and far away, nobody close to the camera, no face shown. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no digits, no readable text on any paper, sign, screen, banknote or coin, no watermark text, no logos, no brand names, no portraits printed on money, no recognisable banknote design of any country, no recognisable portrait of any real person, no flags, no nudity, no blood, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 39,
+  "clip": "N13",
+  "q": 2,
+  "k": 0,
+  "name": "trampled_slips",
+  "look": "X",
+  "file": "EP39_039_N13q02_trampled_slips.jpg",
+  "prompt": "Plain blank banknote-sized slips of pale lilac and grey-green security paper with no printing at all on them, completely blank surfaces scattered and trampled on a dry dirt road, the wind lifting a few of them, late afternoon light. A still life: the things alone, a single source of soft light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no digits, no readable text on any paper, sign, screen, banknote or coin, no watermark text, no logos, no brand names, no portraits printed on money, no recognisable banknote design of any country, no recognisable portrait of any real person, no flags, no nudity, no blood, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 40,
+  "clip": "N14",
+  "q": 0,
+  "k": 0,
+  "name": "statute_book",
+  "look": "X",
+  "file": "EP39_040_N14q00_statute_book.jpg",
+  "prompt": "A thick bound statute book with a completely blank dark green cover and a red ribbon marker lying on the green leather top of a parliament desk, a brass lamp beside it. A still life: the things alone, a single source of soft light, deep shadows, fine detail, every paper blank or turned away, nothing that can be read, no faces. Cinematic colour still from a documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no numbers, no digits, no readable text on any paper, sign, screen, banknote or coin, no watermark text, no logos, no brand names, no portraits printed on money, no recognisable banknote design of any country, no recognisable portrait of any real person, no flags, no nudity, no blood, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
  }
 ]
