@@ -1,11 +1,1 @@
-# EP39: rows planned for pictures 021–050, NOT yet in shots.txt (nothing reads this file). Each turn: move the next ten rows, in
-# this order, to the end of shots/shots.txt, run python3 shots/expand.py, generate, then delete them here.
-N14|1|door_ajar|X|a heavy old wooden double door of an office standing slightly ajar, its brass bolt drawn back, a narrow blade of bright light falling through the gap onto a stone floor
-N15|1|workshop_busy|S|a small tailoring workshop busy at work: four women in cotton saris seen from behind at sewing machines, one large new industrial machine among them, finished garments hanging on a rail, daylight
-N15|2|last_instalment|H|the hand of a woman with glass bangles handing a small plain closed passbook with a blank cover across a bank counter, the hand of an officer in a white shirt sleeve closing a plain cardboard file
-N15|5|city_dusk|P|a large Indian city seen from a hill at dusk: thousands of windows and street lights coming on, streaks of traffic, the sky still orange at the horizon
-N16|0|shredded_paper|X|a heap of finely shredded lilac and grey-green paper strips on a steel table and beside it a few compressed bricks made of the same shredded paper
-N16|1|branch_queue|S|a long queue of people in everyday clothes seen from behind, waiting outside an ordinary bank branch with a plain front and no signboard, on a cool early morning in an Indian town
-N17|0|three_ledgers|X|three old cloth-bound account ledgers lying open side by side on a long teak table, all their ruled pages empty, one brass desk lamp lighting them
-N18|0|alpine_ballot|P|a small square in a Swiss mountain village: a plain wooden ballot box on a table in front of an old town hall, snow peaks behind, a few people small and far away
-N18|3|phone_and_slip|X|on a dark wooden table a smartphone with a completely dark blank screen lying beside one slip of plain blank pale lilac paper the size of a banknote, soft window light
+# EP39: all 49 picture rows are now in shots/shots.txt; nothing is left to move.
