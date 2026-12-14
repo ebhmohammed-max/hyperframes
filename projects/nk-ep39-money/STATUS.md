@@ -16,6 +16,23 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Doub
 - Pictures 001–010 generated (clips N01, N02), sheet looked at: no writing, no note design, no face.
 - Row 39 added to `../SERIES_LOG.md`.
 
+## Turn 4 (14 Dec 2026)
+
+- Pictures 031–040 (N11–N14) generated and looked at on the sheet and enlarged. Kept with a note: 031 blurred shop signs at
+  the left edge, passers-by with dark faces; 032 a woman at a stall in profile, small; 038 and 039 slips with a faint printed
+  pattern, nothing legible.
+- All 49 picture rows are now in `shots/shots.txt` (041–049 not generated yet: ten pictures a turn).
+- **A timing fault found and mended (`film/fx.mjs`, function `U`).** A row or figure on a plate comes in at "sentence n" of
+  its line. That time was estimated from the share of letters over the whole line; in 36 of 223 places it was 0.6 to 2.2 s
+  off, mostly early. Seen in N13: the plate left the screen as the voice said its last row. The time is now the measured
+  start of that sentence (`narration/align.json`, `un`), the same the captions use. `tools/utimes.py` lists the places.
+  Clips whose times changed: N02, N03, N05, N08, N09, N10 (already rendered and uploaded) and N11–N14, N18.
+  N01, N04, N06, N07 did not change.
+- Rendered with the new times, frames looked at, uploaded: N13 (`EP39_N13_v2.mp4`; the first `EP39_N13.mp4` is out of date),
+  N12, N11. Rendered again with the new times: see `tools/clip_ids.tsv` (rows ending `_v2` are the valid ones).
+- `PUBLISH.md` drafted (film file, chapter times and pictures 041–049 still to fill).
+- `tools/ftimes.py <clip>`: the times to look at for a clip. `tools/chapters.py` now prints "கணக்கு n · title".
+
 ## Turn 3 (14 Dec 2026)
 
 - Pictures 021–030 (N07–N10) generated and looked at on the sheet. Nothing that can be read, no clear face. Kept with a note:
@@ -60,12 +77,11 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Doub
 
 ## Next
 
-1. Generate pictures 031–040 from `shots/prompts.json` → `google_drive/ep39_pics/raw/031.jpg`…, `tools/batch.py 4 31 40`,
+1. Pictures 041–049 from `shots/prompts.json` → `google_drive/ep39_pics/raw/041.jpg`…, `tools/batch.py 5 41 49`,
    `bash tools/restore.sh`, look at the sheet, upload the zip.
-2. `node film/gen.mjs N11 N12 N13`, stills, render, frames, upload. (N14 needs picture 041, `door_ajar`.)
-3. Move the last nine rows of `shots/next_rows.txt` to `shots/shots.txt`, `python3 shots/expand.py`, pictures 041–049,
-   `tools/batch.py 5 41 49`; then N14–N18 the same way.
-4. Join (`bash tools/join.sh`), relay upload, `PUBLISH.md` (read `YOUTUBE_POLICY.md` 13.2 onwards and 14 first), confirm
+2. `node film/gen.mjs N14 N15 N16 N17 N18`, stills, render, frames (`tools/ftimes.py`), upload.
+3. Any clip of N02, N03, N05, N08, N09, N10 without a valid `_v2` row in `tools/clip_ids.tsv`: render again and upload.
+4. Download every valid part into `out/renders/<clip>.mp4`, `bash tools/join.sh`, relay upload, fill `PUBLISH.md`, confirm
    series log row 39.
 
 ## After a wipe
@@ -91,4 +107,5 @@ Folder `EP39_Money`, id `1p8NvpZbi_EqqIlmmiGqG8OB2Jbq8doWP`.
 | `EP39_narration_N11-N18_END.zip` | `1WDSKynCf9he4Sec9kHY9X41gu4mSBp34` | 4,960,961 |
 | `EP39_B02_images_011-020.zip` | `13xC-Fr6a6K_rj8zKS4CtYUC41aS7xH6E` | 1,810,304 |
 | `EP39_B03_images_021-030.zip` | `1CwXe5s7FTxZrLwvXMrRIjCLZWw-NNY-8` | 1,887,978 |
-| film parts `EP39_TITLE.mp4`, `EP39_END.mp4`, `EP39_N01.mp4`–`EP39_N10.mp4` | see `tools/clip_ids.tsv` | |
+| `EP39_B04_images_031-040.zip` | `1nO4C8V97f1vP9dKvEyAVazJstFfOjHvY` | 1,759,288 |
+| film parts `EP39_<part>.mp4` | see `tools/clip_ids.tsv` (a row ending `_v2` replaces the row without it) | |
