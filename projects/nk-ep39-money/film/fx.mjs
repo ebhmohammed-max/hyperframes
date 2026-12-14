@@ -49,9 +49,10 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-ace { position: absolute; width: 660px; text-align: center; font-weight: 600; font-family: "NK Serif Tamil", "NK Oswald", serif; line-height: 1.5; white-space: nowrap; opacity: 0; }
     .fx-ace.a { left: 0; } .fx-ace.b { left: 740px; }
     .fx-act { position: relative; display: inline-block; color: ${K.ink}; }
+    .fx-acw { display: block; font-style: normal; }
     .fx-acn { display: block; font: 600 1.55em/1.2 "NK Oswald", "NK Sans Tamil", sans-serif; padding-bottom: 8px; }
     .fx-ace.a .fx-acn { color: ${K.mint}; } .fx-ace.b .fx-acn { color: ${K.blue}; }
-    .fx-acx { position: absolute; left: -10px; right: -10px; top: 52%; height: 4px; background: ${K.red}; transform-origin: 0% 50%; }
+    .fx-acx { position: absolute; left: -10px; right: -10px; top: 52%; height: 5px; background: ${K.red}; transform-origin: 0% 50%; }
     .fx-acf { position: absolute; left: 0; width: 1400px; text-align: center; font: 600 36px/1.5 "NK Sans Tamil", sans-serif; color: rgba(241,236,221,0.86); white-space: nowrap; opacity: 0; }`;
   let html = "", js = "", n = 0;
   const audio = [], spans = [];
@@ -101,10 +102,11 @@ ${d.rows.map(([t, , cls = ""], k) => `        <div id="${id}-w${k}" class="fx-ro
     if (fx.pair) {
       const bl = (t) => [...t.replace(/[\u0BBE-\u0BCD\u0BD7]/g, "")].length; // letters that take width: Tamil vowel signs and the pulli ride on their consonant
       const pn = Math.max(bl(fx.pair.a[0]), bl(fx.pair.b[0])), pf = Math.min(150, Math.floor(620 / (0.8 * pn))); // both numbers the same size, each inside its 640 px half
+      const lf = (t) => { const f = Math.min(36, Math.floor(620 / (0.66 * bl(t)))); if (f < 27) throw new Error(`${cid} line ${w.q}: pair label too long: ${t}`); return f; }; // a label stays inside its 640 px half
       const p = fx.pair, ta = Math.max(a0 + 0.3, U(w, p.at[0]) - 0.05), tb = Math.max(ta + 0.5, U(w, p.at[1]) - 0.05);
       blk(id, a0, a1, `      <div id="${id}-p" class="fx-pair">${p.k ? `<div id="${id}-k" class="fx-pk">${esc(p.k)}</div>` : ""}
-        <div id="${id}-a" class="fx-pa"><div class="fx-pn" style="font-size: ${pf}px">${esc(p.a[0])}</div><div class="fx-pl">${esc(p.a[1])}</div></div><div id="${id}-v" class="fx-pv"></div>
-        <div id="${id}-b" class="fx-pb"><div class="fx-pn" style="font-size: ${pf}px">${esc(p.b[0])}</div><div class="fx-pl">${esc(p.b[1])}</div></div>
+        <div id="${id}-a" class="fx-pa"><div class="fx-pn" style="font-size: ${pf}px">${esc(p.a[0])}</div><div class="fx-pl" style="font-size: ${lf(p.a[1])}px">${esc(p.a[1])}</div></div><div id="${id}-v" class="fx-pv"></div>
+        <div id="${id}-b" class="fx-pb"><div class="fx-pn" style="font-size: ${pf}px">${esc(p.b[0])}</div><div class="fx-pl" style="font-size: ${lf(p.b[1])}px">${esc(p.b[1])}</div></div>
       </div>`, 2);
       js += (p.k ? fin(`#${id}-k`, a0 + 0.15) : "") + fin(`#${id}-a`, ta, "y: 16|y: 0") + `      tl.fromTo("#${id}-v", { scaleY: 0 }, { scaleY: 1, duration: 0.4, ease: "expo.out" }, ${r(tb - 0.2)});\n` + fin(`#${id}-b`, tb, "y: 16|y: 0") + fout(`#${id}-p`, a1);
       snd("pop", ta, 0.08); snd("pop", tb, 0.1);
@@ -117,7 +119,7 @@ ${d.rows.map(([t, , cls = ""], k) => `        <div id="${id}-w${k}" class="fx-ro
       const mx = Math.max(...[...A, ...B].flatMap(([t]) => t.split("|").map((x) => [...x].length))); if (mx > 27) throw new Error(`${cid} line ${w.q}: an entry of ${mx} letters (limit 27)`);
       const two = [...A, ...B].some(([t]) => t.includes("|")), fs = Math.max(32, Math.min(two ? 44 : 52, Math.floor(640 / (0.73 * mx)))), RH = two ? 158 : 108;
       const tm = (at, k) => Math.min(a1 - 1.0, Math.max(a0 + 0.9 + k * 0.2, at != null ? U(w, at) - 0.05 : 0));
-      const ent = (rows, s) => rows.map(([t, , xat], k) => `        <div id="${id}-${s}${k}" class="fx-ace ${s}" style="top: ${150 + k * RH}px; font-size: ${fs}px"><span id="${id}-${s}${k}t" class="fx-act">${esc(t.split("|")[0])}${t.includes("|") ? `<b class="fx-acn">${esc(t.split("|")[1])}</b>` : ""}${xat != null ? (t.includes("|") ? `<i id="${id}-${s}${k}x" class="fx-acx" style="top: 22%"></i><i id="${id}-${s}${k}y" class="fx-acx" style="top: 67%"></i>` : `<i id="${id}-${s}${k}x" class="fx-acx"></i>`) : ""}</span></div>`).join("\n");
+      const ent = (rows, s) => rows.map(([t, , xat], k) => `        <div id="${id}-${s}${k}" class="fx-ace ${s}" style="top: ${150 + k * RH}px; font-size: ${fs}px"><span class="fx-act"><em id="${id}-${s}${k}t" class="fx-acw">${esc(t.split("|")[0])}${t.includes("|") ? `<b class="fx-acn">${esc(t.split("|")[1])}</b>` : ""}</em>${xat != null ? (t.includes("|") ? `<i id="${id}-${s}${k}x" class="fx-acx" style="top: 22%"></i><i id="${id}-${s}${k}y" class="fx-acx" style="top: 67%"></i>` : `<i id="${id}-${s}${k}x" class="fx-acx"></i>`) : ""}</span></div>`).join("\n");
       blk(id, a0, a1, `      <div id="${id}-p" class="fx-ac" style="top: ${150 + (3 - Math.max(A.length, B.length, 1)) * (two ? 22 : 40)}px"><div id="${id}-k" class="fx-ack">${esc(c.k)}</div><div id="${id}-h" class="fx-ach"></div><div id="${id}-v" class="fx-acv" style="height: ${92 + Math.max(A.length, B.length, 1) * RH}px"></div>
         <div id="${id}-la" class="fx-acl a">சொத்துப் பக்கம்</div><div id="${id}-lb" class="fx-acl b">கடன் பக்கம்</div>
 ${ent(A, "a")}
@@ -132,7 +134,7 @@ ${ent(B, "b")}${c.foot ? `\n        <div id="${id}-f" class="fx-acf" style="top:
         if (xat != null) { // struck out: the red line is drawn across the entry (across both of its lines) and the entry goes pale
           const tx = Math.min(a1 - 0.8, Math.max(t + 0.8, U(w, xat) - 0.05)); lastT = Math.max(lastT, tx);
           js += `      tl.fromTo("#${id}-${s}${k}x, #${id}-${s}${k}y", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "power2.out" }, ${r(tx)});
-      tl.to("#${id}-${s}${k}t", { opacity: 0.45, duration: 0.35, ease: "power1.out" }, ${r(tx)});\n`;
+      tl.to("#${id}-${s}${k}t", { opacity: 0.55, duration: 0.35, ease: "power1.out" }, ${r(tx)});\n`;
           snd("pop", tx, 0.08);
         }
       });

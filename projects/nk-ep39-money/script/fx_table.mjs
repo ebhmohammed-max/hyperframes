@@ -2,7 +2,7 @@
 // Rule: every word on a plate is said by the voice in that line (numbers in digits, verbs in the written form). A plate adds no fact.
 // `reuse` = pictures of other lines shown under this line (names from shots/shots.txt).
 const BOE = "Bank of England · Quarterly Bulletin 2014 Q1 · Money creation in the modern economy";
-export default {
+const T = {
   N01: {
     1: { pair: { k: "ரிசர்வ் வங்கி வெளியிட்ட கணக்கு · 2026 நவம்பர் கடைசி · ரூபாய்", a: ["339", "லட்சம் கோடி · மொத்தப் பணம்"], b: ["43", "லட்சம் கோடி · நோட்டு, நாணயம்"], at: [1, 3] } },
     2: { pair: { k: "நூறு ரூபாயில்", a: ["13", "அச்சடித்த பணம்"], b: ["87", "வங்கிக் கணினியில் ஒரு எண்"], at: [0, 1] } },
@@ -49,7 +49,7 @@ export default {
     1: { doc: { k: "ரிசர்வ் வங்கியில் வங்கிகளின் கணக்கு", rows: [["இரண்டு வங்கிக்கும் ரிசர்வ் வங்கியில் ஒரு கணக்கு", 3], ["அந்தக் கணக்கில் இருக்கும் பணத்தில்தான் கொடுக்க வேண்டும்", 4], ["அதற்குப் பெயர்: கையிருப்பு", 5, "hi"]], from: 3 } },
     2: { doc: { k: "கையிருப்பு", rows: [["வங்கியால் எழுதி உருவாக்க முடியாது", 0], ["உருவாக்க முடிந்தது ரிசர்வ் வங்கி மட்டும்", 1, "hi"]], until: 2 } },
     3: { doc: { k: "வைப்புத் தொகை", rows: [["கடன் கொடுக்க அது தேவை இல்லை", 3, "dim"], ["கொடுத்த கடனைத் தாங்க அது தேவை", 4, "hi"]], from: 3 } },
-    4: { pair: { k: "வைப்புத் தொகையில் · 2026 டிசம்பரில் இருக்கும் அளவு", a: ["100-க்கு 3", "ரிசர்வ் வங்கியில் ரொக்கமாக"], b: ["100-க்கு 18", "அரசுப் பத்திரம் போன்ற பாதுகாப்பான சொத்தில்"], at: [1, 2] } },
+    4: { pair: { k: "வைப்புத் தொகையில் · 2026 டிசம்பரில் இருக்கும் அளவு", a: ["100-க்கு 3", "ரிசர்வ் வங்கியில் ரொக்கமாக"], b: ["100-க்கு 18", "பாதுகாப்பான சொத்தில்"], at: [1, 2] } },
   },
   N08: {
     0: { acct: { k: "செல்வியின் வங்கி · செல்வி திருப்பித் தரவில்லை என்றால்", a: [["செல்வி தர வேண்டியது", 1, 2], ["₹10 லட்சம்", 1, 2]], b: [["முருகனுக்கும் மற்றவருக்கும்", 3], ["தர வேண்டிய பாக்கி அப்படியே", 3]], from: 1 } },
@@ -119,3 +119,13 @@ export default {
     3: { doc: { k: "இ-ரூபாய் போன்ற டிஜிட்டல் நோட்டு பெரிதாக வளர்ந்தால்", rows: [["வங்கிக் கணக்கிலிருந்து ரிசர்வ் வங்கியின் நேரடி வாக்குறுதிக்கு", 1.5], ["வங்கிகள் கடன் எழுதும் விதம் மாற வேண்டும்", 2], ["எவ்வளவு? நல்லதா, கெட்டதா? முடிவான பதில் இல்லை", 3, "hi"]], from: 1 } },
   },
 };
+
+// Pictures shown again under lines that have none of their own (N07 onwards; N01–N06 carry `reuse` in their entries above).
+const REUSE = {
+  N07: { 2: ["central_bank"], 4: ["branch_morning"] },
+  N08: { 2: ["ledger_open"] },
+  N09: { 0: ["two_branches"], 2: ["loan_desk", "sewing_unit"], 4: ["three_fences"] },
+  N10: { 2: ["gold_bars"], 3: ["vault_bundles"], 4: ["central_hall"] },
+};
+for (const [c, o] of Object.entries(REUSE)) for (const [q, names] of Object.entries(o)) (T[c] ??= {})[q] = { ...(T[c][q] || {}), reuse: names };
+export default T;

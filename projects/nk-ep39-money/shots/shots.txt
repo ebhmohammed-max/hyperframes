@@ -20,3 +20,13 @@ N05|0|classroom|P|an empty classroom of a government school in Tamil Nadu: rows 
 N05|1|journal_desk|X|a thick stapled quarterly journal with a completely plain blank grey-blue cover lying closed on a reading desk in a library, beside a pair of folded spectacles and a cup of tea, shelves of plain bound volumes out of focus behind
 N06|0|machine_delivery|S|two workmen seen from behind carrying a new industrial sewing machine wrapped in clear plastic and plain cardboard through the door of a small tailoring workshop, a small plain delivery van with no markings parked outside in the sun
 N06|1|market_street|P|a market street in a small Tamil Nadu town in late afternoon seen from a rooftop far above: vegetable stalls under plain coloured awnings, bicycles and two-wheelers, {PEOPLE}, the shop fronts plain with no signboards
+N07|0|three_fences|P|three weathered wooden fences standing one behind another across a dry grass field at dawn, mist between them, a dirt track running up to the first fence and stopping there
+N07|1|two_branches|P|two ordinary small bank branch buildings facing each other across a quiet street in a Tamil Nadu town, plain fronts with barred windows and no signboards, a few two-wheelers parked, {PEOPLE}
+N07|3|deposit_counter|H|the hands of a customer sliding a small neat stack of {NOTE} under the glass partition of a bank counter towards the waiting hands of a cashier in a shirt sleeve
+N08|0|closed_workshop|P|a small tailoring workshop closed and silent: the sewing machines covered with dust cloths, the shutters down, one shaft of light through a gap falling on an empty chair
+N08|1|boardroom|P|an empty boardroom of a bank: a long polished table, twelve chairs, closed plain folders at each place, tall windows with afternoon light, nobody there
+N08|3|signing_pen|H|the hand of a woman with glass bangles holding a pen just above a blank sheet of paper on a bank desk, about to sign, the hand of an officer in a white shirt sleeve holding the sheet steady
+N09|1|market_scale|S|a vegetable market in a Tamil Nadu town: a vendor's hands weighing tomatoes on an old balance scale with iron weights, baskets of vegetables, customers seen from behind
+N09|3|central_hall|P|a high hall inside {CENTRAL}: marble floor, tall columns, a long empty conference table with chairs under a row of windows, nobody there
+N10|0|central_dusk|P|{CENTRAL}, at dusk with its windows lit from inside, the street in front empty and wet after rain
+N10|1|bond_papers|X|a stack of thick cream-coloured certificates with completely blank faces tied with a red ribbon, lying on the green baize of an old desk beside a brass paperweight
