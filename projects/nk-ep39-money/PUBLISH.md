@@ -1,11 +1,10 @@
 # EP39 publish sheet
 
 **பணம் எப்படி உருவாகுது? · அச்சகத்தில் அல்ல · ஒரு கணக்குப் புத்தகத்தில்** (How is money created? · Not in the press · In a
-book of accounts) · நிலவன் கதைகள் · 1920×1080, 30 fps · about 23 min 50 s
+book of accounts) · நிலவன் கதைகள் · 1920×1080, 30 fps · 23 min 51 s
 
-> **State of this sheet (14 Dec 2026, Turn 4): a DRAFT.** The film is **not joined yet**. Fifteen of its twenty parts are
-> rendered; five (N14–N18) wait for the last nine pictures. Section 1 and the chapter times in section 3 are filled in when
-> the film is joined; everything marked `[TO FILL]` is still open. Sections 2, 4 and 5 already hold.
+> **State of this sheet (14 Dec 2026, Turn 5): the film is joined and on Drive.** Not done by anyone: watching it,
+> listening to it. Open before upload: your role in the description, and the doubts of section 4.
 
 Topic as given: "How is Money Created? – Everything You Need to Know", 20–30 minutes. The film answers with the Bank of
 England's account of 2014 (a bank creates a deposit when it lends) and sets it in India: the rupee, the Reserve Bank of
@@ -23,14 +22,26 @@ example of Selvi's loan from the day it is written to the day it is repaid.
 
 ## 1. The film file
 
-`[TO FILL when joined: Drive name and link, length, size, md5, picture, sound, loudness, which frames were looked at.]`
+| | |
+|---|---|
+| File | `EP39_Money_FULL_1080p.mp4` |
+| Drive | folder `EP39_Money`; https://drive.google.com/file/d/1WQY7huD2KqA_M_PX_SzLuBn1MPS6Dh4F/view |
+| Length | 23 min 51 s (1431.2 s) |
+| Size | 620,794,611 bytes (0.62 GB) |
+| md5 | `8aee473187b21e7dff36a12b2d580617` (the same on Drive as on the machine that made it) |
+| Picture | H.264, 1920×1080, 30 fps, about 3.3 Mbit/s; the picture of the parts is copied, not encoded again |
+| Sound | AAC, 48 kHz, stereo, about 192 kbit/s |
+| Loudness | −14.7 LUFS integrated, loudness range 3.4 LU, true peak −3.2 dBFS (measured on the joined file; one gain of +2.5 dB and a peak limiter for the whole film, the same as EP37 and EP38) |
+| Silence | none longer than 3 s except the last 3.1 s of the end card, which has no voice by design |
+| Looked at in the joined file | 14 still frames: the opening figures (0:30), a picture (0:55), the first balance sheet (1:30), all seven chapter cards, two pictures of the last chapter, the end card twice. Chapter cards sit at the times listed in section 3 |
 
 The film is 20 parts joined in the order N01, TITLE, N02 … N18, END with `tools/join.sh`. Each part is also on Drive in the
 folder `EP39_Money` as `EP39_<part>.mp4`; ids in `tools/clip_ids.tsv`. Where a part was rendered twice, the valid file ends
 `_v2` and the table says which file is out of date.
 
 **What was not done: nobody has watched any part or the film from beginning to end, and nobody has listened to the
-narration or to the joined sound.** Each rendered part was checked on six to twelve still frames only.
+narration or to the joined sound.** Each rendered part was checked on six to twelve still frames only. The joined film was checked on
+fourteen still frames, by its length, its md5 and its measured loudness.
 
 ## 2. Upload settings
 
@@ -65,7 +76,6 @@ for the viewer. Keep the description and the pinned comment the same way.
 இது ஒரு விளக்கப் படம்; பண ஆலோசனை இல்ல. ரெப்போ விகிதம், கையிருப்பு விகிதம், மொத்தப் பணம் மாதிரி எண்கள் 2026 நவம்பர், டிசம்பர் நிலவரம். அவை மாறும்.
 
 அத்தியாயங்கள்
-[TO FILL from tools/chapters.py after the join; estimated now:]
 0:00 தொடக்கம்: நூறில் பதிமூணு
 1:35 கணக்கு 1 · ஒரு நோட்டு
 4:35 கணக்கு 2 · ஒரு கடன்
@@ -176,6 +186,11 @@ its status for every line.
   - Selvi's story is told over hands and figures seen from behind; the same woman is not recognisable from one picture
     to the next.
   - The sound of each clip was levelled by measurement, not by ear.
+  - N17, last line ("a signature someone put in a bank branch"): the first render ended on the market street; it was
+    rendered again to end on the hand that signs (picture 028 of N08, used a second time). `EP39_N17_v2.mp4` is the valid
+    part and the one in the film.
+  - Plates were timed to the measured start of each sentence; a row can still come in a fraction of a second before or
+    after its word.
 - **Policy check** (`YOUTUBE_POLICY.md`, section 14): the form (six double entries), the opening (a claim: of a hundred
   rupees thirteen are printed) and the closing (an open dispute) differ from EP37 and EP38, and the row is in
   `SERIES_LOG.md`. No advice on money in the narrator's voice. No real person's face or voice. Nothing that reads as a
@@ -192,7 +207,7 @@ its status for every line.
 | Chapter cards | Line card; layer card | Account card: "கணக்கு n / 6", whose book it is, one entry on the asset side and one on the liability side, six boxes |
 | Pictures | Reproductions, generated scenes and plates | 49 generated scenes, no reproductions; the two-sided account drawn in code as the film's own picture (entries are written in and struck out as the voice says them), with lists, pairs of figures and three quotations |
 | Tags | Five; five | Five: law or rule (9 lines), what a central bank says (20), published number (10), recorded fact (17), our explanation (36) |
-| Length | 70 min 40 s; 23 min 59 s | about 23 min 50 s, as asked (20–30) |
+| Length | 70 min 40 s; 23 min 59 s | 23 min 51 s, as asked (20–30) |
 | New rule | Paper against ground in every layer | Asset side mint, liability side blue, everywhere; a plate shows only words the voice says; no advice |
 
 Same as before: the narration voice, generated stills with slow moves, captions at the bottom.

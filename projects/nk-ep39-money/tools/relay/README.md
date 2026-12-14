@@ -20,6 +20,9 @@ on 3 Dec 2026 in about four minutes; the EP23, EP24 and EP25 films went the same
 5. Check size and md5 with Drive `list_files` (`q`: `name = '…' and '<folder id>' in parents`; `fields`: `files(id,name,size,md5Checksum)`). Then clean up: `git reset --hard <sha before the pieces>`, `rm -rf relay_tmp`,
    `git push -f`, `delete_edge_function` (`project_ref`, `function_slug`), `git reflog expire --expire=now --all && git gc --prune=now`.
 
-EP39 (968 MB, ten pieces, two pushes of five, four `execute_query` calls, 12 Dec 2026): about three minutes, no 429. Every
+EP38 (968 MB, ten pieces, two pushes of five, four `execute_query` calls, 12 Dec 2026): about three minutes, no 429. Every
 connector tool takes its arguments inside `{"input": {…}}`; `initiate_resumable_upload` also wants `description: null` and
 `properties: null`. `list_files` answers with `md5_checksum`.
+
+EP39 (621 MB, seven pieces, two pushes of four and three, three `execute_query` calls, 14 Dec 2026): about three minutes,
+no 429; about 290 MB a call.

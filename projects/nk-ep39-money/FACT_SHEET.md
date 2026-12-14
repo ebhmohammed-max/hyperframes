@@ -72,8 +72,9 @@ N01–N10 are recorded and cannot change. N11–N18 are not recorded yet; a corr
 
 ## Doubts to settle before publishing
 
-1. The six **M** rows (note text, cost of a Rs 500 note, deposit insurance since 2020, Zimbabwe giving up its currency in 2009,
-   shredding of notes) were not looked up. Deposit insurance (N06) is already recorded.
+1. Three **M** rows were not looked up: the wording of the promise on a note (N02.0), the cost of printing a Rs 500 note
+   (N02.5), deposit insurance of Rs 5 lakh since 2020 (N06.3). All three are recorded in the voice. (Two more, Zimbabwe
+   giving up its currency in 2009 and the shredding of soiled notes, were looked up on 14 Dec 2026 and are now **S**.)
 2. The **S** figures of December 2026 (repo, CRR, SLR, reserves, UPI) came through newspapers. They are dated in the
    narration; if one is wrong, the caption can be corrected but the voice cannot (N07, N09, N10 are recorded).
 3. The Bank of England article was read in extracts, not as the whole PDF.

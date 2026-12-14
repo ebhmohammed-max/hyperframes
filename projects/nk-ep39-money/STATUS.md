@@ -16,6 +16,24 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Doub
 - Pictures 001–010 generated (clips N01, N02), sheet looked at: no writing, no note design, no face.
 - Row 39 added to `../SERIES_LOG.md`.
 
+## Turn 5 (14 Dec 2026) — film finished
+
+- Pictures 041–049 (N15–N18) generated, looked at on the sheet and enlarged, all kept. Notes: 043 blurred figures behind
+  the hands; 046 an invented queue (not a photograph of November 2016), three small men at the far end face the camera;
+  048 an invented Swiss square with a notice board whose lines cannot be read. Zip `EP39_B05_images_041-049.zip`.
+- N14–N18 generated, stills looked at before rendering (plates, struck-out entries, lists with figures). One label shortened
+  (N16 line 2: "நோட்டுகளின் மொத்த மதிப்பு").
+- Rendered, frames looked at inside the lines (`tools/ftimes.py`), uploaded: N18, N16, N15, N14, N17.
+  **N17 was rendered twice:** its last line speaks of a signature in a bank branch and the first render ended on the market
+  street; `script/fx_table.mjs` now ends it on `signing_pen`. Valid file `EP39_N17_v2.mp4`.
+- TITLE, END, N01, N04, N06, N07 downloaded from Drive (the machine had been wiped), all 20 parts joined with
+  `tools/join.sh`: **`EP39_Money_FULL_1080p.mp4`, 1431.2 s (23 min 51 s), 620,794,611 bytes,
+  md5 `8aee473187b21e7dff36a12b2d580617`, −14.7 LUFS, true peak −3.2 dBFS.** Fourteen frames of the joined file looked at.
+- Sent to Drive through the relay (seven pieces, two pushes, three calls; edge function `ep39-relay` made and deleted,
+  temporary commits removed). **Drive id `1WQY7huD2KqA_M_PX_SzLuBn1MPS6Dh4F`**, md5 on Drive the same.
+- `PUBLISH.md` filled; series log row 39 confirmed.
+- **Not done by anyone: watching the film, listening to it.**
+
 ## Turn 4 (14 Dec 2026)
 
 - Pictures 031–040 (N11–N14) generated and looked at on the sheet and enlarged. Kept with a note: 031 blurred shop signs at
@@ -79,11 +97,10 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Doub
 
 ## Next
 
-1. Pictures 041–049 from `shots/prompts.json` → `google_drive/ep39_pics/raw/041.jpg`…, `tools/batch.py 5 41 49`,
-   `bash tools/restore.sh`, look at the sheet, upload the zip.
-2. `node film/gen.mjs N14 N15 N16 N17 N18`, stills, render, frames (`tools/ftimes.py`), upload.
-3. Download every valid part (the `_v2` file where there is one) into `out/renders/<clip>.mp4`, `bash tools/join.sh`, relay upload, fill `PUBLISH.md`, confirm
-   series log row 39.
+Nothing is left to make. Before upload (yours): watch and listen once, write your role into the description, decide the
+doubts of `PUBLISH.md` section 4. If a part has to be made again: `node film/gen.mjs <part>`, `bash tools/render.sh <part>`,
+put every valid part (table `tools/clip_ids.tsv`) into `out/renders/<part>.mp4`, `bash tools/join.sh`, relay
+(`tools/relay/README.md`).
 
 ## After a wipe
 
@@ -109,4 +126,6 @@ Folder `EP39_Money`, id `1p8NvpZbi_EqqIlmmiGqG8OB2Jbq8doWP`.
 | `EP39_B02_images_011-020.zip` | `13xC-Fr6a6K_rj8zKS4CtYUC41aS7xH6E` | 1,810,304 |
 | `EP39_B03_images_021-030.zip` | `1CwXe5s7FTxZrLwvXMrRIjCLZWw-NNY-8` | 1,887,978 |
 | `EP39_B04_images_031-040.zip` | `1nO4C8V97f1vP9dKvEyAVazJstFfOjHvY` | 1,759,288 |
+| `EP39_B05_images_041-049.zip` | `1dRufwnjmOD9zEz3kTBsunVBXt1NFMH47` | 1,582,132 |
+| **`EP39_Money_FULL_1080p.mp4`** (the film) | `1WQY7huD2KqA_M_PX_SzLuBn1MPS6Dh4F` | 620,794,611 |
 | film parts `EP39_<part>.mp4` | see `tools/clip_ids.tsv` (a row ending `_v2` replaces the row without it) | |
