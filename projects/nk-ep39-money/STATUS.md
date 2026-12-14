@@ -29,7 +29,9 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Doub
   Clips whose times changed: N02, N03, N05, N08, N09, N10 (already rendered and uploaded) and N11–N14, N18.
   N01, N04, N06, N07 did not change.
 - Rendered with the new times, frames looked at, uploaded: N13 (`EP39_N13_v2.mp4`; the first `EP39_N13.mp4` is out of date),
-  N12, N11. Rendered again with the new times: see `tools/clip_ids.tsv` (rows ending `_v2` are the valid ones).
+  N12, N11. Rendered again with the new times, frames looked at, uploaded as `EP39_<part>_v2.mp4`: N02, N03, N05, N08, N09,
+  N10. In `tools/clip_ids.tsv` the rows ending `_v2` are the valid ones; the older files of those parts are marked out of
+  date and stay on Drive. Valid parts now: TITLE, END, N01–N13 (15 of 20).
 - `PUBLISH.md` drafted (film file, chapter times and pictures 041–049 still to fill).
 - `tools/ftimes.py <clip>`: the times to look at for a clip. `tools/chapters.py` now prints "கணக்கு n · title".
 
@@ -80,8 +82,7 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Doub
 1. Pictures 041–049 from `shots/prompts.json` → `google_drive/ep39_pics/raw/041.jpg`…, `tools/batch.py 5 41 49`,
    `bash tools/restore.sh`, look at the sheet, upload the zip.
 2. `node film/gen.mjs N14 N15 N16 N17 N18`, stills, render, frames (`tools/ftimes.py`), upload.
-3. Any clip of N02, N03, N05, N08, N09, N10 without a valid `_v2` row in `tools/clip_ids.tsv`: render again and upload.
-4. Download every valid part into `out/renders/<clip>.mp4`, `bash tools/join.sh`, relay upload, fill `PUBLISH.md`, confirm
+3. Download every valid part (the `_v2` file where there is one) into `out/renders/<clip>.mp4`, `bash tools/join.sh`, relay upload, fill `PUBLISH.md`, confirm
    series log row 39.
 
 ## After a wipe

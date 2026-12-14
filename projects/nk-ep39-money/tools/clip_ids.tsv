@@ -4,9 +4,9 @@ END	1JVhIFZ3fiKgGQzs3meeUemmvfZQVYzWa	944522
 N02	1NWcAfAf0Ku_8msOVfj2tQC8KOAjvUG1I	33631810	OUT OF DATE (plate times estimated; see N02_v2)
 N01	19yLs1f3pfbocjaahxXh8s537A76ZnaiF	41355880	third render (pair plate enlarged)
 N04	11oJV7yEuHolDP6gjOKRXg-ze1AKgFyhl	33340523	
-N05	1KMTJKtJULyrxefXEJeoYUwMUGho2Zo6Y	31337731	
+N05	1KMTJKtJULyrxefXEJeoYUwMUGho2Zo6Y	31337731	OUT OF DATE (plate times estimated; see N05_v2)
 N06	1R5WHdnjwvVSMl__BZZhEH2w4PUA3FeYA	43056896	
-N03	1k-ehjQtWtjW12PvZLzNv3IBbJgbSfaRE	32767636	second render (pair plate enlarged)
+N03	1k-ehjQtWtjW12PvZLzNv3IBbJgbSfaRE	32767636	OUT OF DATE (plate times estimated; see N03_v2)
 N08	1WdaXOYKMg3ibNN4d9dDsFCASEuuhcJuW	27801547	OUT OF DATE (plate times estimated; see N08_v2)
 N07	1CcDS2an1atXzMlnv2jw-_6Pi-0ZBzfAJ	42180230	
 N09	1pqdBb4b5CKSOtbLvrik9xHuV7ExYX-jX	31294959	OUT OF DATE (plate times estimated; see N09_v2)
@@ -19,3 +19,5 @@ N09_v2	1vJYKQkQJtMgse_cx8LYJlmKQogK7nulH	31287107	VALID: plate times from the me
 N10_v2	1T-aSsL3uWWPYqGoU1920VtV3RtMXDKHe	30570158	VALID: plate times from the measured sentence starts
 N08_v2	1Zw_4bKpwhLoCzl-RmvpU9G1VsPBROfvB	27594044	VALID: plate times from the measured sentence starts
 N02_v2	1bTMkgXpUcbZbi7LGRFZtx8yqyislY8eP	34257341	VALID: plate times from the measured sentence starts
+N03_v2	1TFQBFtI4WTpmULTRt7MbmmQTXKOQbjmb	32266708	VALID: plate times from the measured sentence starts
+N05_v2	1NZUICjmoUVmWLowZcM3GYf87tS5ljYa-	31464799	VALID: plate times from the measured sentence starts
