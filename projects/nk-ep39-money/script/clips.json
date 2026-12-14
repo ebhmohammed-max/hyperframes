@@ -1,0 +1,203 @@
+[
+ {
+  "id": "N01",
+  "slug": "claim",
+  "sec": "HOOK",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "card": null,
+  "ch": 0
+ },
+ {
+  "id": "N02",
+  "slug": "note",
+  "sec": "1",
+  "title": "ஒரு நோட்டு",
+  "stamp": "ரிசர்வ் வங்கியின் புத்தகம் · நூறில் பதிமூன்று ரூபாய்",
+  "pins": null,
+  "card": [
+   "தங்கம் · பத்திரங்கள்",
+   "நோட்டுகள்"
+  ],
+  "ch": 1
+ },
+ {
+  "id": "N03",
+  "slug": "backing",
+  "sec": "1",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "card": null,
+  "ch": 1
+ },
+ {
+  "id": "N04",
+  "slug": "loan",
+  "sec": "2",
+  "title": "ஒரு கடன்",
+  "stamp": "செல்வியின் வங்கி · இரண்டு வரி, ஒரே நொடி",
+  "pins": null,
+  "card": [
+   "கடன் ₹10 லட்சம்",
+   "வைப்பு ₹10 லட்சம்"
+  ],
+  "ch": 2
+ },
+ {
+  "id": "N05",
+  "slug": "textbook",
+  "sec": "2",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "card": null,
+  "ch": 2
+ },
+ {
+  "id": "N06",
+  "slug": "moves",
+  "sec": "2",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "card": null,
+  "ch": 2
+ },
+ {
+  "id": "N07",
+  "slug": "reserve",
+  "sec": "3",
+  "title": "மூன்று வேலிகள்",
+  "stamp": "செல்வியின் வங்கி · கையிருப்பு, மூலதனம், விலை",
+  "pins": null,
+  "card": [
+   "கையிருப்பு",
+   "சொந்த மூலதனம்"
+  ],
+  "ch": 3
+ },
+ {
+  "id": "N08",
+  "slug": "capital",
+  "sec": "3",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "card": null,
+  "ch": 3
+ },
+ {
+  "id": "N09",
+  "slug": "price",
+  "sec": "3",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "card": null,
+  "ch": 3
+ },
+ {
+  "id": "N10",
+  "slug": "rbi",
+  "sec": "4",
+  "title": "வங்கிகளின் வங்கி",
+  "stamp": "ரிசர்வ் வங்கியின் புத்தகம் · கையிருப்பும் நோட்டும்",
+  "pins": null,
+  "card": [
+   "பத்திரங்கள் · டாலர்",
+   "வங்கிகளின் கையிருப்பு"
+  ],
+  "ch": 4
+ },
+ {
+  "id": "N11",
+  "slug": "cash",
+  "sec": "4",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "card": null,
+  "ch": 4
+ },
+ {
+  "id": "N12",
+  "slug": "govt",
+  "sec": "5",
+  "title": "அரசு அச்சடித்தால்",
+  "stamp": "ரிசர்வ் வங்கியின் புத்தகம் · 1997 வரை திறந்திருந்த வழி",
+  "pins": null,
+  "card": [
+   "அரசுக்குக் கடன்",
+   "அரசின் கணக்கு"
+  ],
+  "ch": 5
+ },
+ {
+  "id": "N13",
+  "slug": "zim",
+  "sec": "5",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "card": null,
+  "ch": 5
+ },
+ {
+  "id": "N14",
+  "slug": "frbm",
+  "sec": "5",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "card": null,
+  "ch": 5
+ },
+ {
+  "id": "N15",
+  "slug": "repay",
+  "sec": "6",
+  "title": "பணம் அழியும் இடம்",
+  "stamp": "செல்வியின் வங்கி · கடைசித் தவணை",
+  "pins": null,
+  "card": [
+   "கடன் ₹0",
+   "வைப்பு ₹0"
+  ],
+  "ch": 6
+ },
+ {
+  "id": "N16",
+  "slug": "notes",
+  "sec": "6",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "card": null,
+  "ch": 6
+ },
+ {
+  "id": "N17",
+  "slug": "page",
+  "sec": "7",
+  "title": "மூன்று வாக்குறுதிகள்",
+  "stamp": "மூன்று புத்தகங்கள் · நோட்டு, வைப்பு, கடன்",
+  "pins": null,
+  "card": [
+   "",
+   ""
+  ],
+  "ch": 7
+ },
+ {
+  "id": "N18",
+  "slug": "open",
+  "sec": "7",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "card": null,
+  "ch": 7
+ }
+]

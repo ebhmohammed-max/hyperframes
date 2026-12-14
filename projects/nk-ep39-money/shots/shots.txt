@@ -1,0 +1,12 @@
+# EP39 shots. One row per picture: clip|line|name|look|subject. APPEND ONLY: the picture number is the row number.
+# {KEY} is replaced from CAST in shots/expand.py. Looks: P place, S scene, X object, H hands, W reproduction (never generated).
+N01|0|atm_hand|H|a hand drawing one crisp new slip of plain blank pale lilac paper, the size of a banknote, out of the steel slot of a cash machine set in a wall at dusk, warm light from the machine on the fingers, the paper completely blank with no printing on it, the screen of the machine out of frame
+N01|0|press_hall|P|{PRESS}, seen down its whole length, two workers in white coats far away with their backs to the camera
+N01|1|vault_bundles|X|neat tight bundles of {NOTE}, each bundle held by a plain paper band, stacked on a steel shelf in a dim strongroom, seen edge-on so that only the cut edges of the paper show
+N01|2|server_room|P|a dim cool server room: two long rows of tall black computer racks with hundreds of small green and amber lights, a polished floor reflecting them, nobody there
+N01|3|branch_morning|P|{BRANCH}, {PEOPLE} waiting on the chairs and standing at the counter
+N01|5|ledger_open|X|{LEDGER}, on a dark teak desk beside a brass desk lamp and a capped fountain pen, the gutter of the book running straight down the middle of the frame so that the left page and the right page are equal
+N02|0|note_light|H|two hands holding one slip of plain blank pale lilac paper, the size of a banknote, up against the light of a window so that the light glows through the blank paper and shows only its fibres, nothing printed on it
+N02|2|central_bank|P|{CENTRAL}, seen from across the street in early morning light, a few people small on the steps
+N02|3|coin_blanks|X|a small heap of {COIN}, steel-grey and brass-yellow, on a dark wooden table, one disc standing on its edge
+N02|4|press_rollers|P|close along one machine in {PRESS}: a wide sheet of blank lilac paper passing between polished steel rollers, the gloved hands of a worker steadying the sheet at the edge of the frame
