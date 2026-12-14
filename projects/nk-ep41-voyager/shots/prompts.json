@@ -1,0 +1,102 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "dish_night",
+  "look": "G",
+  "file": "EP41_001_N01q00_dish_night.jpg",
+  "prompt": "A giant white radio dish antenna seventy metres across, of a deep-space tracking station, standing in a dry valley at night and pointing up into a sky full of stars, small red warning lamps on its steel structure, low plain buildings beside it, nobody in view. Documentary photography on Earth in natural or practical light, people only from behind or far away, no face shown. Cinematic colour still from a science documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, not a fantasy illustration, no writing, no captions, no labels, no lettering, no numbers, no readable text on any equipment, screen, paper or sign, no logos, no agency insignia, no mission patches, no flags, no brand names, no watermark, no recognisable face of any real person, no aliens, no coloured nebula clouds, no lens flare streaks, no second spacecraft, no nudity, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 1,
+  "k": 0,
+  "name": "voyager_dark",
+  "look": "S",
+  "file": "EP41_002_N01q01_voyager_dark.jpg",
+  "prompt": "An unmanned deep-space probe of the 1970s: a large white parabolic dish antenna about four metres across on top of a low ten-sided body wrapped in black thermal blankets, a long thin lattice boom on one side carrying science instruments, a shorter boom on the other side carrying three cylindrical power units, two very long thin whip antennas, a small gold-coloured disc fixed to the side of the body, alone in the dark and filling a third of the frame, seen from slightly behind, its dish pointing back towards one star that is only a little brighter than the others, the band of the Milky Way across the background. Deep space far from any sun: a black sky with many faint stars, the only light a weak cold light from one distant star, the white dish and the metal of the probe catching it faintly, deep shadows. Cinematic colour still from a science documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, not a fantasy illustration, no writing, no captions, no labels, no lettering, no numbers, no readable text on any equipment, screen, paper or sign, no logos, no agency insignia, no mission patches, no flags, no brand names, no watermark, no recognisable face of any real person, no aliens, no coloured nebula clouds, no lens flare streaks, no second spacecraft, no nudity, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 3,
+  "clip": "N02",
+  "q": 0,
+  "k": 0,
+  "name": "jupiter_io",
+  "look": "P",
+  "file": "EP41_003_N02q00_jupiter_io.jpg",
+  "prompt": "The giant planet Jupiter with its cream and rust-coloured cloud bands and its great red oval storm filling half the frame, in front of it the small yellow-orange moon Io with a faint umbrella-shaped plume of a volcanic eruption rising from its edge against black space. The planet as a passing space probe would see it: sunlight from one side, natural colours, sharp detail, black space, no spacecraft in the picture. Cinematic colour still from a science documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, not a fantasy illustration, no writing, no captions, no labels, no lettering, no numbers, no readable text on any equipment, screen, paper or sign, no logos, no agency insignia, no mission patches, no flags, no brand names, no watermark, no recognisable face of any real person, no aliens, no coloured nebula clouds, no lens flare streaks, no second spacecraft, no nudity, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 4,
+  "clip": "N02",
+  "q": 1,
+  "k": 0,
+  "name": "saturn_titan",
+  "look": "P",
+  "file": "EP41_004_N02q01_saturn_titan.jpg",
+  "prompt": "The planet Saturn and its rings seen from above the ring plane, half lit and half in shadow, the shadow of the planet falling across the rings, one small hazy orange moon to one side, black space. The planet as a passing space probe would see it: sunlight from one side, natural colours, sharp detail, black space, no spacecraft in the picture. Cinematic colour still from a science documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, not a fantasy illustration, no writing, no captions, no labels, no lettering, no numbers, no readable text on any equipment, screen, paper or sign, no logos, no agency insignia, no mission patches, no flags, no brand names, no watermark, no recognisable face of any real person, no aliens, no coloured nebula clouds, no lens flare streaks, no second spacecraft, no nudity, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 5,
+  "clip": "N02",
+  "q": 2,
+  "k": 0,
+  "name": "looking_back",
+  "look": "S",
+  "file": "EP41_005_N02q02_looking_back.jpg",
+  "prompt": "An unmanned deep-space probe of the 1970s: a large white parabolic dish antenna about four metres across on top of a low ten-sided body wrapped in black thermal blankets, a long thin lattice boom on one side carrying science instruments, a shorter boom on the other side carrying three cylindrical power units, two very long thin whip antennas, a small gold-coloured disc fixed to the side of the body seen from behind and to one side, small in the frame, turned towards the far-away Sun, which from here is only one very bright star; near that star, inside a faint slanting ray of scattered light, one tiny pale blue point no bigger than a speck of dust. Deep space far from any sun: a black sky with many faint stars, the only light a weak cold light from one distant star, the white dish and the metal of the probe catching it faintly, deep shadows. Cinematic colour still from a science documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, not a fantasy illustration, no writing, no captions, no labels, no lettering, no numbers, no readable text on any equipment, screen, paper or sign, no logos, no agency insignia, no mission patches, no flags, no brand names, no watermark, no recognisable face of any real person, no aliens, no coloured nebula clouds, no lens flare streaks, no second spacecraft, no nudity, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 6,
+  "clip": "N03",
+  "q": 0,
+  "k": 0,
+  "name": "bubble_edge",
+  "look": "S",
+  "file": "EP41_006_N03q00_bubble_edge.jpg",
+  "prompt": "An explanatory visualisation of the edge of the Sun's bubble of particles: a huge, very faint, smooth curved shell of thin bluish glowing gas seen from just outside it, one small bright star far away at its centre, darker space with scattered stars outside the shell, and a tiny unmanned space probe with a white dish antenna and thin booms, very small in the frame just outside the curved edge. Deep space far from any sun: a black sky with many faint stars, the only light a weak cold light from one distant star, the white dish and the metal of the probe catching it faintly, deep shadows. Cinematic colour still from a science documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, not a fantasy illustration, no writing, no captions, no labels, no lettering, no numbers, no readable text on any equipment, screen, paper or sign, no logos, no agency insignia, no mission patches, no flags, no brand names, no watermark, no recognisable face of any real person, no aliens, no coloured nebula clouds, no lens flare streaks, no second spacecraft, no nudity, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 7,
+  "clip": "N04",
+  "q": 1,
+  "k": 0,
+  "name": "control_room",
+  "look": "G",
+  "file": "EP41_007_N04q01_control_room.jpg",
+  "prompt": "A small plain spacecraft operations room at night: three engineers seen only from behind, sitting at desks in front of computer monitors that show nothing but blurred abstract coloured graphs, closed window blinds, coffee cups and cables on the desks, every screen so far out of focus that nothing on it can be read. Documentary photography on Earth in natural or practical light, people only from behind or far away, no face shown. Cinematic colour still from a science documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, not a fantasy illustration, no writing, no captions, no labels, no lettering, no numbers, no readable text on any equipment, screen, paper or sign, no logos, no agency insignia, no mission patches, no flags, no brand names, no watermark, no recognisable face of any real person, no aliens, no coloured nebula clouds, no lens flare streaks, no second spacecraft, no nudity, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N05",
+  "q": 3,
+  "k": 0,
+  "name": "old_papers",
+  "look": "X",
+  "file": "EP41_008_N05q03_old_papers.jpg",
+  "prompt": "A table with open cardboard archive boxes full of yellowed engineering documents from around 1980: thick ring binders, large folded diagram sheets covered with fine grey lines, a pair of hands at the edge of the frame turning a page; every page is out of focus or covered only with fine unreadable grey lines so that no word and no number can be read. A close view in soft light from one side: fine detail of metal or paper, shallow focus, nothing that can be read, no faces. Cinematic colour still from a science documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, not a fantasy illustration, no writing, no captions, no labels, no lettering, no numbers, no readable text on any equipment, screen, paper or sign, no logos, no agency insignia, no mission patches, no flags, no brand names, no watermark, no recognisable face of any real person, no aliens, no coloured nebula clouds, no lens flare streaks, no second spacecraft, no nudity, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N06",
+  "q": 2,
+  "k": 0,
+  "name": "golden_disc",
+  "look": "X",
+  "file": "EP41_009_N06q02_golden_disc.jpg",
+  "prompt": "A close view of a gold-coloured metal disc about thirty centimetres across under a round gold-coloured cover, bolted to the side of a spacecraft body wrapped in black thermal blanket, the cover engraved only with fine abstract circles and radiating lines, lit by a thin cold light from one side, black space behind. A close view in soft light from one side: fine detail of metal or paper, shallow focus, nothing that can be read, no faces. Cinematic colour still from a science documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, not a fantasy illustration, no writing, no captions, no labels, no lettering, no numbers, no readable text on any equipment, screen, paper or sign, no logos, no agency insignia, no mission patches, no flags, no brand names, no watermark, no recognisable face of any real person, no aliens, no coloured nebula clouds, no lens flare streaks, no second spacecraft, no nudity, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 10,
+  "clip": "N06",
+  "q": 3,
+  "k": 0,
+  "name": "star_ahead",
+  "look": "S",
+  "file": "EP41_010_N06q03_star_ahead.jpg",
+  "prompt": "A tiny unmanned space probe with a white dish antenna and thin booms, very small in the frame in the lower corner of the frame, seen from behind, flying away from the camera into an immense field of stars and the band of the Milky Way, one faint reddish star ahead of it slightly brighter than its neighbours. Deep space far from any sun: a black sky with many faint stars, the only light a weak cold light from one distant star, the white dish and the metal of the probe catching it faintly, deep shadows. Cinematic colour still from a science documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, not a fantasy illustration, no writing, no captions, no labels, no lettering, no numbers, no readable text on any equipment, screen, paper or sign, no logos, no agency insignia, no mission patches, no flags, no brand names, no watermark, no recognisable face of any real person, no aliens, no coloured nebula clouds, no lens flare streaks, no second spacecraft, no nudity, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ }
+]
