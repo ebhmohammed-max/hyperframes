@@ -1,65 +1,22 @@
 #!/bin/bash
-# Files ignored by git (out/, *.zip, *.mp3 ...) are NOT kept between sessions here; untracked files that
-# are not ignored are kept. So the pictures live outside the project's .gitignore, in
-#   <repo>/google_drive/ep42_pics/raw/NNN.jpg  and  <repo>/google_drive/ep42_pics/cast/<key>.jpg
-# and out/raw, out/cast are symlinks to them. This script relinks, unpacks any EP23 zips downloaded from
-# the Drive images folder into <repo>/google_drive/, and rebuilds out/img and the contact sheets.
-#   bash tools/restore.sh      (needs /tmp/nkvenv with pillow; bash tools/setup.sh builds everything)
+# After a wipe: put back what git does not keep (out/, the narration mp3 files, works/src/), from the three zips of the
+# Drive folder EP42_Mughals. Download them first with the Drive connector (download_file; they land in <repo>/google_drive/):
+#   EP42_Mughals_narration.zip   N01…N09.mp3, END.mp3, align.json, end.json (flat)
+#   EP42_Mughals_pictures.zip    raw/001…029.jpg (as generated, matted or cut; 029 in its first cut)
+#   EP42_works_src.zip           works/src/NNN.jpg, the files the mats and details are made from
+#   bash tools/restore.sh        (needs /tmp/nkvenv with pillow: bash tools/setup.sh)
 set -e
+. /tmp/hfenv.sh
 cd "$(dirname "$0")/.."
-GD=../../google_drive; ST=$GD/ep42_pics
-mkdir -p $ST/raw $ST/cast out/sheets out/up out/renders
-[ -e out/raw ] || ln -s ../$ST/raw out/raw
-[ -e out/cast ] || ln -s ../$ST/cast out/cast
+GD=../../google_drive
+mkdir -p out/raw out/img out/sheets out/renders out/final narration
+unzip -o -q $GD/EP42_Mughals_narration.zip -d narration/
+unzip -o -q $GD/EP42_Mughals_pictures.zip -d out/
+unzip -o -q $GD/EP42_works_src.zip -d .
+$PY tools/detail.py            # the details again from shots/details.tsv (029 was cut again after the zip was made)
+$PY tools/sheet.py 1 29        # out/img (the 1920x1080 copies the film reads) and a contact sheet
 ln -sfn ../narration shared/vo; ln -sfn ../out/img shared/plates
-for z in $GD/EP42_B*_images_*.zip; do
-  [ -f "$z" ] || continue
-  python3 - "$z" "$ST" <<'PY'
-import sys, zipfile
-z = zipfile.ZipFile(sys.argv[1])
-for n in z.namelist():
-    if n.startswith("cast_"):   # a likeness reference shipped inside a batch zip: cast_S_photo_reference_only.jpg -> cast/S_photo.jpg
-        open(f"{sys.argv[2]}/cast/" + n[5:].replace("_reference_only", ""), "wb").write(z.read(n))
-    elif n.startswith("EP42_"):
-        open(f"{sys.argv[2]}/raw/{n.split('_')[1]}.jpg", "wb").write(z.read(n))
-print("restored", sys.argv[1], len(z.namelist()))
-PY
-  rm -f "$z"
-done
-# Pictures made again are in EP42_B90_..., EP42_B91_..., EP42_B92_...: the loop above takes the zips in name order, so they are
-# unpacked after B01-B08 and win. (The loop below is for zips named EP42_R*, which this film does not have.)
-for z in $(ls $GD/EP42_R*_images_*.zip 2>/dev/null | sort); do
-  python3 - "$z" "$ST" <<'PY'
-import sys, zipfile
-z = zipfile.ZipFile(sys.argv[1])
-for n in z.namelist():
-    open(f"{sys.argv[2]}/raw/{n.split('_')[1]}.jpg", "wb").write(z.read(n))
-print("restored redo", sys.argv[1], len(z.namelist()))
-PY
-  rm -f "$z"
-done
-# Reproductions (look W): the source files come from EP42_works_src_*.zip; the mats are made again from them by tools/mat.py
-# (so the zips EP42_B03_works_… and EP42_B08_works_…, which hold mats of the first, larger box, are not needed).
-mkdir -p works/src
-for WZ in $(ls $GD/EP42_works_src_*.zip 2>/dev/null | sort); do python3 - "$WZ" <<'PY'
-import sys, zipfile, os
-z = zipfile.ZipFile(sys.argv[1])
-for n in z.namelist():
-    if not n.endswith("/") and not n.endswith(".tsv"): open("works/src/" + os.path.basename(n), "wb").write(z.read(n))
-print("restored sources", sys.argv[1], len(z.namelist()))
-PY
-rm -f "$WZ"; done
-/tmp/nkvenv/bin/python tools/mat.py | grep -c . | sed 's/^/mats made: /'
-# cast zips: EP42_cast.zip, then EP42_cast_v2.zip ... (the later one wins)
-for CZ in $(ls $GD/EP42_cast*.zip 2>/dev/null | sort); do python3 - "$CZ" "$ST" <<'PY'
-import sys, zipfile, os
-z = zipfile.ZipFile(sys.argv[1])
-for n in z.namelist():
-    if n.endswith(".jpg"): open(f"{sys.argv[2]}/cast/" + os.path.basename(n), "wb").write(z.read(n))
-PY
-rm -f "$CZ"; done
-PY=/tmp/nkvenv/bin/python
-last=$(ls $ST/raw | grep '^[0-9]' | tail -1 | cut -c1-3); last=$((10#$last))
-for a in $(seq 1 10 $last); do b=$((a+9)); $PY tools/sheet.py $a $b 2>/dev/null | grep -v "^size" || true; done
-[ -f shots/crops.json ] && $PY tools/crops.py || true
-echo "pictures: $(ls $ST/raw | wc -l), cast: $(ls $ST/cast | wc -l)"
+node script/build.mjs && $PY shots/expand.py
+node film/title.mjs; node film/end.mjs
+for c in N01 N02 N03 N04 N05 N06 N07 N08 N09; do node film/gen.mjs $c; done
+echo "restored; render with: bash tools/render.sh TITLE END N01 … N09 (about an hour), then bash tools/join.sh"

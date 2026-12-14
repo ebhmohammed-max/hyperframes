@@ -1,9 +1,9 @@
 # EP42 publish sheet
 
 **முகலாயப் பேரரசு · ஒரு குடும்பம் · ஒரு அரியணை · அரியணையா, சவப்பெட்டியா?** (The Mughal Empire · one family · one throne ·
-throne or coffin?) · நிலவன் கதைகள் · 1920×1080, 30 fps · @@LEN@@
+throne or coffin?) · நிலவன் கதைகள் · 1920×1080, 30 fps · 13 min 5 s
 
-> **State of this sheet (14 Dec 2026): @@STATE@@** It has been checked on still frames and by measurement only.
+> **State of this sheet (14 Dec 2026): the film is rendered, joined and on Drive.** It has been checked on still frames and by measurement only.
 > **Nobody has watched it and nobody has listened to it.** Section 4 lists what to look at, the doubts in the recorded
 > text, and three pictures whose source is weak.
 
@@ -24,11 +24,19 @@ restraint on the points that are fought over (no temple count, no verdict on Aur
 
 ## 1. The film file
 
-@@FILE@@
+| | |
+|---|---|
+| File | `EP42_Mughals_FULL_1080p.mp4`, Drive folder `EP42_Mughals`, id `17D2NYQrsVNDaaAemtMDnGlJEGhtNj-IL` |
+| Length, size | 785.1 s = 13 min 5 s; 23,553 frames; 406,277,957 bytes; md5 `3848ebf49ed9a7d21850d035e23094b8` (the same on Drive) |
+| Sound | −14.8 LUFS, range 3.4 LU, true peak −3.1 dBFS; no silence of 2.5 s or more before the tail of the end card |
+| Order | opening (N01), title (9 s), seven generations (N02–N08), closing (N09), end card (11 s) |
 
 **How it was checked.** Before rendering: still frames of the title, the end card, every chapter card, every plate and
 every picture that no plate shows (five rounds of stills, each after a correction; faults found and corrected are listed in `STATUS.md`).
-After rendering: @@FRAMES@@
+After rendering: frames of every rendered part (135 at 640×360, two at
+1280×720) and 15 frames across the joined film. One fault was found there and corrected: in N07 the detail of Aurangzeb
+drifted until his head left the frame; the detail was cut again and N07 rendered a second time. What was seen and left
+as it is: `STATUS.md`.
 
 **What was not done: nobody has watched the film, and nobody has listened to the narration.** Still frames do not show
 movement, timing against the voice between the frames, or how a name is pronounced.
@@ -48,7 +56,7 @@ movement, timing against the voice between the frames, or how a name is pronounc
 
 ## 3. Description (adapt it, and fill the brackets)
 
-@@CHAPNOTE@@
+Chapter times are those of the joined file (`tools/chapters.py`).
 
 ```
 முகலாயப் பேரரசுல ஒரு விதி இல்ல: பேரரசர் இறந்தா அடுத்தது யாருன்னு. மூத்த மகன்னு இல்ல; எல்லா மகன்களுக்கும் உரிமை. அதுக்கு பாரசீகத்துல ஒரு சொல்: "யா தக்த், யா தாபூத்" (அரியணை; இல்லன்னா சவப்பெட்டி).
@@ -58,7 +66,15 @@ movement, timing against the voice between the frames, or how a name is pronounc
 திரையில ஒவ்வொரு வாக்கியத்துக்கும் மேல அது எந்த வகைன்னு ஒரு குறி இருக்கு: பதிவான உண்மை / அந்தக் காலத்தில் எழுதியது / சொல்லப்படுவது / மதிப்பீடு / வரலாற்றாசிரியர் பார்வை / எங்க விளக்கம்.
 
 அத்தியாயங்கள்
-@@CHAPTERS@@
+0:00 அரியணையா, சவப்பெட்டியா?
+1:08 தலைமுறை 1 · பாபர்
+2:37 தலைமுறை 2 · ஹுமாயூன்
+4:05 தலைமுறை 3 · அக்பர்
+5:37 தலைமுறை 4 · ஜஹாங்கீர்
+6:57 தலைமுறை 5 · ஷாஜகான்
+8:35 தலைமுறை 6 · ஔரங்கசீப்
+10:08 தலைமுறை 7 · பொம்மைகள்
+11:52 மரம் முழுசா: என்ன மிச்சம்?
 
 படத்துல எளிமையா சொன்னது
 - "விதியின்மைதான் பேரரசை வலிமையாக்குச்சு, அதுவே முடிச்சும் வச்சது"ங்கறது சில வரலாற்றாசிரியர்களோட வாதம் (முக்கியமா முனிஸ் ஃபரூக்கி). எல்லாரும் ஒத்துக்கற முடிவு இல்ல; வீழ்ச்சிக்கு வேற காரணங்களும் சொல்லப்படுது.
@@ -113,12 +129,12 @@ dates from general reference pages. `FACT_SHEET.md` gives the source and a grade
   the Persian phrase "யா தக்த், யா தாபூத்"; and the figures (12,000; 1 லட்சம்; 700; 30,000 as a word; 20,000; 7½; 115; 40 லட்சம்).
   A synthetic voice can misread a figure with a fraction ("7½") or a foreign name.
 - **Three pictures have a weak source; replace them or accept them knowingly.**
-  1. **006 Humayun (N03, about @@T006@@).** A portrait painted in Kabul in his lifetime, but the file is a digitally
+  1. **006 Humayun (N03, about 2:45–3:10).** A portrait painted in Kabul in his lifetime, but the file is a digitally
      "enhanced" copy of a close detail (cracked surface, altered colour). The plain file is on Wikimedia Commons under
      "Contemporary portrait of Humayun (painted in Kabul, in 1550-55)".
-  2. **017 and its detail 029, Aurangzeb with a hawk (N07, about @@T017@@).** The file is a seller's photograph of the
+  2. **017 and its detail 029, Aurangzeb with a hawk (N07, about 8:40–9:15).** The file is a seller's photograph of the
      painting (or of a print of it); artist, date and collection are not established (the credit says "about 1660").
-  3. **022 Bahadur Shah Zafar, 1858 (N08, about @@T022@@).** A small copy (620×349, enlarged 1.9 times, soft). Commons has
+  3. **022 Bahadur Shah Zafar, 1858 (N08, about 11:30–11:52).** A small copy (620×349, enlarged 1.9 times, soft). Commons has
      "Bahadur Shah II of India.jpg" in better quality. It is a photograph of a real man, ill and a prisoner; it is shown
      whole, on a mat, with its date.
   Also soft: 021 Nadir Shah (enlarged 1.7 times) and the details 028 and 029 (2.4 and 2.0 times). 012 Jahangir: date and
