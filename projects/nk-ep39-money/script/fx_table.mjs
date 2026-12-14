@@ -132,7 +132,7 @@ const REUSE = {
   N14: { 2: ["bond_papers"], 3: ["central_bank"], 4: ["govt_block"] },
   N15: { 0: ["ledger_open"], 4: ["deposit_counter"] },
   N16: { 2: ["vault_bundles"], 3: ["officer_keyboard"] },
-  N17: { 1: ["loan_desk"], 2: ["press_hall", "atm_hand"], 3: ["central_hall"], 4: ["gold_bars", "note_light", "market_street"] },
+  N17: { 1: ["loan_desk"], 2: ["press_hall", "atm_hand"], 3: ["central_hall"], 4: ["gold_bars", "note_light", "signing_pen"] },
   N18: { 2: ["two_branches"] },
 };
 for (const [c, o] of Object.entries(REUSE)) for (const [q, names] of Object.entries(o)) (T[c] ??= {})[q] = { ...(T[c][q] || {}), reuse: names };
