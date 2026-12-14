@@ -1,13 +1,13 @@
 clip	drive_id	bytes	note
 TITLE	1sX-eqTCBuS8SdWK1aI5YCFwqfR0hghep	1071978	
 END	1JVhIFZ3fiKgGQzs3meeUemmvfZQVYzWa	944522	
-N02	1NWcAfAf0Ku_8msOVfj2tQC8KOAjvUG1I	33631810	
+N02	1NWcAfAf0Ku_8msOVfj2tQC8KOAjvUG1I	33631810	OUT OF DATE (plate times estimated; see N02_v2)
 N01	19yLs1f3pfbocjaahxXh8s537A76ZnaiF	41355880	third render (pair plate enlarged)
 N04	11oJV7yEuHolDP6gjOKRXg-ze1AKgFyhl	33340523	
 N05	1KMTJKtJULyrxefXEJeoYUwMUGho2Zo6Y	31337731	
 N06	1R5WHdnjwvVSMl__BZZhEH2w4PUA3FeYA	43056896	
 N03	1k-ehjQtWtjW12PvZLzNv3IBbJgbSfaRE	32767636	second render (pair plate enlarged)
-N08	1WdaXOYKMg3ibNN4d9dDsFCASEuuhcJuW	27801547	
+N08	1WdaXOYKMg3ibNN4d9dDsFCASEuuhcJuW	27801547	OUT OF DATE (plate times estimated; see N08_v2)
 N07	1CcDS2an1atXzMlnv2jw-_6Pi-0ZBzfAJ	42180230	
 N09	1pqdBb4b5CKSOtbLvrik9xHuV7ExYX-jX	31294959	OUT OF DATE (plate times estimated; see N09_v2)
 N10	1ALw7U4YS9wd47Ze7VlE35p-fkOo_UR02	30438456	OUT OF DATE (plate times estimated; see N10_v2)
@@ -17,3 +17,5 @@ N12	13Fi2KjAq37XO06N2oe-INeTRPDK8pngV	28483571
 N11	1-8HGwCuHXY1ZD5b1G8c0Ksm1evAJLpwi	46574115	
 N09_v2	1vJYKQkQJtMgse_cx8LYJlmKQogK7nulH	31287107	VALID: plate times from the measured sentence starts
 N10_v2	1T-aSsL3uWWPYqGoU1920VtV3RtMXDKHe	30570158	VALID: plate times from the measured sentence starts
+N08_v2	1Zw_4bKpwhLoCzl-RmvpU9G1VsPBROfvB	27594044	VALID: plate times from the measured sentence starts
+N02_v2	1bTMkgXpUcbZbi7LGRFZtx8yqyislY8eP	34257341	VALID: plate times from the measured sentence starts
