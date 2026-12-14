@@ -137,6 +137,7 @@ ${c.lab.map(([t, wh], k) => { const [x, y, an] = pos[wh]; return `        <text 
     // ── number card
     const STATS = fx.stat ? (Array.isArray(fx.stat[0]) ? fx.stat : [fx.stat]) : []; // one card, or several in turn: each leaves when the next arrives
     for (let si = 0; si < STATS.length; si++) {
+      if (si && !(STATS[si][3] > STATS[si - 1][3])) throw new Error(`${cid} line ${w.q}: number cards of a list must arrive at later sentences (card ${si})`);
       const [big, lab, src = "", at, hold = 0] = STATS[si], id = `x${n}s${si}`, s0 = Math.max(t0, U(w, at ?? w.a.un.length - 1) - 0.05), s1 = si + 1 < STATS.length ? U(w, STATS[si + 1][3]) - 0.15 : Math.min(D - 0.05, tE + hold);
       css += `
     #${id}-c { position: absolute; left: 64px; top: 150px; padding: 14px 40px 18px 30px; background: linear-gradient(170deg, rgba(38,33,26,0.95) 0%, rgba(5,7,11,0.95) 100%); border-left: 8px solid ${K.red}; box-shadow: 0 10px 40px rgba(0,0,0,0.6); opacity: 0; }
