@@ -162,7 +162,14 @@ its status for every line.
     profile, small.
   - 025: the boardroom is a modern glass room, more corporate than an Indian bank's.
   - 037–039 stand for Zimbabwe in 2008: an invented shop, street and road, not photographs of that time.
-  - `[TO FILL: pictures 041–049]`
+  - 042, 043: Selvi's workshop and her last instalment are told over women seen from behind and over hands; in 043
+    blurred figures sit in the background of the bank, no face can be made out.
+  - 046 (N16, the queue outside a bank): an invented street and invented people, **not a photograph of November 2016**.
+    Most stand with their backs to the camera; three men at the far end of the queue face it, small. The description
+    says that every scene is an illustration; the film itself does not.
+  - 048 (N18): an invented Swiss village square with a wooden box on a table. Swiss votes are mostly cast by post; the
+    picture stands for "a vote", not for how that vote was held. A small notice board on the wall carries faint lines
+    that cannot be read.
 - **Known flaws left in:**
   - Where a line has no picture of its own, a picture from earlier in the film comes back (the table is in
     `script/fx_table.mjs`, `REUSE`).
