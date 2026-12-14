@@ -57,12 +57,27 @@ export function buildFx({ cid, win, lead, D }) {
   let html = "", js = "", n = 0;
   const audio = [], spans = [];
   // U(w, i): when sentence i of the line begins (i may carry a fraction: 2.5 = the middle of sentence 2). The sentences are those of the spoken
-  // text, split at . ? ! : ; the time is estimated from the share of the letters spoken before it and then moved to the nearest start of a
-  // phrase in the recording (narration/align.json, `ph`) when one lies within 1.3 s.
+  // text, split at . ? ! : ; its time is the measured start of that sentence (see below). Only when the line's units do not match
+  // the alignment is it estimated from the share of the letters spoken before it and moved to the nearest phrase start within 1.3 s.
   const U = (w, i) => {
     const S = (w.l.say || w.l.cap).split(/(?<=[.?!:])\s+/).filter(Boolean), k = Math.min(Math.floor(i), S.length - 1), f = i - Math.floor(i);
     if (Math.floor(i) >= S.length) throw new Error(`${cid} line ${w.q}: sentence ${i} asked, the line has ${S.length}`);
     const tot = S.reduce((n, x) => n + x.length + 1, 0), off = S.slice(0, k).reduce((n, x) => n + x.length + 1, 0) + f * S[k].length;
+    // First choice: the measured start of that sentence. narration/align.json holds, per line, `un` = start and end of every
+    // sentence as the captions split them (at . ? ! …). A sentence that begins where such a unit begins takes the unit's start;
+    // one that begins inside a unit (after a colon) or a fraction takes its share of that unit, moved to a phrase start inside it.
+    // (Until 14 Dec 2026 the time was estimated over the whole line, which put 36 of 223 rows and figures 0.6 to 2.2 s off.)
+    const Un = (w.l.say || w.l.cap).split(/(?<=[.?!…])\s+/).map((x) => x.trim()).filter(Boolean), un = w.a.un;
+    if (un && un.length === Un.length) {
+      for (let j = 0, c = 0; j < Un.length; c += Un[j].length + 1, j++) {
+        if (off >= c + Un[j].length + 1 && j < Un.length - 1) continue;
+        const [u0, u1] = un[j], g = Math.max(0, (off - c) / Math.max(1, Un[j].length));
+        if (g < 1e-6) return r(lead + u0);
+        const e = u0 + (u1 - u0) * g;
+        const nr = f ? null : w.a.ph.map((p) => p[0]).filter((t) => t > u0 && t < u1 && Math.abs(t - e) < 1.3).sort((x, y) => Math.abs(x - e) - Math.abs(y - e))[0];
+        return r(lead + (nr ?? e));
+      }
+    }
     const est = w.a.a0 + ((w.a.a1 - w.a.a0) * off) / tot;
     const near = f ? null : w.a.ph.map((p) => p[0]).filter((t) => Math.abs(t - est) < 1.3).sort((x, y) => Math.abs(x - est) - Math.abs(y - est))[0];
     return r(lead + (near ?? est));
