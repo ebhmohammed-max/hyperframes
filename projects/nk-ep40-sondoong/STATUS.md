@@ -48,14 +48,32 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Line
   captions and tags as intended. Left in: N04 is mostly drawings for about 65 s; picture 018 at the start of N05 looks
   like a tunnel (`PUBLISH.md`, section 4). All three on Drive (`tools/clip_ids.tsv`). Rendered so far: 8 min 12 s.
 
-## Next
+## Turn 4 (14 Dec 2026): the film is finished
 
-1. Pictures 021–030 (N06–N09): `generate_image` with the prompts of `shots/prompts.json`, into
-   `out/raw/NNN.jpg`; `$PY tools/batch.py <batch> <first> <last>`; look at the sheet; upload the zip.
-2. `node film/gen.mjs N06 …`; `$PY tools/stills.py N06 … --<prefix>`; `bash tools/render.sh N06 …`; frames inside the lines
-   (`tools/frames.sh`); upload each part.
-3. `bash tools/join.sh`; loudness; upload the film (the relay if over 100 MB); `PUBLISH.md`; row 40 of `../SERIES_LOG.md`
-   (now "in progress") confirmed on the finished film.
+- **Pictures 021–030 generated** (N06 forest, N07 pearls and wall, N08 exit, N09 the look back). Sheet looked at, two
+  enlarged (022, 029): no face, no writing; nothing noticed at that size. Zip on Drive.
+- Stills of every card and plate of N06–N09 looked at (`--E40SF`).
+- **Rendered: N06 (97.4 s), N07 (83.6 s), N08 (95.6 s), N09 (71.9 s).** Frames inside the lines looked at (19, 15, 16, 15).
+  Two lines stood over the wrong picture and were corrected in `script/fx_table.mjs`: N06 line 4 (the visitors over the
+  blind fish; now the forest first, the fish from "வெளிச்சமே வராத பகுதியில") and N07 line 0 (the walk on over picture
+  018; now the forest under the cliffs, then the pearls). **N06 and N07 were rendered again** and looked at again (13 and
+  11 frames): as intended. On Drive the second renders are `EP40_N06_v2.mp4` and `EP40_N07_v2.mp4` (`tools/clip_ids.tsv`;
+  `tools/place_clips.sh` knows the `_v2` names). The first renders (`EP40_N06.mp4` `1e8ghyheujYteeVcfgnicYRJfd0zFoa8w`,
+  `EP40_N07.mp4` `1uGoXfqBPtUVU1P-gEp-FnGeq0P9juYF0`) are superseded and can be deleted.
+- **Joined** (`tools/join.sh`): 840.8 s = 14 min 0 s, 567,766,739 bytes, md5 `a8d1d6dd2c66c2b67904ede02f2a4f44`;
+  −14.6 LUFS, range 3.5 LU, true peak −3.2 dBFS (gain left at +2.5 dB); no silence of 2.5 s or more before the end card;
+  16 frames across the film looked at.
+- **Uploaded** through the relay (`tools/relay/README.md`: six pieces, two pushes of three, three `execute_query` calls,
+  about two minutes, no 429): Drive id `1s12IXcR6WkE22a59NxcWtxin9JTlUiSs`, size and md5 as above. The pieces were
+  removed from the branch again and the edge function `ep40-relay` deleted.
+- `PUBLISH.md` completed (sections 1, 3, 4); row 40 of `../SERIES_LOG.md` confirmed.
+- **Not done by anyone: watching the film, listening to the narration.**
+
+## Open for the channel owner
+
+- Watch and listen once (`PUBLISH.md`, section 4), and decide the eight doubts there.
+- Picture 018 (about 6:28–6:45) and picture 007 (a young man in a 2009 scene) can be made again if wanted.
+- Write your role into the description; delete the two superseded parts on Drive if you want the folder clean.
 
 ## After a wipe
 
@@ -78,4 +96,5 @@ Everything outside git is lost between sessions (`out/`, the narration mp3 files
 | `EP40_B01_images_001-010.zip` | `1wCFlqasyh_5n_dgLLFCmXW4vTnL3ZG_V` |
 | `EP40_B02_images_011-020.zip` | `1Y3twUfa3EQbOAkLze6aiAIVHgJPa-hmB` |
 | `EP40_B03_images_021-030.zip` | `1Fog0QrQro32nlp-bg_PS3D2npTk4TfIK` |
-| `EP40_<part>.mp4` (TITLE, N01, N02, …, END) | `tools/clip_ids.tsv` |
+| `EP40_<part>.mp4` (TITLE, N01, N02, …, END; N06 and N07 as `_v2`) | `tools/clip_ids.tsv` |
+| **`EP40_SonDoong_FULL_1080p.mp4`** (the film) | `1s12IXcR6WkE22a59NxcWtxin9JTlUiSs` |

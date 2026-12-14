@@ -26,3 +26,6 @@ connector tool takes its arguments inside `{"input": {…}}`; `initiate_resumabl
 
 EP39 (621 MB, seven pieces, two pushes of four and three, three `execute_query` calls, 14 Dec 2026): about three minutes,
 no 429; about 290 MB a call.
+
+EP40 (568 MB, six pieces, two pushes of three, three `execute_query` calls, 14 Dec 2026): about two minutes, no 429;
+about 250 MB a call.

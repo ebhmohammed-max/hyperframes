@@ -1,13 +1,11 @@
 # EP40 publish sheet
 
 **உலகின் மிகப் பெரிய குகை · உள்ளே ஒரு ஆறு · மேகம் · ஒரு காடு** (The world's largest cave · inside it a river · a cloud · a
-forest) · நிலவன் கதைகள் · 1920×1080, 30 fps · about 14 min 0 s (from the built clip lengths; not yet a measured film)
+forest) · நிலவன் கதைகள் · 1920×1080, 30 fps · 14 min 0 s (840.8 s)
 
-> **State of this sheet (14 Dec 2026, Turn 3): THE FILM IS NOT FINISHED. Do not upload anything yet.**
-> Done: script, narration (all nine clips and the end card), pictures 001–020 of 30, the film code, the title, clips
-> N01–N05 and the end card (rendered, looked at on still frames, on Drive: 8 min 12 s of about 14 min). **Not done:
-> pictures 021–030, clips N06–N09, the joined film, its loudness, its upload.** Sections 1 and 3 hold figures that will
-> change; they are marked.
+> **State of this sheet (14 Dec 2026, Turn 4): the film is joined and on Drive.** It has been checked on still frames and
+> by measurement only. **Nobody has watched it and nobody has listened to it**; section 4 lists what to look at and the
+> eight doubts in the recorded text.
 
 Topic as given: "The World's Largest Cave: It Has a Forest, a River, and Clouds Inside", 10–15 minutes. The film is about
 Hang Sơn Đoòng in central Vietnam. It walks the cave once, from the entrance to the far exit, in the order the first
@@ -26,21 +24,26 @@ explorers' own reservation about Deer Cave.
 
 ## 1. The film file
 
-**There is no film file yet.** What exists:
-
-| Part | State |
+| | |
 |---|---|
-| Narration N01–N09, END | recorded, 781.1 s, aligned line by line, none flagged; on Drive as `EP40_narration_N01-N09_END.zip` |
-| Pictures 001–020 (N01–N05) | generated, looked at on two reduced sheets, four of them enlarged; on Drive as `EP40_B01_images_001-010.zip`, `EP40_B02_images_011-020.zip` |
-| Pictures 021–030 (N06–N09) | **not made** |
-| TITLE (9.0 s), N01 (84.7 s), N02 (98.1 s), N03 (90.2 s), N04 (100.2 s), N05 (99.1 s), END (11.0 s) | rendered; looked at on still frames (TITLE 6, N01 12, N02 17, N03 13, N04 16, N05 17, END 6); on Drive as `EP40_<part>.mp4`, ids in `tools/clip_ids.tsv`. Together 8 min 12 s |
-| N06–N09 | generated as code with empty picture slots; **not rendered** |
-| Joined film `EP40_SonDoong_FULL_1080p.mp4` | **not made** |
+| File | `EP40_SonDoong_FULL_1080p.mp4`, Drive folder `EP40_SonDoong`, id `1s12IXcR6WkE22a59NxcWtxin9JTlUiSs` |
+| Link | https://drive.google.com/file/d/1s12IXcR6WkE22a59NxcWtxin9JTlUiSs/view |
+| Length | 840.8 s = 14 min 0 s (asked: 10–15 min) |
+| Picture | 1920×1080, 30 fps, H.264, 25,224 frames |
+| Size, md5 | 567,766,739 bytes; `a8d1d6dd2c66c2b67904ede02f2a4f44` (the same on Drive as on the machine that made it) |
+| Sound | AAC 192 kbit/s, 48 kHz; −14.6 LUFS integrated, range 3.5 LU, true peak −3.2 dBFS; one gain for the whole film (+2.5 dB) and a peak limiter |
+| Silence | No gap of 2.5 s or more below −50 dB, except the last 2.9 s of the end card |
+| Parts | N01, TITLE, N02–N09, END, joined without encoding the picture again; each part is also on Drive (`tools/clip_ids.tsv`) |
 
-To be filled when the film is joined: Drive link, length, size, md5, loudness, silence check, the frames looked at.
+**How it was checked.** Every part on still frames taken inside the lines (TITLE 6, N01 12, N02 17, N03 13, N04 16, N05 17,
+N06 19 and 13, N07 15 and 11, N08 16, N09 15, END 6) and the joined film on 16 frames across its length: cards, plates,
+captions, tags and the illustration mark are as intended. Two parts were rendered twice, because the frames showed a line
+spoken over the wrong picture: N06 (the monkeys and birds were spoken over the blind fish) and N07 (the walk after the
+forest was spoken over the weak tunnel picture 018). The first renders are still on Drive as `EP40_N06.mp4` and
+`EP40_N07.mp4`; **the film uses `EP40_N06_v2.mp4` and `EP40_N07_v2.mp4`. The two old files can be deleted.**
 
-**What was not done, and will still be true when the film is joined unless you do it: nobody has watched any part, and
-nobody has listened to the narration.** Rendered parts are checked on still frames only.
+**What was not done: nobody has watched the film, and nobody has listened to the narration.** Still frames do not show
+movement, timing against the voice between the frames, or how a word is pronounced.
 
 ## 2. Upload settings
 
@@ -66,8 +69,7 @@ Keep the description and the pinned comment the same way: no link to a booking p
 
 ## 3. Description (adapt it, and fill the brackets)
 
-**The chapter times are estimates from the built clip lengths. Run `python3 tools/chapters.py` on the joined film and
-replace them.**
+The chapter times are measured on the rendered parts (`tools/chapters.py`, 11 of 11 lengths from renders).
 
 ```
 1990 டிசம்பர். வியட்நாம் காட்டுல மழைக்கு ஒதுங்கின ஒரு இளைஞர், ஒரு பாறையோட அடியில காத்து வீசற ஒரு துவாரத்தைப் பார்த்தார். உள்ள இறங்கல. இடத்தையும் மறந்துட்டார். 19 வருஷம் கழிச்சு அதே துவாரத்துக்கு ஒரு ஆய்வுக் குழுவைக் கூட்டிட்டுப் போனார். அது இதுவரை அளந்த குகைப் பாதைகள்லயே பெரியது: சோன் டூங்.
@@ -149,21 +151,27 @@ the paper above is as copied into `RESEARCH_NOTES.md`; compare it with the paper
   paper and the operator's pages, and shows no generated face of him: in every picture he is a figure seen from behind.
   **Picture 007 (N02, the walk to the cave in 2009) shows a young man, which fits 1990, not 2009, when he was about 40.**
   It was left in; say so if it should be made again.
-- **The pictures.** 001–020 were looked at on reduced sheets and four enlarged (011, 014, 017, 018), none at full size:
-  no face, no writing; every person is seen from behind or very small. 021–030 do not exist yet. What a viewer may
-  notice so far:
+- **The pictures.** All 30 were looked at on reduced sheets, and six enlarged (011, 014, 017, 018, 022, 029), none at full
+  size: no face, no writing; every person is seen from behind or very small. In 021–030 nothing was noticed at that
+  size. What a viewer may notice:
   - 016 (N04, the stalagmite): about ten times the height of the person at its foot, so some 20 m, not the 75 m the
     voice gives; its top leaves the frame. In the film it stands dimmed behind the drawn cross-section.
-  - 018 (N05, the far daylight, about 20 s on screen): the weakest picture so far. The opening with the daylight looks
-    regular, almost like a tunnel; the outlines are harder than in the other pictures; the lamps sit on the back of the
-    two helmets. It can be made again (one picture, then N05 rendered again, about eight minutes).
+  - 018 (N05, the far daylight, about 20 s on screen at the start of station 4, about 6:28–6:45 of the film): the weakest
+    picture. The opening with the daylight looks regular, almost like a tunnel; the outlines are harder than in the other
+    pictures; the lamps sit on the back of the two helmets. It is used nowhere else. It can be made again (one picture,
+    N05 rendered again, the film joined and uploaded again: about twenty minutes).
   - 017 (N04, the surveyor): the instrument is a small box with a dial; nothing on it can be read.
   - 014 (N03, the dive of 2019): the diver carries two lamps or small cylinders at the hip, not a full set of cylinders.
-- **Known flaws left in** (to be completed after the join):
+- **Known flaws left in:**
   - Where a line has no picture of its own, a picture from earlier in the film comes back (`script/fx_table.mjs`).
   - Station 3 (N04) is mostly drawings: from about 0:30 to 1:35 of that clip the pictures stay dimmed behind the
     cross-section, the two figures of the volume, the list of what "largest" means and the explorers' correction.
   - N04 at about 0:30: the label under the cross-section stands close above a two-line caption (they do not touch).
+  - N01 at about 1:03: the figure "200 மீ" stays on screen while the voice has gone on to the clouds.
+  - N06 at about 9:30–9:37: the new snail species of 2025 is spoken over the picture of the blind fish; there is no
+    picture of the snail (none was made, since nothing was read about what it looks like).
+  - N08 (station 7): the Guinness and UNESCO lines and the cable-car lines are text plates on a dark ground, about 45 s
+    in two stretches, with no picture.
   - The sound of each clip is levelled by measurement, not by ear.
   - The recording was made before the figures were checked. The check afterwards found no line that had to be recorded
     again; the points above are what it left open.
@@ -183,7 +191,7 @@ the paper above is as copied into `RESEARCH_NOTES.md`; compare it with the paper
 | Chapter cards | Layer card; account card | Station card: "நிலையம் n / 7", a schematic long section of the cave with the walker's place lit, the cross-section at that station to scale beside the Thanjavur vimana |
 | Pictures | Reproductions and generated scenes; 49 generated scenes and the account drawn in code | 30 generated scenes, marked on screen as illustrations for as long as they show; cross-sections, figures and one quotation drawn in code |
 | Tags | Five; five | Five: measured figure (5 lines), what the explorers wrote (16), estimate (2), on record (10), our explanation (11) |
-| Length | 23 min 59 s; 23 min 51 s | about 14 min, as asked (10–15) |
+| Length | 23 min 59 s; 23 min 51 s | 14 min 0 s, as asked (10–15) |
 | New rule | Paper against ground; asset side mint, liability side blue | A real place shown only in generated pictures carries a mark on screen, not only in the description; "largest" is never said without its sense |
 
 Same as before: the narration voice, generated stills with slow moves, captions at the bottom.
