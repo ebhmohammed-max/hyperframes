@@ -39,8 +39,9 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Doub
 
 ## Next
 
-1. `script/fx_table.mjs` for N07–N18 (N15: Selvi's two entries struck out with `xat`; N17: the three books).
-2. Pictures for N07–N18, ten a turn (about 30 more; `shots/shots.txt` is append only).
+1. `script/fx_table.mjs` holds plates for all 18 clips (76 of 92 lines); thin them out if the pictures are seen too little.
+2. Pictures for N07–N18, ten a turn: the 30 rows are planned in `shots/next_rows.txt` (move ten at a time to the end of
+   `shots/shots.txt`). Then `reuse` entries in `script/fx_table.mjs` for lines without a picture of their own.
 3. Render the remaining parts (one at a time), look at frames of each, upload each part.
 4. Join, relay upload, `PUBLISH.md` (read `YOUTUBE_POLICY.md` 13.2 onwards and 14 first), confirm series log row 39.
 
