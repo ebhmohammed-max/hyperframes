@@ -25,7 +25,7 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Line
 - All nine clips generate without error; stills of every card and plate looked at (`tools/stills.py`); corrected: the end
   card's three words overlapped; the entrance card's labels overlapped; station 6 showed the 90 m climb as a width.
 - **Rendered: TITLE (9.0 s), N01 (84.7 s), N02 (98.1 s), END (11.0 s).** Looked at on still frames inside the lines (TITLE 6,
-  N01 12, N02 16 with the subscribe pop-up at 44–47 s and the plate "2008" at 50 s, END 6): cards, plates, captions, tags and
+  N01 12, N02 17 with the subscribe pop-up at 44–47 s and the plate "2008" at 50 s, END 6): cards, plates, captions, tags and
   the line "AI உருவாக்கிய சித்திரிப்பு · குகையின் புகைப்படம் அல்ல" are as intended. Nobody has watched or listened to them.
   All four are on Drive (`tools/clip_ids.tsv`).
 - After the last corrections the plates of N04–N06 were looked at again (`$PY tools/stills.py N04 N05 N06 --E40SD`): the

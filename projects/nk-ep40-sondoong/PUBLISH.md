@@ -32,7 +32,7 @@ explorers' own reservation about Deer Cave.
 | Narration N01–N09, END | recorded, 781.1 s, aligned line by line, none flagged; on Drive as `EP40_narration_N01-N09_END.zip` |
 | Pictures 001–010 (N01, N02) | generated, looked at on one reduced sheet; on Drive as `EP40_B01_images_001-010.zip` |
 | Pictures 011–030 (N03–N09) | **not made** |
-| TITLE (9.0 s), N01 (84.7 s), N02 (98.1 s), END (11.0 s) | rendered; looked at on still frames (TITLE 6, N01 12, N02 16, END 6); on Drive as `EP40_<part>.mp4`, ids in `tools/clip_ids.tsv`. These four are 3 min 23 s of the film |
+| TITLE (9.0 s), N01 (84.7 s), N02 (98.1 s), END (11.0 s) | rendered; looked at on still frames (TITLE 6, N01 12, N02 17, END 6); on Drive as `EP40_<part>.mp4`, ids in `tools/clip_ids.tsv`. These four are 3 min 23 s of the film |
 | N03–N09 | generated as code with empty picture slots; **not rendered** |
 | Joined film `EP40_SonDoong_FULL_1080p.mp4` | **not made** |
 
