@@ -4,9 +4,9 @@
 #   bash tools/place_clips.sh
 cd "$(dirname "$0")/.."
 mkdir -p out/renders
-while IFS=$'\t' read -r c name id; do
-  [ -s "../../google_drive/$name" ] && [ ! -s out/renders/$c.mp4 ] && mv "../../google_drive/$name" out/renders/$c.mp4
+while IFS=$'\t' read -r c id rest; do   # columns: clip, drive_id, bytes, note; the Drive name is EP40_<clip>.mp4
+  [ "$c" = clip ] && continue
+  [ -s "../../google_drive/EP40_$c.mp4" ] && [ ! -s out/renders/$c.mp4 ] && mv "../../google_drive/EP40_$c.mp4" out/renders/$c.mp4
 done < tools/clip_ids.tsv
-[ -s ../../google_drive/EP40_TITLE_END.zip ] && unzip -o -q ../../google_drive/EP40_TITLE_END.zip -d out/renders/
-for c in N01 TITLE $(seq -f "N%02g" 2 18) END; do [ -s out/renders/$c.mp4 ] || echo "MISSING $c"; done
+for c in N01 TITLE $(seq -f "N%02g" 2 9) END; do [ -s out/renders/$c.mp4 ] || echo "MISSING $c"; done
 echo "$(ls out/renders/*.mp4 2>/dev/null | wc -l) clips in out/renders"

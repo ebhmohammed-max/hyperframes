@@ -34,9 +34,20 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Line
 - `PUBLISH.md` written as a sheet for an unfinished film (description draft, upload settings, eight doubts, what is ours).
 - Committed and pushed; PR #1 retitled "EP11–EP40".
 
+## Turn 3 (14 Dec 2026)
+
+- The machine had been wiped. Restored as in "After a wipe" below: branch from the remote, tool set, the narration zip,
+  the first picture zip and the four rendered parts from Drive.
+- **Pictures 011–020 generated** (N03 river, N04 great passage, N05 first skylight). Sheet looked at, and four of them
+  enlarged (011, 014, 017, 018): every person is seen from behind or is very small; no face, no writing. Zip on Drive.
+  What a viewer may notice: 016, the stalagmite is about ten times the height of the person at its foot, not the 75 m of
+  the narration (its top leaves the frame); 018, the far daylight sits in an opening that looks regular, almost like a
+  tunnel, the picture is harder in outline than the others, and the lamps sit on the back of the two helmets.
+- Stills of every card and plate of N03–N05 with their pictures looked at (`--E40SE`). N03, N04, N05 rendering.
+
 ## Next
 
-1. Pictures 011–020 (N03–N05), then 021–030 (N06–N09): `generate_image` with the prompts of `shots/prompts.json`, into
+1. Pictures 021–030 (N06–N09): `generate_image` with the prompts of `shots/prompts.json`, into
    `out/raw/NNN.jpg`; `$PY tools/batch.py <batch> <first> <last>`; look at the sheet; upload the zip.
 2. `node film/gen.mjs N03 …`; `$PY tools/stills.py N03 … --<prefix>`; `bash tools/render.sh N03 …`; frames inside the lines
    (`tools/frames.sh`); upload each part.
@@ -45,8 +56,16 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Line
 
 ## After a wipe
 
-`bash tools/setup.sh`; narration from `EP40_narration_N01-N09_END.zip`, pictures from the `EP40_Bnn_images_…` zips into
-`out/raw/` (file names carry the number), then `bash tools/restore.sh`.
+Everything outside git is lost between sessions (`out/`, the narration mp3 files, `<repo>/google_drive/`, `/tmp`).
+
+1. `git fetch origin arena/d486087a-hyperframes && git merge --ff-only FETCH_HEAD`; `bash tools/setup.sh` as a background
+   process (about two minutes; then `. /tmp/hfenv.sh`).
+2. Drive connector `download_file` (`{"input": {"file_id": …, "acknowledge_abuse": null, "supports_all_drives": true}}`) for
+   the narration zip, every picture zip and every part of `tools/clip_ids.tsv`; the files land in `<repo>/google_drive/`.
+3. `unzip -o -q ../../google_drive/EP40_narration_N01-N09_END.zip -d narration/`
+4. `bash tools/restore.sh` (pictures from the `_images_` zips into `google_drive/ep40_pics/raw/`, film copies in `out/img`);
+   `bash tools/place_clips.sh` (rendered parts into `out/renders/`).
+5. `node script/build.mjs && python3 shots/expand.py`; `node film/title.mjs; node film/end.mjs; node film/gen.mjs <clip>`.
 
 ## On Drive (folder `EP40_SonDoong`, id `1uUm7loZ6pwLkUBhDEFUKJ5Qbwyg0v3K_`)
 
@@ -54,4 +73,5 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Line
 | --- | --- |
 | `EP40_narration_N01-N09_END.zip` | `1xrPymULaxsqEaH6C8g0yCWYpfwa31-G-` |
 | `EP40_B01_images_001-010.zip` | `1wCFlqasyh_5n_dgLLFCmXW4vTnL3ZG_V` |
-| `EP40_TITLE.mp4`, `EP40_N01.mp4`, `EP40_N02.mp4`, `EP40_END.mp4` | `tools/clip_ids.tsv` |
+| `EP40_B02_images_011-020.zip` | `1Y3twUfa3EQbOAkLze6aiAIVHgJPa-hmB` |
+| `EP40_<part>.mp4` (TITLE, N01, N02, …, END) | `tools/clip_ids.tsv` |
