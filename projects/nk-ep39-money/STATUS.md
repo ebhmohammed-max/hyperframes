@@ -34,7 +34,11 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Doub
   - `tools/stills.py` adjusted (prefix `E39S`, `acct`). `tools/clip_ids.tsv` started (header only).
 - Stills of TITLE, END, N02, N04 looked at (`google_drive/_sheet_E39SA1.jpg`, `_sheet_E39SA2.jpg`); two faults found and mended
   (end card: two sentences ran into each other; account plate: foot line too small).
-- Render of TITLE, END, N01, N02 started (see the table below for what finished).
+- Rendered, frames looked at, uploaded: TITLE (9 s), END (13 s), N01–N06 (86.7, 94.9, 85.2, 75.8, 80.7, 66.3 s) = 511 s of the
+  film. A part renders in about 6.5 minutes. Parts measure −16.4 to −16.6 LUFS (the join raises them with gain 2.5).
+  Faults found on frames and mended before the kept render: number pairs too small (N01, N03, N05; sizing now counts
+  only letters that take width), a pair label that reached the divider (N01, N03). Ids: `tools/clip_ids.tsv`.
+- `shots/next_rows.txt`: the 30 picture rows for N07–N18, planned but not yet in `shots/shots.txt`.
 - Fact sheet: two rows moved from M to S (Zimbabwe 2009; shredding of soiled notes).
 
 ## Next
@@ -42,7 +46,8 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Doub
 1. `script/fx_table.mjs` holds plates for all 18 clips (76 of 92 lines); thin them out if the pictures are seen too little.
 2. Pictures for N07–N18, ten a turn: the 30 rows are planned in `shots/next_rows.txt` (move ten at a time to the end of
    `shots/shots.txt`). Then `reuse` entries in `script/fx_table.mjs` for lines without a picture of their own.
-3. Render the remaining parts (one at a time), look at frames of each, upload each part.
+3. Render N07–N18 (one queue at a time: `bash tools/render.sh N07 N08 …` as a background process), look at frames of each
+   (`bash tools/frames.sh <clip> <sheet> <times>`), upload each part, add its id to `tools/clip_ids.tsv`.
 4. Join, relay upload, `PUBLISH.md` (read `YOUTUBE_POLICY.md` 13.2 onwards and 14 first), confirm series log row 39.
 
 ## After a wipe
@@ -67,3 +72,4 @@ Folder `EP39_Money`, id `1p8NvpZbi_EqqIlmmiGqG8OB2Jbq8doWP`.
 | `EP39_B01_images_001-010.zip` | `1J2-KWPYTQZiQMD4HIm2HwXCLb1UzUcE0` | 1,498,239 |
 | `EP39_narration_N11-N18_END.zip` | `1WDSKynCf9he4Sec9kHY9X41gu4mSBp34` | 4,960,961 |
 | `EP39_B02_images_011-020.zip` | `13xC-Fr6a6K_rj8zKS4CtYUC41aS7xH6E` | 1,810,304 |
+| film parts `EP39_TITLE.mp4`, `EP39_END.mp4`, `EP39_N01.mp4`–`EP39_N06.mp4` | see `tools/clip_ids.tsv` | |
