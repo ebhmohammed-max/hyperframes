@@ -1,0 +1,106 @@
+[
+ {
+  "id": "N01",
+  "slug": "claim",
+  "sec": "HOOK",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "card": null,
+  "ch": 0
+ },
+ {
+  "id": "N02",
+  "slug": "babur",
+  "sec": "1",
+  "title": "பாபர்",
+  "stamp": "1526 · வெளியிலிருந்து வந்தவர்",
+  "pins": null,
+  "card": [
+   1
+  ],
+  "ch": 1
+ },
+ {
+  "id": "N03",
+  "slug": "humayun",
+  "sec": "2",
+  "title": "ஹுமாயூன்",
+  "stamp": "1530 · நான்கு சகோதரர்கள்",
+  "pins": null,
+  "card": [
+   2
+  ],
+  "ch": 2
+ },
+ {
+  "id": "N04",
+  "slug": "akbar",
+  "sec": "3",
+  "title": "அக்பர்",
+  "stamp": "1556 · 13 வயதுப் பேரரசர்",
+  "pins": null,
+  "card": [
+   3
+  ],
+  "ch": 3
+ },
+ {
+  "id": "N05",
+  "slug": "jahangir",
+  "sec": "4",
+  "title": "ஜஹாங்கீர்",
+  "stamp": "1605 · அப்பாவுக்கு எதிராக மகன்",
+  "pins": null,
+  "card": [
+   4
+  ],
+  "ch": 4
+ },
+ {
+  "id": "N06",
+  "slug": "shahjahan",
+  "sec": "5",
+  "title": "ஷாஜகான்",
+  "stamp": "1628 · தாஜ்மஹாலும் நான்கு மகன்களும்",
+  "pins": null,
+  "card": [
+   5
+  ],
+  "ch": 5
+ },
+ {
+  "id": "N07",
+  "slug": "aurangzeb",
+  "sec": "6",
+  "title": "ஔரங்கசீப்",
+  "stamp": "1658 · மிகப் பெரியது, மிகச் சோர்ந்தது",
+  "pins": null,
+  "card": [
+   6
+  ],
+  "ch": 6
+ },
+ {
+  "id": "N08",
+  "slug": "puppets",
+  "sec": "7",
+  "title": "பொம்மைகள்",
+  "stamp": "1707 · அரியணை உண்டு, அதிகாரம் இல்லை",
+  "pins": null,
+  "card": [
+   7
+  ],
+  "ch": 7
+ },
+ {
+  "id": "N09",
+  "slug": "tree",
+  "sec": "HOOK",
+  "title": "",
+  "stamp": "",
+  "pins": null,
+  "card": null,
+  "ch": 0
+ }
+]

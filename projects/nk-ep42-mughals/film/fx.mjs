@@ -1,0 +1,260 @@
+// EP42 picture language beyond the pictures themselves. One layer ("gfx", between the pictures and the tags), filled only where a
+// script line asks for it in script/fx_table.mjs. The owner's wish for this film (14 Dec 2026): not one look for everything.
+// So each KIND of statement has its own treatment, and a viewer can tell from the look what kind of thing is being said:
+//   year   { y, sub?, from?, until? }            a date opens the line: outlined numerals, top right, over the picture (no darkening)
+//   stat   [big, label, source, at?, until?]     a count or a measure: a number card on the left, over the picture; or a list of cards in turn
+//   pair   { a: [big, label], b: [big, label], at: [i, j], kk?, … }   two things weighed against each other, side by side
+//   page   { kk, rows: [[text, at?, "no" | "yes" | ""], …], … }      words WRITTEN at the time (Babur's memoir, Bernier): a sheet of paper, dark ink
+//   quote  { t, src, … }                         words SAID or handed down, or the film's own conclusion: large serif on the dark
+//   term   { w, kk?, m?, at?, mat?, … }          a word or a title that the line explains: the word alone, large, its meaning under it
+//   doc    { kk, rows: [[text, at?, cls?], …], foot?, … }            a rule or an arrangement set out point by point (cls: hi, red, dim)
+//   sibs   { kk?, win?, winAt?, riv: [[name, mark, at?, count?], …], rivAt?, … }   who stood for the throne and what became of each: a row of
+//          discs in a strip over the lower part of the picture, in the signs of the family tree (film/tree.mjs: x, eye, go, jail, eyex)
+//   chips  { w: [words], at, … }                 single words of today's speech, each in its own box
+//   map    { m: name, … }                        a place, a road, an extent (film/maps.mjs)
+//   plan   { … }                                 the order of battle at Panipat (film/maps.mjs)
+//   tree   { mode: "bare" | "full", … }          the family tree itself (film/tree.mjs)
+// A line lists its plates in `p: [ { k: kind, … }, … ]`; from / until = sentence of the line where a plate comes and goes (default: the
+// whole line). Every word and figure on a plate is said by the voice in that line (place names on a map may come from the line before).
+// Handled in film/gen.mjs: reuse [names], after [names], cuts [sentences].
+import { r, esc, sfx, FONTS } from "../kit/gen/lib.mjs";
+import { tree, legend, mark, T as TC } from "./tree.mjs";
+import { mapPlate, planPlate, MAP_CSS } from "./maps.mjs";
+
+export const K = { ink: "#f3ead8", dim: "rgba(243,234,216,0.62)", mint: "#e0a93f", blue: "#7fa6d9", red: "#e2553f", deep: "#0a0810" }; // paper white, gold leaf (the accent), lapis, madder red, night
+export const FULL = () => false; // no graphic of this film takes the pictures away from a line: they run on, darkened, under a plate
+const DIMS = new Set(["doc", "page", "quote", "pair", "term", "map", "plan", "tree"]), TRACK = { year: 3, sibs: 4, chips: 5 };
+
+export function buildFx({ cid, win, lead, D }) {
+  let css = `    ${FONTS.sansTa}\n    ${FONTS.serifTa}\n    ${FONTS.oswald}
+    .fxb { position: absolute; inset: 0; }
+    .fx-dim { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: radial-gradient(ellipse at 50% 40%, rgba(24,18,22,0.9) 0%, rgba(10,8,16,0.95) 70%); opacity: 0; }
+    .fx-doc { position: absolute; left: 180px; top: 164px; width: 1560px; }
+    .fx-k { font: 600 29px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; letter-spacing: 0.04em; color: ${K.mint}; white-space: nowrap; opacity: 0; }
+    .fx-rule { margin: 12px 0 22px 0; width: 300px; height: 3px; background: ${K.red}; transform-origin: 0% 50%; }
+    .fx-row { font: 600 45px/1.52 "NK Serif Tamil", serif; color: ${K.ink}; white-space: nowrap; opacity: 0; }
+    .fx-row.hi { color: ${K.mint}; } .fx-row.red { color: #f2a08c; } .fx-row.dim { color: ${K.dim}; font-weight: 500; }
+    .fx-foot { margin-top: 20px; font: 500 25px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; opacity: 0; }
+    .fx-q { position: absolute; left: 290px; top: 150px; width: 1340px; height: 600px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+    .fx-qm { height: 58px; font: 700 150px/1 "NK Serif Tamil", serif; color: ${K.red}; opacity: 0; }
+    .fx-qt { display: inline-block; font: 600 50px/1.55 "NK Serif Tamil", serif; color: ${K.ink}; text-wrap: balance; opacity: 0; }
+    .fx-qs { margin-top: 26px; font: 500 28px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; color: ${K.mint}; white-space: nowrap; opacity: 0; }
+    .fx-pair { position: absolute; left: 260px; top: 210px; width: 1400px; height: 500px; }
+    .fx-pk { position: absolute; left: 0; top: 0; width: 1400px; text-align: center; font: 600 29px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; letter-spacing: 0.04em; color: ${K.dim}; white-space: nowrap; opacity: 0; }
+    .fx-pa, .fx-pb { position: absolute; top: 90px; width: 640px; text-align: center; opacity: 0; }
+    .fx-pa { left: 0; } .fx-pb { left: 760px; }
+    .fx-pn { font: 600 150px/1.3 "NK Oswald", "NK Serif Tamil", sans-serif; white-space: nowrap; }
+    .fx-pa .fx-pn { color: ${K.ink}; } .fx-pb .fx-pn { color: ${K.mint}; }
+    .fx-pl { margin-top: 6px; font: 600 36px/1.5 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; }
+    .fx-pv { position: absolute; left: 699px; top: 120px; width: 3px; height: 240px; background: ${K.red}; transform-origin: 50% 0%; }
+    .fx-page { position: absolute; left: 330px; top: 146px; width: 1148px; padding: 30px 56px 38px 56px; background: linear-gradient(175deg, #f3e8cc 0%, #e4d4ad 100%); border: 1px solid #b89b62; box-shadow: 0 18px 60px rgba(0,0,0,0.75), inset 0 0 70px rgba(120,80,30,0.28); transform-origin: 50% 50%; opacity: 0; }
+    .fx-pgk { font: 600 27px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; letter-spacing: 0.03em; color: #8c2f1f; white-space: nowrap; padding-bottom: 8px; margin-bottom: 14px; border-bottom: 2px solid #8c2f1f; }
+    .fx-pgr { display: flex; align-items: center; gap: 18px; font: 600 46px/1.5 "NK Serif Tamil", serif; color: #2a1c12; white-space: nowrap; opacity: 0; }
+    .fx-pgr svg { flex: none; }
+    .fx-term { position: absolute; left: 160px; top: 236px; width: 1600px; text-align: center; }
+    .fx-tk { font: 600 30px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; letter-spacing: 0.08em; color: ${K.mint}; white-space: nowrap; opacity: 0; }
+    .fx-tw { display: inline-block; padding: 0 12px 10px 12px; font: 700 100px/1.45 "NK Serif Tamil", serif; color: ${K.ink}; white-space: nowrap; }
+    .fx-tr { margin: 6px auto 20px auto; width: 260px; height: 4px; background: ${K.mint}; transform-origin: 50% 50%; }
+    .fx-tm { font: 600 46px/1.5 "NK Sans Tamil", sans-serif; color: ${K.mint}; white-space: nowrap; opacity: 0; }
+    .fx-yr { position: absolute; right: 86px; top: 128px; text-align: right; opacity: 0; filter: drop-shadow(0 4px 18px rgba(0,0,0,0.85)); }
+    .fx-yn { font: 600 196px/1.02 "NK Oswald", sans-serif; letter-spacing: 0.02em; color: rgba(224,169,63,0.16); -webkit-text-stroke: 3px ${K.mint}; white-space: nowrap; }
+    .fx-yb { margin: 4px 0 0 auto; width: 100%; height: 5px; background: ${K.mint}; transform-origin: 100% 50%; }
+    .fx-ys { margin-top: 8px; font: 600 36px/1.4 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; text-shadow: 0 0 6px rgba(0,0,0,0.95), 0 2px 14px rgba(0,0,0,0.9); }
+    .fx-sb { position: absolute; left: 0; top: 548px; width: 1920px; height: 250px; background: linear-gradient(180deg, rgba(10,8,16,0) 0%, rgba(10,8,16,0.9) 26%, rgba(10,8,16,0.9) 80%, rgba(10,8,16,0) 100%); opacity: 0; }
+    .fx-sb svg { position: absolute; left: 0; top: 0; overflow: visible; }
+    .fx-chs { position: absolute; left: 0; top: 320px; width: 1920px; text-align: center; }
+    .fx-ch { display: inline-block; margin: 0 16px; padding: 8px 36px 14px 36px; border: 3px solid ${K.ink}; background: rgba(10,8,16,0.88); box-shadow: 0 8px 30px rgba(0,0,0,0.6); font: 600 66px/1.4 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; opacity: 0; }
+    .fx-tree { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; }${MAP_CSS}`;
+  let html = "", js = "", n = 0;
+  const audio = [], spans = [];
+  // U(w, i): when sentence i of the line begins (i may carry a fraction: 2.5 = the middle of sentence 2). The sentences are those of the spoken
+  // text, split at . ? ! : ; its time is the measured start of that sentence (see below). Only when the line's units do not match
+  // the alignment is it estimated from the share of the letters spoken before it and moved to the nearest phrase start within 1.3 s.
+  const U = (w, i) => {
+    const S = (w.l.say || w.l.cap).split(/(?<=[.?!:])\s+/).filter(Boolean), k = Math.min(Math.floor(i), S.length - 1), f = i - Math.floor(i);
+    if (Math.floor(i) >= S.length) throw new Error(`${cid} line ${w.q}: sentence ${i} asked, the line has ${S.length}`);
+    const tot = S.reduce((n, x) => n + x.length + 1, 0), off = S.slice(0, k).reduce((n, x) => n + x.length + 1, 0) + f * S[k].length;
+    // First choice: the measured start of that sentence. narration/align.json holds, per line, `un` = start and end of every
+    // sentence as the captions split them (at . ? ! …). A sentence that begins where such a unit begins takes the unit's start;
+    // one that begins inside a unit (after a colon) or a fraction takes its share of that unit, moved to a phrase start inside it.
+    // (Until 14 Dec 2026 the time was estimated over the whole line, which put 36 of 223 rows and figures 0.6 to 2.2 s off.)
+    const Un = (w.l.say || w.l.cap).split(/(?<=[.?!…])\s+/).map((x) => x.trim()).filter(Boolean), un = w.a.un;
+    if (un && un.length === Un.length) {
+      for (let j = 0, c = 0; j < Un.length; c += Un[j].length + 1, j++) {
+        if (off >= c + Un[j].length + 1 && j < Un.length - 1) continue;
+        const [u0, u1] = un[j], g = Math.max(0, (off - c) / Math.max(1, Un[j].length));
+        if (g < 1e-6) return r(lead + u0);
+        const e = u0 + (u1 - u0) * g;
+        const nr = f ? null : w.a.ph.map((p) => p[0]).filter((t) => t > u0 && t < u1 && Math.abs(t - e) < 1.3).sort((x, y) => Math.abs(x - e) - Math.abs(y - e))[0];
+        return r(lead + (nr ?? e));
+      }
+    }
+    const est = w.a.a0 + ((w.a.a1 - w.a.a0) * off) / tot;
+    const near = f ? null : w.a.ph.map((p) => p[0]).filter((t) => Math.abs(t - est) < 1.3).sort((x, y) => Math.abs(x - est) - Math.abs(y - est))[0];
+    return r(lead + (near ?? est));
+  };
+  const blk = (id, t0, t1, inner, track = 1) => { html += `    <div id="${id}" class="fxb clip" data-start="${r(t0)}" data-duration="${r(t1 - t0)}" data-track-index="${track}" data-layout-allow-overflow>\n${inner}\n    </div>\n`; };
+  const snd = (name, t, vol) => audio.push(sfx(name, t, vol, D));
+  const fin = (sel, t, extra = "", d = 0.4) => `      tl.fromTo("${sel}", { opacity: 0${extra ? ", " + extra.split("|")[0] : ""} }, { opacity: 1${extra ? ", " + extra.split("|")[1] : ""}, duration: ${d}, ease: "power2.out" }, ${r(t)});\n`;
+  const fout = (sel, t) => `      tl.to("${sel}", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${r(t - 0.32)});\n`;
+
+  const bl = (t) => [...t.replace(/[\u0BBE-\u0BCD\u0BD7]/g, "")].length; // letters that take width: Tamil vowel signs and the pulli ride on their consonant
+  const TXT = (x, y, t, size, fill, o = {}) => `<text x="${x}" y="${y}" text-anchor="${o.a || "start"}" font-family="${o.serif ? "NK Serif Tamil, serif" : "NK Sans Tamil, NK Oswald, sans-serif"}" font-weight="${o.w || 600}" font-size="${size}" fill="${fill}"${o.id ? ` id="${o.id}"` : ""}${o.op != null ? ` opacity="${o.op}"` : ""}>${esc(t)}</text>`;
+  const TICK = (c, d) => `<svg width="38" height="38" viewBox="0 0 38 38"><path d="${d}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+  for (let wi = 0; wi < win.length; wi++) {
+    const w = win[wi], fx = w.l.fx; if (!fx) continue;
+    const t0 = r(Math.max(0.05, w.t0 - 0.1)), tE = r(Math.min(D - 0.05, w.end - 0.12));
+    const used = {};
+    for (const p of fx.p || []) {
+      const id = `x${++n}`, kind = p.k;
+      const a0 = p.from != null ? Math.max(t0, U(w, p.from) - 0.1) : t0, a1 = p.until != null ? Math.min(tE, U(w, p.until) - 0.18) : tE;
+      if (a1 - a0 < 1.2) throw new Error(`${cid} line ${w.q}: plate ${kind} shorter than 1.2 s`);
+      const tr = TRACK[kind] || 2;
+      for (const [b0, b1] of used[tr] || []) if (a0 < b1 && b0 < a1) throw new Error(`${cid} line ${w.q}: two plates of track ${tr} at the same time (${kind})`);
+      (used[tr] ||= []).push([a0, a1]);
+      if (DIMS.has(kind)) spans.push([a0, a1]);
+      const at = (i, min = 0.3) => Math.min(a1 - 0.8, Math.max(a0 + min, i != null ? U(w, i) - 0.05 : 0));
+
+      if (kind === "doc") {
+        if (p.rows.length > 5) throw new Error(`${cid} line ${w.q}: more than 5 rows`);
+        const mx = Math.max(...p.rows.map(([t]) => [...t].length)); if (mx > 62) throw new Error(`${cid} line ${w.q}: a row of ${mx} letters (limit 62)`);
+        const fs = Math.max(34, Math.min(48, Math.floor(1560 / (0.73 * mx))));
+        const T = p.rows.map(([, i], k) => at(i, 0.35 + k * 0.25));
+        blk(id, a0, a1, `      <div id="${id}-d" class="fx-doc"><div id="${id}-k" class="fx-k">${esc(p.kk)}</div><div id="${id}-r" class="fx-rule"></div>
+${p.rows.map(([t, , cls = ""], k) => `        <div id="${id}-w${k}" class="fx-row ${cls}" style="font-size: ${fs}px">${esc(t)}</div>`).join("\n")}${p.foot ? `\n        <div id="${id}-f" class="fx-foot">${esc(p.foot)}</div>` : ""}
+      </div>`, 2);
+        js += fin(`#${id}-k`, a0 + 0.15) + `      tl.fromTo("#${id}-r", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, ${r(a0 + 0.25)});\n` +
+          p.rows.map((_, k) => fin(`#${id}-w${k}`, T[k], "x: -24|x: 0")).join("") + (p.foot ? fin(`#${id}-f`, Math.min(a1 - 0.9, T.at(-1) + 0.5)) : "") + fout(`#${id}-d`, a1);
+        snd("click-soft", T[0], 0.12);
+      } else if (kind === "page") {
+        if (p.rows.length > 6) throw new Error(`${cid} line ${w.q}: more than 6 rows on a page`);
+        const mx = Math.max(...p.rows.map(([t]) => bl(t) + 2)), fs = Math.max(32, Math.min(46, Math.floor(1148 / (0.86 * mx))));
+        const T = p.rows.map(([, i], k) => at(i, 0.5 + k * 0.25));
+        const M = { no: TICK("#a8281a", "M8 8L30 30M30 8L8 30"), yes: TICK("#2f6b3a", "M6 20L15 30L32 8") };
+        blk(id, a0, a1, `      <div id="${id}-g" class="fx-page"><div class="fx-pgk">${esc(p.kk)}</div>
+${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr" style="font-size: ${fs}px">${M[m] || ""}<span>${esc(t)}</span></div>`).join("\n")}
+      </div>`, 2);
+        js += `      tl.fromTo("#${id}-g", { opacity: 0, y: 70, rotation: 2.5 }, { opacity: 1, y: 0, rotation: -0.7, duration: 0.6, ease: "power3.out" }, ${r(a0 + 0.1)});\n` +
+          p.rows.map((_, k) => fin(`#${id}-w${k}`, T[k], "", 0.35)).join("") + `      tl.to("#${id}-g", { opacity: 0, y: -30, duration: 0.3, ease: "power2.in" }, ${r(a1 - 0.32)});\n`;
+        snd("whoosh-short", a0 + 0.1, 0.07);
+      } else if (kind === "quote") {
+        if ([...(p.src || "")].length > 90) throw new Error(`quote source line over 90 letters: ${p.src}`);
+        const len = [...p.t].length, fs = len <= 70 ? 58 : len <= 120 ? 52 : len <= 170 ? 46 : 40;
+        blk(id, a0, a1, `      <div id="${id}-q" class="fx-q"><div id="${id}-m" class="fx-qm">“</div><div id="${id}-t" class="fx-qt" style="font-size: ${fs}px">${esc(p.t)}</div><div id="${id}-s" class="fx-qs">${esc(p.src)}</div></div>`, 2);
+        js += fin(`#${id}-m`, a0 + 0.15, "", 0.3) + fin(`#${id}-t`, a0 + 0.3, "y: 18|y: 0", 0.7) + fin(`#${id}-s`, a0 + 1.1) + fout(`#${id}-q`, a1);
+      } else if (kind === "pair") {
+        const pn = Math.max(bl(p.a[0]), bl(p.b[0])), pf = Math.min(150, Math.floor(620 / (0.8 * pn))); // both the same size, each inside its 640 px half
+        const lf = (t) => { const f_ = Math.min(36, Math.floor(620 / (0.66 * bl(t)))); if (f_ < 27) throw new Error(`${cid} line ${w.q}: pair label too long: ${t}`); return f_; };
+        const ta = at(p.at[0]), tb = Math.max(ta + 0.5, at(p.at[1]));
+        blk(id, a0, a1, `      <div id="${id}-p" class="fx-pair">${p.kk ? `<div id="${id}-k" class="fx-pk">${esc(p.kk)}</div>` : ""}
+        <div id="${id}-a" class="fx-pa"><div class="fx-pn" style="font-size: ${pf}px">${esc(p.a[0])}</div><div class="fx-pl" style="font-size: ${lf(p.a[1])}px">${esc(p.a[1])}</div></div><div id="${id}-v" class="fx-pv"></div>
+        <div id="${id}-b" class="fx-pb"><div class="fx-pn" style="font-size: ${pf}px">${esc(p.b[0])}</div><div class="fx-pl" style="font-size: ${lf(p.b[1])}px">${esc(p.b[1])}</div></div>
+      </div>`, 2);
+        js += (p.kk ? fin(`#${id}-k`, a0 + 0.15) : "") + fin(`#${id}-a`, ta, "y: 16|y: 0") + `      tl.fromTo("#${id}-v", { scaleY: 0 }, { scaleY: 1, duration: 0.4, ease: "expo.out" }, ${r(tb - 0.2)});\n` + fin(`#${id}-b`, tb, "y: 16|y: 0") + fout(`#${id}-p`, a1);
+        snd("pop", ta, 0.08); snd("pop", tb, 0.1);
+      } else if (kind === "term") {
+        const fs = Math.min(128, Math.floor(1480 / (0.86 * bl(p.w)))), tw = at(p.at, 0.35), tm = p.m ? Math.max(tw + 0.6, at(p.mat)) : 0;
+        blk(id, a0, a1, `      <div id="${id}-t" class="fx-term">${p.kk ? `<div id="${id}-k" class="fx-tk">${esc(p.kk)}</div>` : ""}<div id="${id}-w" class="fx-tw" style="font-size: ${fs}px">${esc(p.w)}</div><div id="${id}-r" class="fx-tr"></div>${p.m ? `<div id="${id}-m" class="fx-tm">${esc(p.m)}</div>` : ""}</div>`, 2);
+        js += (p.kk ? fin(`#${id}-k`, a0 + 0.15) : "") + `      tl.fromTo("#${id}-w", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: ${r(Math.min(1.1, 0.35 + bl(p.w) * 0.035))}, ease: "power2.out" }, ${r(tw)});
+      tl.fromTo("#${id}-r", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, ${r(tw + 0.3)});\n` + (p.m ? fin(`#${id}-m`, tm, "y: 12|y: 0") : "") + fout(`#${id}-t`, a1);
+        snd("whoosh-short", tw, 0.07);
+      } else if (kind === "year") {
+        blk(id, a0, a1, `      <div id="${id}-y" class="fx-yr"><div class="fx-yn">${esc(p.y)}</div><div id="${id}-b" class="fx-yb"></div>${p.sub ? `<div class="fx-ys">${esc(p.sub)}</div>` : ""}</div>`, 3);
+        js += `      tl.fromTo("#${id}-y", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, ${r(a0 + 0.05)});
+      tl.fromTo("#${id}-b", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, ${r(a0 + 0.2)});
+      tl.to("#${id}-y", { opacity: 0, x: 40, duration: 0.3, ease: "power2.in" }, ${r(a1 - 0.32)});\n`;
+        snd("impact-bass-2", a0 + 0.05, 0.1);
+      } else if (kind === "sibs") {
+        const items = [...(p.win ? [[p.win, "win"]] : []), ...p.riv], N_ = items.length, DX = Math.min(340, 1500 / N_), X0 = 960 - ((N_ - 1) * DX) / 2, CY = 104;
+        let s_ = `<line x1="${r(X0)}" y1="${CY}" x2="${r(X0 + (N_ - 1) * DX)}" y2="${CY}" stroke="${TC.faint}" stroke-width="3"/>` + (p.kk ? TXT(960, 44, p.kk, 27, K.mint, { a: "middle" }) : "");
+        const tr_ = at(p.rivAt, 0.35); let j_ = "";
+        items.forEach(([nm, mk, i, cnt = 1], k) => {
+          const cx = r(X0 + k * DX), isW = mk === "win";
+          let g = "";
+          if (isW) g += `<circle id="${id}-ring" cx="${cx}" cy="${CY}" r="42" fill="none" stroke="${TC.gold}" stroke-width="3" opacity="0"/><circle cx="${cx}" cy="${CY}" r="30" fill="${TC.gold}" stroke="${TC.deep}" stroke-width="3"/>`;
+          else { for (let c = cnt - 1; c >= 0; c--) g += `<circle cx="${cx + c * 20}" cy="${CY}" r="24" fill="${TC.deep}" stroke="${TC.ink}" stroke-width="3"/>`; }
+          if (nm) g += TXT(cx + (cnt - 1) * 10, CY + 74, nm, 31, isW ? TC.gold : TC.ink, { a: "middle", id: `${id}-n${k}` });
+          s_ += `<g id="${id}-i${k}" opacity="0">${g}</g>`;
+          j_ += fin(`#${id}-i${k}`, isW ? a0 + 0.3 : tr_ + (k - (p.win ? 1 : 0)) * 0.18, "", 0.35);
+          if (!isW && mk) {
+            const tm_ = at(i, 0.6); let mm = "";
+            for (let c = 0; c < cnt; c++) mm += mark(mk, cx + c * 20, CY, 24);
+            s_ += `<g id="${id}-k${k}" opacity="0">${mm}</g>`;
+            j_ += `      tl.fromTo("#${id}-k${k}", { opacity: 0, scale: 1.8, svgOrigin: "${cx} ${CY}" }, { opacity: 1, scale: 1, duration: 0.28, ease: "power3.out" }, ${r(tm_)});\n` + (nm ? `      tl.to("#${id}-n${k}", { opacity: 0.55, duration: 0.3 }, ${r(tm_ + 0.1)});\n` : "");
+            snd("click-soft", tm_, 0.16);
+          }
+        });
+        if (p.win && p.winAt != null) j_ += `      tl.fromTo("#${id}-ring", { opacity: 0, scale: 0.7, svgOrigin: "${r(X0)} ${CY}" }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2)" }, ${r(at(p.winAt))});\n`;
+        blk(id, a0, a1, `      <div id="${id}-s" class="fx-sb"><svg viewBox="0 0 1920 250" width="1920" height="250">${s_}</svg></div>`, 4);
+        js += fin(`#${id}-s`, a0, "", 0.35) + j_ + fout(`#${id}-s`, a1);
+      } else if (kind === "chips") {
+        const tc = at(p.at), step = p.step || 0.6;
+        blk(id, a0, a1, `      <div id="${id}-c" class="fx-chs">${p.w.map((t, k) => `<span id="${id}-c${k}" class="fx-ch" style="transform: rotate(${k % 2 ? 1.5 : -1.5}deg)">${esc(t)}</span>`).join("")}</div>`, 5);
+        p.w.forEach((_, k) => { js += `      tl.fromTo("#${id}-c${k}", { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.25, ease: "power3.out" }, ${r(tc + k * step)});\n`; snd("key-press", tc + k * step, 0.2); });
+        js += fout(`#${id}-c`, a1);
+      } else if (kind === "map" || kind === "plan") {
+        const T_ = (i) => U(w, Math.min(i, 99)), o = kind === "map" ? mapPlate(id, p.m, T_, a0, a1) : planPlate(id, T_, a0, a1);
+        blk(id, a0, a1, o.html, 2); js += o.js; for (const [nm, t, v] of o.snd) snd(nm, Math.min(a1 - 0.5, Math.max(a0, t)), v);
+      } else if (kind === "tree") {
+        let s_ = "", j_ = "";
+        if (p.mode === "bare") { // the opening: seven rings, no names yet; the two questions of the film beside them
+          s_ += tree(id, { x: 330, y: 176, rowH: 86, bare: true });
+          s_ += TXT(400, 176 + 86 * 2.5 + 12, "முதல் ஆறு தலைமுறை: ஒவ்வொண்ணா", 31, K.dim, { id: `${id}-a` , op: 0 }) + TXT(400, 176 + 86 * 6 + 12, "ஏழாவதும் பின்னாடி வந்தவங்களும்: ஒண்ணா", 31, K.dim, { id: `${id}-b`, op: 0 });
+          s_ += TXT(1040, 330, "ஒவ்வொரு இடத்துலயும் ஒரே கேள்வி", 30, K.mint, { id: `${id}-k`, op: 0 }) + TXT(1040, 420, "அரியணைக்கு எத்தனை பேர்", 50, K.ink, { serif: 1, id: `${id}-q1`, op: 0 }) + TXT(1040, 488, "நின்னாங்க?", 50, K.ink, { serif: 1, id: `${id}-q1b`, op: 0 }) + TXT(1040, 596, "ஜெயிச்சவர் அதுக்கு என்ன விலை", 50, K.ink, { serif: 1, id: `${id}-q2`, op: 0 }) + TXT(1040, 664, "கொடுத்தார்?", 50, K.ink, { serif: 1, id: `${id}-q2b`, op: 0 });
+          const t2 = at(p.rows ?? 2), t7 = at(p.last ?? 2.5);
+          for (let g = 1; g <= 7; g++) j_ += `      tl.fromTo("#${id}-r${g}", { opacity: 0.25 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, ${r(g < 7 ? t2 + (g - 1) * Math.min(0.3, (t7 - t2 - 0.3) / 6) : t7)});\n`;
+          j_ += fin(`#${id}-a`, t2 + 0.2) + fin(`#${id}-b`, t7 + 0.1) + fin(`#${id}-k`, at(p.ask ?? 3)) + fin(`#${id}-q1`, at(p.q1 ?? 4), "", 0.4) + fin(`#${id}-q1b`, at(p.q1 ?? 4) + 0.1, "", 0.4) + fin(`#${id}-q2`, at(p.q2 ?? 5), "", 0.4) + fin(`#${id}-q2b`, at(p.q2 ?? 5) + 0.1, "", 0.4);
+        } else { // the closing: every row told, every mark shown
+          s_ += tree(id, { x: 500, y: 168, rowH: 86, full: true }) + legend(396, 752);
+          const tp = at(p.pulse ?? 1);
+          for (let g = 1; g <= 7; g++) j_ += `      tl.fromTo("#${id}-r${g}", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, ${r(a0 + 0.3 + g * 0.12)});\n`;
+          for (const g of [2, 3, 5, 6]) j_ += `      tl.fromTo("#${id}-v${g}", { opacity: 1 }, { opacity: 0.25, duration: 0.25, yoyo: true, repeat: 3, ease: "sine.inOut" }, ${r(tp + 0.2)});\n`;
+        }
+        blk(id, a0, a1, `      <svg id="${id}-t" class="fx-tree" viewBox="0 0 1920 1080">${s_}</svg>`, 2);
+        js += fin(`#${id}-t`, a0 + 0.1, "", 0.45) + j_ + fout(`#${id}-t`, a1);
+      } else throw new Error(`${cid} line ${w.q}: no plate kind ${kind}`);
+    }
+
+    // ── number card
+    const STATS = fx.stat ? (Array.isArray(fx.stat[0]) ? fx.stat : [fx.stat]) : []; // one card, or several in turn: each leaves when the next arrives
+    for (let si = 0; si < STATS.length; si++) {
+      if (si && !(STATS[si][3] > STATS[si - 1][3])) throw new Error(`${cid} line ${w.q}: number cards of a list must arrive at later sentences (card ${si})`);
+      const [big, lab, src = "", at_, until] = STATS[si], id = `x${++n}s${si}`, s0 = Math.max(t0, U(w, at_ ?? w.a.un.length - 1) - 0.05);
+      const s1 = Math.min(si + 1 < STATS.length ? U(w, STATS[si + 1][3]) - 0.15 : tE, until != null ? U(w, until) - 0.2 : 1e9);
+      if (s1 - s0 < 1.0) throw new Error(`${cid} line ${w.q}: number card ${big} shorter than 1 s`);
+      css += `
+    #${id}-c { position: absolute; left: 64px; top: 150px; padding: 14px 40px 18px 30px; background: linear-gradient(170deg, rgba(40,30,24,0.95) 0%, rgba(10,8,16,0.95) 100%); border-left: 8px solid ${K.mint}; box-shadow: 0 10px 40px rgba(0,0,0,0.6); opacity: 0; }
+    #${id}-b { font: 600 108px/1.2 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${K.mint}; white-space: nowrap;${/[\u0B80-\u0BFF]/.test(big) ? " padding-bottom: 14px;" : ""} }
+    #${id}-l { font: 600 34px/1.4 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; }
+    #${id}-s { margin-top: 4px; font: 500 25px/1.4 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; }`;
+      blk(id, s0, s1, `      <div id="${id}-c"><div id="${id}-b">${esc(big)}</div><div id="${id}-l">${esc(lab)}</div>${src ? `<div id="${id}-s">${esc(src)}</div>` : ""}</div>`, 1);
+      js += `      tl.fromTo("#${id}-c", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, ${r(s0)});
+      tl.to("#${id}-c", { opacity: 0, duration: 0.25, ease: "power2.in" }, ${r(s1 - 0.28)});\n`;
+      snd("pop", s0 + 0.1, 0.1);
+    }
+  }
+  // the darkening under the plates: one layer per run of plates (two plates less than 0.7 s apart share it, so the picture does not flash between them)
+  const runs = [];
+  for (const [a, b] of spans.sort((x, y) => x[0] - y[0])) { const L = runs.at(-1); if (L && a - L[1] < 0.7) L[1] = Math.max(L[1], b); else runs.push([a, b]); }
+  let dim = "";
+  runs.forEach(([a, b], k) => {
+    dim += `    <div id="xd${k}" class="fxb clip" data-start="${r(a)}" data-duration="${r(b - a)}" data-track-index="0" data-layout-allow-overflow><div id="xd${k}-i" class="fx-dim"></div></div>\n`;
+    js += `      tl.fromTo("#xd${k}-i", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, ${r(a)});\n      tl.to("#xd${k}-i", { opacity: 0, duration: 0.35, ease: "power2.in" }, ${r(b - 0.36)});\n`;
+  });
+  html = dim + html;
+  if (!html) html = `    <div id="x0" class="fxb clip" data-start="0" data-duration="0.1" data-track-index="1"></div>\n`;
+  return { css, html, js, audio };
+}
+
+/** Object card background: the object's picture, dark and slowly moving. */
+export function cardBg(plate, CARD) {
+  return {
+    css: `
+    #k-pic { position: absolute; inset: 0; overflow: hidden; }
+    #k-pic img { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; filter: blur(14px) saturate(0.6) brightness(0.4); }
+    #k-shade { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 46%, rgba(24,21,17,0.55) 0%, rgba(5,7,11,0.9) 80%); }`,
+    html: `      <div id="k-pic"><img id="k-img" src="assets/plates/${plate}.jpg" alt="" /></div>\n      <div id="k-shade"></div>\n`,
+    js: `      tl.fromTo("#k-img", { scale: 1.1 }, { scale: 1.18, duration: ${r(CARD + 0.5)}, ease: "none" }, 0);\n`,
+  };
+}
