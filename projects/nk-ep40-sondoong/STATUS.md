@@ -77,4 +77,5 @@ Everything outside git is lost between sessions (`out/`, the narration mp3 files
 | `EP40_narration_N01-N09_END.zip` | `1xrPymULaxsqEaH6C8g0yCWYpfwa31-G-` |
 | `EP40_B01_images_001-010.zip` | `1wCFlqasyh_5n_dgLLFCmXW4vTnL3ZG_V` |
 | `EP40_B02_images_011-020.zip` | `1Y3twUfa3EQbOAkLze6aiAIVHgJPa-hmB` |
+| `EP40_B03_images_021-030.zip` | `1Fog0QrQro32nlp-bg_PS3D2npTk4TfIK` |
 | `EP40_<part>.mp4` (TITLE, N01, N02, …, END) | `tools/clip_ids.tsv` |
