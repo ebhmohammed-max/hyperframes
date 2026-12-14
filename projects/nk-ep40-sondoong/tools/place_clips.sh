@@ -6,7 +6,9 @@ cd "$(dirname "$0")/.."
 mkdir -p out/renders
 while IFS=$'\t' read -r c id rest; do   # columns: clip, drive_id, bytes, note; the Drive name is EP40_<clip>.mp4
   [ "$c" = clip ] && continue
-  [ -s "../../google_drive/EP40_$c.mp4" ] && [ ! -s out/renders/$c.mp4 ] && mv "../../google_drive/EP40_$c.mp4" out/renders/$c.mp4
+  for f in "../../google_drive/EP40_${c}_v2.mp4" "../../google_drive/EP40_$c.mp4"; do   # a second render is on Drive as EP40_<clip>_v2.mp4
+    [ -s "$f" ] && [ ! -s out/renders/$c.mp4 ] && mv "$f" out/renders/$c.mp4
+  done
 done < tools/clip_ids.tsv
 for c in N01 TITLE $(seq -f "N%02g" 2 9) END; do [ -s out/renders/$c.mp4 ] || echo "MISSING $c"; done
 echo "$(ls out/renders/*.mp4 2>/dev/null | wc -l) clips in out/renders"
