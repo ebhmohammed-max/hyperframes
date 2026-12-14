@@ -1,9 +1,9 @@
 # EP41 publish sheet
 
 **வாயேஜர் 1 · மனிதன் செய்ததில் மிகத் தொலைவில் · இன்னும் என்ன அனுப்புகிறது?** (Voyager 1 · the farthest thing humans have
-made · what does it still send?) · நிலவன் கதைகள் · 1920×1080, 30 fps · @@LENTXT@@
+made · what does it still send?) · நிலவன் கதைகள் · 1920×1080, 30 fps · 7 min 30 s (450.0 s)
 
-> **State of this sheet (14 Dec 2026): @@STATE@@** It has been checked on still frames and by measurement only.
+> **State of this sheet (14 Dec 2026): the film is joined and on Drive.** It has been checked on still frames and by measurement only.
 > **Nobody has watched it and nobody has listened to it**; section 4 lists what to look at and the doubts in the recorded text.
 > **The film reports news that is still moving** (the outage of 14 Nov 2026 and the partial recovery of 8 Dec): look up
 > NASA's Voyager blog on the day of upload (section 4, point 1).
@@ -26,19 +26,21 @@ the space between the stars but has not left the solar system.
 
 | | |
 |---|---|
-| File | `EP41_Voyager_FULL_1080p.mp4`, Drive folder `EP41_Voyager`, @@FILEID@@ |
-| Link | @@LINK@@ |
-| Length | @@LEN@@ (asked: 6+ min) |
-| Picture | 1920×1080, 30 fps, H.264, @@FRAMES@@ frames |
-| Size, md5 | @@BYTES@@ bytes; `@@MD5@@` @@MD5NOTE@@ |
-| Sound | AAC 192 kbit/s, 48 kHz; @@LOUD@@; one gain for the whole film (@@GAIN@@ dB) and a peak limiter |
-| Silence | @@SILENCE@@ |
-| Parts | N01, TITLE, N02–N06, END, joined without encoding the picture again (@@PARTS@@) |
+| File | `EP41_Voyager_FULL_1080p.mp4`, Drive folder `EP41_Voyager`, id `12FGP_rSiHeY_LCwN1HQVxBCmCF0iGVzv` |
+| Link | https://drive.google.com/file/d/12FGP_rSiHeY_LCwN1HQVxBCmCF0iGVzv/view |
+| Length | 450.0 s = 7 min 30 s (asked: 6+ min) |
+| Picture | 1920×1080, 30 fps, H.264, 13,500 frames |
+| Size, md5 | 203,305,556 bytes; `cf5114e5c822fdac516bbd600a5af6ce` (the same on Drive as on the machine that made it) |
+| Sound | AAC 192 kbit/s, 48 kHz; −14.7 LUFS integrated, range 3.6 LU, true peak −3.3 dBFS; one gain for the whole film (+2.5 dB) and a peak limiter |
+| Silence | No gap of 2.5 s or more below −50 dB, except the last 3.3 s of the end card |
+| Parts | N01, TITLE, N02–N06, END, joined without encoding the picture again (of the parts only `EP41_TITLE.mp4` and `EP41_END.mp4` are on Drive: the upload service refused further files in that session; the film itself went up another way and is complete) |
 
 **How it was checked.** Before rendering: still frames of the title, the end card, every chapter card and every line that
 carries a plate (38 stills), with the picture under each. After rendering: frames taken inside the lines of every part
-(@@FRAMECOUNTS@@) and @@JOINFRAMES@@ frames across the joined film: cards, lamps, plates, captions, tags and the illustration
-mark are as intended. No part had to be rendered twice.
+(TITLE 4, N01 12, N02 14, N03 15, N04 14 and, after the second render, 9, N05 17, N06 14, END 6) and 16 frames across the joined film: cards, lamps, plates, captions, tags and the illustration
+mark are as intended. One part was rendered twice: in N04 a number card ("2004") came up late and stayed on screen while
+the voice had gone on to the computers; the two cards were made one ("21 வருஷம் · 2004-இல் கைவிட்ட உந்திகள்") and N04 was
+rendered and looked at again. The first render was never uploaded.
 
 **What was not done: nobody has watched the film, and nobody has listened to the narration.** Still frames do not show
 movement, timing against the voice between the frames, or how a word is pronounced.
@@ -66,7 +68,7 @@ or suggest that NASA made or approved the film, and names no NASA person. Keep t
 
 ## 3. Description (adapt it, and fill the brackets)
 
-The chapter times are measured on the rendered parts (`tools/chapters.py`, @@CHNOTE@@).
+The chapter times are measured on the rendered parts (`tools/chapters.py`, 8 of 8 lengths from renders).
 
 ```
 நீங்க இப்ப ஒரு ரேடியோ செய்தி அனுப்பினா, அது ஒளியோட வேகத்துல போகும். நிலாவுக்கு ஒண்ணரை நொடி. சூரியனுக்கு 8 நிமிஷம். ஆனா ஒரு இடத்துக்கு மட்டும் அது போய்ச் சேர ஒரு முழு நாள் ஆகும். அங்க இருக்கறது வாயேஜர் 1: மனுஷன் செஞ்சதுலயே மிகத் தொலைவுல இருக்கற பொருள்.
@@ -80,7 +82,12 @@ The chapter times are measured on the rendered parts (`tools/chapters.py`, @@CHN
 திரையில ஒவ்வொரு வாக்கியத்துக்கும் மேல அது எந்த வகைன்னு ஒரு குறி இருக்கு: அளந்த எண் / நாசா சொன்னது / மதிப்பீடு / பதிவான உண்மை / எங்க விளக்கம்.
 
 அத்தியாயங்கள்
-@@CHAPTERS@@
+0:00 தொடக்கம்: ஒரு ஹலோ
+1:24 கட்டம் 1 · கண்கள்
+2:29 கட்டம் 2 · எல்லை
+3:45 கட்டம் 3 · பழுது
+4:55 கட்டம் 4 · கடைசி ரெண்டு
+6:15 கட்டம் 5 · பிறகு
 
 படத்துல எளிமையா சொன்னது
 - "10 அறிவியல் கருவி"ங்கறது நாசா சொல்ற எண்ணிக்கை. விண்கலத்தோட ரேடியோவையே பயன்படுத்தின ஒரு ஆய்வையும் சேர்த்து 11னு சில பட்டியல்கள் சொல்லுது.
@@ -117,7 +124,7 @@ table; shorter ones of the others. The titles above are as the search gave them;
   காஸ்மிக் கதிர், காந்தப்புலம்; and the figures (3 லட்சம், 2,590 கோடி, 61,000, 470 வாட், 22½ மணி, 23 வாட், 1.7 ஒளி-வருஷம், 40,000).
   A synthetic voice can misread a figure with a decimal point or a fraction.
 - **Doubts in the recorded text.** The narration is recorded; a wrong one means recording that clip again and rendering it again.
-  1. **N05, the news (about @@T_NEWS@@ of the film).** The voice says: on 14 Nov 2026 the data stopped; on 8 Dec the engineering
+  1. **N05, the news (about 5:48–6:15 of the film).** The voice says: on 14 Nov 2026 the data stopped; on 8 Dec the engineering
      data came back; "at the time of making this film, in mid-December 2026, the science data has not come back". That is
      NASA's post of 10 Dec. A command of 11 Dec had its reply due on 13 Dec; a search on 14 Dec found no report of the result.
      **If NASA has since announced that science data is back (or that it is not coming back), the line is still true as
@@ -172,7 +179,7 @@ table; shorter ones of the others. The titles above are as the search gave them;
 | Chapter cards | Account card; station card with a cross-section | Step card: "கட்டம் n / 5", the lamp board with the lamps of that step going dark, the craft's place on the line from Earth and the light-time |
 | Pictures | 49 and 30 generated scenes | 10 generated scenes, marked on screen as illustrations and not NASA photographs; the lamp board, figures and lists drawn in code |
 | Tags | Five; five | Five: measured figure (1 line), what NASA said (13), estimate (2), on record (7), our explanation (6) |
-| Length | 23 min 51 s; 14 min 0 s | @@LEN2@@, as asked (6+) |
+| Length | 23 min 51 s; 14 min 0 s | 7 min 30 s, as asked (6+) |
 | New rule | Asset side and liability side; "largest" never without its sense | News that is still moving is dated in the voice and on the plate; a real machine shown only in generated pictures is marked as such for the whole film |
 
 Same as before: the narration voice, generated stills with slow moves, captions at the bottom.

@@ -29,3 +29,5 @@ no 429; about 290 MB a call.
 
 EP40 (568 MB, six pieces, two pushes of three, three `execute_query` calls, 14 Dec 2026): about two minutes, no 429;
 about 250 MB a call.
+
+EP41 (203 MB, three pieces, one push, one `execute_query` call, 14 Dec 2026): under a minute, no 429.
