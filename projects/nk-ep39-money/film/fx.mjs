@@ -99,7 +99,8 @@ ${d.rows.map(([t, , cls = ""], k) => `        <div id="${id}-w${k}" class="fx-ro
       snd("whoosh-short", a0 + 0.25, 0.08);
     }
     if (fx.pair) {
-      const pn = Math.max([...fx.pair.a[0]].length, [...fx.pair.b[0]].length), pf = Math.min(150, Math.floor(620 / (0.74 * pn))); // both numbers the same size, each inside its 640 px half
+      const bl = (t) => [...t.replace(/[\u0BBE-\u0BCD\u0BD7]/g, "")].length; // letters that take width: Tamil vowel signs and the pulli ride on their consonant
+      const pn = Math.max(bl(fx.pair.a[0]), bl(fx.pair.b[0])), pf = Math.min(150, Math.floor(620 / (0.8 * pn))); // both numbers the same size, each inside its 640 px half
       const p = fx.pair, ta = Math.max(a0 + 0.3, U(w, p.at[0]) - 0.05), tb = Math.max(ta + 0.5, U(w, p.at[1]) - 0.05);
       blk(id, a0, a1, `      <div id="${id}-p" class="fx-pair">${p.k ? `<div id="${id}-k" class="fx-pk">${esc(p.k)}</div>` : ""}
         <div id="${id}-a" class="fx-pa"><div class="fx-pn" style="font-size: ${pf}px">${esc(p.a[0])}</div><div class="fx-pl">${esc(p.a[1])}</div></div><div id="${id}-v" class="fx-pv"></div>
@@ -116,7 +117,7 @@ ${d.rows.map(([t, , cls = ""], k) => `        <div id="${id}-w${k}" class="fx-ro
       const mx = Math.max(...[...A, ...B].flatMap(([t]) => t.split("|").map((x) => [...x].length))); if (mx > 27) throw new Error(`${cid} line ${w.q}: an entry of ${mx} letters (limit 27)`);
       const two = [...A, ...B].some(([t]) => t.includes("|")), fs = Math.max(32, Math.min(two ? 44 : 52, Math.floor(640 / (0.73 * mx)))), RH = two ? 158 : 108;
       const tm = (at, k) => Math.min(a1 - 1.0, Math.max(a0 + 0.9 + k * 0.2, at != null ? U(w, at) - 0.05 : 0));
-      const ent = (rows, s) => rows.map(([t, , xat], k) => `        <div id="${id}-${s}${k}" class="fx-ace ${s}" style="top: ${150 + k * RH}px; font-size: ${fs}px"><span id="${id}-${s}${k}t" class="fx-act">${esc(t.split("|")[0])}${t.includes("|") ? `<b class="fx-acn">${esc(t.split("|")[1])}</b>` : ""}${xat != null ? `<i id="${id}-${s}${k}x" class="fx-acx"></i>` : ""}</span></div>`).join("\n");
+      const ent = (rows, s) => rows.map(([t, , xat], k) => `        <div id="${id}-${s}${k}" class="fx-ace ${s}" style="top: ${150 + k * RH}px; font-size: ${fs}px"><span id="${id}-${s}${k}t" class="fx-act">${esc(t.split("|")[0])}${t.includes("|") ? `<b class="fx-acn">${esc(t.split("|")[1])}</b>` : ""}${xat != null ? (t.includes("|") ? `<i id="${id}-${s}${k}x" class="fx-acx" style="top: 22%"></i><i id="${id}-${s}${k}y" class="fx-acx" style="top: 67%"></i>` : `<i id="${id}-${s}${k}x" class="fx-acx"></i>`) : ""}</span></div>`).join("\n");
       blk(id, a0, a1, `      <div id="${id}-p" class="fx-ac" style="top: ${150 + (3 - Math.max(A.length, B.length, 1)) * (two ? 22 : 40)}px"><div id="${id}-k" class="fx-ack">${esc(c.k)}</div><div id="${id}-h" class="fx-ach"></div><div id="${id}-v" class="fx-acv" style="height: ${92 + Math.max(A.length, B.length, 1) * RH}px"></div>
         <div id="${id}-la" class="fx-acl a">சொத்துப் பக்கம்</div><div id="${id}-lb" class="fx-acl b">கடன் பக்கம்</div>
 ${ent(A, "a")}
@@ -128,10 +129,10 @@ ${ent(B, "b")}${c.foot ? `\n        <div id="${id}-f" class="fx-acf" style="top:
       for (const [rows, s] of [[A, "a"], [B, "b"]]) rows.forEach(([, at, xat], k) => {
         const t = tm(at, k); lastT = Math.max(lastT, t);
         js += fin(`#${id}-${s}${k}`, t, "y: 12|y: 0", 0.35); snd("click-soft", t, 0.14);
-        if (xat != null) { // struck out: the red line is drawn across the entry and the entry goes pale
+        if (xat != null) { // struck out: the red line is drawn across the entry (across both of its lines) and the entry goes pale
           const tx = Math.min(a1 - 0.8, Math.max(t + 0.8, U(w, xat) - 0.05)); lastT = Math.max(lastT, tx);
-          js += `      tl.fromTo("#${id}-${s}${k}x", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "power2.out" }, ${r(tx)});
-      tl.to("#${id}-${s}${k}t", { color: "rgba(241,236,221,0.45)", duration: 0.35, ease: "power1.out" }, ${r(tx)});\n`;
+          js += `      tl.fromTo("#${id}-${s}${k}x, #${id}-${s}${k}y", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "power2.out" }, ${r(tx)});
+      tl.to("#${id}-${s}${k}t", { opacity: 0.45, duration: 0.35, ease: "power1.out" }, ${r(tx)});\n`;
           snd("pop", tx, 0.08);
         }
       });
