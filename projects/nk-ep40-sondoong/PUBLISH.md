@@ -5,7 +5,7 @@ forest) · நிலவன் கதைகள் · 1920×1080, 30 fps · about 
 
 > **State of this sheet (14 Dec 2026, Turn 2): THE FILM IS NOT FINISHED. Do not upload anything yet.**
 > Done: script, narration (all nine clips and the end card), pictures 001–010 of 30, the film code, the title, clips N01
-> and N02 and the end card (see section 1 for which are rendered and looked at). **Not done: pictures 011–030, clips
+> and N02 and the end card (rendered, looked at on still frames, on Drive). **Not done: pictures 011–030, clips
 > N03–N09, the joined film, its loudness, its upload.** Sections 1 and 3 hold figures that will change; they are marked.
 
 Topic as given: "The World's Largest Cave: It Has a Forest, a River, and Clouds Inside", 10–15 minutes. The film is about
@@ -32,7 +32,7 @@ explorers' own reservation about Deer Cave.
 | Narration N01–N09, END | recorded, 781.1 s, aligned line by line, none flagged; on Drive as `EP40_narration_N01-N09_END.zip` |
 | Pictures 001–010 (N01, N02) | generated, looked at on one reduced sheet; on Drive as `EP40_B01_images_001-010.zip` |
 | Pictures 011–030 (N03–N09) | **not made** |
-| TITLE, N01, N02, END | see `STATUS.md` for which are rendered, looked at and on Drive |
+| TITLE (9.0 s), N01 (84.7 s), N02 (98.1 s), END (11.0 s) | rendered; looked at on still frames (TITLE 6, N01 12, N02 16, END 6); on Drive as `EP40_<part>.mp4`, ids in `tools/clip_ids.tsv`. These four are 3 min 23 s of the film |
 | N03–N09 | generated as code with empty picture slots; **not rendered** |
 | Joined film `EP40_SonDoong_FULL_1080p.mp4` | **not made** |
 
@@ -122,8 +122,8 @@ the paper above is as copied into `RESEARCH_NOTES.md`; compare it with the paper
 
 - **Nobody has watched the film, and nobody has listened to the narration.** Watch it once with the script (`SCRIPT_TA.md`)
   open. Listen for: the names (ஹோ கான், சோன் டூங், ஹோவர்ட் லிம்பர்ட், பீட்டர் மெக்னாப், மாமத் குகை, மான் குகை); the words
-  சுண்ணாம்புக்கல், நிலப்பிளவு, நீர்க்குழி, குகை முத்து; and the figures (175, 135, 163, 110, 8,950, 38.5 மில்லியன் கன மீட்டர்,
-  1.36 டி.எம்.சி., 400–450 கன மீட்டர், 216 அடி). A synthetic voice can misread a figure with a decimal point.
+  சுண்ணாம்புக்கல், நிலப்பிளவு, நீர்க்குழி, குகை முத்து; and the figures (175, 135, 163, 110, 8,950, 3.85 கோடி கன மீட்டர்,
+  1.36 டிஎம்சி, 400–450 கன மீட்டர், 216 அடி). A synthetic voice can misread a figure with a decimal point.
 - **Doubts in the recorded text.** The narration is recorded; a wrong one means recording that clip again and rendering it
   again.
   1. **N02, the year 2008.** The explorers' paper says Hồ Khanh told them in 2009 and needed "a few attempts"; the tour

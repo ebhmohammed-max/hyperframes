@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stills of every graphic before a render.  $PY tools/stills.py [clips…]  → /tmp/stills/<clip>/ and google_drive/_sheet_<prefix><n>.jpg
+"""Stills of every graphic before a render.  $PY tools/stills.py [clips…] [--<prefix>]  → /tmp/stills/<clip>/ and google_drive/_sheet_<prefix><n>.jpg
 Times: chapter card, each line with a graphic (stat, big, vs: near the end of the line; flash: inside each word), title."""
 import json, os, subprocess, sys, glob, re
 from PIL import Image, ImageDraw

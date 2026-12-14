@@ -24,13 +24,21 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Line
   generated illustrations, not photographs of the cave.
 - All nine clips generate without error; stills of every card and plate looked at (`tools/stills.py`); corrected: the end
   card's three words overlapped; the entrance card's labels overlapped; station 6 showed the 90 m climb as a width.
-- Rendering started: TITLE, N01, N02, END.
+- **Rendered: TITLE (9.0 s), N01 (84.7 s), N02 (98.1 s), END (11.0 s).** Looked at on still frames inside the lines (TITLE 6,
+  N01 12, N02 16 with the subscribe pop-up at 44–47 s and the plate "2008" at 50 s, END 6): cards, plates, captions, tags and
+  the line "AI உருவாக்கிய சித்திரிப்பு · குகையின் புகைப்படம் அல்ல" are as intended. Nobody has watched or listened to them.
+  All four are on Drive (`tools/clip_ids.tsv`).
+- After the last corrections the plates of N04–N06 were looked at again (`$PY tools/stills.py N04 N05 N06 --E40SD`): the
+  stalagmite label stands beside the section; the lists that fill sentence by sentence (N06 lines 2 and 3) show.
+  `FX_STRICT=1 node script/build.mjs` and `node tools/lint_empty.mjs` pass.
+- `PUBLISH.md` written as a sheet for an unfinished film (description draft, upload settings, eight doubts, what is ours).
+- Committed and pushed; PR #1 retitled "EP11–EP40".
 
 ## Next
 
 1. Pictures 011–020 (N03–N05), then 021–030 (N06–N09): `generate_image` with the prompts of `shots/prompts.json`, into
    `out/raw/NNN.jpg`; `$PY tools/batch.py <batch> <first> <last>`; look at the sheet; upload the zip.
-2. `node film/gen.mjs N03 …`; `$PY tools/stills.py N03 …`; `bash tools/render.sh N03 …`; frames inside the lines
+2. `node film/gen.mjs N03 …`; `$PY tools/stills.py N03 … --<prefix>`; `bash tools/render.sh N03 …`; frames inside the lines
    (`tools/frames.sh`); upload each part.
 3. `bash tools/join.sh`; loudness; upload the film (the relay if over 100 MB); `PUBLISH.md`; row 40 of `../SERIES_LOG.md`
    (now "in progress") confirmed on the finished film.
@@ -46,3 +54,4 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Line
 | --- | --- |
 | `EP40_narration_N01-N09_END.zip` | `1xrPymULaxsqEaH6C8g0yCWYpfwa31-G-` |
 | `EP40_B01_images_001-010.zip` | `1wCFlqasyh_5n_dgLLFCmXW4vTnL3ZG_V` |
+| `EP40_TITLE.mp4`, `EP40_N01.mp4`, `EP40_N02.mp4`, `EP40_END.mp4` | `tools/clip_ids.tsv` |
