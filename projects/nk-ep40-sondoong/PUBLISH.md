@@ -3,10 +3,11 @@
 **உலகின் மிகப் பெரிய குகை · உள்ளே ஒரு ஆறு · மேகம் · ஒரு காடு** (The world's largest cave · inside it a river · a cloud · a
 forest) · நிலவன் கதைகள் · 1920×1080, 30 fps · about 14 min 0 s (from the built clip lengths; not yet a measured film)
 
-> **State of this sheet (14 Dec 2026, Turn 2): THE FILM IS NOT FINISHED. Do not upload anything yet.**
-> Done: script, narration (all nine clips and the end card), pictures 001–010 of 30, the film code, the title, clips N01
-> and N02 and the end card (rendered, looked at on still frames, on Drive). **Not done: pictures 011–030, clips
-> N03–N09, the joined film, its loudness, its upload.** Sections 1 and 3 hold figures that will change; they are marked.
+> **State of this sheet (14 Dec 2026, Turn 3): THE FILM IS NOT FINISHED. Do not upload anything yet.**
+> Done: script, narration (all nine clips and the end card), pictures 001–020 of 30, the film code, the title, clips
+> N01–N05 and the end card (rendered, looked at on still frames, on Drive: 8 min 12 s of about 14 min). **Not done:
+> pictures 021–030, clips N06–N09, the joined film, its loudness, its upload.** Sections 1 and 3 hold figures that will
+> change; they are marked.
 
 Topic as given: "The World's Largest Cave: It Has a Forest, a River, and Clouds Inside", 10–15 minutes. The film is about
 Hang Sơn Đoòng in central Vietnam. It walks the cave once, from the entrance to the far exit, in the order the first
@@ -30,10 +31,10 @@ explorers' own reservation about Deer Cave.
 | Part | State |
 |---|---|
 | Narration N01–N09, END | recorded, 781.1 s, aligned line by line, none flagged; on Drive as `EP40_narration_N01-N09_END.zip` |
-| Pictures 001–010 (N01, N02) | generated, looked at on one reduced sheet; on Drive as `EP40_B01_images_001-010.zip` |
-| Pictures 011–030 (N03–N09) | **not made** |
-| TITLE (9.0 s), N01 (84.7 s), N02 (98.1 s), END (11.0 s) | rendered; looked at on still frames (TITLE 6, N01 12, N02 17, END 6); on Drive as `EP40_<part>.mp4`, ids in `tools/clip_ids.tsv`. These four are 3 min 23 s of the film |
-| N03–N09 | generated as code with empty picture slots; **not rendered** |
+| Pictures 001–020 (N01–N05) | generated, looked at on two reduced sheets, four of them enlarged; on Drive as `EP40_B01_images_001-010.zip`, `EP40_B02_images_011-020.zip` |
+| Pictures 021–030 (N06–N09) | **not made** |
+| TITLE (9.0 s), N01 (84.7 s), N02 (98.1 s), N03 (90.2 s), N04 (100.2 s), N05 (99.1 s), END (11.0 s) | rendered; looked at on still frames (TITLE 6, N01 12, N02 17, N03 13, N04 16, N05 17, END 6); on Drive as `EP40_<part>.mp4`, ids in `tools/clip_ids.tsv`. Together 8 min 12 s |
+| N06–N09 | generated as code with empty picture slots; **not rendered** |
 | Joined film `EP40_SonDoong_FULL_1080p.mp4` | **not made** |
 
 To be filled when the film is joined: Drive link, length, size, md5, loudness, silence check, the frames looked at.
@@ -148,10 +149,21 @@ the paper above is as copied into `RESEARCH_NOTES.md`; compare it with the paper
   paper and the operator's pages, and shows no generated face of him: in every picture he is a figure seen from behind.
   **Picture 007 (N02, the walk to the cave in 2009) shows a young man, which fits 1990, not 2009, when he was about 40.**
   It was left in; say so if it should be made again.
-- **The pictures.** 001–010 were looked at on one reduced sheet, none at full size: no face, no writing. 011–030 do not
-  exist yet. This list will be completed when they do.
+- **The pictures.** 001–020 were looked at on reduced sheets and four enlarged (011, 014, 017, 018), none at full size:
+  no face, no writing; every person is seen from behind or very small. 021–030 do not exist yet. What a viewer may
+  notice so far:
+  - 016 (N04, the stalagmite): about ten times the height of the person at its foot, so some 20 m, not the 75 m the
+    voice gives; its top leaves the frame. In the film it stands dimmed behind the drawn cross-section.
+  - 018 (N05, the far daylight, about 20 s on screen): the weakest picture so far. The opening with the daylight looks
+    regular, almost like a tunnel; the outlines are harder than in the other pictures; the lamps sit on the back of the
+    two helmets. It can be made again (one picture, then N05 rendered again, about eight minutes).
+  - 017 (N04, the surveyor): the instrument is a small box with a dial; nothing on it can be read.
+  - 014 (N03, the dive of 2019): the diver carries two lamps or small cylinders at the hip, not a full set of cylinders.
 - **Known flaws left in** (to be completed after the join):
   - Where a line has no picture of its own, a picture from earlier in the film comes back (`script/fx_table.mjs`).
+  - Station 3 (N04) is mostly drawings: from about 0:30 to 1:35 of that clip the pictures stay dimmed behind the
+    cross-section, the two figures of the volume, the list of what "largest" means and the explorers' correction.
+  - N04 at about 0:30: the label under the cross-section stands close above a two-line caption (they do not touch).
   - The sound of each clip is levelled by measurement, not by ear.
   - The recording was made before the figures were checked. The check afterwards found no line that had to be recorded
     again; the points above are what it left open.

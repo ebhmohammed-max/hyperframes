@@ -43,13 +43,16 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Line
   What a viewer may notice: 016, the stalagmite is about ten times the height of the person at its foot, not the 75 m of
   the narration (its top leaves the frame); 018, the far daylight sits in an opening that looks regular, almost like a
   tunnel, the picture is harder in outline than the others, and the lamps sit on the back of the two helmets.
-- Stills of every card and plate of N03–N05 with their pictures looked at (`--E40SE`). N03, N04, N05 rendering.
+- Stills of every card and plate of N03–N05 with their pictures looked at (`--E40SE`).
+- **Rendered: N03 (90.2 s), N04 (100.2 s), N05 (99.1 s).** Frames inside the lines looked at (13, 16, 17): cards, plates,
+  captions and tags as intended. Left in: N04 is mostly drawings for about 65 s; picture 018 at the start of N05 looks
+  like a tunnel (`PUBLISH.md`, section 4). All three on Drive (`tools/clip_ids.tsv`). Rendered so far: 8 min 12 s.
 
 ## Next
 
 1. Pictures 021–030 (N06–N09): `generate_image` with the prompts of `shots/prompts.json`, into
    `out/raw/NNN.jpg`; `$PY tools/batch.py <batch> <first> <last>`; look at the sheet; upload the zip.
-2. `node film/gen.mjs N03 …`; `$PY tools/stills.py N03 … --<prefix>`; `bash tools/render.sh N03 …`; frames inside the lines
+2. `node film/gen.mjs N06 …`; `$PY tools/stills.py N06 … --<prefix>`; `bash tools/render.sh N06 …`; frames inside the lines
    (`tools/frames.sh`); upload each part.
 3. `bash tools/join.sh`; loudness; upload the film (the relay if over 100 MB); `PUBLISH.md`; row 40 of `../SERIES_LOG.md`
    (now "in progress") confirmed on the finished film.
