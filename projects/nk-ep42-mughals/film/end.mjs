@@ -1,5 +1,5 @@
-// EP42 end card (own line for this film): the lamp board once more. On "ten lamps" all ten are on, on "now two" eight go dark,
-// on "still going" the craft drifts on along the line; then the request to subscribe.
+// EP42 end card (own line for this film): the whole family tree once more, with every sign. "One family": the tree; "one throne":
+// the gold spine lights; "no rule": the red signs flash; then the request to subscribe.
 // Timings from narration/end.json ({ dur, s: [[text, a, b], …] }), measured from the pauses in END.mp3 (text: narration/text/END.txt).
 //   node film/end.mjs → film/END/
 import { mkdirSync, writeFileSync, symlinkSync, rmSync, readFileSync } from "node:fs";
@@ -7,7 +7,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { r, scene, index, esc, sfx, FONTS } from "../kit/gen/lib.mjs";
 import { K } from "./fx.mjs";
-import { board, COL } from "./probe.mjs";
+import { tree, GEN } from "./tree.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const YT = "#e8201f";
@@ -17,19 +17,18 @@ const L = 1.0, VD = E.dur, D = Math.ceil(L + VD + 2.6); // seconds before the vo
 const S = E.s.map(([text, a, b]) => ({ text, t0: r(L + a), t1: r(L + b) }));
 const ASK = S[3]; // the sentence that asks for the subscription
 const tSub = r(ASK.t1 - 1.0), tBtn = r(ASK.t0 + 0.9); // the press lands on "subscribe"
-const X0 = 220, LX = 260, LW = 1400, LH = Math.round(LW * 0.236), LY = 180; // the board on top, the three phrases under it
-const WX = [LX + LW * 0.2, LX + LW * 0.5, LX + LW * 0.8]; // the three phrases, spread under the board
+const X0 = 220, TX = 350, TY = 160, RH = 70; // the tree on top, the three phrases in a row under it
 
 const css = `    ${FONTS.serifTa}
     ${FONTS.sansTa}
     ${FONTS.oswald}
-    #e-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #141a24 0%, #0a0d13 50%, ${K.deep} 88%); }
+    #e-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #221a26 0%, #120e18 50%, ${K.deep} 88%); }
     .e-bar { position: absolute; left: 0; width: 1920px; height: 104px; background: #000; z-index: 60; }
     #e-bar-t { top: 0; } #e-bar-b { bottom: 0; }
     #e-all { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
-    #e-long { position: absolute; left: ${LX}px; top: ${LY}px; width: ${LW}px; height: ${LH}px; opacity: 0; }
-    .e-big { position: absolute; top: ${LY + LH + 30}px; width: 400px; text-align: center; font: 700 46px/1.6 "NK Serif Tamil", serif; white-space: nowrap; opacity: 0; text-shadow: 0 2px 16px rgba(0,0,0,0.95); }
-    #e-b0 { left: ${Math.round(WX[0] - 200)}px; color: ${COL.on}; } #e-b1 { left: ${Math.round(WX[1] - 200)}px; color: ${COL.line}; } #e-b2 { left: ${Math.round(WX[2] - 200)}px; color: ${COL.earth}; }
+    #e-long { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; }
+    .e-big { position: absolute; top: 640px; width: 420px; font: 700 42px/1.6 "NK Serif Tamil", serif; white-space: nowrap; opacity: 0; text-shadow: 0 2px 16px rgba(0,0,0,0.95); }
+    #e-b0 { left: ${X0}px; color: ${K.ink}; } #e-b1 { left: ${X0 + 480}px; color: ${K.mint}; } #e-b2 { left: ${X0 + 960}px; color: ${K.red}; }
     #e-l3 { position: absolute; left: ${X0}px; top: 742px; width: 1480px; font: 600 32px/1.6 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; opacity: 0; }
     #e-sub { position: absolute; left: ${X0}px; top: 808px; width: 370px; height: 96px; opacity: 0; }
     .e-face { position: absolute; left: 0; top: 0; width: 370px; height: 96px; border-radius: 48px; display: flex; align-items: center; justify-content: center; gap: 16px; }
@@ -47,7 +46,7 @@ const html = `    <div id="e-bg" data-layout-ignore></div>
     <div id="e-bar-t" class="e-bar" data-layout-ignore></div>
     <div id="e-bar-b" class="e-bar" data-layout-ignore></div>
     <div id="e-all" class="clip" data-start="0" data-duration="${D}" data-track-index="2" data-layout-allow-overflow>
-      <div id="e-long">${board("e-ls", 8, { prev: 0, frac: 0.86, lt: "" })}</div>
+      <svg id="e-long" viewBox="0 0 1920 1080">${tree("et", { x: TX, y: TY, rowH: RH, full: true })}<line id="e-spine" x1="${TX}" y1="${TY}" x2="${TX}" y2="${TY + 6 * RH}" stroke="${K.mint}" stroke-width="10" stroke-linecap="round" opacity="0"/></svg>
       <div id="e-b0" class="e-big">${esc(S[0].text.replace(/\.$/, ""))}</div>
       <div id="e-b1" class="e-big">${esc(S[1].text.replace(/\.$/, ""))}</div>
       <div id="e-b2" class="e-big">${esc(S[2].text.replace(/\.$/, ""))}</div>
@@ -67,8 +66,8 @@ const f = (sel, t, from = "", to = "", d = 0.4, ease = "power2.out") => `      t
 let js = `      tl.fromTo("#e-fade", { opacity: 1 }, { opacity: 0, duration: 0.6, ease: "power1.out" }, 0);
       tl.to("#e-fade", { opacity: 1, duration: 0.8, ease: "power2.in" }, ${D - 0.85});
 \n` + f("#e-long", 0.3, "", "", 0.6) +
-  [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `      tl.to("#e-ls-on${n}", { opacity: 0, duration: 0.25, ease: "power2.in" }, ${r(S[1].t0 + 0.05 + n * 0.05)});\n      tl.to("#e-ls-yr${n}", { opacity: 1, duration: 0.25 }, ${r(S[1].t0 + 0.2 + n * 0.05)});\n`).join("") +
-  `      tl.to("#e-ls-now", { x: 64, duration: ${r(Math.max(1.5, D - S[2].t0 - 1))}, ease: "none" }, ${r(S[2].t0)});\n` +
+  `      tl.fromTo("#e-spine", { opacity: 0 }, { opacity: 0.85, duration: 0.3, yoyo: true, repeat: 1, ease: "sine.inOut" }, ${r(S[1].t0 + 0.05)});\n` +
+  GEN.filter((g) => g.riv.length).map((g) => `      tl.fromTo("#et-m${g.n}", { opacity: 1 }, { opacity: 0.15, duration: 0.14, yoyo: true, repeat: 3, ease: "sine.inOut" }, ${r(S[2].t0 + 0.05)});\n`).join("") +
   f("#e-b0", S[0].t0 + 0.1, "y: 12", "y: 0", 0.35) + f("#e-b1", S[1].t0 + 0.1, "y: 12", "y: 0", 0.35) + f("#e-b2", S[2].t0 + 0.1, "y: 12", "y: 0", 0.35) +
   f("#e-l3", ASK.t0 - 0.05, "y: 10", "y: 0", 0.3) + f("#e-sub", tBtn, "scale: 0.7", "scale: 1", 0.4, "back.out(1.8)") + f("#e-ch", tBtn + 0.25, "x: -12", "x: 0") + f("#e-hd", tBtn + 0.45) +
   `      tl.fromTo("#e-cur", { x: ${X0 + 760}, y: 960, opacity: 0 }, { x: ${X0 + 290}, y: 856, opacity: 1, duration: 0.7, ease: "power2.inOut" }, ${r(tSub - 0.8)});
@@ -85,7 +84,7 @@ mkdirSync(join(dir, "compositions"), { recursive: true });
 writeFileSync(join(dir, "compositions/end.html"), scene({ id: "end", css, html, js }));
 writeFileSync(join(dir, "index.html"), index({ title: "EP42 end card", dur: D, bg: "#000", hosts: [{ id: "end" }], audio: [{ id: "vo", src: "assets/vo/END.mp3", start: L, dur: r(VD), vol: 1 }, sfx("whoosh-short", S[0].t0, 0.12, D), sfx("click-soft", S[1].t0, 0.2, D), sfx("impact-bass-2", S[2].t0 + 0.4, 0.18, D), sfx("click-soft", tSub, 0.4, D)] }));
 writeFileSync(join(dir, "hyperframes.json"), JSON.stringify({ $schema: "https://hyperframes.heygen.com/schema/hyperframes.json", registry: "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry", paths: { blocks: "compositions", components: "compositions/components", assets: "assets" }, media: { autoProxy: true } }, null, 2) + "\n");
-writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: "nk-ep42-end", name: "EP42 end card", createdAt: "2026-12-14T08:00:00.000Z" }, null, 2) + "\n");
+writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: "nk-ep42-end", name: "EP42 end card", createdAt: "2026-12-14T18:00:00.000Z" }, null, 2) + "\n");
 rmSync(join(dir, "assets"), { recursive: true, force: true });
 symlinkSync("../../shared", join(dir, "assets"));
 console.log("END:", D, "s");

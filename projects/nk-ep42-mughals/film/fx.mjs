@@ -18,7 +18,7 @@
 // whole line). Every word and figure on a plate is said by the voice in that line (place names on a map may come from the line before).
 // Handled in film/gen.mjs: reuse [names], after [names], cuts [sentences].
 import { r, esc, sfx, FONTS } from "../kit/gen/lib.mjs";
-import { tree, legend, mark, T as TC } from "./tree.mjs";
+import { tree, legend, mark, tw, T as TC } from "./tree.mjs";
 import { mapPlate, planPlate, MAP_CSS } from "./maps.mjs";
 
 export const K = { ink: "#f3ead8", dim: "rgba(243,234,216,0.62)", mint: "#e0a93f", blue: "#7fa6d9", red: "#e2553f", deep: "#0a0810" }; // paper white, gold leaf (the accent), lapis, madder red, night
@@ -45,7 +45,7 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-pa { left: 0; } .fx-pb { left: 760px; }
     .fx-pn { font: 600 150px/1.3 "NK Oswald", "NK Serif Tamil", sans-serif; white-space: nowrap; }
     .fx-pa .fx-pn { color: ${K.ink}; } .fx-pb .fx-pn { color: ${K.mint}; }
-    .fx-pl { margin-top: 6px; font: 600 36px/1.5 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; }
+    .fx-pl { margin-top: 20px; font: 600 36px/1.5 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; }
     .fx-pv { position: absolute; left: 699px; top: 120px; width: 3px; height: 240px; background: ${K.red}; transform-origin: 50% 0%; }
     .fx-page { position: absolute; left: 330px; top: 146px; width: 1148px; padding: 30px 56px 38px 56px; background: linear-gradient(175deg, #f3e8cc 0%, #e4d4ad 100%); border: 1px solid #b89b62; box-shadow: 0 18px 60px rgba(0,0,0,0.75), inset 0 0 70px rgba(120,80,30,0.28); transform-origin: 50% 50%; opacity: 0; }
     .fx-pgk { font: 600 27px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; letter-spacing: 0.03em; color: #8c2f1f; white-space: nowrap; padding-bottom: 8px; margin-bottom: 14px; border-bottom: 2px solid #8c2f1f; }
@@ -57,7 +57,7 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-tr { margin: 6px auto 20px auto; width: 260px; height: 4px; background: ${K.mint}; transform-origin: 50% 50%; }
     .fx-tm { font: 600 46px/1.5 "NK Sans Tamil", sans-serif; color: ${K.mint}; white-space: nowrap; opacity: 0; }
     .fx-yr { position: absolute; right: 86px; top: 128px; text-align: right; opacity: 0; filter: drop-shadow(0 4px 18px rgba(0,0,0,0.85)); }
-    .fx-yn { font: 600 196px/1.02 "NK Oswald", sans-serif; letter-spacing: 0.02em; color: rgba(224,169,63,0.16); -webkit-text-stroke: 3px ${K.mint}; white-space: nowrap; }
+    .fx-yn { font: 600 196px/1.02 "NK Oswald", sans-serif; letter-spacing: 0.02em; color: rgba(10,8,16,0.62); -webkit-text-stroke: 3px ${K.mint}; paint-order: stroke fill; white-space: nowrap; }
     .fx-yb { margin: 4px 0 0 auto; width: 100%; height: 5px; background: ${K.mint}; transform-origin: 100% 50%; }
     .fx-ys { margin-top: 8px; font: 600 36px/1.4 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; text-shadow: 0 0 6px rgba(0,0,0,0.95), 0 2px 14px rgba(0,0,0,0.9); }
     .fx-sb { position: absolute; left: 0; top: 548px; width: 1920px; height: 250px; background: linear-gradient(180deg, rgba(10,8,16,0) 0%, rgba(10,8,16,0.9) 26%, rgba(10,8,16,0.9) 80%, rgba(10,8,16,0) 100%); opacity: 0; }
@@ -98,6 +98,7 @@ export function buildFx({ cid, win, lead, D }) {
   const fin = (sel, t, extra = "", d = 0.4) => `      tl.fromTo("${sel}", { opacity: 0${extra ? ", " + extra.split("|")[0] : ""} }, { opacity: 1${extra ? ", " + extra.split("|")[1] : ""}, duration: ${d}, ease: "power2.out" }, ${r(t)});\n`;
   const fout = (sel, t) => `      tl.to("${sel}", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${r(t - 0.32)});\n`;
 
+  const stills = []; // [film time, label]: one moment per plate at its fullest, for tools/stills.py
   const bl = (t) => [...t.replace(/[\u0BBE-\u0BCD\u0BD7]/g, "")].length; // letters that take width: Tamil vowel signs and the pulli ride on their consonant
   const TXT = (x, y, t, size, fill, o = {}) => `<text x="${x}" y="${y}" text-anchor="${o.a || "start"}" font-family="${o.serif ? "NK Serif Tamil, serif" : "NK Sans Tamil, NK Oswald, sans-serif"}" font-weight="${o.w || 600}" font-size="${size}" fill="${fill}"${o.id ? ` id="${o.id}"` : ""}${o.op != null ? ` opacity="${o.op}"` : ""}>${esc(t)}</text>`;
   const TICK = (c, d) => `<svg width="38" height="38" viewBox="0 0 38 38"><path d="${d}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
@@ -114,6 +115,7 @@ export function buildFx({ cid, win, lead, D }) {
       for (const [b0, b1] of used[tr] || []) if (a0 < b1 && b0 < a1) throw new Error(`${cid} line ${w.q}: two plates of track ${tr} at the same time (${kind})`);
       (used[tr] ||= []).push([a0, a1]);
       if (DIMS.has(kind)) spans.push([a0, a1]);
+      stills.push([r(a1 - 0.45), `q${w.q} ${kind}${p.m ? " " + p.m : ""}`]); if (["map", "plan", "tree", "sibs", "page"].includes(kind) && a1 - a0 > 7) stills.push([r((a0 + a1) / 2), `q${w.q} ${kind} mid`]);
       const at = (i, min = 0.3) => Math.min(a1 - 0.8, Math.max(a0 + min, i != null ? U(w, i) - 0.05 : 0));
 
       if (kind === "doc") {
@@ -129,7 +131,7 @@ ${p.rows.map(([t, , cls = ""], k) => `        <div id="${id}-w${k}" class="fx-ro
         snd("click-soft", T[0], 0.12);
       } else if (kind === "page") {
         if (p.rows.length > 6) throw new Error(`${cid} line ${w.q}: more than 6 rows on a page`);
-        const mx = Math.max(...p.rows.map(([t]) => bl(t) + 2)), fs = Math.max(32, Math.min(46, Math.floor(1148 / (0.86 * mx))));
+        const mx = Math.max(...p.rows.map(([t]) => tw(t, true))), fs = Math.max(30, Math.min(46, Math.floor(970 / mx)));
         const T = p.rows.map(([, i], k) => at(i, 0.5 + k * 0.25));
         const M = { no: TICK("#a8281a", "M8 8L30 30M30 8L8 30"), yes: TICK("#2f6b3a", "M6 20L15 30L32 8") };
         blk(id, a0, a1, `      <div id="${id}-g" class="fx-page"><div class="fx-pgk">${esc(p.kk)}</div>
@@ -144,8 +146,8 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
         blk(id, a0, a1, `      <div id="${id}-q" class="fx-q"><div id="${id}-m" class="fx-qm">“</div><div id="${id}-t" class="fx-qt" style="font-size: ${fs}px">${esc(p.t)}</div><div id="${id}-s" class="fx-qs">${esc(p.src)}</div></div>`, 2);
         js += fin(`#${id}-m`, a0 + 0.15, "", 0.3) + fin(`#${id}-t`, a0 + 0.3, "y: 18|y: 0", 0.7) + fin(`#${id}-s`, a0 + 1.1) + fout(`#${id}-q`, a1);
       } else if (kind === "pair") {
-        const pn = Math.max(bl(p.a[0]), bl(p.b[0])), pf = Math.min(150, Math.floor(620 / (0.8 * pn))); // both the same size, each inside its 640 px half
-        const lf = (t) => { const f_ = Math.min(36, Math.floor(620 / (0.66 * bl(t)))); if (f_ < 27) throw new Error(`${cid} line ${w.q}: pair label too long: ${t}`); return f_; };
+        const pn = Math.max(tw(p.a[0], true), tw(p.b[0], true)), pf = Math.min(150, Math.floor(600 / pn)); // both the same size, each inside its 640 px half
+        const lf = (t) => { const f_ = Math.min(36, Math.floor(620 / tw(t))); if (f_ < 27) throw new Error(`${cid} line ${w.q}: pair label too long: ${t}`); return f_; };
         const ta = at(p.at[0]), tb = Math.max(ta + 0.5, at(p.at[1]));
         blk(id, a0, a1, `      <div id="${id}-p" class="fx-pair">${p.kk ? `<div id="${id}-k" class="fx-pk">${esc(p.kk)}</div>` : ""}
         <div id="${id}-a" class="fx-pa"><div class="fx-pn" style="font-size: ${pf}px">${esc(p.a[0])}</div><div class="fx-pl" style="font-size: ${lf(p.a[1])}px">${esc(p.a[1])}</div></div><div id="${id}-v" class="fx-pv"></div>
@@ -154,11 +156,11 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
         js += (p.kk ? fin(`#${id}-k`, a0 + 0.15) : "") + fin(`#${id}-a`, ta, "y: 16|y: 0") + `      tl.fromTo("#${id}-v", { scaleY: 0 }, { scaleY: 1, duration: 0.4, ease: "expo.out" }, ${r(tb - 0.2)});\n` + fin(`#${id}-b`, tb, "y: 16|y: 0") + fout(`#${id}-p`, a1);
         snd("pop", ta, 0.08); snd("pop", tb, 0.1);
       } else if (kind === "term") {
-        const fs = Math.min(128, Math.floor(1480 / (0.86 * bl(p.w)))), tw = at(p.at, 0.35), tm = p.m ? Math.max(tw + 0.6, at(p.mat)) : 0;
+        const fs = Math.min(128, Math.floor(1500 / tw(p.w, true))), tw_ = at(p.at, 0.35), tm = p.m ? Math.max(tw_ + 0.6, at(p.mat)) : 0;
         blk(id, a0, a1, `      <div id="${id}-t" class="fx-term">${p.kk ? `<div id="${id}-k" class="fx-tk">${esc(p.kk)}</div>` : ""}<div id="${id}-w" class="fx-tw" style="font-size: ${fs}px">${esc(p.w)}</div><div id="${id}-r" class="fx-tr"></div>${p.m ? `<div id="${id}-m" class="fx-tm">${esc(p.m)}</div>` : ""}</div>`, 2);
-        js += (p.kk ? fin(`#${id}-k`, a0 + 0.15) : "") + `      tl.fromTo("#${id}-w", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: ${r(Math.min(1.1, 0.35 + bl(p.w) * 0.035))}, ease: "power2.out" }, ${r(tw)});
-      tl.fromTo("#${id}-r", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, ${r(tw + 0.3)});\n` + (p.m ? fin(`#${id}-m`, tm, "y: 12|y: 0") : "") + fout(`#${id}-t`, a1);
-        snd("whoosh-short", tw, 0.07);
+        js += (p.kk ? fin(`#${id}-k`, a0 + 0.15) : "") + `      tl.fromTo("#${id}-w", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: ${r(Math.min(1.1, 0.35 + bl(p.w) * 0.035))}, ease: "power2.out" }, ${r(tw_)});
+      tl.fromTo("#${id}-r", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, ${r(tw_ + 0.3)});\n` + (p.m ? fin(`#${id}-m`, tm, "y: 12|y: 0") : "") + fout(`#${id}-t`, a1);
+        snd("whoosh-short", tw_, 0.07);
       } else if (kind === "year") {
         blk(id, a0, a1, `      <div id="${id}-y" class="fx-yr"><div class="fx-yn">${esc(p.y)}</div><div id="${id}-b" class="fx-yb"></div>${p.sub ? `<div class="fx-ys">${esc(p.sub)}</div>` : ""}</div>`, 3);
         js += `      tl.fromTo("#${id}-y", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, ${r(a0 + 0.05)});
@@ -166,7 +168,7 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
       tl.to("#${id}-y", { opacity: 0, x: 40, duration: 0.3, ease: "power2.in" }, ${r(a1 - 0.32)});\n`;
         snd("impact-bass-2", a0 + 0.05, 0.1);
       } else if (kind === "sibs") {
-        const items = [...(p.win ? [[p.win, "win"]] : []), ...p.riv], N_ = items.length, DX = Math.min(340, 1500 / N_), X0 = 960 - ((N_ - 1) * DX) / 2, CY = 104;
+        const items = [...(p.win ? [[p.win, "win"]] : []), ...p.riv], N_ = items.length, DX = Math.min(400, 1640 / N_), X0 = 960 - ((N_ - 1) * DX) / 2, CY = 104;
         let s_ = `<line x1="${r(X0)}" y1="${CY}" x2="${r(X0 + (N_ - 1) * DX)}" y2="${CY}" stroke="${TC.faint}" stroke-width="3"/>` + (p.kk ? TXT(960, 44, p.kk, 27, K.mint, { a: "middle" }) : "");
         const tr_ = at(p.rivAt, 0.35); let j_ = "";
         items.forEach(([nm, mk, i, cnt = 1], k) => {
@@ -174,7 +176,7 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
           let g = "";
           if (isW) g += `<circle id="${id}-ring" cx="${cx}" cy="${CY}" r="42" fill="none" stroke="${TC.gold}" stroke-width="3" opacity="0"/><circle cx="${cx}" cy="${CY}" r="30" fill="${TC.gold}" stroke="${TC.deep}" stroke-width="3"/>`;
           else { for (let c = cnt - 1; c >= 0; c--) g += `<circle cx="${cx + c * 20}" cy="${CY}" r="24" fill="${TC.deep}" stroke="${TC.ink}" stroke-width="3"/>`; }
-          if (nm) g += TXT(cx + (cnt - 1) * 10, CY + 74, nm, 31, isW ? TC.gold : TC.ink, { a: "middle", id: `${id}-n${k}` });
+          if (nm) g += TXT(cx + (cnt - 1) * 10, CY + 74, nm, Math.min(31, Math.floor((DX - 26) / tw(nm))), isW ? TC.gold : TC.ink, { a: "middle", id: `${id}-n${k}` });
           s_ += `<g id="${id}-i${k}" opacity="0">${g}</g>`;
           j_ += fin(`#${id}-i${k}`, isW ? a0 + 0.3 : tr_ + (k - (p.win ? 1 : 0)) * 0.18, "", 0.35);
           if (!isW && mk) {
@@ -200,13 +202,14 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
         let s_ = "", j_ = "";
         if (p.mode === "bare") { // the opening: seven rings, no names yet; the two questions of the film beside them
           s_ += tree(id, { x: 330, y: 176, rowH: 86, bare: true });
-          s_ += TXT(400, 176 + 86 * 2.5 + 12, "முதல் ஆறு தலைமுறை: ஒவ்வொண்ணா", 31, K.dim, { id: `${id}-a` , op: 0 }) + TXT(400, 176 + 86 * 6 + 12, "ஏழாவதும் பின்னாடி வந்தவங்களும்: ஒண்ணா", 31, K.dim, { id: `${id}-b`, op: 0 });
-          s_ += TXT(1040, 330, "ஒவ்வொரு இடத்துலயும் ஒரே கேள்வி", 30, K.mint, { id: `${id}-k`, op: 0 }) + TXT(1040, 420, "அரியணைக்கு எத்தனை பேர்", 50, K.ink, { serif: 1, id: `${id}-q1`, op: 0 }) + TXT(1040, 488, "நின்னாங்க?", 50, K.ink, { serif: 1, id: `${id}-q1b`, op: 0 }) + TXT(1040, 596, "ஜெயிச்சவர் அதுக்கு என்ன விலை", 50, K.ink, { serif: 1, id: `${id}-q2`, op: 0 }) + TXT(1040, 664, "கொடுத்தார்?", 50, K.ink, { serif: 1, id: `${id}-q2b`, op: 0 });
+          s_ += `<path d="M374 156L390 156L390 626L374 626" fill="none" stroke="${TC.faint}" stroke-width="2.5"/><path d="M374 672L390 672L390 712L374 712" fill="none" stroke="${TC.faint}" stroke-width="2.5"/>`;
+          s_ += TXT(410, 176 + 86 * 2.5 + 10, "முதல் ஆறு தலைமுறை ஒவ்வொண்ணா", 28, K.dim, { id: `${id}-a`, op: 0 }) + TXT(410, 176 + 86 * 6 + 10, "ஏழாவதும் பின்னாடி வந்தவங்களும் ஒண்ணா", 28, K.dim, { id: `${id}-b`, op: 0 });
+          s_ += TXT(1100, 330, "ஒவ்வொரு இடத்துலயும் ஒரே கேள்வி", 30, K.mint, { id: `${id}-k`, op: 0 }) + TXT(1100, 420, "அரியணைக்கு", 46, K.ink, { serif: 1, id: `${id}-q1`, op: 0 }) + TXT(1100, 484, "எத்தனை பேர் நின்னாங்க?", 46, K.ink, { serif: 1, id: `${id}-q1b`, op: 0 }) + TXT(1100, 594, "ஜெயிச்சவர் அதுக்கு", 46, K.ink, { serif: 1, id: `${id}-q2`, op: 0 }) + TXT(1100, 658, "என்ன விலை கொடுத்தார்?", 46, K.ink, { serif: 1, id: `${id}-q2b`, op: 0 });
           const t2 = at(p.rows ?? 2), t7 = at(p.last ?? 2.5);
           for (let g = 1; g <= 7; g++) j_ += `      tl.fromTo("#${id}-r${g}", { opacity: 0.25 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, ${r(g < 7 ? t2 + (g - 1) * Math.min(0.3, (t7 - t2 - 0.3) / 6) : t7)});\n`;
           j_ += fin(`#${id}-a`, t2 + 0.2) + fin(`#${id}-b`, t7 + 0.1) + fin(`#${id}-k`, at(p.ask ?? 3)) + fin(`#${id}-q1`, at(p.q1 ?? 4), "", 0.4) + fin(`#${id}-q1b`, at(p.q1 ?? 4) + 0.1, "", 0.4) + fin(`#${id}-q2`, at(p.q2 ?? 5), "", 0.4) + fin(`#${id}-q2b`, at(p.q2 ?? 5) + 0.1, "", 0.4);
         } else { // the closing: every row told, every mark shown
-          s_ += tree(id, { x: 500, y: 168, rowH: 86, full: true }) + legend(396, 752);
+          s_ += tree(id, { x: 520, y: 162, rowH: 84, full: true }) + legend(330, 742);
           const tp = at(p.pulse ?? 1);
           for (let g = 1; g <= 7; g++) j_ += `      tl.fromTo("#${id}-r${g}", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, ${r(a0 + 0.3 + g * 0.12)});\n`;
           for (const g of [2, 3, 5, 6]) j_ += `      tl.fromTo("#${id}-v${g}", { opacity: 1 }, { opacity: 0.25, duration: 0.25, yoyo: true, repeat: 3, ease: "sine.inOut" }, ${r(tp + 0.2)});\n`;
@@ -222,6 +225,7 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
       if (si && !(STATS[si][3] > STATS[si - 1][3])) throw new Error(`${cid} line ${w.q}: number cards of a list must arrive at later sentences (card ${si})`);
       const [big, lab, src = "", at_, until] = STATS[si], id = `x${++n}s${si}`, s0 = Math.max(t0, U(w, at_ ?? w.a.un.length - 1) - 0.05);
       const s1 = Math.min(si + 1 < STATS.length ? U(w, STATS[si + 1][3]) - 0.15 : tE, until != null ? U(w, until) - 0.2 : 1e9);
+      stills.push([r(s1 - 0.4), `q${w.q} stat ${big}`]);
       if (s1 - s0 < 1.0) throw new Error(`${cid} line ${w.q}: number card ${big} shorter than 1 s`);
       css += `
     #${id}-c { position: absolute; left: 64px; top: 150px; padding: 14px 40px 18px 30px; background: linear-gradient(170deg, rgba(40,30,24,0.95) 0%, rgba(10,8,16,0.95) 100%); border-left: 8px solid ${K.mint}; box-shadow: 0 10px 40px rgba(0,0,0,0.6); opacity: 0; }
@@ -244,7 +248,7 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
   });
   html = dim + html;
   if (!html) html = `    <div id="x0" class="fxb clip" data-start="0" data-duration="0.1" data-track-index="1"></div>\n`;
-  return { css, html, js, audio };
+  return { css, html, js, audio, stills };
 }
 
 /** Object card background: the object's picture, dark and slowly moving. */

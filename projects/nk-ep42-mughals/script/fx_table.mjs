@@ -1,4 +1,5 @@
 // EP42 picture language, line by line (kept apart from the frozen spoken text). Kinds and their looks: film/fx.mjs.
+// `cuts` counts caption sentences (split at . ? ! only); every other number counts pieces split at . ? ! and the colon.
 // clip → { line number: { reuse, cuts, stat, p: [plates] } }. Sentence numbers count the pieces of the spoken line split at . ? ! :
 export default {
   N01: {
@@ -34,7 +35,7 @@ export default {
   },
   N05: {
     0: { p: [{ k: "sibs", kk: "அப்பாவுக்கு எதிரா மகன்", win: "ஜஹாங்கீர்", riv: [["மூத்த மகன் குஸ்ரோ", "eye", 4]], from: 2 }] },
-    2: { reuse: ["d_weighing", "w_sj_globe"], cuts: [3], p: [{ k: "term", kk: "அப்பா கொடுத்த பட்டம்", w: "ஷாஜகான்", m: "உலகத்தோட அரசன்", from: 1, until: 3, at: 2, mat: 2.5 }, { k: "sibs", win: "குர்ரம்", riv: [["குருட்டு அண்ணன் குஸ்ரோ", "x", 3.45]], from: 3 }] },
+    2: { reuse: ["d_weighing", "w_sj_globe"], cuts: [2], p: [{ k: "term", kk: "அப்பா கொடுத்த பட்டம்", w: "ஷாஜகான்", m: "உலகத்தோட அரசன்", from: 1, until: 3, at: 2, mat: 2.5 }, { k: "sibs", win: "குர்ரம்", riv: [["குருட்டு அண்ணன் குஸ்ரோ", "x", 3.45]], from: 3 }] },
     3: { reuse: ["w_sj_globe"], p: [{ k: "year", y: "1627", until: 1 }, { k: "sibs", kk: "1628 ஜனவரி · ஷாஜகான் அனுப்பின உத்தரவு", win: "ஷாஜகான்", riv: [["தம்பி ஷாரியார்", "x", 2.6], ["அண்ணன் மகன்கள்", "x", 2.72, 2], ["சித்தப்பா மகன்கள்", "x", 2.84, 2]], rivAt: 2, from: 1 }] },
     4: { reuse: ["throne_empty"], p: [{ k: "pair", kk: "தோத்தவங்களுக்கு", a: ["குருடு", "இதுவரைக்கும்"], b: ["சாவு", "இனிமே"], at: [0, 1], until: 2 }, { k: "page", kk: "பிரெஞ்சு மருத்துவர் பெர்னியர் · ஷாஜகானோட மகன்களைப் பத்தி", rows: [["இனி ஒரு அரசுக்கும் சாவுக்கும் நடுவுல", 3], ["வேற தேர்வு இல்ல.", 3.6]], from: 2 }] },
   },
@@ -60,7 +61,7 @@ export default {
     2: { reuse: ["red_fort_dusk"], p: [{ k: "year", y: "1719", until: 3 }, { k: "sibs", kk: "ஒரே வருஷத்துல நாலு பேரரசர்கள்", riv: [["", "eyex", 2.3], ["", ""], ["", ""], ["", ""]], rivAt: 1, from: 1, until: 3 }, { k: "map", m: "s:split", from: 3 }] },
     3: { p: [{ k: "year", y: "1739", sub: "நாதிர் ஷா · கர்னால்", until: 2 }] },
     4: { reuse: ["red_fort_dusk"], p: [{ k: "map", m: "s:shrink" }] },
-    5: { reuse: ["red_fort_dusk"], cuts: [3], p: [{ k: "year", y: "1857", until: 2 }], stat: ["1862", "ரங்கூன்ல · அங்கயே இறந்தார்", "", 4, 5] },
+    5: { reuse: ["red_fort_dusk"], cuts: [1], p: [{ k: "year", y: "1857", until: 2 }], stat: ["1862", "ரங்கூன்ல · அங்கயே இறந்தார்", "", 4, 5] },
   },
   N09: {
     0: { reuse: ["throne_empty", "d_sj_dara"], cuts: [2], p: [{ k: "tree", mode: "full", until: 2 }] },

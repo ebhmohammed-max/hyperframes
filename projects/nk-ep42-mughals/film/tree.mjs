@@ -14,6 +14,16 @@ export const GEN = [
   { n: 7, name: "பகதூர் ஷா", yr: "1707", riv: [["2 சகோதரர்கள்", "x"]] },
 ];
 const f = (v) => Math.round(v * 10) / 10;
+/** Estimated width of a Tamil text in em (measured against stills, 14 Dec 2026: counting letters alone set long words too large).
+ * A consonant or vowel is one unit; the vowel signs that stand beside the letter take room of their own; the pulli and i-signs do not. */
+export function tw(s, serif = false) {
+  let n = 0;
+  for (const ch of s) { const c = ch.codePointAt(0);
+    if (c >= 0x0b85 && c <= 0x0bb9) n += 1; else if (c === 0x0bbe) n += 0.55; else if (c === 0x0bc6 || c === 0x0bc7) n += 0.75; else if (c === 0x0bc8) n += 0.85;
+    else if (c >= 0x0bca && c <= 0x0bcc) n += 1.35; else if (c === 0x0bc1 || c === 0x0bc2) n += 0.3; else if (c >= 0x0bbf && c <= 0x0bcd) n += 0.08;
+    else if (ch === " ") n += 0.32; else if (/[0-9]/.test(ch)) n += 0.52; else if (/[.,;:·'’]/.test(ch)) n += 0.3; else n += 0.6; }
+  return n * (serif ? 1.12 : 1.0);
+}
 /** The mark of a fate, drawn over a disc at (cx, cy); s = size (the disc's radius). */
 export function mark(kind, cx, cy, s, id = "") {
   const X = `<path d="M${f(cx - s)} ${f(cy - s)}L${f(cx + s)} ${f(cy + s)}M${f(cx + s)} ${f(cy - s)}L${f(cx - s)} ${f(cy + s)}" stroke="${T.red}" stroke-width="${f(Math.max(3.5, s * 0.3))}" stroke-linecap="round" fill="none"/>`;
@@ -28,12 +38,13 @@ const TX = (x, y, t, size, fill, o = {}) => `<text x="${f(x)}" y="${f(y)}" text-
  * The tree. x, y = the spine's x and the first row's y; rowH = distance between rows.
  *   cur  = the generation being told (its row is large and gold; rows after it are empty rings); 0 with bare = none yet
  *   full = every row told, every mark shown (the closing)
+ *   marks = the last row whose marks are shown (default: the rows before cur)
  *   bare = no names: the rings carry the numbers 1–7 (the opening, before any name is said)
  * Ids for the caller to animate: {id}-r{n} a row (ring, name, year), {id}-v{n} its rivals, {id}-m{n} their marks, {id}-seg the gold spine
  * from row cur−1 to row cur, {id}-ring the ring round the current disc.
  */
-export function tree(id, { x, y, rowH = 98, cur = 0, full = false, bare = false }) {
-  const Y = (n) => y + (n - 1) * rowH, told = (n) => full || n < cur;
+export function tree(id, { x, y, rowH = 98, cur = 0, full = false, bare = false, marks = null }) {
+  const Y = (n) => y + (n - 1) * rowH, told = (n) => full || n < cur, mk = full ? 7 : marks ?? cur - 1;
   let s = `<line x1="${x}" y1="${Y(1)}" x2="${x}" y2="${Y(7)}" stroke="${T.faint}" stroke-width="3"/><line x1="${x}" y1="${Y(7)}" x2="${x}" y2="${Y(7) + rowH * 0.55}" stroke="${T.faint}" stroke-width="3" stroke-dasharray="3 9"/>`;
   const upto = full ? 7 : Math.max(1, cur - 1);
   if (!bare && upto > 1) s += `<line x1="${x}" y1="${Y(1)}" x2="${x}" y2="${Y(upto)}" stroke="${T.gold}" stroke-width="4"/>`;
@@ -52,14 +63,14 @@ export function tree(id, { x, y, rowH = 98, cur = 0, full = false, bare = false 
     s += `<g id="${id}-r${g.n}">${row}</g>`;
     if (on && g.riv.length) {
       let v = "", m = "";
-      const X0 = x + 360, DX = 222;
-      v += `<line x1="${x + 300}" y1="${yy}" x2="${X0 + (g.riv.length - 1) * DX}" y2="${yy}" stroke="${T.faint}" stroke-width="2"/>`;
+      const X0 = x + 452, DX = 232;
+      v += `<line x1="${x + 404}" y1="${yy}" x2="${X0 + (g.riv.length - 1) * DX}" y2="${yy}" stroke="${T.faint}" stroke-width="2"/>`;
       g.riv.forEach(([nm, k], i) => {
         const cx = X0 + i * DX;
-        v += `<circle cx="${cx}" cy="${yy}" r="14" fill="${T.deep}" stroke="${T.ink}" stroke-width="2.5"/>` + TX(cx + (k === "go" || k === "eyex" ? 44 : 26), yy + 10, nm, 27, T.ink, { w: 500 });
+        v += `<circle cx="${cx}" cy="${yy}" r="14" fill="${T.deep}" stroke="${T.ink}" stroke-width="2.5"/>` + TX(cx + (k === "go" || k === "eyex" ? 44 : 26), yy + 10, nm, 29, T.ink, { w: 500 });
         m += mark(k, cx, yy, 14);
       });
-      s += `<g id="${id}-v${g.n}">${v}</g><g id="${id}-m${g.n}"${told(g.n) ? "" : ' opacity="0"'}>${m}</g>`;
+      s += `<g id="${id}-v${g.n}">${v}</g><g id="${id}-m${g.n}"${g.n <= mk ? "" : ' opacity="0"'}>${m}</g>`;
     }
   }
   return s;
@@ -67,8 +78,9 @@ export function tree(id, { x, y, rowH = 98, cur = 0, full = false, bare = false 
 /** The key of the marks, one row of text with the three marks; (x, y) = its left end. */
 export function legend(x, y) {
   let s = "", cx = x;
-  for (const [k, t, wd] of [["x", "இறந்தார் / கொல்லப்பட்டார்", 370], ["eye", "குருடாக்கப்பட்டார்", 290], ["go", "அனுப்பப்பட்டார் / ஓடினார்", 0]]) {
-    s += mark(k, cx + 12, y, 10) + TX(cx + (k === "go" ? 46 : 34), y + 8, t, 23, T.dim, { w: 500 }); cx += wd;
+  for (const [k, t] of [["x", "இறந்தார் / கொல்லப்பட்டார்"], ["eye", "குருடாக்கப்பட்டார்"], ["go", "அனுப்பப்பட்டார் / ஓடினார்"]]) {
+    const off = k === "go" ? 50 : 36;
+    s += mark(k, cx + 12, y, 11) + TX(cx + off, y + 9, t, 26, T.dim, { w: 500 }); cx += off + tw(t) * 26 + 70;
   }
   return s;
 }

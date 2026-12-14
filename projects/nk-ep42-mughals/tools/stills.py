@@ -9,8 +9,9 @@ clips = [c for c in sys.argv[1:] if not c.startswith("--")] or ["TITLE"] + list(
 prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--")), "E42S")
 shots = []
 for c in clips:
-    if c == "TITLE": ts = [(1.4, "board"), (3.6, "lamps going dark"), (7.6, "title")]
-    elif c == "END": ts = [(1.6, "ten lamps"), (4.5, "two lamps"), (9.6, "full, pressed")]
+    if c == "TITLE": ts = [(1.4, "spine"), (4.2, "rings lit"), (7.6, "title")]
+    elif c == "END": ts = [(1.6, "tree"), (4.2, "three phrases"), (9.6, "full, pressed")]
+    elif os.path.exists(f"film/{c}/stills.json"): ts = [(t, n) for t, n in json.load(open(f"film/{c}/stills.json"))]  # EP42: the generator lists the moments
     else:
         card = bool(CL[c]["title"]); lead = 5.85 if card else 0.4; ts = [(4.6, "card")] if card else [(0.6, "first")]
         for l in [x for x in L if x["clip"] == c]:
