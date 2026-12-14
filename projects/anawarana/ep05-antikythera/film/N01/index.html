@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="si">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>AW EP05 — N01</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="42.52" data-width="1920" data-height="1080">
+      <div
+        id="N01"
+        data-composition-id="N01"
+        data-composition-src="compositions/N01.html"
+        data-start="0"
+        data-duration="42.52"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 1"
+      ></div>
+      <audio id="vo" class="clip" src="assets/vo/N01.mp3" data-start="0" data-duration="42.52" data-track-index="2" data-volume="1"></audio>
+      <audio id="fx1-whoosh-cinematic" class="clip" src="assets/sfx/whoosh-cinematic.mp3" data-start="0" data-duration="2.033" data-media-start="2.367" data-track-index="3" data-volume="0.14"></audio>
+      <audio id="fx2-riser" class="clip" src="assets/sfx/riser.mp3" data-start="0" data-duration="1.38" data-media-start="2.92" data-track-index="4" data-volume="0.08"></audio>
+      <audio id="fx3-click-soft" class="clip" src="assets/sfx/click-soft.mp3" data-start="10.742" data-duration="0.36" data-track-index="5" data-volume="0.14"></audio>
+      <audio id="fx4-click-soft" class="clip" src="assets/sfx/click-soft.mp3" data-start="21.757" data-duration="0.36" data-track-index="6" data-volume="0.16"></audio>
+      <audio id="fx5-impact-bass-1" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="22.557" data-duration="2.1" data-track-index="7" data-volume="0.14"></audio>
+      <audio id="fx6-pop" class="clip" src="assets/sfx/pop.mp3" data-start="28.205" data-duration="0.7" data-track-index="8" data-volume="0.14"></audio>
+      <audio id="fx7-impact-bass-2" class="clip" src="assets/sfx/impact-bass-2.mp3" data-start="33.48" data-duration="2.59" data-track-index="9" data-volume="0.16"></audio>
+      <audio id="amb" class="clip" src="assets/sfx/room-tone.mp3" data-start="0" data-duration="42.5" data-track-index="10" data-volume="0.3"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

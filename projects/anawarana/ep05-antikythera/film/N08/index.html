@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="si">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>AW EP05 — N08</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="59" data-width="1920" data-height="1080">
+      <div
+        id="N08"
+        data-composition-id="N08"
+        data-composition-src="compositions/N08.html"
+        data-start="0"
+        data-duration="59"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 1"
+      ></div>
+      <audio id="vo" class="clip" src="assets/vo/N08.mp3" data-start="0" data-duration="59" data-track-index="2" data-volume="1"></audio>
+      <audio id="fx86-chime" class="clip" src="assets/sfx/chime.mp3" data-start="0.708" data-duration="2.6" data-track-index="3" data-volume="0.1"></audio>
+      <audio id="fx87-tick" class="clip" src="assets/sfx/tick.mp3" data-start="1.225" data-duration="0.16" data-track-index="4" data-volume="0.1"></audio>
+      <audio id="fx88-ratchet" class="clip" src="assets/sfx/ratchet.mp3" data-start="14.846" data-duration="1.1" data-track-index="5" data-volume="0.18"></audio>
+      <audio id="fx89-tick" class="clip" src="assets/sfx/tick.mp3" data-start="20.88" data-duration="0.16" data-track-index="6" data-volume="0.12"></audio>
+      <audio id="fx90-chime" class="clip" src="assets/sfx/chime.mp3" data-start="30.433" data-duration="2.6" data-track-index="7" data-volume="0.12"></audio>
+      <audio id="fx91-whoosh-short" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="35.753" data-duration="0.57" data-track-index="8" data-volume="0.15"></audio>
+      <audio id="fx92-creak" class="clip" src="assets/sfx/creak.mp3" data-start="37.026" data-duration="1.2" data-track-index="9" data-volume="0.16"></audio>
+      <audio id="fx93-impact-bass-2" class="clip" src="assets/sfx/impact-bass-2.mp3" data-start="38.485" data-duration="2.59" data-track-index="10" data-volume="0.16"></audio>
+      <audio id="fx94-pop" class="clip" src="assets/sfx/pop.mp3" data-start="44.075" data-duration="0.7" data-track-index="11" data-volume="0.12"></audio>
+      <audio id="fx95-chime" class="clip" src="assets/sfx/chime.mp3" data-start="52.853" data-duration="2.6" data-track-index="12" data-volume="0.12"></audio>
+      <audio id="amb" class="clip" src="assets/sfx/room-tone.mp3" data-start="0" data-duration="58.98" data-track-index="13" data-volume="0.3"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
