@@ -16,15 +16,33 @@ Form, opening and closing type: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Doub
 - Pictures 001–010 generated (clips N01, N02), sheet looked at: no writing, no note design, no face.
 - Row 39 added to `../SERIES_LOG.md`.
 
+## Turn 2 (14 Dec 2026)
+
+- Narration complete: N11–N18 and END recorded (`voice-02`). All 18 clips aligned: 92 lines, none flagged. Voice total 1,361 s
+  (22 min 41 s); with title, cards and end card the film will run about 24 minutes. `narration/end.json` written
+  (END text: "பதிமூணு ரூபாய் காகிதம். எண்பத்தேழு ரூபாய் கணக்கு. மூணு வாக்குறுதி." and the request to subscribe).
+- Pictures 011–020 (N03–N06) generated and looked at on the sheet: no writing, no note design, no face. 020 checked enlarged.
+- Film code is now this film's own:
+  - `film/fx.mjs`: palette (ledger green, cream, mint = asset side, blue = liability side, red rule); new plate `acct`
+    (a two-sided account, entries written in, an entry can be struck out; "words|amount"); `dd` of EP38 removed.
+  - `film/gen.mjs`: account card ("கணக்கு n / 6", title, line, the book as a two-sided account with one entry a side, six boxes;
+    the last chapter shows the three promises instead). `credit()` no longer names EP38. Subscribe pop-up moved to N02 line 5.
+  - `film/title.mjs`: an empty account draws itself, one entry on each side in the same instant, "=", then the title.
+  - `film/end.mjs`: a bar of a hundred, 13 and 87, three small accounts, the request.
+  - `script/fx_table.mjs`: plates for N01–N06 (N07–N18 still to write). Card entries of N04, N12, N15 reworded in the script
+    (cards are not spoken) so that the word "கடன்" is not used for both the loan and the liability side.
+  - `tools/stills.py` adjusted (prefix `E39S`, `acct`). `tools/clip_ids.tsv` started (header only).
+- Stills of TITLE, END, N02, N04 looked at (`google_drive/_sheet_E39SA1.jpg`, `_sheet_E39SA2.jpg`); two faults found and mended
+  (end card: two sentences ran into each other; account plate: foot line too small).
+- Render of TITLE, END, N01, N02 started (see the table below for what finished).
+- Fact sheet: two rows moved from M to S (Zimbabwe 2009; shredding of soiled notes).
+
 ## Next
 
-1. Record N11–N18 (eight calls) and the end card; `script/align.py` for them.
-2. `script/fx_table.mjs`: plates. New kind needed in `film/fx.mjs`: a two-sided account (asset | liability) whose entries are
-   written in and struck out.
-3. `film/gen.mjs`: the two-sided chapter card ("கணக்கு n / 6"; `clip.card` = [asset, liability], `clip.stamp` = "book · line");
-   colours of this film; `film/title.mjs`; `film/end.mjs`.
-4. Pictures for N03–N18 (`shots/shots.txt` is append only), ten a turn.
-5. Render, look at frames, join, upload, `PUBLISH.md`.
+1. `script/fx_table.mjs` for N07–N18 (N15: Selvi's two entries struck out with `xat`; N17: the three books).
+2. Pictures for N07–N18, ten a turn (about 30 more; `shots/shots.txt` is append only).
+3. Render the remaining parts (one at a time), look at frames of each, upload each part.
+4. Join, relay upload, `PUBLISH.md` (read `YOUTUBE_POLICY.md` 13.2 onwards and 14 first), confirm series log row 39.
 
 ## After a wipe
 
@@ -46,3 +64,5 @@ Folder `EP39_Money`, id `1p8NvpZbi_EqqIlmmiGqG8OB2Jbq8doWP`.
 | --- | --- | --- |
 | `EP39_narration_N01-N10.zip` | `1mHADGdMkFRNzoAK2VkfzVPMp2C6e-zFX` | 6,012,914 |
 | `EP39_B01_images_001-010.zip` | `1J2-KWPYTQZiQMD4HIm2HwXCLb1UzUcE0` | 1,498,239 |
+| `EP39_narration_N11-N18_END.zip` | `1WDSKynCf9he4Sec9kHY9X41gu4mSBp34` | 4,960,961 |
+| `EP39_B02_images_011-020.zip` | `13xC-Fr6a6K_rj8zKS4CtYUC41aS7xH6E` | 1,810,304 |

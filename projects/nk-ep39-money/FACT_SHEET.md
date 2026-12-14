@@ -46,13 +46,13 @@ N01–N10 are recorded and cannot change. N11–N18 are not recorded yet; a corr
 | N12.1–3 | Automatic treasury bills until 1997; stock above Rs 1 lakh crore; ended 1 April 1997; Ways and Means Advances | RBI speech; Economic Survey 1997-98 | S |
 | N13.1 | Zimbabwe, mid-November 2008: prices doubling about every 25 hours | Hanke and Kwok 2009 (24.7 hours); an estimate, said so | S |
 | N13.2 | Z$100 trillion note, January 2009 | Hanke and Kwok 2009 | S |
-| N13.2 | Zimbabwe gave up its own currency the same year | | M |
+| N13.2 | Zimbabwe gave up its own currency the same year | foreign currencies made legal 29 Jan 2009; the Zimbabwean dollar suspended 12 April 2009 (Wikipedia, "Zimbabwean dollar (1980–2009)"; looked up 14 Dec 2026) | S |
 | N14.0–1 | FRBM Act 2003; no borrowing from the RBI except temporary advances; no primary purchases from 1 April 2006; the exception | PIB release, 9 July 2009 | P |
 | N14.2 | The Government's answer of 2009 on open market operations | PIB release, 9 July 2009 | P |
 | N14.3 | Surplus to the Centre about Rs 2.87 lakh crore for 2025-26 | RBI Annual Report 2025-26 through the press: 2,86,588.46 crore | S |
 | N15.3 | "The repayment of bank loans destroys money" | BoE 2014 (translated) | S |
 | N15.5 | M3 up about Rs 48 lakh crore, 16 in 100, in the year to 30 Nov 2026 | RBI statement: 47,87,867 crore, 16.4% | P |
-| N16.0 | Soiled notes are shredded by the RBI | | M |
+| N16.0 | Soiled notes are shredded by the RBI | RBI Annual Report 2011-12, chapter VIII: the Currency Verification and Processing Systems sort notes and shred the unfit, the shreds are pressed into briquettes; Moneycontrol 26 May 2023 (looked up 14 Dec 2026) | S |
 | N16.1–2 | 8 Nov 2016: 87 in 100 by value; Rs 15.41 lakh crore; Rs 15.31 lakh crore returned, over 99 in 100 | RBI Bulletin Nov 2017 (86.9%); RBI Annual Report 2017-18 through the press | P / S |
 | N18.1–2 | Swiss vote of 10 June 2018: 24 for, 76 against; the two sides' arguments | Library of Congress; Swiss Review | P |
 

@@ -1,6 +1,5 @@
-// EP39 film generator (from EP37; the look is this film's own: soil brown, clay ochre, paper cream; layer cards: a soil profile of
-// four layers of time, the layer of this chapter lit, its years, "அடுக்கு n / 4"; maps, book pages and drawings of the time as matted
-// reproductions with a credit in the lower bar):
+// EP39 film generator (from EP38; the look is this film's own: ledger green, paper cream, mint for the asset side, blue for the
+// liability side, the red rule of an account book; account cards: the head of a ledger page with a two-sided account, "கணக்கு n / 6"):
 // one narration clip → one HyperFrames composition in film/Nxx/.
 //   node film/gen.mjs N01            → film/N01/ (index.html + compositions/pic|cap|ovl.html)
 //   node film/gen.mjs N01 --to 5     → only lines q00..q05 (preview), fades out after the last one
@@ -13,13 +12,13 @@ import { r, scene, index, buildShots, rng, esc, sfx, FONTS } from "../kit/gen/li
 import { grain } from "../kit/gen/caps.mjs";
 import { TAGS, CLIPS } from "../script/script.mjs";
 const FACTS = 0; // EP22 counter, unused here
-import { buildFx, cardBg, FULL } from "./fx.mjs"; // EP17 additions: graphics layer and chapter card picture
+import { buildFx, cardBg, FULL, K as PAL } from "./fx.mjs"; // graphics layer, chapter card picture, palette
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const J = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 const LINES = J("script/lines.json"), ALIGN = J("narration/align.json"), DROP = new Set([]) /* numbers of pictures that were not made; 019 was missing for one render and was made on 9 Dec 2026 */, SHOTS = J("shots/prompts.json").filter((x) => !DROP.has(x.n));
 
-const C = { gold: "#f3d48a", cream: "#f6efdc", navy: "rgba(34,22,13,0.9)", ink: "#140d07" };
+const C = { gold: "#8fd3b3", cream: "#f1ecdd", navy: "rgba(9,26,20,0.92)", ink: "#06110d" };
 const CARD = 4.4; // object card, silent
 
 // spoken weight of a piece of Tamil text (syllables)
@@ -79,16 +78,9 @@ const PUNCH = [
   { o: "50% 38%", a: [1.24, 0, 0], b: [1.31, 0, 0] },
 ];
 const WMOVES = [{ o: "50% 42.4%", a: [1.0, 0, 0], b: [1.04, 0, 0] }, { o: "50% 42.4%", a: [1.04, 0, 0], b: [1.0, 0, 0] }]; // centre of the mat box (tools/mat.py)
-/** Credit line of a reproduction: maker, work, date, collection (the shot row, or shots/credits.json when the file is not exactly the
- *  work the row names). `not` = a picture of another Algonquian town or people (John White's North Carolina drawings of 1585), shown
- *  because nothing was drawn at Werowocomoco: the line then opens with "வெரோவோகோமோகோ அல்ல". */
+/** Credit line of a reproduction (look W): what it is, who published it, when (the shot row, or shots/credits.json). */
 const CREDITS = existsSync(join(ROOT, "shots/credits.json")) ? JSON.parse(readFileSync(join(ROOT, "shots/credits.json"), "utf8")) : {};
-const credit = (w0, n) => {
-  const w = CREDITS[n] || w0;
-  const not = /North Carolina/.test(w0);
-  const t = w.replace(/\)\.\s+[^()]*$/, ")").trim(); // the remark after the collection is said by the mark, not printed
-  return { not, t };
-};
+const credit = (w0, n) => ({ not: false, t: (CREDITS[n] || w0).trim() });
 const pad3 = (n) => String(n).padStart(3, "0");
 const plateOf = (name) => { const s_ = SHOTS.find((x) => x.name === name); if (!s_) throw new Error("no shot named " + name); return pad3(s_.n); };
 const hasShot = (name) => SHOTS.some((x) => x.name === name);
@@ -186,78 +178,74 @@ export function build(cid, opt = {}) {
     G.html += `    <div id="p-flick" data-layout-ignore></div>\n`;
     G.js += `      { const F = ${JSON.stringify(T)}; for (let f = 0; f < ${Math.ceil(D * 12)}; f++) tl.set("#p-flick", { opacity: F[f % 36] }, f / 12); }\n`; }
 
-  // layer card: on the left a soil profile of four layers, drawn top down, each with its years; the layer of this chapter is lit and a
-  // marker comes down to it. On the right "அடுக்கு n / 4", the chapter title, its years and a line of what lies in it. The last chapter
-  // ("back up") lights the surface instead and the marker rises. The profile is a drawing of time, not the section of the real trench:
-  // the card says so in small letters, as the narration does (N01).
+  // account card: the head of a ledger page. Above, "கணக்கு n / 6", the chapter title and one line; below, the book it is written in,
+  // drawn as a two-sided account: a rule across, a rule down the middle, the asset side on the left and the liability side on the right,
+  // one entry on each (clip.card = [asset, liability], each "words|amount" or words alone), both written at the same moment, and six
+  // small boxes that show which of the six accounts this is. The last chapter (sec 7, card ["", ""]) has no account: the three promises
+  // named in its stamp stand side by side.
   let cardCss = "", cardHtml = "", cardJs = "";
   if (hasCard) {
-    const PC = "#e0a35a", RED = "#cf6a3f", no = Number(clip.sec), up = no > 4;
-    const [date = "", sub = ""] = clip.stamp.split(" · ");
-    const tl_ = [...clip.title].length, two = tl_ > 20, fs = tl_ <= 14 ? 104 : tl_ <= 20 ? 86 : 74; // a long title takes two balanced lines
+    const no = Number(clip.sec), last = no > 6;
+    const [book = "", sub = ""] = clip.stamp.split(" · ");
+    const card = clip.card || ["", ""];
+    const tl_ = [...clip.title].length, fs = tl_ <= 14 ? 100 : tl_ <= 20 ? 84 : 70;
     const first = SHOTS.find((x) => x.clip === cid && x.look !== "W" && existsSync(join(ROOT, "out/img", pad3(x.n) + ".jpg")));
     const BG = first ? cardBg(pad3(first.n), CARD) : { css: "", html: "", js: "" };
-    const LY = CLIPS.filter((c) => c.title && Number(c.sec) <= 4).map((c) => c.stamp.split(" · ")[0]); // the years of the four layers
-    if (LY.length !== 4) throw new Error("four layers expected, got " + LY.length);
-    const HS = [116, 150, 150, 150], COL = ["#4b3625", "#6d5338", "#a9803d", "#8d532c"], TOP = 244, X = 170, W = 340;
-    const ys = HS.map((_, k) => TOP + HS.slice(0, k).reduce((a_, b_) => a_ + b_, 0));
-    const yNow = up ? TOP - 3 : ys[no - 1] + HS[no - 1] / 2, yFrom = up ? ys[3] + HS[3] / 2 : TOP - 3;
-    const layers = HS.map((h, k) => `<div id="k-ly${k}" class="k-ly" style="top: ${ys[k]}px; height: ${h}px; background: ${COL[k]}"><span class="k-yr">${esc(LY[k])}</span><span class="k-lno">${k + 1}</span></div>`).join("\n        ");
+    const side = (t, s) => { const [w_, amt] = t.split("|"); return `<div id="k-e${s}" class="k-ent k-${s}"><div class="k-ew">${esc(w_)}</div>${amt ? `<div class="k-ea">${esc(amt)}</div>` : ""}</div>`; };
+    const three = sub.split(/,\s*/);
+    if (last && three.length !== 3) throw new Error("the last card expects three names in its stamp, got " + three.length);
+    if (!last && (!card[0] || !card[1])) throw new Error(cid + ": a card needs an entry on each side");
+    const AX = 260, AW = 1400, AY = 520; // the account: left edge, width, top rule
     cardCss = `    ${FONTS.serifTa}
     ${FONTS.sansTa}
     ${FONTS.oswald}
     #k-card { position: absolute; inset: 0; z-index: 80; }
-    #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #3b2a1b 0%, #24180e 55%, #120b06 92%); }
+    #k-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #17372b 0%, #0c1f18 55%, ${PAL.deep} 92%); }
 ${BG.css}
     #k-all { position: absolute; inset: 0; }
-    #k-surf { position: absolute; left: ${X - 26}px; top: ${TOP - 6}px; width: ${W + 52}px; height: 6px; background: ${up ? PC : "#8c9a55"}; transform-origin: 0% 50%; }
-    .k-ly { position: absolute; left: ${X}px; width: ${W}px; transform-origin: 50% 0%; display: flex; align-items: center; justify-content: space-between; box-sizing: border-box; padding: 0 22px; border-bottom: 2px solid rgba(18,11,6,0.55); }
-    .k-yr { font: 600 33px/1.2 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.03em; color: #f6efdc; white-space: nowrap; text-shadow: 0 2px 8px rgba(0,0,0,0.7); }
-    .k-lno { font: 500 26px/1.2 "NK Oswald", sans-serif; color: rgba(246,239,220,0.55); white-space: nowrap; }
-    #k-dim { position: absolute; left: ${X}px; top: ${TOP}px; width: ${W}px; height: ${HS.reduce((a_, b_) => a_ + b_, 0)}px; opacity: 0; }
-    .k-dm { position: absolute; left: 0; width: ${W}px; background: rgba(14,9,5,0.72); }
-    #k-now { position: absolute; left: ${X - 5}px; top: ${up ? TOP - 12 : ys[no - 1] - 3}px; width: ${W + 4}px; height: ${up ? 12 : HS[no - 1]}px; border: 3px solid ${PC}; box-shadow: 0 0 34px rgba(224,163,90,0.5); opacity: 0; }
-    #k-mark { position: absolute; left: ${X + W + 18}px; top: ${yFrom - 2}px; width: 58px; height: 4px; background: ${RED}; opacity: 0; }
-    #k-note { position: absolute; left: ${X - 26}px; top: ${ys[3] + HS[3] + 22}px; width: ${W + 52}px; text-align: center; font: 500 22px/1.4 "NK Sans Tamil", sans-serif; color: rgba(246,239,220,0.5); white-space: nowrap; opacity: 0; }
-    #k-tx { position: absolute; left: 650px; top: 190px; width: 1130px; height: 640px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
-    #k-lab { font: 600 44px/1.4 "NK Sans Tamil", sans-serif; color: ${PC}; white-space: nowrap; opacity: 0; }
-    #k-lab b { font: 600 62px/1 "NK Oswald", sans-serif; padding: 0 6px 0 12px; color: #f6efdc; }
-    #k-lab i { font: 500 40px/1 "NK Oswald", sans-serif; font-style: normal; color: rgba(246,239,220,0.6); }
-    #k-title { margin-top: 8px; width: 1130px; font: 700 ${fs}px/${two ? 1.34 : 1.42} "NK Serif Tamil", serif; color: #f4ecdc; ${two ? "text-wrap: balance" : "white-space: nowrap"}; opacity: 0; }
-    #k-rule { margin-top: 22px; width: 380px; height: 3px; background: ${RED}; transform-origin: 0% 50%; }
-    #k-date { margin-top: 20px; font: 600 50px/1.4 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.03em; color: ${PC}; white-space: nowrap; opacity: 0; }
-    #k-sub { font: 500 33px/1.5 "NK Sans Tamil", sans-serif; color: rgba(244,236,220,0.82); white-space: nowrap; opacity: 0; }`;
+    #k-lab { position: absolute; left: 0; top: 140px; width: 1920px; text-align: center; font: 600 40px/1.4 "NK Sans Tamil", sans-serif; color: ${PAL.mint}; white-space: nowrap; opacity: 0; }
+    #k-lab b { font: 600 58px/1 "NK Oswald", sans-serif; padding: 0 6px 0 12px; color: ${PAL.ink}; }
+    #k-lab i { font: 500 38px/1 "NK Oswald", sans-serif; font-style: normal; color: ${PAL.dim}; }
+    #k-title { position: absolute; left: 0; top: 206px; width: 1920px; text-align: center; font: 700 ${fs}px/1.42 "NK Serif Tamil", serif; color: ${PAL.ink}; white-space: nowrap; opacity: 0; }
+    #k-sub { position: absolute; left: 0; top: ${Math.round(216 + fs * 1.42)}px; width: 1920px; text-align: center; font: 500 34px/1.5 "NK Sans Tamil", sans-serif; color: rgba(241,236,221,0.82); white-space: nowrap; opacity: 0; }
+    #k-book { position: absolute; left: ${AX}px; top: ${AY - 56}px; width: ${AW}px; text-align: center; font: 600 30px/1.5 "NK Sans Tamil", sans-serif; letter-spacing: 0.02em; color: ${PAL.mint}; white-space: nowrap; opacity: 0; }
+    #k-h { position: absolute; left: ${AX}px; top: ${AY}px; width: ${AW}px; height: 4px; background: ${PAL.ink}; transform-origin: 50% 50%; }
+    #k-v { position: absolute; left: ${AX + AW / 2 - 2}px; top: ${AY}px; width: 4px; height: 270px; background: ${PAL.ink}; transform-origin: 50% 0%; }
+    .k-sd { position: absolute; top: ${AY + 16}px; width: ${AW / 2 - 40}px; text-align: center; font: 600 27px/1.5 "NK Sans Tamil", sans-serif; white-space: nowrap; opacity: 0; }
+    #k-sa { left: ${AX}px; color: ${PAL.mint}; } #k-sb { left: ${AX + AW / 2 + 40}px; color: ${PAL.blue}; }
+    .k-ent { position: absolute; top: ${AY + 84}px; width: ${AW / 2 - 40}px; text-align: center; opacity: 0; }
+    .k-a { left: ${AX}px; } .k-b { left: ${AX + AW / 2 + 40}px; }
+    .k-ew { font: 600 40px/1.5 "NK Serif Tamil", serif; color: ${PAL.ink}; white-space: nowrap; }
+    .k-ea { font: 600 66px/1.25 "NK Oswald", "NK Sans Tamil", sans-serif; white-space: nowrap; padding-bottom: 10px; }
+    .k-a .k-ea { color: ${PAL.mint}; } .k-b .k-ea { color: ${PAL.blue}; }
+    .k-pr { position: absolute; top: ${AY + 40}px; width: 420px; text-align: center; opacity: 0; }
+    .k-pr u { display: block; margin: 0 auto 22px auto; width: 150px; height: 4px; background: ${PAL.red}; }
+    .k-pr span { font: 700 60px/1.45 "NK Serif Tamil", serif; color: ${PAL.ink}; white-space: nowrap; }
+    #k-six { position: absolute; left: ${960 - (6 * 34 - 14) / 2}px; top: 862px; width: 300px; height: 20px; opacity: 0; }
+    .k-bx { position: absolute; top: 0; width: 20px; height: 20px; box-sizing: border-box; border: 2px solid rgba(241,236,221,0.4); }
+    .k-bx.k-done { background: rgba(241,236,221,0.4); } .k-bx.k-now { border-color: ${PAL.mint}; background: ${PAL.mint}; box-shadow: 0 0 18px rgba(143,211,179,0.6); }`;
     cardHtml = `    <div id="k-card" class="clip" data-start="0" data-duration="${r(CARD + 0.5)}" data-track-index="4" data-layout-allow-overflow>
       <div id="k-bg"></div>
 ${BG.html}      <div id="k-all">
-        <div id="k-surf"></div>
-        ${layers}
-        <div id="k-dim">${HS.map((h, k) => (!up && k === no - 1 ? "" : `<div class="k-dm" style="top: ${ys[k] - TOP}px; height: ${h}px"></div>`)).join("")}</div>
-        <div id="k-now"></div>
-        <div id="k-mark"></div>
-        <div id="k-note">காலத்தின் வரைபடம் · குழியின் உண்மையான சுவர் அல்ல</div>
-        <div id="k-tx">
-        <div id="k-lab">${up ? "மேற்பரப்பு" : `அடுக்கு<b>${no}</b><i>/ 4</i>`}</div>
+        <div id="k-lab">${last ? "சேர்த்துப் படித்தால்" : `கணக்கு<b>${no}</b><i>/ 6</i>`}</div>
         <div id="k-title">${esc(clip.title)}</div>
-        <div id="k-rule"></div>
-        <div id="k-date">${esc(date)}</div>
-        <div id="k-sub">${esc(sub)}</div>
-        </div>
+        <div id="k-sub">${esc(last ? book : sub)}</div>
+${last ? three.map((t, k) => `        <div id="k-p${k}" class="k-pr" style="left: ${330 + k * 420}px"><u></u><span>${esc(t)}</span></div>`).join("\n") : `        <div id="k-book">${esc(book)}</div>
+        <div id="k-h"></div>
+        <div id="k-v"></div>
+        <div id="k-sa" class="k-sd">சொத்துப் பக்கம்</div><div id="k-sb" class="k-sd">கடன் பக்கம்</div>
+        ${side(card[0], "a")}
+        ${side(card[1], "b")}`}
+        <div id="k-six">${[1, 2, 3, 4, 5, 6].map((k) => `<div class="k-bx${last || k < no ? " k-done" : k === no ? " k-now" : ""}" style="left: ${(k - 1) * 34}px"></div>`).join("")}</div>
       </div>
     </div>\n`;
-    cardJs = BG.js + `      tl.fromTo("#k-surf", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "expo.out" }, 0.25);\n` +
-      HS.map((_, k) => `      tl.fromTo("#k-ly${k}", { scaleY: 0, opacity: 0 }, { scaleY: 1, opacity: 1, duration: 0.32, ease: "power2.out" }, ${r(0.4 + k * 0.16)});\n`).join("") +
-      `      tl.fromTo("#k-mark", { opacity: 0, y: 0 }, { opacity: 1, y: 0, duration: 0.2, ease: "power1.out" }, 1.05);
-      tl.to("#k-mark", { y: ${r(yNow - yFrom)}, duration: ${r(0.35 + Math.abs(yNow - yFrom) / 900)}, ease: "power2.inOut" }, 1.15);
-      tl.fromTo("#k-dim", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, 1.55);
-      tl.fromTo("#k-now", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.7);
-      tl.fromTo("#k-note", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.2);
-      tl.fromTo("#k-lab", { opacity: 0, x: -18 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 0.55);
-      tl.fromTo("#k-title", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 0.8);
-      tl.fromTo("#k-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, 1.3);
-      tl.fromTo("#k-date", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.6);
-      tl.fromTo("#k-sub", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 1.85);
-      tl.to("#k-all", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${r(CARD - 0.35)});
+    const kf = (sel, t, a = "", b = "", d = 0.45, e = "power2.out") => `      tl.fromTo("${sel}", { opacity: 0${a ? ", " + a : ""} }, { opacity: 1${b ? ", " + b : ""}, duration: ${d}, ease: "${e}" }, ${t});\n`;
+    cardJs = BG.js + kf("#k-lab", 0.45, "y: -10", "y: 0") + kf("#k-title", 0.7, "y: 16", "y: 0", 0.6, "power3.out") + kf("#k-sub", 1.15) + kf("#k-six", 1.3) +
+      (last ? three.map((_, k) => kf(`#k-p${k}`, r(1.6 + k * 0.4), "y: 14", "y: 0")).join("")
+        : kf("#k-book", 1.35) + `      tl.fromTo("#k-h", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, 1.45);
+      tl.fromTo("#k-v", { scaleY: 0 }, { scaleY: 1, duration: 0.5, ease: "expo.out" }, 1.7);\n` + kf("#k-sa", 1.85, "", "", 0.3) + kf("#k-sb", 1.85, "", "", 0.3) +
+          kf("#k-ea", 2.3, "y: 12", "y: 0", 0.4) + kf("#k-eb", 2.3, "y: 12", "y: 0", 0.4)) + // both sides in the same instant: a double entry
+      `      tl.to("#k-all", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${r(CARD - 0.35)});
       tl.to("#k-card", { opacity: 0, duration: 0.5, ease: "power1.inOut" }, ${CARD});\n`;
   }
   // credits of the reproductions: one line inside the lower bar while the work is on screen (artist, work, collection)
@@ -268,13 +256,12 @@ ${BG.html}      <div id="k-all">
     if (runs.length) credCss = `    ${FONTS.sansTa}
     ${FONTS.oswald}
     .p-cred { position: absolute; left: 0; bottom: 0; width: 1920px; height: ${BAR}px; z-index: 86; display: flex; align-items: center; justify-content: center; }
-    .p-cred-in { font: 500 24px/1.4 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.04em; color: rgba(246,239,220,0.82); white-space: nowrap; opacity: 0; }
-    .p-cred-not { color: #e0a35a; padding-right: 14px; }`;
+    .p-cred-in { font: 500 24px/1.4 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.04em; color: rgba(241,236,221,0.82); white-space: nowrap; opacity: 0; }`;
     runs.forEach((rn, k) => {
       const row = SHOTS.find((x) => x.n === Number(rn.plate)), c_ = credit(row.work, row.n), n_ = [...c_.t].length, fs = n_ <= 125 ? 24 : n_ <= 150 ? 21 : 18;
       const a0 = r(Math.max(hasCard ? CARD + 0.3 : 0.2, rn.t0 + 0.25)), a1 = r(Math.min(D - 0.1, rn.t1 - 0.1));
       if (a1 - a0 < 0.8) return;
-      credHtml += `    <div id="cr${k}" class="p-cred clip" data-start="${a0}" data-duration="${r(a1 - a0)}" data-track-index="6" data-layout-allow-overflow><div id="cr${k}-in" class="p-cred-in" style="font-size: ${fs}px">${c_.not ? `<span class="p-cred-not">வெரோவோகோமோகோ அல்ல ·</span>` : ""}${esc(c_.t)}</div></div>\n`;
+      credHtml += `    <div id="cr${k}" class="p-cred clip" data-start="${a0}" data-duration="${r(a1 - a0)}" data-track-index="6" data-layout-allow-overflow><div id="cr${k}-in" class="p-cred-in" style="font-size: ${fs}px">${esc(c_.t)}</div></div>\n`;
       credJs += `      tl.fromTo("#cr${k}-in", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, ${a0});
       tl.to("#cr${k}-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${r(a1 - 0.32)});\n`;
     });
@@ -287,7 +274,7 @@ ${BG.html}      <div id="k-all">
 ${G.css}
 ${cardCss}
 ${credCss}
-    #p-vig { position: absolute; inset: 0; z-index: 50; pointer-events: none; background: linear-gradient(180deg, rgba(14,9,6,0) 58%, rgba(14,9,6,0.7) 100%), radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) 52%, rgba(14,9,6,0.46) 100%); }
+    #p-vig { position: absolute; inset: 0; z-index: 50; pointer-events: none; background: linear-gradient(180deg, rgba(6,14,11,0) 58%, rgba(6,14,11,0.7) 100%), radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) 52%, rgba(6,14,11,0.46) 100%); }
     .p-bar { position: absolute; left: 0; width: 1920px; height: ${BAR}px; background: #000; z-index: 85; pointer-events: none; }
     #p-bar-t { top: 0; } #p-bar-b { bottom: 0; }
     #p-out { position: absolute; inset: 0; z-index: 90; }
@@ -356,12 +343,12 @@ ${G.html}${cardHtml}${credHtml}${fadeOut ? `    <div id="p-out" class="clip" dat
   // ── subscribe pop-up (chapter 1 only): silent, 5 s, top right
   let sCss = "", sHtml = "", sJs = "";
   if (cid === "N02" && !partial) {
-    const w5 = win.find((x) => x.q === 0) ?? win[Math.min(2, win.length - 1)]; // EP22: fact 3, the brain (about 60 s into the film; the stat card is on the left, the pop-up on the right)
+    const w5 = win.find((x) => x.q === 5) ?? win[Math.min(2, win.length - 1)]; // EP39: the last line of N02, which has no plate (the pop-up sits top right) // EP22: fact 3, the brain (about 60 s into the film; the stat card is on the left, the pop-up on the right)
     const T0 = r(w5.t0), BX = 648, BY = 76;
     const BELL = "M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z";
     sCss = `
     #s-pop { position: absolute; left: 1036px; top: ${BAR + 24}px; width: 820px; height: 400px; }
-    #s-card { position: absolute; left: 0; top: 0; width: 820px; height: 148px; border-radius: 26px; background: ${C.navy}; border: 1.5px solid rgba(243,212,138,0.55); box-shadow: 0 10px 40px rgba(0,0,0,0.55); opacity: 0; }
+    #s-card { position: absolute; left: 0; top: 0; width: 820px; height: 148px; border-radius: 26px; background: ${C.navy}; border: 1.5px solid rgba(143,211,179,0.55); box-shadow: 0 10px 40px rgba(0,0,0,0.55); opacity: 0; }
     #s-logo { position: absolute; left: 20px; top: 20px; width: 108px; height: 108px; border-radius: 54px; border: 2.5px solid ${C.gold}; object-fit: cover; }
     #s-name { position: absolute; left: 150px; top: 28px; width: 360px; font: 650 35px/1.4 "NK Sans Tamil", sans-serif; color: ${C.cream}; white-space: nowrap; }
     #s-at { position: absolute; left: 152px; top: 88px; width: 360px; font: 500 26px/1.3 "NK Oswald", sans-serif; letter-spacing: 0.03em; color: ${C.gold}; white-space: nowrap; }
@@ -401,12 +388,12 @@ ${G.html}${cardHtml}${credHtml}${fadeOut ? `    <div id="p-out" class="clip" dat
     ${FONTS.oswald}${sCss}
     .o-tag { position: absolute; left: 64px; top: 21px; width: 680px; height: 64px; }
     .o-in { opacity: 0; display: inline-flex; align-items: center; gap: 16px; padding: 7px 4px 7px 0; }
-    .o-dot { width: 4px; height: 40px; background: #e0a35a; }
-    .o-H .o-dot { background: #cf6a3f; } .o-H .o-tx { color: #f0b08a; }
-    .o-O .o-dot { background: rgba(244,236,220,0.45); } .o-O .o-tx { color: rgba(243,234,214,0.75); font-style: italic; }
-    .o-no { font: 600 34px/1.2 "NK Oswald", sans-serif; color: ${C.gold}; letter-spacing: 0.02em; padding-right: 14px; border-right: 1.5px solid rgba(243,212,138,0.45); white-space: nowrap; }
-    .o-of { font-size: 24px; color: rgba(243,212,138,0.7); }
-    .o-tx { font: 600 30px/1.4 "NK Sans Tamil", sans-serif; color: #f3ead6; white-space: nowrap; }`,
+    .o-dot { width: 4px; height: 40px; background: #8fd3b3; }
+    .o-S .o-dot { background: #e2664a; } .o-B .o-dot { background: #9cc4f2; }
+    .o-O .o-dot { background: rgba(241,236,221,0.45); } .o-O .o-tx { color: rgba(241,236,221,0.75); font-style: italic; }
+    .o-no { font: 600 34px/1.2 "NK Oswald", sans-serif; color: ${C.gold}; letter-spacing: 0.02em; padding-right: 14px; border-right: 1.5px solid rgba(143,211,179,0.45); white-space: nowrap; }
+    .o-of { font-size: 24px; color: rgba(143,211,179,0.7); }
+    .o-tx { font: 600 30px/1.4 "NK Sans Tamil", sans-serif; color: #f1ecdd; white-space: nowrap; }`,
     html: (oHtml || `    <div id="g0" class="o-tag clip" data-start="0" data-duration="0.1" data-track-index="1"></div>\n`) + sHtml, js: oJs + sJs,
   });
 
@@ -434,7 +421,7 @@ ${G.html}${cardHtml}${credHtml}${fadeOut ? `    <div id="p-out" class="clip" dat
   writeFileSync(join(dir, "compositions/cap.html"), cap);
   writeFileSync(join(dir, "compositions/ovl.html"), ovl);
   writeFileSync(join(dir, "hyperframes.json"), JSON.stringify({ $schema: "https://hyperframes.heygen.com/schema/hyperframes.json", registry: "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry", paths: { blocks: "compositions", components: "compositions/components", assets: "assets" }, media: { autoProxy: true } }, null, 2) + "\n");
-  writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: `nk-ep39-${cid}`, name: `EP39 ${cid}`, createdAt: "2026-12-09T08:00:00.000Z" }, null, 2) + "\n");
+  writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: `nk-ep39-${cid}`, name: `EP39 ${cid}`, createdAt: "2026-12-14T08:00:00.000Z" }, null, 2) + "\n");
   const link = join(dir, "assets");
   rmSync(link, { recursive: true, force: true });
   symlinkSync("../../shared", link);

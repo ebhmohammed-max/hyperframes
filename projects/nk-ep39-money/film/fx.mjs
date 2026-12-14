@@ -1,53 +1,58 @@
 // EP39 picture language beyond the pictures themselves. One more layer ("gfx", between the pictures and the tags), filled only where
 // a script line asks for it in script/fx_table.mjs. Every word on a plate is already said by the voice in that line: a plate adds no fact.
+// (The two side names of an account, "சொத்துப் பக்கம்" and "கடன் பக்கம்", are the frame of the plate, as the source line is of a doc.)
+//   acct  { k, a: [[text, at?, xat?], …], b: [[text, at?, xat?], …], foot?, fat?, from?, until? }   (text = "words" or "words|amount"; fat = sentence of the foot line)
+//         THE plate of this film: one book as a two-sided account. k = whose book; a = entries on the asset side, b = on the liability
+//         side (at most 3 each, 27 letters). An entry is written at sentence `at` of the line; with `xat` it is struck out at that
+//         sentence (the red rule across it). Two entries with the same `at` are written in the same instant: a double entry.
 //   doc   { k, rows: [[text, at?, cls?], …], foot?, from?, until? }   a record read out: source and date on top, then its points, each
-//         arriving with the sentence that says it (at = sentence of the line; cls: "hi" ochre, "red" red chalk, "dim", "x" struck out)
-//   quote { t, src, from?, until? }                                     his own words (or another writer's), turned over once as they appear
+//         arriving with the sentence that says it (at = sentence of the line; cls: "hi" mint, "red" red, "dim", "x" struck out)
+//   quote { t, src, from?, until? }                                     words quoted from a law or a central bank's own publication
 //   pair  { a: [big, label], b: [big, label], at: [i, j], k?, from?, until? }   two numbers side by side
-//   dd    { k, a, b, s, c, foot, at: [i, j], from?, until? }                  EP39, N12: the mark on the map of 1608 (a D inside a D) beside the
-//         plan of the ditches: what was found (two straight lines, drawn solid, at sentence i) and what the excavators expect (the curve,
-//         drawn dashed, at sentence j). A diagram, not to scale: the foot line says so.
 //   stat  [big, label, source, at?, hold?]                              a number card on the left; or a list of such cards in turn
 // from / until = sentence of the line where the plate comes and goes (default: the whole line).
 // Handled in film/gen.mjs: reuse [names], after [names], cuts [sentences].
 import { r, esc, sfx, FONTS } from "../kit/gen/lib.mjs";
 
-export const K = { ink: "#f4ecdc", dim: "rgba(244,236,220,0.6)", ochre: "#e0a35a", red: "#cf6a3f", deep: "#120b06" };
+export const K = { ink: "#f1ecdd", dim: "rgba(241,236,221,0.6)", mint: "#8fd3b3", blue: "#9cc4f2", red: "#e2664a", deep: "#06110d" }; // paper cream, asset mint, liability blue, the red rule, ledger green
 export const FULL = () => false; // no graphic of this film takes the pictures away from a line: they run on, darkened, under a plate
 
 export function buildFx({ cid, win, lead, D }) {
   let css = `    ${FONTS.sansTa}\n    ${FONTS.serifTa}\n    ${FONTS.oswald}
     .fxb { position: absolute; inset: 0; }
-    .fx-dim { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: radial-gradient(ellipse at 50% 40%, rgba(36,24,14,0.86) 0%, rgba(18,11,6,0.92) 70%); opacity: 0; }
+    .fx-dim { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: radial-gradient(ellipse at 50% 40%, rgba(12,31,24,0.88) 0%, rgba(6,17,13,0.93) 70%); opacity: 0; }
     .fx-doc { position: absolute; left: 180px; top: 164px; width: 1560px; }
-    .fx-k { font: 600 29px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.05em; color: ${K.ochre}; white-space: nowrap; opacity: 0; }
+    .fx-k { font: 600 29px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.05em; color: ${K.mint}; white-space: nowrap; opacity: 0; }
     .fx-rule { margin: 12px 0 22px 0; width: 300px; height: 3px; background: ${K.red}; transform-origin: 0% 50%; }
     .fx-row { font: 600 45px/1.52 "NK Serif Tamil", serif; color: ${K.ink}; white-space: nowrap; opacity: 0; }
-    .fx-row.hi { color: ${K.ochre}; } .fx-row.red { color: #f0a07c; } .fx-row.dim { color: ${K.dim}; font-weight: 500; }
+    .fx-row.hi { color: ${K.mint}; } .fx-row.red { color: #f2a08c; } .fx-row.dim { color: ${K.dim}; font-weight: 500; }
     .fx-row.x { color: ${K.dim}; text-decoration: line-through; text-decoration-color: ${K.red}; text-decoration-thickness: 3px; }
     .fx-foot { margin-top: 20px; font: 500 25px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; opacity: 0; }
     .fx-q { position: absolute; left: 290px; top: 170px; width: 1340px; height: 600px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
     .fx-qm { height: 58px; font: 700 150px/1 "NK Serif Tamil", serif; color: ${K.red}; opacity: 0; }
     .fx-qt { display: inline-block; font: 600 50px/1.55 "NK Serif Tamil", serif; color: ${K.ink}; text-wrap: balance; opacity: 0; }
-    .fx-qs { margin-top: 26px; font: 500 28px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; color: ${K.ochre}; white-space: nowrap; opacity: 0; }
+    .fx-qs { margin-top: 26px; font: 500 28px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; color: ${K.mint}; white-space: nowrap; opacity: 0; }
     .fx-pair { position: absolute; left: 260px; top: 210px; width: 1400px; height: 500px; }
     .fx-pk { position: absolute; left: 0; top: 0; width: 1400px; text-align: center; font: 600 29px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.05em; color: ${K.dim}; white-space: nowrap; opacity: 0; }
     .fx-pa, .fx-pb { position: absolute; top: 90px; width: 640px; text-align: center; opacity: 0; }
     .fx-pa { left: 0; } .fx-pb { left: 760px; }
     .fx-pn { font: 600 150px/1.2 "NK Oswald", "NK Sans Tamil", sans-serif; white-space: nowrap; }
-    .fx-pa .fx-pn { color: ${K.ink}; } .fx-pb .fx-pn { color: ${K.ochre}; }
+    .fx-pa .fx-pn { color: ${K.ink}; } .fx-pb .fx-pn { color: ${K.mint}; }
     .fx-pl { margin-top: 6px; font: 600 36px/1.5 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; }
     .fx-pv { position: absolute; left: 699px; top: 120px; width: 3px; height: 240px; background: ${K.red}; transform-origin: 50% 0%; }
-    .fx-dd { position: absolute; left: 260px; top: 140px; width: 1400px; height: 660px; }
-    .fx-ddk { position: absolute; left: 0; top: 0; width: 1400px; text-align: center; font: 600 29px/1.5 "NK Oswald", "NK Sans Tamil", sans-serif; letter-spacing: 0.05em; color: ${K.ochre}; white-space: nowrap; opacity: 0; }
-    .fx-dda, .fx-ddb { position: absolute; top: 64px; width: 600px; height: 560px; opacity: 0; }
-    .fx-dda { left: 60px; } .fx-ddb { left: 740px; }
-    .fx-dd svg { position: absolute; left: 150px; top: 0; width: 300px; height: 400px; overflow: visible; }
-    .fx-ddl { position: absolute; left: 0; top: 408px; width: 600px; text-align: center; font: 600 36px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; color: ${K.ink}; white-space: nowrap; }
-    .fx-ddg { position: absolute; left: 0; width: 600px; text-align: center; font: 500 30px/1.5 "NK Sans Tamil", sans-serif; white-space: nowrap; opacity: 0; }
-    .fx-ddg.s { top: 466px; color: ${K.ochre}; } .fx-ddg.c { top: 510px; color: ${K.dim}; }
-    .fx-ddv { position: absolute; left: 699px; top: 110px; width: 3px; height: 300px; background: ${K.red}; transform-origin: 50% 0%; }
-    .fx-ddf { position: absolute; left: 0; top: 644px; width: 1400px; text-align: center; font: 500 23px/1.5 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; opacity: 0; }`;
+    .fx-ac { position: absolute; left: 260px; top: 150px; width: 1400px; height: 640px; }
+    .fx-ack { position: absolute; left: 0; top: 0; width: 1400px; text-align: center; font: 600 34px/1.4 "NK Sans Tamil", "NK Oswald", sans-serif; letter-spacing: 0.03em; color: ${K.mint}; white-space: nowrap; opacity: 0; }
+    .fx-ach { position: absolute; left: 0; top: 62px; width: 1400px; height: 4px; background: ${K.ink}; transform-origin: 50% 50%; }
+    .fx-acv { position: absolute; left: 698px; top: 62px; width: 4px; background: ${K.ink}; transform-origin: 50% 0%; }
+    .fx-acl { position: absolute; top: 80px; width: 660px; text-align: center; font: 600 27px/1.5 "NK Sans Tamil", sans-serif; white-space: nowrap; opacity: 0; }
+    .fx-acl.a { left: 0; color: ${K.mint}; } .fx-acl.b { left: 740px; color: ${K.blue}; }
+    .fx-ace { position: absolute; width: 660px; text-align: center; font-weight: 600; font-family: "NK Serif Tamil", "NK Oswald", serif; line-height: 1.5; white-space: nowrap; opacity: 0; }
+    .fx-ace.a { left: 0; } .fx-ace.b { left: 740px; }
+    .fx-act { position: relative; display: inline-block; color: ${K.ink}; }
+    .fx-acn { display: block; font: 600 1.55em/1.2 "NK Oswald", "NK Sans Tamil", sans-serif; padding-bottom: 8px; }
+    .fx-ace.a .fx-acn { color: ${K.mint}; } .fx-ace.b .fx-acn { color: ${K.blue}; }
+    .fx-acx { position: absolute; left: -10px; right: -10px; top: 52%; height: 4px; background: ${K.red}; transform-origin: 0% 50%; }
+    .fx-acf { position: absolute; left: 0; width: 1400px; text-align: center; font: 600 36px/1.5 "NK Sans Tamil", sans-serif; color: rgba(241,236,221,0.86); white-space: nowrap; opacity: 0; }`;
   let html = "", js = "", n = 0;
   const audio = [], spans = [];
   // U(w, i): when sentence i of the line begins (i may carry a fraction: 2.5 = the middle of sentence 2). The sentences are those of the spoken
@@ -69,7 +74,7 @@ export function buildFx({ cid, win, lead, D }) {
   for (let wi = 0; wi < win.length; wi++) {
     const w = win[wi], fx = w.l.fx; if (!fx) continue;
     const id = `x${++n}`, t0 = r(Math.max(0.05, w.t0 - 0.1)), tE = r(Math.min(D - 0.05, w.end - 0.12));
-    const P = fx.doc || fx.quote || fx.pair || fx.dd;
+    const P = fx.doc || fx.quote || fx.pair || fx.acct;
     const a0 = P && P.from != null ? Math.max(t0, U(w, P.from) - 0.1) : t0, a1 = P && P.until != null ? Math.min(tE, U(w, P.until) - 0.1) : tE;
     if (P) { if (a1 - a0 < 1.5) throw new Error(`${cid} line ${w.q}: plate shorter than 1.5 s`); spans.push([a0, a1]); }
 
@@ -104,18 +109,33 @@ ${d.rows.map(([t, , cls = ""], k) => `        <div id="${id}-w${k}" class="fx-ro
       snd("pop", ta, 0.08); snd("pop", tb, 0.1);
     }
 
-    if (fx.dd) {
-      const d = fx.dd, ts = Math.max(a0 + 0.9, U(w, d.at[0]) - 0.05), tc = Math.max(ts + 0.8, U(w, d.at[1]) - 0.05);
-      const DO = "M60 30 L60 370 A170 170 0 0 0 60 30 Z", DI = "M104 84 L104 316 A116 116 0 0 0 104 84 Z"; // the outer and the inner D
-      blk(id, a0, a1, `      <div id="${id}-p" class="fx-dd"><div id="${id}-k" class="fx-ddk">${esc(d.k)}</div>
-        <div id="${id}-a" class="fx-dda"><svg viewBox="0 0 300 400"><path d="${DO}" fill="none" stroke="${K.ink}" stroke-width="5" stroke-linejoin="round"/><path d="${DI}" fill="none" stroke="${K.ink}" stroke-width="5" stroke-linejoin="round"/></svg><div class="fx-ddl">${esc(d.a)}</div></div>
-        <div id="${id}-v" class="fx-ddv"></div>
-        <div id="${id}-b" class="fx-ddb"><svg viewBox="0 0 300 400"><g id="${id}-c"><path d="M60 30 A170 170 0 0 1 60 370" fill="none" stroke="rgba(244,236,220,0.55)" stroke-width="4" stroke-dasharray="12 12"/><path d="M104 84 A116 116 0 0 1 104 316" fill="none" stroke="rgba(244,236,220,0.55)" stroke-width="4" stroke-dasharray="12 12"/></g><g id="${id}-s"><path d="M60 30 L60 370" fill="none" stroke="${K.ochre}" stroke-width="7" stroke-linecap="round"/><path d="M104 84 L104 316" fill="none" stroke="${K.ochre}" stroke-width="7" stroke-linecap="round"/></g></svg><div class="fx-ddl">${esc(d.b)}</div><div id="${id}-gs" class="fx-ddg s">━━ ${esc(d.s)}</div><div id="${id}-gc" class="fx-ddg c">╌╌ ${esc(d.c)}</div></div>
-        <div id="${id}-f" class="fx-ddf">${esc(d.foot)}</div>
+    if (fx.acct) {
+      const c = fx.acct, A = c.a || [], B = c.b || [];
+      if (A.length > 3 || B.length > 3) throw new Error(`${cid} line ${w.q}: more than 3 entries on one side`);
+      // an entry is "words" or "words|amount": the amount stands on a line of its own, larger, in the colour of its side
+      const mx = Math.max(...[...A, ...B].flatMap(([t]) => t.split("|").map((x) => [...x].length))); if (mx > 27) throw new Error(`${cid} line ${w.q}: an entry of ${mx} letters (limit 27)`);
+      const two = [...A, ...B].some(([t]) => t.includes("|")), fs = Math.max(32, Math.min(two ? 44 : 52, Math.floor(640 / (0.73 * mx)))), RH = two ? 158 : 108;
+      const tm = (at, k) => Math.min(a1 - 1.0, Math.max(a0 + 0.9 + k * 0.2, at != null ? U(w, at) - 0.05 : 0));
+      const ent = (rows, s) => rows.map(([t, , xat], k) => `        <div id="${id}-${s}${k}" class="fx-ace ${s}" style="top: ${150 + k * RH}px; font-size: ${fs}px"><span id="${id}-${s}${k}t" class="fx-act">${esc(t.split("|")[0])}${t.includes("|") ? `<b class="fx-acn">${esc(t.split("|")[1])}</b>` : ""}${xat != null ? `<i id="${id}-${s}${k}x" class="fx-acx"></i>` : ""}</span></div>`).join("\n");
+      blk(id, a0, a1, `      <div id="${id}-p" class="fx-ac" style="top: ${150 + (3 - Math.max(A.length, B.length, 1)) * (two ? 22 : 40)}px"><div id="${id}-k" class="fx-ack">${esc(c.k)}</div><div id="${id}-h" class="fx-ach"></div><div id="${id}-v" class="fx-acv" style="height: ${92 + Math.max(A.length, B.length, 1) * RH}px"></div>
+        <div id="${id}-la" class="fx-acl a">சொத்துப் பக்கம்</div><div id="${id}-lb" class="fx-acl b">கடன் பக்கம்</div>
+${ent(A, "a")}
+${ent(B, "b")}${c.foot ? `\n        <div id="${id}-f" class="fx-acf" style="top: ${184 + Math.max(A.length, B.length, 1) * RH}px">${esc(c.foot)}</div>` : ""}
       </div>`, 2);
-      js += fin(`#${id}-k`, a0 + 0.15) + fin(`#${id}-a`, a0 + 0.3, "y: 14|y: 0") + `      tl.fromTo("#${id}-v", { scaleY: 0 }, { scaleY: 1, duration: 0.4, ease: "expo.out" }, ${r(ts - 0.3)});
-      tl.set("#${id}-c", { opacity: 0 }, 0);\n` + fin(`#${id}-b`, ts, "y: 14|y: 0") + fin(`#${id}-gs`, ts + 0.3) + fin(`#${id}-c`, tc, "", 0.7) + fin(`#${id}-gc`, tc + 0.2) + fin(`#${id}-f`, Math.min(a1 - 0.9, tc + 0.8)) + fout(`#${id}-p`, a1);
-      snd("pop", ts, 0.1); snd("click-soft", tc, 0.12);
+      js += fin(`#${id}-k`, a0 + 0.15) + `      tl.fromTo("#${id}-h", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, ${r(a0 + 0.25)});
+      tl.fromTo("#${id}-v", { scaleY: 0 }, { scaleY: 1, duration: 0.45, ease: "expo.out" }, ${r(a0 + 0.45)});\n` + fin(`#${id}-la`, a0 + 0.55, "", 0.3) + fin(`#${id}-lb`, a0 + 0.55, "", 0.3);
+      let lastT = a0 + 0.9;
+      for (const [rows, s] of [[A, "a"], [B, "b"]]) rows.forEach(([, at, xat], k) => {
+        const t = tm(at, k); lastT = Math.max(lastT, t);
+        js += fin(`#${id}-${s}${k}`, t, "y: 12|y: 0", 0.35); snd("click-soft", t, 0.14);
+        if (xat != null) { // struck out: the red line is drawn across the entry and the entry goes pale
+          const tx = Math.min(a1 - 0.8, Math.max(t + 0.8, U(w, xat) - 0.05)); lastT = Math.max(lastT, tx);
+          js += `      tl.fromTo("#${id}-${s}${k}x", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "power2.out" }, ${r(tx)});
+      tl.to("#${id}-${s}${k}t", { color: "rgba(241,236,221,0.45)", duration: 0.35, ease: "power1.out" }, ${r(tx)});\n`;
+          snd("pop", tx, 0.08);
+        }
+      });
+      js += (c.foot ? fin(`#${id}-f`, Math.min(a1 - 0.9, c.fat != null ? Math.max(lastT + 0.3, U(w, c.fat) - 0.05) : lastT + 0.5)) : "") + fout(`#${id}-p`, a1);
     }
 
     // ── number card
@@ -123,8 +143,8 @@ ${d.rows.map(([t, , cls = ""], k) => `        <div id="${id}-w${k}" class="fx-ro
     for (let si = 0; si < STATS.length; si++) {
       const [big, lab, src = "", at, hold = 0] = STATS[si], id = `x${n}s${si}`, s0 = Math.max(t0, U(w, at ?? w.a.un.length - 1) - 0.05), s1 = si + 1 < STATS.length ? U(w, STATS[si + 1][3]) - 0.15 : Math.min(D - 0.05, tE + hold);
       css += `
-    #${id}-c { position: absolute; left: 64px; top: 150px; padding: 14px 40px 18px 30px; background: linear-gradient(170deg, rgba(59,42,27,0.95) 0%, rgba(18,11,6,0.95) 100%); border-left: 8px solid ${K.red}; box-shadow: 0 10px 40px rgba(0,0,0,0.6); opacity: 0; }
-    #${id}-b { font: 600 108px/1.2 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${K.ochre}; white-space: nowrap;${/[\u0B80-\u0BFF]/.test(big) ? " padding-bottom: 14px;" : ""} }
+    #${id}-c { position: absolute; left: 64px; top: 150px; padding: 14px 40px 18px 30px; background: linear-gradient(170deg, rgba(23,55,43,0.95) 0%, rgba(6,17,13,0.95) 100%); border-left: 8px solid ${K.red}; box-shadow: 0 10px 40px rgba(0,0,0,0.6); opacity: 0; }
+    #${id}-b { font: 600 108px/1.2 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${K.mint}; white-space: nowrap;${/[\u0B80-\u0BFF]/.test(big) ? " padding-bottom: 14px;" : ""} }
     #${id}-l { font: 600 34px/1.4 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; }
     #${id}-s { margin-top: 4px; font: 500 25px/1.4 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; }`;
       blk(id, s0, s1, `      <div id="${id}-c"><div id="${id}-b">${esc(big)}</div><div id="${id}-l">${esc(lab)}</div>${src ? `<div id="${id}-s">${esc(src)}</div>` : ""}</div>`, 1);
@@ -152,7 +172,7 @@ export function cardBg(plate, CARD) {
     css: `
     #k-pic { position: absolute; inset: 0; overflow: hidden; }
     #k-pic img { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; filter: blur(14px) saturate(0.6) brightness(0.4); }
-    #k-shade { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 46%, rgba(43,31,22,0.55) 0%, rgba(18,12,8,0.9) 80%); }`,
+    #k-shade { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 46%, rgba(15,36,28,0.55) 0%, rgba(6,17,13,0.9) 80%); }`,
     html: `      <div id="k-pic"><img id="k-img" src="assets/plates/${plate}.jpg" alt="" /></div>\n      <div id="k-shade"></div>\n`,
     js: `      tl.fromTo("#k-img", { scale: 1.1 }, { scale: 1.18, duration: ${r(CARD + 0.5)}, ease: "none" }, 0);\n`,
   };
