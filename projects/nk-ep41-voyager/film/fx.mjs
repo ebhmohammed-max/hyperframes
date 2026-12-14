@@ -1,7 +1,7 @@
 // EP41 picture language beyond the pictures themselves. One more layer ("gfx", between the pictures and the tags), filled only where
 // a script line asks for it in script/fx_table.mjs. Every word and figure on a plate is said by the voice in that line: a plate adds no fact.
 //   sect  { h, w, open?, nv?, vat?, v2at?, stal?, sat?, trees?, tat?, lab: [[text, where, at?], …], from?, until? }
-//         THE plate of this film: the cross-section of the passage drawn to scale (as large as fits: 580 px for the height, at most 3.3 px to the metre) beside the Thanjavur vimana.
+//         (EP40's plate, not used in EP41; the code and film/cave.mjs are kept only so that the import below resolves): the cross-section of the passage drawn to scale (as large as fits: 580 px for the height, at most 3.3 px to the metre) beside the Thanjavur vimana.
 //         h, w = metres; open = a collapse open to the sky; nv = vimanas (the second is stacked on the first at sentence v2at);
 //         stal = a stalagmite of that height at sentence sat; trees = trees of that height at sentence tat.
 //         lab = labels: where is "h" (beside the height), "w" (under the floor), "v" (under the vimana), "s" (by the stalagmite),
@@ -16,7 +16,7 @@
 import { r, esc, sfx, FONTS } from "../kit/gen/lib.mjs";
 import { section, COL } from "./cave.mjs";
 
-export const K = { ink: "#e9edf2", dim: "rgba(233,237,242,0.6)", mint: "#f2b84b", blue: "#9fd0e8", red: "#f2b84b", deep: "#05070b" }; // limestone cream, lamp amber (the accent: key names kept from EP39), sky blue, cave black
+export const K = { ink: "#e9edf2", dim: "rgba(233,237,242,0.6)", mint: "#f2b84b", blue: "#9fd0e8", red: "#f2b84b", deep: "#05070b" }; // cold white, lamp amber (the accent: key names kept from EP39), pale blue, space black
 export const FULL = () => false; // no graphic of this film takes the pictures away from a line: they run on, darkened, under a plate
 
 export function buildFx({ cid, win, lead, D }) {

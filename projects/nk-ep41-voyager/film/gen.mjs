@@ -1,6 +1,6 @@
-// EP41 film generator (from EP39; the look is this film's own: cave black, limestone cream, lamp amber for what the walker carries,
-// moss green and sky blue for what comes in through the roof; station cards: "நிலையம் n / 7" with the long section and a measured
-// cross-section beside the Thanjavur vimana; a line in the lower bar says that the pictures are generated illustrations):
+// EP41 film generator (code from EP39 and EP40; the look is this film's own: space black, a cold white, lamp amber for an instrument
+// that is on, Earth blue; chapter cards: "கட்டம் n / 5" with the lamp board of film/probe.mjs; a line in the lower bar says that the
+// pictures are generated illustrations and not NASA photographs):
 // one narration clip → one HyperFrames composition in film/Nxx/.
 //   node film/gen.mjs N01            → film/N01/ (index.html + compositions/pic|cap|ovl.html)
 //   node film/gen.mjs N01 --to 5     → only lines q00..q05 (preview), fades out after the last one
@@ -181,10 +181,7 @@ export function build(cid, opt = {}) {
     G.html += `    <div id="p-flick" data-layout-ignore></div>\n`;
     G.js += `      { const F = ${JSON.stringify(T)}; for (let f = 0; f < ${Math.ceil(D * 12)}; f++) tl.set("#p-flick", { opacity: F[f % 36] }, f / 12); }\n`; }
 
-  // station card (EP41): "நிலையம் n / 7", the name of the station and one line; under it, on the left the long section of the cave
-  // (a schematic, and marked as one) with the seven stations and the walker's place lit, on the right the cross-section of the
-  // passage at this station drawn to scale (1.5 px to the metre on every card, so the passage is seen to grow) beside the vimana
-  // of the Big Temple at Thanjavur. clip.card = [height m, width m | null, wall m?]; null = no section (the exit).
+  // clip.card = [lamps dark by this step, place of the craft on the line 0..1, text over the line].
   let cardCss = "", cardHtml = "", cardJs = "";
   if (hasCard) {
     // EP41 chapter card: "கட்டம் n / 5", the name and one line; under it the lamp board (film/probe.mjs): the line from Earth to

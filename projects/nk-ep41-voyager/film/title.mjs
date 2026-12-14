@@ -1,6 +1,6 @@
-// EP41 title (9 s, no voice): the long section of the cave fades in (a schematic drawn in code), a lamp sets out from the entrance
-// and walks to the far exit, lighting the seven stations one after another. Then the title over it. (The form of the film as one
-// picture: one walk, seven stops.)
+// EP41 title (9 s, no voice): the lamp board fades in (film/probe.mjs: the line from Earth to the craft, ten lamps for ten science
+// instruments, all on); eight go dark one after another, each with its year. Then the title over it. (The form of the film as one
+// picture: a switch-off list.)
 //   node film/title.mjs → film/TITLE/
 import { mkdirSync, writeFileSync, symlinkSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";

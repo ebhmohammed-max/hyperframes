@@ -1,5 +1,5 @@
-// EP41 end card (own line for this film): the long section of the cave once more. On "one river" the river lights up, on "one
-// forest" the trees under the second skylight, on "one cloud" a cloud under the first; then the request to subscribe.
+// EP41 end card (own line for this film): the lamp board once more. On "ten lamps" all ten are on, on "now two" eight go dark,
+// on "still going" the craft drifts on along the line; then the request to subscribe.
 // Timings from narration/end.json ({ dur, s: [[text, a, b], …] }), measured from the pauses in END.mp3 (text: narration/text/END.txt).
 //   node film/end.mjs → film/END/
 import { mkdirSync, writeFileSync, symlinkSync, rmSync, readFileSync } from "node:fs";
@@ -17,8 +17,8 @@ const L = 1.0, VD = E.dur, D = Math.ceil(L + VD + 2.6); // seconds before the vo
 const S = E.s.map(([text, a, b]) => ({ text, t0: r(L + a), t1: r(L + b) }));
 const ASK = S[3]; // the sentence that asks for the subscription
 const tSub = r(ASK.t1 - 1.0), tBtn = r(ASK.t0 + 0.9); // the press lands on "subscribe"
-const X0 = 220, LX = 260, LW = 1400, LH = Math.round(LW * 0.236), LY = 180; // the long section on top, the three words under it
-const WX = [LX + LW * 0.2, LX + LW * 0.5, LX + LW * 0.8]; // river (under the river), forest (under the second skylight), cloud (under the first)
+const X0 = 220, LX = 260, LW = 1400, LH = Math.round(LW * 0.236), LY = 180; // the board on top, the three phrases under it
+const WX = [LX + LW * 0.2, LX + LW * 0.5, LX + LW * 0.8]; // the three phrases, spread under the board
 
 const css = `    ${FONTS.serifTa}
     ${FONTS.sansTa}
@@ -63,7 +63,7 @@ const html = `    <div id="e-bg" data-layout-ignore></div>
     <div id="e-fade" class="clip" data-start="0" data-duration="${D}" data-track-index="4" data-layout-ignore></div>`;
 
 const f = (sel, t, from = "", to = "", d = 0.4, ease = "power2.out") => `      tl.fromTo("${sel}", { opacity: 0${from ? ", " + from : ""} }, { opacity: 1${to ? ", " + to : ""}, duration: ${d}, ease: "${ease}" }, ${r(t)});\n`;
-// the river, the trees and the cloud are dim until their word is said
+// each phrase arrives when it is said
 let js = `      tl.fromTo("#e-fade", { opacity: 1 }, { opacity: 0, duration: 0.6, ease: "power1.out" }, 0);
       tl.to("#e-fade", { opacity: 1, duration: 0.8, ease: "power2.in" }, ${D - 0.85});
 \n` + f("#e-long", 0.3, "", "", 0.6) +
