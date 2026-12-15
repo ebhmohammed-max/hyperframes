@@ -75,7 +75,7 @@ export function mapPlate(id, name, T, a0, a1) {
     snd.push(["click-soft", T(2) + 0.1, 0.14], ["click-soft", T(2) + 0.8, 0.14]);
   } else if (name === "hanoi") { // N07 line 1, sentences 1 and 2: not India, not snakes. 1902, Hanoi.
     lab("l1", "india", "இந்தியா", T(1) + 0.3, 0, 0, C.dim, 54, "middle");
-    const [ix, iy] = xy("india"); svg += `<g id="${id}-x1" opacity="0">${mark("x", f(ix), f(iy - 18), 70)}</g>`; show("x1", T(1) + 1.0, 0.25); snd.push(["click-soft", T(1) + 1.0, 0.16]);
+    const [ix, iy] = xy("india"); svg += `<line id="${id}-x1" x1="${f(ix - 128)}" y1="${f(iy - 12)}" x2="${f(ix + 128)}" y2="${f(iy - 24)}" stroke="#d8492c" stroke-width="7" stroke-linecap="round" opacity="0"/>`; show("x1", T(1) + 1.0, 0.25); // struck through, not crossed out: the word stays legible (the X of the first stills hid its middle) snd.push(["click-soft", T(1) + 1.0, 0.16]);
     dot("d2", "hanoi", T(2) + 0.5, C.gold, 12); ring("r2", "hanoi", T(2) + 0.7, 26); lab("l2", "hanoi", "ஹனோய்", T(2) + 0.5, 0, -44, C.ink, 54, "middle"); lab("l3", "hanoi", "1902", T(2), 0, 92, C.gold, 76, "middle");
     snd.push(["pop", T(2) + 0.5, 0.1]);
   } else throw new Error("no map named " + name);
