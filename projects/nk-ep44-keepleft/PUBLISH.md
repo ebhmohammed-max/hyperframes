@@ -1,7 +1,7 @@
 # EP44 publish sheet
 
 **ஏன் இடது பக்கம்? · இந்தியாவோட சாலை விதி · பின்னோக்கி · நாலு மைல்கல்** (Why the left side? · India's rule of the road ·
-backwards · four milestones) · நிலவன் கதைகள் · 1920×1080, 30 fps · @@LEN@@
+backwards · four milestones) · நிலவன் கதைகள் · 1920×1080, 30 fps · 4 min 22 s
 
 > **State (15 Dec 2026): the film is finished, joined and on Drive. Nobody has watched it yet; see section 4.**
 
@@ -22,10 +22,10 @@ the popular sword story is said to have no document.
 | | |
 |---|---|
 | File | `EP44_KeepLeft_FULL_1080p.mp4` in the Drive folder `EP44_KeepLeft` |
-| Link | https://drive.google.com/file/d/@@ID@@/view |
-| Size, md5 | @@SIZE@@ bytes, `@@MD5@@` (Drive reports the same) |
-| Length | @@LENFULL@@, 1920×1080, 30 fps, H.264 + AAC 192k 48 kHz |
-| Loudness | @@LOUD@@ |
+| Link | https://drive.google.com/file/d/1v0bsytIRcHX6LXK3rIE0rDcgvEfZU8Ww/view |
+| Size, md5 | 129,509,699 bytes, `1a2b70a408940b780e2f5035eff51533` (Drive reports the same) |
+| Length | 262.09 s = 4 min 22 s, 7,862 frames, 1920×1080, 30 fps, H.264 + AAC 192k 48 kHz |
+| Loudness | −14.8 LUFS, range 4.4 LU, peak −3.2 dBFS |
 | Order | opening (N01), title, milestone 1 (N02), milestone 2 (N03), milestone 3 (N04), milestone 4 (N05), closing (N06), end card |
 
 ## 2. Upload settings
@@ -53,7 +53,12 @@ Chapter times are those of the joined file (`python3 tools/chapters.py`).
 திரையில ஒவ்வொரு வாக்கியத்துக்கும் மேல அது எந்த வகைன்னு ஒரு குறி இருக்கு: பதிவான உண்மை / சட்டத்தின் வாசகம் / சொல்லப்படுவது / மதிப்பீடு / ஆய்வாளர் விளக்கம் / எங்க விளக்கம்.
 
 அத்தியாயங்கள்
-@@CHAPTERS@@
+0:00 தெருவுக்கு வந்ததும் இடது பக்கம்
+0:35 மைல்கல் 1 · 2017 · இன்னைக்கு விதி என்ன சொல்லுது?
+1:07 மைல்கல் 2 · 1939 · அந்த வரி எப்போ எழுதினது?
+1:44 மைல்கல் 3 · 1835 · ஆங்கிலேயருக்கு இது எங்க இருந்து?
+2:20 மைல்கல் 4 · 1756 · அதுக்கும் முன்னாடி? ஏன் இடது?
+3:21 54 நாடுகள் · மாத்த முடியுமா?
 
 படத்துல எளிமையா சொன்னது
 - சட்ட வாசகங்கள் ஆங்கிலத்துல இருந்து எங்க தமிழாக்கம்; சொல்லுக்குச் சொல் அல்ல.
@@ -93,7 +98,7 @@ says how it was read. It was written before the narration was recorded.
 ## 4. Before pressing publish
 
 - **Nobody has watched the film, and nobody has listened to the narration.** What was checked: still frames of every part
-  (@@FRAMES@@), the loudness, and black stretches and silences (@@BLACK@@). Watch it once with `SCRIPT_TA.md` open. Listen
+  (80 stills of the plates before rendering and 88 frames of the renders, at 640×360), the loudness, and black stretches and silences (no black stretch of 0.3 s or more inside the film; the only silence over 1.2 s is the tail of the end card). Watch it once with `SCRIPT_TA.md` open. Listen
   for the names (கின்கெய்ட், லே, பென்சில்வேனியா, ஸ்வீடன், பர்மா) and for the years and figures (2017, 1989, 1939, 78, 1835,
   1756, 1300, 1792, 54, 1967, 4:50, 1970). A synthetic voice can misread a year or a foreign name.
 - **Five doubts on the facts** (`FACT_SHEET.md`, end):
@@ -110,6 +115,9 @@ says how it was read. It was written before the narration was recorded.
   2. **012 Kungsgatan, 3 September 1967 (N06).** A 1024×512 copy from a news site. Wikimedia Commons marks the photograph
      as public domain in Sweden; its status elsewhere was not checked. The credit on screen names the photographer.
   3. **008 Old London Bridge (N05).** Scott painted several versions; which collection holds this one was not established.
+- **Small flaws left in, seen on the frames:** the year plates "1756" and "1792" stand half over the painting and half
+  over its mat (N05, about 2:26 and 3:15); the name under the quotation (N06, about 3:55) is small; on the end card the
+  third phrase stands a little apart from the first two.
 - **India on the world map** is drawn with the outline used on official Indian maps (`tools/worldgen.mjs`).
 - **Answer the "altered content" question on the upload form yourself** (section 2).
 - **Write your role into the description** (the bracket in the last line) and delete the bracketed note under "ஆதாரங்கள்".

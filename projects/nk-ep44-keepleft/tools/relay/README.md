@@ -33,3 +33,6 @@ about 250 MB a call.
 EP41 (203 MB, three pieces, one push, one `execute_query` call, 14 Dec 2026): under a minute, no 429.
 
 EP43 (225 MB, three pieces, one push, one `execute_query` call, 15 Dec 2026): 12 s in the function, no 429.
+
+EP44 (130 MB, two pieces, one push, one `execute_query` call, 15 Dec 2026): 7 s in the function, no 429. The project was
+committed and pushed first, the pieces in a second commit on top, and the branch was reset to the first commit afterwards.
