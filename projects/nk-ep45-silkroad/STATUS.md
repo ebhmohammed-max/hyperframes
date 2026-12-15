@@ -15,10 +15,10 @@ Form, types, the plan of the eight parts: `OUTLINE.md`. Sources: `RESEARCH_NOTES
 | 4 many beliefs | N31–N40 | **written** (ten clips, 1,398–1,483 characters each) | **written, from search snippets only; five items from memory** | no (text files ready: `narration/text/N31.txt`–`N40.txt`) | rows 96–119 in `shots/shots.txt`: 15 maps made and looked at; 1 reproduction (110, the stele rubbing; licence line not read); **0 of 9 generated pictures made** | no (plates written in `script/fx_table.mjs`, never seen on a frame) | no | no |
 | 5 paper and numbers | N41–N50 | **written** (ten clips, 1,387–1,491 characters each) | **written, from search snippets only; seven items from memory** | no (text files ready: `narration/text/N41.txt`–`N50.txt`) | no | no | no | no |
 | 6 crops and tools | N51–N60 | **written** (ten clips, 1,394–1,495 characters each) | **written, from search snippets only; four items from memory** | no (text files ready: `narration/text/N51.txt`–`N60.txt`) | no | no | no | no |
-| 7 an empire and a disease | N61–N70 | no | no | no | no | no | no | no |
+| 7 an empire and a disease | N61–N70 | **written** (ten clips, 1,387–1,498 characters each) | **written, from search snippets only; the Ottoman paragraph and five other items from memory** | no (text files ready: `narration/text/N61.txt`–`N70.txt`) | no | no | no | no |
 | 8 the sea, closing | N71–N79, END | no | no | no | no | no | no | no |
 
-Script so far: 60 clips, 494 lines, 87,258 spoken characters, about 94.4 minutes of voice (`node script/build.mjs`); the target is 120+ minutes, so the script stands at six parts of eight.
+Script so far: 70 clips, 574 lines, 101,808 spoken characters, about 110.2 minutes of voice (`node script/build.mjs`); the target is 120+ minutes, so the script stands at seven parts of eight.
 Recorded so far: N01–N29, about 2,795 s of voice (46.6 minutes), 241 lines. `script/align.py` flagged one line (N25 line 4):
 lines 2–6 of N25 had slid by a sentence or two; their times were set by hand from the pauses (`script/align_manual.json`).
 **Nobody has listened to any of it.** The spoken text of N01–N29 is frozen. N30 is written and has its plates
@@ -77,15 +77,15 @@ era word ("அங்க" / "கி.பி. 366…": `film/gen.mjs`). N13 −16.4
    join; upload. Reproductions still to find: a Turfan Manichaean leaf, the Dandan-Uiliq letter (the copies found were
    thumbnails of 68–180 px), Wirkak's bird-priest relief (only drawings from scholarly papers were found: not used), the
    Qianling statues, the Cao'an statue. `altar` (a picture of part 2) stands in for the fire temple in N32, N33, N40.
-3b. Parts 5 and 6: script and fact sheet exist; no plates, maps, shot rows, pictures or recording yet.
-4. Parts 7 and 8: for each, the fact-sheet section first, then script, recording, pictures, plates, render.
+3b. Parts 5, 6 and 7: script and fact sheet exist; no plates, maps, shot rows, pictures or recording yet.
+4. Part 8 (the sea): the fact-sheet section first, then script, recording, pictures, plates, render.
 5. End card (`film/end.mjs` is still the earlier film's and does not run): the eight slips.
 6. Replace the weak ship picture of part 1 and the honey-and-coins picture of N11 (the coins look modern). Find free
    copies of Hedin's portrait and of the Mogao cave 323 mural.
 7. `PUBLISH.md` description and chapter times; row 45 of `projects/SERIES_LOG.md` (when the script is finished).
 8. Files of the earlier film still in the folder (`film/road.mjs`, `film/seat.mjs`, `film/world.mjs`, `film/world.json`,
    `tools/worldgen.mjs`); `film/fx.mjs` still imports three of them, so they stay until the plates are no longer changing.
-9. The doubts listed in `PUBLISH.md` (sections 4 to 11), none of them answered.
+9. The doubts listed in `PUBLISH.md` (sections 4 to 12), none of them answered.
 
 ## Limits met
 
@@ -110,6 +110,7 @@ Folder `EP45_SilkRoad`, id `1bknrBbCfMIFB7tTX2FmR3XVWNOR5jqE4`.
 | `EP45_part3_narration_N20-N29.zip` | `1026mWvGptrh_1yZuUj9hwfRfHgRYJJ0E` | ten recordings (mp3) |
 | `EP45_part3_pictures_gen.zip` | `13MuaAHD3LVsVAAPy70UH4_fR7tyQHGeK` | ten generated pictures of part 3 (folder `gen/`) |
 | `EP45_work_093_dunhuang_cave_1907.jpg` | `1_og-3NnmqCcbtUP8-XHnjkaNiMNAL7ea` | source file of reproduction 093 |
+| `EP45_work_110_xian_stele_rubbing.jpg` | `1be7iCZMFwJnIQienp2gbIt4wI2x_XpaI` | source file of reproduction 110 (330×881; licence line not read) |
 | **`EP45_SilkRoad_part1.mp4`** | `1i_Go9nW_kHsyaHNG2KuUhPSkcr7EeW1K` | **part 1 of the film, 16 min 19 s**, 700,380,064 bytes, md5 `415be6b57ef374a0ab46f0474c3ae5c8` (size and md5 read back from Drive) |
 
 ## After a wipe of the machine

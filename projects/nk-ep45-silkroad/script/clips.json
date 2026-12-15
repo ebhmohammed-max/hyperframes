@@ -610,5 +610,107 @@
   "part": 6,
   "card": null,
   "ch": 6
+ },
+ {
+  "id": "N61",
+  "slug": "one",
+  "sec": "7",
+  "title": "ஒரு பேரரசும் ஒரு நோயும்",
+  "stamp": "பாதை முழுக்க ஒரே ஆட்சிக்குள்ள வந்தா என்ன ஆகும்?",
+  "part": 7,
+  "card": [
+   7
+  ],
+  "ch": 7
+ },
+ {
+  "id": "N62",
+  "slug": "yam",
+  "sec": "7",
+  "title": "",
+  "stamp": "",
+  "part": 7,
+  "card": null,
+  "ch": 7
+ },
+ {
+  "id": "N63",
+  "slug": "moved",
+  "sec": "7",
+  "title": "",
+  "stamp": "",
+  "part": 7,
+  "card": null,
+  "ch": 7
+ },
+ {
+  "id": "N64",
+  "slug": "handbook",
+  "sec": "7",
+  "title": "",
+  "stamp": "",
+  "part": 7,
+  "card": null,
+  "ch": 7
+ },
+ {
+  "id": "N65",
+  "slug": "sauma",
+  "sec": "7",
+  "title": "",
+  "stamp": "",
+  "part": 7,
+  "card": null,
+  "ch": 7
+ },
+ {
+  "id": "N66",
+  "slug": "stones",
+  "sec": "7",
+  "title": "",
+  "stamp": "",
+  "part": 7,
+  "card": null,
+  "ch": 7
+ },
+ {
+  "id": "N67",
+  "slug": "tooth",
+  "sec": "7",
+  "title": "",
+  "stamp": "",
+  "part": 7,
+  "card": null,
+  "ch": 7
+ },
+ {
+  "id": "N68",
+  "slug": "caffa",
+  "sec": "7",
+  "title": "",
+  "stamp": "",
+  "part": 7,
+  "card": null,
+  "ch": 7
+ },
+ {
+  "id": "N69",
+  "slug": "toll",
+  "sec": "7",
+  "title": "",
+  "stamp": "",
+  "part": 7,
+  "card": null,
+  "ch": 7
+ },
+ {
+  "id": "N70",
+  "slug": "slip7",
+  "sec": "7",
+  "title": "",
+  "stamp": "",
+  "part": 7,
+  "card": null,
+  "ch": 7
  }
 ]

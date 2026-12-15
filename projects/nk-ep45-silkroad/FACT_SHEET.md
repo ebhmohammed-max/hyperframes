@@ -830,3 +830,128 @@ Source keys:
 7. The *Strategikon* date is disputed.
 8. From memory: the sowing by the Han palaces, the forms *shakar* and *sukkar*, cavalry without stirrups in Alexander's and Rome's armies, the caravan time from Turfan.
 9. Left out against the old outline: jade, lapis lazuli, the lute. Added: the karez, as a warning about dates.
+
+---
+
+# Part 7: an empire and a disease (N61–N70)
+
+Written 15 Dec 2026, **before** any recording. Everything below comes from search-result extracts read on that day; no page was opened in full.
+Tags and "How" as in part 6.
+
+Source keys:
+- **Lib** = en.libre.university, lesson "The Mongol century" (a teaching text; yam, paiza, Pegolotti, Polo). **Osk** = osakawire.com atlas "The Mongols made Eurasia one road after 1250" (Otrar, the campaign of 1219–21, Baghdad, the weavers).
+- **Bla** = S. Blair, "East Meets West under the Mongols", *Silk Road* newsletter 3/2 (yam 1234; cloth of gold; Xunmalin). **Muse** = Project MUSE article on gold thread in the Mongol period (Herat to Beshbalik 1221; the *Yuan shi* on the *nasīj* offices).
+- **Peg** = Pegolotti, *Pratica della mercatura*, chapters I–II in Yule's translation (`depts.washington.edu/silkroad/texts/pegol.html`; OER Project excerpt).
+- **WP-Eu** = Wikipedia "Europeans in Medieval China". **WP-Kar** = Wikipedia "Karakorum". **WP-Bou** = Wikipedia "Guillaume Boucher". **HT** = *History Today*, "Edward I and the Mongols". **Tim** = timefulism.substack.com (Bar Sauma).
+- **Spy** = M. Spyrou et al., "The source of the Black Death in fourteenth-century central Eurasia", *Nature* 606 (15 June 2022), abstract and extracts. **TN** = technologynetworks.com interview with P. Slavin. **Byg** = bygonist.com summary (Spyrou's press-release sentence).
+- **Bar** = H. Barker, "Laying the Corpses to Rest", *Speculum* 96 (2021), abstract; **Med** = medievalists.net report of it. **WP-Mus** = Wikipedia "Gabriel de Mussis". **TS** = timeslip.me, "How the Black Death reached Europe" (popular; dates of spread; the two reconstructions).
+- **OER** = OER Project source collection on the Black Death (Ibn al-Wardi; Green). **Gre** = M. Green, "Plague (Yersinia pestis)" (encyclopaedia entry). **MH** = "Plague and the Fall of Baghdad (1258)", *Medical History* (2021).
+
+### N61 one rule
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| 1218: a caravan of about 450 merchants sent to Otrar; the governor killed them | W | Osk | QUOTED (the seizing of the goods is MEMORY) |
+| 1219–21: Merv, Nishapur, Herat, Balkh destroyed with most of their people | W | Osk (the chroniclers) | QUOTED |
+| 1258: Baghdad taken, the caliph executed, libraries destroyed; five centuries of the caliphate ended | F | Osk | QUOTED ("in one month": January to February 1258) |
+| About a hundred years of one family's rule; "Pax Mongolica" 1250–1350 | H | Bla | QUOTED; "from Korea to the Black Sea" and "four parts, one law, one post" are MEMORY |
+
+### N62 the yam
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Set up in 1234 under Ögedei | F | Bla | QUOTED |
+| Stations about a day's ride apart; horses, fodder, food, lodging, supplied by the local people as a tax | F | Lib | QUOTED |
+| About 1,400 stations in China alone (Yuan records) | W | Lib | QUOTED from a teaching text |
+| The paiza: wood, silver or gold by rank | F | Lib | QUOTED |
+| One rider with one horse about 40 km a day; a relay courier up to 300 | E | Lib | QUOTED as an example; the film says "two or three hundred, it is reckoned" |
+| Marco Polo in Asia 1271–1295; the doubt (Wood 1995) and the answer (Vogel 2013: paper money, salt) | H | Lib | QUOTED |
+| The yam was for the state, not for merchants | H | ours, after Lib | ours |
+
+### N63 people moved
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Craftsmen were set apart and deported | H | Osk (Allsen); Bla | QUOTED |
+| 1221: several hundred families of weavers from Herat moved to Beshbalik | F | Muse | QUOTED; "more than two thousand kilometres" is our measure |
+| Under Ögedei, three thousand households of weavers from Samarkand at Xunmalin | W | Bla | QUOTED |
+| Cloth of gold with Chinese and Persian motifs; "cloth of Tartary" in Europe | F | Bla | QUOTED |
+| 1254: William of Rubruck at Karakorum; Guillaume Boucher of Paris, captured in 1241 or 1242 | W | WP-Bou; WP-Kar; WP-Eu | QUOTED |
+| The silver tree: drinks from four spouts, an angel with a trumpet | W | WP-Kar; WP-Bou | QUOTED |
+
+### N64 the handbook
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Pegolotti, agent of a Florentine banking house, about 1340 | F | Lib; OER excerpt (1335–1343) | QUOTED |
+| The stages: 25 days by ox wagon; 1 + 8 by river; 20 by camel wagon; 35–40; 45 with asses; 70; 45 on horseback; 30 | W | Peg | QUOTED |
+| The sum: about 280 days, nine months | E | arithmetic (25+9+20+40+45+70+45+30 = 284) | ours |
+| Let the beard grow; take a dragoman at Tana; silver is changed for paper money | W | Peg | QUOTED |
+| "Perfectly safe, whether by day or by night, according to what the merchants say who have used it" | W | Peg | QUOTED |
+| He never went; evidence of belief, not of traffic | H | Lib | QUOTED |
+| When the lord dies the roads are not safe until the next is proclaimed | W | Peg | QUOTED |
+
+### N65 Rabban Sauma
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Born about 1220–1230 in the city that is now Beijing; a Turk (Uyghur or Önggüd); Church of the East | F | WP-Eu; Tim; HT | QUOTED |
+| That church had vanished from China once and come back with steppe peoples | H | general | MEMORY |
+| Set out for Jerusalem with Markos by Gansu and Khotan; stopped by war | W | WP-Eu | QUOTED |
+| Markos became patriarch (Yahballaha III) | F | WP-Eu; Tim | QUOTED |
+| 1287: envoy of the Ilkhan Arghun; Constantinople, Naples, Rome, Genoa; Paris in September (the king rose to greet him; the university); Edward I at Bordeaux; the pope in 1288 | W | WP-Eu; HT | QUOTED |
+| No alliance; the account survives in Syriac | F | HT; Tim | QUOTED |
+
+### N66 the stones
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Kara-Djigach and Burana, Chüy valley, near Lake Issyk-Kul; a trading, Christian (Church of the East) community; Syriac inscriptions | F | Spy; TN | QUOTED |
+| Excavated 1885–1892 | F | Spy | QUOTED ("Russian scholars": N. Pantusov; nationality is MEMORY) |
+| 467 dated stones, 1248–1345; 118 of them from 1338–1339; ten name "pestilence" | F | TN (Slavin) | QUOTED |
+| "In the year 1649 [1338], the year of the tiger … the tomb of the believer Sanmaq. He died of pestilence" | W | Spy | QUOTED |
+| Long debated; the word alone cannot identify the disease | H | Spy; OER (Norris) | QUOTED |
+
+### N67 the tooth
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| The remains are kept in St Petersburg (Kunstkamera) | F | Spy | QUOTED |
+| 2022: teeth of seven people; three, all from Kara-Djigach graves dated 1338–1339, carried *Yersinia pestis* | F | Spy | QUOTED |
+| The strain sits at the point where the lineage splits into four | F | Spy; TN | QUOTED |
+| "We found the Black Death's source strain" (Spyrou, lead author) | H | Byg (press release) | QUOTED at second hand |
+| Its nearest living relatives are in rodents (marmots) of the Tian Shan; local emergence | H | Spy; TN | QUOTED |
+| The authors: how it reached the west is unknown | H | Byg | QUOTED |
+| Monica Green: the split may be of the 13th century, with the Mongol conquests; the 2022 dating disagrees | H | OER; MH; Byg | QUOTED |
+
+### N68 Caffa
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| The story: siege of Caffa 1346, corpses thrown in by catapult, ships to Italy | T | WP-Mus; Med | QUOTED |
+| It rests on Gabriele de' Mussi, notary of Piacenza, who did not leave home; shown in 1884 (Tononi) | F | Bar; WP-Mus; researchgate extract | QUOTED |
+| Barker 2021: two sieges (1344 with engines; 1346–47), run together | H | Med; TS | QUOTED |
+| Plague in the Black Sea ports in 1346; embargoes stopped grain, not people | H | Bar | QUOTED |
+| 1347: peace, embargoes lifted, grain fleets to Tana; "an unintended consequence of peace" | H | Bar; Med | QUOTED |
+| Messina, October 1347 (Michele da Piazza, a Franciscan) | W | Med; TS | QUOTED. TS: Benedictow puts the arrival in June 1347; **not said in the film** |
+
+### N69 the toll
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Marseille about 1 November 1347; England (Melcombe) June 1348; Norway 1349; northern Russia in the early 1350s | F | TS | QUOTED from one popular page |
+| Ibn al-Wardi, Aleppo, 1348: "It began in the land of darkness … China was not preserved from it … It afflicted the Indians … nor could the strongest fortress hinder it"; he died of it in 1349 | W | OER | QUOTED |
+| Population fell 40–60% where records exist | H | Gre; TN (50–60%) | QUOTED |
+| Evidence for China and India is thin; world totals are guesses | H | OER; fakehistoryhunter extract ("an educated guess") | QUOTED |
+| 1338–39 to 1347: about eight years; about five thousand kilometres | E | arithmetic; our measure (Chüy valley to Messina in a straight line) | ours |
+
+### N70 slip 7
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Slip 7: an empire and a disease; the Mongolian steppe, the Tian Shan; horsemen and grain ships; nine months for a merchant, eight years for the disease | O | N64, N69 | ours |
+| The khanates broke up; the Yuan fell in 1368 | H | general | MEMORY |
+| "The Turks closed the Silk Road in 1453" is a common statement | T | general | MEMORY |
+| Portuguese ships were going south along Africa twenty to thirty years before 1453; the Ottomans taxed trade and did not close it | H | general (Ceuta 1415, Cape Bojador 1434) | MEMORY: **no page read** |
+| A camel carries about two hundred kilos | F | part 1 | to be checked against part 1 |
+
+### Doubts of part 7 (to appear in PUBLISH.md)
+
+1. The Ottoman paragraph (N70) is written from memory; nothing was read for it.
+2. The yam figures (1,400 stations; 40 against 300 km a day) come from one teaching text.
+3. The dates of the plague's spread in Europe come from one popular page; Messina in October follows Barker, against Benedictow's June.
+4. Spyrou's sentence is quoted at second hand.
+5. "A Turk" for Rabban Sauma: pages say Uyghur or Önggüd.
+6. From memory: the seizing of the Otrar goods, "from Korea to the Black Sea", the return of the Church of the East with steppe peoples, the break-up of the khanates and 1368.
+7. The death rate "one in two" is the middle of a 40–60% range for Europe and western Asia; the film says no world total can be given.
+8. The promise of N01 ("about eight years") is kept in N69.

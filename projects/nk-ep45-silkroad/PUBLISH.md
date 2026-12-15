@@ -153,3 +153,20 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
    stirrups in Alexander's and Rome's armies, the caravan time from Turfan to central China.
 8. Against the old outline this part leaves out jade, lapis lazuli and the lute, and adds the Turfan karez (N59) as a
    warning that a thing on the Silk Road need not date from the Silk Road centuries.
+
+## 12. Open doubts of part 7 (an empire and a disease, N61–N70): written, not recorded
+
+1. N70 says the Ottomans did not "close" the Silk Road in 1453 and that Portuguese ships were already sailing south
+   twenty to thirty years earlier. **This paragraph is written from memory; no page was read for it.** Please check it or
+   cut it before recording.
+2. N62: the figures for the post (about 1,400 stations in China; 40 against 300 km a day) come from one teaching text.
+3. N68 follows Hannah Barker (2021): the plague crossed the Black Sea with the grain ships of 1347, not from the siege of
+   Caffa. Messina "in October" is her date; another reconstruction (Benedictow) says June 1347. The film gives October only.
+4. N69: the dates of the spread in Europe come from one popular page. "One in two" is the middle of a 40–60% range for
+   Europe and western Asia; the film says no world total can be given.
+5. N67: Spyrou's sentence ("we found the Black Death's source strain") is quoted at second hand, from a press release.
+   Monica Green's objection (a 13th-century start) is given in one line.
+6. N65 calls Rabban Sauma "a Turk"; the pages say Uyghur or Önggüd.
+7. N61 opens with the massacres of 1219–21 and 1258 before the "Mongol peace". Say if this should be shorter.
+8. From memory: the seizing of the Otrar goods, "from Korea to the Black Sea", the return of the Church of the East to
+   China with steppe peoples, the break-up of the khanates and 1368.
