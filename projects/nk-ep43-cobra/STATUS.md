@@ -1,29 +1,18 @@
 # EP43 — status
 
 Film: "நாகப்பாம்புக்குப் பரிசு · ஆங்கிலேய அரசு ஏன் கொடுத்துச்சு? · ஒரு கதை · நாலு வாக்கியம்". Topic as given: "The British Paid
-People to Kill Cobras: Why?", 6–8 minutes asked; the film will be about 7 min 20 s.
+People to Kill Cobras: Why?", 6–8 minutes asked; the film is 7 min 19 s.
 Form, opening and closing type: `OUTLINE.md`. Sources and how each was read: `RESEARCH_NOTES.md`. Line by line and doubts:
-`FACT_SHEET.md`. Pictures: `SHOTLIST.md`. What to do before publishing: `PUBLISH.md` (a draft until the join).
+`FACT_SHEET.md`. Pictures: `SHOTLIST.md`. What to do before publishing: `PUBLISH.md`.
 
-## Where it stands (15 Dec 2026): NOT FINISHED
+## Where it stands (15 Dec 2026): FINISHED, joined, on Drive
 
-**Rendered and looked at:** N01 (opening, 51.8 s), TITLE (9 s), N02 (sentence 1, 77.3 s), N03 (sentence 2, 62.2 s), END (11 s).
-**Not rendered:** N04 (second half of sentence 2), N05 (sentence 3), N06 (sentence 4), N07 (the closing), about 3 min 50 s.
+Film `EP43_Cobra_FULL_1080p.mp4`: 439.05 s = 7 min 19 s, 224,951,996 bytes, md5 `0004e85a13f865a9415b9ed92f45fa4a`,
+−14.9 LUFS, range 3.5 LU, true peak −3.0 dBFS. Drive id `1I8gJBzCp-TzndMYUlRf5RMXydBPq2uig` (size and md5 agree).
+**Not done by anyone: watching the film, listening to the narration.**
 
-**Why it stopped:** six of the sixteen generated pictures are still to be made: **012** (specimen room), **014** (snake
-eggs), **016** (empty basket), **017** (record room), **018** (skins on a table), **020** (sewer tunnel). The picture tool
-allows ten pictures in one turn; ten were made, the six were refused twice. N04–N07 each use at least one of them (the
-generator prints `MISSING` and leaves the frame black), so those four parts were not rendered.
-
-## To finish (in this order; about 40 minutes of machine time)
-
-1. `. /tmp/hfenv.sh` (after a wipe: `bash tools/setup.sh`, then unzip the Drive zips named below inside this folder).
-2. Generate the six pictures from `out/gen/NNN.txt` (after a wipe: `python3 shots/expand.py` writes them again) into
-   `out/raw/NNN.jpg`. Then `$PY tools/mat.py && $PY tools/detail.py && $PY tools/sheet.py 1 24`; look at the sheet.
-3. `node film/gen.mjs N04 N05 N06 N07` (no `MISSING` may remain); `$PY tools/stills.py N04 N05 N06 N07 --H`; look.
-4. `bash tools/render.sh N04 N05 N06 N07` as a background process (about 25 min); `bash tools/fsheet.sh <clip>` for each; look.
-5. `bash tools/join.sh`; measure loudness; frames across the joined film; upload by the relay (`tools/relay/README.md`).
-6. Fill `PUBLISH.md` sections 1 and 4 and the chapter times (`python3 tools/chapters.py`); row 43 in `../SERIES_LOG.md`.
+It took two turns: the picture tool allows ten pictures a turn and the film has sixteen generated ones. The last six
+(012, 014, 016, 017, 018, 020) were made at the start of the second turn; N04–N07 were rendered after them.
 
 ## What was done
 
@@ -32,7 +21,7 @@ generator prints `MISSING` and leaves the frame black), so those four parts were
   extracts; `FACT_SHEET.md` says for every line which.
 - **Script:** 7 clips, 35 lines, 718 words (`script/ch00.mjs`); fact sheet written before the recording.
 - **Narration recorded: N01–N07 and END** (`voice-02`). **The spoken text is frozen.** `script/align.py`: 35 lines, none flagged.
-- **Pictures (24 planned, 18 exist):** 10 of 16 generated views; 5 reproductions of works of the time on a mat
+- **Pictures (24):** 16 generated views; 5 reproductions of works of the time on a mat
   (`shots/works.tsv`); 3 details of those (`shots/details.tsv`).
 - **Film code written for this film:** `film/story.mjs` (the story sheet: four sentences, a pointer, four stamps),
   new plate kinds in `film/fx.mjs` (`dots`, `cols`, `story`, `verdict`, the newspaper `page` with a highlighter), three
@@ -44,8 +33,15 @@ generator prints `MISSING` and leaves the frame black), so those four parts were
   arrived a second after the voice and now arrives with it); the credit of the Fayrer photograph (it now names the
   photographer and the Wellcome Collection, as the licence asks); the credit of the cobra plate (the artist's name was read
   on the plate itself).
-- **Rendered:** see above. N01 three times (the opening corrections), N02 twice (credit, `doc` plate), N03 once to the end.
-  Frames looked at: N01 15 + 6 + 6, N02 13 + 9, N03 13, TITLE 3, END 3 (640×360).
+- **Second turn:** the six pictures looked at whole and three of them at full size (no writing). Stills of N04–N07 (sheets
+  H, J). Corrected: the closing held one picture (the skins) for 25 s, it is now cut into three; on the Hanoi map the word
+  "இந்தியா" was hidden by a cross, it is now struck through.
+- **Rendered:** all nine parts (about 5.5 s of work per film second). N01 three times (the opening corrections), N02 twice (credit, `doc` plate), N03 once to the end.
+  Frames looked at: N01 15 + 6 + 6 + 12, N02 13 + 9, N03 13, N04 9, N05 11, N06 8, N07 14, TITLE 3, END 3 (640×360).
+- **Joined** (`tools/join.sh`): figures above; two black stretches at joins (0.7 s before the card of sentence 4, 0.4 s
+  before the end card), no silence before the end card's tail; 14 frames across the joined film looked at.
+- **Uploaded** through the relay (`tools/relay/README.md`: three pieces, one push, one `execute_query` call). The pieces
+  were removed from the branch again and the edge function `ep43-relay` deleted.
 
 ## Seen and left as it is
 
@@ -58,8 +54,10 @@ generator prints `MISSING` and leaves the frame black), so those four parts were
 
 ## Open for the channel owner
 
-- Nothing to decide yet. When the film is joined: watch and listen once; answer the "altered content" question on the
-  upload form yourself; write your role into the description.
+- Watch and listen once (`PUBLISH.md`, section 4).
+- Accept or replace the four reproductions with a weak source (015, 019, 013, 021). A replacement means a new file in
+  `works/src/`, `tools/mat.py` and `tools/detail.py`, and rendering that part again (about 5 minutes each).
+- Answer the "altered content" question on the upload form yourself; write your role into the description.
 - From older films, still open: nobody has watched EP38–EP42; the three weak pictures of EP42.
 
 ## After a wipe
@@ -71,6 +69,9 @@ Drive folder `EP43_Cobra` (id `1luZT7nU5qRuR_V5se8mbbkl95-bq3kFa`) holds:
 - `EP43_working_files_2a_rendered_N01_TITLE_N02_END.zip` (62,506,106 bytes) and `EP43_working_files_2b_rendered_N03.zip`
   (39,726,589 bytes): `out/renders/`. Size and md5 on Drive agree with the files.
 
-Unzip all three inside `projects/nk-ep43-cobra/`. `tools/render.sh` skips a part that is already in `out/renders/`.
-**The rendered parts match the code of the commit that carries this file; after any change to `film/`, `script/fx_table.mjs`
-or a picture of N01–N03, delete the part and render it again.**
+- `EP43_working_files_3_last_six_pictures.zip` (5,574,500 bytes): the six pictures of the second turn and `works/src/` again.
+- `EP43_Cobra_FULL_1080p.mp4`: the film. N04–N07 as separate parts are not on Drive (the film does not need them).
+
+Unzip all four inside `projects/nk-ep43-cobra/`. `tools/render.sh` skips a part that is already in `out/renders/`.
+**The rendered parts in the zips (N01–N03, TITLE, END) match the code of this commit; after any change to `film/`,
+`script/fx_table.mjs` or a picture, delete the part and render it again.**

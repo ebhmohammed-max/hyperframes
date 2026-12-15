@@ -1,11 +1,9 @@
 # EP43 publish sheet
 
 **நாகப்பாம்புக்குப் பரிசு · ஆங்கிலேய அரசு ஏன் கொடுத்துச்சு? · ஒரு கதை · நாலு வாக்கியம்** (A reward for the cobra · why did
-the British government pay it? · one story · four sentences) · நிலவன் கதைகள் · 1920×1080, 30 fps · about 7 min 20 s
+the British government pay it? · one story · four sentences) · நிலவன் கதைகள் · 1920×1080, 30 fps · 7 min 19 s
 
-> **State of this sheet (15 Dec 2026): THE FILM IS NOT FINISHED.** Five of nine parts are rendered (opening, title, parts 1
-> and 2a, end card). Six pictures are still to be made (012, 014, 016, 017, 018, 020); the parts that use them (N04–N07) are
-> not rendered. Sections 1 and the chapter times in section 3 are filled in after the join. Do not publish from this sheet yet.
+> **State (15 Dec 2026): the film is finished, joined and on Drive. Nobody has watched it yet; see section 4.**
 
 Topic as given: "The British Paid People to Kill Cobras: Why?", 6–8 minutes. The film answers the "why" (over 11,000
 recorded deaths a year in half the country, no antidote, and a population unwilling to kill snakes) and then takes the
@@ -23,7 +21,14 @@ still not known instead of closing the case.
 
 ## 1. The film file
 
-(after the join)
+| | |
+|---|---|
+| File | `EP43_Cobra_FULL_1080p.mp4` in the Drive folder `EP43_Cobra` |
+| Link | https://drive.google.com/file/d/1I8gJBzCp-TzndMYUlRf5RMXydBPq2uig/view |
+| Size, md5 | 224,951,996 bytes, `0004e85a13f865a9415b9ed92f45fa4a` (Drive reports the same) |
+| Length | 439.05 s = 7 min 19 s, 13,171 frames, 1920×1080, 30 fps, H.264 + AAC 192k 48 kHz |
+| Loudness | −14.9 LUFS, range 3.5 LU, true peak −3.0 dBFS |
+| Order | opening (N01), title, sentence 1 (N02), sentence 2 (N03, N04), sentence 3 (N05), sentence 4 (N06), closing (N07), end card |
 
 ## 2. Upload settings
 
@@ -40,7 +45,7 @@ still not known instead of closing the case.
 
 ## 3. Description (adapt it, and fill the brackets)
 
-Chapter times are those of the joined file (`python3 tools/chapters.py`). **They are estimates until the join.**
+Chapter times are those of the joined file (`python3 tools/chapters.py`).
 
 ```
 1872 மார்ச்: மதராஸ் மாகாணத்துல பரிசுக்காகக் கொண்டு வந்த விஷப் பாம்புகள் 74. ஒரே வருஷம் கழிச்சு, அதே மாசம்: 4,25,057. இத்தனை பாம்பு எங்க இருந்து வந்துச்சு?
@@ -95,4 +100,30 @@ of every line and says how it was read. It was written before the narration was 
 
 ## 4. Before pressing publish
 
-(after the join: what was checked, what nobody has watched, the doubts)
+- **Nobody has watched the film, and nobody has listened to the narration.** What was checked: still frames of every part
+  (about 135 in all, at 640×360), the loudness, and that there is no black stretch over 0.8 s and no silence before the
+  end card's tail. Watch it once with `SCRIPT_TA.md` open. Listen for the names (ஃபேரர், ஃபிப்சன், ஜான் ஷார்ட், ரத்னகிரி,
+  சதாரா, கான்தேஷ், ஹனோய், மைக்கேல் வான்) and for the figures (74; 4,25,057; 11,000; 20,000; 12.5 லட்சம்; 15,728; 532; 200;
+  17,070; 19,060; 22,480; 45; 150). A synthetic voice can misread a figure with Indian comma grouping or a foreign name.
+- **Three doubts on the facts** (`FACT_SHEET.md`, end):
+  1. Most of the newspaper quotations (1873, 1876) come through one modern report, by a snake-conservation society that
+     argues a case. Its two checkable sources (Fayrer 1878, the 1887 note) were read here and agree with it. The newspapers
+     themselves were not seen.
+  2. "Nobody has shown a document for Delhi" is true as far as this research went; a find could overturn it. The film says
+     "so far" (இதுவரைக்கும்).
+  3. The death counts of 1880 and 1889 (19,060 and 22,480) come from an extract of a later review paper, not from the returns.
+- **Four reproductions have a weak source; accept them knowingly or replace them** (`SHOTLIST.md`, second table):
+  1. **015 Government House, Madras (N05, about 4:20–4:35).** Photographer and exact year not established; it shows the
+     Governor's house, not the office that issued the order. The credit on screen says "later nineteenth century
+     (photographer not identified)".
+  2. **019 and its detail 023, Hanoi, Rue Paul Bert (N07, about 6:25–6:40).** A seller's scan of a postcard; publisher not
+     identified.
+  3. **013 and its detail 022, the cobra plate (N04, about 3:35–3:55).** A 1000-pixel copy from a repost of a library's
+     post; the detail is enlarged 2.3 times and is soft.
+  4. **021 and its detail 024, Russell's viper (N06, about 5:40–5:58).** The Royal Society print shop's preview picture of a
+     drawing of about 1870; the detail is enlarged 2.6 times.
+  The Fayrer photograph (006) is from the Wellcome Collection under CC BY 4.0; the credit on screen names it.
+- **Answer the "altered content" question on the upload form yourself** (section 2).
+- **Write your role into the description** (the bracket in the last line) and delete the bracketed note under "ஆதாரங்கள்".
+- Read `../YOUTUBE_POLICY.md` once more against this film: its sections 12–14 still ask for a statement in the description
+  that the film leaves out at your instruction.
