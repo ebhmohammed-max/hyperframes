@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Stills of every graphic before a render.  $PY tools/stills.py [clips…] [--<prefix>]  → /tmp/stills/<clip>/ and google_drive/_sheet_<prefix><n>.jpg
+"""Stills of every graphic before a render.  $PY tools/stills.py [clips…] [--<prefix>]  → /tmp/stills/<clip>/ and out/sheets/still_<prefix><n>.jpg
 Times: chapter card, each line with a graphic (stat, big, vs: near the end of the line; flash: inside each word), title."""
 import json, os, subprocess, sys, glob, re
 from PIL import Image, ImageDraw
 A = json.load(open("narration/align.json")); L = json.load(open("script/lines.json"))
 CL = {c["id"]: c for c in json.load(open("script/clips.json"))}
 clips = [c for c in sys.argv[1:] if not c.startswith("--")] or ["TITLE"] + list(CL)
-prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--")), "E42S")
+prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--")), "E43S")
 shots = []
 for c in clips:
-    if c == "TITLE": ts = [(1.4, "spine"), (4.2, "rings lit"), (7.6, "title")]
-    elif c == "END": ts = [(1.6, "tree"), (4.2, "three phrases"), (9.6, "full, pressed")]
+    if c == "TITLE": ts = [(1.4, "sheet"), (4.6, "four numbers"), (7.6, "title")]
+    elif c == "END": ts = [(1.4, "sheet"), (4.3, "three phrases"), (9.6, "full, pressed")]
     elif os.path.exists(f"film/{c}/stills.json"): ts = [(t, n) for t, n in json.load(open(f"film/{c}/stills.json"))]  # EP43: the generator lists the moments
     else:
         card = bool(CL[c]["title"]); lead = 5.85 if card else 0.4; ts = [(4.6, "card")] if card else [(0.6, "first")]
@@ -45,4 +45,4 @@ for i in range(0, len(shots), 12):
     for k, (f, t) in enumerate(part):
         x, y = (k % 3) * 640, (k // 3) * 360
         S.paste(Image.open(f).convert("RGB").resize((640, 360), Image.LANCZOS), (x, y)); d.rectangle([x, y, x + 8 + 6 * len(t), y + 14], fill=(0, 0, 0)); d.text((x + 4, y + 1), t, fill=(255, 255, 255))
-    S.save(f"../../google_drive/_sheet_{prefix}{i // 12 + 1}.jpg", quality=88); print("sheet", f"{prefix}{i // 12 + 1}", len(part))
+    os.makedirs("out/sheets", exist_ok=True); S.save(f"out/sheets/still_{prefix}{i // 12 + 1}.jpg", quality=88); print("sheet", f"{prefix}{i // 12 + 1}", len(part))

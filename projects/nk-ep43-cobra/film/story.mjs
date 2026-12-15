@@ -46,7 +46,7 @@ export function story(id, { x = SX0, y, w = SW, rowH = 104, rows = 4, marks = 0,
   for (let k = 1; k <= 4; k++) s += `<line x1="${x}" y1="${y0 + k * rowH - 6}" x2="${x + w}" y2="${y0 + k * rowH - 6}" stroke="rgba(60,90,130,0.32)" stroke-width="1.5"/>`;
   s += "</g>";
   for (const S of SENT) {
-    const cy = y0 + (S.n - 0.5) * rowH - 6, two = S.t.length === 2, fs = Math.min(two ? Math.floor(rowH * 0.34) : 40, Math.floor(TXW / Math.max(...S.t.map((l) => tw(l, true))))), dim = cur && S.n !== cur ? 0.5 : 1;
+    const cy = y0 + (S.n - 0.5) * rowH - 6, two = S.t.length === 2, fs = Math.min(two ? Math.floor(rowH * 0.36) : 46, Math.floor(TXW / (0.9 * Math.max(...S.t.map((l) => tw(l, true)))))) /* 0.9: measured on stills, the serif sets 14% narrower than tw() estimates */, dim = cur && S.n !== cur ? 0.5 : 1;
     if (fs < 30) throw new Error("story sheet: sentence " + S.n + " would be set at " + fs + " px");
     const ys = two ? [cy - fs * 0.3, cy + fs * 0.96] : [cy + fs * 0.34];
     s += `<g id="${id}-r${S.n}" opacity="${S.n <= rows ? dim : 0}"><text x="${x + 39}" y="${f(cy + 15)}" text-anchor="middle" font-family="NK Oswald, sans-serif" font-weight="600" font-size="42" fill="${T.no}">${S.n}</text>` +

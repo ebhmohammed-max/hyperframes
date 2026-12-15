@@ -55,7 +55,7 @@ A vast flat stretch of dry uncultivated scrub in south India at noon: thickets o
 A room of a natural history society in Bombay in the 1880s: tall teak cabinets and shelves with rows of glass jars holding preserved snakes in spirit, a writing desk with blank letter paper, a pen and a brass lamp, sunlight through wooden louvred shutters, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
 
 **013** `EP43_013_N04q01_w_cobra_plate.jpg` [W] (N04 q01: “சங்கத்தோட செயலாளர் ஃபிப்சன் பதில் எழுதினார்: அப்படி நடக்க வாய்ப்பு மிகக் குறைவு. நாகப்பாம்பு அடைச்சு வச்ச இடத்துல இனப்பெருக்கம் செஞ்சதா, எனக்குத் தெரிஞ்சு இதுவரைக்கும் இல்ல.”)  
-REPRODUCTION, not generated. Find: The cobra (Naja tripudians), colour plate from Joseph Fayrer, The Thanatophidia of India (London, 1872)
+REPRODUCTION, not generated. Find: Annada Prasad Bagchi, The cobra (Naja tripudians), colour plate from Joseph Fayrer, The Thanatophidia of India (London, 1872)
 
 **014** `EP43_014_N04q02_snake_eggs.jpg` [G] (N04 q02: “அப்போ வதந்தி எங்க இருந்து? அவரே சொல்றார்: காட்டுப் பகுதி மக்கள் பாம்பு முட்டைகளை எடுத்து வச்சுக்கறாங்க. குஞ்சு பொரிச்சதும், அது விஷப் பாம்பா இருந்தா, பரிசு கேட்கறாங்க.”)  
 A clutch of about a dozen white oval leathery snake eggs lying on dry leaves in a shallow woven bamboo basket on the mud floor of a forest hut in the Western Ghats, soft light from a doorway, a hand-woven lid beside it, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
@@ -97,7 +97,7 @@ REPRODUCTION, not generated. Find: Annada Prasad Bagchi, Russell's viper (Daboia
 ## N04
 
 **022** `EP43_022_N04q02_d_cobra.jpg` [D] (N04 q02: “அப்போ வதந்தி எங்க இருந்து? அவரே சொல்றார்: காட்டுப் பகுதி மக்கள் பாம்பு முட்டைகளை எடுத்து வச்சுக்கறாங்க. குஞ்சு பொரிச்சதும், அது விஷப் பாம்பா இருந்தா, பரிசு கேட்கறாங்க.”)  
-DETAIL, not generated: detail of 013: the hood of the cobra on the left
+DETAIL, not generated: detail of 013: the two hoods
 
 
 ## N07

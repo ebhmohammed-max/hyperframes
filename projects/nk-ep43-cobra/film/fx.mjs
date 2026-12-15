@@ -34,7 +34,7 @@ export function buildFx({ cid, win, lead, D }) {
     .fxb { position: absolute; inset: 0; }
     .fx-dim { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: radial-gradient(ellipse at 50% 40%, rgba(16,28,22,0.9) 0%, rgba(8,16,13,0.95) 70%); opacity: 0; }
     .fx-doc { position: absolute; left: 180px; top: 164px; width: 1560px; }
-    .fx-k { font: 600 29px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; letter-spacing: 0.04em; color: ${K.mint}; white-space: nowrap; opacity: 0; }
+    .fx-k { font: 600 32px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; letter-spacing: 0.04em; color: ${K.mint}; white-space: nowrap; opacity: 0; }
     .fx-rule { margin: 12px 0 22px 0; width: 300px; height: 3px; background: ${K.red}; transform-origin: 0% 50%; }
     .fx-row { font: 600 45px/1.52 "NK Serif Tamil", serif; color: ${K.ink}; white-space: nowrap; opacity: 0; }
     .fx-row.hi { color: ${K.mint}; } .fx-row.red { color: #f2a08c; } .fx-row.dim { color: ${K.dim}; font-weight: 500; }
@@ -51,8 +51,8 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-pa .fx-pn { color: ${K.ink}; } .fx-pb .fx-pn { color: ${K.mint}; }
     .fx-pl { margin-top: 20px; font: 600 36px/1.5 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; }
     .fx-pv { position: absolute; left: 699px; top: 120px; width: 3px; height: 240px; background: ${K.red}; transform-origin: 50% 0%; }
-    .fx-page { position: absolute; left: 330px; top: 146px; width: 1148px; padding: 30px 56px 38px 56px; background: linear-gradient(175deg, #f3e8cc 0%, #e4d4ad 100%); border: 1px solid #b89b62; box-shadow: 0 18px 60px rgba(0,0,0,0.75), inset 0 0 70px rgba(120,80,30,0.28); transform-origin: 50% 50%; opacity: 0; }
-    .fx-pgk { font: 600 27px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; letter-spacing: 0.03em; color: #8c2f1f; white-space: nowrap; padding-bottom: 8px; margin-bottom: 14px; border-bottom: 2px solid #8c2f1f; }
+    .fx-page { position: absolute; left: 960px; top: 146px; width: max-content; min-width: 820px; max-width: 1560px; padding: 30px 60px 38px 60px; background: linear-gradient(175deg, #f3e8cc 0%, #e4d4ad 100%); border: 1px solid #b89b62; box-shadow: 0 18px 60px rgba(0,0,0,0.75), inset 0 0 70px rgba(120,80,30,0.28); transform-origin: 50% 50%; opacity: 0; }
+    .fx-pgk { font: 600 30px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; letter-spacing: 0.03em; color: #8c2f1f; white-space: nowrap; padding-bottom: 8px; margin-bottom: 14px; border-bottom: 2px solid #8c2f1f; }
     .fx-pgr { display: flex; align-items: center; gap: 18px; font: 600 46px/1.5 "NK Serif Tamil", serif; color: #2a1c12; white-space: nowrap; opacity: 0; }
     .fx-pgr svg { flex: none; }
     .fx-term { position: absolute; left: 160px; top: 236px; width: 1600px; text-align: center; }
@@ -67,15 +67,15 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-chs { position: absolute; left: 0; top: 320px; width: 1920px; text-align: center; }
     .fx-ch { display: inline-block; margin: 0 16px; padding: 8px 36px 14px 36px; border: 3px solid ${K.ink}; background: rgba(8,16,13,0.88); box-shadow: 0 8px 30px rgba(0,0,0,0.6); font: 600 66px/1.4 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; opacity: 0; }
     .fx-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; }
-    .fx-page.news { left: 386px; padding-top: 22px; border-top: 7px double #2a1c12; background: linear-gradient(178deg, #efe9d6 0%, #ded3b4 100%); }
+    .fx-page.news { padding-top: 22px; border-top: 7px double #2a1c12; background: linear-gradient(178deg, #efe9d6 0%, #ded3b4 100%); }
     .fx-page.news .fx-pgk { color: #2a1c12; border-bottom: 1.5px solid #2a1c12; letter-spacing: 0.06em; }
     .fx-hl { background-image: linear-gradient(transparent 52%, rgba(238,190,40,0.85) 52%, rgba(238,190,40,0.85) 94%, transparent 94%); background-repeat: no-repeat; background-size: 0% 100%; padding: 0 4px; }
     .fx-dots { position: absolute; left: 130px; top: 150px; width: 1660px; height: 680px; }
     .fx-da { position: absolute; left: 0; top: 0; width: 380px; } .fx-db { position: absolute; left: 420px; top: 0; width: 1240px; }
-    .fx-dl { font: 600 38px/1.4 "NK Sans Tamil", "NK Oswald", sans-serif; color: ${K.ink}; white-space: nowrap; opacity: 0; }
+    .fx-dl { font: 600 44px/1.4 "NK Sans Tamil", "NK Oswald", sans-serif; color: ${K.ink}; white-space: nowrap; opacity: 0; }
     .fx-dn { font: 600 124px/1.12 "NK Oswald", sans-serif; color: ${K.mint}; white-space: nowrap; opacity: 0; }
-    .fx-d1 { position: absolute; left: 6px; top: 236px; width: 7px; height: 7px; border-radius: 50%; background: ${K.mint}; opacity: 0; }
-    .fx-d1r { position: absolute; left: -11.5px; top: 218.5px; width: 38px; height: 38px; border-radius: 50%; border: 2.5px solid ${K.mint}; opacity: 0; }
+    .fx-d1 { position: absolute; left: 6px; top: 244px; width: 7px; height: 7px; border-radius: 50%; background: ${K.mint}; opacity: 0; }
+    .fx-d1r { position: absolute; left: -11.5px; top: 226.5px; width: 38px; height: 38px; border-radius: 50%; border: 2.5px solid ${K.mint}; opacity: 0; }
     .fx-df { position: absolute; left: 420px; background-image: radial-gradient(circle at 50% 50%, ${K.mint} 0, ${K.mint} 3.3px, rgba(217,164,65,0) 3.9px); }${MAP_CSS}`;
   let html = "", js = "", n = 0;
   const audio = [], spans = [];
@@ -132,10 +132,10 @@ export function buildFx({ cid, win, lead, D }) {
 
       if (kind === "doc") {
         if (p.rows.length > 5) throw new Error(`${cid} line ${w.q}: more than 5 rows`);
-        const mx = Math.max(...p.rows.map(([t]) => [...t].length)); if (mx > 62) throw new Error(`${cid} line ${w.q}: a row of ${mx} letters (limit 62)`);
-        const fs = Math.max(34, Math.min(48, Math.floor(1560 / (0.73 * mx))));
+        const mx = Math.max(...p.rows.map(([t]) => tw(t, true))), fs = Math.min(60, Math.floor(1540 / (0.9 * mx))); if (fs < 36) throw new Error(`${cid} line ${w.q}: a doc row would be set at ${fs} px (break it in two)`);
+        const dh = 82 + p.rows.length * fs * 1.52 + (p.foot ? 58 : 0), dtop = Math.max(150, Math.round(452 - dh / 2)); // EP43: centred in the band above the captions (EP42 left it in the top corner)
         const T = p.rows.map(([, i], k) => at(i, 0.35 + k * 0.25));
-        blk(id, a0, a1, `      <div id="${id}-d" class="fx-doc"><div id="${id}-k" class="fx-k">${esc(p.kk)}</div><div id="${id}-r" class="fx-rule"></div>
+        blk(id, a0, a1, `      <div id="${id}-d" class="fx-doc" style="top: ${dtop}px"><div id="${id}-k" class="fx-k">${esc(p.kk)}</div><div id="${id}-r" class="fx-rule"></div>
 ${p.rows.map(([t, , cls = ""], k) => `        <div id="${id}-w${k}" class="fx-row ${cls}" style="font-size: ${fs}px">${esc(t)}</div>`).join("\n")}${p.foot ? `\n        <div id="${id}-f" class="fx-foot">${esc(p.foot)}</div>` : ""}
       </div>`, 2);
         js += fin(`#${id}-k`, a0 + 0.15) + `      tl.fromTo("#${id}-r", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, ${r(a0 + 0.25)});\n` +
@@ -143,13 +143,13 @@ ${p.rows.map(([t, , cls = ""], k) => `        <div id="${id}-w${k}" class="fx-ro
         snd("click-soft", T[0], 0.12);
       } else if (kind === "page") {
         if (p.rows.length > 6) throw new Error(`${cid} line ${w.q}: more than 6 rows on a page`);
-        const mx = Math.max(...p.rows.map(([t]) => tw(t, true))), fs = Math.min(46, Math.floor(1000 / mx)); if (fs < 32) throw new Error(`${cid} line ${w.q}: a page row would be set at ${fs} px (break it in two)`);
+        const mx = Math.max(...p.rows.map(([t]) => tw(t, true))), fs = Math.min(58, Math.floor(1020 / (0.9 * mx))), ptop = Math.max(140, Math.round(452 - (134 + p.rows.length * fs * 1.5) / 2)); if (fs < 34) throw new Error(`${cid} line ${w.q}: a page row would be set at ${fs} px (break it in two)`);
         const T = p.rows.map(([, i], k) => at(i, 0.5 + k * 0.25));
         const M = { no: TICK("#a8281a", "M8 8L30 30M30 8L8 30"), yes: TICK("#2f6b3a", "M6 20L15 30L32 8") };
-        blk(id, a0, a1, `      <div id="${id}-g" class="fx-page${p.news ? " news" : ""}"><div class="fx-pgk">${esc(p.kk)}</div>
+        blk(id, a0, a1, `      <div id="${id}-g" class="fx-page${p.news ? " news" : ""}" style="top: ${ptop}px"><div class="fx-pgk">${esc(p.kk)}</div>
 ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr" style="font-size: ${fs}px">${M[m] || ""}<span${m === "hl" ? ` id="${id}-h${k}" class="fx-hl"` : ""}>${esc(t)}</span></div>`).join("\n")}
       </div>`, 2);
-        js += `      tl.fromTo("#${id}-g", { opacity: 0, y: 70, rotation: 2.5 }, { opacity: 1, y: 0, rotation: ${p.news ? 0.8 : -0.7}, duration: 0.6, ease: "power3.out" }, ${r(a0 + 0.1)});\n` +
+        js += `      tl.fromTo("#${id}-g", { opacity: 0, xPercent: -50, y: 70, rotation: 2.5 }, { opacity: 1, xPercent: -50, y: 0, rotation: ${p.news ? 0.8 : -0.7}, duration: 0.6, ease: "power3.out" }, ${r(a0 + 0.1)});\n` +
           p.rows.map((_, k) => fin(`#${id}-w${k}`, T[k], "", 0.35)).join("") + p.rows.map(([, , m], k) => m === "hl" ? `      tl.to("#${id}-h${k}", { backgroundSize: "100% 100%", duration: 0.7, ease: "power1.inOut" }, ${r(Math.min(a1 - 0.9, T[k] + 0.45))});\n` : "").join("") + `      tl.to("#${id}-g", { opacity: 0, y: -30, duration: 0.3, ease: "power2.in" }, ${r(a1 - 0.32)});\n`;
         snd("whoosh-short", a0 + 0.1, 0.07);
       } else if (kind === "quote") {
@@ -188,7 +188,7 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
         const T_ = (i) => U(w, Math.min(i, 99)), o = mapPlate(id, p.m, T_, a0, a1);
         blk(id, a0, a1, o.html, 2); js += o.js; for (const [nm, t, v] of o.snd) snd(nm, Math.min(a1 - 0.5, Math.max(a0, t)), v);
       } else if (kind === "dots") { // two counts at one scale: one dot = p.unit things. The second count floods in as a field of dots.
-        const PITCH = 9.9, COLS = 125, full = Math.floor(p.count / COLS), rest = p.count - full * COLS, FY = 214;
+        const PITCH = 9.9, COLS = 125, full = Math.floor(p.count / COLS), rest = p.count - full * COLS, FY = 222;
         if (Math.abs(p.count * p.unit - p.total) > p.unit) throw new Error(`${cid} line ${w.q}: dots: ${p.count} × ${p.unit} is not ${p.total}`);
         const [tla, tna, tlb, tnb] = p.at.map((i, k) => at(i, 0.3 + k * 0.2));
         blk(id, a0, a1, `      <div id="${id}-d" class="fx-dots">

@@ -12,7 +12,7 @@ N03|1|coins_heap|G|a treasury table in a colonial district office in India in th
 N03|2|press_room|G|a Victorian newspaper printing room in London in the 1870s: a large iron flatbed printing press, cases of metal type, and tall stacks of folded newspapers tied with string seen from the side so that no print can be read; gaslight and grey window light, nobody there
 N03|2|scrub_land|G|a vast flat stretch of dry uncultivated scrub in south India at noon: thickets of prickly pear cactus, thorn bushes, termite mounds and scattered boulders running to the horizon, heat haze, a pale sky, nobody there
 N04|0|specimen_room|G|a room of a natural history society in Bombay in the 1880s: tall teak cabinets and shelves with rows of glass jars holding preserved snakes in spirit, a writing desk with blank letter paper, a pen and a brass lamp, sunlight through wooden louvred shutters, nobody there
-N04|1|w_cobra_plate|W|The cobra (Naja tripudians), colour plate from Joseph Fayrer, The Thanatophidia of India (London, 1872)
+N04|1|w_cobra_plate|W|Annada Prasad Bagchi, The cobra (Naja tripudians), colour plate from Joseph Fayrer, The Thanatophidia of India (London, 1872)
 N04|2|snake_eggs|G|a clutch of about a dozen white oval leathery snake eggs lying on dry leaves in a shallow woven bamboo basket on the mud floor of a forest hut in the Western Ghats, soft light from a doorway, a hand-woven lid beside it, nobody there
 N05|1|w_madras|W|Government House, Madras, albumen photograph of the later nineteenth century (photographer not identified)
 N05|3|empty_basket|G|one round wicker snake basket standing open and empty on the stone floor of a shaded veranda in south India at dusk, its lid lying beside it, a long low sun shadow across the floor, the dusty yard beyond out of focus, nobody there
@@ -21,6 +21,6 @@ N07|0|skins_table|G|a heap of old dried animal skins on a wooden table in the di
 N07|1|w_hanoi|W|Hanoi, Rue Paul Bert, picture postcard of about 1900–1905 (publisher not identified)
 N07|1|sewer_tunnel|G|a brick sewer tunnel under a colonial city in 1902 seen along its length, a shallow stream of water in the channel, a lantern standing on a ledge, and several brown rats running along the ledge away from the camera, damp brick, deep shadow
 N06|2|w_daboia|W|Annada Prasad Bagchi, Russell's viper (Daboia russellii), drawing for Joseph Fayrer, The Thanatophidia of India (1872)
-N04|2|d_cobra|D|detail of 013: the hood of the cobra on the left
+N04|2|d_cobra|D|detail of 013: the two hoods
 N07|1|d_hanoi|D|detail of 019: the street and the rickshaws
 N06|3|d_daboia|D|detail of 021: the coils

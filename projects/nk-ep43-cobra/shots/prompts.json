@@ -128,8 +128,8 @@
   "name": "w_cobra_plate",
   "look": "W",
   "file": "EP43_013_N04q01_w_cobra_plate.jpg",
-  "work": "The cobra (Naja tripudians), colour plate from Joseph Fayrer, The Thanatophidia of India (London, 1872)",
-  "prompt": "REPRODUCTION, not generated. Find: The cobra (Naja tripudians), colour plate from Joseph Fayrer, The Thanatophidia of India (London, 1872)"
+  "work": "Annada Prasad Bagchi, The cobra (Naja tripudians), colour plate from Joseph Fayrer, The Thanatophidia of India (London, 1872)",
+  "prompt": "REPRODUCTION, not generated. Find: Annada Prasad Bagchi, The cobra (Naja tripudians), colour plate from Joseph Fayrer, The Thanatophidia of India (London, 1872)"
  },
  {
   "n": 14,
@@ -223,7 +223,7 @@
   "look": "D",
   "file": "EP43_022_N04q02_d_cobra.jpg",
   "of": 13,
-  "prompt": "DETAIL, not generated: detail of 013: the hood of the cobra on the left"
+  "prompt": "DETAIL, not generated: detail of 013: the two hoods"
  },
  {
   "n": 23,
