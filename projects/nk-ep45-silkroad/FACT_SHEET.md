@@ -271,3 +271,151 @@ Written on 15 Dec 2026, before any clip of part 2 was recorded. Sources found by
 7. **4,500 km and five months** are our own rough estimate.
 8. The slave contract is read in an English translation quoted on two web pages, not in de la Vaissière's book itself.
 
+
+## Part 3 (clips N21–N30): load 3, "one religion" (Buddhism)
+
+Written on 15 Dec 2026, before any clip of part 3 was recorded. Sources found by search in this work (snippets read; no page
+opened in full). **QUOTED** = the snippet states it. **MEMORY** = standard knowledge, not looked up in this work; to be
+checked before publishing where marked.
+
+- **WP-Kand** = Wikipedia, "Kandahar Bilingual Rock Inscription". **WP-Bam** = Wikipedia, "Buddhas of Bamiyan".
+- **WP-An** = Wikipedia, "An Shigao". **HT** = osakawire.com "Hidden Threads" atlas pages (a summary site of unknown
+  authority; used only where a second source agrees). **FL** = "The role of Iranians in the spread of Buddhism…" (thefreelibrary.com).
+- **Indo** = theindosphere.com "Kumarajiva"; **Enc** = encyclopedia.com "Kumarajiva"; **Spr** = Springer *Contextual Dictionary
+  of Chinese Cultural Knowledge*, entry "Kumārajīva".
+- **Chr** = history.methodfield.com, "Xuanzang's journey to India, 629–645"; **EBSCO** = EBSCO Research Starters, "Faxian Travels to India".
+- **Med** = medievalists.net, "A Date, Two Parents, and a Gift" (Oct 2026, citing the International Dunhuang Programme);
+  **LRB** = E. Eisen, "The Oldest Printed Book in the World", LRB blog 2018.
+- **Ody** = odysseytraveller.com on the Mogao caves (citing UNESCO). **WP-Kor** = Wikipedia, "Religion in Korea".
+- **WP-Bod** = Wikipedia, "Bodhisena"; **Heijo** = ktwvai.sakura.ne.jp "Heijōkyō Archive", ch. 3 (citing *Tōdai-ji Yōroku*, *Shoku Nihongi*).
+
+### N21 the teaching
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Awakening at Bodh Gaya (Bihar), about the 5th century BCE; an oral teaching, no book | T | Buddhist tradition | MEMORY |
+| Scholars disagree on his dates (6th or 5th century BCE) | H | standard (the "long" and "short" chronologies) | MEMORY |
+| Ashoka, Maurya emperor, 3rd century BCE; edicts on rocks and pillars | F | WP-Kand (r. 268–232 BCE) | QUOTED |
+| Kandahar bilingual edict: found 1958; Greek and Aramaic; about 260 BCE | F | WP-Kand | QUOTED |
+| Its content: the king abstains from killing living beings; the king's hunters and fishermen have stopped | W | the Greek text of the edict in translation | MEMORY: check wording |
+| Aramaic was the script from which the Sogdian script came (said in part 2) | O | part 2, N19 | internal |
+
+### N22 Gandhara
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| The Kushans descend from the Yuezhi whom Zhang Qian sought; rule from Bactria to the Ganges plain | F | standard; HT ("Kushan-controlled northwest India") | MEMORY |
+| Kanishka, 2nd century CE; gold coins with Greek, Iranian and Indian gods; one with a standing figure and "BODDO" in Greek letters | F | standard numismatics (British Museum coin) | MEMORY: the search for this returned nothing on the coin |
+| Early Buddhist art showed no human Buddha (footprint, empty seat, tree, wheel) | H | standard art history | MEMORY |
+| Human images multiplied under the Kushans at Mathura (red stone) and Gandhara (grey schist); which came first is debated | H | standard | MEMORY |
+| Gandhara's wavy hair and folded robe come from Greek and Roman workshop practice | H | standard; WP-Bam ("Gandharan Buddhism") | MEMORY |
+| That robe is the ancestor of the robe on East Asian Buddha images | O | our reading | — |
+| One rule from the Ganges to Bactria let a monk walk it without crossing a border | O | our reading | — |
+
+### N23 Bamiyan
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Bamiyan, a valley in the Hindu Kush on the road between Bactria and India | F | WP-Bam (130 km north-west of Kabul, 2,500 m) | QUOTED |
+| Two Buddhas, 38 m and 55 m | F | WP-Bam | QUOTED |
+| "The size of an eighteen-storey building" | E | 55 m ÷ about 3 m a storey | our arithmetic |
+| Radiocarbon: 544–595 (smaller), 591–644 (larger), from organic material inside the figures | F | WP-Bam | QUOTED |
+| Made of carved rock with ropes for the folds, coated with mud and stucco, painted | F | standard descriptions of the statues | MEMORY |
+| Xuanzang, 630: more than ten monasteries, more than a thousand monks; gold and jewels; a third, larger reclining Buddha never found | W | WP-Bam (mirror), bordersoftime.com | QUOTED |
+| Paid for by rulers and passing merchants; monastery and merchant fed each other | H | standard (e.g. Liu Xinru's work on Buddhism and trade) | MEMORY |
+| Stood about 1,400 years; destroyed by the Taliban, March 2001 | F | WP-Bam | QUOTED |
+| The dating material was recovered from the rubble after 2001 | F | WP-Bam | QUOTED |
+
+### N24 the caves
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| A monastery in each oasis of both Tarim routes | F | standard | MEMORY (a generalisation: "each" is loose) |
+| Kizil near Kucha: hundreds of caves, jataka paintings | F | standard (236 numbered caves) | MEMORY |
+| The blue of Kizil is lapis lazuli from Afghanistan | F | standard | MEMORY |
+| Mogao: first cave 366 by a monk, according to a Tang inscription; a thousand years of digging; 492 decorated caves; 45,000 m² of murals | W / F | Ody (UNESCO); crystalinks page | QUOTED |
+| Donors: monks, rulers, officials, merchants, families; donors painted on the walls | F | Ody | QUOTED (donor portraits: MEMORY) |
+| Prayer before the desert, thanks after it | O | our reading | — |
+| Monks travelled with caravans | H | standard; Faxian and Xuanzang both describe it | MEMORY |
+
+### N25 the first translators
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| First datable mention in China: 65 CE, Prince Liu Ying of Chu | F | HT | QUOTED (one summary source; standard in the literature) |
+| No Chinese word for terms like nirvana | O | our wording of a standard point | — |
+| An Shigao reached Luoyang in 148; "An" = Anxi, Parthia; earliest known translator | F | WP-An; FL | QUOTED |
+| The story that he was a Parthian prince who gave up the throne | T | WP-An ("according to legend") | QUOTED |
+| Lokaksema, a Kushan; then translators of Sogdian family (Kang Senghui and others) | F | HT; FL | QUOTED |
+| The first generation of translators were Parthians, Kushans, Sogdians | H | FL | QUOTED |
+| Method: foreign monk recites and explains, Chinese helpers write and polish, checked against the source | H | HT | QUOTED |
+| Early translations borrowed Daoist terms; Buddhism looked like a branch of something known | H | standard (*geyi*) | MEMORY |
+
+### N26 Kumarajiva
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Born about 344 at Kucha; father an Indian monk, mother a Kuchean princess | F | Indo; Enc (343; other dates 350–409) | QUOTED |
+| Monk at seven with his mother | F | Spr | QUOTED |
+| Fu Jian sent Lü Guang's army partly to get him; Kucha fell about 384; he was captured | W | Indo ("reportedly"); Enc ("certain sources suggest") | QUOTED |
+| Fu Jian's regime collapsed; Lü Guang founded his own state at Guzang (Liangzhou, today's Wuwei); seventeen years there | F | Indo; Spr | QUOTED |
+| Liangzhou is the town where Wirkak was *sabao* (part 2) | F | part 2, N14 | internal |
+| He learnt Chinese there; 401 to Chang'an; a translation bureau of hundreds of monks | F | Indo; Enc | QUOTED |
+| Lotus Sutra and Diamond Sutra among his translations; sense for sense | H | Indo | QUOTED |
+| His saying: translation is like chewing rice for another; the taste is lost | W | *Gaoseng zhuan* biography, as commonly quoted | MEMORY: check |
+| Died 413; his versions are still the ones mostly recited in China, Korea, Japan | F | Indo; Enc | QUOTED (409 is an alternative date) |
+
+### N27 the pilgrims
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Faxian left Chang'an on foot in 399 to find the monastic rules | F | EBSCO | QUOTED |
+| His words on the desert: no bird above, no beast below; only the bones of the dead mark the way | W | Faxian's *Record of Buddhist Kingdoms*, ch. 1 | MEMORY: check |
+| Back by sea from Bengal and Sri Lanka; storm; months adrift; landed 412 | F | EBSCO; Chr | QUOTED |
+| Xuanzang left 629 against a travel ban; via Bamiyan; years at Nalanda | F | Chr | QUOTED |
+| His note on Kanchipuram: some hundred monasteries, ten thousand monks | W | *Great Tang Records*, book 10 | MEMORY: check |
+| Returned to Chang'an 645; sixteen years; 657 texts; twenty horses | F | Chr | QUOTED |
+| Nalanda's ruins were identified in the 19th century with his book (Cunningham) | H | standard | MEMORY |
+
+### N28 the printed scroll
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Copying a sutra earns merit | H | LRB | QUOTED |
+| The Library Cave: sealed in the 11th century, found in 1900 by the Daoist Wang Yuanlu; more than 50,000 texts | F | LRB; Med | QUOTED |
+| Stein came in 1907 and took thousands of items to London; many in China call him a thief | F | LRB | QUOTED |
+| Stein found the Sogdian letters in the same year (part 2) | F | part 2, N12 | internal |
+| The scroll: about five metres; printed from wood blocks on paper; Diamond Sutra; printed frontispiece | F | Med; LRB | QUOTED |
+| Colophon: made for free distribution by Wang Jie for his two parents; 11 May 868 | W | Med; LRB | QUOTED |
+| Oldest complete printed book with a date; about 600 years before Gutenberg's Bible | F | Med; LRB ("nearly six centuries") | QUOTED |
+| Older printed pieces exist without a date | F | Med | QUOTED |
+| A religion that wanted a thousand copies is one reason print grew | O | our reading (a common view) | — |
+
+### N29 Korea and Japan
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| 372: a monk sent by a north Chinese state (Former Qin) to Goguryeo with texts and images | W | WP-Kor | QUOTED |
+| 384: a monk, Indian according to the Korean histories, came to Baekje | W | WP-Kor | QUOTED |
+| Baekje's king sent an image, sutras and a letter to Japan; 552 in the *Nihon Shoki*, 538 in other texts | W | WP-Kor; HT | QUOTED |
+| The court split: one clan for, others against for fear of the gods | W | HT | QUOTED |
+| The bronze Buddha at Nara, about fifteen metres | F | standard (today 14.98 m) | MEMORY |
+| 752: eye-opening rite; ten thousand monks; the brush held by the Indian monk Bodhisena | W | Heijo; WP-Bod | QUOTED |
+| Japanese records call him a brahmin of south India; "said to be born at Madurai" | T | WP-Bod (states Madurai); note.com page ("the Tamil region") | QUOTED, **weak**: see doubts |
+| Came through China, reached Japan 736; taught Sanskrit; died 760 | F | WP-Bod; Heijo | QUOTED |
+
+### N30 slip 3
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Avalokiteshvara, male in India, became the female Guanyin in China over centuries | H | standard (Yü Chün-fang) | MEMORY |
+| *dhyana* → Chan → Zen; Bodhidharma as bringer; south Indian prince of Kanchipuram in later accounts; thin evidence | T | standard | MEMORY |
+| Nalanda destroyed about 1200; Buddhism survived only at India's edges | H | standard | MEMORY |
+| Manimekalai is a Buddhist epic; a vihara at Nagapattinam in the 11th century, built by a king from across the sea | F | standard (the Chudamani vihara, Larger Leiden grant) | MEMORY: check the date |
+| About 500 years to the first Chinese mention, about 1,000 to the Japanese court | E | 5th c. BCE → 65 CE → 538/552 | our arithmetic |
+| Slip 3: a teaching; the Ganges plain; monks and translators; a thousand years | O | — | — |
+| A camel does thirty kilometres a day (said in N01) | F | N01 | internal |
+
+### Doubts of part 3 (to appear in PUBLISH.md)
+
+1. **Bodhisena and Madurai.** Only Wikipedia names Madurai, without a source in the snippet; Japanese records say "south
+   Indian brahmin". The film says "said to be", twice, under the tradition mark. If no better source is found, the last
+   line of N29 leans on it more than it should.
+2. Lines given from memory and to be checked against a text: the Kandahar edict's wording, the BODDO coin, Kumarajiva's
+   "chewed rice", Faxian's "bones of the dead", Xuanzang's figures for Kanchipuram, the date of the Nagapattinam vihara.
+3. Kumarajiva's dates differ between sources (born 343, 344 or 350; died 409 or 413; captured 382, 383 or 384). The film
+   says "about" for birth and capture but gives 413 flat.
+4. "A monastery in every oasis" is a generalisation.
+5. The 65 CE mention rests on one summary page here, though it is the usual statement in the literature.
+6. Japan: the film gives both 552 and 538. Guanyin's change of gender took many centuries and was never complete; the
+   film compresses it.

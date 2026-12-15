@@ -202,5 +202,107 @@
   "part": 2,
   "card": null,
   "ch": 2
+ },
+ {
+  "id": "N21",
+  "slug": "bodhi",
+  "sec": "3",
+  "title": "ஒரு மதம்",
+  "stamp": "ஒரு போதனை மலைகளை எப்படித் தாண்டுச்சு?",
+  "part": 3,
+  "card": [
+   3
+  ],
+  "ch": 3
+ },
+ {
+  "id": "N22",
+  "slug": "gandhara",
+  "sec": "3",
+  "title": "",
+  "stamp": "",
+  "part": 3,
+  "card": null,
+  "ch": 3
+ },
+ {
+  "id": "N23",
+  "slug": "bamiyan",
+  "sec": "3",
+  "title": "",
+  "stamp": "",
+  "part": 3,
+  "card": null,
+  "ch": 3
+ },
+ {
+  "id": "N24",
+  "slug": "caves",
+  "sec": "3",
+  "title": "",
+  "stamp": "",
+  "part": 3,
+  "card": null,
+  "ch": 3
+ },
+ {
+  "id": "N25",
+  "slug": "translate",
+  "sec": "3",
+  "title": "",
+  "stamp": "",
+  "part": 3,
+  "card": null,
+  "ch": 3
+ },
+ {
+  "id": "N26",
+  "slug": "kumara",
+  "sec": "3",
+  "title": "",
+  "stamp": "",
+  "part": 3,
+  "card": null,
+  "ch": 3
+ },
+ {
+  "id": "N27",
+  "slug": "pilgrim",
+  "sec": "3",
+  "title": "",
+  "stamp": "",
+  "part": 3,
+  "card": null,
+  "ch": 3
+ },
+ {
+  "id": "N28",
+  "slug": "diamond",
+  "sec": "3",
+  "title": "",
+  "stamp": "",
+  "part": 3,
+  "card": null,
+  "ch": 3
+ },
+ {
+  "id": "N29",
+  "slug": "nara",
+  "sec": "3",
+  "title": "",
+  "stamp": "",
+  "part": 3,
+  "card": null,
+  "ch": 3
+ },
+ {
+  "id": "N30",
+  "slug": "slip3",
+  "sec": "3",
+  "title": "",
+  "stamp": "",
+  "part": 3,
+  "card": null,
+  "ch": 3
  }
 ]
