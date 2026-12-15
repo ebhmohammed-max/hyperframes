@@ -1,0 +1,39 @@
+# EP45 shots. One row per picture: clip|line|name|look|subject. APPEND ONLY: the picture number is the row number.
+# Looks: G a place or a thing as it might have looked (generated) · W a reproduction of a work of the period (shots/works.tsv) ·
+#        M a route map drawn in code (film/maps.mjs; the subject is the map's name there; tools/mapgen.mjs renders it).
+N01|0|caravan|G|a long camel caravan crossing high sand dunes of a Central Asian desert at golden dusk, seen from far away on a dune crest, some thirty two-humped Bactrian camels in single file carrying cloth-wrapped bundles, a few walking drivers as tiny distant figures, long shadows, dust in warm light
+N01|0|m_myth|M|myth
+N01|1|m_netRome|M|netRome
+N01|4|m_blank|M|blank
+N01|6|m_net|M|net
+N02|0|w_richthofen|W|Ferdinand von Richthofen (1833–1905), portrait photograph with his signature, about 1890s. Wikimedia Commons
+N02|2|w_map1877|W|Ferdinand von Richthofen, Karte von Central-Asien: map of Central Asia with the routes of trade between 128 BCE and 150 CE, from his book China, vol. 1, Berlin 1877
+N03|0|m_east|M|east
+N03|2|m_tarim|M|tarim
+N03|3|oasis|G|an ancient oasis town on the edge of the Taklamakan desert seen from a low hill: flat-roofed mudbrick houses, rows of tall poplar trees and green fields fed by a narrow canal of glacier meltwater, snow-covered mountains far behind, bare desert beginning right at the edge of the fields, a few donkeys and tiny distant figures on a dusty track
+N03|4|pass|G|a narrow stony pack trail climbing to a high mountain pass in the Pamir mountains, a short line of laden yaks and small horses with two drivers seen from far below as tiny figures, bare brown slopes, snow peaks and glaciers above, a small pile of stones marking the trail
+N03|4|m_west|M|west
+N03|5|m_whole|M|whole
+N04|0|m_zq0|M|zq0
+N04|0|steppe|G|mounted nomad horsemen of the ancient Eurasian steppe seen from far away as small dark silhouettes along a grassy ridge at dawn, about twenty riders with bows, felt tents and a horse herd in the wide valley below, endless grassland, low mist
+N04|2|m_zq1|M|zq1
+N04|3|m_zq2|M|zq2
+N04|4|m_zq3|M|zq3
+N04|5|m_shendu|M|shendu
+N05|0|horses|G|a herd of tall, lean, fine-boned horses with shining golden and bay coats grazing and trotting in a green river valley of Central Asia, the Fergana valley, snow-capped mountains behind, poplars along a stream, no riders, no saddles
+N05|3|m_li|M|li
+N05|7|tower|G|the weathered ruin of an ancient Chinese Han dynasty beacon watchtower of rammed earth and layers of reeds, alone on a flat gravel desert near Dunhuang, a low eroded line of old frontier wall running to the horizon, last red light of sunset, no people
+N06|0|cocoons|G|close view of white silkworm cocoons floating in a wide clay basin of steaming hot water, a pair of hands drawing fine shining silk filaments up from the cocoons towards a simple wooden reel, mulberry leaves and a bamboo tray of cocoons beside the basin, only the hands and forearms visible
+N06|3|bolts|G|inside a mudbrick storeroom of an ancient Chinese frontier garrison: neat stacks of tightly rolled bolts of plain undyed cream silk cloth, long strings of round bronze coins with square holes threaded on cords, open sacks of millet grain on the earth floor, a shaft of dusty sunlight, no people
+N07|0|m_two|M|two
+N07|2|w_flora|W|Flora, wall painting from the Villa Arianna at Stabiae, 1st century CE. Museo Archeologico Nazionale, Naples
+N07|6|m_names|M|names
+N08|0|m_gan|M|gan
+N08|3|m_sea166|M|sea166
+N09|1|m_tamil|M|tamil
+N09|1|hoard|G|a broken old earthen pot half buried in freshly dug red soil of South India, a heap of worn ancient gold and silver coins spilling out of it, the coins soil-stained with details too worn to make out, a digging tool and tree roots at the edge, close view from above, no people
+N09|2|m_monsoon|M|monsoon
+N09|3|muziris|G|an ancient two-masted wooden merchant sailing ship of the Roman period with furled sails anchored off a palm-lined shore of the Malabar coast at sunrise, small local boats carrying sacks between ship and beach, heaps of sacks of black pepper and coiled ropes on the sand, a few tiny distant figures
+N09|4|w_peutinger|W|Tabula Peutingeriana (medieval copy of a Roman road map), the end of India with Muziris and a temple of Augustus; detail of the 1887–88 facsimile by Konrad Miller
+N09|5|m_seahub|M|seahub
+N07|1|m_palmyra|M|palmyra

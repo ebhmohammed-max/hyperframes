@@ -1,0 +1,215 @@
+// EP45: the route map, the film's spine. Every map of the film is one drawing made here from the same parts: the land (film/land.json,
+// Natural Earth, no political borders), deserts and mountain ranges placed by hand, towns, and the routes between them. A map is a
+// "spec": a window, the routes to draw and how, the towns to name. tools/mapgen.mjs renders each spec named in shots/shots.txt
+// (look M) to a still picture; the film then shows it like any other picture (the camera only drifts a little).
+// Accuracy: towns to about 0.1°; routes are smooth lines through the towns named, NOT surveyed tracks; ranges and deserts are signs.
+import { readFileSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+const HERE = dirname(fileURLToPath(import.meta.url));
+const LAND = JSON.parse(readFileSync(join(HERE, "land.json"), "utf8"));
+export const MP = { sea: "#0b1520", sea2: "#101d2b", land: "#39332a", land2: "#2e2a23", coast: "#7d6f55", sand: "#b89c63", peak: "#b9ab8c", gold: "#f0a93b", teal: "#5ec4c9", red: "#e0614a", ink: "#f3ead2", dim: "rgba(243,234,210,0.6)" };
+
+// towns: key → [lon, lat, Tamil name]
+export const T = {
+  changan: [108.9, 34.3, "சாங்ஆன்"], lanzhou: [103.8, 36.06, ""], wuwei: [102.6, 37.9, ""], zhangye: [100.45, 38.93, ""], dunhuang: [94.66, 40.14, "துன்ஹுவாங்"],
+  hami: [93.5, 42.8, ""], turfan: [89.2, 42.95, "துர்ஃபான்"], kucha: [82.96, 41.72, "குச்சா"], aksu: [80.26, 41.17, ""], kashgar: [75.99, 39.47, "காஷ்கர்"],
+  miran: [88.8, 39.2, ""], niya: [82.7, 37.1, ""], khotan: [79.92, 37.11, "கோட்டான்"], yarkand: [77.24, 38.41, ""],
+  fergana: [71.8, 40.4, "ஃபெர்கானா"], samarkand: [66.96, 39.65, "சமர்கண்ட்"], bukhara: [64.42, 39.77, ""], merv: [61.83, 37.66, "மெர்வ்"], balkh: [66.9, 36.76, "பாக்ட்ரியா"],
+  nishapur: [58.8, 36.2, ""], rayy: [51.4, 35.6, ""], hamadan: [48.5, 34.8, ""], ctesiphon: [44.58, 33.09, ""], palmyra: [38.27, 34.55, "பால்மைரா"], antioch: [36.16, 36.2, "அந்தியோக்கியா"],
+  rome: [12.5, 41.9, "ரோம்"], berlin: [13.4, 52.5, "பெர்லின்"], gulf: [47.8, 30.3, ""], taxila: [72.8, 33.75, ""], barygaza: [72.99, 21.7, "பரூச்"],
+  muziris: [76.2, 10.2, "முசிறி"], coimbatore: [76.96, 11.0, "கோயம்புத்தூர்"], karur: [78.08, 10.96, "கரூர்"], pudukkottai: [78.82, 10.38, "புதுக்கோட்டை"], madurai: [78.12, 9.92, "மதுரை"],
+  alexandria: [29.9, 31.2, ""], berenike: [35.47, 23.91, ""], ocelis: [43.4, 12.7, ""], ganges: [88.3, 22.2, ""], rinan: [107.6, 16.6, ""], kanyakumari: [77.54, 8.08, ""],
+};
+// routes: lists of town keys or [lon, lat] way points
+export const R = {
+  hexi: ["changan", "lanzhou", "wuwei", "zhangye", "dunhuang"],
+  north: ["dunhuang", "hami", "turfan", "kucha", "aksu", "kashgar"],
+  south: ["dunhuang", "miran", [85.5, 38.1], "niya", "khotan", "yarkand", "kashgar"],
+  west: ["kashgar", [73.6, 39.9], "fergana", [69.3, 40.3], "samarkand", "bukhara", "merv", "nishapur", "rayy", "hamadan", "ctesiphon", [41.5, 34.3], "palmyra", "antioch"],
+  bactria: ["yarkand", [74.6, 37.6], [71.0, 37.0], "balkh", "merv"],
+  india: ["balkh", [69.2, 34.6], "taxila", [72.6, 29.5], [72.2, 25.5], "barygaza"],
+  myth: ["changan", "rome"],
+  zq1: ["changan", "lanzhou", [102.2, 38.6]],
+  zq2: [[101.5, 41.5], [94, 43.6], [85, 44.2], [78.5, 42.6], "fergana", [69.3, 40.3], "samarkand", [66.8, 38.2], "balkh"],
+  zq3: ["balkh", [71.0, 37.0], [74.6, 37.6], "khotan", "niya", [85.5, 38.1], "miran", [93.5, 38.2], [98.5, 37.2], "lanzhou", "changan"],
+  li: ["dunhuang", "hami", "turfan", "kucha", "aksu", [76.5, 40.6], [73.6, 40.2], "fergana"],
+  gan: ["kashgar", [73.6, 39.9], "fergana", [69.3, 40.3], "samarkand", "bukhara", "merv", "nishapur", "rayy", "hamadan", "ctesiphon", "gulf"],
+  ganNo: ["gulf", [50.5, 27.5], [56.5, 26.2], [60, 22.5], [54, 14.5], [45, 12.2], [42.6, 14.5], [37.5, 22.5], [33.5, 28.2]],
+  redsea: ["alexandria", [32.3, 29.9], [34.6, 26.6], "berenike", [38.6, 19.5], [41.6, 15.2], "ocelis"],
+  monsoon: ["ocelis", [48, 12.6], [58, 12.6], [68, 11.6], "muziris"],
+  cape: ["muziris", [76.4, 8.6], [77.6, 7.6], [79.6, 8.6], [80.6, 11.5], [81.5, 15], [85.5, 19.5], "ganges"],
+  east166: ["muziris", [76.4, 8.6], [77.6, 7.4], [81, 5.4], [90, 6], [96.2, 6.2], [99.6, 3.6], [103.2, 1.2], [105.3, 4.5], [109.8, 11.5], "rinan"],
+  gangesIn: ["changan", [104, 31], [100, 26.5], [94.5, 26.2], [90, 25], "ganges"],
+};
+// deserts [lon, lat, rx°, ry°, turn°], ranges (lists of [lon, lat]), lakes [lon, lat, rx°, ry°]
+const DESERTS = [[83.2, 39.0, 6.6, 1.75, -4], [104.5, 42.6, 7.5, 2.1, 8], [62.5, 39.6, 3.6, 1.6, 20], [57, 33.3, 3.2, 1.6, -30], [46.5, 22, 5.5, 3.6, -30], [71, 27, 2.2, 1.7, 30], [40.5, 32.4, 2.8, 1.6, 10]];
+const RANGES = [
+  [[73.5, 41.3], [77, 41.9], [81, 42.5], [85, 43.3], [89.5, 43.6], [93.8, 43.3]], // Tian Shan
+  [[76.5, 36.6], [79.5, 35.9], [83, 36.0], [87, 36.6], [91, 36.8], [94.5, 36.3]], // Kunlun
+  [[72.0, 39.0], [73.2, 38.2], [74.3, 37.3], [73.0, 37.0], [71.8, 38.0]], // Pamir
+  [[66.5, 35.0], [68.6, 35.5], [70.5, 36.0], [72.3, 36.3]], // Hindu Kush
+  [[74.5, 35.2], [77.5, 33.6], [80.5, 31.2], [84, 29.2], [88, 28.2], [92, 28.2], [95.5, 28.8]], // Karakoram and Himalaya
+  [[95.5, 39.4], [98, 38.9], [100.5, 38.1], [102.3, 37.2]], // Qilian
+  [[45.5, 35.6], [47.5, 33.6], [50, 31.6], [52.5, 29.6]], // Zagros
+  [[51, 36.3], [54, 36.6], [57, 37.3]], // Elburz and Kopet Dag
+  [[40.5, 43.4], [43.5, 42.8], [46.5, 41.8]], // Caucasus
+  [[74.2, 16.5], [75.2, 13.5], [76.5, 11.3], [77.0, 9.2]], // Western Ghats
+];
+const LAKES = [[60.0, 45.0, 1.5, 1.9], [77.3, 42.45, 1.1, 0.3], [75.0, 46.3, 2.6, 0.5], [100.2, 36.9, 0.6, 0.35]];
+
+function rng(seed) { let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+const merc = (lat) => Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360));
+
+/** projection for a window [lon0, lon1, centre latitude]; the centre latitude lands on y = 470 (the middle of what stays clear) */
+export function proj([lon0, lon1, latc], cy = 470) {
+  const k = 1920 / (((lon1 - lon0) * Math.PI) / 180), px = 1920 / (lon1 - lon0);
+  const P = (lon, lat) => [(lon - lon0) * px, cy - (merc(lat) - merc(latc)) * k];
+  P.px = px; return P;
+}
+const pt = (P, w) => (typeof w === "string" ? P(T[w][0], T[w][1]) : P(w[0], w[1]));
+/** smooth path through points (Catmull-Rom → cubic Bézier) */
+function spline(pts) {
+  if (pts.length === 2) return `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}L${pts[1][0].toFixed(1)} ${pts[1][1].toFixed(1)}`;
+  let d = `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[Math.max(0, i - 1)], p1 = pts[i], p2 = pts[i + 1], p3 = pts[Math.min(pts.length - 1, i + 2)], t = 0.18;
+    d += `C${(p1[0] + (p2[0] - p0[0]) * t).toFixed(1)} ${(p1[1] + (p2[1] - p0[1]) * t).toFixed(1)} ${(p2[0] - (p3[0] - p1[0]) * t).toFixed(1)} ${(p2[1] - (p3[1] - p1[1]) * t).toFixed(1)} ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;
+  }
+  return d;
+}
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+
+/** spec → SVG (1920×1080).
+ *  win [lon0, lon1, latc] · routes [[name, style, {arrow?}]] style: hi | lo | sea | sealo | myth | red | dash
+ *  towns [[key, side, opt?]] side: r l t b (where the name stands), opt {big, dim, name}
+ *  words [[text, lon, lat, size, colour?, spacing?]] names of lands, deserts, peoples, set wide and faint
+ *  marks [[kind, lon, lat, …]]: ["x", lon, lat] a place where a journey was stopped · ["coin", lon, lat] a hoard
+ *  dim: true → the whole map darker (when plates stand over it) */
+/** towns asked for that lie outside the window of their map: filled by mapSvg, printed by tools/mapgen.mjs.
+ *  (Whether every name stands inside the part of the frame that is always seen is measured in the browser by tools/mapgen.mjs: SAFE.) */
+export const WARN = [];
+export const SAFE = [76, 150, 1844, 770]; // inside the letterbox bars, above the caption band, with room for the camera's drift
+export function mapSvg(spec) {
+  const P = proj(spec.win, spec.cy || 470), px = P.px, rnd = rng(7 + Math.round(spec.win[0] * 13 + spec.win[1] * 7));
+  let land = "";
+  for (const ring of LAND) {
+    let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; const q = [];
+    for (let i = 0; i < ring.length; i += 2) { const [x, y] = P(ring[i], Math.max(-60, Math.min(75, ring[i + 1]))); q.push(x, y); x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+    if (x1 < -200 || x0 > 2120 || y1 < -200 || y0 > 1280) continue;
+    if (x1 - x0 < 2.5 && y1 - y0 < 2.5) continue;
+    let d = `M${q[0].toFixed(1)} ${q[1].toFixed(1)}`, lx = q[0], ly = q[1];
+    for (let i = 2; i < q.length; i += 2) { if (Math.abs(q[i] - lx) + Math.abs(q[i + 1] - ly) < 0.9 && i < q.length - 2) continue; d += `L${q[i].toFixed(1)} ${q[i + 1].toFixed(1)}`; lx = q[i]; ly = q[i + 1]; }
+    land += d + "Z";
+  }
+  let s = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<defs>
+  <radialGradient id="g-sea" cx="50%" cy="44%" r="75%"><stop offset="0" stop-color="${MP.sea2}"/><stop offset="1" stop-color="${MP.sea}"/></radialGradient>
+  <radialGradient id="g-land" cx="50%" cy="44%" r="70%"><stop offset="0" stop-color="${MP.land}"/><stop offset="1" stop-color="${MP.land2}"/></radialGradient>
+  <radialGradient id="g-vig" cx="50%" cy="44%" r="72%"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.55"/></radialGradient>
+  <filter id="f-glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="f-coast" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="9"/></filter>
+  <clipPath id="c-land"><path d="${land}"/></clipPath>
+</defs>
+<rect width="1920" height="1080" fill="url(#g-sea)"/>
+<path d="${land}" fill="none" stroke="#35506a" stroke-width="16" opacity="0.5" filter="url(#f-coast)"/>
+<path d="${land}" fill="url(#g-land)" stroke="${MP.coast}" stroke-width="1.4" stroke-linejoin="round"/>
+<g clip-path="url(#c-land)">`;
+  // lakes
+  for (const [lo, la, rx, ry] of LAKES) { const [x, y] = P(lo, la); s += `<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="${(rx * px).toFixed(1)}" ry="${(ry * px * 1.25).toFixed(1)}" fill="${MP.sea2}" stroke="${MP.coast}" stroke-width="1"/>`; }
+  // deserts: scattered grains inside an ellipse
+  for (const [lo, la, rx, ry, turn] of DESERTS) {
+    const [cx, cy] = P(lo, la), a = rx * px, b = ry * px * 1.25, n = Math.min(2600, Math.round((a * b) / 26)), tr = (turn * Math.PI) / 180;
+    let g = "";
+    for (let i = 0; i < n; i++) {
+      const ang = rnd() * Math.PI * 2, rad = Math.sqrt(rnd()) * (0.75 + 0.25 * rnd()), ex = Math.cos(ang) * rad * a, ey = Math.sin(ang) * rad * b;
+      const x = cx + ex * Math.cos(tr) - ey * Math.sin(tr), y = cy + ex * Math.sin(tr) + ey * Math.cos(tr);
+      if (x < -10 || x > 1930 || y < -10 || y > 1090) continue;
+      g += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(0.8 + rnd() * 1.1).toFixed(1)}"/>`;
+    }
+    s += `<ellipse cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" rx="${(a * 0.96).toFixed(1)}" ry="${(b * 0.96).toFixed(1)}" transform="rotate(${turn} ${cx.toFixed(1)} ${cy.toFixed(1)})" fill="${MP.sand}" opacity="0.13" filter="url(#f-coast)"/><g fill="${MP.sand}" opacity="0.5">${g}</g>`;
+  }
+  // ranges: rows of small peaks along a line
+  const pk = Math.max(9, Math.min(26, px * 0.36));
+  for (const line of RANGES) {
+    const pts = line.map(([lo, la]) => P(lo, la)); let g = "";
+    for (let i = 0; i < pts.length - 1; i++) {
+      const [x0, y0] = pts[i], [x1, y1] = pts[i + 1], len = Math.hypot(x1 - x0, y1 - y0), n = Math.max(1, Math.round(len / (pk * 1.25)));
+      for (let j = 0; j < n; j++) for (let row = 0; row < 2; row++) {
+        const f = (j + (row ? 0.5 : 0) + rnd() * 0.3) / n, x = x0 + (x1 - x0) * f + (rnd() - 0.5) * pk * 0.5, y = y0 + (y1 - y0) * f + (row ? pk * 0.75 : 0) + (rnd() - 0.5) * pk * 0.4, h = pk * (0.75 + rnd() * 0.55), w = h * 0.95;
+        if (x < -30 || x > 1950 || y < -30 || y > 1110) continue;
+        g += `<path d="M${(x - w).toFixed(1)} ${(y + h * 0.45).toFixed(1)}L${x.toFixed(1)} ${(y - h * 0.55).toFixed(1)}L${(x + w).toFixed(1)} ${(y + h * 0.45).toFixed(1)}" fill="${MP.land2}" stroke="${MP.peak}" stroke-width="${Math.max(1.2, pk * 0.09).toFixed(1)}" stroke-linejoin="round"/><path d="M${x.toFixed(1)} ${(y - h * 0.55).toFixed(1)}L${(x + w * 0.28).toFixed(1)} ${(y + h * 0.05).toFixed(1)}L${(x - w * 0.1).toFixed(1)} ${(y + h * 0.3).toFixed(1)}" fill="none" stroke="${MP.peak}" stroke-width="${Math.max(1, pk * 0.06).toFixed(1)}" opacity="0.55"/>`;
+      }
+    }
+    s += `<g opacity="0.8">${g}</g>`;
+  }
+  s += `</g>`;
+  if (spec.dim) s += `<rect width="1920" height="1080" fill="#05080c" opacity="0.35"/>`;
+  // words of lands and peoples
+  for (const [text, lo, la, size, col, sp] of spec.words || []) { const [x, y] = P(lo, la); s += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" font-family="NK Sans Tamil" font-weight="500" font-size="${size}" letter-spacing="${sp ?? 0.16}em" fill="${col || MP.dim}" opacity="0.92" paint-order="stroke" stroke="#0a0d12" stroke-width="5" stroke-opacity="0.55">${esc(text)}</text>`; }
+  // routes
+  const ST = { hi: [MP.gold, 6, "", 1, 1], lo: [MP.gold, 3.2, "", 0.5, 0], dash: [MP.gold, 4.5, "14 12", 0.95, 0], sea: [MP.teal, 6, "", 1, 1], sealo: [MP.teal, 3.6, "4 10", 0.75, 0], myth: [MP.red, 7, "", 1, 1], red: [MP.red, 5, "12 12", 0.95, 0], white: [MP.ink, 5, "", 1, 1] };
+  let rs = "", glow = "";
+  for (const [name, style, o = {}] of spec.routes || []) {
+    const [col, w, dash, op, gl] = ST[style], pts = R[name].map((q) => pt(P, q)), d = spline(pts);
+    if (gl) glow += `<path d="${d}" fill="none" stroke="${col}" stroke-width="${w * 3}" stroke-linecap="round" opacity="0.4"/>`;
+    rs += `<path d="${d}" fill="none" stroke="#0a0d12" stroke-width="${w + 4}" stroke-linecap="round" stroke-linejoin="round" opacity="${0.5 * op}"/><path d="${d}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="${dash ? "butt" : "round"}" stroke-linejoin="round"${dash ? ` stroke-dasharray="${dash}"` : ""} opacity="${op}"/>`;
+    if (o.arrow) { const a = pts.at(-2), b = pts.at(-1), an = Math.atan2(b[1] - a[1], b[0] - a[0]), L = 26; rs += `<path d="M${(b[0] - L * Math.cos(an - 0.42)).toFixed(1)} ${(b[1] - L * Math.sin(an - 0.42)).toFixed(1)}L${(b[0] + 6 * Math.cos(an)).toFixed(1)} ${(b[1] + 6 * Math.sin(an)).toFixed(1)}L${(b[0] - L * Math.cos(an + 0.42)).toFixed(1)} ${(b[1] - L * Math.sin(an + 0.42)).toFixed(1)}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`; }
+  }
+  s += `<g filter="url(#f-glow)">${glow}</g>${rs}`;
+  // marks
+  for (const [kind, lo, la, a] of spec.marks || []) {
+    const [x, y] = P(lo, la);
+    if (kind === "x") s += `<g stroke="${MP.red}" stroke-width="7" stroke-linecap="round"><path d="M${x - 16} ${y - 16}L${x + 16} ${y + 16}M${x + 16} ${y - 16}L${x - 16} ${y + 16}"/></g>`;
+    else if (kind === "coin") s += `<circle cx="${x}" cy="${y}" r="${a || 15}" fill="${MP.gold}" opacity="0.25"/><circle cx="${x}" cy="${y}" r="${(a || 15) * 0.55}" fill="${MP.gold}" stroke="#7a4f10" stroke-width="2"/>`;
+    else if (kind === "ring") s += `<circle cx="${x}" cy="${y}" r="${a || 60}" fill="none" stroke="${MP.ink}" stroke-width="3" stroke-dasharray="6 9" opacity="0.8"/>`;
+  }
+  // towns
+  for (const [key, side = "r", o = {}] of spec.towns || []) {
+    const [x, y] = P(T[key][0], T[key][1]), name = o.name ?? T[key][2], fs = o.big ? 44 : o.small ? 28 : 34, r_ = o.big ? 10 : 7, gap = r_ + 10;
+    s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r_ + 5}" fill="#0a0d12" opacity="0.55"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r_}" fill="${o.dim ? MP.peak : MP.ink}" stroke="${MP.gold}" stroke-width="${o.big ? 4 : 3}"/>`;
+    if (!name) continue;
+    if (x < 0 || x > 1920 || y < 0 || y > 1080) { WARN.push(`${spec._name || "?"}: town ${key} lies outside the window`); continue; }
+    const tx = side === "r" ? x + gap : side === "l" ? x - gap : x, ty = side === "t" ? y - gap - 6 : side === "b" ? y + gap + fs * 0.82 : y + fs * 0.34, an = side === "r" ? "start" : side === "l" ? "end" : "middle";
+    s += `<text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="${an}" font-family="NK Sans Tamil" font-weight="${o.big ? 700 : 600}" font-size="${fs}" fill="${o.dim ? MP.dim : MP.ink}" paint-order="stroke" stroke="#0a0d12" stroke-width="7" stroke-linejoin="round" stroke-opacity="0.8">${esc(name)}</text>`;
+  }
+  s += `<rect width="1920" height="1080" fill="url(#g-vig)"/></svg>`;
+  return s;
+}
+
+const NET = [["hexi", "lo"], ["north", "lo"], ["south", "lo"], ["west", "lo"], ["bactria", "lo"], ["india", "lo"]];
+const NETHI = NET.map(([n]) => [n, "hi"]);
+/** the maps of part 1 (clips N01–N10). Names stand only where the voice of that clip says them. */
+export const MAPS = {
+  // the picture in everyone's head: one line from China to Rome
+  myth: { win: [2, 124, 34], routes: [["myth", "myth"]], towns: [["changan", "t", { big: 1 }], ["rome", "t", { big: 1 }]] },
+  // the same view, the line gone, the land only (for the lists of the opening)
+  blank: { win: [2, 124, 34], dim: true },
+  // the whole network: "பாதைகள். ஒரு வலை."
+  net: { win: [22, 120, 33], routes: [...NETHI, ["redsea", "sealo"], ["monsoon", "sealo"], ["cape", "sealo"]], towns: [["changan", "t"], ["antioch", "b"]] },
+  netRome: { win: [2, 124, 34], routes: NETHI, towns: [["changan", "t", { big: 1 }], ["rome", "t", { big: 1 }]] },
+  // N03: east to west in four views
+  east: { win: [88, 115.5, 37.2], routes: [["hexi", "hi"], ["north", "lo"], ["south", "lo"]], towns: [["changan", "r", { big: 1 }], ["dunhuang", "r", { big: 1 }]] },
+  tarim: { win: [70, 99.5, 39.8], routes: [["north", "hi"], ["south", "hi"], ["hexi", "lo"], ["west", "lo"]], towns: [["dunhuang", "t"], ["turfan", "r"], ["kucha", "t"], ["khotan", "b"], ["kashgar", "l"]], words: [["தக்லமக்கான்", 83.4, 38.75, 46, "rgba(243,234,210,0.72)", 0.3]] },
+  west: { win: [26, 85, 37.6], routes: [["west", "hi"], ["north", "lo"], ["south", "lo"], ["bactria", "lo"]], towns: [["kashgar", "r"], ["fergana", "t"], ["samarkand", "b"], ["merv", "b"], ["antioch", "b", { big: 1 }]], words: [["பாமீர்", 73.4, 36.3, 34], ["பாரசீகம்", 53.5, 32.6, 44, null, 0.3]] },
+  whole: { win: [20, 122, 33.5], routes: [["hexi", "hi"], ["north", "hi"], ["south", "hi"], ["west", "hi"]], towns: [["changan", "t", { big: 1 }], ["antioch", "t", { big: 1 }]] },
+  // N04: Zhang Qian
+  zq0: { win: [60, 120, 40.5], routes: [["hexi", "lo"]], towns: [["changan", "r", { big: 1 }]], words: [["சியோங்னு", 103, 45.6, 50, MP.red, 0.3], ["யுவேஜி ?", 69, 40.6, 44, MP.dim, 0.2]] },
+  zq1: { win: [60, 120, 40.5], routes: [["zq1", "hi"]], towns: [["changan", "r", { big: 1 }]], marks: [["x", 102.2, 38.6]], words: [["சியோங்னு", 103, 45.6, 50, MP.red, 0.3]] },
+  zq2: { win: [60, 120, 40.5], routes: [["zq1", "lo"], ["zq2", "hi", { arrow: 1 }]], towns: [["changan", "r"], ["fergana", "t"], ["balkh", "b", { big: 1 }]], words: [["சியோங்னு", 103, 45.6, 50, MP.red, 0.3], ["யுவேஜி", 66.5, 38.3, 38, MP.ink, 0.2]] },
+  zq3: { win: [60, 120, 40.5], routes: [["zq1", "lo"], ["zq2", "lo"], ["zq3", "hi", { arrow: 1 }]], towns: [["changan", "r", { big: 1 }], ["balkh", "b"]], marks: [["x", 96, 37.7]], words: [["சியோங்னு", 103, 45.6, 50, MP.red, 0.3]] },
+  shendu: { win: [58, 114, 30], routes: [["gangesIn", "dash"], ["india", "hi", { arrow: 0 }]], towns: [["changan", "t"], ["balkh", "r", { big: 1 }]], words: [["ஷெந்து · இந்தியா", 78.5, 23, 46, MP.ink, 0.2]] },
+  // N05: the march for the horses
+  li: { win: [64, 118, 38.8], routes: [["hexi", "lo"], ["li", "hi", { arrow: 1 }]], towns: [["changan", "b"], ["dunhuang", "b"], ["fergana", "t", { big: 1 }]], words: [["தக்லமக்கான்", 83.4, 38.75, 34, MP.dim, 0.3]] },
+  // N07 / N08: two empires
+  palmyra: { win: [14, 78, 35.5], routes: [...NET, ["west", "hi"]], towns: [["palmyra", "b", { big: 1 }]], marks: [["ring", 38.27, 34.55, 54]] },
+  two: { win: [2, 124, 34], routes: NET, towns: [["rome", "t", { big: 1 }], ["changan", "t", { big: 1 }]], words: [["பார்த்தியர்", 54, 33.5, 44, MP.ink, 0.25]] },
+  names: { win: [2, 124, 34], routes: NET, towns: [["rome", "r", { big: 1, name: "தா சின்" }], ["changan", "t", { big: 1, name: "செரெஸ்" }]] },
+  gan: { win: [6, 98, 34], routes: [["gan", "hi", { arrow: 1 }], ["ganNo", "red"]], towns: [["kashgar", "t", { name: "" }], ["rome", "r", { name: "தா சின்", big: 1 }]], marks: [["x", 47.8, 30.3]], words: [["பார்த்தியா", 55, 33.4, 44, MP.ink, 0.25]] },
+  sea166: { win: [24, 124, 21], routes: [["redsea", "sea"], ["monsoon", "sea"], ["east166", "sea", { arrow: 1 }], ...NET], towns: [["changan", "r"], ["rinan", "l", { name: "வியட்நாம்", big: 1 }]] },
+  // N09: where the gold went
+  tamil: { win: [70.5, 85.5, 11.4], cy: 440, towns: [["muziris", "l", { big: 1 }], ["coimbatore", "t"], ["karur", "r"], ["pudukkottai", "r"], ["madurai", "b"]], marks: [["coin", 76.96, 11.0, 24], ["coin", 78.08, 10.96, 24], ["coin", 78.82, 10.38, 24], ["coin", 78.12, 9.92, 24], ["coin", 77.3, 10.6, 15], ["coin", 77.0, 10.65, 15], ["coin", 76.6, 9.6, 15], ["coin", 79.1, 11.6, 15]] },
+  monsoon: { win: [26, 86, 17.5], routes: [["redsea", "sea"], ["monsoon", "sea", { arrow: 1 }]], towns: [["muziris", "r", { big: 1 }]], words: [["அரேபியா", 47, 21.5, 40, MP.dim, 0.3]] },
+  seahub: { win: [14, 126, 21], routes: [["redsea", "sea"], ["monsoon", "sea"], ["cape", "sea"], ["india", "hi"], ["gangesIn", "dash"], ...NET], towns: [["muziris", "l", { big: 1, name: "தமிழகம்" }], ["changan", "r"]] },
+};
+for (const [k, v] of Object.entries(MAPS)) v._name = k;
