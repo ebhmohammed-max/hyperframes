@@ -1,0 +1,33 @@
+# EP44 shot list
+
+13 pictures. Row number = picture number (`out/img/NNN.jpg`). Looks: **G** a place or a thing as it might have looked, generated, with no person close, no face and no writing; **W** a work of the time, shown whole on a dark mat with a credit line; **D** a closer window into such a work.
+No face of a real person is generated and no generated picture carries writing. There is no picture of the sword story or of the Pope's order: the film says neither has a document. Pictures 005 and 006 do not show the side of the road clearly; no plate or sentence points at them as proof of the left.
+
+| No. | Clip, line | Name | Look | Subject | File |
+|---|---|---|---|---|---|
+| 001 | N01 q0 | `street_morning` | G | the view forward through the windscreen of a small parked car in a quiet residential street of Chennai at sunrise, seen from the right-hand front seat: the top of the steering wheel and the dashboard at the lower right of the frame, nobody in the car; outside, an empty narrow street with compound walls, a neem tree, a parked scooter and a kolam drawn on the ground before a gate, soft golden light | yes |
+| 002 | N01 q1 | `right_highway` | G | a wide multi-lane motorway in the United States seen from a high overpass in clear morning light, a steady stream of cars and lorries far below and small, every vehicle travelling on the right-hand side of its carriageway, long shadows, green verges, a far skyline | yes |
+| 003 | N02 q0 | `india_road_above` | G | a straight two-lane highway in Tamil Nadu seen from high above at an angle in late afternoon light: a white centre line, lorries with tarpaulin loads, a state bus, cars, motorcycles and one bullock cart, far below and small, every vehicle keeping to the left-hand side of the road in its direction of travel, paddy fields and palmyra palms on both sides | yes |
+| 004 | N02 q1 | `gazette_shelf` | G | a steel rack in the record room of an Indian government office holding rows of thick bound volumes of law reports and gazettes in worn brown and red cloth bindings with blank spines, bundles of paper tied with tape, a ceiling fan, grey daylight from a barred window, dust, nobody there | yes |
+| 005 | N03 q0 | `bombay_1930s` | G | a broad street in Bombay in the late 1930s seen from an upper window: black motor cars of the 1930s, a double-deck tram on rails, bullock carts and hand carts, far below and small, all traffic keeping to the left-hand side of the street, stone colonial buildings with arcades, hard tropical sunlight, a few distant figures with their backs to the camera | yes |
+| 006 | N04 q0 | `coach_road` | G | an English country turnpike road in the 1830s on a grey morning, seen from a low hill: a four-horse stage coach and a heavy farm waggon piled with sacks coming towards each other and about to pass, each keeping to the left-hand side of the muddy road in its direction of travel, hedgerows, elm trees, a milestone, a distant church tower, the people small and far away | yes |
+| 007 | N04 q1 | `wagon_team` | G | close view from the roadside of the lower half of a heavy English farm waggon of the 1830s rolling along a rutted muddy road: the big iron-tyred wooden wheels, the shafts and chains, and the legs and flanks of two draught horses and one mule in harness, wet earth, grey light, no person in the frame | yes |
+| 008 | N05 q0 | `w_london_bridge` | W | Samuel Scott, Old London Bridge, about 1758 (oil on canvas). Reproduction: Wikimedia Commons | yes |
+| 009 | N05 q0 | `bridge_traffic` | G | the narrow roadway of an old stone bridge in London in the 1750s seen from an upper window of a house on the bridge: a tight jam of carts, covered waggons, coaches and pack horses between timber-framed houses, moving in two lines in opposite directions, far below and small, smoke and grey river light at the end of the street, the people tiny and turned away | yes |
+| 010 | N05 q2 | `coach_box` | G | an English road coach of about 1800 on a country road, seen from behind and a little above: on the high box seat at the front the coachman sits at the right-hand end of the bench with a long whip held out in his right hand, the left half of the bench empty, he is seen only from behind in a caped greatcoat and hat; ahead of the four horses the road runs on between hedges and another waggon approaches far off on the other side | yes |
+| 011 | N05 q3 | `w_conestoga` | W | Newbold Hough Trotter, Conestoga Wagon, 1883 (oil on canvas). State Museum of Pennsylvania, Harrisburg | yes |
+| 012 | N06 q1 | `w_dagen_h` | W | Kungsgatan, Stockholm, 3 September 1967, the morning of the change to right-hand traffic. Photograph: Jan Collsiöö (public domain in Sweden) | yes |
+| 013 | N06 q4 | `india_road_dusk` | G | a narrow tarred country road in Tamil Nadu at dusk seen from behind and from the middle of the road: a bullock cart with a load of straw and, further ahead, a lorry with its tail lamps lit, both going away from the camera and both keeping to the left-hand edge of the road, tamarind trees arching over the road, an orange sky, the cart driver a small dark shape seen from behind | yes |
+
+## Reproductions: where each file came from
+
+| No. | Work | Collection | Source page of the file | Not checked, or weak |
+|---|---|---|---|---|
+| 008 | Samuel Scott (about 1702–1772), Old London Bridge, oil on canvas, about 1758 (one of several versions he painted) | not identified for this version (file on Wikimedia Commons: Samuel Scott, Old London Bridge.jpg) | https://en.wikipedia.org/wiki/Samuel_Scott_(painter) | 960x475. Free to use by age: the painter died in 1772. Which of the versions (Tate, Guildhall, Bank of England) the file shows was NOT checked |
+| 011 | Newbold Hough Trotter (1827–1898), Conestoga Wagon, oil on canvas, 1883 | State Museum of Pennsylvania, Harrisburg | https://lewis-clark.org/day-by-day/25-jul-1803/ | 800x470. Free to use by age: painted 1883, the painter died in 1898. The painting was made about ninety years after the time the film speaks of; it shows the driver on the left wheel horse |
+| 012 | Kungsgatan, Stockholm, on 3 September 1967 (Dagen H), photograph by Jan Collsiöö | press photograph (file on Wikimedia Commons: Kungsgatan 1967.jpg) | https://dagens.com/history/how-an-entire-country-flipped-driving-sides-in-five-hours | 1024x512 (a cropped copy from a news site). Wikimedia Commons marks the photograph as in the public domain in Sweden (a press photograph made before 1969); status in other countries NOT checked. Real passers-by are seen small in a street crowd |
+
+## Details
+
+| No. | Window into | Centre (x, y) | Width of the window | Enlargement |
+|---|---|---|---|---|
