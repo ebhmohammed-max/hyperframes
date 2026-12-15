@@ -76,3 +76,13 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
 5. The 65 CE mention rests on one summary page here, though it is the usual statement in the literature.
 6. Japan: the film gives both 552 and 538. Guanyin's change of gender took many centuries and was never complete; the
    film compresses it.
+
+## 7. Found after the join of part 1 (15 Dec, evening)
+
+1. **N10's last sentence was cut out of the recording, not recorded again.** It named load 2 "the Sogdians"; the list of
+   loads at the start and N11 call it "the merchants". The cut is at 95.40 s with a short fade
+   (`tools/trim_n10.sh`); the full take is kept. Nobody has listened to the cut point: listen to the last five seconds
+   of N10 (about 16:10 of part 1) before publishing.
+2. Part 1 was checked as still frames of each clip and of the joined file, and by loudness measurement. Nobody has
+   watched it running or listened to it.
+

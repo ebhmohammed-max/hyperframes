@@ -10,7 +10,7 @@ Form, types, the plan of the eight parts: `OUTLINE.md`. Sources: `RESEARCH_NOTES
 | Part | Clips | Script | Fact sheet | Narration | Pictures | Composed | Rendered | On Drive |
 |---|---|---|---|---|---|---|---|---|
 | 1 the name | N01–N10 | written | written | **all ten recorded** | 39 rows, all made (12 generated, 23 maps, 4 reproductions) | all ten + title | **all eleven rendered, looked at, measured; joined** (`bash tools/join.sh part 1`) | recordings, pictures, sources: yes; **film: `EP45_SilkRoad_part1.mp4`** (see the table under Drive) |
-| 2 the merchants | N11–N20 | written | written | **N11–N19 recorded; N20 not** | all made: 8 generated, 17 maps, 6 reproductions (87–92) | N11–N19, looked at (12 frames each) | N11–N19 queued (about 10 min a clip), none looked at yet | recordings, pictures, sources: yes; film: no |
+| 2 the merchants | N11–N20 | written | written | **N11–N19 recorded; N20 not** | all made: 8 generated, 17 maps, 6 reproductions (87–92) | N11–N19, looked at (12 frames each) | N11 and N12 rendered (N11 looked at and measured); N13–N19 rendering, not looked at | recordings, pictures, sources: yes; film: no |
 | 3 one religion | N21–N30 | written | written | no | 12 maps made; 12 pictures to generate (rows written); 1 reproduction (93); others not searched | plates written, not composed | no | no |
 | 4 many beliefs | N31–N40 | no | no | no | no | no | no | no |
 | 5 paper and numbers | N41–N50 | no | no | no | no | no | no | no |
@@ -88,7 +88,8 @@ Folder `EP45_SilkRoad`, id `1bknrBbCfMIFB7tTX2FmR3XVWNOR5jqE4`.
 | `EP45_part2_narration_N10-N19.zip` | `1hcYd3WmJTUKp-BLhC1vdR9CNBeNNP1g8` | ten recordings (mp3) |
 | `EP45_part2_pictures_gen.zip` | `1ym4HBmgLw5v86I8yyx25WeMF4O3zPb_L` | ten generated pictures of N10 and part 2 (folder `gen/`) |
 | `EP45_part2_works_src.zip` | `1UVK54E-NkPO_1hU-46xG89uqyuUZaSJb` | source files of reproductions 087–092 |
-__DRIVEMORE__
+| `EP45_N10_cut.mp3` | `15eQxZfGwjkzkupnKD672xGo4qt6qbewq` | the N10 recording the film uses (last sentence cut; the full take is in the part 2 zip) |
+| **`EP45_SilkRoad_part1.mp4`** | `1i_Go9nW_kHsyaHNG2KuUhPSkcr7EeW1K` | **part 1 of the film, 16 min 19 s**, 700,380,064 bytes, md5 `415be6b57ef374a0ab46f0474c3ae5c8` (size and md5 read back from Drive) |
 
 ## After a wipe of the machine
 
