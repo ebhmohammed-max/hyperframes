@@ -10,7 +10,7 @@ Form, types, the plan of the eight parts: `OUTLINE.md`. Sources: `RESEARCH_NOTES
 | Part | Clips | Script | Fact sheet | Narration | Pictures | Composed | Rendered | On Drive |
 |---|---|---|---|---|---|---|---|---|
 | 1 the name | N01–N10 | written | written | **all ten recorded** | 39 rows, all made (12 generated, 23 maps, 4 reproductions) | all ten + title | **all eleven rendered, looked at, measured; joined** (`bash tools/join.sh part 1`) | recordings, pictures, sources: yes; **film: `EP45_SilkRoad_part1.mp4`** (see the table under Drive) |
-| 2 the merchants | N11–N20 | written | written | **N11–N19 recorded; N20 not** | all made: 8 generated, 17 maps, 6 reproductions (87–92) | N11–N19, looked at (12 frames each) | N11 and N12 rendered (N11 looked at and measured); N13–N19 rendering, not looked at | recordings, pictures, sources: yes; film: no |
+| 2 the merchants | N11–N20 | written | written | **N11–N19 recorded; N20 not** | all made: 8 generated, 17 maps, 6 reproductions (87–92) | N11–N19, looked at (12 frames each) | N11, N12 rendered, looked at, measured (N12 −16.4 LUFS/−1.1), **then queued again** with the darker plate ground; N13–N19 rendering, not looked at | recordings, pictures, sources: yes; film: no |
 | 3 one religion | N21–N30 | written | written | no | 12 maps made; 12 pictures to generate (rows written); 1 reproduction (93); others not searched | plates written, not composed | no | no |
 | 4 many beliefs | N31–N40 | no | no | no | no | no | no | no |
 | 5 paper and numbers | N41–N50 | no | no | no | no | no | no | no |
@@ -33,6 +33,10 @@ Changes of 15 Dec, evening: a caption no longer ends on "கி.பி." or "க
 N04 and N06–N10 composed again); the title card stands on a plain dark ground (the town names of the map showed beside
 the title); Xuanzang's figure for Kanchipuram in N27 corrected to "about a hundred monasteries" before recording;
 `tools/platecheck.mjs` checks that every word on a plate is said in its line (only inflected forms differ).
+Later the same evening: the ground under full-screen plates was made darker (`film/fx.mjs`, `.fx-dim` 0.9/0.95 → 0.975/0.985): on
+maps the town names showed faintly under a title (N11 at 28 s, N12 at 28.5 s). N14–N19 were composed again before their
+render; N11 and N12 are rendered again after the queue; N13 and part 1 keep the lighter ground (no title over a map name
+was seen there). The platecheck leftovers of N12–N19 were read one by one: all are inflected forms, nothing to mend.
 
 ## What exists
 

@@ -37,7 +37,7 @@ const DIMS = new Set(["loads", "slip", "doc", "page", "quote", "pair", "term", "
 export function buildFx({ cid, win, lead, D }) {
   let css = `    ${FONTS.sansTa}\n    ${FONTS.serifTa}\n    ${FONTS.oswald}
     .fxb { position: absolute; inset: 0; }
-    .fx-dim { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: radial-gradient(ellipse at 50% 40%, rgba(20,26,34,0.9) 0%, rgba(10,13,18,0.95) 70%); opacity: 0; }
+    .fx-dim { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: radial-gradient(ellipse at 50% 40%, rgba(20,26,34,0.975) 0%, rgba(10,13,18,0.985) 70%); opacity: 0; }
     .fx-doc { position: absolute; left: 180px; top: 164px; width: 1560px; }
     .fx-k { font: 600 32px/1.5 "NK Sans Tamil", "NK Oswald", sans-serif; letter-spacing: 0.04em; color: ${K.mint}; white-space: nowrap; opacity: 0; }
     .fx-rule { margin: 12px 0 22px 0; width: 300px; height: 3px; background: ${K.red}; transform-origin: 0% 50%; }
