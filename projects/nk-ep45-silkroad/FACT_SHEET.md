@@ -692,3 +692,141 @@ opened in full). **QUOTED** = the snippet states it. **MEMORY** = standard knowl
 7. "Paper took a thousand years" counts from Cai Lun's report (105) to the mill of Xàtiva (1056). Counted from the Fangmatan fragment it would be twelve hundred; counted to Italy, longer.
 8. The Tamil country: the film says palm leaf "stood until the 19th century". Paper was known and used in the south before that (courts, merchants, missions); the line is about books.
 9. Chess, named in the outline for this part, is left out.
+
+---
+
+# Part 6: crops and tools (N51–N60)
+
+Written 15 Dec 2026, **before** any recording. Everything below comes from search-result extracts read on that day; no page was opened in full.
+Tags: F fact, W a written source says so, H historians' reading, E our estimate, T tradition or story, O our own framing.
+"How": QUOTED = the extract says it in these terms; MEMORY = no extract; given from general knowledge and to be checked.
+
+Source keys:
+- **Lau** = B. Laufer, *Sino-Iranica* (Field Museum, 1919), in the extracts of `vdoc.pub` (introduction) and `plantuse.plantnet.org/en/Irano-Sinica_(Sino-Iranica)` (pp. 539–541).
+- **LL** = Language Log, "Spinach: the Persian vegetable", 19 Jan 2021 (with readers' quotations of Schafer, *The Golden Peaches of Samarkand*, pp. 146–7, and of the *Tang huiyao*).
+- **WP-Sug** = Wikipedia "History of sugar". **Tri** = tricycle.org, "The History of Buddhism and Sugar" (2025). **Ind** = industriesofindia.com book PDF on sugar (quotes the Tang history and a monk's biography). **IN** = indianarrative.com (Lokesh Chandra) on *chini*.
+- **Mau** = Mau Chuan-hui, "A Preliminary Study of the Changes in Textile…", *Crossroads* 6 (2012). **HR** = V. Hansen and Rong Xinjiang, "How the Residents of Turfan used Textiles as Money, 273–796 CE", *JRAS* 23/2 (2013). **Cot** = mspajama.com "A cotton flower…" (popular; quotes the *Liang shu*).
+- **BM** = British Museum, object 1907,1111.73 and the blog "Far from home" (2024). **SP** = spokenpast.com, "Byzantine Silk…" (2026). **For** = E. Forte, "Images of Patronage in Khotan" (Brill, 2020).
+- **WP-Sti** = Wikipedia "Stirrup". **Zim** = I. Zimonyi, "The Spread of the Iron Stirrup along the Silk Road". **Ant** = *Antiquity* article on saddles (Mongolian Altai). **ECNS** = ecns.cn, 13 Jan 2025.
+- **Kim** = Brown University paper on lead-barium glass (2012; quotes Needham's translation of the *Wei shu*). **SD** = ScienceDirect abstract "Northern Wei blue" (2025).
+- **Ir-K** = *Encyclopaedia Iranica*, "KĀRIZ iv". **Ody** = odysseytraveller.com on the karez (summarises A. Bertrand 2010, É. Trombert). **WH** = waterhistory.org "Turpan".
+
+### N51 names
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| The Greeks called the peach "Persian apple" and the apricot "Armenian apple" | F | Lau | QUOTED |
+| Neither is Persian or Armenian; both were first cultivated in China | H | Lau (after De Candolle, Engler) | QUOTED |
+| Chinese: spinach "Persian vegetable", walnut "foreign peach", pepper "foreign pepper" | F | LL; scribd "Barbarian vegetables" list | QUOTED |
+| A seed leaves no written record; three kinds of evidence (names, finds, a rare dated line) | O | ours | ours |
+| Tamil சீனி for sugar (taken up in N54) | F | common usage | MEMORY |
+
+### N52 grape and alfalfa
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Zhang Qian, envoy of the Han emperor, 2nd century BCE | F | part 1 | part 1 |
+| Envoys brought alfalfa and grape seed; the emperor had them sown by the palaces | W | *Shiji* 123, as reported by Lau ("the alfalfa and the grape-vine … the first exotic guests in the land of Han") | QUOTED for the two plants; the sowing by the palaces is MEMORY |
+| Later books credit him with walnut, pomegranate, sesame, garlic, coriander, cucumber | T | Lau | QUOTED (cucumber: only in the chapter list) |
+| Laufer 1919: the contemporary annals give him two plants only; "one of my objects to destroy this myth" | H | Lau | QUOTED |
+| The plants came one by one from the 2nd century BCE to the 14th century CE, a millennium and a half | H | Lau | QUOTED |
+| Spinach: sent by the king of Nepal to the Tang court in 647 | W | LL (Schafer; *Tang huiyao*) | QUOTED |
+
+### N53 peach
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Theophrastus names neither tree: not noticed in Asia by Alexander's staff | H | Lau | QUOTED (the film says "the Greek scholars who came with Alexander's army") |
+| In Rome both appear in the 1st century CE; Pliny: *Persica*, *Armeniaca arbor* | W | Lau | QUOTED |
+| To Iran in the 2nd or 1st century BCE with the silk trade; then Armenia, Greece, Rome; about two hundred years | E | Lau ("not impossible") | QUOTED; the span is ours |
+| Xuanzang at Cīnabhukti (eastern Panjab): under Kanishka, tribes west of the Yellow River sent hostages; they wintered here | T | Lau | QUOTED. **The film says "princes"; Laufer says "hostages"** (another page says princes) |
+| India had no peach or pear; the hostages planted them; *cīnanī*, *cīnarājaputra* | T | Lau | QUOTED |
+| Heard half a millennium later; no wild peach in India, no old Sanskrit name | H | Lau | QUOTED |
+
+### N54 sugar
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| *śarkarā* (grit, gravel) → Persian → Arabic → European words | F | WP-Sug; Ind | QUOTED (the forms *shakar*, *sukkar* are MEMORY) |
+| China knew cane and juice; good solid sugar came as tribute | H | Tri; baike extract | QUOTED in part |
+| 647: Taizong sent envoys to Magadha to learn sugar boiling | W | WP-Sug; Ind; IN | QUOTED (Tri gives 643–645 for the same mission) |
+| "Taizong commanded Yangzhou people to offer sugarcanes … much better even than Indian sugar in both color and taste" | W | Ind (the Tang history) | QUOTED from **one** self-published book |
+| At the Mahabodhi monastery the envoy asked for sugar makers; two craftsmen and eight monks went | W | Ind; Tri (biography of Xuanzang) | QUOTED from the same weak pair |
+| China later made white sugar; Hindi *chini* "because the white sugar came from China" | T | Tri (after Mazumdar) | QUOTED |
+| Others deny it (*chini* from a word for white) | H | IN | QUOTED |
+
+### N55 cotton
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| A 6th-century history on Gaochang: a plant whose fruit is like a cocoon, with fine thread inside; cloth is woven from it | W | Cot (the *Liang shu*) | QUOTED from a popular page |
+| The Chinese name (*baidie*) transcribes an Indian word | H | Mau | QUOTED |
+| Turfan contract of 477: a 30-year-old slave bought from a Sogdian for 137 bolts of cotton | F | HR | QUOTED (HR: "Iranian slave") |
+| Cotton grown at Turfan and Dunhuang from the 6th century | F | Mau | QUOTED |
+| 1289: Cotton Supplies Offices in five provinces; cotton enters the tax lists | F | Mau | QUOTED |
+| "About seven hundred years" (6th century to 1289) | E | arithmetic | ours |
+| The better kind came from southern India by way of southern China | H | Mau | QUOTED |
+| Huang Daopo learned spinning and weaving on a southern island and spread it near Shanghai | T | Mau; Cot | QUOTED |
+| A camel caravan needs "some months" from Turfan to central China | E | ours | MEMORY |
+
+### N56 the worm
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Xuanzang's Khotan story: the princess of an eastern kingdom, eggs and mulberry seed in her headdress, the guard dared not search | T | BM; For; SP | QUOTED |
+| Painted panel from Dandan-Uiliq, shrine D.X (Stein): a woman with a headdress, another pointing at it, a basket of cocoons | F | BM | QUOTED |
+| Khotan did breed silkworms: finds of pierced cocoons | H | SP | QUOTED from one popular page |
+| Procopius: monks from India, years in Serinda, promised eggs to Justinian and brought them | W | SP (*Wars* 8.17) | QUOTED |
+| The hollow cane is from another author (Theophanes of Byzantium); Procopius gives no year | H | SP | QUOTED |
+| The real bar is the mulberry tree, which takes years | O | libre.university extract | QUOTED as an argument |
+| The Jewish merchant's letter was found at the same site | F | part 4, N38 | part 4 |
+
+### N57 the stirrup
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Alexander's and Rome's cavalry had no stirrups | F | general | MEMORY |
+| Changsha figurine, 302: one mounting stirrup on the left | F | WP-Sti; Ant | QUOTED |
+| A figurine of 271 from Nanjing (tomb of Ding Feng), announced 2025 | F | ECNS; Ant ("yet to be published") | QUOTED |
+| Nanjing, 322: a pair | F | WP-Sti | QUOTED |
+| Feng Sufu, died 415: the earliest dated real pair, wood with gilded bronze | F | WP-Sti; Zim | QUOTED |
+| The Avars brought it into Europe in the 6th century | H | Zim ("consensus"); WP-Sti | QUOTED |
+| 111 early Avar stirrups from 55 burial sites in Hungary and around (count of 2005) | F | WP-Sti | QUOTED |
+| *Strategikon*, about 600: "two iron steps" (*skala*); no Greek word yet | W | WP-Sti; Zim | QUOTED. The date is disputed (WP-Sti: some place it in the 8th or 9th century); the film says "generally put at about 600" |
+| 302 to about 600 = about three hundred years; by the steppe, not the oases | E | arithmetic | ours |
+
+### N58 glass
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Western (Roman) glass vessels in Han-period tombs | F | Kim | QUOTED |
+| China made its own lead-barium glass earlier, mould-cast, not clear | F | Kim | QUOTED |
+| *liuli* transcribes a Sanskrit word (*vaiḍūrya*) | F | researchgate extract | QUOTED |
+| Under Taiwu (424–452) traders from the Yuezhi country fused minerals at the capital into glass of five colours, brighter than the imported; a hall for a hundred people; "thought it was made by magical power" | W | Kim (Needham's translation of the *Wei shu*); SD | QUOTED |
+| "After this, articles made of glass became considerably cheaper … no one regarded it as particularly precious" | W | Kim | QUOTED |
+| Some scholars read this *liuli* as glazed tile, not glass | H | SD | QUOTED; **not said in the film** |
+| The Yuezhi country is the old Kushan land | F | Kim; part 3 | QUOTED |
+
+### N59 the karez
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Turfan: wells in a row joined by a tunnel from the foot of the mountains | F | WH; Ody | QUOTED |
+| More than a thousand karez; several thousand kilometres | F | WH; Ody | QUOTED |
+| "Two thousand years old" is what is commonly said | T | WH | QUOTED |
+| The qanat is 2,500–3,000 years old in Iran | F | Ody (Britannica) | QUOTED |
+| Two theories: from Persia by the Silk Road; brought by the Chinese in Han times | H | Ody; Ir-K | QUOTED |
+| Tang and Ming sources on Turfan mention open channels only | H | Ir-K (Huang) | QUOTED |
+| 19th-century travellers: most tunnels very recent; local tradition: brought in the late 18th century by men from the west | W | Ir-K (Huntington) | QUOTED |
+| Mostly built in the last three centuries | H | Ody (Bertrand, Trombert); Ir-K | QUOTED |
+
+### N60 slip 6
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| The four tallies (grape, sugar, glass; peach 200, stirrup 300, cotton 700) | E | N52–N58 | ours |
+| Slip 6: crops and tools; every direction; mostly nameless; one journey to seven hundred years | O | ours | ours |
+| What decides the speed is who asked, and whether something already did the job | O | ours | ours |
+| In the 13th century one rule from Korea to Hungary | F | general | MEMORY (taken up in part 7) |
+
+### Doubts of part 6 (to appear in PUBLISH.md)
+
+1. The sugar mission rests on Wikipedia and on one self-published book that quotes the Tang history; "two craftsmen and eight monks" is from that book alone. One page dates the mission 643–645.
+2. சீனி: the film gives the "from China" explanation as a tradition and says some scholars deny it.
+3. The film says Kanishka's hostages were "princes"; Laufer's summary says "hostages".
+4. The *Liang shu* line on cotton is quoted from a popular page.
+5. Glass: some scholars read the *Wei shu* passage as glazed tile. The film does not say so.
+6. The stirrup of 271 is an announcement, not a published find; the film says "announced recently".
+7. The *Strategikon* date is disputed.
+8. From memory: the sowing by the Han palaces, the forms *shakar* and *sukkar*, cavalry without stirrups in Alexander's and Rome's armies, the caravan time from Turfan.
+9. Left out against the old outline: jade, lapis lazuli, the lute. Added: the karez, as a warning about dates.

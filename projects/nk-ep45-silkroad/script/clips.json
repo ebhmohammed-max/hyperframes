@@ -508,5 +508,107 @@
   "part": 5,
   "card": null,
   "ch": 5
+ },
+ {
+  "id": "N51",
+  "slug": "names",
+  "sec": "6",
+  "title": "பயிர்களும் கருவிகளும்",
+  "stamp": "ஒரு விதை போன வழி யாருக்கு ஞாபகம் இருக்கு?",
+  "part": 6,
+  "card": [
+   6
+  ],
+  "ch": 6
+ },
+ {
+  "id": "N52",
+  "slug": "grape",
+  "sec": "6",
+  "title": "",
+  "stamp": "",
+  "part": 6,
+  "card": null,
+  "ch": 6
+ },
+ {
+  "id": "N53",
+  "slug": "peach",
+  "sec": "6",
+  "title": "",
+  "stamp": "",
+  "part": 6,
+  "card": null,
+  "ch": 6
+ },
+ {
+  "id": "N54",
+  "slug": "sugar",
+  "sec": "6",
+  "title": "",
+  "stamp": "",
+  "part": 6,
+  "card": null,
+  "ch": 6
+ },
+ {
+  "id": "N55",
+  "slug": "cotton",
+  "sec": "6",
+  "title": "",
+  "stamp": "",
+  "part": 6,
+  "card": null,
+  "ch": 6
+ },
+ {
+  "id": "N56",
+  "slug": "worm",
+  "sec": "6",
+  "title": "",
+  "stamp": "",
+  "part": 6,
+  "card": null,
+  "ch": 6
+ },
+ {
+  "id": "N57",
+  "slug": "stirrup",
+  "sec": "6",
+  "title": "",
+  "stamp": "",
+  "part": 6,
+  "card": null,
+  "ch": 6
+ },
+ {
+  "id": "N58",
+  "slug": "glass",
+  "sec": "6",
+  "title": "",
+  "stamp": "",
+  "part": 6,
+  "card": null,
+  "ch": 6
+ },
+ {
+  "id": "N59",
+  "slug": "karez",
+  "sec": "6",
+  "title": "",
+  "stamp": "",
+  "part": 6,
+  "card": null,
+  "ch": 6
+ },
+ {
+  "id": "N60",
+  "slug": "slip6",
+  "sec": "6",
+  "title": "",
+  "stamp": "",
+  "part": 6,
+  "card": null,
+  "ch": 6
  }
 ]

@@ -139,3 +139,17 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
 7. "Palm leaf stood in the Tamil country until the 19th century" is about books; paper was in use in the south before that.
 8. The whole fact sheet of this part rests on search snippets; no page was opened in full.
 9. Chess, which the outline named for this part, is left out.
+
+## 11. Open doubts of part 6 (crops and tools, N51–N60): written, not recorded
+
+1. The sugar mission of 647 (N54) rests on Wikipedia and on one self-published book that quotes the Tang history. "Two
+   craftsmen and eight monks" comes from that book alone; another page dates the mission 643–645.
+2. சீனி (N54): the film gives "white sugar that came from China" as a tradition and says some scholars deny it.
+3. N53 says Kanishka's hostages were princes; Laufer's summary of Xuanzang says only "hostages".
+4. N55: the *Liang shu* line on the cotton plant is quoted from a popular page, not from the history.
+5. N58: some scholars read the *Wei shu* passage as glazed tile, not glass. The film does not say so.
+6. N57: the figurine of 271 is an announcement of 2025, not a published find. The date of the *Strategikon* is disputed.
+7. From memory, not from any page read: the sowing by the Han palaces, the forms *shakar* and *sukkar*, cavalry without
+   stirrups in Alexander's and Rome's armies, the caravan time from Turfan to central China.
+8. Against the old outline this part leaves out jade, lapis lazuli and the lute, and adds the Turfan karez (N59) as a
+   warning that a thing on the Silk Road need not date from the Silk Road centuries.
