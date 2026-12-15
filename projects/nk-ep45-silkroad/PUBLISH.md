@@ -121,3 +121,21 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
    Dandan-Uiliq letter will be shown by generated scenes or maps unless a free copy is found; a generated picture of a
    real object would have to say so on screen.
 10. The plates of this part (`script/fx_table.mjs`) were written before the recording and have not been seen on a frame.
+
+## 10. Open doubts of part 5 (paper and numbers, N41–N50): written, not recorded
+
+1. The part opens on the word காகிதம்: Tamil ← Persian *kāghaz* ← Sogdian. The source is Wiktionary (which cites the Tamil
+   Lexicon and Iranian dictionaries). Where the Sogdian word came from is unknown; the film says so.
+2. The Talas story (prisoners of 751 teaching papermaking at Samarkand) is told under the "as it is told" mark and then
+   argued against. "No earlier writing says it" is true of what survives: al-Tha'alibi cites an older book that is lost.
+   Bloom's judgement is quoted from summaries, not from his book.
+3. The oldest dated zero (Cambodia): 682, 683 or 685 depending on the page; the film says 683.
+4. From memory, not confirmed by any page: the Barmakids' home town (Balkh); "three thousand years of papyrus";
+   U. V. Swaminatha Iyer and the palm-leaf manuscripts; the round letters and the stylus (given as "it is said"); the Indian
+   embassy to al-Mansur (given as "it is told"); al-Uqlidisi's "ink and paper, no dust board"; the chain śūnya, ṣifr, zero, cipher.
+5. Florence 1299 (the ban on the new figures) rests on one weak page; it is given as "it is said".
+6. "Paper took about a thousand years" (promised in part 1) is counted from Cai Lun's report, 105, to the mill of Xàtiva,
+   1056: 951 years. Other end points give other sums.
+7. "Palm leaf stood in the Tamil country until the 19th century" is about books; paper was in use in the south before that.
+8. The whole fact sheet of this part rests on search snippets; no page was opened in full.
+9. Chess, which the outline named for this part, is left out.

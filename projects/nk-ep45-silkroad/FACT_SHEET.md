@@ -565,3 +565,130 @@ checked before publishing where marked.
 5. The monk's report of 986/987 rests on a summary page. "140 years later" is our arithmetic from 845.
 6. The Church of the East returned to China under the Mongols; the film's "gone from China" leaves that out (it belongs to part 7).
 7. N31 counts "five more beliefs"; Daoism and others are left out, as the load is about what came from the west.
+
+## Part 5 (clips N41–N50): load 5, "paper and numbers"
+
+Written on 15 Dec 2026, before any clip of part 5 was recorded. Sources found by search in this work (snippets read; no page
+opened in full). **QUOTED** = the snippet states it. **MEMORY** = standard knowledge, not looked up in this work.
+
+- **Wkt** = Wiktionary, entries காகிதம், Sogdian *kʾγδʾ*, Turkish *kâğıt*. **LX** = Luo Xin's essay on Samarkand paper (thepaper.cn, 2020; in Chinese: Hirth's and Laufer's views on the word).
+- **FM** = Wikipedia, "Fangmatan"; historyofinformation.com; china.org.cn (Xinhua, 29 Nov 2016).
+  **HT** = osakawire.com "Hidden Threads" (Cai Lun; papermaking after Talas): as before, only with a second source. **Sat** = satyori.com (only with FM or HT).
+- **WP-Pap** = Wikipedia, "History of paper" (and a mirror of it). **Ar** = Saudi Aramco World, J. Bloom, "Revolution by the Ream" (1999).
+  **IAL** = islamicartofliving.com, "The history of paper in the Islamic world, before Talas" (2026). **Chr** = history.methodfield.com, "Paper comes to Baghdad, 794–795". **Shp** = sharpn.de, "Paper, and the Century of Translation". **Cor** = explorecordoba.com (Xàtiva).
+- **Enc** = encyclopedia.com, "Papermaking" (India). **BR** = The Book Review (India), review of F. Hasan, *Paper, Performance, and the State* (2022).
+- **UTN** = Unicode Technical Note 21, "Tamil Numbers".
+- **WP-Bak** = Wikipedia, "Bakhshali manuscript"; **Ox** = Chivall et al., "Radiocarbon dating of the Bakhshālī manuscript" (Oxford Research Archive, 2024); **Plof** = Plofker et al. 2017.
+  **Cur** = curiosmos.com, "Origin of Zero". **KS** = K. Standage, "Looking for nothing in Gwalior" (2019). **Acz** = A. Aczel in *Time* (2015) and HuffPost (2013); **Br-K127** = Brill, "Revisiting Khmer Stele K-127" (2024).
+- **Mak** = B. Mak, "An 8th-Century CE Indian Astronomical Treatise in Chinese" (Brill, 2023) and "From Zero to Infinity", *Inner Asia* 26 (2024); **HSSA** = review of Dalrymple, *The Golden Road*, in *History of Science in South Asia*.
+- **WP-Khw** = Wikipedia, "Al-Khwarizmi". **Ox-CB** = "Crossing Borders: Thinkers and Mathematical Ideas, 1100–1500 CE" (Oxford Research Archive). **Fib** = pages quoting the first sentence of the *Liber abaci* (antiquus.it; scienzainrete.it).
+
+### N41 the load
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Tamil காகிதம் comes (through a Prakrit form) from Persian *kāghaz*, that from Sogdian *kāghadhā* | F / H | Wkt | QUOTED (a dictionary of the crowd; the Tamil Lexicon is its reference) |
+| The Sogdian word may come from Chinese; not settled | H | Wkt ("perhaps"); LX (Hirth for, Laufer against, "no advance since") | QUOTED |
+| Writing materials before paper: palm leaf, birch bark, bamboo strips and silk, papyrus, parchment | F | Enc; HT; Shp | QUOTED in pieces / MEMORY |
+| A large parchment book took the hides of dozens of animals | O | Shp | QUOTED |
+| Paper needs rags, bark, water | O | HT, WP-Pap | QUOTED |
+| "About a thousand years" was promised in part 1 | O | `script/ch01.mjs` N01 | ours |
+
+### N42 Cai Lun
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| 105 CE: Cai Lun, head of the imperial workshops, reports to the emperor; bark, hemp ends, rags, fishing nets; "silk is dear, bamboo heavy" | W | HT; Sat; Baidu Baike (quoting the *Book of Later Han*) | QUOTED |
+| Fangmatan, tomb 5, dug 1986, early 2nd century BCE; a paper fragment 5.6 × 2.6 cm with a map, laid on the chest | F | FM | QUOTED |
+| "More than 250 years before Cai Lun" | E | china.org.cn ("250 years"); others "nearly three centuries" | QUOTED, arithmetic differs by page |
+| Xuanquanzhi post station near Dunhuang, dug 1990–1992, over 460 paper fragments, many used for wrapping | F | HT; Sat | QUOTED (both are pages of the weaker kind) |
+| Whether the oldest pieces are true paper is still argued; most hold that Cai Lun improved, not invented | H | HT; china.org.cn (Chen Gang's doubt) | QUOTED |
+
+### N43 the strips
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| A strip is about 23 cm long and carries one column | F | HT | QUOTED |
+| Loulan: wood for routine forms, paper for letters, in the same offices, 3rd–4th centuries | F | HT | QUOTED (one page) |
+| 404: Huan Xuan's edict: "let all who use strips replace them with yellow paper" | W | HT; Baidu Baike | QUOTED |
+| 105 to 404 is three hundred years | E | arithmetic | ours |
+| The Sogdian letters (about 313) are on paper; one envelope is addressed to Samarkand | F | part 2 fact sheet; Ar | QUOTED |
+
+### N44 the captives
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| The story: Chinese prisoners of Talas (751) taught papermaking at Samarkand | T | Ar; WP-Pap; Chr | QUOTED |
+| Its author is al-Tha'alibi, 11th century, about 270 years after the battle; no earlier writer has it | F | Shp; Ar; LX (al-Tha'alibi cites a lost earlier geography) | QUOTED. **Note:** LX says he quotes an older, lost book: "no earlier writing says it" is true of what survives |
+| Mount Mugh: letters written before 722; thirteen on paper | F | IAL | QUOTED (one page); Ar and WP-Pap confirm paper at Mugh |
+| Du Huan lists weavers, painters, gold- and silversmiths; no papermakers | W | WP-Pap; Chr | QUOTED |
+| Chinese paper mostly bast fibre, Islamic paper mostly rags | H | WP-Pap; IAL; LX | QUOTED |
+| Bloom: the story is "unlikely to be factual"; paper came slowly, with merchants and Buddhist monks | H | WP-Pap; Chr; IAL (found only in summaries, not in the book) | QUOTED at second hand |
+| A 10th-century Persian geography (*Hudud al-'Alam*): Samarkand makes paper, exported everywhere | W | WP-Pap; LX | QUOTED |
+
+### N45 Baghdad to Spain
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Paper workshops at Baghdad, 794–795, under Harun al-Rashid; reported by later writers | W | Chr; Shp; Cor | QUOTED |
+| The Barmakid viziers began it; the family came from Balkh | H | Chr, WP-Pap (Ibn Khaldun credits al-Fadl ibn Yahya); "from northern Afghanistan", "of Iranian Buddhist origin" (SJSU paper; HT) | QUOTED; **Balkh by name is MEMORY** |
+| Ink sinks into paper, so a document cannot be scraped and rewritten | H | Chr; Shp | QUOTED |
+| About 891 al-Ya'qubi counts over a hundred booksellers' and stationers' shops | W | Shp; Chr | QUOTED |
+| Egypt had given up papyrus by the late 10th century | F | Chr | QUOTED; "over three thousand years of papyrus" is MEMORY |
+| Xàtiva, 1056: the first recorded paper mill of the Iberian peninsula; rags and old rope | F | Chr (date); Cor (details) | QUOTED (details from a travel site) |
+| 105 to 1056 = 951 years | E | arithmetic | ours |
+
+### N46 palm leaf
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Yijing (7th century): people in India print the Buddha's image on silk or paper | W | WP-Pap | QUOTED |
+| Oldest Sanskrit paper manuscript: Kashmir, 1089 | F | WP-Pap | QUOTED |
+| Cairo Geniza: Jewish merchants imported much paper into the ports of Gujarat and Malabar in the 11th century | W | WP-Pap; Enc | QUOTED |
+| Paper made in India from the 13th century under the Delhi sultans; a decree annulled by washing the paper (Barani, of Balban) | W | Enc; BR; WP-Pap (Amir Khusrau, 1289) | QUOTED |
+| In the Tamil country palm leaf lasted into the 19th century; U. V. Swaminatha Iyer found the Sangam texts on palm leaves | F | — | **MEMORY** (Enc: palm leaf "as late as the nineteenth century" in Orissa) |
+| The round shapes of the script are said to suit the stylus on the leaf | T | — | **MEMORY**, given under the tradition mark |
+
+### N47 the zero
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Old Tamil numerals: separate signs for 10, 100, 1000; no zero; 3782 takes seven signs | F | UTN | QUOTED |
+| Brahmagupta, 628: zero treated as a number (a − a = 0; a + 0 = a) | W | Cur | QUOTED |
+| Cambodia, stele K-127 from Sambor on the Mekong: Śaka 605 = 683 CE, the zero a dot; the oldest dated zero | F | Acz; KS; Mak ("Khmer inscription dated 685") ; Br-K127 ("604 … 682") | QUOTED. **The year differs by page: 682, 683, 685.** The film says 683 with Cœdès and Aczel |
+| Gwalior, 876: a garden 270 hastas long; the zero a small circle | F | KS; Cur; Mak | QUOTED |
+| Bakhshali: announced in 2017 as 3rd–4th century; revised by the same laboratory in 2024 to 799–1102 | F | WP-Bak; Ox; Cur | QUOTED |
+
+### N48 refused in the east
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Three Indian families at the Tang astronomical bureau: Gautama, Kāśyapa, Kumāra | W | Mak; HSSA | QUOTED |
+| Four generations of Gautamas held office; Gautama Siddha (Qutan Xida) was born at Chang'an | F | Mak; HSSA; ThePrint | QUOTED |
+| 718: the *Nine Seizers Canon* (Jiuzhi li), by imperial order; opens with the Indian numerals | F | Mak | QUOTED |
+| "Nine symbols … one stroke … at ten it enters the next place … where a place is empty a dot is always put … the operation is visually clear" | W | Mak (translation) | QUOTED, shortened |
+| The earliest full description of the Indian numerals with a zero sign is in this Chinese text | H | Mak | QUOTED |
+| China kept its counting rods, also place-value | F | Mak | QUOTED |
+| *New Book of Tang* (mid-11th century): "written out in characters, without rods; its methods are fussy … cannot be taken as a rule" | W | Mak | QUOTED, shortened |
+
+### N49 the algorithm
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| In the 770s an Indian astronomer with an embassy brought a siddhānta to al-Mansur's Baghdad; it was put into Arabic | T | algorism page ("around 776 under al-Mansur"); WP-Khw (Sindhind = siddhānta) | QUOTED in part; the embassy is **MEMORY** (told by later Arabic writers): tradition mark |
+| Al-Khwarizmi, from Khwarazm south of the Aral Sea; about 825 a book on Indian reckoning | F | WP-Khw; NWE | QUOTED |
+| The Arabic is lost; a 12th-century Latin version begins "Dixit Algorizmi" | F | WP-Khw | QUOTED |
+| "Algorithm" comes from his name | F | WP-Khw | QUOTED |
+| śūnya → ṣifr → zephirum → zero; the same word gave "cipher" | F | NWE; Fib (zephirum) | QUOTED in part; the chain as a whole is MEMORY |
+| 1202, Leonardo of Pisa; his father a customs scribe at Béjaïa; "the nine figures of the Indians … and this sign 0, called zephirum in Arabic" | W | Ox-CB; Fib | QUOTED |
+| 628 to 1202 = 574 years | E | arithmetic | ours |
+
+### N50 slip 5
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Florence, 1299: the money-changers' guild forbade the new figures in account books, for fear of alteration | T | one German school page ("verboten 1299") | **weak**: tradition mark; the reason given is MEMORY |
+| Al-Uqlidisi, Damascus, 952–953: the earliest surviving Arabic book on Indian arithmetic; adapts it to ink and paper instead of the dust board | H | algorism page (date, earliest surviving); WP-Khw (the dust board) | QUOTED in part; **"ink and paper" and Damascus are MEMORY** |
+| Slip 5: paper and numbers; China, India; clerks and reckoners; a thousand years, six hundred years | O | N45, N49 | ours |
+
+### Doubts of part 5 (to appear in PUBLISH.md)
+
+1. The opening rests on a word history from Wiktionary: காகிதம் ← Persian ← Sogdian. The step before Sogdian is unknown and the film says so.
+2. "No writer before al-Tha'alibi tells the Talas story": he himself cites an older book that is lost. The line is true of what survives.
+3. Bloom's judgement is quoted from summaries of his book, not from the book.
+4. The Cambodian zero is 682, 683 or 685 by page; the film says 683.
+5. From memory: the Barmakids' town (Balkh), three thousand years of papyrus, U. V. Swaminatha Iyer and the palm leaves, the round letters, the Indian embassy to al-Mansur, al-Uqlidisi's "ink and paper", the chain śūnya–ṣifr–zero–cipher.
+6. Florence 1299 rests on one weak page; it is given as "it is said".
+7. "Paper took a thousand years" counts from Cai Lun's report (105) to the mill of Xàtiva (1056). Counted from the Fangmatan fragment it would be twelve hundred; counted to Italy, longer.
+8. The Tamil country: the film says palm leaf "stood until the 19th century". Paper was known and used in the south before that (courts, merchants, missions); the line is about books.
+9. Chess, named in the outline for this part, is left out.
