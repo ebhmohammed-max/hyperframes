@@ -23,11 +23,12 @@ import ch04 from "./ch04.mjs";
 import ch05 from "./ch05.mjs";
 import ch06 from "./ch06.mjs";
 import ch07 from "./ch07.mjs";
+import ch08 from "./ch08.mjs";
 export const TAGS = { F: "பதிவான உண்மை", W: "அந்தக் காலத்து எழுத்து", T: "சொல்லப்படுவது", E: "மதிப்பீடு", H: "ஆய்வாளர் விளக்கம்", O: "எங்க விளக்கம்" };
 export const TITLE = ["பட்டுப் பாதை", "உண்மையில பயணம் செஞ்சது என்ன? · ஒரு வரைபடம் · எட்டு சுமைகள்"];
 export const NCH = 8;
 export const LOADS = ["பேரு", "வணிகர்கள்", "ஒரு மதம்", "பல நம்பிக்கைகள்", "காகிதமும் எண்களும்", "பயிர்களும் கருவிகளும்", "பேரரசும் நோயும்", "கடல்"];
-export const PARTS = [ch01, ch02, ch03, ch04, ch05, ch06, ch07];
+export const PARTS = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08];
 let FX = {};
 try { FX = (await import("./fx_table.mjs")).default; } catch (e) { if (process.env.FX_STRICT) throw e; }
 export const CLIPS = PARTS.flatMap((p, k) => p.map((c) => ({ ...c, part: k + 1 })));

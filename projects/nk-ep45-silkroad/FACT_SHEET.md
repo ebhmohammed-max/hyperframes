@@ -943,7 +943,7 @@ Source keys:
 | The khanates broke up; the Yuan fell in 1368 | H | general | MEMORY |
 | "The Turks closed the Silk Road in 1453" is a common statement | T | general | MEMORY |
 | Portuguese ships were going south along Africa twenty to thirty years before 1453; the Ottomans taxed trade and did not close it | H | general (Ceuta 1415, Cape Bojador 1434) | MEMORY: **no page read** |
-| A camel carries about two hundred kilos | F | part 1 | to be checked against part 1 |
+| A camel carries about 150 kilos | E | en.libre.university, "The sea route" (24 tonnes = 160 camel-loads) | QUOTED from a teaching text; used again in part 8 |
 
 ### Doubts of part 7 (to appear in PUBLISH.md)
 
@@ -955,3 +955,137 @@ Source keys:
 6. From memory: the seizing of the Otrar goods, "from Korea to the Black Sea", the return of the Church of the East with steppe peoples, the break-up of the khanates and 1368.
 7. The death rate "one in two" is the middle of a 40–60% range for Europe and western Asia; the film says no world total can be given.
 8. The promise of N01 ("about eight years") is kept in N69.
+
+---
+
+# Part 8: the sea (N71–N80)
+
+Written 15 Dec 2026, **before** any recording. Everything below comes from search-result extracts read on that day; no page was opened in full.
+Tags and "How" as in part 6.
+
+Source keys:
+- **ORE** = Oxford Research Encyclopedias, "Muziris papyrus" (2019). **Cobb** = M. A. Cobb, "Balancing the trade" (2014). **TEA** = "The Muziris Papyrus and the Eastern Maritime Trade" (TEAJCS 2022).
+- **Hin** = *The Hindu*, 18 Nov 2025 (Tamil Nadu archaeologists at Berenike) and the earlier *Hindu* reports on Quseir al-Qadim and Khor Rori (as copied in a Google Groups post). **DP** = *Dravida Pozhil*, April–June 2022, "Cultural diffusion and Tamil merchants". **TN** = a TNPSC textbook summary (the 7.5 kg of pepper).
+- **Che** = P. J. Cherian, "Pattanam archaeological site: evidence of maritime exchanges" (Tamil University). **IE** = *Indian Express*, 31 July 2010, "Muziris lost and found". **Ari** = a TNPSC notes page on Arikamedu (Wheeler 1945).
+- **Guy** = J. Guy, "Tamil Merchants and the Hindu-Buddhist Diaspora in Early Southeast Asia" (2011). **WP-TI** = Wikipedia "Tamil inscriptions in the Malay world". **TNat** = tamilnation.org, "Tamil language inscription in China" (S. Jayabarathi; cites JSEAS 1998).
+- **Fle** = M. Flecker, "A ninth-century Arab shipwreck in Indonesia" (Smithsonian, *Shipwrecked*) and his 2001 article in *World Archaeology*. **WP-Bel** = Wikipedia "Belitung shipwreck". **LibS** = en.libre.university, "The sea route". **JMW** = "An Ordinary Ship and Its Stories of Early Globalism" (2019).
+- **WP-Raj** = Wikipedia "South-East Asia campaign of Rajendra I". **WP-TC** = Wikipedia "Relationship of the Tamils with the Chinese". **JET** = a journal article on the Cholas (ijpub.org; cites Sen 2003, Hall 1980).
+- **UN** = UNESCO Memory of the World, "Trilingual Inscription" (registered 2025). **Sid** = siddham.network, Galle stele entry. **L2M** = live2makan.com, "Zheng He's voyages" (museum labels).
+
+### N71 the monsoon
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| The monsoon blows from the south-west for half the year and from the north-east for the other half | F | general | MEMORY |
+| A Greek merchant's sea guide of the mid-1st century says large ships from Egypt came to Muziris for pepper | W | ORE (*Periplus*, ch. 56) | QUOTED |
+| The same book credits the pilot Hippalos with the open-sea route; scholars think Indian and Arab sailors knew the winds earlier | H | general | MEMORY: **no page read** |
+| Forty days to Muziris (Pliny); five months (slip 2); nine months (N64) | E | parts 1, 2, 7 | from the film itself |
+| A camel carries about 150 kilos | E | LibS (24 tonnes = 160 camel-loads) | QUOTED from a teaching text |
+
+### N72 the Muziris papyrus
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Bought in 1980 for the Austrian National Library; mid-2nd century; Greek | F | ORE; Cobb | QUOTED |
+| The front: a contract tied to a maritime loan "to Muziris"; the financier in Alexandria | W | ORE | QUOTED |
+| Camels across the desert to Koptos, then by the Nile to Alexandria | W | ORE | QUOTED |
+| The back: the ship *Hermapollon*; 80 boxes of Gangetic nard; 167 tusks weighing 3.3 tonnes | W | ORE | QUOTED (TEA gives 60 boxes: that is the three-quarters left after the tax) |
+| A third good, possibly pepper, about 140 tonnes; another estimate 544 tonnes | H | ORE; TEA (Morelli against De Romanis) | QUOTED |
+| A ship of over 250 tonnes | H | ORE | QUOTED |
+| Value after the quarter-tax: almost seven million sesterces; seven times a senator's minimum | E | ORE; Cobb | QUOTED |
+| Seven such ships = Pliny's fifty million a year | E | arithmetic on N07 | ours |
+| 250 tonnes ÷ 150 kg = over 1,600 camels; the merchant of N10 had seven animals | E | arithmetic | ours |
+
+### N73 names on potsherds
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Quseir al-Qadim: sherds with Tamil-Brahmi "kaṇaṉ" and "cātaṉ", 1st century CE | F | Hin; DP | QUOTED |
+| The same site: a jar with "pāṉai oṟi" twice; Mahadevan: "pot in a rope net" | H | Hin | QUOTED (the report dates this jar to the 1st century BCE; the film gives no date for it) |
+| Berenike, 1995: "koṟṟapūmāṉ", dated 60–70 CE | F | Hin; DP | QUOTED |
+| Berenike: an Indian jar with 7.5 kg of pepper | F | TN | QUOTED from a textbook summary |
+| Khor Rori, Oman: "nantai kīraṉ" | F | Hin | QUOTED |
+| Names on pots mark ownership; the merchants went themselves | H | DP; Hin (Mahadevan, Rajan) | QUOTED |
+| Khuan Luk Pat, Thailand: a touchstone about 8 × 4 cm, "perum pataṉ kal"; 1st century CE or 3rd–4th | F | DP; a list of Tamil-Brahmi finds | QUOTED (two dates, both given) |
+
+### N74 two ports
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Arikamedu: Wheeler 1945; Arretine ware with potters' stamps, amphorae, a brick warehouse over 45 m; "Indo-Roman trading station" | F | Ari | QUOTED from a notes page |
+| Later work: a town before the Roman ships; bead-making over centuries | H | general (Begley) | MEMORY: **no page read** |
+| Pattanam: excavated from 2007 under P. J. Cherian | F | IE; Che | QUOTED |
+| 6,029 amphora sherds in 2007–2011; "the largest recorded sample … outside the Roman world" (Tomber, 2010) | H | Che; IE | QUOTED |
+| West Asian jars; a Tamil-Brahmi sherd; a wharf with nine bollards; a dugout canoe of about 6 m | F | Che; IE | QUOTED |
+| Whether Pattanam is Muziris is not agreed | H | general | MEMORY |
+| Chinese silk reached Indian ports and went west by ship | W | N09 (*Periplus*) | from the film itself |
+
+### N75 the guilds
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Roman trade fell after the 3rd century | H | general | MEMORY |
+| Takuapa: a Tamil inscription of the 9th century; a tank named Śrī Avani-nāraṇam dug by Nāṅgūr-uḍaiyāṉ, under the protection of the Maṇikkirāmam and the Sēṉāmukam | W | WP-TI; Guy | QUOTED |
+| Avani-nārāyaṇa is a title of Nandivarman III (826–849/850); Nilakanta Sastri dated it so | H | Guy; WP-TI | QUOTED |
+| The Maṇikkirāmam is a merchant guild with inscriptions in Tamil Nadu and Kerala; three large Pallava-style statues near by | H | Guy | QUOTED |
+| About 2,000 km from the Tamil coast | E | our measure (Nagapattinam to Takua Pa) | ours |
+| Barus, Sumatra, Śaka 1010 (1088): an inscription of the "Five Hundred of the thousand directions" | W | WP-TI extract; a slide summary | QUOTED (the guild's full name is MEMORY) |
+| Eight medieval Tamil inscriptions in South-East Asia and China, 9th–13th centuries | F | TNat (JSEAS 1998) | QUOTED |
+
+### N76 the wreck
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Found in 1998 off Belitung by a sea-cucumber diver | F | Fle | QUOTED |
+| About 18 m long; planks sewn with coconut fibre; a western Indian Ocean method, not Chinese | F | WP-Bel; LibS | QUOTED |
+| About 60,000 ceramics, mostly Changsha bowls; one dated 16 July 826 | F | Fle; WP-Bel | QUOTED |
+| Up to 130 bowls coiled in one jar; breakage about 20% | F | Fle | QUOTED |
+| Ceramics about 25 tonnes; lead ingots about 10 tonnes | E | Fle | QUOTED |
+| Gold cups and silver boxes | F | WP-Bel; JMW | QUOTED |
+| 35 tonnes ÷ 150 kg = over 200 camel-loads | E | arithmetic | ours |
+| Lotus, Koranic inscriptions, green-splashed bowls for Iran; made for export | H | WP-Bel; JMW | QUOTED |
+| Light and dear goods by land, heavy and cheap by sea | O | after LibS | ours |
+| Changsha is where the stirrup figurine of N57 was found | O | N57 | from the film itself |
+
+### N77 the Cholas
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| 1015: a Chola embassy of 52 at the Song court; pearls, ivory, aromatics; again in 1033 and 1077 | W | WP-TC; WP-Raj | QUOTED |
+| Srivijaya, on Sumatra, held the Strait of Malacca | F | JET; WP-TC | QUOTED |
+| 1025: Rajendra's fleet; the Thanjavur inscription: "having despatched many ships in the midst of the rolling sea and having caught … the king of Kaḍāram"; Śrī Vijaya, Paṇṇai, Malaiyūr | W | WP-Raj | QUOTED |
+| The inscription gives no reason; historians: to loosen Srivijaya's grip on the strait; the other side's records are thin | H | JET (Sen 2003) | QUOTED |
+| The Cholas did not stay to rule | H | general | MEMORY |
+| The Nagapattinam vihara had a Srivijayan king as patron | F | JET | QUOTED |
+
+### N78 Quanzhou
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Quanzhou was one of the great ports of the 13th century, with Arab, Persian and Tamil shipping | F | general | MEMORY |
+| A Tamil inscription in a Siva temple there, Śaka 1203 (1281), Chittirai full moon: by the firman of "Sekasai Khan", for his health, Sambandha Perumal installed the god Tirukkatalīśvaram-uḍaiya Nāyaṉār; the last line is in Chinese; Chola-style sculptures | W | TNat | QUOTED from one site |
+| Sekasai Khan = Kublai (Sechen) Khan | H | TNat | QUOTED |
+| Marco Polo went home by sea by Sumatra, Ceylon and the Tamil coast, and wrote of pearl fishing and of horses landed by ship in the Pandya country | W | general | MEMORY: **no page read** |
+| More cargo was landed at this port than went by Pegolotti's road | O | ours | ours; the film says there are no figures to compare |
+
+### N79 the Galle stone
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Zheng He: seven voyages, 1405–1433, to the Persian Gulf and East Africa | F | L2M | QUOTED |
+| First voyage: 62 treasure ships, almost 200 others, 28,000 men; the size of the ships is disputed | H | L2M | QUOTED |
+| Found in 1911 at Galle by a British engineer (H. F. Tomalin), in a culvert | F | Sid; UN | QUOTED |
+| Chinese, Tamil, Persian; dated 15 February 1409; cut in China and brought by ship | F | UN | QUOTED |
+| Offerings: the Chinese text to the Buddha, the Persian to an Islamic shrine or saint, the Tamil to Teṉavarai-nāyaṉār of Devundara | W | Sid | QUOTED |
+| No Sinhala on the stone; it was for merchants; Persian and Tamil were trade languages of that sea | O | ours | ours |
+| In the Colombo National Museum; on UNESCO's Memory of the World register since 2025 | F | UN | QUOTED |
+| The voyages stopped after 1433; Vasco da Gama reached Calicut in 1498 | F | general | MEMORY |
+
+### N80 the eight slips
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Slip 8: the sea; every port; the monsoon and the merchant guilds; forty days | O | N71 | ours |
+| The eight times, read out | O | N10, N20, N30, N40, N50, N60, N70 | from the film itself |
+| The three mistakes of N01, answered | O | N01 | from the film itself |
+
+### Doubts of part 8 (to appear in PUBLISH.md)
+
+1. From memory, no page read: Hippalos and the earlier knowledge of the monsoon (N71); the later work at Arikamedu (N74); Marco Polo's return by sea and what he wrote of the Pandya country (N78); the end of the Ming voyages and 1498 (N79).
+2. "A camel carries about 150 kilos" comes from one teaching text; the counts of 1,600 and 200 camels rest on it.
+3. The Quanzhou inscription rests on one website (it cites a journal article of 1998).
+4. The pepper tonnage of the *Hermapollon* is disputed (140 against 544 tonnes); the film gives both.
+5. The date of the Khuan Luk Pat touchstone is disputed; the film gives both.
+6. Whether Pattanam is Muziris is disputed; the film says so.
+7. The reason for the raid of 1025 is an interpretation; the film says so.
+8. "Why Tamil on the Galle stone" is the film's own reading (marked O).

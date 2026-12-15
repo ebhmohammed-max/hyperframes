@@ -170,3 +170,20 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
 7. N61 opens with the massacres of 1219–21 and 1258 before the "Mongol peace". Say if this should be shorter.
 8. From memory: the seizing of the Otrar goods, "from Korea to the Black Sea", the return of the Church of the East to
    China with steppe peoples, the break-up of the khanates and 1368.
+
+## 13. Open doubts of part 8 (the sea, N71–N80): written, not recorded
+
+1. **Written from memory, no page read:** Hippalos and the older knowledge of the monsoon (N71); the later excavations at
+   Arikamedu (N74); Marco Polo's voyage home by Sumatra, Ceylon and the Tamil coast (N78); the end of the Ming voyages
+   and Vasco da Gama in 1498 (N79). Please check these four before recording.
+2. "A camel carries about 150 kilos" comes from one teaching text. The film's two counts ("one ship = over 1,600 camels",
+   N72; "over 200 camels", N76) rest on it. N70 was changed from 200 to 150 kilos to agree.
+3. N78: the Tamil inscription of 1281 at Quanzhou rests on one website, which cites a journal article of 1998. The
+   reading "Sekasai Khan = Kublai Khan" is that author's.
+4. N72: the pepper on the *Hermapollon* is 140 tonnes by one count and 544 by another; the film gives both and builds on
+   the lower.
+5. N74: the film says that not all scholars accept Pattanam as Muziris. N73 gives two dates for the Thai touchstone.
+6. N77: the reason for the Chola raid of 1025 is given as historians' interpretation, not as fact.
+7. N79: "why Tamil on the Galle stone" (a stone for merchants, not for the island's people) is the film's own reading.
+8. Part 8 has ten clips (N71–N80), one more than the outline first planned; the film's voice now runs about 126 minutes.
+9. N80 ends the film with a question to the viewer ("which load?"). There is no channel sign-off line; say if one is wanted.

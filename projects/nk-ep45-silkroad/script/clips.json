@@ -712,5 +712,107 @@
   "part": 7,
   "card": null,
   "ch": 7
+ },
+ {
+  "id": "N71",
+  "slug": "sea",
+  "sec": "8",
+  "title": "கடல்",
+  "stamp": "ஒரு கப்பல் எத்தனை ஒட்டகம்?",
+  "part": 8,
+  "card": [
+   8
+  ],
+  "ch": 8
+ },
+ {
+  "id": "N72",
+  "slug": "papyrus",
+  "sec": "8",
+  "title": "",
+  "stamp": "",
+  "part": 8,
+  "card": null,
+  "ch": 8
+ },
+ {
+  "id": "N73",
+  "slug": "sherds",
+  "sec": "8",
+  "title": "",
+  "stamp": "",
+  "part": 8,
+  "card": null,
+  "ch": 8
+ },
+ {
+  "id": "N74",
+  "slug": "ports",
+  "sec": "8",
+  "title": "",
+  "stamp": "",
+  "part": 8,
+  "card": null,
+  "ch": 8
+ },
+ {
+  "id": "N75",
+  "slug": "guilds",
+  "sec": "8",
+  "title": "",
+  "stamp": "",
+  "part": 8,
+  "card": null,
+  "ch": 8
+ },
+ {
+  "id": "N76",
+  "slug": "wreck",
+  "sec": "8",
+  "title": "",
+  "stamp": "",
+  "part": 8,
+  "card": null,
+  "ch": 8
+ },
+ {
+  "id": "N77",
+  "slug": "chola",
+  "sec": "8",
+  "title": "",
+  "stamp": "",
+  "part": 8,
+  "card": null,
+  "ch": 8
+ },
+ {
+  "id": "N78",
+  "slug": "quanzhou",
+  "sec": "8",
+  "title": "",
+  "stamp": "",
+  "part": 8,
+  "card": null,
+  "ch": 8
+ },
+ {
+  "id": "N79",
+  "slug": "galle",
+  "sec": "8",
+  "title": "",
+  "stamp": "",
+  "part": 8,
+  "card": null,
+  "ch": 8
+ },
+ {
+  "id": "N80",
+  "slug": "slips",
+  "sec": "8",
+  "title": "",
+  "stamp": "",
+  "part": 8,
+  "card": null,
+  "ch": 8
  }
 ]

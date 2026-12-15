@@ -16,9 +16,9 @@ Form, types, the plan of the eight parts: `OUTLINE.md`. Sources: `RESEARCH_NOTES
 | 5 paper and numbers | N41–N50 | **written** (ten clips, 1,387–1,491 characters each) | **written, from search snippets only; seven items from memory** | no (text files ready: `narration/text/N41.txt`–`N50.txt`) | no | no | no | no |
 | 6 crops and tools | N51–N60 | **written** (ten clips, 1,394–1,495 characters each) | **written, from search snippets only; four items from memory** | no (text files ready: `narration/text/N51.txt`–`N60.txt`) | no | no | no | no |
 | 7 an empire and a disease | N61–N70 | **written** (ten clips, 1,387–1,498 characters each) | **written, from search snippets only; the Ottoman paragraph and five other items from memory** | no (text files ready: `narration/text/N61.txt`–`N70.txt`) | no | no | no | no |
-| 8 the sea, closing | N71–N79, END | no | no | no | no | no | no | no |
+| 8 the sea, closing | N71–N80, END | **written** (ten clips, 1,380–1,498 characters each) | **written, from search snippets only; four items from memory** | no (text files ready: `narration/text/N71.txt`–`N80.txt`) | no | no | no | no |
 
-Script so far: 70 clips, 574 lines, 101,808 spoken characters, about 110.2 minutes of voice (`node script/build.mjs`); the target is 120+ minutes, so the script stands at seven parts of eight.
+Script: 80 clips, 654 lines, 116,153 spoken characters, about 125.7 minutes of voice (`node script/build.mjs`); the target of 120+ minutes is met on paper. **The script of all eight parts is written; 29 of 80 clips are recorded.**
 Recorded so far: N01–N29, about 2,795 s of voice (46.6 minutes), 241 lines. `script/align.py` flagged one line (N25 line 4):
 lines 2–6 of N25 had slid by a sentence or two; their times were set by hand from the pauses (`script/align_manual.json`).
 **Nobody has listened to any of it.** The spoken text of N01–N29 is frozen. N30 is written and has its plates
@@ -77,15 +77,15 @@ era word ("அங்க" / "கி.பி. 366…": `film/gen.mjs`). N13 −16.4
    join; upload. Reproductions still to find: a Turfan Manichaean leaf, the Dandan-Uiliq letter (the copies found were
    thumbnails of 68–180 px), Wirkak's bird-priest relief (only drawings from scholarly papers were found: not used), the
    Qianling statues, the Cao'an statue. `altar` (a picture of part 2) stands in for the fire temple in N32, N33, N40.
-3b. Parts 5, 6 and 7: script and fact sheet exist; no plates, maps, shot rows, pictures or recording yet.
-4. Part 8 (the sea): the fact-sheet section first, then script, recording, pictures, plates, render.
+3b. Parts 5, 6, 7 and 8: script and fact sheet exist; no plates, maps, shot rows, pictures or recording yet.
+4. Part 8 (the sea): script and fact sheet exist; recording, pictures, maps, plates, render do not. The end card (`film/end.mjs`) is still the one of EP44.
 5. End card (`film/end.mjs` is still the earlier film's and does not run): the eight slips.
 6. Replace the weak ship picture of part 1 and the honey-and-coins picture of N11 (the coins look modern). Find free
    copies of Hedin's portrait and of the Mogao cave 323 mural.
 7. `PUBLISH.md` description and chapter times; row 45 of `projects/SERIES_LOG.md` (when the script is finished).
 8. Files of the earlier film still in the folder (`film/road.mjs`, `film/seat.mjs`, `film/world.mjs`, `film/world.json`,
    `tools/worldgen.mjs`); `film/fx.mjs` still imports three of them, so they stay until the plates are no longer changing.
-9. The doubts listed in `PUBLISH.md` (sections 4 to 12), none of them answered.
+9. The doubts listed in `PUBLISH.md` (sections 4 to 13), none of them answered.
 
 ## Limits met
 
