@@ -682,5 +682,237 @@
   "file": "EP45_064_N20q09_m_dharma.jpg",
   "map": "dharma",
   "prompt": "MAP, drawn in code: film/maps.mjs, dharma"
+ },
+ {
+  "n": 65,
+  "clip": "N21",
+  "q": 0,
+  "k": 0,
+  "name": "bodhi",
+  "look": "G",
+  "file": "EP45_065_N21q00_bodhi.jpg",
+  "prompt": "A very old great pipal fig tree with a broad crown at dawn on the flat Ganges plain, a bare flat stone seat at its foot, mist over rice fields behind, soft golden light, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 66,
+  "clip": "N21",
+  "q": 0,
+  "k": 1,
+  "name": "m_bodh",
+  "look": "M",
+  "file": "EP45_066_N21q00_m_bodh.jpg",
+  "map": "bodh",
+  "prompt": "MAP, drawn in code: film/maps.mjs, bodh"
+ },
+ {
+  "n": 67,
+  "clip": "N21",
+  "q": 4,
+  "k": 0,
+  "name": "m_kand",
+  "look": "M",
+  "file": "EP45_067_N21q04_m_kand.jpg",
+  "map": "kand",
+  "prompt": "MAP, drawn in code: film/maps.mjs, kand"
+ },
+ {
+  "n": 68,
+  "clip": "N22",
+  "q": 0,
+  "k": 0,
+  "name": "m_kushan",
+  "look": "M",
+  "file": "EP45_068_N22q00_m_kushan.jpg",
+  "map": "kushan",
+  "prompt": "MAP, drawn in code: film/maps.mjs, kushan"
+ },
+ {
+  "n": 69,
+  "clip": "N22",
+  "q": 4,
+  "k": 0,
+  "name": "workshop",
+  "look": "G",
+  "file": "EP45_069_N22q04_workshop.jpg",
+  "prompt": "An ancient stone carver's open yard in a dry mountain valley, blocks of grey schist, an unfinished standing draped figure roughed out in stone seen from behind with deep parallel robe folds, iron chisels and a mallet on a bench, dust in slanting light, no faces. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 70,
+  "clip": "N23",
+  "q": 0,
+  "k": 0,
+  "name": "valley",
+  "look": "G",
+  "file": "EP45_070_N23q00_valley.jpg",
+  "prompt": "A high green valley between barren mountains of the Hindu Kush with a long pale sandstone cliff full of small cave openings, a small caravan of loaded pack animals resting by a stream below, clear morning light, seen from far. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 71,
+  "clip": "N23",
+  "q": 0,
+  "k": 1,
+  "name": "m_bamiyan",
+  "look": "M",
+  "file": "EP45_071_N23q00_m_bamiyan.jpg",
+  "map": "bamiyan",
+  "prompt": "MAP, drawn in code: film/maps.mjs, bamiyan"
+ },
+ {
+  "n": 72,
+  "clip": "N23",
+  "q": 7,
+  "k": 0,
+  "name": "niches",
+  "look": "G",
+  "file": "EP45_072_N23q07_niches.jpg",
+  "prompt": "A tall sandstone cliff with two enormous empty arched niches cut into the rock and many small cave openings around them, rubble at the foot, cold blue evening light, snow mountains beyond, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 73,
+  "clip": "N24",
+  "q": 1,
+  "k": 0,
+  "name": "kizil",
+  "look": "G",
+  "file": "EP45_073_N24q01_kizil.jpg",
+  "prompt": "A steep ochre cliff face above a river valley with rows of small rock-cut cave doorways and wooden walkways, poplar trees and a thin river below, the snowy Tian Shan range behind, late afternoon light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 74,
+  "clip": "N24",
+  "q": 3,
+  "k": 0,
+  "name": "mogao",
+  "look": "G",
+  "file": "EP45_074_N24q03_mogao.jpg",
+  "prompt": "A low cliff of pale conglomerate above a dry riverbed lined with poplars in a desert oasis, the cliff face honeycombed with hundreds of dark doorways on several levels, sand dunes behind the cliff, clear morning light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 75,
+  "clip": "N25",
+  "q": 2,
+  "k": 0,
+  "name": "m_luo",
+  "look": "M",
+  "file": "EP45_075_N25q02_m_luo.jpg",
+  "map": "luo",
+  "prompt": "MAP, drawn in code: film/maps.mjs, luo"
+ },
+ {
+  "n": 76,
+  "clip": "N25",
+  "q": 5,
+  "k": 0,
+  "name": "scribes",
+  "look": "G",
+  "file": "EP45_076_N25q05_scribes.jpg",
+  "prompt": "A lamp-lit wooden hall in ancient China seen from the back of the room, an elderly foreign monk in a patched robe seated on a low platform holding a narrow palm-leaf manuscript, a group of Chinese scribes seated on mats before him writing with brushes on long paper scrolls, all figures seen from behind or far, warm light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 77,
+  "clip": "N26",
+  "q": 0,
+  "k": 0,
+  "name": "kucha",
+  "look": "G",
+  "file": "EP45_077_N26q00_kucha.jpg",
+  "prompt": "An oasis city of mud-brick walls with a tall whitewashed stupa and monastery courtyards, orchards around it, the snow-covered Tian Shan mountains rising behind, a caravan entering the gate, early morning, seen from a rise. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 78,
+  "clip": "N26",
+  "q": 0,
+  "k": 1,
+  "name": "m_kuma",
+  "look": "M",
+  "file": "EP45_078_N26q00_m_kuma.jpg",
+  "map": "kuma",
+  "prompt": "MAP, drawn in code: film/maps.mjs, kuma"
+ },
+ {
+  "n": 79,
+  "clip": "N27",
+  "q": 1,
+  "k": 0,
+  "name": "m_faxian",
+  "look": "M",
+  "file": "EP45_079_N27q01_m_faxian.jpg",
+  "map": "faxian",
+  "prompt": "MAP, drawn in code: film/maps.mjs, faxian"
+ },
+ {
+  "n": 80,
+  "clip": "N27",
+  "q": 2,
+  "k": 0,
+  "name": "storm",
+  "look": "G",
+  "file": "EP45_080_N27q02_storm.jpg",
+  "prompt": "A wooden merchant sailing ship of the fifth century with a square matting sail and two masts labouring in heavy seas under dark storm clouds, waves breaking over the bow, seen from a distance across the water. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 81,
+  "clip": "N27",
+  "q": 3,
+  "k": 0,
+  "name": "m_xuan",
+  "look": "M",
+  "file": "EP45_081_N27q03_m_xuan.jpg",
+  "map": "xuan",
+  "prompt": "MAP, drawn in code: film/maps.mjs, xuan"
+ },
+ {
+  "n": 82,
+  "clip": "N27",
+  "q": 4,
+  "k": 0,
+  "name": "m_kanchi",
+  "look": "M",
+  "file": "EP45_082_N27q04_m_kanchi.jpg",
+  "map": "kanchi",
+  "prompt": "MAP, drawn in code: film/maps.mjs, kanchi"
+ },
+ {
+  "n": 83,
+  "clip": "N28",
+  "q": 1,
+  "k": 0,
+  "name": "m_dun",
+  "look": "M",
+  "file": "EP45_083_N28q01_m_dun.jpg",
+  "map": "dun",
+  "prompt": "MAP, drawn in code: film/maps.mjs, dun"
+ },
+ {
+  "n": 84,
+  "clip": "N28",
+  "q": 3,
+  "k": 0,
+  "name": "woodblock",
+  "look": "G",
+  "file": "EP45_084_N28q03_woodblock.jpg",
+  "prompt": "Close view of two hands in a dim workshop pressing a sheet of pale paper with a soft brush onto an inked wooden printing block carved with dense columns of characters, other carved blocks stacked beside a bowl of black ink, no faces. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 85,
+  "clip": "N29",
+  "q": 0,
+  "k": 0,
+  "name": "m_korea",
+  "look": "M",
+  "file": "EP45_085_N29q00_m_korea.jpg",
+  "map": "korea",
+  "prompt": "MAP, drawn in code: film/maps.mjs, korea"
+ },
+ {
+  "n": 86,
+  "clip": "N29",
+  "q": 5,
+  "k": 0,
+  "name": "m_ends",
+  "look": "M",
+  "file": "EP45_086_N29q05_m_ends.jpg",
+  "map": "ends",
+  "prompt": "MAP, drawn in code: film/maps.mjs, ends"
  }
 ]

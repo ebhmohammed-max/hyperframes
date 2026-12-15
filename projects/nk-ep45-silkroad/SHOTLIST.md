@@ -1,6 +1,6 @@
 # EP45 பட்டுப் பாதை: shot list
 
-64 pictures so far: 20 generated pictures of places and things, 40 route maps drawn in code and 4 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
+86 pictures so far: 30 generated pictures of places and things, 52 route maps drawn in code and 4 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
 
 Rules: **no generated face of a real person**; **no writing in any generated picture**; **the maps carry no political borders**.
 
@@ -257,3 +257,96 @@ MAP, drawn in code: film/maps.mjs, s2c
 
 **064** `EP45_064_N20q09_m_dharma.jpg` [M] (N20 q09: “அவங்க சுமந்ததுல ஒண்ணு அவங்களோடதே இல்ல. அது இந்தியாவுல பிறந்தது. கங்கைச் சமவெளியில ஒரு மரத்தடியில ஆரம்பிச்ச ஒரு போதனை, மலைகளையும் பாலைவனத்தையும் தாண்டி, சீனா, கொரியா, ஜப்பான் வரைக்கும் போச்சு. மூணாவது சுமை: ஒரு மதம்.”)  
 MAP, drawn in code: film/maps.mjs, dharma
+
+
+## N21
+
+**065** `EP45_065_N21q00_bodhi.jpg` [G] (N21 q00: “மூணாவது சுமை: ஒரு மதம். கி.மு. அஞ்சாம் நூற்றாண்டு வாக்குல, கங்கைச் சமவெளியில, இன்னைக்கு பீகார்ல இருக்கற போதகயாவுல, ஒரு மரத்தடியில ஒருத்தர் ஞானம் அடைஞ்சார்னு பௌத்த மரபு சொல்லுது. அவர் கொடுத்தது ஒரு புத்தகம் இல்ல; வாய்மொழிப் போதனை.”)  
+A very old great pipal fig tree with a broad crown at dawn on the flat Ganges plain, a bare flat stone seat at its foot, mist over rice fields behind, soft golden light, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**066** `EP45_066_N21q00_m_bodh.jpg` [M] (N21 q00: “மூணாவது சுமை: ஒரு மதம். கி.மு. அஞ்சாம் நூற்றாண்டு வாக்குல, கங்கைச் சமவெளியில, இன்னைக்கு பீகார்ல இருக்கற போதகயாவுல, ஒரு மரத்தடியில ஒருத்தர் ஞானம் அடைஞ்சார்னு பௌத்த மரபு சொல்லுது. அவர் கொடுத்தது ஒரு புத்தகம் இல்ல; வாய்மொழிப் போதனை.”)  
+MAP, drawn in code: film/maps.mjs, bodh
+
+**067** `EP45_067_N21q04_m_kand.jpg` [M] (N21 q04: “அதுல ஒரு கல்வெட்டு 1958-ல ஆப்கானிஸ்தானோட காந்தஹார் பக்கத்துல கிடைச்சுது. அது இந்திய மொழியில இல்ல. ரெண்டு மொழி: கிரேக்கம், அரமேயம். காலம் கி.மு. 260 வாக்குல.”)  
+MAP, drawn in code: film/maps.mjs, kand
+
+
+## N22
+
+**068** `EP45_068_N22q00_m_kushan.jpg` [M] (N22 q00: “கி.பி. முதல் நூற்றாண்டு. முதல் சுமையில பார்த்த யுவேஜி மக்கள் ஞாபகம் இருக்கா? ஜாங் சியான் தேடிப் போனவங்க. அவங்க வாரிசுகள் இப்போ ஒரு பேரரசு: குஷாணர். பாக்ட்ரியாவுல இருந்து கங்கைச் சமவெளி வரைக்கும் அவங்க ஆட்சி.”)  
+MAP, drawn in code: film/maps.mjs, kushan
+
+**069** `EP45_069_N22q04_workshop.jpg` [G] (N22 q04: “காந்தாரம்: இன்னைக்கு வடமேற்குப் பாகிஸ்தானும் கிழக்கு ஆப்கானிஸ்தானும். அங்க செஞ்ச புத்தர் சிலைகளைப் பாருங்க. அலை அலையா முடி. தோள்ல இருந்து மடிப்பு மடிப்பா விழற மேலாடை. அது கிரேக்க, ரோமச் சிற்பிகளோட கைப்பழக்கம்.”)  
+An ancient stone carver's open yard in a dry mountain valley, blocks of grey schist, an unfinished standing draped figure roughed out in stone seen from behind with deep parallel robe folds, iron chisels and a mallet on a bench, dust in slanting light, no faces. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N23
+
+**070** `EP45_070_N23q00_valley.jpg` [G] (N23 q00: “அந்த வழியில, இந்துகுஷ் மலைகளுக்கு நடுவுல, ஒரு பள்ளத்தாக்கு: பாமியான். பாக்ட்ரியாவுக்கும் இந்தியாவுக்கும் நடுவுல போற வணிகக் கூட்டங்கள் தங்கற இடம்.”)  
+A high green valley between barren mountains of the Hindu Kush with a long pale sandstone cliff full of small cave openings, a small caravan of loaded pack animals resting by a stream below, clear morning light, seen from far. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**071** `EP45_071_N23q00_m_bamiyan.jpg` [M] (N23 q00: “அந்த வழியில, இந்துகுஷ் மலைகளுக்கு நடுவுல, ஒரு பள்ளத்தாக்கு: பாமியான். பாக்ட்ரியாவுக்கும் இந்தியாவுக்கும் நடுவுல போற வணிகக் கூட்டங்கள் தங்கற இடம்.”)  
+MAP, drawn in code: film/maps.mjs, bamiyan
+
+**072** `EP45_072_N23q07_niches.jpg` [G] (N23 q07: “ஆயிரத்தி நானூறு வருஷம் அந்தச் சிலைகள் நின்னுச்சு. 2001 மார்ச்ல தாலிபான் அதை வெடி வச்சுத் தகர்த்தாங்க. அங்க இருக்கறது ரெண்டு காலி மாடங்கள்.”)  
+A tall sandstone cliff with two enormous empty arched niches cut into the rock and many small cave openings around them, rubble at the foot, cold blue evening light, snow mountains beyond, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N24
+
+**073** `EP45_073_N24q01_kizil.jpg` [G] (N24 q01: “வடக்கு வழியில குச்சா. அதுக்குப் பக்கத்துல கிசில்ங்கற இடத்துல மலையைக் குடைஞ்சு நூத்துக்கணக்கான குகைகள். சுவர் முழுக்க ஓவியம்; புத்தரோட முற்பிறவிக் கதைகள்.”)  
+A steep ochre cliff face above a river valley with rows of small rock-cut cave doorways and wooden walkways, poplar trees and a thin river below, the snowy Tian Shan range behind, late afternoon light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**074** `EP45_074_N24q03_mogao.jpg` [G] (N24 q03: “ரெண்டு வழியும் சேர்ற இடம் துன்ஹுவாங். அங்க கி.பி. 366-ல ஒரு துறவி முதல் குகையைக் குடைஞ்சார்னு ஒரு பழைய கல்வெட்டு சொல்லுது. அடுத்த ஆயிரம் வருஷம் குடைஞ்சுக்கிட்டே இருந்தாங்க. ஓவியத்தோட இன்னைக்கு மிஞ்சியிருக்கறது 492 குகை.”)  
+A low cliff of pale conglomerate above a dry riverbed lined with poplars in a desert oasis, the cliff face honeycombed with hundreds of dark doorways on several levels, sand dunes behind the cliff, clear morning light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N25
+
+**075** `EP45_075_N25q02_m_luo.jpg` [M] (N25 q02: “கி.பி. 148. தலைநகர் லுவோயாங்குக்கு ஒருத்தர் வந்து சேர்றார். சீனப் பேரு ஆன் ஷிகாவ். இங்க ஆன்ங்கற பேரு பார்த்தியாவைக் குறிக்குது; பாரசீகம். புத்த நூல்களைச் சீன மொழிக்கு மாத்தினவங்கள்ல, பேரு தெரிஞ்ச முதல் ஆள் அவர்தான்.”)  
+MAP, drawn in code: film/maps.mjs, luo
+
+**076** `EP45_076_N25q05_scribes.jpg` [G] (N25 q05: “கவனிங்க. சீனாவுக்கு பௌத்தத்தை மொழிபெயர்த்த முதல் தலைமுறையில முன்னாடி நிக்கறது இந்தியரும் இல்ல, சீனரும் இல்ல. பார்த்தியர். குஷாணர். சோக்தியர். நடுவுல வாழ்ந்தவங்க.”)  
+A lamp-lit wooden hall in ancient China seen from the back of the room, an elderly foreign monk in a patched robe seated on a low platform holding a narrow palm-leaf manuscript, a group of Chinese scribes seated on mats before him writing with brushes on long paper scrolls, all figures seen from behind or far, warm light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N26
+
+**077** `EP45_077_N26q00_kucha.jpg` [G] (N26 q00: “கி.பி. 344 வாக்குல. குச்சா. அப்பா இந்தியாவுல இருந்து வந்த ஒரு துறவி. அம்மா குச்சா அரச குடும்பத்துப் பெண். மகன் பேரு குமாரஜீவர்.”)  
+An oasis city of mud-brick walls with a tall whitewashed stupa and monastery courtyards, orchards around it, the snow-covered Tian Shan mountains rising behind, a caravan entering the gate, early morning, seen from a rise. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**078** `EP45_078_N26q00_m_kuma.jpg` [M] (N26 q00: “கி.பி. 344 வாக்குல. குச்சா. அப்பா இந்தியாவுல இருந்து வந்த ஒரு துறவி. அம்மா குச்சா அரச குடும்பத்துப் பெண். மகன் பேரு குமாரஜீவர்.”)  
+MAP, drawn in code: film/maps.mjs, kuma
+
+
+## N27
+
+**079** `EP45_079_N27q01_m_faxian.jpg` [M] (N27 q01: “கி.பி. 399. ஃபாசியான்ங்கற துறவி சாங்ஆன்ல இருந்து நடந்து கிளம்பினார். தேடிப் போனது துறவிகளுக்கான ஒழுக்க விதி நூல்கள். பாலைவனத்தைப் பத்தி அவர் எழுதறார்: மேல பறவை இல்ல; கீழ விலங்கு இல்ல. வழி காட்டறது செத்தவங்க எலும்பு மட்டும்.”)  
+MAP, drawn in code: film/maps.mjs, faxian
+
+**080** `EP45_080_N27q02_storm.jpg` [G] (N27 q02: “இந்தியாவுல பல வருஷம் தங்கி நூல்களைப் படி எடுத்தார். திரும்பினது கடல் வழியா: வங்காளம், இலங்கை, அங்க இருந்து கப்பல். புயல்ல கப்பல் திசை மாறி, மாசக்கணக்கா அலைஞ்சு, கி.பி. 412-ல சீனக் கரை சேர்ந்தார். போனது நிலம்; வந்தது கடல்.”)  
+A wooden merchant sailing ship of the fifth century with a square matting sail and two masts labouring in heavy seas under dark storm clouds, waves breaking over the bow, seen from a distance across the water. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**081** `EP45_081_N27q03_m_xuan.jpg` [M] (N27 q03: “கி.பி. 629. சுவான்சாங். வெளிநாடு போகத் தடை இருந்தும் கிளம்பினார். பாமியான் வழியா இந்தியா. நாளந்தாவுல பல வருஷம் படிப்பு.”)  
+MAP, drawn in code: film/maps.mjs, xuan
+
+**082** `EP45_082_N27q04_m_kanchi.jpg` [M] (N27 q04: “அவர் தெற்கயும் வந்தார். பல்லவர் தலைநகர் காஞ்சிபுரத்தைப் பத்தி எழுதியிருக்கார்: இங்க நூத்துக்கணக்கான மடங்கள்; பத்தாயிரம் துறவிகள்.”)  
+MAP, drawn in code: film/maps.mjs, kanchi
+
+
+## N28
+
+**083** `EP45_083_N28q01_m_dun.jpg` [M] (N28 q01: “துன்ஹுவாங் குகைகள்ல ஒரு குகைக்குள்ள ஒரு சின்ன அறை இருந்துச்சு. பதினொண்ணாம் நூற்றாண்டுல அதைச் சுவர் வச்சு அடைச்சுட்டாங்க. 1900-ல அங்க இருந்த ஒரு தாவோ துறவி அதைக் கண்டுபிடிச்சார். உள்ள அம்பதாயிரத்துக்கும் மேல ஏடுகள்.”)  
+MAP, drawn in code: film/maps.mjs, dun
+
+**084** `EP45_084_N28q03_woodblock.jpg` [G] (N28 q03: “அதுல ஒரு சுருள். ஏறக்குறைய அஞ்சு மீட்டர் நீளம். கையால எழுதினது இல்ல. மரப்பலகையில செதுக்கி, மை தடவி, காகிதத்துல அச்சடிச்சது. நூல்: வைர சூத்திரம்.”)  
+Close view of two hands in a dim workshop pressing a sheet of pale paper with a soft brush onto an inked wooden printing block carved with dense columns of characters, other carved blocks stacked beside a bowl of black ink, no faces. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N29
+
+**085** `EP45_085_N29q00_m_korea.jpg` [M] (N29 q00: “சீனாவோட இது நிக்கல. கி.பி. 372. சீனாவோட வடக்கு அரசு ஒண்ணு, கொரியாவோட கொகுர்யோ அரசுக்கு ஒரு துறவியை அனுப்புச்சு; கூட நூல்களும் சிலைகளும். கி.பி. 384-ல தெற்க இருந்த பேக்ஜே அரசுக்கு இன்னொரு துறவி வந்தார்; அவர் இந்தியர்னு கொரிய வரலாறு சொல்லுது.”)  
+MAP, drawn in code: film/maps.mjs, korea
+
+**086** `EP45_086_N29q05_m_ends.jpg` [M] (N29 q05: “ஜப்பானியப் பதிவுகள் அவரைத் தென்னிந்தியப் பிராமணர்னு சொல்லுது. அவர் பிறந்த ஊர் மதுரைன்னு சொல்லப்படுது.”)  
+MAP, drawn in code: film/maps.mjs, ends

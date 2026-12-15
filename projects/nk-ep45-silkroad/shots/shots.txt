@@ -65,3 +65,25 @@ N19|2|m_script|M|script
 N20|2|m_yaghnob|M|yaghnob
 N20|6|m_s2c|M|s2c
 N20|9|m_dharma|M|dharma
+N21|0|bodhi|G|a very old great pipal fig tree with a broad crown at dawn on the flat Ganges plain, a bare flat stone seat at its foot, mist over rice fields behind, soft golden light, no people
+N21|0|m_bodh|M|bodh
+N21|4|m_kand|M|kand
+N22|0|m_kushan|M|kushan
+N22|4|workshop|G|an ancient stone carver's open yard in a dry mountain valley, blocks of grey schist, an unfinished standing draped figure roughed out in stone seen from behind with deep parallel robe folds, iron chisels and a mallet on a bench, dust in slanting light, no faces
+N23|0|valley|G|a high green valley between barren mountains of the Hindu Kush with a long pale sandstone cliff full of small cave openings, a small caravan of loaded pack animals resting by a stream below, clear morning light, seen from far
+N23|0|m_bamiyan|M|bamiyan
+N23|7|niches|G|a tall sandstone cliff with two enormous empty arched niches cut into the rock and many small cave openings around them, rubble at the foot, cold blue evening light, snow mountains beyond, no people
+N24|1|kizil|G|a steep ochre cliff face above a river valley with rows of small rock-cut cave doorways and wooden walkways, poplar trees and a thin river below, the snowy Tian Shan range behind, late afternoon light
+N24|3|mogao|G|a low cliff of pale conglomerate above a dry riverbed lined with poplars in a desert oasis, the cliff face honeycombed with hundreds of dark doorways on several levels, sand dunes behind the cliff, clear morning light
+N25|2|m_luo|M|luo
+N25|5|scribes|G|a lamp-lit wooden hall in ancient China seen from the back of the room, an elderly foreign monk in a patched robe seated on a low platform holding a narrow palm-leaf manuscript, a group of Chinese scribes seated on mats before him writing with brushes on long paper scrolls, all figures seen from behind or far, warm light
+N26|0|kucha|G|an oasis city of mud-brick walls with a tall whitewashed stupa and monastery courtyards, orchards around it, the snow-covered Tian Shan mountains rising behind, a caravan entering the gate, early morning, seen from a rise
+N26|0|m_kuma|M|kuma
+N27|1|m_faxian|M|faxian
+N27|2|storm|G|a wooden merchant sailing ship of the fifth century with a square matting sail and two masts labouring in heavy seas under dark storm clouds, waves breaking over the bow, seen from a distance across the water
+N27|3|m_xuan|M|xuan
+N27|4|m_kanchi|M|kanchi
+N28|1|m_dun|M|dun
+N28|3|woodblock|G|close view of two hands in a dim workshop pressing a sheet of pale paper with a soft brush onto an inked wooden printing block carved with dense columns of characters, other carved blocks stacked beside a bowl of black ink, no faces
+N29|0|m_korea|M|korea
+N29|5|m_ends|M|ends

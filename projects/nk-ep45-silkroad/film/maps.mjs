@@ -22,6 +22,10 @@ export const T = {
   // part 2 (the Sogdians)
   panjikent: [67.61, 39.49, "பஞ்சிகெந்த்"], kesh: [66.83, 39.05, "கெஷ்"], luoyang: [112.45, 34.62, "லுவோயாங்"], jiuquan: [98.5, 39.73, "ஜியுச்சுவான்"],
   mugh: [68.25, 39.42, "முக் மலை"], yaghnob: [68.9, 39.18, "யக்னோப்"], fanyang: [116.4, 39.9, ""], tower: [93.75, 40.35, ""],
+  // part 3 (Buddhism)
+  bodhgaya: [84.99, 24.7, "போதகயா"], kandahar: [65.7, 31.6, "காந்தஹார்"], mathura: [77.67, 27.49, "மதுரா"], gandhara: [71.6, 34.0, "காந்தாரம்"],
+  bamiyan: [67.83, 34.82, "பாமியான்"], nalanda: [85.44, 25.14, "நாளந்தா"], kanchi: [79.7, 12.83, "காஞ்சிபுரம்"], nara: [135.8, 34.68, "நாரா"],
+  goguryeo: [125.75, 39.0, "கொகுர்யோ"], baekje: [126.9, 36.3, "பேக்ஜே"],
   alexandria: [29.9, 31.2, ""], berenike: [35.47, 23.91, ""], ocelis: [43.4, 12.7, ""], ganges: [88.3, 22.2, ""], rinan: [107.6, 16.6, ""], kanyakumari: [77.54, 8.08, ""],
 };
 // routes: lists of town keys or [lon, lat] way points
@@ -51,6 +55,13 @@ export const R = {
   anlu: ["fanyang", [115.2, 37.6], [113.6, 35.4], "luoyang", [110.6, 34.5], "changan"],
   script: ["samarkand", [72.5, 42.6], [80, 44.2], "turfan", [96, 46.2], [104, 47.3], [113, 45.6], [122.5, 43.2]],
   dharma: [[85, 24.7], [80.5, 27.2], [76.6, 30.2], "taxila", [69.2, 34.6], "balkh", [71.0, 37.0], [74.6, 37.6], "yarkand", "khotan", "niya", [85.5, 38.1], "miran", "dunhuang", "zhangye", "wuwei", "lanzhou", "changan", [114, 35.6], [120.5, 37.2], [127, 37.5], [130.6, 35.2], [135.8, 34.7]],
+  gandh: ["bodhgaya", [81.5, 26.3], "mathura", [75.2, 31.2], "taxila", "gandhara", [69.2, 34.6], "bamiyan", "balkh"],
+  fxland: ["changan", "lanzhou", "wuwei", "zhangye", "dunhuang", "miran", [85.5, 38.1], "niya", "khotan", "yarkand", [74.6, 37.6], [72.6, 35.4], "taxila", [75.2, 31.2], "mathura", [81.5, 26.3], "bodhgaya", [87.9, 22.3]],
+  fxsea: [[87.9, 22.3], [88.2, 20.8], [86, 15], [82.4, 8.2], [82.4, 5.6], [90, 5.9], [95.4, 6.3], [98.6, 4.6], [100.8, 2.7], [103.7, 1.15], [105.6, 2.6], [108.2, 6], [110.6, 11], [112.4, 16], [116, 21.3], [119.6, 24.4], [122.4, 29], [122.9, 33.2], [121.2, 36]],
+  xuan: ["changan", "lanzhou", "wuwei", "zhangye", "dunhuang", "hami", "turfan", "kucha", "aksu", [77.5, 42.5], [71.4, 42.9], [69.3, 41.3], "samarkand", "balkh", "bamiyan", [69.2, 34.6], "gandhara", "taxila", [75.2, 31.2], "mathura", [81.5, 26.3], "nalanda"],
+  xsouth: ["nalanda", [85.8, 20.4], [81.2, 16.6], "kanchi"],
+  korea: ["changan", [114, 35.6], [117, 39.4], [122, 41.2], "goguryeo"],
+  japan: ["baekje", [128.6, 34.9], [130.9, 33.9], [133.4, 34.25], "nara"],
   gangesIn: ["changan", [104, 31], [100, 26.5], [94.5, 26.2], [90, 25], "ganges"],
 };
 // deserts [lon, lat, rx°, ry°, turn°], ranges (lists of [lon, lat]), lakes [lon, lat, rx°, ry°]
@@ -243,21 +254,34 @@ export const MAPS = {
   bag1: { win: [60, 118, 38.6], routes: [["hexi", "lo"], ["letter", "dash"]], towns: [["dunhuang", "b"], ["samarkand", "b", { big: 1 }]], marks: [["x", 93.75, 40.35]] },
   bag2: { win: [60, 118, 38.6], routes: [["chain", "lo"], ["letter", "dash"]], towns: [["dunhuang", "b"], ["samarkand", "b"], ["luoyang", "l", { big: 1 }]], marks: [["x", 93.75, 40.35], ["fire", 112.45, 34.62, 46]] },
   // N14: the chain of settlements
-  chain: { win: [88, 117.5, 37.4], routes: [["chain", "hi"]], towns: [["dunhuang", "b"], ["jiuquan", "t"], ["wuwei", "r"], ["luoyang", "b"]] },
+  chain: { win: [88, 117.5, 37.4], routes: [["chain", "hi"]], towns: [["dunhuang", "l"], ["jiuquan", "t"], ["wuwei", "r"], ["luoyang", "b"]] },
   kesh: { win: [57, 77, 40.3], rivers: ["amu", "syr", "zar"], routes: [["west", "lo"]], towns: [["samarkand", "t"], ["kesh", "b", { big: 1 }]] },
   wirkak: { win: [60, 118, 38.6], routes: [["s2c", "lo"]], towns: [["samarkand", "b"], ["wuwei", "t", { big: 1, name: "லியாங்ஜோவ்" }], ["changan", "b", { big: 1 }]] },
   // N15: the market of Turfan
   turfan2: { win: [70, 99.5, 39.8], routes: [["north", "lo"], ["south", "lo"], ["hexi", "lo"], ["west", "lo"]], towns: [["turfan", "r", { big: 1 }], ["dunhuang", "b"]], marks: [["ring", 89.2, 42.95, 56]] },
   // N17: the mountain archive and the army from the west
-  mugh: { win: [62.5, 72.5, 39.55], rivers: ["amu", "zar"], towns: [["samarkand", "l"], ["panjikent", "t"], ["mugh", "b", { big: 1 }]] },
+  mugh: { win: [65.4, 70.6, 39.5], rivers: ["amu", "zar"], towns: [["samarkand", "l"], ["panjikent", "t"], ["mugh", "b", { big: 1 }]] },
   arab: { win: [56, 76, 39.8], rivers: ["amu", "zar"], routes: [["arab", "white", { arrow: 1 }]], towns: [["samarkand", "t", { big: 1 }]] },
   // N18: the revolt
   anlu: { win: [97, 123, 37.2], routes: [["hexi", "lo"], ["anlu", "white", { arrow: 1 }]], towns: [["changan", "l", { big: 1 }], ["luoyang", "b"]] },
   // N19: the journey of an alphabet
   script: { win: [54, 132, 42], routes: [["script", "hi", { arrow: 1 }]], towns: [["samarkand", "b", { big: 1 }]], words: [["உய்குர்", 89, 46.2, 44, MP.ink, 0.25], ["மங்கோலியா", 105, 49.6, 44, MP.ink, 0.25], ["மஞ்சு", 123.5, 46.4, 44, MP.ink, 0.25]] },
   // N20: what is left; the journey's length; the next load
-  yaghnob: { win: [62.5, 72.5, 39.55], rivers: ["amu", "zar"], towns: [["samarkand", "t"], ["yaghnob", "b", { big: 1 }]], marks: [["ring", 68.9, 39.18, 46]] },
+  yaghnob: { win: [65.4, 70.6, 39.5], rivers: ["amu", "zar"], towns: [["samarkand", "t"], ["yaghnob", "b", { big: 1 }]], marks: [["ring", 68.9, 39.18, 46]] },
   s2c: { win: [60, 118, 38.6], routes: [["s2c", "hi"]], towns: [["samarkand", "b", { big: 1 }], ["changan", "b", { big: 1 }]] },
   dharma: { win: [60, 142, 31], rivers: ["ganga"], routes: [["dharma", "hi", { arrow: 1 }]], words: [["இந்தியா", 78.5, 21.5, 46, MP.ink, 0.28], ["சீனா", 110, 30.5, 46, MP.ink, 0.28], ["கொரியா", 127.5, 40.6, 34, MP.ink, 0.2], ["ஜப்பான்", 134.5, 31.6, 34, MP.ink, 0.2]], marks: [["coin", 85, 24.7, 20]] },
+  // part 3
+  bodh: { win: [58, 100, 27], rivers: ["ganga"], towns: [["bodhgaya", "b", { big: 1 }]] },
+  kand: { win: [58, 100, 27], rivers: ["ganga"], towns: [["bodhgaya", "b"], ["kandahar", "t", { big: 1 }]] },
+  kushan: { win: [53, 102, 30.9], rivers: ["ganga"], routes: [["gandh", "hi"]], towns: [["balkh", "l"], ["mathura", "b", { big: 1 }], ["gandhara", "r", { big: 1 }]] },
+  bamiyan: { win: [57, 85, 35.2], routes: [["gandh", "lo"]], towns: [["balkh", "t"], ["bamiyan", "l", { big: 1 }]] },
+  luo: { win: [42, 122, 37], routes: NET, towns: [["luoyang", "b", { big: 1 }]] },
+  kuma: { win: [74, 114, 37.9], routes: [["north", "hi"], ["hexi", "hi"], ["south", "lo"]], towns: [["kucha", "t", { big: 1 }], ["wuwei", "t", { name: "லியாங்ஜோவ்" }], ["changan", "b"]] },
+  faxian: { win: [40, 140, 22.3], rivers: ["ganga"], routes: [["fxland", "hi"], ["fxsea", "sea"]], towns: [["changan", "r", { big: 1 }]], words: [["இலங்கை", 88.5, 9.3, 34, MP.ink, 0.1]] },
+  xuan: { win: [56, 125, 33.5], rivers: ["ganga"], routes: [["xuan", "hi"]], towns: [["changan", "r"], ["bamiyan", "l"], ["nalanda", "r", { big: 1 }]] },
+  kanchi: { win: [57, 103, 18.9], rivers: ["ganga"], routes: [["xsouth", "hi", { arrow: 1 }]], towns: [["nalanda", "r"], ["kanchi", "l", { big: 1 }]] },
+  dun: { win: [84, 114, 37.3], routes: [["hexi", "lo"], ["north", "lo"], ["south", "lo"]], towns: [["dunhuang", "t", { big: 1 }], ["changan", "b"]] },
+  korea: { win: [100, 142, 36], routes: [["korea", "hi", { arrow: 1 }], ["japan", "hi", { arrow: 1 }]], towns: [["changan", "b"], ["goguryeo", "t"], ["baekje", "l"], ["nara", "b", { big: 1 }]] },
+  ends: { win: [57, 157, 23], towns: [["madurai", "l", { big: 1 }], ["nara", "b", { big: 1 }]] },
 };
 for (const [k, v] of Object.entries(MAPS)) v._name = k;
