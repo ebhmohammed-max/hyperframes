@@ -132,12 +132,12 @@ export function buildFx({ cid, win, lead, D }) {
 
       if (kind === "doc") {
         if (p.rows.length > 5) throw new Error(`${cid} line ${w.q}: more than 5 rows`);
-        const mx = Math.max(...p.rows.map(([t]) => tw(t, true))), fs = Math.min(60, Math.floor(1540 / (0.9 * mx))); if (fs < 36) throw new Error(`${cid} line ${w.q}: a doc row would be set at ${fs} px (break it in two)`);
-        const dh = 82 + p.rows.length * fs * 1.52 + (p.foot ? 58 : 0), dtop = Math.max(150, Math.round(452 - dh / 2)); // EP43: centred in the band above the captions (EP42 left it in the top corner)
+        const mx = Math.max(...p.rows.map(([t]) => tw(t, true))), fs = Math.min(60, Math.floor(1500 / (0.95 * mx))); if (fs < 36) throw new Error(`${cid} line ${w.q}: a doc row would be set at ${fs} px (break it in two)`);
+        const dh = 82 + p.rows.length * fs * 1.52 + (p.foot ? 58 : 0), dtop = Math.max(150, Math.round(452 - dh / 2)); // EP43: the block is centred in the band above the captions, rows still flush left within it (EP42 left it in the top corner)
         const T = p.rows.map(([, i], k) => at(i, 0.35 + k * 0.25));
-        blk(id, a0, a1, `      <div id="${id}-d" class="fx-doc" style="top: ${dtop}px"><div id="${id}-k" class="fx-k">${esc(p.kk)}</div><div id="${id}-r" class="fx-rule"></div>
+        blk(id, a0, a1, `      <div id="${id}-d" class="fx-doc" style="top: ${dtop}px; left: 0; width: 1920px; display: flex; justify-content: center"><div style="width: max-content; max-width: 1640px"><div id="${id}-k" class="fx-k">${esc(p.kk)}</div><div id="${id}-r" class="fx-rule"></div>
 ${p.rows.map(([t, , cls = ""], k) => `        <div id="${id}-w${k}" class="fx-row ${cls}" style="font-size: ${fs}px">${esc(t)}</div>`).join("\n")}${p.foot ? `\n        <div id="${id}-f" class="fx-foot">${esc(p.foot)}</div>` : ""}
-      </div>`, 2);
+      </div></div>`, 2);
         js += fin(`#${id}-k`, a0 + 0.15) + `      tl.fromTo("#${id}-r", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, ${r(a0 + 0.25)});\n` +
           p.rows.map((_, k) => fin(`#${id}-w${k}`, T[k], "x: -24|x: 0")).join("") + (p.foot ? fin(`#${id}-f`, Math.min(a1 - 0.9, T.at(-1) + 0.5)) : "") + fout(`#${id}-d`, a1);
         snd("click-soft", T[0], 0.12);

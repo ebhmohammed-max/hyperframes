@@ -1,6 +1,6 @@
 #!/bin/bash
 # Join every rendered clip, in film order, into one file: out/final/EP43_Cobra_FULL_1080p.mp4
-#   bash tools/join.sh            (needs all 11 parts in out/renders/: N01, TITLE, N02 … N09, END; the title follows the opening)
+#   bash tools/join.sh            (needs all 9 parts in out/renders/: N01, TITLE, N02 … N07, END; the title follows the opening)
 # The picture is not encoded again (stream copy). The sound gets ONE gain for the whole film (tools/gain.txt, dB) and a peak
 # limiter, then AAC 192k. Measured on 10 Dec 2026 on N02, N06 and N10: -16.5 LUFS, peak -1.5 dBFS, so the gain is +2.5 dB for
 # about -14 LUFS. Measure the joined file again (ffmpeg -af ebur128=peak=true) and correct gain.txt if it is off by 0.5 or more.
