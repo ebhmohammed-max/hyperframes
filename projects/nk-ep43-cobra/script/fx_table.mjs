@@ -4,7 +4,7 @@
 // PLATE RULE: every word and figure on a plate is said by the voice in that line (the story sheet's sentences are said in N01).
 export default {
   N01: {
-    0: { p: [{ k: "year", y: "1872", sub: "மார்ச்", until: 2 }, { k: "dots", a: ["1872 மார்ச்", "74"], b: ["1873 மார்ச்", "4,25,057"], at: [2, 2, 3, 5], unit: 74, count: 5744, total: 425057, from: 2 }] }, // the desk is seen in the clear until the first count is said
+    0: { p: [{ k: "year", y: "1872", sub: "மார்ச்", until: 1.9 }, { k: "dots", a: ["1872 மார்ச்", "74"], b: ["1873 மார்ச்", "4,25,057"], at: [1.9, 1.9, 3, 5], unit: 74, count: 5744, total: 425057, from: 1.9 }] }, // the desk is seen in the clear until the first count is said
     1: { stat: ["ரெண்டு அணா", "ஒரு பாம்புக்கு", "", 1] },
     2: { p: [{ k: "story", rows: [3, 5, 7, 9], from: 1 }] },
     3: { p: [{ k: "term", kk: "பொருளாதாரப் பாடத்துல இதுக்கு ஒரு பேரு", w: "கோப்ரா எஃபெக்ட்", at: 1, until: 2 }, { k: "story", scan: 2, from: 2 }] },
