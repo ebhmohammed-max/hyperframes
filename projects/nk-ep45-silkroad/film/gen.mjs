@@ -370,7 +370,7 @@ ${G.html}${cardHtml}${credHtml}${fadeOut ? `    <div id="p-out" class="clip" dat
     .o-in { opacity: 0; display: inline-flex; align-items: center; gap: 16px; padding: 7px 4px 7px 0; }
     .o-dot { width: 4px; height: 40px; background: #f2c230; box-sizing: border-box; }
     .o-F .o-dot { background: #f2c230; } .o-C .o-dot { background: #d9c7a0; width: 12px; border-radius: 2px; } .o-T .o-dot { background: transparent; border-left: 4px dashed #c9a0d8; width: 0; }
-    .o-E .o-dot { background: #7fa6d9; } .o-H .o-dot { background: #a9d18e; }
+    .o-E .o-dot { background: #7fa6d9; } .o-H .o-dot { background: #a9d18e; } .o-W .o-dot { background: #e6b58a; width: 12px; border-radius: 2px; }
     .o-O .o-dot { background: rgba(243,239,228,0.45); } .o-O .o-tx { color: rgba(243,239,228,0.78); font-style: italic; } .o-T .o-tx { font-style: italic; }
     .o-no { font: 600 34px/1.2 "NK Oswald", sans-serif; color: ${C.gold}; letter-spacing: 0.02em; padding-right: 14px; border-right: 1.5px solid rgba(242,184,75,0.45); white-space: nowrap; }
     .o-of { font-size: 24px; color: rgba(242,184,75,0.7); }

@@ -384,5 +384,303 @@
   "file": "EP45_036_N07q01_m_palmyra.jpg",
   "map": "palmyra",
   "prompt": "MAP, drawn in code: film/maps.mjs, palmyra"
+ },
+ {
+  "n": 37,
+  "clip": "N10",
+  "q": 0,
+  "k": 0,
+  "name": "astana",
+  "look": "G",
+  "file": "EP45_037_N10q00_astana.jpg",
+  "prompt": "An ancient desert graveyard of low eroded earthen burial mounds and sunken tomb ramps on a wide gravel plain at the edge of an oasis, bare red sandstone mountains behind, dry heat haze, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 38,
+  "clip": "N10",
+  "q": 2,
+  "k": 0,
+  "name": "seven",
+  "look": "G",
+  "file": "EP45_038_N10q02_seven.jpg",
+  "prompt": "A lone merchant of the seventh century walking far away across a wide stony desert leading a very small caravan of two Bactrian camels, four oxen and one donkey loaded with bundles, long evening shadows, seen from a high distant viewpoint. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 39,
+  "clip": "N10",
+  "q": 6,
+  "k": 0,
+  "name": "m_sam",
+  "look": "M",
+  "file": "EP45_039_N10q06_m_sam.jpg",
+  "map": "sam",
+  "prompt": "MAP, drawn in code: film/maps.mjs, sam"
+ },
+ {
+  "n": 40,
+  "clip": "N11",
+  "q": 0,
+  "k": 0,
+  "name": "m_sogd",
+  "look": "M",
+  "file": "EP45_040_N11q00_m_sogd.jpg",
+  "map": "sogd",
+  "prompt": "MAP, drawn in code: film/maps.mjs, sogd"
+ },
+ {
+  "n": 41,
+  "clip": "N11",
+  "q": 1,
+  "k": 0,
+  "name": "m_sogd2",
+  "look": "M",
+  "file": "EP45_041_N11q01_m_sogd2.jpg",
+  "map": "sogd2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, sogd2"
+ },
+ {
+  "n": 42,
+  "clip": "N11",
+  "q": 2,
+  "k": 0,
+  "name": "m_four",
+  "look": "M",
+  "file": "EP45_042_N11q02_m_four.jpg",
+  "map": "four",
+  "prompt": "MAP, drawn in code: film/maps.mjs, four"
+ },
+ {
+  "n": 43,
+  "clip": "N11",
+  "q": 3,
+  "k": 0,
+  "name": "honey",
+  "look": "G",
+  "file": "EP45_043_N11q03_honey.jpg",
+  "prompt": "A small earthen bowl of golden honey with a wooden spoon beside a little heap of worn ancient silver coins on a coarse woven cloth, warm window light from the side, close still life, the coins too worn to show any design, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 44,
+  "clip": "N11",
+  "q": 5,
+  "k": 0,
+  "name": "samarkand",
+  "look": "G",
+  "file": "EP45_044_N11q05_samarkand.jpg",
+  "prompt": "An ancient walled city of sun-dried mud brick on a low hill above irrigated orchards and a winding river, seventh-century Central Asia, flat roofs and a citadel, dust and morning haze, snow mountains far behind, seen from far away, tiny distant figures on the road. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 45,
+  "clip": "N12",
+  "q": 0,
+  "k": 0,
+  "name": "watchtower",
+  "look": "G",
+  "file": "EP45_045_N12q00_watchtower.jpg",
+  "prompt": "The eroded ruin of an ancient Chinese frontier watchtower of rammed earth and layers of reed bundles standing alone in a gravel desert, a shallow excavation trench in the rubbish heap at its foot, hard noon light, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 46,
+  "clip": "N12",
+  "q": 0,
+  "k": 1,
+  "name": "m_bag0",
+  "look": "M",
+  "file": "EP45_046_N12q00_m_bag0.jpg",
+  "map": "bag0",
+  "prompt": "MAP, drawn in code: film/maps.mjs, bag0"
+ },
+ {
+  "n": 47,
+  "clip": "N12",
+  "q": 3,
+  "k": 0,
+  "name": "m_bag1",
+  "look": "M",
+  "file": "EP45_047_N12q03_m_bag1.jpg",
+  "map": "bag1",
+  "prompt": "MAP, drawn in code: film/maps.mjs, bag1"
+ },
+ {
+  "n": 48,
+  "clip": "N12",
+  "q": 4,
+  "k": 0,
+  "name": "m_bag2",
+  "look": "M",
+  "file": "EP45_048_N12q04_m_bag2.jpg",
+  "map": "bag2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, bag2"
+ },
+ {
+  "n": 49,
+  "clip": "N13",
+  "q": 0,
+  "k": 0,
+  "name": "frontier",
+  "look": "G",
+  "file": "EP45_049_N13q00_frontier.jpg",
+  "prompt": "A narrow street of an ancient oasis frontier town with high mud walls at dusk, an oil lamp in one doorway, the small far figure of a woman seen from behind holding a child by the hand at the end of the street, cold blue evening light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 50,
+  "clip": "N13",
+  "q": 1,
+  "k": 0,
+  "name": "altar",
+  "look": "G",
+  "file": "EP45_050_N13q01_altar.jpg",
+  "prompt": "The inside of a small ancient mud-brick fire temple, a low flame burning on a stone altar in a bare plastered room, a shaft of light from a roof opening, smoke in the air, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 51,
+  "clip": "N13",
+  "q": 6,
+  "k": 0,
+  "name": "goods",
+  "look": "G",
+  "file": "EP45_051_N13q06_goods.jpg",
+  "prompt": "A merchant's goods of the fourth century laid out on a coarse cloth: dried musk pods, a heap of black peppercorns, white camphor crystals in a wooden bowl, small silver ingots, gold dust in a leather pouch and folded plain woollen cloth, soft side light, close still life from above, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 52,
+  "clip": "N14",
+  "q": 1,
+  "k": 0,
+  "name": "m_chain",
+  "look": "M",
+  "file": "EP45_052_N14q01_m_chain.jpg",
+  "map": "chain",
+  "prompt": "MAP, drawn in code: film/maps.mjs, chain"
+ },
+ {
+  "n": 53,
+  "clip": "N14",
+  "q": 2,
+  "k": 0,
+  "name": "courtyard",
+  "look": "G",
+  "file": "EP45_053_N14q02_courtyard.jpg",
+  "prompt": "The courtyard of a merchants' lodging house in an ancient Chinese frontier town, camels kneeling while bundles are unloaded, storerooms with wooden doors around the yard, tiled roofs, early morning smoke, seen from a rooftop far above, tiny distant figures. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 54,
+  "clip": "N14",
+  "q": 6,
+  "k": 0,
+  "name": "m_kesh",
+  "look": "M",
+  "file": "EP45_054_N14q06_m_kesh.jpg",
+  "map": "kesh",
+  "prompt": "MAP, drawn in code: film/maps.mjs, kesh"
+ },
+ {
+  "n": 55,
+  "clip": "N14",
+  "q": 6,
+  "k": 1,
+  "name": "m_wirkak",
+  "look": "M",
+  "file": "EP45_055_N14q06_m_wirkak.jpg",
+  "map": "wirkak",
+  "prompt": "MAP, drawn in code: film/maps.mjs, wirkak"
+ },
+ {
+  "n": 56,
+  "clip": "N15",
+  "q": 0,
+  "k": 0,
+  "name": "m_turfan2",
+  "look": "M",
+  "file": "EP45_056_N15q00_m_turfan2.jpg",
+  "map": "turfan2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, turfan2"
+ },
+ {
+  "n": 57,
+  "clip": "N15",
+  "q": 3,
+  "k": 0,
+  "name": "scale",
+  "look": "G",
+  "file": "EP45_057_N15q03_scale.jpg",
+  "prompt": "An ancient bronze balance scale on a market table weighing lumps of aromatic resin, around it small heaps of gold dust, silver bars, skeins of pale raw silk thread, turmeric roots and brown sugar lumps, an awning's shade and bright desert light beyond, close view, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 58,
+  "clip": "N17",
+  "q": 0,
+  "k": 0,
+  "name": "m_mugh",
+  "look": "M",
+  "file": "EP45_058_N17q00_m_mugh.jpg",
+  "map": "mugh",
+  "prompt": "MAP, drawn in code: film/maps.mjs, mugh"
+ },
+ {
+  "n": 59,
+  "clip": "N17",
+  "q": 6,
+  "k": 0,
+  "name": "m_arab",
+  "look": "M",
+  "file": "EP45_059_N17q06_m_arab.jpg",
+  "map": "arab",
+  "prompt": "MAP, drawn in code: film/maps.mjs, arab"
+ },
+ {
+  "n": 60,
+  "clip": "N18",
+  "q": 4,
+  "k": 0,
+  "name": "m_anlu",
+  "look": "M",
+  "file": "EP45_060_N18q04_m_anlu.jpg",
+  "map": "anlu",
+  "prompt": "MAP, drawn in code: film/maps.mjs, anlu"
+ },
+ {
+  "n": 61,
+  "clip": "N19",
+  "q": 2,
+  "k": 0,
+  "name": "m_script",
+  "look": "M",
+  "file": "EP45_061_N19q02_m_script.jpg",
+  "map": "script",
+  "prompt": "MAP, drawn in code: film/maps.mjs, script"
+ },
+ {
+  "n": 62,
+  "clip": "N20",
+  "q": 2,
+  "k": 0,
+  "name": "m_yaghnob",
+  "look": "M",
+  "file": "EP45_062_N20q02_m_yaghnob.jpg",
+  "map": "yaghnob",
+  "prompt": "MAP, drawn in code: film/maps.mjs, yaghnob"
+ },
+ {
+  "n": 63,
+  "clip": "N20",
+  "q": 6,
+  "k": 0,
+  "name": "m_s2c",
+  "look": "M",
+  "file": "EP45_063_N20q06_m_s2c.jpg",
+  "map": "s2c",
+  "prompt": "MAP, drawn in code: film/maps.mjs, s2c"
+ },
+ {
+  "n": 64,
+  "clip": "N20",
+  "q": 9,
+  "k": 0,
+  "name": "m_dharma",
+  "look": "M",
+  "file": "EP45_064_N20q09_m_dharma.jpg",
+  "map": "dharma",
+  "prompt": "MAP, drawn in code: film/maps.mjs, dharma"
  }
 ]

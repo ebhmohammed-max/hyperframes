@@ -37,3 +37,31 @@ N09|3|muziris|G|an ancient two-masted wooden merchant sailing ship of the Roman 
 N09|4|w_peutinger|W|Tabula Peutingeriana (medieval copy of a Roman road map), the end of India with Muziris and a temple of Augustus; detail of the 1887–88 facsimile by Konrad Miller
 N09|5|m_seahub|M|seahub
 N07|1|m_palmyra|M|palmyra
+N10|0|astana|G|an ancient desert graveyard of low eroded earthen burial mounds and sunken tomb ramps on a wide gravel plain at the edge of an oasis, bare red sandstone mountains behind, dry heat haze, no people
+N10|2|seven|G|a lone merchant of the seventh century walking far away across a wide stony desert leading a very small caravan of two Bactrian camels, four oxen and one donkey loaded with bundles, long evening shadows, seen from a high distant viewpoint
+N10|6|m_sam|M|sam
+N11|0|m_sogd|M|sogd
+N11|1|m_sogd2|M|sogd2
+N11|2|m_four|M|four
+N11|3|honey|G|a small earthen bowl of golden honey with a wooden spoon beside a little heap of worn ancient silver coins on a coarse woven cloth, warm window light from the side, close still life, the coins too worn to show any design, no people
+N11|5|samarkand|G|an ancient walled city of sun-dried mud brick on a low hill above irrigated orchards and a winding river, seventh-century Central Asia, flat roofs and a citadel, dust and morning haze, snow mountains far behind, seen from far away, tiny distant figures on the road
+N12|0|watchtower|G|the eroded ruin of an ancient Chinese frontier watchtower of rammed earth and layers of reed bundles standing alone in a gravel desert, a shallow excavation trench in the rubbish heap at its foot, hard noon light, no people
+N12|0|m_bag0|M|bag0
+N12|3|m_bag1|M|bag1
+N12|4|m_bag2|M|bag2
+N13|0|frontier|G|a narrow street of an ancient oasis frontier town with high mud walls at dusk, an oil lamp in one doorway, the small far figure of a woman seen from behind holding a child by the hand at the end of the street, cold blue evening light
+N13|1|altar|G|the inside of a small ancient mud-brick fire temple, a low flame burning on a stone altar in a bare plastered room, a shaft of light from a roof opening, smoke in the air, no people
+N13|6|goods|G|a merchant's goods of the fourth century laid out on a coarse cloth: dried musk pods, a heap of black peppercorns, white camphor crystals in a wooden bowl, small silver ingots, gold dust in a leather pouch and folded plain woollen cloth, soft side light, close still life from above, no people
+N14|1|m_chain|M|chain
+N14|2|courtyard|G|the courtyard of a merchants' lodging house in an ancient Chinese frontier town, camels kneeling while bundles are unloaded, storerooms with wooden doors around the yard, tiled roofs, early morning smoke, seen from a rooftop far above, tiny distant figures
+N14|6|m_kesh|M|kesh
+N14|6|m_wirkak|M|wirkak
+N15|0|m_turfan2|M|turfan2
+N15|3|scale|G|an ancient bronze balance scale on a market table weighing lumps of aromatic resin, around it small heaps of gold dust, silver bars, skeins of pale raw silk thread, turmeric roots and brown sugar lumps, an awning's shade and bright desert light beyond, close view, no people
+N17|0|m_mugh|M|mugh
+N17|6|m_arab|M|arab
+N18|4|m_anlu|M|anlu
+N19|2|m_script|M|script
+N20|2|m_yaghnob|M|yaghnob
+N20|6|m_s2c|M|s2c
+N20|9|m_dharma|M|dharma

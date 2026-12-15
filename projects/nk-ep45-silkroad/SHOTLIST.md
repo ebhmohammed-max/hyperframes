@@ -1,6 +1,6 @@
 # EP45 பட்டுப் பாதை: shot list
 
-36 pictures so far: 10 generated pictures of places and things, 22 route maps drawn in code and 4 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
+64 pictures so far: 20 generated pictures of places and things, 40 route maps drawn in code and 4 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
 
 Rules: **no generated face of a real person**; **no writing in any generated picture**; **the maps carry no political borders**.
 
@@ -143,3 +143,117 @@ MAP, drawn in code: film/maps.mjs, seahub
 
 **036** `EP45_036_N07q01_m_palmyra.jpg` [M] (N07 q01: “சிரியாவுல பால்மைரா நகரத்துக் கல்லறைகள்ல சீன ஹான் காலத்துப் பட்டுத் துண்டுகள் கிடைச்சிருக்கு. அதாவது சீனப் பட்டு ரோமப் பேரரசோட கிழக்கு எல்லை வரைக்கும் வந்தது உறுதி.”)  
 MAP, drawn in code: film/maps.mjs, palmyra
+
+
+## N10
+
+**037** `EP45_037_N10q00_astana.jpg` [G] (N10 q00: “அப்போ பாலைவனப் பாதையில உண்மையில நடந்தது என்ன? அதுக்குப் பதில் சொல்றது பாலைவனமே. தக்லமக்கான் மணல் ரொம்ப வறண்டது. அங்க புதைஞ்ச காகிதம் ஆயிரம் வருஷம் ஆனாலும் அழியாது. துர்ஃபான்லயும் துன்ஹுவாங்லயும் ஆயிரக்கணக்கான ஆவணங்கள் கிடைச்சிருக்கு.”)  
+An ancient desert graveyard of low eroded earthen burial mounds and sunken tomb ramps on a wide gravel plain at the edge of an oasis, bare red sandstone mountains behind, dry heat haze, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**038** `EP45_038_N10q02_seven.jpg` [G] (N10 q02: “அண்ணன் போனப்போ கூட இருந்த விலங்குகள் எத்தனைன்னு அந்த ஆவணம் சொல்லுது. ரெண்டு ஒட்டகம். நாலு மாடு. ஒரு கழுதை. மொத்தம் ஏழு. நம்ம மனசுல இருக்கற நூறு ஒட்டக வரிசை இல்ல. ஒரு வியாபாரி; ஏழு விலங்கு.”)  
+A lone merchant of the seventh century walking far away across a wide stony desert leading a very small caravan of two Bactrian camels, four oxen and one donkey loaded with bundles, long evening shadows, seen from a high distant viewpoint. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**039** `EP45_039_N10q06_m_sam.jpg` [M] (N10 q06: “பட்டு முக்கியமான சுமை இல்லன்னா, எது? அதுக்கு முதல்ல சுமந்தவங்களைப் பார்க்கணும். இந்தப் பாதையோட உண்மையான வியாபாரிகள் சீனர்களும் இல்ல, ரோமர்களும் இல்ல. சமர்கண்ட்ல இருந்து வந்த ஒரு மக்கள். ரெண்டாவது சுமை: சோக்தியர்கள்.”)  
+MAP, drawn in code: film/maps.mjs, sam
+
+
+## N11
+
+**040** `EP45_040_N11q00_m_sogd.jpg` [M] (N11 q00: “ரெண்டாவது சுமை: வணிகர்கள். வரைபடத்தோட நடுவுல பாருங்க. ரெண்டு பெரிய நதிகளுக்கு நடுவுல ஒரு சின்ன நதி ஓடுது; பேரு ஸராஃப்ஷான். அந்தப் பள்ளத்தாக்குதான் சோக்தியானா. இன்னைக்கு உஸ்பெகிஸ்தானும் தஜிகிஸ்தானும் இருக்கற இடம்.”)  
+MAP, drawn in code: film/maps.mjs, sogd
+
+**041** `EP45_041_N11q01_m_sogd2.jpg` [M] (N11 q01: “அதோட நகரங்கள்: சமர்கண்ட். புகாரா. பஞ்சிகெந்த். இது ஒரு பேரரசு இல்ல. ஒவ்வொரு நகரத்துக்கும் ஒரு சின்ன அரசன். பெரிய படை இல்ல. அவங்க பேசினது ஈரானிய மொழிக் குடும்பத்தைச் சேர்ந்த சோக்திய மொழி. அந்த மக்கள்தான் சோக்தியர்.”)  
+MAP, drawn in code: film/maps.mjs, sogd2
+
+**042** `EP45_042_N11q02_m_four.jpg` [M] (N11 q02: “சமர்கண்ட்ல இருந்து மேற்க போனா பாரசீகம். தெற்க போனா இந்தியா. கிழக்க போனா சீனா. வடக்க புல்வெளி. பாலைவனத்துக்கு நடுவுல நதி ஓரமா ஒரு பச்சைப் பட்டை; விவசாய நிலம் கம்மி, நாலு திசைக்கும் வழி அதிகம்.”)  
+MAP, drawn in code: film/maps.mjs, four
+
+**043** `EP45_043_N11q03_honey.jpg` [G] (N11 q03: “இவங்களைப் பத்தி சீனாவோட தாங் வம்ச வரலாறு ஒரு விஷயம் எழுதி வச்சிருக்கு. அங்க ஒரு பையன் பிறந்தா, அவன் வாயில தேன் தடவுவாங்களாம்; உள்ளங்கையில பசை தடவுவாங்களாம். வளர்ந்ததும் வாயில இனிப்பான பேச்சு வரணும்; கையில வந்த காசு ஒட்டிக்கணும்.”)  
+A small earthen bowl of golden honey with a wooden spoon beside a little heap of worn ancient silver coins on a coarse woven cloth, warm window light from the side, close still life, the coins too worn to show any design, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**044** `EP45_044_N11q05_samarkand.jpg` [G] (N11 q05: “ஏழாம் நூற்றாண்டுல அந்த வழியா போன சீனத் துறவி சுவான்சாங் எழுதறார்: இங்க பாதிப் பேர் விவசாயம்; பாதிப் பேர் வியாபாரம்.”)  
+An ancient walled city of sun-dried mud brick on a low hill above irrigated orchards and a winding river, seventh-century Central Asia, flat roofs and a citadel, dust and morning haze, snow mountains far behind, seen from far away, tiny distant figures on the road. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N12
+
+**045** `EP45_045_N12q00_watchtower.jpg` [G] (N12 q00: “1907. பிரிட்டிஷ் தொல்லியலாளர் ஆரல் ஸ்டைன் துன்ஹுவாங்குக்கு மேற்குல, ஏறக்குறைய தொண்ணூறு கிலோமீட்டர் தூரத்துல, ஒரு பழைய சீனக் காவல் கோபுரத்தோட இடிபாடுகளைத் தோண்டறார். அங்க அவருக்குக் கிடைச்சது காகிதத்துல எழுதின கடிதங்கள். எட்டு கடிதம்; அதுல அஞ்சு ஏறக்குறைய முழுசா இருந்துச்சு.”)  
+The eroded ruin of an ancient Chinese frontier watchtower of rammed earth and layers of reed bundles standing alone in a gravel desert, a shallow excavation trench in the rubbish heap at its foot, hard noon light, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**046** `EP45_046_N12q00_m_bag0.jpg` [M] (N12 q00: “1907. பிரிட்டிஷ் தொல்லியலாளர் ஆரல் ஸ்டைன் துன்ஹுவாங்குக்கு மேற்குல, ஏறக்குறைய தொண்ணூறு கிலோமீட்டர் தூரத்துல, ஒரு பழைய சீனக் காவல் கோபுரத்தோட இடிபாடுகளைத் தோண்டறார். அங்க அவருக்குக் கிடைச்சது காகிதத்துல எழுதின கடிதங்கள். எட்டு கடிதம்; அதுல அஞ்சு ஏறக்குறைய முழுசா இருந்துச்சு.”)  
+MAP, drawn in code: film/maps.mjs, bag0
+
+**047** `EP45_047_N12q03_m_bag1.jpg` [M] (N12 q03: “எழுதினவர் பேரு நனை-வந்தக். சீனாவோட மேற்குப் பக்கத்துல வியாபாரம் பண்ற ஒரு சோக்தியர். சமர்கண்ட்ல இருக்கற தன் கூட்டாளிகளுக்கு அவர் சொல்ற செய்தி பயங்கரமானது.”)  
+MAP, drawn in code: film/maps.mjs, bag1
+
+**048** `EP45_048_N12q04_m_bag2.jpg` [M] (N12 q04: “கடைசிப் பேரரசர் பஞ்சத்தால தலைநகர் லுவோயாங்கை விட்டு ஓடிட்டாராம். அரண்மனைக்கும் நகரத்துக்கும் தீ வச்சுட்டாங்க. லுவோயாங் இனி இல்ல.”)  
+MAP, drawn in code: film/maps.mjs, bag2
+
+
+## N13
+
+**049** `EP45_049_N13q00_frontier.jpg` [G] (N13 q00: “அதே பையில இன்னொரு கடிதம். எழுதினது ஒரு பெண். பேரு மீவ்னை. அவ இருக்கறது துன்ஹுவாங்ல. கணவன் பேரு நனை-தாத். அவளை அங்க விட்டுட்டுப் போனவன் திரும்பி வரல; கடிதத்துக்குப் பதிலும் இல்ல.”)  
+A narrow street of an ancient oasis frontier town with high mud walls at dusk, an oil lamp in one doorway, the small far figure of a woman seen from behind holding a child by the hand at the end of the street, cold blue evening light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**050** `EP45_050_N13q01_altar.jpg` [G] (N13 q01: “அம்மாவுக்கு அவ எழுதறா: என்னை ஊருக்குக் கூட்டிட்டுப் போகச் சொல்லி ஒவ்வொருத்தரையா கேட்டேன்; எல்லாரும் ஏதோ காரணம் சொல்றாங்க. இப்போ கோயில் பூசாரி கொடுக்கற தர்மத்துலதான் வாழறேன்.”)  
+The inside of a small ancient mud-brick fire temple, a low flame burning on a stone altar in a bare plastered room, a shaft of light from a roof opening, smoke in the air, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**051** `EP45_051_N13q06_goods.jpg` [G] (N13 q06: “இந்தக் கடிதங்கள்ல என்னென்ன சரக்கு வருதுன்னு ஆய்வாளர்கள் பட்டியல் போட்டிருக்காங்க. கஸ்தூரி. தங்கம். வெள்ளி. கற்பூரம். மிளகு. துணி. பட்டும் இருக்கு; ஆனா அது பட்டியல்ல ஒண்ணு, அவ்வளவுதான்.”)  
+A merchant's goods of the fourth century laid out on a coarse cloth: dried musk pods, a heap of black peppercorns, white camphor crystals in a wooden bowl, small silver ingots, gold dust in a leather pouch and folded plain woollen cloth, soft side light, close still life from above, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N14
+
+**052** `EP45_052_N14q01_m_chain.jpg` [M] (N14 q01: “அந்தக் கடிதங்கள்ல வர்ற ஊர்களை வரைபடத்துல வச்சுப் பாருங்க. துன்ஹுவாங். ஜியுச்சுவான். வூவேய். லுவோயாங். எல்லையில இருந்து தலைநகர் வரைக்கும் ஒரு சங்கிலி.”)  
+MAP, drawn in code: film/maps.mjs, chain
+
+**053** `EP45_053_N14q02_courtyard.jpg` [G] (N14 q02: “ஒரு சோக்தியர் புது ஊருக்குப் போனா, அங்க அவன் மொழி பேசற ஆள் இருப்பான். தங்க இடம், கடன், செய்தி எல்லாம் அங்க கிடைக்கும்.”)  
+The courtyard of a merchants' lodging house in an ancient Chinese frontier town, camels kneeling while bundles are unloaded, storerooms with wooden doors around the yard, tiled roofs, early morning smoke, seen from a rooftop far above, tiny distant figures. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**054** `EP45_054_N14q06_m_kesh.jpg` [M] (N14 q06: “அவர் சோக்தியப் பேரு விர்கக். பூர்வீகம் சமர்கண்டுக்குத் தெற்க இருக்கற கெஷ் நகரம். தாத்தாவும் ஒரு ஸபாவ். இவர் லியாங்ஜோவ் நகரத்தோட ஸபாவ்; அதுதான் கடிதங்கள்ல வந்த வூவேய்.”)  
+MAP, drawn in code: film/maps.mjs, kesh
+
+**055** `EP45_055_N14q06_m_wirkak.jpg` [M] (N14 q06: “அவர் சோக்தியப் பேரு விர்கக். பூர்வீகம் சமர்கண்டுக்குத் தெற்க இருக்கற கெஷ் நகரம். தாத்தாவும் ஒரு ஸபாவ். இவர் லியாங்ஜோவ் நகரத்தோட ஸபாவ்; அதுதான் கடிதங்கள்ல வந்த வூவேய்.”)  
+MAP, drawn in code: film/maps.mjs, wirkak
+
+
+## N15
+
+**056** `EP45_056_N15q00_m_turfan2.jpg` [M] (N15 q00: “சரி, இவங்க வித்தது என்ன? துர்ஃபான்ல கிடைச்ச ஒரு வரிப் பதிவேடு பதில் சொல்லுது. கி.பி. 600 வாக்குல அங்க இருந்த காவ்சாங் அரசு, எடை போட்டு விக்கற ஒவ்வொரு சரக்குக்கும் வரி வாங்குச்சு. யார் வித்தாங்க, யார் வாங்கினாங்க, என்ன சரக்குன்னு எழுதி வச்சுது.”)  
+MAP, drawn in code: film/maps.mjs, turfan2
+
+**057** `EP45_057_N15q03_scale.jpg` [G] (N15 q03: “சரக்கு: வாசனைப் பொருள். தங்கம். வெள்ளி. பட்டு நூல். நவச்சாரம். ஒரு தடவை மஞ்சள்; ஒரு தடவை சர்க்கரை.”)  
+An ancient bronze balance scale on a market table weighing lumps of aromatic resin, around it small heaps of gold dust, silver bars, skeins of pale raw silk thread, turmeric roots and brown sugar lumps, an awning's shade and bright desert light beyond, close view, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N17
+
+**058** `EP45_058_N17q00_m_mugh.jpg` [M] (N17 q00: “1932. தஜிகிஸ்தான் மலைகள்ல, முக் மலைங்கற ஒரு குன்று மேல, ஆடு மேய்க்கறவங்களுக்குச் சில பழைய ஆவணங்கள் கிடைச்சுது. அடுத்த வருஷம் ஆய்வாளர்கள் அங்க தோண்டினாங்க. ஒரு கோட்டையோட இடிபாடு; அதுக்குள்ள டஜன் கணக்குல ஆவணங்கள்.”)  
+MAP, drawn in code: film/maps.mjs, mugh
+
+**059** `EP45_059_N17q06_m_arab.jpg` [M] (N17 q06: “அந்த ஆவணங்கள் ஏன் மலை மேல போச்சு? ஏன்னா அப்போ மேற்குல இருந்து ஒரு புதுப் படை வந்துட்டு இருந்துச்சு. அரபுப் படை. கி.பி. 712-ல சமர்கண்ட் விழுந்துச்சு.”)  
+MAP, drawn in code: film/maps.mjs, arab
+
+
+## N18
+
+**060** `EP45_060_N18q04_m_anlu.jpg` [M] (N18 q04: “கி.பி. 755 டிசம்பர். அவன் தன் படையோட தலைநகரை நோக்கித் திரும்பினான். முதல் சுமையோட கடைசியில நாம பார்த்த உள்நாட்டுக் கலகம் இதுதான்.”)  
+MAP, drawn in code: film/maps.mjs, anlu
+
+
+## N19
+
+**061** `EP45_061_N19q02_m_script.jpg` [M] (N19 q02: “சோக்திய எழுத்தோட மூலம், பாரசீகப் பேரரசோட அலுவலகங்கள்ல பயன்பட்ட அரமேய எழுத்து. எட்டாம் நூற்றாண்டுல உய்குர் மக்கள் அந்த சோக்திய எழுத்தை எடுத்துத் தங்க மொழிக்குப் பயன்படுத்தினாங்க.”)  
+MAP, drawn in code: film/maps.mjs, script
+
+
+## N20
+
+**062** `EP45_062_N20q02_m_yaghnob.jpg` [M] (N20 q02: “ஆனா மொழி முழுசா சாகல. தஜிகிஸ்தான்ல, ஸராஃப்ஷான் நதியோட மேல் பகுதியில, யக்னோப்ங்கற ஒரு பள்ளத்தாக்கு இருக்கு. அங்க பேசற யக்னோபி மொழி சோக்திய மொழியோட வாரிசுன்னு மொழியியலாளர்கள் சொல்றாங்க.”)  
+MAP, drawn in code: film/maps.mjs, yaghnob
+
+**063** `EP45_063_N20q06_m_s2c.jpg` [M] (N20 q06: “மூணாவது கேள்வி. சமர்கண்ட்ல இருந்து சாங்ஆன் வரைக்கும் ஏறக்குறைய நாலாயிரத்தி ஐநூறு கிலோமீட்டர். ஒட்டகத்தோட வேகத்துல, நிக்காம நடந்தா, அஞ்சு மாசம்.”)  
+MAP, drawn in code: film/maps.mjs, s2c
+
+**064** `EP45_064_N20q09_m_dharma.jpg` [M] (N20 q09: “அவங்க சுமந்ததுல ஒண்ணு அவங்களோடதே இல்ல. அது இந்தியாவுல பிறந்தது. கங்கைச் சமவெளியில ஒரு மரத்தடியில ஆரம்பிச்ச ஒரு போதனை, மலைகளையும் பாலைவனத்தையும் தாண்டி, சீனா, கொரியா, ஜப்பான் வரைக்கும் போச்சு. மூணாவது சுமை: ஒரு மதம்.”)  
+MAP, drawn in code: film/maps.mjs, dharma

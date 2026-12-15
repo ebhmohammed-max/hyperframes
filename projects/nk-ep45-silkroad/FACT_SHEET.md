@@ -123,3 +123,151 @@ Note: Ganfu is called "guide" in the film; the text calls him a slave and an arc
 6. **138 BCE** for Zhang Qian's departure is conventional (139 is also printed).
 7. **Distance 6,500 km** and the Kanyakumari–Kashmir comparison are rough.
 8. **The "eight years" of the plague and the "thousand years" of paper** are announced in N01 and sourced only in parts 5 and 7.
+
+---
+
+## Part 2 (clips N11–N20): load 2, "the merchants" (the Sogdians)
+
+Written on 15 Dec 2026, before any clip of part 2 was recorded. Sources found by search in this work (snippets read; no page opened in full):
+
+- **SI** = Smithsonian, "The Sogdians: Influencers on the Silk Roads", page "Ancient Letters" (sogdians.si.edu/ancient-letters).
+- **UW** = University of Washington, Silk Road Seattle, "Sogdian Ancient Letters", translation by N. Sims-Williams (depts.washington.edu/silkroad/texts/sogdlet.html).
+- **ORE** = Oxford Research Encyclopedia of Asian History, "Sogdian Merchant Network".
+- **H-Turfan** = V. Hansen, "The Impact of the Silk Road Trade on a Local Community: The Turfan Oasis, 500–800" (history.yale.edu, PDF).
+- **H-99** = Hansen's own extract of page 99 of *The Silk Road: A New History* (page99test.blogspot.com, 2012).
+- **Dien** = A. Dien, "The Tomb of the Sogdian Master Shi", *The Silk Road* journal (PDF) and the Wikipedia article "Tomb of Wirkak".
+- **NYU** = "Telling the Sogdian Story" (Freer|Sackler project), item "Pair of Marriage Contracts", citing Hansen and Encyclopaedia Iranica.
+- **Lurje** = announcement of P. Lurje's lecture on the Mount Mugh documents.
+- **Yats** = S. Yatsenko on the Afrasiab "Hall of Ambassadors" painting (cais-soas.com).
+- **WP** = Wikipedia articles: An Lushan; An Lushan Rebellion (mirror); Yaghnobi language; Sogdian language; Miwnay.
+- **EI** = the-epoch-institute.org, "Sogdians: History, Society and Legacy" (a summary page of unknown authority; used only where a second source agrees or the fact is standard).
+- **Contract** = English text of the slave contract of 639 as printed in É. de la Vaissière, *Sogdian Traders*, quoted on two pages found by search.
+
+### N11 who they were
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Sogdiana lies in the Zarafshan valley, between two great rivers, in today's Uzbekistan and Tajikistan | F | standard geography | MEMORY |
+| Cities Samarkand, Bukhara, Panjikent; city-states with their own rulers, no empire; an Iranian language | F | EI; ORE | QUOTED |
+| Tang history: honey on a newborn boy's mouth, glue in his palms; abroad at twenty; "wherever there is profit" | W | ORE and Hansen interview (both quote the same passage) | QUOTED |
+| Xuanzang: half farm, half trade | W | ORE ("as many as 50 percent … merchants"); a tourism page | QUOTED |
+| These are outsiders' words with prejudice in them | O | Hansen interview ("echoed this prejudice") | QUOTED |
+| The mailbag is "1,700 years old" | O | 313 to today | arithmetic |
+
+### N12 the mailbag
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| 1907, Aurel Stein, a watchtower about 90 km west of Dunhuang; letters on paper; eight, five nearly complete | F | UW; historyofinformation.com | QUOTED |
+| Sogdian language; one letter wrapped in brown silk inside a coarse cloth envelope addressed to Samarkand | F | a Substack essay (secondary); SI for the addressees in Samarkand | QUOTED, weak for the wrapping |
+| Lost or confiscated in transit | H | SI; UW | QUOTED |
+| Letter 2: Nanai-vandak, merchant in western China, writes to partners in Samarkand | W | SI | QUOTED |
+| The emperor fled Luoyang from famine; palace and city burnt; "Luoyang is no more" | W | Letter 2 as quoted (Substack; SI in summary) | QUOTED |
+| The agent sent four years before reported that the Indians and Sogdians there had died of starvation | W | SI | QUOTED |
+| Luoyang fell in 311; letter dated 312 or 313 | H | SI; UW (313–314) | QUOTED |
+| Last part is like a will: money on deposit at home; a boy to be cared for and married | W | SI ("last will and testament"); Substack for the boy | QUOTED |
+| Now in the British Library, London | F | SI (Or. 8212/95) | QUOTED |
+
+### N13 Miwnay
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Miwnay, abandoned in Dunhuang by her husband Nanai-dhat; no answer to her letters | W | SI; WP Miwnay | QUOTED |
+| To her mother: one after another refuses to take her home; she lives on the temple priest's charity | W | SI | QUOTED |
+| The temple is of the Sogdians' own religion | O | SI ("local Zoroastrian temple") | QUOTED |
+| "I obeyed your command and came to Dunhuang … the gods were angry with me"; "a dog's or a pig's wife" | W | UW (Sims-Williams's translation) | QUOTED; Tamil wording is our paraphrase |
+| Daughter Shayn's postscript: Farnkhund has run away; for his debts mother and daughter are servants of the Chinese | W | UW | QUOTED |
+| Goods named in the letters: musk, gold, silver, camphor, pepper, cloth; silk too | H | Substack list; a research blog (linen, woollen cloth, musk, gold, pepper, silver) | QUOTED, secondary |
+| Pepper then grew in India | O | standard | MEMORY |
+| Three things the bag shows | O | our summary | — |
+
+### N14 the network
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Towns named in the letters: Dunhuang, Jiuquan, Wuwei, Luoyang | F | SI | QUOTED |
+| Community head called *sabao*; office recognised by Chinese governments | F | ORE | QUOTED |
+| The word goes back to a Sogdian word for "caravan leader" | F | standard (*s'rtp'w*) | MEMORY |
+| One man was *sabao* of three communities | H | ORE (Yu Hong) | QUOTED |
+| Tomb found 2003 in Xi'an; bilingual epitaph over the door | F | Dien; WP | QUOTED |
+| Wirkak, from Kesh; grandfather a *sabao*; he was *sabao* of Liangzhou (= Wuwei) | F | Dien; SI for Wuwei = Liangzhou | QUOTED |
+| Died 579 aged "over 85"; wife a month later; three sons buried them the next year | F | Dien (85), WP (86) | QUOTED |
+| Carvings show a caravan with camels and fire-tending priests | O | standard descriptions of the sarcophagus | MEMORY |
+| "Forty years in office in China" | O | appointed 539 or before, died 579 (Dien) | arithmetic |
+
+### N15 what was sold
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Scale-fee register of the Gaochang kingdom, about 600; names of buyer and seller, the good | F | H-Turfan; H-99 | QUOTED |
+| Survives as paper shoe soles from the Astana graves | F | H-99 | QUOTED |
+| 37 transactions in a year; many weeks none; 41 of 48 names Sogdian; tax paid in Sasanian silver | F | H-99; H-Turfan | QUOTED |
+| Goods: aromatics, gold, silver, silk thread, ammonium chloride; once each turmeric and sugar | F | H-Turfan; H-99 | QUOTED |
+| No silk cloth (sold by length); no animals, no slaves | H | H-Turfan | QUOTED |
+| Contract of 639, Turfan market, in Sogdian: seller from Samarkand, buyer a Chinese monk, the girl Upach born in Turkestan, 120 drachms "very pure, minted in Persia" | W | Contract | QUOTED |
+| The buyer and his heirs may beat, bind, sell, pledge, give her | W | Contract | QUOTED |
+| "With the consent of Upach" | W | Contract | QUOTED |
+| Nothing is known of her afterwards | O | no source reports more | — |
+
+### N16 Samarkand at home
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Painting found in 1965 in the mound of old Samarkand; four walls | F | Yats | QUOTED |
+| An inscription names King Varkhuman; Chinese history names him too; hence mid-7th century | H | Yats (about 662) | QUOTED; "Chinese history names him" MEMORY |
+| An envoy's speech is written on a robe: from the lord of Chaganiyan to the king of Samarkand | W | Yats ("inscriptions naming officials and quoting their speeches"); the wording | MEMORY for the wording |
+| West wall: envoys; Chinese with silk; Turks with plaits; two men with feathers read as Koreans | H | standard descriptions | MEMORY |
+| North wall China (a lady in a boat, a hunt); south wall a procession with elephant, camels, horses; east wall India | H | standard descriptions (Compareti and others) | MEMORY |
+| Panjikent: wall paintings in many well-off houses | F | standard (Marshak) | MEMORY |
+| Rustam, Panchatantra tales, Aesop's fables among them | H | standard (Marshak) | MEMORY |
+
+### N17 Mount Mugh
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| 1932, shepherds; excavation the next year; a ruined castle; dozens of documents | F | NYU (97 documents), Lurje (about 80) | QUOTED; the film says "dozens" because the two counts differ |
+| Mostly Sogdian; also Chinese, Arabic, Old Turkic; archive of Dewashtich, last ruler of Panjikent | F | Lurje; NYU | QUOTED |
+| Marriage contract of 710, bride Chat, groom Ot-tegin (a Turkic name) | F | NYU; year 710 | QUOTED for the names, MEMORY for 710 |
+| Terms: wife "a lady possessing authority"; 30 dirhams if he takes another woman she dislikes; either may end it; dowry returned | W | NYU | QUOTED |
+| "Four hundred years after Miwnay" | O | 313 to 710 | arithmetic |
+| Samarkand fell to the Arab army in 712 | F | standard (Qutayba ibn Muslim) | MEMORY |
+| 722: Dewashtich went to the mountain castle, was defeated and killed | F | Lurje; NYU | QUOTED (his death MEMORY) |
+| Religion and language changed over the following centuries | H | EI | QUOTED |
+
+### N18 An Lushan
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Sogdians in China were also farmers, soldiers, metalworkers, a veterinarian | H | Hansen interview | QUOTED |
+| An Lushan: Turkic mother; Sogdian father, "at least by adoption" | H | WP | QUOTED |
+| Surname An points to Bukhara; Lushan = Sogdian *Rokhshan*, "light" | H | WP; New World Encyclopedia | QUOTED |
+| Young, he worked as a multilingual broker in a frontier market | W | Tang histories | MEMORY |
+| Three frontier commands | F | standard | MEMORY |
+| December 755 to 763; both capitals fell; the emperor fled; killed by his son (757) | F | WP | QUOTED |
+| Census above 50 million before, below 20 million after; mostly a loss of the state's power to count | E | standard figures (52.9 and 16.9 million) | MEMORY |
+| A killing in one city of people "with big noses" | W | WP mirror (Jicheng) | QUOTED |
+| A minister surnamed An asked to be renamed Li | F | WP mirror (An Chongzhang, 756) | QUOTED |
+
+### N19 the script
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Bugut inscription, about 581, for Turkic rulers in Mongolia, mainly in Sogdian | F | EI | QUOTED, single source |
+| Sogdian script from Aramaic; Uyghurs adopted it in the 8th century; then Mongolian; then Manchu; still written in Inner Mongolia | F | EI; WP Sogdian language | QUOTED |
+| Written right to left at first, later turned to vertical lines | F | standard | MEMORY |
+| At home mostly the Iranian fire religion; abroad Buddhists, Manichaeans, Christians; texts in Sogdian for all three | F | EI; WP | QUOTED |
+| Sogdians among the early translators of Buddhist texts into Chinese | F | standard (Kang Senghui and others) | MEMORY |
+| About 762 Sogdians converted the Uyghur ruler to Manichaeism | F | EI (762 or 763) | QUOTED |
+| Many Christian texts from Turfan are in Sogdian | F | WP | QUOTED |
+
+### N20 slip 2
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Merged by the 11th century into Persian- and Turkic-speaking peoples | H | EI | QUOTED |
+| Al-Biruni, about 1000, recorded their calendar and festivals | F | EI | QUOTED, single source |
+| Yaghnobi, in the Yaghnob valley on the upper Zarafshan, held to descend from Sogdian; *met* "day" from Sogdian *mēθ* | H | WP Yaghnobi | QUOTED |
+| About 12,000 speakers; moved to the plain in the 1970s, some returned later | E | WP Yaghnobi (12,000 in 2004) | QUOTED |
+| Samarkand to Chang'an about 4,500 km; five months at 30 km a day without rest | E | our estimate (road distance varies by route) | — |
+| "More than four hundred years" | O | 313 to 755 | arithmetic |
+
+### Doubts of part 2 (to appear in PUBLISH.md)
+1. **Letter wrapped in brown silk** and **the boy in the will**: from one secondary essay.
+2. **The list of goods in the letters** comes from secondary summaries that do not agree in every item.
+3. **Afrasiab and Panjikent paintings (N16)** are described from memory of the standard literature; the readings of the walls are disputed among scholars and the film marks them as readings.
+4. **Year 710 of the marriage contract**, **Samarkand 712**, **Dewashtich's death**, **An Lushan as a market broker**, **the census figures**, **the turn of the script to vertical**, **early Sogdian translators**: from memory.
+5. **An Lushan's parentage** is uncertain in the sources; the film says so.
+6. **Bugut inscription and al-Biruni**: one summary page of unknown authority (both are standard facts).
+7. **4,500 km and five months** are our own rough estimate.
+8. The slave contract is read in an English translation quoted on two web pages, not in de la Vaissière's book itself.
+

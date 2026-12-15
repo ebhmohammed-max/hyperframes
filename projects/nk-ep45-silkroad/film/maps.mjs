@@ -12,13 +12,16 @@ export const MP = { sea: "#0b1520", sea2: "#101d2b", land: "#39332a", land2: "#2
 
 // towns: key → [lon, lat, Tamil name]
 export const T = {
-  changan: [108.9, 34.3, "சாங்ஆன்"], lanzhou: [103.8, 36.06, ""], wuwei: [102.6, 37.9, ""], zhangye: [100.45, 38.93, ""], dunhuang: [94.66, 40.14, "துன்ஹுவாங்"],
+  changan: [108.9, 34.3, "சாங்ஆன்"], lanzhou: [103.8, 36.06, ""], wuwei: [102.6, 37.9, "வூவேய்"], zhangye: [100.45, 38.93, ""], dunhuang: [94.66, 40.14, "துன்ஹுவாங்"],
   hami: [93.5, 42.8, ""], turfan: [89.2, 42.95, "துர்ஃபான்"], kucha: [82.96, 41.72, "குச்சா"], aksu: [80.26, 41.17, ""], kashgar: [75.99, 39.47, "காஷ்கர்"],
   miran: [88.8, 39.2, ""], niya: [82.7, 37.1, ""], khotan: [79.92, 37.11, "கோட்டான்"], yarkand: [77.24, 38.41, ""],
-  fergana: [71.8, 40.4, "ஃபெர்கானா"], samarkand: [66.96, 39.65, "சமர்கண்ட்"], bukhara: [64.42, 39.77, ""], merv: [61.83, 37.66, "மெர்வ்"], balkh: [66.9, 36.76, "பாக்ட்ரியா"],
+  fergana: [71.8, 40.4, "ஃபெர்கானா"], samarkand: [66.96, 39.65, "சமர்கண்ட்"], bukhara: [64.42, 39.77, "புகாரா"], merv: [61.83, 37.66, "மெர்வ்"], balkh: [66.9, 36.76, "பாக்ட்ரியா"],
   nishapur: [58.8, 36.2, ""], rayy: [51.4, 35.6, ""], hamadan: [48.5, 34.8, ""], ctesiphon: [44.58, 33.09, ""], palmyra: [38.27, 34.55, "பால்மைரா"], antioch: [36.16, 36.2, "அந்தியோக்கியா"],
   rome: [12.5, 41.9, "ரோம்"], berlin: [13.4, 52.5, "பெர்லின்"], gulf: [47.8, 30.3, ""], taxila: [72.8, 33.75, ""], barygaza: [72.99, 21.7, "பரூச்"],
   muziris: [76.2, 10.2, "முசிறி"], coimbatore: [76.96, 11.0, "கோயம்புத்தூர்"], karur: [78.08, 10.96, "கரூர்"], pudukkottai: [78.82, 10.38, "புதுக்கோட்டை"], madurai: [78.12, 9.92, "மதுரை"],
+  // part 2 (the Sogdians)
+  panjikent: [67.61, 39.49, "பஞ்சிகெந்த்"], kesh: [66.83, 39.05, "கெஷ்"], luoyang: [112.45, 34.62, "லுவோயாங்"], jiuquan: [98.5, 39.73, "ஜியுச்சுவான்"],
+  mugh: [68.25, 39.42, "முக் மலை"], yaghnob: [68.9, 39.18, "யக்னோப்"], fanyang: [116.4, 39.9, ""], tower: [93.75, 40.35, ""],
   alexandria: [29.9, 31.2, ""], berenike: [35.47, 23.91, ""], ocelis: [43.4, 12.7, ""], ganges: [88.3, 22.2, ""], rinan: [107.6, 16.6, ""], kanyakumari: [77.54, 8.08, ""],
 };
 // routes: lists of town keys or [lon, lat] way points
@@ -40,6 +43,14 @@ export const R = {
   monsoon: ["ocelis", [48, 12.6], [58, 12.6], [68, 11.6], "muziris"],
   cape: ["muziris", [76.4, 8.6], [77.6, 7.6], [79.6, 8.6], [80.6, 11.5], [81.5, 15], [85.5, 19.5], "ganges"],
   east166: ["muziris", [76.4, 8.6], [77.6, 7.4], [81, 5.4], [90, 6], [96.2, 6.2], [99.6, 3.6], [103.2, 1.2], [105.3, 4.5], [109.8, 11.5], "rinan"],
+  // part 2
+  letter: ["tower", "hami", "turfan", "kucha", "aksu", "kashgar", [73.6, 39.9], "fergana", [69.3, 40.3], "samarkand"], // the way the mailbag should have gone
+  chain: ["dunhuang", "jiuquan", "zhangye", "wuwei", "lanzhou", "changan", [110.6, 34.5], "luoyang"],
+  s2c: ["samarkand", [69.3, 40.3], "fergana", [73.6, 39.9], "kashgar", "aksu", "kucha", "turfan", "hami", "dunhuang", "zhangye", "wuwei", "lanzhou", "changan"],
+  arab: ["merv", [63.2, 38.9], "bukhara", [65.8, 39.9], "samarkand"],
+  anlu: ["fanyang", [115.2, 37.6], [113.6, 35.4], "luoyang", [110.6, 34.5], "changan"],
+  script: ["samarkand", [72.5, 42.6], [80, 44.2], "turfan", [96, 46.2], [104, 47.3], [113, 45.6], [122.5, 43.2]],
+  dharma: [[85, 24.7], [80.5, 27.2], [76.6, 30.2], "taxila", [69.2, 34.6], "balkh", [71.0, 37.0], [74.6, 37.6], "yarkand", "khotan", "niya", [85.5, 38.1], "miran", "dunhuang", "zhangye", "wuwei", "lanzhou", "changan", [114, 35.6], [120.5, 37.2], [127, 37.5], [130.6, 35.2], [135.8, 34.7]],
   gangesIn: ["changan", [104, 31], [100, 26.5], [94.5, 26.2], [90, 25], "ganges"],
 };
 // deserts [lon, lat, rx°, ry°, turn°], ranges (lists of [lon, lat]), lakes [lon, lat, rx°, ry°]
@@ -56,6 +67,13 @@ const RANGES = [
   [[40.5, 43.4], [43.5, 42.8], [46.5, 41.8]], // Caucasus
   [[74.2, 16.5], [75.2, 13.5], [76.5, 11.3], [77.0, 9.2]], // Western Ghats
 ];
+// rivers (hand-placed lines, drawn only where a spec asks for them): Amu Darya, Syr Darya, Zarafshan, Ganges
+const RIVERS = {
+  amu: [[73.4, 37.2], [71.5, 37.9], [70.2, 37.6], [69.3, 37.1], [68.0, 37.2], [66.5, 37.4], [65.2, 38.0], [63.6, 39.1], [62.0, 40.3], [61.0, 41.4], [60.2, 42.5], [59.6, 43.6]],
+  syr: [[75.5, 41.4], [73.2, 41.0], [71.6, 40.75], [70.4, 40.45], [69.5, 40.3], [68.9, 41.0], [68.2, 42.3], [67.0, 43.7], [65.5, 44.8], [63.0, 45.6], [61.4, 46.0]],
+  zar: [[70.6, 39.42], [69.2, 39.42], [68.25, 39.45], [67.6, 39.52], [66.9, 39.74], [65.8, 40.0], [64.7, 39.85], [63.9, 39.5]],
+  ganga: [[78.2, 30.1], [78.1, 28.9], [80.3, 26.5], [81.9, 25.4], [83.0, 25.3], [85.1, 25.6], [87.2, 25.2], [88.0, 24.4], [88.4, 22.6]],
+};
 const LAKES = [[60.0, 45.0, 1.5, 1.9], [77.3, 42.45, 1.1, 0.3], [75.0, 46.3, 2.6, 0.5], [100.2, 36.9, 0.6, 0.35]];
 
 function rng(seed) { let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
@@ -143,6 +161,7 @@ export function mapSvg(spec) {
     }
     s += `<g opacity="0.8">${g}</g>`;
   }
+  for (const k of spec.rivers || []) { const d = spline(RIVERS[k].map(([lo, la]) => P(lo, la))); s += `<path d="${d}" fill="none" stroke="#3f7f9c" stroke-width="${Math.max(3, Math.min(7, px * 0.05)).toFixed(1)}" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>`; }
   s += `</g>`;
   if (spec.dim) s += `<rect width="1920" height="1080" fill="#05080c" opacity="0.35"/>`;
   // words of lands and peoples
@@ -162,6 +181,7 @@ export function mapSvg(spec) {
     const [x, y] = P(lo, la);
     if (kind === "x") s += `<g stroke="${MP.red}" stroke-width="7" stroke-linecap="round"><path d="M${x - 16} ${y - 16}L${x + 16} ${y + 16}M${x + 16} ${y - 16}L${x - 16} ${y + 16}"/></g>`;
     else if (kind === "coin") s += `<circle cx="${x}" cy="${y}" r="${a || 15}" fill="${MP.gold}" opacity="0.25"/><circle cx="${x}" cy="${y}" r="${(a || 15) * 0.55}" fill="${MP.gold}" stroke="#7a4f10" stroke-width="2"/>`;
+    else if (kind === "fire") s += `<circle cx="${x}" cy="${y}" r="${a || 40}" fill="${MP.red}" opacity="0.28" filter="url(#f-glow)"/><circle cx="${x}" cy="${y}" r="${(a || 40) * 0.42}" fill="none" stroke="${MP.red}" stroke-width="5"/>`;
     else if (kind === "ring") s += `<circle cx="${x}" cy="${y}" r="${a || 60}" fill="none" stroke="${MP.ink}" stroke-width="3" stroke-dasharray="6 9" opacity="0.8"/>`;
   }
   // towns
@@ -179,7 +199,7 @@ export function mapSvg(spec) {
 
 const NET = [["hexi", "lo"], ["north", "lo"], ["south", "lo"], ["west", "lo"], ["bactria", "lo"], ["india", "lo"]];
 const NETHI = NET.map(([n]) => [n, "hi"]);
-/** the maps of part 1 (clips N01–N10). Names stand only where the voice of that clip says them. */
+/** the maps of part 1 (clips N01–N10) and, from `sogd` on, of part 2 (N11–N20). Names stand only where the voice of that clip says them. */
 export const MAPS = {
   // the picture in everyone's head: one line from China to Rome
   myth: { win: [2, 124, 34], routes: [["myth", "myth"]], towns: [["changan", "t", { big: 1 }], ["rome", "t", { big: 1 }]] },
@@ -211,5 +231,33 @@ export const MAPS = {
   tamil: { win: [70.5, 85.5, 11.4], cy: 440, towns: [["muziris", "l", { big: 1 }], ["coimbatore", "t"], ["karur", "r"], ["pudukkottai", "r"], ["madurai", "b"]], marks: [["coin", 76.96, 11.0, 24], ["coin", 78.08, 10.96, 24], ["coin", 78.82, 10.38, 24], ["coin", 78.12, 9.92, 24], ["coin", 77.3, 10.6, 15], ["coin", 77.0, 10.65, 15], ["coin", 76.6, 9.6, 15], ["coin", 79.1, 11.6, 15]] },
   monsoon: { win: [26, 86, 17.5], routes: [["redsea", "sea"], ["monsoon", "sea", { arrow: 1 }]], towns: [["muziris", "r", { big: 1 }]], words: [["அரேபியா", 47, 21.5, 40, MP.dim, 0.3]] },
   seahub: { win: [14, 126, 21], routes: [["redsea", "sea"], ["monsoon", "sea"], ["cape", "sea"], ["india", "hi"], ["gangesIn", "dash"], ...NET], towns: [["muziris", "l", { big: 1, name: "தமிழகம்" }], ["changan", "r"]] },
+  // N10, last line: the hand-over to load 2 (the network, one town named)
+  sam: { win: [30, 112, 38.5], routes: NET, towns: [["samarkand", "t", { big: 1 }]] },
+  // ---- part 2 (N11–N20): the Sogdians ----
+  // N11: the valley between two rivers, then its towns, then the four directions
+  sogd: { win: [57, 77, 40.3], rivers: ["amu", "syr", "zar"], routes: [["west", "lo"]], words: [["சோக்தியானா", 66.4, 41.05, 54, MP.ink, 0.22], ["ஸராஃப்ஷான்", 69.9, 38.95, 32, "#8fc3d6", 0.1]] },
+  sogd2: { win: [57, 77, 40.3], rivers: ["amu", "syr", "zar"], routes: [["west", "lo"]], towns: [["samarkand", "t", { big: 1 }], ["bukhara", "b", { big: 1 }], ["panjikent", "b"]], words: [["ஸராஃப்ஷான்", 70.6, 38.95, 32, "#8fc3d6", 0.1]] },
+  four: { win: [30, 112, 38.5], routes: NET, towns: [["samarkand", "t", { big: 1 }]], words: [["பாரசீகம்", 52.5, 33, 46, MP.ink, 0.28], ["இந்தியா", 77.5, 29.6, 46, MP.ink, 0.28], ["சீனா", 102.5, 35.6, 46, MP.ink, 0.28], ["புல்வெளி", 67, 46.2, 46, MP.ink, 0.28]] },
+  // N12 / N13: the mailbag that never arrived
+  bag0: { win: [60, 118, 38.6], routes: [["hexi", "lo"], ["north", "lo"], ["south", "lo"], ["west", "lo"]], towns: [["dunhuang", "b", { big: 1 }]], marks: [["ring", 93.75, 40.35, 40]] },
+  bag1: { win: [60, 118, 38.6], routes: [["hexi", "lo"], ["letter", "dash"]], towns: [["dunhuang", "b"], ["samarkand", "b", { big: 1 }]], marks: [["x", 93.75, 40.35]] },
+  bag2: { win: [60, 118, 38.6], routes: [["chain", "lo"], ["letter", "dash"]], towns: [["dunhuang", "b"], ["samarkand", "b"], ["luoyang", "l", { big: 1 }]], marks: [["x", 93.75, 40.35], ["fire", 112.45, 34.62, 46]] },
+  // N14: the chain of settlements
+  chain: { win: [88, 117.5, 37.4], routes: [["chain", "hi"]], towns: [["dunhuang", "b"], ["jiuquan", "t"], ["wuwei", "r"], ["luoyang", "b"]] },
+  kesh: { win: [57, 77, 40.3], rivers: ["amu", "syr", "zar"], routes: [["west", "lo"]], towns: [["samarkand", "t"], ["kesh", "b", { big: 1 }]] },
+  wirkak: { win: [60, 118, 38.6], routes: [["s2c", "lo"]], towns: [["samarkand", "b"], ["wuwei", "t", { big: 1, name: "லியாங்ஜோவ்" }], ["changan", "b", { big: 1 }]] },
+  // N15: the market of Turfan
+  turfan2: { win: [70, 99.5, 39.8], routes: [["north", "lo"], ["south", "lo"], ["hexi", "lo"], ["west", "lo"]], towns: [["turfan", "r", { big: 1 }], ["dunhuang", "b"]], marks: [["ring", 89.2, 42.95, 56]] },
+  // N17: the mountain archive and the army from the west
+  mugh: { win: [62.5, 72.5, 39.55], rivers: ["amu", "zar"], towns: [["samarkand", "l"], ["panjikent", "t"], ["mugh", "b", { big: 1 }]] },
+  arab: { win: [56, 76, 39.8], rivers: ["amu", "zar"], routes: [["arab", "white", { arrow: 1 }]], towns: [["samarkand", "t", { big: 1 }]] },
+  // N18: the revolt
+  anlu: { win: [97, 123, 37.2], routes: [["hexi", "lo"], ["anlu", "white", { arrow: 1 }]], towns: [["changan", "l", { big: 1 }], ["luoyang", "b"]] },
+  // N19: the journey of an alphabet
+  script: { win: [54, 132, 42], routes: [["script", "hi", { arrow: 1 }]], towns: [["samarkand", "b", { big: 1 }]], words: [["உய்குர்", 89, 46.2, 44, MP.ink, 0.25], ["மங்கோலியா", 105, 49.6, 44, MP.ink, 0.25], ["மஞ்சு", 123.5, 46.4, 44, MP.ink, 0.25]] },
+  // N20: what is left; the journey's length; the next load
+  yaghnob: { win: [62.5, 72.5, 39.55], rivers: ["amu", "zar"], towns: [["samarkand", "t"], ["yaghnob", "b", { big: 1 }]], marks: [["ring", 68.9, 39.18, 46]] },
+  s2c: { win: [60, 118, 38.6], routes: [["s2c", "hi"]], towns: [["samarkand", "b", { big: 1 }], ["changan", "b", { big: 1 }]] },
+  dharma: { win: [60, 142, 31], rivers: ["ganga"], routes: [["dharma", "hi", { arrow: 1 }]], words: [["இந்தியா", 78.5, 21.5, 46, MP.ink, 0.28], ["சீனா", 110, 30.5, 46, MP.ink, 0.28], ["கொரியா", 127.5, 40.6, 34, MP.ink, 0.2], ["ஜப்பான்", 134.5, 31.6, 34, MP.ink, 0.2]], marks: [["coin", 85, 24.7, 20]] },
 };
 for (const [k, v] of Object.entries(MAPS)) v._name = k;

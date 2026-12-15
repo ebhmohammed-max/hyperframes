@@ -100,5 +100,107 @@
   "part": 1,
   "card": null,
   "ch": 1
+ },
+ {
+  "id": "N11",
+  "slug": "sogd",
+  "sec": "2",
+  "title": "வணிகர்கள்",
+  "stamp": "இந்தப் பாதையோட உண்மையான வியாபாரிகள் யார்?",
+  "part": 2,
+  "card": [
+   2
+  ],
+  "ch": 2
+ },
+ {
+  "id": "N12",
+  "slug": "mailbag",
+  "sec": "2",
+  "title": "",
+  "stamp": "",
+  "part": 2,
+  "card": null,
+  "ch": 2
+ },
+ {
+  "id": "N13",
+  "slug": "miwnay",
+  "sec": "2",
+  "title": "",
+  "stamp": "",
+  "part": 2,
+  "card": null,
+  "ch": 2
+ },
+ {
+  "id": "N14",
+  "slug": "sabao",
+  "sec": "2",
+  "title": "",
+  "stamp": "",
+  "part": 2,
+  "card": null,
+  "ch": 2
+ },
+ {
+  "id": "N15",
+  "slug": "upach",
+  "sec": "2",
+  "title": "",
+  "stamp": "",
+  "part": 2,
+  "card": null,
+  "ch": 2
+ },
+ {
+  "id": "N16",
+  "slug": "afrasiab",
+  "sec": "2",
+  "title": "",
+  "stamp": "",
+  "part": 2,
+  "card": null,
+  "ch": 2
+ },
+ {
+  "id": "N17",
+  "slug": "mugh",
+  "sec": "2",
+  "title": "",
+  "stamp": "",
+  "part": 2,
+  "card": null,
+  "ch": 2
+ },
+ {
+  "id": "N18",
+  "slug": "rokhshan",
+  "sec": "2",
+  "title": "",
+  "stamp": "",
+  "part": 2,
+  "card": null,
+  "ch": 2
+ },
+ {
+  "id": "N19",
+  "slug": "script",
+  "sec": "2",
+  "title": "",
+  "stamp": "",
+  "part": 2,
+  "card": null,
+  "ch": 2
+ },
+ {
+  "id": "N20",
+  "slug": "slip2",
+  "sec": "2",
+  "title": "",
+  "stamp": "",
+  "part": 2,
+  "card": null,
+  "ch": 2
  }
 ]

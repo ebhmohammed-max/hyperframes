@@ -11,6 +11,7 @@
 //   chips  { w: [words], at | ats: [i, …], … }   single words lifted out of the line, each in its own box
 //   dots, cols                                   counts at one scale (EP43; not used in this film)
 //   loads  { kk, rows: [[text, at] × 8], lit? }  NEW in EP45: the load list, eight numbered bales in two columns
+//   slip   { no, kk, rows: [[label, value, at] × 4] }  NEW in EP45: the consignment slip that closes a load
 //   road   { shown, walk?, pops?, notes?, line? } EP44: the road with its four milestones (film/road.mjs), the film's spine
 //   law2   { a: [year, [lines], [lines]], b: […], at: [i, j], same: i, foot: [[text, i], …] }   NEW: two sentences of law side by
 //          side, each on its own sheet under its year; the half that did not change is run over with a highlighter in both
@@ -31,7 +32,7 @@ import { seatPlate, bridgePlate, clockPlate, SEAT_CSS } from "./seat.mjs";
 
 export const K = { ink: "#f3ead2", dim: "rgba(243,234,210,0.62)", mint: "#f0a93b", blue: "#5ec4c9", red: "#e0614a", deep: "#0a0d12" }; // lamp-lit paper white, saffron silk (the accent), sea-lane teal, cinnabar red, night
 export const FULL = () => false; // no graphic of this film takes the pictures away from a line: they run on, darkened, under a plate
-const DIMS = new Set(["loads", "doc", "page", "quote", "pair", "term", "dots", "cols", "road", "law2", "world", "seat", "bridge", "clock"]), TRACK = { year: 3, chips: 5 };
+const DIMS = new Set(["loads", "slip", "doc", "page", "quote", "pair", "term", "dots", "cols", "road", "law2", "world", "seat", "bridge", "clock"]), TRACK = { year: 3, chips: 5 };
 
 export function buildFx({ cid, win, lead, D }) {
   let css = `    ${FONTS.sansTa}\n    ${FONTS.serifTa}\n    ${FONTS.oswald}
@@ -79,6 +80,14 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-chs { position: absolute; left: 0; top: 320px; width: 1920px; text-align: center; }
     .fx-ch { display: inline-block; margin: 0 16px; padding: 8px 36px 14px 36px; border: 3px solid ${K.ink}; background: rgba(10,13,18,0.88); box-shadow: 0 8px 30px rgba(0,0,0,0.6); font: 600 66px/1.4 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; opacity: 0; }
     .fx-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; }
+    .fx-slip { position: absolute; left: 960px; top: 168px; width: max-content; min-width: 1040px; max-width: 1560px; padding: 26px 64px 34px 64px; background: linear-gradient(175deg, #f3e8cc 0%, #e2d0a6 100%); border: 1px solid #b89b62; border-radius: 10px; box-shadow: 0 18px 60px rgba(0,0,0,0.75), inset 0 0 70px rgba(120,80,30,0.28); transform-origin: 50% 50%; opacity: 0; }
+    .fx-slh { display: flex; align-items: center; gap: 22px; padding-bottom: 14px; margin-bottom: 16px; border-bottom: 3px double #8c2f1f; }
+    .fx-slo { flex: none; width: 34px; height: 34px; border-radius: 50%; background: #10151c; box-shadow: inset 0 3px 6px rgba(0,0,0,0.8), 0 0 0 5px #c9b37e; }
+    .fx-sln { flex: none; width: 74px; height: 58px; border: 3px solid #8c2f1f; border-radius: 8px; display: flex; align-items: center; justify-content: center; font: 600 36px/1 "NK Oswald", sans-serif; color: #8c2f1f; }
+    .fx-slk { font: 600 34px/1.5 "NK Sans Tamil", sans-serif; letter-spacing: 0.04em; color: #8c2f1f; white-space: nowrap; }
+    .fx-slr { display: flex; align-items: baseline; gap: 28px; padding: 5px 0; border-bottom: 1px dashed rgba(90,60,30,0.45); opacity: 0; }
+    .fx-sll { flex: none; width: 330px; font: 600 30px/1.5 "NK Sans Tamil", sans-serif; color: #6b4a2a; white-space: nowrap; }
+    .fx-slv { font: 700 52px/1.5 "NK Serif Tamil", serif; color: #2a1c12; white-space: nowrap; }
     .fx-page.news { padding-top: 22px; border-top: 7px double #2a1c12; background: linear-gradient(178deg, #efe9d6 0%, #ded3b4 100%); }
     .fx-page.news .fx-pgk { color: #2a1c12; border-bottom: 1.5px solid #2a1c12; letter-spacing: 0.06em; }
     .fx-hl { background-image: linear-gradient(transparent 52%, rgba(238,190,40,0.85) 52%, rgba(238,190,40,0.85) 94%, transparent 94%); background-repeat: no-repeat; background-size: 0% 100%; padding: 0 4px; }
@@ -168,6 +177,16 @@ ${p.rows.map(([t, , cls = ""], k) => `        <div id="${id}-w${k}" class="fx-ro
         js += fin(`#${id}-k`, a0 + 0.15) + `      tl.fromTo("#${id}-r", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, ${r(a0 + 0.25)});\n` +
           p.rows.map((_, k) => fin(`#${id}-w${k}`, T[k], "x: -24|x: 0")).join("") + (p.foot ? fin(`#${id}-f`, Math.min(a1 - 0.9, T.at(-1) + 0.5)) : "") + fout(`#${id}-d`, a1);
         snd("click-soft", T[0], 0.12);
+      } else if (kind === "slip") { // NEW in EP45: the consignment slip that closes a load. A paper tag with a punched hole: its number, then four rows (label, value), each written as the voice says it
+        if (p.rows.length !== 4) throw new Error(`${cid} line ${w.q}: a slip has four rows`);
+        const mx = Math.max(...p.rows.map(([, v]) => tw(v, true))), fs = Math.min(56, Math.floor(900 / (0.92 * mx))); if (fs < 36) throw new Error(`${cid} line ${w.q}: a slip value would be set at ${fs} px (shorten it)`);
+        const T = p.rows.map(([, , i], k) => at(i, 0.5 + k * 0.25));
+        blk(id, a0, a1, `      <div id="${id}-g" class="fx-slip"><div class="fx-slh"><span class="fx-slo"></span><span class="fx-sln">${p.no}</span><span class="fx-slk">${esc(p.kk)}</span></div>
+${p.rows.map(([l, v], k) => `        <div id="${id}-w${k}" class="fx-slr"><span class="fx-sll">${esc(l)}</span><span class="fx-slv" style="font-size: ${fs}px">${esc(v)}</span></div>`).join("\n")}
+      </div>`, 2);
+        js += `      tl.fromTo("#${id}-g", { opacity: 0, xPercent: -50, y: 70, rotation: -3 }, { opacity: 1, xPercent: -50, y: 0, rotation: 0.6, duration: 0.6, ease: "power3.out" }, ${r(a0 + 0.1)});\n` +
+          p.rows.map((_, k) => fin(`#${id}-w${k}`, T[k], "x: -18|x: 0", 0.35)).join("") + `      tl.to("#${id}-g", { opacity: 0, y: -30, duration: 0.3, ease: "power2.in" }, ${r(a1 - 0.32)});\n`;
+        snd("whoosh-short", a0 + 0.1, 0.07); T.forEach((t) => snd("click-soft", t, 0.1));
       } else if (kind === "page") {
         if (p.rows.length > 6) throw new Error(`${cid} line ${w.q}: more than 6 rows on a page`);
         const mx = Math.max(...p.rows.map(([t]) => tw(t, true))), fs = Math.min(58, Math.floor(1020 / (0.9 * mx))), ptop = Math.max(140, Math.round(452 - (134 + p.rows.length * fs * 1.5) / 2)); if (fs < 34) throw new Error(`${cid} line ${w.q}: a page row would be set at ${fs} px (break it in two)`);
