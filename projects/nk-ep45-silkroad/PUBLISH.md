@@ -86,3 +86,17 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
 2. Part 1 was checked as still frames of each clip and of the joined file, and by loudness measurement. Nobody has
    watched it running or listened to it.
 
+## 8. Found while composing part 3 (N20–N28)
+
+1. **N25, about 37–60 s: line times set by hand.** The automatic timing had slid by one or two sentences there (the
+   captions and plates would have run ahead of the voice). The new times come from the pauses in the recording, not
+   from listening (`script/align_manual.json`). Watch N25 from "ஆன் ஷிகாவ்" to "நடுவுல வாழ்ந்தவங்க" with the sound on:
+   the three names பார்த்தியர், குஷாணர், சோக்தியர் must appear as they are said.
+2. Generated pictures of part 3 to look at: `kucha` (the white stupa has a later, Tibetan look); `workshop` (the
+   unfinished figure is seen from behind, as asked; the head is finished more than a roughed-out block would be);
+   `woodblock` (the block's signs are not real characters); `storm` (a generic early ship; stands for Faxian's voyage).
+3. Reproduction 093 (N28): Aurel Stein's photograph of the Dunhuang cave with the manuscript bundles, 1907 (published
+   1912 and 1921; Stein died in 1943). Low resolution; the page it came from was not recorded. Source file on Drive:
+   `EP45_work_093_dunhuang_cave_1907.jpg`.
+4. Part 3 has no reproduction of the things it talks most about: Kanishka's Buddha coin, a Gandhara Buddha, the
+   Bamiyan figures before 2001, the Diamond Sutra, the Nara Buddha. Generated places stand in for them.

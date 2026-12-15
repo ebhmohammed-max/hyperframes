@@ -77,7 +77,7 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-ye { font: 700 58px/1 "NK Sans Tamil", sans-serif; letter-spacing: 0; color: ${K.ink}; padding-right: 22px; }
     .fx-yb { margin: 4px 0 0 auto; width: 100%; height: 5px; background: ${K.mint}; transform-origin: 100% 50%; }
     .fx-ys { margin-top: 8px; font: 600 36px/1.4 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; text-shadow: 0 0 6px rgba(0,0,0,0.95), 0 2px 14px rgba(0,0,0,0.9); }
-    .fx-chs { position: absolute; left: 0; top: 320px; width: 1920px; text-align: center; }
+    .fx-chs { position: absolute; left: 130px; top: 320px; width: 1660px; text-align: center; }
     .fx-ch { display: inline-block; margin: 0 16px; padding: 8px 36px 14px 36px; border: 3px solid ${K.ink}; background: rgba(10,13,18,0.88); box-shadow: 0 8px 30px rgba(0,0,0,0.6); font: 600 66px/1.4 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; opacity: 0; }
     .fx-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; }
     .fx-slip { position: absolute; left: 960px; top: 168px; width: max-content; min-width: 1040px; max-width: 1560px; padding: 26px 64px 34px 64px; background: linear-gradient(175deg, #f3e8cc 0%, #e2d0a6 100%); border: 1px solid #b89b62; border-radius: 10px; box-shadow: 0 18px 60px rgba(0,0,0,0.75), inset 0 0 70px rgba(120,80,30,0.28); transform-origin: 50% 50%; opacity: 0; }

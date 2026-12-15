@@ -56,6 +56,7 @@ def peaks(e, lo, hi, hop, thr):
     return len(out)
 
 res, report = {}, []
+MANUAL = json.load(open("script/align_manual.json")) if os.path.exists("script/align_manual.json") else {}
 if os.path.exists("narration/align.json"): res = json.load(open("narration/align.json"))
 for cid in only:
     L = [l for l in lines if l["clip"] == cid]
@@ -119,6 +120,12 @@ for cid in only:
         out.append({"q": q, "a0": round(a0, 3), "a1": round(a1, 3), "sps": round(sps, 2),
                     "ph": [[round(a, 3), round(b, 3)] for a, b in segt[k:j]],
                     "un": [[round(segt[cuts[i][0]][0], 3), round(segt[cuts[i][1] - 1][1], 3)] for i in idx]})
+    # manual line/sentence times (script/align_manual.json): used where the estimate went wrong and the pauses were read by hand
+    for q, un in [(k, v) for k, v in MANUAL.get(cid, {}).items()]:
+        o = out[int(q)]; assert len(un) == len(o["un"]), f"{cid} q{q}: {len(un)} manual units, the line has {len(o['un'])}"
+        o["un"] = un; o["a0"], o["a1"] = un[0][0], un[-1][1]
+        o["ph"] = [[round(a, 3), round(b, 3)] for a, b in segt if a >= o["a0"] - 0.05 and b <= o["a1"] + 0.05] or [[o["a0"], o["a1"]]]
+        o["sps"] = round(syl(L[int(q)]["say"]) / max(0.2, sum(b - a for a, b in o["ph"])), 2); o["manual"] = True
     med = float(np.median([o["sps"] for o in out]))
     for o, l in zip(out, L):
         flag = "" if 0.68 * med <= o["sps"] <= 1.42 * med else "  <<< check"
