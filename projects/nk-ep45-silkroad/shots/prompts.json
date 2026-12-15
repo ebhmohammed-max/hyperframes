@@ -1267,5 +1267,105 @@
   "file": "EP45_119_N39q08_m_khotan2.jpg",
   "map": "khotan2",
   "prompt": "MAP, drawn in code: film/maps.mjs, khotan2"
+ },
+ {
+  "n": 120,
+  "clip": "N41",
+  "q": 0,
+  "k": 0,
+  "name": "vat",
+  "look": "G",
+  "file": "EP45_120_N41q00_vat.jpg",
+  "prompt": "A papermaker's workshop in an old Asian town: a large wooden vat of milky pulp, a fine bamboo screen mould resting on its rim with a wet sheet on it, stacks of pressed sheets under a stone weight, more sheets drying on a sunlit mud wall, one worker seen from behind and far, soft morning light through a doorway. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 121,
+  "clip": "N42",
+  "q": 0,
+  "k": 0,
+  "name": "cailun",
+  "look": "G",
+  "file": "EP45_121_N42q00_cailun.jpg",
+  "prompt": "The yard of an imperial workshop in Han-dynasty China: heaps of old rags, tree bark, hemp waste and worn fishing nets beside stone mortars and soaking pits, steam from a boiling cauldron, tiled workshop roofs behind, three small workers in plain robes seen from behind, grey winter light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 122,
+  "clip": "N43",
+  "q": 1,
+  "k": 0,
+  "name": "slips",
+  "look": "G",
+  "file": "EP45_122_N43q01_slips.jpg",
+  "prompt": "The archive room of an ancient Chinese government office: wooden shelves loaded with hundreds of rolled bundles of narrow bamboo and wooden slips tied with cord, a low writing table with brush, ink stone and a small knife, a handcart piled with more bundles in the doorway, no writing legible, dusty window light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 123,
+  "clip": "N44",
+  "q": 4,
+  "k": 0,
+  "name": "ragmill",
+  "look": "G",
+  "file": "EP45_123_N44q04_ragmill.jpg",
+  "prompt": "A papermaking mill beside an irrigation canal in a medieval Central Asian city: a wooden water wheel driving heavy wooden hammers that pound wet rags in stone troughs, heaps of old linen and cotton cloth, sheets drying on lines, mud-brick walls and a turquoise dome far behind, two workers seen from behind, bright dry light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 124,
+  "clip": "N45",
+  "q": 0,
+  "k": 0,
+  "name": "baghdad",
+  "look": "G",
+  "file": "EP45_124_N45q00_baghdad.jpg",
+  "prompt": "A great round walled city on a flat plain beside a wide river seen from far away at dawn: concentric mud-brick walls, four gates, a green dome at the centre, boats and a bridge of boats on the river, palm groves, haze, no people close. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 125,
+  "clip": "N45",
+  "q": 3,
+  "k": 0,
+  "name": "stationers",
+  "look": "G",
+  "file": "EP45_125_N45q03_stationers.jpg",
+  "prompt": "A covered market street in ninth-century Baghdad lined with stationers' and booksellers' stalls: stacks of blank paper sheets, bound books with leather covers on shelves, reed pens and ink pots, shafts of light from roof openings, a few small figures in robes and turbans seen from behind, no writing legible. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 126,
+  "clip": "N46",
+  "q": 5,
+  "k": 0,
+  "name": "palmleaf",
+  "look": "G",
+  "file": "EP45_126_N46q05_palmleaf.jpg",
+  "prompt": "A bundle of long narrow palm-leaf manuscript strips between two wooden boards threaded on a cord, lying open on a woven mat beside an iron stylus and a small brass oil lamp, the incised lines too fine to read, a stone-pillared hall in soft darkness behind, warm lamp light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 127,
+  "clip": "N47",
+  "q": 6,
+  "k": 0,
+  "name": "gwalior",
+  "look": "G",
+  "file": "EP45_127_N47q06_gwalior.jpg",
+  "prompt": "A small plain temple cut out of a single sandstone rock beside a steep path climbing to a great hill fort in central India, a low doorway and a short carved tower, the fort walls high above on the cliff, dry scrub, one small figure seen from behind on the path, late afternoon light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 128,
+  "clip": "N48",
+  "q": 6,
+  "k": 0,
+  "name": "rods",
+  "look": "G",
+  "file": "EP45_128_N48q06_rods.jpg",
+  "prompt": "A low wooden counting board in an office of Tang-dynasty China covered with rows of short thin bamboo counting rods laid in vertical and horizontal groups with empty gaps between some groups, a heap of spare rods in a lacquer box, the sleeve of a seated official seen from behind at the edge, calm window light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 129,
+  "clip": "N49",
+  "q": 6,
+  "k": 0,
+  "name": "counting",
+  "look": "G",
+  "file": "EP45_129_N49q06_counting.jpg",
+  "prompt": "The counting room of a merchant's warehouse in a medieval Mediterranean harbour town: a heavy table with paper ledgers, a sand tray, an ink pot and stacked coins, bales and jars along the wall, through an arched window a harbour with lateen-sailed ships, one merchant seen from behind, nothing written legible, late light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
  }
 ]

@@ -1,6 +1,6 @@
 # EP45 பட்டுப் பாதை: shot list
 
-119 pictures so far: 40 generated pictures of places and things, 67 route maps drawn in code and 12 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
+129 pictures so far: 50 generated pictures of places and things, 67 route maps drawn in code and 12 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
 
 Rules: **no generated face of a real person**; **no writing in any generated picture**; **the maps carry no political borders**.
 
@@ -497,3 +497,60 @@ MAP, drawn in code: film/maps.mjs, duhuan
 
 **119** `EP45_119_N39q08_m_khotan2.jpg` [M] (N39 q08: “1006-ல கரகானியர் கோட்டானைப் பிடிச்சாங்க. ஏறக்குறைய ஆயிரம் வருஷம் பௌத்த நாடா இருந்த சோலை. போன சுமையோட கோட்டைகள்ல ஒண்ணு அப்படி முடிஞ்சுது.”)  
 MAP, drawn in code: film/maps.mjs, khotan2
+
+
+## N41
+
+**120** `EP45_120_N41q00_vat.jpg` [G] (N41 q00: “அஞ்சாவது சுமை: காகிதமும் எண்களும். ஒரு வார்த்தையில இருந்து ஆரம்பிக்கலாம்: காகிதம். இது தமிழ் வேர்ச்சொல் இல்ல.”)  
+A papermaker's workshop in an old Asian town: a large wooden vat of milky pulp, a fine bamboo screen mould resting on its rim with a wet sheet on it, stacks of pressed sheets under a stone weight, more sheets drying on a sunlit mud wall, one worker seen from behind and far, soft morning light through a doorway. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N42
+
+**121** `EP45_121_N42q00_cailun.jpg` [G] (N42 q00: “கி.பி. 105. சீனாவோட ஹான் அரசவை. அரச பட்டறைகளோட பொறுப்பாளர் சாய் லுன் பேரரசருக்கு ஒரு அறிக்கை கொடுக்கறார்.”)  
+The yard of an imperial workshop in Han-dynasty China: heaps of old rags, tree bark, hemp waste and worn fishing nets beside stone mortars and soaking pits, steam from a boiling cauldron, tiled workshop roofs behind, three small workers in plain robes seen from behind, grey winter light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N43
+
+**122** `EP45_122_N43q01_slips.jpg` [G] (N43 q01: “ஹான் அரசோட ஆவணங்கள் மூங்கில், மரச் சீவல்கள்ல. ஒரு சீவல் ஏறக்குறைய இருபத்தி மூணு சென்டிமீட்டர் நீளம்; அதுல ஒரே ஒரு வரி. பத்து வரி எழுத பத்து சீவல். சீவல்களைக் கயிறால கட்டிச் சுருட்டினா ஒரு நூல்.”)  
+The archive room of an ancient Chinese government office: wooden shelves loaded with hundreds of rolled bundles of narrow bamboo and wooden slips tied with cord, a low writing table with brush, ink stone and a small knife, a handcart piled with more bundles in the doorway, no writing legible, dusty window light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N44
+
+**123** `EP45_123_N44q04_ragmill.jpg` [G] (N44 q04: “மூணு: செய்முறையே வேற. சீனக் காகிதம் பெரும்பாலும் மரப்பட்டை நார்ல இருந்து. சமர்கண்ட், பாக்தாத் காகிதம் பழைய கந்தல் துணியில இருந்து.”)  
+A papermaking mill beside an irrigation canal in a medieval Central Asian city: a wooden water wheel driving heavy wooden hammers that pound wet rags in stone troughs, heaps of old linen and cotton cloth, sheets drying on lines, mud-brick walls and a turquoise dome far behind, two workers seen from behind, bright dry light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N45
+
+**124** `EP45_124_N45q00_baghdad.jpg` [G] (N45 q00: “சமர்கண்ட்ல இருந்து அடுத்த நிறுத்தம் பாக்தாத். கி.பி. 794, 795 வாக்குல அங்க காகிதப் பட்டறைகள் ஆரம்பிச்சுதுன்னு பிந்தின வரலாற்றாசிரியர்கள் சொல்றாங்க. கலீஃபா ஹாரூன் அல்-ரஷீத் காலம்.”)  
+A great round walled city on a flat plain beside a wide river seen from far away at dawn: concentric mud-brick walls, four gates, a green dome at the centre, boats and a bridge of boats on the river, palm groves, haze, no people close. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**125** `EP45_125_N45q03_stationers.jpg` [G] (N45 q03: “நூறு வருஷத்துக்குள்ள பாக்தாத்ல ஒரு தெரு முழுக்கக் காகிதக் கடைகள், நூல் கடைகள். கி.பி. 891 வாக்குல எழுதின ஒரு புவியியலாளர் அங்க நூத்துக்கு மேல கடைகளை எண்ணறார்.”)  
+A covered market street in ninth-century Baghdad lined with stationers' and booksellers' stalls: stacks of blank paper sheets, bound books with leather covers on shelves, reed pens and ink pots, shafts of light from roof openings, a few small figures in robes and turbans seen from behind, no writing legible. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N46
+
+**126** `EP45_126_N46q05_palmleaf.jpg` [G] (N46 q05: “தமிழ் நிலம்? இங்க பனை ஓலை பத்தொம்பதாம் நூற்றாண்டு வரைக்கும் நின்னுச்சு. உ. வே. சாமிநாதையர் சங்க இலக்கியத்தைத் தேடி ஊர் ஊரா போனப்போ அவருக்குக் கிடைச்சது ஓலைச் சுவடிகள்தான்.”)  
+A bundle of long narrow palm-leaf manuscript strips between two wooden boards threaded on a cord, lying open on a woven mat beside an iron stylus and a small brass oil lamp, the incised lines too fine to read, a stone-pillared hall in soft darkness behind, warm lamp light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N47
+
+**127** `EP45_127_N47q06_gwalior.jpg` [G] (N47 q06: “இந்தியாவுக்குள்ள: குவாலியர்ல ஒரு சின்னக் கோயில்; கி.பி. 876. ஒரு பூந்தோட்டத்துக்குக் கொடுத்த நிலம்: நீளம் 270 முழம். அந்த எண்ணுல இன்னைக்கு நாம எழுதற அதே சின்ன வட்டம்.”)  
+A small plain temple cut out of a single sandstone rock beside a steep path climbing to a great hill fort in central India, a low doorway and a short carved tower, the fort walls high above on the cliff, dry scrub, one small figure seen from behind on the path, late afternoon light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N48
+
+**128** `EP45_128_N48q06_rods.jpg` [G] (N48 q06: “சீனா அதை ஏத்துக்கிச்சா? இல்ல. சீனக் கணக்கர்கள்கிட்ட ஏற்கனவே ஒரு முறை இருந்துச்சு: குச்சிகள். பலகையில குச்சிகளை அடுக்கிக் கணக்கு போடுவாங்க. அதுலயும் இடத்தால மதிப்பு. அது நல்லாவே வேலை செஞ்சுது.”)  
+A low wooden counting board in an office of Tang-dynasty China covered with rows of short thin bamboo counting rods laid in vertical and horizontal groups with empty gaps between some groups, a heap of spare rods in a lacquer box, the sleeve of a seated official seen from behind at the edge, calm window light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N49
+
+**129** `EP45_129_N49q06_counting.jpg` [G] (N49 q06: “கி.பி. 1202. இத்தாலியோட பிசா நகரத்து லியோனார்டோ; இன்னைக்கு ஃபிபொனாச்சின்னு தெரிஞ்சவர். அவன் அப்பா வட ஆப்பிரிக்காவுல பெஜாயா துறைமுகத்துல சுங்க எழுத்தர். அங்கதான் அவன் இந்தக் கணக்கைக் கத்துக்கிட்டான். அவன் நூலோட முதல் வரி: இந்தியர்களோட ஒம்பது குறிகள் இவை. இதோட ஸெஃபிரும்ங்கற குறியையும் சேர்த்தா எந்த எண்ணையும் எழுதலாம்.”)  
+The counting room of a merchant's warehouse in a medieval Mediterranean harbour town: a heavy table with paper ledgers, a sand tray, an ink pot and stacked coins, bales and jars along the wall, through an arched window a harbour with lateen-sailed ships, one merchant seen from behind, nothing written legible, late light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
