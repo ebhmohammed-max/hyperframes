@@ -19,7 +19,7 @@ const css = `    ${FONTS.serifTa}
     #t-pic { position: absolute; inset: 0; overflow: hidden; }
     .t-img { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; }
     #t-i2, #t-i3 { opacity: 0; }
-    #t-sh { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: radial-gradient(ellipse at 50% 50%, rgba(10,13,18,0.97) 0%, rgba(10,13,18,0.965) 55%, rgba(10,13,18,0.95) 100%); opacity: 0; }
+    #t-sh { position: absolute; left: 0; top: 104px; width: 1920px; height: 872px; background: radial-gradient(ellipse at 50% 50%, rgba(16,21,28,1) 0%, rgba(12,16,22,1) 55%, rgba(10,13,18,1) 100%); opacity: 0; }
     .t-bar { position: absolute; left: 0; width: 1920px; height: 104px; background: #000; z-index: 60; }
     #t-bar-t { top: 0; } #t-bar-b { bottom: 0; }
     #t-pg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }

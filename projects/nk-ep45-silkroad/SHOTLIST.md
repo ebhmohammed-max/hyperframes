@@ -1,6 +1,6 @@
 # EP45 பட்டுப் பாதை: shot list
 
-93 pictures so far: 30 generated pictures of places and things, 52 route maps drawn in code and 11 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
+95 pictures so far: 32 generated pictures of places and things, 52 route maps drawn in code and 11 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
 
 Rules: **no generated face of a real person**; **no writing in any generated picture**; **the maps carry no political borders**.
 
@@ -386,3 +386,12 @@ REPRODUCTION, not generated. Find: A Sogdian document from the Mount Mugh archiv
 
 **093** `EP45_093_N28q02_w_cave.jpg` [W] (N28 q02: “1907-ல ஆரல் ஸ்டைன் அங்க வந்தார்; போன சுமையில கடிதப் பையைக் கண்டுபிடிச்ச அதே ஆள், அதே வருஷம். ஆயிரக்கணக்கான ஏடுகளை வாங்கி லண்டனுக்குக் கொண்டு போனார். சீனாவுல பலர் அவரைத் திருடன்னுதான் சொல்றாங்க.”)  
 REPRODUCTION, not generated. Find: Cave temple at the Thousand Buddhas, Dunhuang, with bundles of manuscripts brought out of the walled-up chamber. Photograph of Aurel Stein's expedition, 1907 (published 1912 and 1921)
+
+
+## N29
+
+**094** `EP45_094_N29q01_strait.jpg` [G] (N29 q01: “ஆறாம் நூற்றாண்டுல பேக்ஜே அரசன் கடலுக்கு அப்பால ஜப்பான் அரசவைக்கு ஒரு பரிசு அனுப்பினான்: ஒரு புத்தர் சிலை; சில சூத்திரங்கள்; ஒரு கடிதம். ஜப்பானோட அரசு வரலாறு சொல்ற வருஷம் கி.பி. 552; வேற ஜப்பானிய நூல்கள் 538-னு சொல்லுது.”)  
+A small wooden sailing ship of the sixth century with a single mat sail crossing a grey sea strait toward a far wooded coast with low mountains, seen from high above and far away, overcast morning light, calm swell. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**095** `EP45_095_N29q03_nara.jpg` [G] (N29 q03: “இருநூறு வருஷம் கழிச்சு, ஜப்பான் தலைநகர் நாராவுல பேரரசர் ஒரு வெண்கலப் புத்தர் சிலையைச் செய்ய வச்சார். உயரம் ஏறக்குறைய பதினஞ்சு மீட்டர்.”)  
+The great timber hall of an eighth-century Buddhist temple in Japan seen from far across a wide gravel court, tiled hipped roof, rows of very small robed monks standing in the court seen from behind, banners on tall poles without any symbols, morning haze. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges

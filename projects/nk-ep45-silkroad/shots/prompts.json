@@ -991,5 +991,25 @@
   "file": "EP45_093_N28q02_w_cave.jpg",
   "work": "Cave temple at the Thousand Buddhas, Dunhuang, with bundles of manuscripts brought out of the walled-up chamber. Photograph of Aurel Stein's expedition, 1907 (published 1912 and 1921)",
   "prompt": "REPRODUCTION, not generated. Find: Cave temple at the Thousand Buddhas, Dunhuang, with bundles of manuscripts brought out of the walled-up chamber. Photograph of Aurel Stein's expedition, 1907 (published 1912 and 1921)"
+ },
+ {
+  "n": 94,
+  "clip": "N29",
+  "q": 1,
+  "k": 0,
+  "name": "strait",
+  "look": "G",
+  "file": "EP45_094_N29q01_strait.jpg",
+  "prompt": "A small wooden sailing ship of the sixth century with a single mat sail crossing a grey sea strait toward a far wooded coast with low mountains, seen from high above and far away, overcast morning light, calm swell. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 95,
+  "clip": "N29",
+  "q": 3,
+  "k": 0,
+  "name": "nara",
+  "look": "G",
+  "file": "EP45_095_N29q03_nara.jpg",
+  "prompt": "The great timber hall of an eighth-century Buddhist temple in Japan seen from far across a wide gravel court, tiled hipped roof, rows of very small robed monks standing in the court seen from behind, banners on tall poles without any symbols, morning haze. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
  }
 ]
