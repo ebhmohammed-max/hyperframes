@@ -5,48 +5,58 @@ the Silk Road | Extra Long Historical Documentary", "120+ Minutes".
 Form, types, the plan of the eight parts: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Line by line and doubts:
 `FACT_SHEET.md`. Pictures: `SHOTLIST.md`. Before publishing: `PUBLISH.md`.
 
-## Where it stands (15 Dec 2026): IN PROGRESS — part 1 of 8
+## Where it stands (15 Dec 2026): IN PROGRESS — part 1 of 8 is being rendered; the film is NOT finished
 
 | Part | Clips | Script | Fact sheet | Narration | Pictures | Rendered | On Drive |
 |---|---|---|---|---|---|---|---|
-| 1 the name | N01–N10 | written | written | **N01–N09 recorded; N10 not** | 36 (10 generated, 22 maps, 4 reproductions) | N01–N09 started; see below | sources only |
-| 2 the merchants | N11–N20 | no | no | no | no | no | no |
-| 3 one religion | N21–N30 | no | no | no | no | no | no |
+| 1 the name | N01–N10 | written | written | **N01–N09 recorded; N10 not** | 39 rows (12 generated of which 2 not yet made, 23 maps, 4 reproductions) | N01, N03, N05 rendered and looked at; N06–N09, N02, title, N04 in the queue; N10 not | sources only |
+| 2 the merchants | N11–N20 | written | written | no | rows written (8 pictures to generate, 17 maps made); reproductions found, not looked at; none for N16 yet | no | no |
+| 3 one religion | N21–N30 | written | written | no | rows written (10 pictures to generate, 12 maps made); reproductions not searched | no | no |
 | 4 many beliefs | N31–N40 | no | no | no | no | no | no |
 | 5 paper and numbers | N41–N50 | no | no | no | no | no | no |
 | 6 crops and tools | N51–N60 | no | no | no | no | no | no |
 | 7 an empire and a disease | N61–N70 | no | no | no | no | no | no |
 | 8 the sea, closing | N71–N79, END | no | no | no | no | no | no |
 
+Script so far: 30 clips, 250 lines, 43,890 spoken characters, about 47.5 minutes of voice (`node script/build.mjs`).
 Recorded so far: 858 s of voice (N01–N09), 66 lines, `script/align.py`: none flagged. **Nobody has listened to it.**
-The spoken text of N01–N09 is frozen. N10 (the lawsuit of about 670, the "trickle", slip 1) is written, not recorded.
+The spoken text of N01–N09 is frozen. N10 is written and has its plates (`script/fx_table.mjs`), but is not recorded:
+the tool allows ten recordings in one turn of work and refused the tenth clip twice.
+
+Rendered clips looked at (twelve frames each) and measured: N01 (−16.5 LUFS, peak −1.5 dBFS), N03, N05 (−16.4, −1.5).
+N04 was rendered before the mark for "writing of the time" got its own shape and is rendered again. Renders live in
+`out/renders/` (not in Git) and are lost if the machine is wiped; the recordings and generated pictures are on Drive.
 
 ## What exists
 
-- **Script:** `script/ch01.mjs` (N01–N10), `script/script.mjs` (title, marks, the eight loads), `script/fx_table.mjs`
-  (plates of N01–N09), `SCRIPT_TA.md`.
-- **Maps in code:** `film/maps.mjs` (22 map specifications: towns, routes, deserts, ranges; no political borders),
-  `film/land.json` (coastlines, made by `tools/landgen.mjs` from the public `world-atlas` land outline),
-  `tools/mapgen.mjs` (renders the maps to stills; **measures every name against the safe zone and reports any that the
-  bars, the caption band or the camera drift could cut**).
-- **Film code changed for this film:** `film/gen.mjs` (load card with eight bales; look `M` for maps, shown with a slow
-  drift and never cut closer), `film/fx.mjs` (new colours; year plate with a Tamil era word; number cards may stand at
-  the right; new plate `loads`), `shots/expand.py` (look `M`), `tools/stills.py`.
-- **Pictures:** `shots/shots.txt` (36 rows), `shots/works.tsv` (4 reproductions with source and the reason each is
-  thought free to use). Ten pictures were generated in one turn.
-- **Stills of every plate of N01–N09** were made twice and looked at; the faults found (names cut at the frame edge,
-  cards over map names, an unreadable year plate, the Tamil era word shown as boxes, an overflowing list) were corrected.
+- **Script:** `script/ch01.mjs`, `ch02.mjs`, `ch03.mjs` (ten clips each), `script/script.mjs` (title, marks, the eight
+  loads), `script/fx_table.mjs` (plates of N01–N10), `SCRIPT_TA.md`.
+- **Maps in code:** `film/maps.mjs` (towns, routes, rivers, deserts, ranges; no political borders; about fifty map
+  specifications for parts 1–3), `film/land.json`, `tools/mapgen.mjs` (renders the maps; **measures every name against
+  the part of the frame that is always seen**; all pass).
+- **Film code:** `film/gen.mjs` (one composition per clip; marks F, W, H, O, E, T, C at the top left), `film/fx.mjs`
+  (plates; `slip` is the load slip that closes each part), `film/title.mjs` (title card, 10 s), `shots/expand.py`,
+  `tools/render.sh`, `tools/frames.sh`, `tools/join.sh` (`part <n>`, `full`), `tools/chapters.py`.
+- **Pictures:** `shots/shots.txt` (86 rows for parts 1–3), `shots/works.tsv` (4 reproductions with source and the reason
+  each is thought free to use).
 
 ## Not done yet
 
-1. Record N10; write the `slip` plate; plates of N10; title card and end card (`film/title.mjs` and `film/end.mjs` are
-   still the earlier film's and do not run).
-2. Render and check part 1; measure loudness; join; upload.
-3. Parts 2 to 8: for each, the fact-sheet section first, then script, recording, pictures, plates, render.
-4. Replace the weak ship picture. Find free copies of Hedin's portrait and of the Mogao cave 323 mural.
-5. `PUBLISH.md` description and chapter times; row 45 of `projects/SERIES_LOG.md` (when the script is finished).
-6. Files of the earlier film still in the folder, to be removed when the title and end card are rewritten:
-   `film/road.mjs`, `film/seat.mjs`, `film/world.mjs`, `film/world.json`, `tools/worldgen.mjs`.
+1. Record N10 (first thing in the next turn of work); align; compose; render. Look at the rendered N02, N04, N06–N09 and
+   the title; measure loudness; `bash tools/join.sh part 1`; upload part 1.
+2. Part 2: nine or ten recordings a turn; ten pictures to generate (`astana`, `seven` of N10 and eight of part 2); look at
+   the sixteen found reproductions, check their rights, mat them, enter them in `shots/works.tsv`; picture rows of N16;
+   plates of N11–N20.
+3. Part 3: recordings, ten pictures, reproductions (Kanishka's coin, a Gandhara Buddha, Bamiyan before 2001, the Diamond
+   Sutra, the Nara Buddha), plates.
+4. Parts 4 to 8: for each, the fact-sheet section first, then script, recording, pictures, plates, render.
+5. End card (`film/end.mjs` is still the earlier film's and does not run): the eight slips.
+6. Replace the weak ship picture of part 1. Find free copies of Hedin's portrait and of the Mogao cave 323 mural.
+7. `PUBLISH.md` description and chapter times; row 45 of `projects/SERIES_LOG.md` (when the script is finished).
+8. Files of the earlier film still in the folder (`film/road.mjs`, `film/seat.mjs`, `film/world.mjs`, `film/world.json`,
+   `tools/worldgen.mjs`); `film/fx.mjs` still imports three of them, so they stay until the plates are no longer changing.
+9. The doubts listed at the end of each part of `FACT_SHEET.md` (part 3: Bodhisena's birthplace rests on Wikipedia alone;
+   six lines are given from memory and must be checked against a text).
 
 ## Limits met
 
@@ -78,6 +88,6 @@ for r in json.load(open("shots/prompts.json")):
     if r["look"] == "G": shutil.copy(f"out/gen/{r['name']}.jpg", f"out/raw/{r['n']:03d}.jpg")
 EOF
 $PY tools/mat.py && node tools/mapgen.mjs && $PY tools/sheet.py 1 36
-node script/build.mjs && for c in N01 N02 N03 N04 N05 N06 N07 N08 N09; do node film/gen.mjs $c; done
-bash tools/render.sh N01 N02 N03 N04 N05 N06 N07 N08 N09
+node script/build.mjs && for c in N01 N02 N03 N04 N05 N06 N07 N08 N09; do node film/gen.mjs $c; done && node film/title.mjs
+bash tools/render.sh N01 TITLE N02 N03 N04 N05 N06 N07 N08 N09
 ```
