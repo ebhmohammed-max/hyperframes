@@ -1367,5 +1367,305 @@
   "look": "G",
   "file": "EP45_129_N49q06_counting.jpg",
   "prompt": "The counting room of a merchant's warehouse in a medieval Mediterranean harbour town: a heavy table with paper ledgers, a sand tray, an ink pot and stacked coins, bales and jars along the wall, through an arched window a harbour with lateen-sailed ships, one merchant seen from behind, nothing written legible, late light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 130,
+  "clip": "N51",
+  "q": 0,
+  "k": 0,
+  "name": "stall",
+  "look": "G",
+  "file": "EP45_130_N51q00_stall.jpg",
+  "prompt": "A fruit and vegetable stall in an old Asian bazaar seen close: heaps of grapes, peaches, walnuts, pomegranates, carrots, cucumbers and sesame in woven baskets, cones of brown sugar, a brass scale, no signs and no writing, the seller only as a sleeve at the edge, warm morning light under an awning. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 131,
+  "clip": "N52",
+  "q": 0,
+  "k": 0,
+  "name": "vineyard",
+  "look": "G",
+  "file": "EP45_131_N52q00_vineyard.jpg",
+  "prompt": "A wide green valley in Central Asia below snow mountains: vineyards on low trellises, fields of flowering alfalfa, a herd of tall fine horses grazing, a mud-walled farmstead, two small riders seen from behind and far, clear summer light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 132,
+  "clip": "N53",
+  "q": 0,
+  "k": 0,
+  "name": "peaches",
+  "look": "G",
+  "file": "EP45_132_N53q00_peaches.jpg",
+  "prompt": "An orchard of trees heavy with golden-yellow peaches inside the walled garden of a Tang-dynasty palace, tiled pavilion roofs behind the wall, a basket of the yellow fruit on a stone bench, one gardener seen from behind and far, soft early light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 133,
+  "clip": "N54",
+  "q": 0,
+  "k": 0,
+  "name": "sugarmill",
+  "look": "G",
+  "file": "EP45_133_N54q00_sugarmill.jpg",
+  "prompt": "A sugar works in a village of the Ganges plain in the seventh century: bundles of cut cane, a stone press turned by two oxen, wide iron pans of boiling juice over clay furnaces, pale brown lumps cooling on mats, smoke, three small workers seen from behind, late light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 134,
+  "clip": "N55",
+  "q": 0,
+  "k": 0,
+  "name": "cotton",
+  "look": "G",
+  "file": "EP45_134_N55q00_cotton.jpg",
+  "prompt": "A field of ripe cotton with open white bolls at the edge of a desert oasis, mud-brick walls and poplars behind, bare red hills in the distance, baskets of picked cotton, two small pickers seen from behind, bright dry autumn light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 135,
+  "clip": "N56",
+  "q": 0,
+  "k": 0,
+  "name": "canes",
+  "look": "G",
+  "file": "EP45_135_N56q00_canes.jpg",
+  "prompt": "Two monks in dark robes walking away along a stone-paved road towards the distant land walls and domes of a great late Roman city by the sea, each leaning on a long hollow cane staff, seen from behind and far, cypress trees, hazy evening light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 136,
+  "clip": "N57",
+  "q": 0,
+  "k": 0,
+  "name": "stirrup",
+  "look": "G",
+  "file": "EP45_136_N57q00_stirrup.jpg",
+  "prompt": "Close view of the flank of a saddled steppe horse standing in grass: a wooden saddle with felt cloth, a leather strap and a plain iron stirrup hanging free, the rider's felt boot just reaching for it, other horses blurred far behind, low cold light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 137,
+  "clip": "N58",
+  "q": 0,
+  "k": 0,
+  "name": "glass",
+  "look": "G",
+  "file": "EP45_137_N58q00_glass.jpg",
+  "prompt": "A small glass workshop in fifth-century north China: a domed clay furnace glowing, a worker seen from behind blowing a bubble of pale green glass on a long pipe, finished bowls and bottles of blue and green glass on a wooden shelf, dark interior, fire light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 138,
+  "clip": "N59",
+  "q": 0,
+  "k": 0,
+  "name": "karez",
+  "look": "G",
+  "file": "EP45_138_N59q00_karez.jpg",
+  "prompt": "A long straight line of round earth mounds with dark shaft openings running across a bare gravel desert from snow mountains towards a green oasis, seen from high above, a small channel of water coming out at the oasis edge, tiny figures at one shaft with a windlass, hard clear light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 139,
+  "clip": "N60",
+  "q": 0,
+  "k": 0,
+  "name": "seeds",
+  "look": "G",
+  "file": "EP45_139_N60q00_seeds.jpg",
+  "prompt": "An open saddlebag on the ground beside a resting camel at a desert camp: small cloth pouches of seeds spilling a little, vine cuttings wrapped in wet cloth, a few dried fruits, a wooden bowl, the camel's legs and a bale behind, no people, first light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 140,
+  "clip": "N61",
+  "q": 4,
+  "k": 0,
+  "name": "ruin",
+  "look": "G",
+  "file": "EP45_140_N61q04_ruin.jpg",
+  "prompt": "A large mud-brick city of Central Asia after a sack: breached walls, roofless houses, a fallen gate, thin smoke rising from many places, an empty road leading in, crows, no people, a wide plain under a heavy grey sky. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 141,
+  "clip": "N62",
+  "q": 1,
+  "k": 0,
+  "name": "yam",
+  "look": "G",
+  "file": "EP45_141_N62q01_yam.jpg",
+  "prompt": "A post station alone on the open Mongolian steppe: a few felt tents and a pole corral full of saddled horses, one rider galloping away along a worn track and another arriving far off, a stack of fodder, seen from a rise, huge sky, wind in the grass. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 142,
+  "clip": "N63",
+  "q": 6,
+  "k": 0,
+  "name": "silvertree",
+  "look": "G",
+  "file": "EP45_142_N63q06_silvertree.jpg",
+  "prompt": "Inside the court of a thirteenth-century palace on the steppe: a tall tree made of silver with silver leaves and fruit, four silver pipes curving down from it into four silver basins, at the top a small silver figure of an angel holding a trumpet, wooden pillars and felt hangings behind, a few courtiers seen from behind and far, dim golden light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 143,
+  "clip": "N64",
+  "q": 0,
+  "k": 0,
+  "name": "tana",
+  "look": "G",
+  "file": "EP45_143_N64q00_tana.jpg",
+  "prompt": "A small walled trading port at the marshy mouth of a wide river on a flat steppe coast in the fourteenth century: two Italian galleys at a wooden quay, bales and barrels, a line of ox wagons with high wheels forming up outside the gate, tiny figures seen from behind, reeds, pale morning haze. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 144,
+  "clip": "N65",
+  "q": 4,
+  "k": 0,
+  "name": "paris",
+  "look": "G",
+  "file": "EP45_144_N65q04_paris.jpg",
+  "prompt": "A medieval city on a river island seen from the river bank in autumn 1287: a great Gothic cathedral with two square towers, a royal palace with pointed roofs, a wooden bridge with houses, small boats, in front one traveller in a long eastern robe seen from behind, soft grey light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 145,
+  "clip": "N66",
+  "q": 0,
+  "k": 0,
+  "name": "graves",
+  "look": "G",
+  "file": "EP45_145_N66q00_graves.jpg",
+  "prompt": "A grassy hillside cemetery in a mountain valley: dozens of small rounded river stones set in the ground, each with a simple cross cut into it and a few worn lines too faint to read, a large blue lake and snow mountains far behind, wild flowers, no people, quiet evening light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 146,
+  "clip": "N67",
+  "q": 0,
+  "k": 0,
+  "name": "marmot",
+  "look": "G",
+  "file": "EP45_146_N67q00_marmot.jpg",
+  "prompt": "A high alpine meadow in the Tian Shan mountains: two marmots sitting upright at the mouths of their burrows among grass and stones, more burrow mounds scattered over the slope, snow peaks and spruce forest behind, nobody there, clear cold morning light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 147,
+  "clip": "N68",
+  "q": 0,
+  "k": 0,
+  "name": "caffa",
+  "look": "G",
+  "file": "EP45_147_N68q00_caffa.jpg",
+  "prompt": "A walled trading city with towers on a rocky bay of the Black Sea seen from the hills in the fourteenth century: merchant galleys in the harbour, outside the land wall a large besieging camp of round tents and horse lines far away, nothing happening, heavy still air, dull light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 148,
+  "clip": "N69",
+  "q": 0,
+  "k": 0,
+  "name": "messina",
+  "look": "G",
+  "file": "EP45_148_N69q00_messina.jpg",
+  "prompt": "A few oared galleys with furled sails lying very still at the quay of a medieval Sicilian harbour town at dusk, the quay empty, shuttered houses, a church tower, mountains of the far shore across a strait, one lantern lit, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 149,
+  "clip": "N70",
+  "q": 3,
+  "k": 0,
+  "name": "inn",
+  "look": "G",
+  "file": "EP45_149_N70q03_inn.jpg",
+  "prompt": "An abandoned caravanserai on an empty desert track: a square mud-brick enclosure with a collapsed gate arch, sand drifted into the courtyard, a dry well, old camel bones, the track fading away to the horizon, no people, long evening shadows. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 150,
+  "clip": "N71",
+  "q": 2,
+  "k": 0,
+  "name": "monsoon",
+  "look": "G",
+  "file": "EP45_150_N71q02_monsoon.jpg",
+  "prompt": "A wooden sailing ship with sewn planks and one great square sail running before the wind on a dark green open sea under towering monsoon clouds, rain falling in the distance, seen from far and slightly above, no land, dramatic stormy light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 151,
+  "clip": "N72",
+  "q": 0,
+  "k": 0,
+  "name": "papyrus",
+  "look": "G",
+  "file": "EP45_151_N72q00_papyrus.jpg",
+  "prompt": "A torn brown sheet of ancient papyrus with columns of small faded ink writing too fine to read, held flat between two glass plates on a reading table in an old library, a magnifying glass and a pair of cotton gloves beside it, tall bookshelves in soft darkness behind, a desk lamp. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 152,
+  "clip": "N73",
+  "q": 1,
+  "k": 0,
+  "name": "sherds",
+  "look": "G",
+  "file": "EP45_152_N73q01_sherds.jpg",
+  "prompt": "An archaeological trench in sand at the ruins of an ancient port on a desert coast: a wooden tray with rows of broken pottery pieces, a brush and a small trowel, low stone wall remains, the blue sea and bare mountains behind, one archaeologist kneeling seen from behind and far, harsh noon light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 153,
+  "clip": "N74",
+  "q": 1,
+  "k": 0,
+  "name": "arikamedu",
+  "look": "G",
+  "file": "EP45_153_N74q01_arikamedu.jpg",
+  "prompt": "Low ruined walls of old flat bricks on the bank of a quiet tropical lagoon on the south-east coast of India, coconut palms and mango trees, a fishing canoe drawn up, broken pottery in the earth of the bank, no people, humid morning light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 154,
+  "clip": "N74",
+  "q": 5,
+  "k": 0,
+  "name": "wharf",
+  "look": "G",
+  "file": "EP45_154_N74q05_wharf.jpg",
+  "prompt": "An excavation pit in wet dark earth among coconut palms in Kerala: an old brick platform with a row of thick wooden posts beside it, and next to it the long narrow remains of a dugout canoe in the mud, measuring poles and planks around the edge, two small figures seen from behind, grey monsoon light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 155,
+  "clip": "N75",
+  "q": 1,
+  "k": 0,
+  "name": "takuapa",
+  "look": "G",
+  "file": "EP45_155_N75q01_takuapa.jpg",
+  "prompt": "Three large weathered stone statues of standing figures leaning together, held in the roots of a great tree in a tropical forest on a hill in southern Thailand, beside them an upright stone slab covered with worn lines too faint to read, ferns, shafts of green light, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 156,
+  "clip": "N76",
+  "q": 1,
+  "k": 0,
+  "name": "wreck",
+  "look": "G",
+  "file": "EP45_156_N76q01_wreck.jpg",
+  "prompt": "Underwater on a sandy seabed in clear tropical water: a low mound of hundreds of ceramic bowls stacked in tight rows and several large storage jars half buried, dark ship timbers under them, small fish, shafts of sunlight from above, a diver very small and far, blue-green light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 157,
+  "clip": "N77",
+  "q": 3,
+  "k": 0,
+  "name": "fleet",
+  "look": "G",
+  "file": "EP45_157_N77q03_fleet.jpg",
+  "prompt": "A great fleet of medieval South Indian sailing ships with tall prows and square sails crossing the open ocean, seen from high above and far, dozens of ships in loose lines trailing white wakes, no flags readable, low sun, long shadows on the swell. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 158,
+  "clip": "N78",
+  "q": 0,
+  "k": 0,
+  "name": "quanzhou",
+  "look": "G",
+  "file": "EP45_158_N78q00_quanzhou.jpg",
+  "prompt": "A great medieval Chinese harbour seen from a hill: a wide river mouth crowded with Chinese junks with ribbed sails and Arab ships with lateen sails, long stone quays with warehouses, two tall stone pagodas above the tiled roofs of the city, small crowds far away, hazy golden afternoon. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 159,
+  "clip": "N79",
+  "q": 2,
+  "k": 0,
+  "name": "galle",
+  "look": "G",
+  "file": "EP45_159_N79q02_galle.jpg",
+  "prompt": "A tall dark stone slab with a carved border standing in a quiet museum hall, its face divided into three blocks of fine worn inscription too faint to read, soft side light from a high window, polished floor, one visitor seen from behind and far. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
  }
 ]

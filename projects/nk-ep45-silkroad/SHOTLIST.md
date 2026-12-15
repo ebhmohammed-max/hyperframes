@@ -1,6 +1,6 @@
 # EP45 பட்டுப் பாதை: shot list
 
-129 pictures so far: 50 generated pictures of places and things, 67 route maps drawn in code and 12 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
+159 pictures so far: 80 generated pictures of places and things, 67 route maps drawn in code and 12 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
 
 Rules: **no generated face of a real person**; **no writing in any generated picture**; **the maps carry no political borders**.
 
@@ -554,3 +554,180 @@ A low wooden counting board in an office of Tang-dynasty China covered with rows
 
 **129** `EP45_129_N49q06_counting.jpg` [G] (N49 q06: “கி.பி. 1202. இத்தாலியோட பிசா நகரத்து லியோனார்டோ; இன்னைக்கு ஃபிபொனாச்சின்னு தெரிஞ்சவர். அவன் அப்பா வட ஆப்பிரிக்காவுல பெஜாயா துறைமுகத்துல சுங்க எழுத்தர். அங்கதான் அவன் இந்தக் கணக்கைக் கத்துக்கிட்டான். அவன் நூலோட முதல் வரி: இந்தியர்களோட ஒம்பது குறிகள் இவை. இதோட ஸெஃபிரும்ங்கற குறியையும் சேர்த்தா எந்த எண்ணையும் எழுதலாம்.”)  
 The counting room of a merchant's warehouse in a medieval Mediterranean harbour town: a heavy table with paper ledgers, a sand tray, an ink pot and stacked coins, bales and jars along the wall, through an arched window a harbour with lateen-sailed ships, one merchant seen from behind, nothing written legible, late light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N51
+
+**130** `EP45_130_N51q00_stall.jpg` [G] (N51 q00: “ஆறாவது சுமை: பயிர்களும் கருவிகளும். இதை ஒரு பழத்தோட பேர்ல இருந்து ஆரம்பிக்கலாம்.”)  
+A fruit and vegetable stall in an old Asian bazaar seen close: heaps of grapes, peaches, walnuts, pomegranates, carrots, cucumbers and sesame in woven baskets, cones of brown sugar, a brass scale, no signs and no writing, the seller only as a sleeve at the edge, warm morning light under an awning. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N52
+
+**131** `EP45_131_N52q00_vineyard.jpg` [G] (N52 q00: “ஜாங் சியான். கி.மு. ரெண்டாம் நூற்றாண்டுல ஹான் பேரரசர் மேற்க அனுப்பின தூதுவர். அவர் சொன்ன ஃபெர்கானா குதிரைகளுக்காக ஒரு படையே போனதை முதல் சுமையில பார்த்தோம்.”)  
+A wide green valley in Central Asia below snow mountains: vineyards on low trellises, fields of flowering alfalfa, a herd of tall fine horses grazing, a mud-walled farmstead, two small riders seen from behind and far, clear summer light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N53
+
+**132** `EP45_132_N53q00_peaches.jpg` [G] (N53 q00: “இப்போ எதிர்த் திசை: கிழக்க இருந்து மேற்க. பீச், ஆப்ரிகாட்.”)  
+An orchard of trees heavy with golden-yellow peaches inside the walled garden of a Tang-dynasty palace, tiled pavilion roofs behind the wall, a basket of the yellow fruit on a stone bench, one gardener seen from behind and far, soft early light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N54
+
+**133** `EP45_133_N54q00_sugarmill.jpg` [G] (N54 q00: “இந்தியாவுல இருந்து கிளம்பின ஒரு பயிர். இதுக்கு அபூர்வமா தேதியும் இருக்கு, ஆள் பேரும் இருக்கு. கரும்பு; இன்னும் சரியா சொன்னா, கரும்புச் சாறைக் காய்ச்சிச் சர்க்கரை ஆக்கற வித்தை.”)  
+A sugar works in a village of the Ganges plain in the seventh century: bundles of cut cane, a stone press turned by two oxen, wide iron pans of boiling juice over clay furnaces, pale brown lumps cooling on mats, smoke, three small workers seen from behind, late light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N55
+
+**134** `EP45_134_N55q00_cotton.jpg` [G] (N55 q00: “இந்தியாவுல இருந்து கிளம்பின இன்னொரு பயிர்: பருத்தி. இது சர்க்கரைக்கு நேர் எதிர். யாரும் கேக்கல; யாரும் அனுப்பல. அதனால இது போன வேகத்தைப் பாருங்க.”)  
+A field of ripe cotton with open white bolls at the edge of a desert oasis, mud-brick walls and poplars behind, bare red hills in the distance, baskets of picked cotton, two small pickers seen from behind, bright dry autumn light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N56
+
+**135** `EP45_135_N56q00_canes.jpg` [G] (N56 q00: “இந்தப் பாதைக்குப் பேரு கொடுத்த பொருள். துணி இல்ல; பட்டுப்புழு. அது சீனாவை விட்டு எப்படி வெளிய போச்சு? ரெண்டு கதை.”)  
+Two monks in dark robes walking away along a stone-paved road towards the distant land walls and domes of a great late Roman city by the sea, each leaning on a long hollow cane staff, seen from behind and far, cypress trees, hazy evening light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N57
+
+**136** `EP45_136_N57q00_stirrup.jpg` [G] (N57 q00: “இப்போ ஒரு கருவி. ஒரு இரும்பு வளையம். குதிரை மேல இருக்கறவன் காலை வைக்கற இடம்: அங்கவடி.”)  
+Close view of the flank of a saddled steppe horse standing in grass: a wooden saddle with felt cloth, a leather strap and a plain iron stirrup hanging free, the rider's felt boot just reaching for it, other horses blurred far behind, low cold light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N58
+
+**137** `EP45_137_N58q00_glass.jpg` [G] (N58 q00: “மேற்க இருந்து கிழக்க வந்த ஒரு வித்தை: கண்ணாடி.”)  
+A small glass workshop in fifth-century north China: a domed clay furnace glowing, a worker seen from behind blowing a bubble of pale green glass on a long pipe, finished bowls and bottles of blue and green glass on a wooden shelf, dark interior, fire light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N59
+
+**138** `EP45_138_N59q00_karez.jpg` [G] (N59 q00: “கடைசியா ஒரு எச்சரிக்கைக் கதை. மறுபடி துர்ஃபான்.”)  
+A long straight line of round earth mounds with dark shaft openings running across a bare gravel desert from snow mountains towards a green oasis, seen from high above, a small channel of water coming out at the oasis edge, tiny figures at one shaft with a windlass, hard clear light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N60
+
+**139** `EP45_139_N60q00_seeds.jpg` [G] (N60 q00: “இப்போ கணக்கு. இந்தச் சுமைக்கு ஒரே பதில் இல்ல. ஒவ்வொரு மூட்டைக்கும் ஒரு பதில்.”)  
+An open saddlebag on the ground beside a resting camel at a desert camp: small cloth pouches of seeds spilling a little, vine cuttings wrapped in wet cloth, a few dried fruits, a wooden bowl, the camel's legs and a bale behind, no people, first light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N61
+
+**140** `EP45_140_N61q04_ruin.jpg` [G] (N61 q04: “பதில் ஒரு படையெடுப்பு. 1219-ல இருந்து 1221 வரைக்கும். மெர்வ், நிஷாபூர், ஹெராத், பால்க்: இந்தப் பாதையோட பெரிய நகரங்கள். காகிதத்தை மேற்க அனுப்பின பர்மக் குடும்பத்தோட பால்க். அந்த ஊர்கள்ல இருந்தவங்கள்ல பெரும்பாலானவங்க கொல்லப்பட்டாங்கன்னு அந்தக் கால வரலாறுகள் சொல்லுது.”)  
+A large mud-brick city of Central Asia after a sack: breached walls, roofless houses, a fallen gate, thin smoke rising from many places, an empty road leading in, crows, no people, a wide plain under a heavy grey sky. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N62
+
+**141** `EP45_141_N62q01_yam.jpg` [G] (N62 q01: “கி.பி. 1234-ல செங்கிஸ் கானோட மகன் ஒகெதெய் இதை அமைச்சார். முக்கியமான பாதைகள்ல ஏறக்குறைய ஒரு நாள் சவாரி தூரத்துக்கு ஒரு நிலையம். ஒவ்வொண்ணுலயும் குதிரைகள், தீவனம், சாப்பாடு, தங்க இடம். அதைக் கொடுக்க வேண்டியது அந்த ஊர் மக்கள்; அது அவங்க வரி.”)  
+A post station alone on the open Mongolian steppe: a few felt tents and a pole corral full of saddled horses, one rider galloping away along a worn track and another arriving far off, a stack of fodder, seen from a rise, huge sky, wind in the grass. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N63
+
+**142** `EP45_142_N63q06_silvertree.jpg` [G] (N63 q06: “கான் அரண்மனைக்காக அவர் ஒரு வெள்ளி மரம் செஞ்சிருக்கார். மரத்தைச் சுத்தி நாலு குழாய்; ஒவ்வொண்ணுல இருந்தும் ஒரு பானம். உச்சியில எக்காளம் ஊதற ஒரு தேவதை.”)  
+Inside the court of a thirteenth-century palace on the steppe: a tall tree made of silver with silver leaves and fruit, four silver pipes curving down from it into four silver basins, at the top a small silver figure of an angel holding a trumpet, wooden pillars and felt hangings behind, a few courtiers seen from behind and far, dim golden light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N64
+
+**143** `EP45_143_N64q00_tana.jpg` [G] (N64 q00: “இந்தப் பாதையில ஒரு சாதாரண வணிகருக்கு என்ன கிடைச்சுது? அதுக்கு ஒரு கையேடு இருக்கு.”)  
+A small walled trading port at the marshy mouth of a wide river on a flat steppe coast in the fourteenth century: two Italian galleys at a wooden quay, bales and barrels, a line of ox wagons with high wheels forming up outside the gate, tiny figures seen from behind, reeds, pale morning haze. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N65
+
+**144** `EP45_144_N65q04_paris.jpg` [G] (N65 q04: “கி.பி. 1287. பாரசீகத்தை ஆண்ட மங்கோலிய அரசன் அர்குன் ஐரோப்பிய அரசர்களோட ஒரு கூட்டணி தேடறார். தூதுவரா அனுப்பினது ரப்பான் சௌமாவை.”)  
+A medieval city on a river island seen from the river bank in autumn 1287: a great Gothic cathedral with two square towers, a royal palace with pointed roofs, a wooden bridge with houses, small boats, in front one traveller in a long eastern robe seen from behind, soft grey light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N66
+
+**145** `EP45_145_N66q00_graves.jpg` [G] (N66 q00: “இப்போ இந்தச் சுமையோட ரெண்டாவது பாதி. இதை யாரும் அனுப்பல. யாரும் கேக்கல.”)  
+A grassy hillside cemetery in a mountain valley: dozens of small rounded river stones set in the ground, each with a simple cross cut into it and a few worn lines too faint to read, a large blue lake and snow mountains far behind, wild flowers, no people, quiet evening light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N67
+
+**146** `EP45_146_N67q00_marmot.jpg` [G] (N67 q00: “அந்தக் கல்லறைகள்ல எடுத்த எலும்புகள் சென்ட் பீட்டர்ஸ்பர்க் அருங்காட்சியகம் ஒண்ணுல நூறு வருஷத்துக்கு மேல இருந்துச்சு.”)  
+A high alpine meadow in the Tian Shan mountains: two marmots sitting upright at the mouths of their burrows among grass and stones, more burrow mounds scattered over the slope, snow peaks and spruce forest behind, nobody there, clear cold morning light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N68
+
+**147** `EP45_147_N68q00_caffa.jpg` [G] (N68 q00: “அங்க இருந்து ஐரோப்பாவுக்கு அது எப்படிப் போச்சு? ஒரு பிரபலமான கதை இருக்கு.”)  
+A walled trading city with towers on a rocky bay of the Black Sea seen from the hills in the fourteenth century: merchant galleys in the harbour, outside the land wall a large besieging camp of round tents and horse lines far away, nothing happening, heavy still air, dull light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N69
+
+**148** `EP45_148_N69q00_messina.jpg` [G] (N69 q00: “மெஸ்ஸினாவுல இருந்து, ஒரு கப்பல் போகக் கூடிய எல்லா இடத்துக்கும்.”)  
+A few oared galleys with furled sails lying very still at the quay of a medieval Sicilian harbour town at dusk, the quay empty, shuttered houses, a church tower, mountains of the far shore across a strait, one lantern lit, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N70
+
+**149** `EP45_149_N70q03_inn.jpg` [G] (N70 q03: “அதுக்குப் பிறகு? நோய் பேரரசையும் விடல. மங்கோலிய அரசுகள் ஒண்ணு ஒண்ணா உடைஞ்சுது. கி.பி. 1368-ல சீனாவுல மங்கோலிய வம்சம் விழுந்துச்சு. பாதை மறுபடி துண்டு துண்டு. பெகொலோத்தியோட எச்சரிக்கை: அரசன் போனா பாதுகாப்பு போகும்.”)  
+An abandoned caravanserai on an empty desert track: a square mud-brick enclosure with a collapsed gate arch, sand drifted into the courtyard, a dry well, old camel bones, the track fading away to the horizon, no people, long evening shadows. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N71
+
+**150** `EP45_150_N71q02_monsoon.jpg` [G] (N71 q02: “இந்தக் கடலுக்கு ஒரு தனிப் பண்பு இருக்கு: பருவக் காத்து. வருஷத்துல பாதி நாள் தென்மேற்குல இருந்து வீசும்; மீதிப் பாதி வடகிழக்குல இருந்து. ஒரு கால அட்டவணை மாதிரி. போக ஒரு காத்து; திரும்ப ஒரு காத்து.”)  
+A wooden sailing ship with sewn planks and one great square sail running before the wind on a dark green open sea under towering monsoon clouds, rain falling in the distance, seen from far and slightly above, no land, dramatic stormy light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N72
+
+**151** `EP45_151_N72q00_papyrus.jpg` [G] (N72 q00: “1980-ல வியன்னாவுல இருக்கற ஆஸ்திரிய தேசிய நூலகம் ஒரு பாப்பிரஸ் துண்டை வாங்குச்சு. கி.பி. ரெண்டாம் நூற்றாண்டோட நடுப்பகுதி. கிரேக்க மொழி.”)  
+A torn brown sheet of ancient papyrus with columns of small faded ink writing too fine to read, held flat between two glass plates on a reading table in an old library, a magnifying glass and a pair of cotton gloves beside it, tall bookshelves in soft darkness behind, a desk lamp. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N73
+
+**152** `EP45_152_N73q01_sherds.jpg` [G] (N73 q01: “எகிப்து. செங்கடல் கரை. குசேர் அல்-கதீம்ங்கற பழைய ரோமத் துறைமுகம். அங்க தோண்டினப்போ உடைஞ்ச பானை ஓடுகள் கிடைச்சுது. அதுல தமிழ்-பிராமி எழுத்து. ரெண்டு பேரு: கணன். சாதன். கி.பி. முதல் நூற்றாண்டு.”)  
+An archaeological trench in sand at the ruins of an ancient port on a desert coast: a wooden tray with rows of broken pottery pieces, a brush and a small trowel, low stone wall remains, the blue sea and bare mountains behind, one archaeologist kneeling seen from behind and far, harsh noon light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N74
+
+**153** `EP45_153_N74q01_arikamedu.jpg` [G] (N74 q01: “புதுச்சேரி பக்கத்துல அரிக்கமேடு. 1945-ல மார்ட்டிமர் வீலர் அங்க அகழாய்வு பண்ணினார். இத்தாலியில அரெட்சோ நகரத்துல செஞ்ச பளபளப்பான சிவப்புத் தட்டுகள்; சிலதுல குயவரோட முத்திரை. திராட்சை ரசம் வந்த உயரமான ஜாடிகள். நாப்பத்தஞ்சு மீட்டருக்கு மேல நீளமான ஒரு செங்கல் கிடங்கு.”)  
+Low ruined walls of old flat bricks on the bank of a quiet tropical lagoon on the south-east coast of India, coconut palms and mango trees, a fishing canoe drawn up, broken pottery in the earth of the bank, no people, humid morning light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**154** `EP45_154_N74q05_wharf.jpg` [G] (N74 q05: “ஒரு படகுத் துறை. படகு கட்ட ஒம்பது கம்பங்கள். பக்கத்துல சேத்துல புதைஞ்ச ஒரு தோணி; ஒரே மரத்துல குடைஞ்சது; ஆறு மீட்டர்.”)  
+An excavation pit in wet dark earth among coconut palms in Kerala: an old brick platform with a row of thick wooden posts beside it, and next to it the long narrow remains of a dugout canoe in the mud, measuring poles and planks around the edge, two small figures seen from behind, grey monsoon light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N75
+
+**155** `EP45_155_N75q01_takuapa.jpg` [G] (N75 q01: “தாய்லாந்தோட மேற்குக் கரை. தக்குவாபா. அங்க ஒரு தமிழ்க் கல்வெட்டு. ஒம்பதாம் நூற்றாண்டு. தமிழ் மொழியில, தமிழ் எழுத்துல; தமிழ்நாட்டுக் கரையில இருந்து ஏறக்குறைய ரெண்டாயிரம் கிலோமீட்டர் தள்ளி.”)  
+Three large weathered stone statues of standing figures leaning together, held in the roots of a great tree in a tropical forest on a hill in southern Thailand, beside them an upright stone slab covered with worn lines too faint to read, ferns, shafts of green light, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N76
+
+**156** `EP45_156_N76q01_wreck.jpg` [G] (N76 q01: “1998. இந்தோனேசியா. பெலிதுங் தீவு பக்கத்துல கடல் அட்டை பிடிக்கற ஒருத்தர் கடலடியில ஒரு மேட்டைப் பார்க்கறார். அது கிண்ணங்களோட குவியல். அதுக்கு அடியில ஒரு கப்பல்.”)  
+Underwater on a sandy seabed in clear tropical water: a low mound of hundreds of ceramic bowls stacked in tight rows and several large storage jars half buried, dark ship timbers under them, small fish, shafts of sunlight from above, a diver very small and far, blue-green light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N77
+
+**157** `EP45_157_N77q03_fleet.jpg` [G] (N77 q03: “கி.பி. 1025. ராஜேந்திர சோழன் ஒரு கப்பற்படையை அனுப்பறான். தஞ்சாவூர்ப் பெரிய கோயில் கல்வெட்டு அதைச் சொல்லுது: அலை கடல் நடுவுல பல கலம் செலுத்தி, கடாரத்து அரசனைப் பிடிச்சான். அதுக்குப் பிறகு ஊர்களோட பட்டியல்: ஸ்ரீவிஜயம், பண்ணை, மலையூர், இன்னும் பல.”)  
+A great fleet of medieval South Indian sailing ships with tall prows and square sails crossing the open ocean, seen from high above and far, dozens of ships in loose lines trailing white wakes, no flags readable, low sun, long shadows on the swell. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N78
+
+**158** `EP45_158_N78q00_quanzhou.jpg` [G] (N78 q00: “சீனாவோட தென்கிழக்குக் கரை. குவான்ஜோவ். பதிமூணாம் நூற்றாண்டுல உலகத்தோட பெரிய துறைமுகங்கள்ல ஒண்ணு. அரேபியர், பாரசீகர், தமிழர்: எல்லாரோட கப்பலும் அங்க நிக்கும்.”)  
+A great medieval Chinese harbour seen from a hill: a wide river mouth crowded with Chinese junks with ribbed sails and Arab ships with lateen sails, long stone quays with warehouses, two tall stone pagodas above the tiled roofs of the city, small crowds far away, hazy golden afternoon. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N79
+
+**159** `EP45_159_N79q02_galle.jpg` [G] (N79 q02: “1911. இலங்கை, காலி. ஒரு பிரிட்டிஷ் பொறியாளர் ஒரு மதகுல ஒரு கல் பலகையைக் கண்டுபிடிக்கறார். அதுல மூணு மொழி. சீனம். தமிழ். பாரசீகம்.”)  
+A tall dark stone slab with a carved border standing in a quiet museum hall, its face divided into three blocks of fine worn inscription too faint to read, soft side light from a high window, polished floor, one visitor seen from behind and far. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
