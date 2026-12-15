@@ -12,13 +12,13 @@ Form, types, the plan of the eight parts: `OUTLINE.md`. Sources: `RESEARCH_NOTES
 | 1 the name | N01–N10 | written | written | **all ten recorded** | 39 rows, all made (12 generated, 23 maps, 4 reproductions) | all ten + title | **all eleven rendered, looked at, measured; joined** (`bash tools/join.sh part 1`) | recordings, pictures, sources: yes; **film: `EP45_SilkRoad_part1.mp4`** (see the table under Drive) |
 | 2 the merchants | N11–N20 | written | written | **all ten recorded** | all made: 8 generated, 17 maps, 6 reproductions (87–92) | all ten | N13, N14 rendered, looked at, measured; N15–N19, then N11 and N12 again, and N20 in the queue | recordings, pictures, sources: yes; film: no |
 | 3 one religion | N21–N30 | written | written | **N21–N29 recorded; N30 not** | 12 maps; 10 of 12 generated pictures made (`strait`, `nara` of N29 not); 1 reproduction (93); others not searched | N21–N28 composed and looked at (12 frames each); N29 waits for its two pictures | N21–N28 in the queue | recordings, pictures, 093: yes; film: no |
-| 4 many beliefs | N31–N40 | no | no | no | no | no | no | no |
+| 4 many beliefs | N31–N40 | **written** (ten clips, 1,398–1,483 characters each) | **written, from search snippets only; five items from memory** | no (text files ready: `narration/text/N31.txt`–`N40.txt`) | rows 96–119 in `shots/shots.txt`: 15 maps made and looked at; 1 reproduction (110, the stele rubbing; licence line not read); **0 of 9 generated pictures made** | no (plates written in `script/fx_table.mjs`, never seen on a frame) | no | no |
 | 5 paper and numbers | N41–N50 | no | no | no | no | no | no | no |
 | 6 crops and tools | N51–N60 | no | no | no | no | no | no | no |
 | 7 an empire and a disease | N61–N70 | no | no | no | no | no | no | no |
 | 8 the sea, closing | N71–N79, END | no | no | no | no | no | no | no |
 
-Script so far: 30 clips, 250 lines, 43,889 spoken characters, about 47.5 minutes of voice (`node script/build.mjs`).
+Script so far: 40 clips, 333 lines, 58,386 spoken characters, about 63.2 minutes of voice (`node script/build.mjs`); the target is 120+ minutes, so the script stands at about half.
 Recorded so far: N01–N29, about 2,795 s of voice (46.6 minutes), 241 lines. `script/align.py` flagged one line (N25 line 4):
 lines 2–6 of N25 had slid by a sentence or two; their times were set by hand from the pauses (`script/align_manual.json`).
 **Nobody has listened to any of it.** The spoken text of N01–N29 is frozen. N30 is written and has its plates
@@ -65,20 +65,26 @@ era word ("அங்க" / "கி.பி. 366…": `film/gen.mjs`). N13 −16.4
 1. Part 1: finished as a part (it will be joined again only if a clip changes). Open: the weak ship picture; nobody has
    watched it. N10 ended "second load: the Sogdians" while the list of loads and N11 say "merchants": the sentence was
    cut from the recording (`tools/trim_n10.sh`), not recorded again.
-2. Part 2: record N20 (next turn of work), align, compose, render; render N11–N19 (queued); join; upload. The wall
-   paintings of Panjikent (N16) are not shown: the copies found were watermarked.
-3. Part 3: record N21–N29 (next turn) and N30 (the turn after); generate ten pictures next turn (`bodhi`, `workshop`,
-   `valley`, `niches`, `kizil`, `mogao`, `scribes`, `kucha`, `storm`, `woodblock`) and `strait`, `nara` the turn after;
-   reproductions still to find (Kanishka's coin, a Gandhara Buddha, Bamiyan before 2001, the Diamond Sutra, the Nara
-   Buddha); compose, look, render.
-4. Parts 4 to 8: for each, the fact-sheet section first, then script, recording, pictures, plates, render.
+2. Part 2: N20 is recorded and composed. Renders: see the list in `out/renders/`; N11 and N12 are rendered again after
+   N19. Then look at each, `bash tools/join.sh part 2`, upload. The wall paintings of Panjikent (N16) are not shown: the
+   copies found were watermarked.
+3. Part 3: N21–N29 recorded, N21–N28 composed and in the render queue. Still to do: record N30; generate `strait` (94)
+   and `nara` (95); compose N29, N30; look, render, join, upload. Reproductions still to find (Kanishka's coin, a
+   Gandhara Buddha, Bamiyan before 2001, the Diamond Sutra, the Nara Buddha).
+3a. Part 4: script, fact sheet, plates, maps and shot rows exist. Still to do: record N31–N40; generate nine pictures
+   (`turfan` 96, `closed` 98, `qianling` 101, `babylonia` 103, `orkhon` 105, `stelefind` 109, `dandan` 114, `talas` 117;
+   plus the two of part 3); align; compose; **look at every plate on a frame** (none of part 4 has been seen); render;
+   join; upload. Reproductions still to find: a Turfan Manichaean leaf, the Dandan-Uiliq letter (the copies found were
+   thumbnails of 68–180 px), Wirkak's bird-priest relief (only drawings from scholarly papers were found: not used), the
+   Qianling statues, the Cao'an statue. `altar` (a picture of part 2) stands in for the fire temple in N32, N33, N40.
+4. Parts 5 to 8: for each, the fact-sheet section first, then script, recording, pictures, plates, render.
 5. End card (`film/end.mjs` is still the earlier film's and does not run): the eight slips.
 6. Replace the weak ship picture of part 1 and the honey-and-coins picture of N11 (the coins look modern). Find free
    copies of Hedin's portrait and of the Mogao cave 323 mural.
 7. `PUBLISH.md` description and chapter times; row 45 of `projects/SERIES_LOG.md` (when the script is finished).
 8. Files of the earlier film still in the folder (`film/road.mjs`, `film/seat.mjs`, `film/world.mjs`, `film/world.json`,
    `tools/worldgen.mjs`); `film/fx.mjs` still imports three of them, so they stay until the plates are no longer changing.
-9. The doubts listed in `PUBLISH.md` (sections 4 to 6), none of them answered.
+9. The doubts listed in `PUBLISH.md` (sections 4 to 9), none of them answered.
 
 ## Limits met
 

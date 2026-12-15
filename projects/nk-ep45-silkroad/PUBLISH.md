@@ -100,3 +100,24 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
    `EP45_work_093_dunhuang_cave_1907.jpg`.
 4. Part 3 has no reproduction of the things it talks most about: Kanishka's Buddha coin, a Gandhara Buddha, the
    Bamiyan figures before 2001, the Diamond Sutra, the Nara Buddha. Generated places stand in for them.
+
+## 9. Open doubts of part 4 (many beliefs, N31–N40): written, not recorded
+
+1. **This part is about religions**: Zoroastrianism, Manichaeism, the Church of the East, Judaism, Islam. Each is told from
+   outside, by finds and dated documents; no teaching is judged. Read these before the recording, while a change still
+   costs nothing: N34 (what Mani claimed about the messengers before him, given as his claim), N39 (Talas 751, the
+   conversion of the Turks, the fall of Buddhist Khotan), N40 (the closing table "what lasted": fire temples gone from
+   China, Mani's religion gone everywhere, the Church of the East gone from China, Islam still there).
+2. Given from memory, not confirmed by any page: the Sogdian prayer leaf from Dunhuang (N32), the bird-priest on Wirkak's
+   tomb (N32), the Tang records of fire temples (N32), Mani's list of messengers (N34), Augustine's nine years (N34).
+3. The whole fact sheet of this part rests on search snippets; no page was opened in full.
+4. Peroz: the pages differ (arrival 673–675, death 677–679). The film says "the 670s" and "two years later".
+5. The stele: 1,780 characters in one page, "about 2,000" in another; the film says "about 1,800" and "about three metres".
+6. The monk who found one Christian left in China (986/987) comes from a summary page; "140 years later" is our sum.
+7. "Gone from China" leaves out the return of the Church of the East under the Mongols (kept for part 7).
+8. "Five more beliefs" leaves out Daoism and the rest: the load is what came from the west.
+9. Pictures: the only reproduction is the rubbing of the stele (330 × 881; **its licence line was not read**). Nine
+   generated pictures are not made yet. The headless statues of Qianling, the Cao'an statue, the Turfan leaf and the
+   Dandan-Uiliq letter will be shown by generated scenes or maps unless a free copy is found; a generated picture of a
+   real object would have to say so on screen.
+10. The plates of this part (`script/fx_table.mjs`) were written before the recording and have not been seen on a frame.

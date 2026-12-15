@@ -419,3 +419,149 @@ checked before publishing where marked.
 5. The 65 CE mention rests on one summary page here, though it is the usual statement in the literature.
 6. Japan: the film gives both 552 and 538. Guanyin's change of gender took many centuries and was never complete; the
    film compresses it.
+
+## Part 4 (clips N31–N40): load 4, "many more beliefs"
+
+Written on 15 Dec 2026, before any clip of part 4 was recorded. Sources found by search in this work (snippets read; no page
+opened in full). **QUOTED** = the snippet states it. **MEMORY** = standard knowledge, not looked up in this work; to be
+checked before publishing where marked.
+
+- **Dick** = M. Dickens, "Multilingual Christian Manuscripts from Turfan", *JCSSS* 9 (2009), and E. Hunter / SOAS, "Syriac,
+  Sogdian and Old Uyghur Manuscripts from Bulayïq". **EIr-Bul** = Encyclopaedia Iranica, "Bulayïq".
+  **Hud** = Hunter and Coakley, *A Syriac Service-Book from Turfan* (2017), publisher's summary; and the *Entangled Religions* paper on MIK III 45.
+- **BT** = biblicaltraining.org, "Alopen". **Grok** = Grokipedia, "Xi'an Stele" and "Alopen" (a generated encyclopaedia: used
+  only where BT or another source agrees). **BK** = Church of Beth Kokheh Journal, lecture of 2010 (gives the edict in Wylie's translation).
+- **WP-Mani** = Wikipedia, "Mani (prophet)". **Orch** = orchontal.de, "Manichaeism" (the Karabalgasun project). **HT** = osakawire.com
+  "Hidden Threads" (as in part 3: only with a second source). **Kos** = G. Kósa, "Mānī on the Margins" (2021).
+- **BL** = British Library Asian and African studies blog, U. Sims-Williams, 2020, as quoted on languagehat.com.
+  **ZZ** = Zhang Zhan, "Two Judaeo-Persian Letters from Eighth-Century Khotan", *BAI* (2023). **EIr-JP** = Encyclopaedia Iranica, "Judeo-Persian language".
+- **Per** = "The Last Sasanians in Chinese Literary Sources" (2018) and the blog pages that summarise the Tang histories on Peroz.
+- **WP-Kar** = Wikipedia, "Kara-Khanid Khanate"; **Grok-Kar** = Grokipedia, the same entry (only with WP-Kar). **Alm** = V. Almonte, "Du Huan's Perception of the Ecumene in the 8th Century".
+- **Hui** = pages quoting the Tang histories on the suppression of 845 (Baidu Baike in English, "Li Yan"; two summary pages).
+
+### N31 the load
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Four German expeditions to Turfan, 1902–1914; about 40,000 fragments; 20 scripts, 22 languages; now in Berlin | F | Dick | QUOTED |
+| In one oasis: Buddhist cave temples, Manichaean paintings and books, a Christian monastery library at Bulayiq, about 10 km north of Turfan | F | EIr-Bul (10 km); Orch; HT | QUOTED |
+| Five further beliefs on the same roads in the same centuries | O | — | — |
+| Four of them arose in the lands of the Persian empire or came through them; the fifth from Arabia | O | Zoroastrianism (Iran), Mani (Babylonia under the Parthians, then Sasanians), Church of the East (centred in Persia), a Persian-speaking Jew | our grouping |
+| Many carriers did not set out to carry a belief: refugees, merchants, envoys, soldiers | O | — | — |
+
+### N32 the fire
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Zoroastrianism: born in Iran; a fire kept burning, no image in the temple; the religion of India's Parsis | F | standard | MEMORY |
+| State religion of the Sasanian empire, 3rd to 7th century; the Sogdians mostly of the same tradition | F | standard; part 2, N19 | MEMORY |
+| Tang-period texts record temples of this religion at Chang'an and Luoyang | W | standard (the *xian* temples in the Tang city records) | MEMORY: check |
+| Wirkak's tomb (N14): a figure half man, half bird, the mouth covered, before a fire altar | F | standard (the Shi Jun sarcophagus, Xi'an, 580) | MEMORY: check against a picture |
+| The mouth is covered so that breath does not defile the fire; Parsi priests still do so | F | standard (the *padam*) | MEMORY |
+| A Sogdian-script leaf from the Dunhuang cave, about the 9th century, with one of the oldest prayers; older by centuries than the other manuscripts of it | F | standard (British Library Or.8212/84, the *Ashem Vohu*) | MEMORY: **not confirmed by the search** |
+| The religion did not seek converts; little evidence of Chinese converts | H | standard | MEMORY |
+
+### N33 the prince
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| 651: the Sasanian empire ended; Yazdegerd III killed near Merv | F | Per | QUOTED |
+| His son Peroz went east; asked the Tang for help; no army came | F | Per (embassies 661–664) | QUOTED |
+| 661: recognised as head of a "Persian command"; 662: the title "king of Persia" | F | Per | QUOTED |
+| 670s: Peroz came to Chang'an (673–674, again 675); Gaozong gave him a general's title | F | Per | QUOTED |
+| 677: he asked leave to build a "Persian temple" at Chang'an; fire temple or church is disputed | H | Per (both readings are in the snippets) | QUOTED |
+| He died there two years later | F | Per (679; other snippets say 677–678 or 678–679) | QUOTED: the dates differ |
+| 61 headless statues of foreign rulers and envoys before Gaozong's tomb; one inscribed "Peroz, king of Persia" | F | Per | QUOTED |
+| 874: gravestone of a young woman at Chang'an in two languages, Middle Persian and Chinese, with the name Suren | F | Per (snippet: "872/874", "princess of the Suren family") | QUOTED; "young" is MEMORY |
+
+### N34 Mani
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Born 216 in Babylonia (today Iraq); raised in a Jewish-Christian baptist group | F | WP-Mani; Orch | QUOTED |
+| Light against darkness; messengers in every age: the Buddha to India, Zarathustra to Persia, Jesus to the West, and now himself | W | Mani's *Shabuhragan* as quoted by al-Biruni | MEMORY: check wording |
+| He wrote his own books and made a picture book for those who could not read | F | WP-Mani; HT | QUOTED |
+| He sent disciples to teach in the local language; west as far as Egypt, east to Central Asia | H | standard | MEMORY |
+| Shapur I favoured him; Bahram I did not; the Zoroastrian priests opposed him; he died in chains in prison, 274 or 277 | F | WP-Mani; Orch | QUOTED |
+| Spread through the Roman empire; Augustine followed it for nine years in North Africa | F | standard | MEMORY |
+| Sogdians carried it east; in China Mani was called "the Buddha of Light" | F | HT; Kos | QUOTED |
+| Banned by Rome, by Persia, later by the caliphs | H | standard | MEMORY |
+
+### N35 the Uyghur court
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| 731: the Tang court asked a Manichaean cleric for a summary; part of it was found at Dunhuang | F | HT; Kos | QUOTED |
+| 732: the edict: a false teaching that calls itself Buddhism; forbidden to Chinese; "western barbarians" are not to be punished, as it is their own custom | W | Kos (gives the Chinese text of the *Tongdian*) | QUOTED |
+| The An Lushan rebellion; the Tang asked the Uyghurs for help | F | HT; part 2, N18 | QUOTED |
+| 762: Bögü Khagan at Luoyang met Manichaean clerics (Sogdians) and took some home | F | Orch (762 or 763); HT (four); Kos (five) | QUOTED: the film says "some" |
+| The trilingual inscription at the Uyghur capital (Turkic, Sogdian, Chinese): give up blood sacrifice and the worship of images | W | HT; Orch | QUOTED |
+| The only time Manichaeism was a state religion | H | Orch; HT | QUOTED |
+| The Tang relaxed the ban under Uyghur pressure; 840 the Uyghur empire fell; the people moved to Turfan | F | HT (temple of 768); Orch | QUOTED |
+| The Cao'an temple in Fujian: a stone statue of 1339; local people burn incense, many not knowing who it is; the only surviving Manichaean temple | F | HT (cites the UNESCO listing of 2021) | QUOTED from one summary page |
+
+### N36 the stone
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| About 1625: workmen digging foundations near Xi'an found the stone | F | BT; Grok | QUOTED |
+| About 2.8 m tall; a cross among clouds at the top; about 1,800 Chinese characters; another script at the edges | F | Grok (2.79 m; 1,780 characters; cross amid dragons and clouds); another page says "about 2,000" | QUOTED |
+| The Jesuits saw it; the edge script is Syriac; some in Europe called it a forgery; now accepted as genuine | H | BT; Grok | QUOTED |
+| 635: Alopen came from Daqin; Taizong sent a minister to receive him; the books translated in the palace library | W | the stele, in BT, BK | QUOTED |
+| 638: the edict; a monastery in the capital with 21 monks | W | BT; BK | QUOTED |
+| The edict is also in the Tang state records | F | Grok ("Tang dynastic histories … confirm the 638 edict") | QUOTED from a weak source; standard (*Tang huiyao*) |
+| Set up in 781; written by the monk Jingjing, Syriac name Adam; about seventy names at the edge | F | BT; BK ("some 70") | QUOTED |
+| The Church of the East, grown inside the Persian empire, its head in today's Iraq | F | BT; standard (Seleucia-Ctesiphon) | QUOTED / MEMORY |
+
+### N37 the luminous teaching
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| The edict's opening: "Right principles have no invariable name, holy men have no invariable station; instruction is established in accordance with the locality, with the object of benefiting the people" | W | BK (Wylie's translation) | QUOTED; the Tamil is our rendering |
+| The name *Jingjiao*, "luminous teaching"; first called "the Persian religion"; 745: renamed after Daqin | F | BT; a summary page quoting the decree of 745 | QUOTED |
+| Their books were called sutras; the word for monk was the Buddhist one; Buddhist and Daoist words were borrowed | H | "The Sutra of Jesus the Messiah" in a snippet; the rest standard | QUOTED / MEMORY |
+| Bulayiq, 1905: one man of the German party dug the library out in one day from one spot; about 1,100 fragments | F | Dick; Hud (Theodor Bartus) | QUOTED |
+| About 450 Syriac; about 600 Sogdian (550 in Syriac script, 50 in Sogdian script); liturgy in Syriac, readings and saints' lives in Sogdian | F | Dick | QUOTED |
+| A service book of 60 leaves; carbon date 771–884; probably written at Merv and carried to Turfan | H | Hud (60 or 61 leaves) | QUOTED |
+
+### N38 the letter
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| January 1901: Stein found the sheet at Dandan-Uiliq near Khotan | F | EIr-JP; BL | QUOTED |
+| Hebrew script, Persian language; the beginning and end of each line lost | F | BL | QUOTED |
+| A business letter: sheep, cloth, "more than 20 letters", a harp to teach a girl | W | BL | QUOTED |
+| 2004: a second, nearly whole leaf reached the National Library of China; the same writer | H | BL; ZZ | QUOTED |
+| "They killed and captured all the Tibetans" at Kashgar; he gave 100 strings, 100,000 coins | W | BL | QUOTED |
+| Gifts to officials: a vase, scent, silk cloth, sugar | W | BL | QUOTED |
+| End of the 8th or start of the 9th century; the oldest document of substance in early New Persian | H | BL (about 790); ZZ (791; the Kashgar news about 802) | QUOTED |
+| Only two Hebrew words in Stein's leaf, one of them "rabbi"; the word for God is Persian | F | EIr-JP | QUOTED |
+| Among the oldest direct evidence of Jewish merchants on these roads | O | EIr-JP (Tang-e Azao inscriptions, 752/3, of the same age) | our reading |
+
+### N39 Islam
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| Born in Arabia in the 7th century; its armies at Samarkand within a hundred years | F | part 2, N17 (712, 722) | internal |
+| 751, the Talas river: Abbasid against Tang; the Karluks joined the Abbasid side; the Tang lost | F | Alm; Grok-Kar | QUOTED |
+| The battle did not make Central Asia Muslim; that took more than two hundred years | H | Grok-Kar ("widespread conversion occurred later"); the dates below | QUOTED / our reading |
+| Du Huan, captured at Talas, taken as far as Iraq, returned by merchant ship to Guangzhou in 762 and wrote a record | F | Alm; a second paper (Kufa) | QUOTED |
+| The book is lost; extracts survive in another work; among the earliest Chinese descriptions of the Islamic world | W | Alm (Du You's *Tongdian*, 801) | QUOTED |
+| Satuq Bughra Khan of the Karakhanids, at Kashgar, converted (about 934) through Muslim merchants and scholars | T | WP-Kar; a summary page ("according to tradition … with the help of Muslim merchants and scholars") | QUOTED |
+| 960: "200,000 tents of the Turks" converted | W | WP-Kar (Ibn Miskawaih, Ibn al-Athir) | QUOTED |
+| 1006: the Karakhanids took Khotan; a Buddhist kingdom for about a thousand years | F | WP-Kar; "a thousand years" MEMORY | QUOTED / MEMORY |
+
+### N40 slip 4
+| Statement | Tag | Source | How |
+|---|---|---|---|
+| 845: Wuzong, a Daoist; the monasteries paid no tax and held much land and many people | H | Hui | QUOTED |
+| 4,600 monasteries, 40,000 shrines, 260,000 monks and nuns returned to lay life | W | Hui (260,500 in the fuller figure) | QUOTED |
+| The petition: the Daqin and "Muhu" temples must not alone be left; more than 3,000 returned to lay life | W | Hui | QUOTED |
+| The emperor died the next year; Buddhism recovered | F | standard (Wuzong died 846) | MEMORY |
+| About 140 years later a Christian monk returned from China: "Christianity is extinct in China … only one Christian left" | W | a summary page citing Wikipedia (986; the source is Ibn al-Nadim's *Fihrist*) | QUOTED, **weak** |
+| What lasted: the fire temples gone from China; Manichaeism gone everywhere; the Church of the East gone from China but alive in Iraq and India; Islam from Kashgar into China | H | standard | MEMORY |
+| Slip 4: many beliefs; Persia and Arabia; refugees and merchants; "each its own count" | O | — | — |
+
+### Doubts of part 4 (to appear in PUBLISH.md)
+
+1. **Religion is the subject of this part.** Every faith is described from outside, by finds and dated documents; no doctrine is
+   judged. Lines to read with care before publishing: N34 (Mani's claim about earlier messengers is given as his claim, under
+   the "writer of the time" mark), N39 (the conversion of the Turks; the fall of Khotan), N40 ("what lasted").
+2. Given from memory and not confirmed by the search: the Dunhuang prayer leaf (N32), the bird-priest of Wirkak's tomb
+   (N32), the Tang records of the temples (N32), Mani's list of messengers (N34), Augustine's nine years (N34).
+3. Peroz's dates differ between the pages (arrival 673–675; death 677 to 679). The film says "the 670s" and "two years later".
+4. The stele's size and character count differ slightly between pages (1,780; "about 2,000"); the film says "about 1,800".
+5. The monk's report of 986/987 rests on a summary page. "140 years later" is our arithmetic from 845.
+6. The Church of the East returned to China under the Mongols; the film's "gone from China" leaves that out (it belongs to part 7).
+7. N31 counts "five more beliefs"; Daoism and others are left out, as the load is about what came from the west.

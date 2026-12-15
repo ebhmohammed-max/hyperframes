@@ -1011,5 +1011,261 @@
   "look": "G",
   "file": "EP45_095_N29q03_nara.jpg",
   "prompt": "The great timber hall of an eighth-century Buddhist temple in Japan seen from far across a wide gravel court, tiled hipped roof, rows of very small robed monks standing in the court seen from behind, banners on tall poles without any symbols, morning haze. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 96,
+  "clip": "N31",
+  "q": 0,
+  "k": 0,
+  "name": "turfan",
+  "look": "G",
+  "file": "EP45_096_N31q00_turfan.jpg",
+  "prompt": "The ruins of a large ancient mud-brick city in a desert oasis seen from a rise: roofless walls, eroded towers and a broken stupa mound of pale earth, bare red sandstone hills behind, a line of green vineyards and poplars at the edge, low evening sun, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 97,
+  "clip": "N31",
+  "q": 3,
+  "k": 0,
+  "name": "m_five",
+  "look": "M",
+  "file": "EP45_097_N31q03_m_five.jpg",
+  "map": "five",
+  "prompt": "MAP, drawn in code: film/maps.mjs, five"
+ },
+ {
+  "n": 98,
+  "clip": "N40",
+  "q": 0,
+  "k": 0,
+  "name": "closed",
+  "look": "G",
+  "file": "EP45_098_N40q00_closed.jpg",
+  "prompt": "The empty courtyard of a Chinese Buddhist monastery of the ninth century after it was closed: the wooden gates shut and barred with a plank, an empty stone pedestal where a statue stood, a large bronze bell lying on the ground beside a cart, fallen leaves on the paving, grey morning light, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 99,
+  "clip": "N32",
+  "q": 2,
+  "k": 0,
+  "name": "m_fireroad",
+  "look": "M",
+  "file": "EP45_099_N32q02_m_fireroad.jpg",
+  "map": "fireroad",
+  "prompt": "MAP, drawn in code: film/maps.mjs, fireroad"
+ },
+ {
+  "n": 100,
+  "clip": "N33",
+  "q": 0,
+  "k": 0,
+  "name": "m_peroz",
+  "look": "M",
+  "file": "EP45_100_N33q00_m_peroz.jpg",
+  "map": "peroz",
+  "prompt": "MAP, drawn in code: film/maps.mjs, peroz"
+ },
+ {
+  "n": 101,
+  "clip": "N33",
+  "q": 5,
+  "k": 0,
+  "name": "qianling",
+  "look": "G",
+  "file": "EP45_101_N33q05_qianling.jpg",
+  "prompt": "A broad stone-paved ceremonial avenue leading to a grassy tomb hill in north China, on both sides rows of weathered life-size stone statues of standing men in long robes, every statue without its head, the bodies seen from behind and from far, overcast light, no visitors. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 102,
+  "clip": "N34",
+  "q": 0,
+  "k": 0,
+  "name": "m_mani0",
+  "look": "M",
+  "file": "EP45_102_N34q00_m_mani0.jpg",
+  "map": "mani0",
+  "prompt": "MAP, drawn in code: film/maps.mjs, mani0"
+ },
+ {
+  "n": 103,
+  "clip": "N34",
+  "q": 0,
+  "k": 1,
+  "name": "babylonia",
+  "look": "G",
+  "file": "EP45_103_N34q00_babylonia.jpg",
+  "prompt": "A flat river plain of lower Mesopotamia at dawn: date palm groves along an irrigation canal, reed beds, a small village of mud-brick houses with flat roofs, a reed boat drawn up on the bank, mist over the water, no people close. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 104,
+  "clip": "N34",
+  "q": 3,
+  "k": 0,
+  "name": "m_mani1",
+  "look": "M",
+  "file": "EP45_104_N34q03_m_mani1.jpg",
+  "map": "mani1",
+  "prompt": "MAP, drawn in code: film/maps.mjs, mani1"
+ },
+ {
+  "n": 105,
+  "clip": "N35",
+  "q": 2,
+  "k": 0,
+  "name": "orkhon",
+  "look": "G",
+  "file": "EP45_105_N35q02_orkhon.jpg",
+  "prompt": "A wide green river valley of the Mongolian steppe seen from a hill: a large rectangular citadel with high rammed-earth walls and corner towers, hundreds of round white felt tents spread around it, herds of horses, tiny riders far away, big sky with clouds. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 106,
+  "clip": "N35",
+  "q": 3,
+  "k": 0,
+  "name": "m_uyghur",
+  "look": "M",
+  "file": "EP45_106_N35q03_m_uyghur.jpg",
+  "map": "uyghur",
+  "prompt": "MAP, drawn in code: film/maps.mjs, uyghur"
+ },
+ {
+  "n": 107,
+  "clip": "N35",
+  "q": 6,
+  "k": 0,
+  "name": "m_uymove",
+  "look": "M",
+  "file": "EP45_107_N35q06_m_uymove.jpg",
+  "map": "uymove",
+  "prompt": "MAP, drawn in code: film/maps.mjs, uymove"
+ },
+ {
+  "n": 108,
+  "clip": "N35",
+  "q": 7,
+  "k": 0,
+  "name": "m_fujian",
+  "look": "M",
+  "file": "EP45_108_N35q07_m_fujian.jpg",
+  "map": "fujian",
+  "prompt": "MAP, drawn in code: film/maps.mjs, fujian"
+ },
+ {
+  "n": 109,
+  "clip": "N36",
+  "q": 0,
+  "k": 0,
+  "name": "stelefind",
+  "look": "G",
+  "file": "EP45_109_N36q00_stelefind.jpg",
+  "prompt": "A tall dark limestone slab with a rounded carved top lying half uncovered in a freshly dug earth pit beside old brick foundations, spades and baskets of earth at the edge, two workmen in plain seventeenth-century Chinese clothes seen from behind and far, the face of the slab in shadow and blank, dusty morning light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 110,
+  "clip": "N36",
+  "q": 1,
+  "k": 0,
+  "name": "w_stele",
+  "look": "W",
+  "file": "EP45_110_N36q01_w_stele.jpg",
+  "work": "The Xi'an stele (\"Memorial of the propagation in China of the luminous religion from Daqin\"), set up in 781: ink rubbing of the front. Stele: Beilin Museum, Xi'an",
+  "prompt": "REPRODUCTION, not generated. Find: The Xi'an stele (\"Memorial of the propagation in China of the luminous religion from Daqin\"), set up in 781: ink rubbing of the front. Stele: Beilin Museum, Xi'an"
+ },
+ {
+  "n": 111,
+  "clip": "N36",
+  "q": 3,
+  "k": 0,
+  "name": "m_alopen",
+  "look": "M",
+  "file": "EP45_111_N36q03_m_alopen.jpg",
+  "map": "alopen",
+  "prompt": "MAP, drawn in code: film/maps.mjs, alopen"
+ },
+ {
+  "n": 112,
+  "clip": "N37",
+  "q": 5,
+  "k": 0,
+  "name": "m_book",
+  "look": "M",
+  "file": "EP45_112_N37q05_m_book.jpg",
+  "map": "book",
+  "prompt": "MAP, drawn in code: film/maps.mjs, book"
+ },
+ {
+  "n": 113,
+  "clip": "N38",
+  "q": 0,
+  "k": 0,
+  "name": "m_dandan",
+  "look": "M",
+  "file": "EP45_113_N38q00_m_dandan.jpg",
+  "map": "dandan",
+  "prompt": "MAP, drawn in code: film/maps.mjs, dandan"
+ },
+ {
+  "n": 114,
+  "clip": "N38",
+  "q": 0,
+  "k": 1,
+  "name": "dandan",
+  "look": "G",
+  "file": "EP45_114_N38q00_dandan.jpg",
+  "prompt": "The remains of an ancient settlement buried by desert sand: rows of bleached wooden posts and the tops of wattle walls sticking out of rippled dunes, dead poplar trunks, wind blowing sand along the crests, empty desert to the horizon, late light, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 115,
+  "clip": "N38",
+  "q": 4,
+  "k": 0,
+  "name": "m_dandan2",
+  "look": "M",
+  "file": "EP45_115_N38q04_m_dandan2.jpg",
+  "map": "dandan2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, dandan2"
+ },
+ {
+  "n": 116,
+  "clip": "N39",
+  "q": 1,
+  "k": 0,
+  "name": "m_talas",
+  "look": "M",
+  "file": "EP45_116_N39q01_m_talas.jpg",
+  "map": "talas",
+  "prompt": "MAP, drawn in code: film/maps.mjs, talas"
+ },
+ {
+  "n": 117,
+  "clip": "N39",
+  "q": 1,
+  "k": 1,
+  "name": "talas",
+  "look": "G",
+  "file": "EP45_117_N39q01_talas.jpg",
+  "prompt": "A wide shallow river crossing a grassy steppe valley below snow-streaked mountains, seen from a high ridge, on each side of the river a great dust cloud rising far away from two distant armies too small to make out, banners as tiny specks without symbols, heavy summer sky. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 118,
+  "clip": "N39",
+  "q": 3,
+  "k": 0,
+  "name": "m_duhuan",
+  "look": "M",
+  "file": "EP45_118_N39q03_m_duhuan.jpg",
+  "map": "duhuan",
+  "prompt": "MAP, drawn in code: film/maps.mjs, duhuan"
+ },
+ {
+  "n": 119,
+  "clip": "N39",
+  "q": 8,
+  "k": 0,
+  "name": "m_khotan2",
+  "look": "M",
+  "file": "EP45_119_N39q08_m_khotan2.jpg",
+  "map": "khotan2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, khotan2"
  }
 ]

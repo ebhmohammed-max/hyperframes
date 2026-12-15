@@ -304,5 +304,107 @@
   "part": 3,
   "card": null,
   "ch": 3
+ },
+ {
+  "id": "N31",
+  "slug": "beliefs",
+  "sec": "4",
+  "title": "இன்னும் பல நம்பிக்கைகள்",
+  "stamp": "ஒரே பாதையில எத்தனை மதங்கள் போச்சு?",
+  "part": 4,
+  "card": [
+   4
+  ],
+  "ch": 4
+ },
+ {
+  "id": "N32",
+  "slug": "fire",
+  "sec": "4",
+  "title": "",
+  "stamp": "",
+  "part": 4,
+  "card": null,
+  "ch": 4
+ },
+ {
+  "id": "N33",
+  "slug": "peroz",
+  "sec": "4",
+  "title": "",
+  "stamp": "",
+  "part": 4,
+  "card": null,
+  "ch": 4
+ },
+ {
+  "id": "N34",
+  "slug": "mani",
+  "sec": "4",
+  "title": "",
+  "stamp": "",
+  "part": 4,
+  "card": null,
+  "ch": 4
+ },
+ {
+  "id": "N35",
+  "slug": "uyghur",
+  "sec": "4",
+  "title": "",
+  "stamp": "",
+  "part": 4,
+  "card": null,
+  "ch": 4
+ },
+ {
+  "id": "N36",
+  "slug": "stele",
+  "sec": "4",
+  "title": "",
+  "stamp": "",
+  "part": 4,
+  "card": null,
+  "ch": 4
+ },
+ {
+  "id": "N37",
+  "slug": "luminous",
+  "sec": "4",
+  "title": "",
+  "stamp": "",
+  "part": 4,
+  "card": null,
+  "ch": 4
+ },
+ {
+  "id": "N38",
+  "slug": "letter",
+  "sec": "4",
+  "title": "",
+  "stamp": "",
+  "part": 4,
+  "card": null,
+  "ch": 4
+ },
+ {
+  "id": "N39",
+  "slug": "islam",
+  "sec": "4",
+  "title": "",
+  "stamp": "",
+  "part": 4,
+  "card": null,
+  "ch": 4
+ },
+ {
+  "id": "N40",
+  "slug": "slip4",
+  "sec": "4",
+  "title": "",
+  "stamp": "",
+  "part": 4,
+  "card": null,
+  "ch": 4
  }
 ]

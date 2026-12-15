@@ -26,6 +26,9 @@ export const T = {
   bodhgaya: [84.99, 24.7, "போதகயா"], kandahar: [65.7, 31.6, "காந்தஹார்"], mathura: [77.67, 27.49, "மதுரா"], gandhara: [71.6, 34.0, "காந்தாரம்"],
   bamiyan: [67.83, 34.82, "பாமியான்"], nalanda: [85.44, 25.14, "நாளந்தா"], kanchi: [79.7, 12.83, "காஞ்சிபுரம்"], nara: [135.8, 34.68, "நாரா"],
   goguryeo: [125.75, 39.0, "கொகுர்யோ"], baekje: [126.9, 36.3, "பேக்ஜே"],
+  // part 4 (many beliefs)
+  karabalgasun: [102.66, 47.43, "உய்குர் தலைநகர்"], quanzhou: [118.6, 24.9, "ஃபூஜியன்"], dandan: [81.07, 37.77, "தந்தான்-உய்லிக்"], talas: [71.4, 42.9, "தலாஸ்"],
+  guangzhou: [113.26, 23.13, "குவாங்ஜோவ்"], kufa: [44.4, 32.03, ""],
   alexandria: [29.9, 31.2, ""], berenike: [35.47, 23.91, ""], ocelis: [43.4, 12.7, ""], ganges: [88.3, 22.2, ""], rinan: [107.6, 16.6, ""], kanyakumari: [77.54, 8.08, ""],
 };
 // routes: lists of town keys or [lon, lat] way points
@@ -63,6 +66,18 @@ export const R = {
   korea: ["changan", [114, 35.6], [117, 39.4], [122, 41.2], "goguryeo"],
   japan: ["baekje", [128.6, 34.9], [130.9, 33.9], [133.4, 34.25], "nara"],
   gangesIn: ["changan", [104, 31], [100, 26.5], [94.5, 26.2], [90, 25], "ganges"],
+  // part 4
+  peroz: ["ctesiphon", "hamadan", "rayy", "nishapur", "merv", "balkh", [71.0, 37.0], [74.6, 37.6], "yarkand", "khotan", "niya", [85.5, 38.1], "miran", "dunhuang", "zhangye", "wuwei", "lanzhou", "changan"],
+  maniW: ["ctesiphon", [41.5, 34.3], "palmyra", [35.5, 32.5], [31.2, 30.0], [22, 32.2], [10.3, 36.85]],
+  maniE: ["ctesiphon", "hamadan", "rayy", "nishapur", "merv", "bukhara", "samarkand", [69.3, 40.3], "fergana", [73.6, 39.9], "kashgar", "aksu", "kucha", "turfan", "hami", "dunhuang", "zhangye", "wuwei", "lanzhou", "changan"],
+  bogu: ["luoyang", [110.5, 38.5], [106.5, 43.2], "karabalgasun"],
+  uymove: ["karabalgasun", [98.5, 46.0], [93.5, 44.6], "turfan"],
+  book: ["merv", "bukhara", "samarkand", [69.3, 40.3], "fergana", [73.6, 39.9], "kashgar", "aksu", "kucha", "turfan"],
+  talasT: ["changan", "lanzhou", "wuwei", "zhangye", "dunhuang", "hami", "turfan", "kucha", "aksu", [77.5, 42.5], "talas"],
+  talasA: ["merv", "bukhara", "samarkand", [69.3, 41.3], "talas"],
+  duland: ["talas", [69.3, 41.3], "samarkand", "bukhara", "merv", "nishapur", "rayy", "hamadan", "kufa"],
+  dusea: ["kufa", "gulf", [50.5, 27.5], [56.5, 26.2], [60, 23.5], [66, 20], [72, 14], [76.4, 8.2], [80, 5.4], [90, 5.9], [95.4, 6.3], [98.6, 4.6], [100.8, 2.7], [103.7, 1.15], [105.6, 2.6], [108.2, 6], [110.6, 11], [112.6, 17.5], "guangzhou"],
+  kara: ["kashgar", "yarkand", "khotan"],
 };
 // deserts [lon, lat, rx°, ry°, turn°], ranges (lists of [lon, lat]), lakes [lon, lat, rx°, ry°]
 const DESERTS = [[83.2, 39.0, 6.6, 1.75, -4], [104.5, 42.6, 7.5, 2.1, 8], [62.5, 39.6, 3.6, 1.6, 20], [57, 33.3, 3.2, 1.6, -30], [46.5, 22, 5.5, 3.6, -30], [71, 27, 2.2, 1.7, 30], [40.5, 32.4, 2.8, 1.6, 10]];
@@ -283,5 +298,21 @@ export const MAPS = {
   dun: { win: [84, 114, 37.3], routes: [["hexi", "lo"], ["north", "lo"], ["south", "lo"]], towns: [["dunhuang", "t", { big: 1 }], ["changan", "b"]] },
   korea: { win: [100, 142, 36], routes: [["korea", "hi", { arrow: 1 }], ["japan", "hi", { arrow: 1 }]], towns: [["changan", "b"], ["goguryeo", "t"], ["baekje", "l"], ["nara", "b", { big: 1 }]] },
   ends: { win: [57, 157, 23], towns: [["madurai", "l", { big: 1 }], ["nara", "b", { big: 1 }]] },
+  // part 4
+  five: { win: [20, 125, 33.5], routes: NET, words: [["பாரசீகம்", 53, 33, 46, MP.ink, 0.28], ["அரேபியா", 46, 22.5, 46, MP.ink, 0.28]] },
+  fireroad: { win: [30, 126, 38.5], routes: [["s2c", "hi"], ["west", "lo"], ["chain", "lo"]], towns: [["changan", "t", { big: 1 }], ["luoyang", "b", { big: 1 }]], words: [["பாரசீகம்", 52.5, 33, 46, MP.ink, 0.28]] },
+  peroz: { win: [38, 118, 36], routes: [["peroz", "white", { arrow: 1 }]], towns: [["merv", "t"], ["changan", "t", { big: 1 }]], words: [["பாரசீகம்", 51, 31.5, 46, MP.ink, 0.28]] },
+  mani0: { win: [5, 125, 34], routes: NET, towns: [["ctesiphon", "b", { big: 1, name: "பாபிலோனியா" }]], marks: [["ring", 44.58, 33.09, 50]] },
+  mani1: { win: [5, 125, 34], routes: [["maniW", "hi", { arrow: 1 }], ["maniE", "hi", { arrow: 1 }]], towns: [["ctesiphon", "b", { big: 1, name: "பாபிலோனியா" }]], words: [["எகிப்து", 28, 26, 38, MP.ink, 0.2], ["மத்திய ஆசியா", 66, 44.5, 38, MP.ink, 0.2]] },
+  uyghur: { win: [72, 134, 41.0], routes: [["hexi", "lo"], ["bogu", "white", { arrow: 1 }]], towns: [["luoyang", "r", { big: 1 }], ["karabalgasun", "r", { big: 1 }]] },
+  uymove: { win: [80, 120, 43.5], routes: [["bogu", "lo"], ["north", "lo"], ["hexi", "lo"], ["uymove", "hi", { arrow: 1 }]], towns: [["karabalgasun", "r"], ["turfan", "b", { big: 1 }]] },
+  fujian: { win: [90, 134, 29.8], routes: [["hexi", "lo"]], towns: [["changan", "t"], ["quanzhou", "l", { big: 1 }]], marks: [["ring", 118.6, 24.9, 50]] },
+  alopen: { win: [36, 118, 36.5], routes: [["maniE", "hi", { arrow: 1 }]], towns: [["changan", "t", { big: 1 }]], words: [["தாச்சின் ?", 45.5, 38.2, 40, MP.ink, 0.2]] },
+  book: { win: [56, 96, 40.3], routes: [["book", "hi", { arrow: 1 }]], towns: [["merv", "b", { big: 1 }], ["turfan", "b", { big: 1 }]] },
+  dandan: { win: [70, 99.5, 39.8], routes: [["north", "lo"], ["south", "lo"], ["hexi", "lo"]], towns: [["khotan", "b"], ["dandan", "t", { big: 1 }]], marks: [["ring", 81.07, 37.77, 44]], words: [["தக்லமக்கான்", 84.6, 39.4, 40, MP.dim, 0.3]] },
+  dandan2: { win: [70, 99.5, 39.8], routes: [["north", "lo"], ["south", "lo"], ["hexi", "lo"]], towns: [["khotan", "b"], ["dandan", "t"], ["kashgar", "t", { big: 1 }]], marks: [["fire", 75.99, 39.47, 40]] },
+  talas: { win: [50, 115, 40], routes: [["talasT", "white", { arrow: 1 }], ["talasA", "red", { arrow: 1 }]], towns: [["talas", "t", { big: 1 }], ["changan", "b"]] },
+  duhuan: { win: [24, 124, 21], routes: [["duland", "lo"], ["dusea", "sea", { arrow: 1 }]], towns: [["guangzhou", "l", { big: 1 }]], words: [["ஈராக்", 41.5, 33.4, 38, MP.ink, 0.2]] },
+  khotan2: { win: [70, 99.5, 39.8], routes: [["north", "lo"], ["south", "lo"], ["hexi", "lo"], ["kara", "white", { arrow: 1 }]], towns: [["kashgar", "t", { big: 1 }], ["khotan", "b", { big: 1 }]] },
 };
 for (const [k, v] of Object.entries(MAPS)) v._name = k;

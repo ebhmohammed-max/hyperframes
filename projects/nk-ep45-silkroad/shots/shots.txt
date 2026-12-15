@@ -98,3 +98,28 @@ N28|2|w_cave|W|Cave temple at the Thousand Buddhas, Dunhuang, with bundles of ma
 # part 3, N29: two pictures added on 15 Dec (the clip had only maps); to be generated in the turn after the ten of N21-N28
 N29|1|strait|G|a small wooden sailing ship of the sixth century with a single mat sail crossing a grey sea strait toward a far wooded coast with low mountains, seen from high above and far away, overcast morning light, calm swell
 N29|3|nara|G|the great timber hall of an eighth-century Buddhist temple in Japan seen from far across a wide gravel court, tiled hipped roof, rows of very small robed monks standing in the court seen from behind, banners on tall poles without any symbols, morning haze
+# part 4 (N31-N40), rows added on 15 Dec before the recording; the eight G pictures are to be generated in the next turn
+N31|0|turfan|G|the ruins of a large ancient mud-brick city in a desert oasis seen from a rise: roofless walls, eroded towers and a broken stupa mound of pale earth, bare red sandstone hills behind, a line of green vineyards and poplars at the edge, low evening sun, no people
+N31|3|m_five|M|five
+N40|0|closed|G|the empty courtyard of a Chinese Buddhist monastery of the ninth century after it was closed: the wooden gates shut and barred with a plank, an empty stone pedestal where a statue stood, a large bronze bell lying on the ground beside a cart, fallen leaves on the paving, grey morning light, no people
+N32|2|m_fireroad|M|fireroad
+N33|0|m_peroz|M|peroz
+N33|5|qianling|G|a broad stone-paved ceremonial avenue leading to a grassy tomb hill in north China, on both sides rows of weathered life-size stone statues of standing men in long robes, every statue without its head, the bodies seen from behind and from far, overcast light, no visitors
+N34|0|m_mani0|M|mani0
+N34|0|babylonia|G|a flat river plain of lower Mesopotamia at dawn: date palm groves along an irrigation canal, reed beds, a small village of mud-brick houses with flat roofs, a reed boat drawn up on the bank, mist over the water, no people close
+N34|3|m_mani1|M|mani1
+N35|2|orkhon|G|a wide green river valley of the Mongolian steppe seen from a hill: a large rectangular citadel with high rammed-earth walls and corner towers, hundreds of round white felt tents spread around it, herds of horses, tiny riders far away, big sky with clouds
+N35|3|m_uyghur|M|uyghur
+N35|6|m_uymove|M|uymove
+N35|7|m_fujian|M|fujian
+N36|0|stelefind|G|a tall dark limestone slab with a rounded carved top lying half uncovered in a freshly dug earth pit beside old brick foundations, spades and baskets of earth at the edge, two workmen in plain seventeenth-century Chinese clothes seen from behind and far, the face of the slab in shadow and blank, dusty morning light
+N36|1|w_stele|W|The Xi'an stele ("Memorial of the propagation in China of the luminous religion from Daqin"), set up in 781: ink rubbing of the front. Stele: Beilin Museum, Xi'an
+N36|3|m_alopen|M|alopen
+N37|5|m_book|M|book
+N38|0|m_dandan|M|dandan
+N38|0|dandan|G|the remains of an ancient settlement buried by desert sand: rows of bleached wooden posts and the tops of wattle walls sticking out of rippled dunes, dead poplar trunks, wind blowing sand along the crests, empty desert to the horizon, late light, no people
+N38|4|m_dandan2|M|dandan2
+N39|1|m_talas|M|talas
+N39|1|talas|G|a wide shallow river crossing a grassy steppe valley below snow-streaked mountains, seen from a high ridge, on each side of the river a great dust cloud rising far away from two distant armies too small to make out, banners as tiny specks without symbols, heavy summer sky
+N39|3|m_duhuan|M|duhuan
+N39|8|m_khotan2|M|khotan2

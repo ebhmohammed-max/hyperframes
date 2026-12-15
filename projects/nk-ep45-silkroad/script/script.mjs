@@ -19,11 +19,12 @@
 import ch01 from "./ch01.mjs";
 import ch02 from "./ch02.mjs";
 import ch03 from "./ch03.mjs";
+import ch04 from "./ch04.mjs";
 export const TAGS = { F: "பதிவான உண்மை", W: "அந்தக் காலத்து எழுத்து", T: "சொல்லப்படுவது", E: "மதிப்பீடு", H: "ஆய்வாளர் விளக்கம்", O: "எங்க விளக்கம்" };
 export const TITLE = ["பட்டுப் பாதை", "உண்மையில பயணம் செஞ்சது என்ன? · ஒரு வரைபடம் · எட்டு சுமைகள்"];
 export const NCH = 8;
 export const LOADS = ["பேரு", "வணிகர்கள்", "ஒரு மதம்", "பல நம்பிக்கைகள்", "காகிதமும் எண்களும்", "பயிர்களும் கருவிகளும்", "பேரரசும் நோயும்", "கடல்"];
-export const PARTS = [ch01, ch02, ch03];
+export const PARTS = [ch01, ch02, ch03, ch04];
 let FX = {};
 try { FX = (await import("./fx_table.mjs")).default; } catch (e) { if (process.env.FX_STRICT) throw e; }
 export const CLIPS = PARTS.flatMap((p, k) => p.map((c) => ({ ...c, part: k + 1 })));

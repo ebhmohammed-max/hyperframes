@@ -1,6 +1,6 @@
 # EP45 பட்டுப் பாதை: shot list
 
-95 pictures so far: 32 generated pictures of places and things, 52 route maps drawn in code and 11 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
+119 pictures so far: 40 generated pictures of places and things, 67 route maps drawn in code and 12 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
 
 Rules: **no generated face of a real person**; **no writing in any generated picture**; **the maps carry no political borders**.
 
@@ -153,7 +153,7 @@ An ancient desert graveyard of low eroded earthen burial mounds and sunken tomb 
 **038** `EP45_038_N10q02_seven.jpg` [G] (N10 q02: “அண்ணன் போனப்போ கூட இருந்த விலங்குகள் எத்தனைன்னு அந்த ஆவணம் சொல்லுது. ரெண்டு ஒட்டகம். நாலு மாடு. ஒரு கழுதை. மொத்தம் ஏழு. நம்ம மனசுல இருக்கற நூறு ஒட்டக வரிசை இல்ல. ஒரு வியாபாரி; ஏழு விலங்கு.”)  
 A lone merchant of the seventh century walking far away across a wide stony desert leading a very small caravan of two Bactrian camels, four oxen and one donkey loaded with bundles, long evening shadows, seen from a high distant viewpoint. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
 
-**039** `EP45_039_N10q06_m_sam.jpg` [M] (N10 q06: “பட்டு முக்கியமான சுமை இல்லன்னா, எது? அதுக்கு முதல்ல சுமந்தவங்களைப் பார்க்கணும். இந்தப் பாதையோட உண்மையான வியாபாரிகள் சீனர்களும் இல்ல, ரோமர்களும் இல்ல. சமர்கண்ட்ல இருந்து வந்த ஒரு மக்கள். ரெண்டாவது சுமை: சோக்தியர்கள்.”)  
+**039** `EP45_039_N10q06_m_sam.jpg` [M] (N10 q06: “பட்டு முக்கியமான சுமை இல்லன்னா, எது? அதுக்கு முதல்ல சுமந்தவங்களைப் பார்க்கணும். இந்தப் பாதையோட உண்மையான வியாபாரிகள் சீனர்களும் இல்ல, ரோமர்களும் இல்ல. சமர்கண்ட்ல இருந்து வந்த ஒரு மக்கள்.”)  
 MAP, drawn in code: film/maps.mjs, sam
 
 
@@ -395,3 +395,105 @@ A small wooden sailing ship of the sixth century with a single mat sail crossing
 
 **095** `EP45_095_N29q03_nara.jpg` [G] (N29 q03: “இருநூறு வருஷம் கழிச்சு, ஜப்பான் தலைநகர் நாராவுல பேரரசர் ஒரு வெண்கலப் புத்தர் சிலையைச் செய்ய வச்சார். உயரம் ஏறக்குறைய பதினஞ்சு மீட்டர்.”)  
 The great timber hall of an eighth-century Buddhist temple in Japan seen from far across a wide gravel court, tiled hipped roof, rows of very small robed monks standing in the court seen from behind, banners on tall poles without any symbols, morning haze. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N31
+
+**096** `EP45_096_N31q00_turfan.jpg` [G] (N31 q00: “நாலாவது சுமை: இன்னும் பல நம்பிக்கைகள். இந்தச் சுமையை ஒரு ஊர்ல இருந்து ஆரம்பிக்கலாம்: துர்ஃபான். தக்லமக்கான் பாலைவனத்தோட வடகிழக்கு ஓரத்துல இருக்கற ஒரு சோலை.”)  
+The ruins of a large ancient mud-brick city in a desert oasis seen from a rise: roofless walls, eroded towers and a broken stupa mound of pale earth, bare red sandstone hills behind, a line of green vineyards and poplars at the edge, low evening sun, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**097** `EP45_097_N31q03_m_five.jpg` [M] (N31 q03: “போன சுமையில ஒரு மதத்தை மட்டும் பார்த்தோம். ஆனா அதே பாதையில, அதே நூற்றாண்டுகள்ல, இன்னும் அஞ்சு நம்பிக்கைகள் போச்சு. நெருப்பை வணங்கற ஈரானிய மதம். மானி மதம். கிறிஸ்தவம். யூத மதம். கடைசியா இஸ்லாம்.”)  
+MAP, drawn in code: film/maps.mjs, five
+
+
+## N40
+
+**098** `EP45_098_N40q00_closed.jpg` [G] (N40 q00: “கணக்கு பார்க்கறதுக்கு முன்னாடி ஒரு வருஷம்: கி.பி. 845. தாங் பேரரசர் வூசோங்; தாவோ மதத்தவர். மடங்கள் வரி கட்டறது இல்ல; அவங்ககிட்ட நிலமும் ஆட்களும் நிறைய.”)  
+The empty courtyard of a Chinese Buddhist monastery of the ninth century after it was closed: the wooden gates shut and barred with a plank, an empty stone pedestal where a statue stood, a large bronze bell lying on the ground beside a cart, fallen leaves on the paving, grey morning light, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N32
+
+**099** `EP45_099_N32q02_m_fireroad.jpg` [M] (N32 q02: “சோக்திய வியாபாரிகள் சீனாவுக்குப் போனப்போ இந்த மதமும் கூட போச்சு. சாங்ஆன்லயும் லுவோயாங்லயும் இந்த மதத்தோட கோயில்கள் இருந்துச்சுன்னு தாங் காலத்து நூல்கள் சொல்லுது.”)  
+MAP, drawn in code: film/maps.mjs, fireroad
+
+
+## N33
+
+**100** `EP45_100_N33q00_m_peroz.jpg` [M] (N33 q00: “கி.பி. 651. அரபுப் படைகள் சசானியப் பேரரசை முடிச்சு வச்சது. கடைசி அரசன் மூணாம் யஸ்தெகெர்த் கிழக்க ஓடினான். மெர்வ் நகரம் பக்கத்துல கொல்லப்பட்டான்.”)  
+MAP, drawn in code: film/maps.mjs, peroz
+
+**101** `EP45_101_N33q05_qianling.jpg` [G] (N33 q05: “சாங்ஆனுக்கு வடமேற்க, காவ்சோங்கோட கல்லறைக்கு முன்னாடி, அறுபத்தி ஒண்ணு கல் சிலைகள் நிக்குது; வெளிநாட்டு அரசர்களும் தூதுவர்களும். எல்லாத்துக்கும் தலை இல்ல. ஒரு சிலையோட முதுகுல சீன எழுத்து: பாரசீக அரசன் பெரோஸ்.”)  
+A broad stone-paved ceremonial avenue leading to a grassy tomb hill in north China, on both sides rows of weathered life-size stone statues of standing men in long robes, every statue without its head, the bodies seen from behind and from far, overcast light, no visitors. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N34
+
+**102** `EP45_102_N34q00_m_mani0.jpg` [M] (N34 q00: “கி.பி. 216. பாபிலோனியா; இன்னைக்கு ஈராக். அங்க மானின்னு ஒருத்தர் பிறந்தார். வளர்ந்தது ஒரு யூத-கிறிஸ்தவக் குழுவுல.”)  
+MAP, drawn in code: film/maps.mjs, mani0
+
+**103** `EP45_103_N34q00_babylonia.jpg` [G] (N34 q00: “கி.பி. 216. பாபிலோனியா; இன்னைக்கு ஈராக். அங்க மானின்னு ஒருத்தர் பிறந்தார். வளர்ந்தது ஒரு யூத-கிறிஸ்தவக் குழுவுல.”)  
+A flat river plain of lower Mesopotamia at dawn: date palm groves along an irrigation canal, reed beds, a small village of mud-brick houses with flat roofs, a reed boat drawn up on the bank, mist over the water, no people close. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**104** `EP45_104_N34q03_m_mani1.jpg` [M] (N34 q03: “எந்த ஊருக்குப் போனாலும் அந்த ஊர் மொழியில சொல்லுங்கன்னு சீடர்களை அனுப்பினார். மேற்க எகிப்து வரைக்கும்; கிழக்க மத்திய ஆசியா வரைக்கும்.”)  
+MAP, drawn in code: film/maps.mjs, mani1
+
+
+## N35
+
+**105** `EP45_105_N35q02_orkhon.jpg` [G] (N35 q02: “முப்பது வருஷம் கழிச்சு நிலைமை மாறுச்சு. ஆன் லூஷான் கலகம். தலைநகரங்களை மீட்க தாங் அரசு வடக்க இருந்த உய்குர் பேரரசோட உதவியைக் கேட்டுச்சு.”)  
+A wide green river valley of the Mongolian steppe seen from a hill: a large rectangular citadel with high rammed-earth walls and corner towers, hundreds of round white felt tents spread around it, herds of horses, tiny riders far away, big sky with clouds. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**106** `EP45_106_N35q03_m_uyghur.jpg` [M] (N35 q03: “கி.பி. 762. உய்குர் அரசன் போகு ககான் தன் படையோட லுவோயாங்ல இருந்தான். அங்க அவன் மானி மத குருமார்களைச் சந்திச்சான்; சோக்தியர். அவங்கள்ல சிலரைத் தன் தலைநகருக்குக் கூட்டிட்டுப் போனான்.”)  
+MAP, drawn in code: film/maps.mjs, uyghur
+
+**107** `EP45_107_N35q06_m_uymove.jpg` [M] (N35 q06: “உய்குர் அழுத்தத்தால தாங் அரசு தடையைத் தளர்த்துச்சு. கி.பி. 840-ல உய்குர் பேரரசு விழுந்துச்சு. மக்கள் தெற்க துர்ஃபான் சோலைக்கு வந்தாங்க. நாம ஆரம்பத்துல பார்த்த மானி மத ஓவியங்களும் ஏடுகளும் அவங்களோடது.”)  
+MAP, drawn in code: film/maps.mjs, uymove
+
+**108** `EP45_108_N35q07_m_fujian.jpg` [M] (N35 q07: “இந்த மதம் கடைசியா மிஞ்சினது சீனாவோட தென்கிழக்குக் கடற்கரையில. ஃபூஜியன் மாகாணத்துல ஒரு சின்னக் கோயில் இருக்கு. உள்ள ஒரு கல் சிலை; செதுக்கினது 1339-ல. ஊர் மக்கள்ல பலர் அது யாருன்னு தெரியாமலே ஊதுபத்தி ஏத்தறாங்க. அது மானி. உலகத்துல மிஞ்சியிருக்கற ஒரே மானி கோயில் அதுதான்.”)  
+MAP, drawn in code: film/maps.mjs, fujian
+
+
+## N36
+
+**109** `EP45_109_N36q00_stelefind.jpg` [G] (N36 q00: “கி.பி. 1625 வாக்குல. சீனாவோட ஷியான் நகரம்; பழைய சாங்ஆன். அஸ்திவாரம் தோண்டிட்டு இருந்த வேலையாட்களுக்கு மண்ணுக்குள்ள ஒரு பெரிய கல் தட்டுப்பட்டுச்சு.”)  
+A tall dark limestone slab with a rounded carved top lying half uncovered in a freshly dug earth pit beside old brick foundations, spades and baskets of earth at the edge, two workmen in plain seventeenth-century Chinese clothes seen from behind and far, the face of the slab in shadow and blank, dusty morning light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**110** `EP45_110_N36q01_w_stele.jpg` [W] (N36 q01: “உயரம் ஏறக்குறைய மூணு மீட்டர். உச்சியில மேகங்களுக்கு நடுவுல ஒரு சிலுவை. கீழ ஏறக்குறைய ஆயிரத்தி எண்ணூறு சீன எழுத்து. ஓரங்கள்ல வேற ஒரு எழுத்து; அங்க யாருக்கும் படிக்கத் தெரியாத எழுத்து.”)  
+REPRODUCTION, not generated. Find: The Xi'an stele ("Memorial of the propagation in China of the luminous religion from Daqin"), set up in 781: ink rubbing of the front. Stele: Beilin Museum, Xi'an
+
+**111** `EP45_111_N36q03_m_alopen.jpg` [M] (N36 q03: “கல் சொல்றது இது. கி.பி. 635-ல தாச்சின்ங்கற மேற்கு நாட்டுல இருந்து அலோபென்ங்கற ஒரு துறவி சாங்ஆனுக்கு வந்தார். பேரரசர் தைசோங் ஒரு அமைச்சரை அனுப்பி அவரை வரவேற்றார். அவர் கொண்டு வந்த நூல்களை அரண்மனை நூலகத்துல மொழிபெயர்க்கச் சொன்னார்.”)  
+MAP, drawn in code: film/maps.mjs, alopen
+
+
+## N37
+
+**112** `EP45_112_N37q05_m_book.jpg` [M] (N37 q05: “ஒரு வழிபாட்டு நூல்ல அறுபது ஏடுகள் மிஞ்சியிருக்கு. அறிவியல் முறையில கணிச்ச காலம் கி.பி. 771-க்கும் 884-க்கும் நடுவுல. அது எழுதப்பட்டது மெர்வ் நகரத்துல இருக்கலாம்னு ஆய்வாளர்கள் நினைக்கறாங்க; அங்க இருந்து துர்ஃபானுக்குக் கொண்டு வந்தது.”)  
+MAP, drawn in code: film/maps.mjs, book
+
+
+## N38
+
+**113** `EP45_113_N38q00_m_dandan.jpg` [M] (N38 q00: “1901, ஜனவரி. தக்லமக்கான் பாலைவனத்தோட தெற்கு ஓரம்; கோட்டான் பக்கத்துல தந்தான்-உய்லிக்ங்கற மணல் மூடின ஊர். ஆரல் ஸ்டைன் அங்க ஒரு காகிதத் துண்டை எடுத்தார்.”)  
+MAP, drawn in code: film/maps.mjs, dandan
+
+**114** `EP45_114_N38q00_dandan.jpg` [G] (N38 q00: “1901, ஜனவரி. தக்லமக்கான் பாலைவனத்தோட தெற்கு ஓரம்; கோட்டான் பக்கத்துல தந்தான்-உய்லிக்ங்கற மணல் மூடின ஊர். ஆரல் ஸ்டைன் அங்க ஒரு காகிதத் துண்டை எடுத்தார்.”)  
+The remains of an ancient settlement buried by desert sand: rows of bleached wooden posts and the tops of wattle walls sticking out of rippled dunes, dead poplar trunks, wind blowing sand along the crests, empty desert to the horizon, late light, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**115** `EP45_115_N38q04_m_dandan2.jpg` [M] (N38 q04: “புது ஏட்டுல ஒரு செய்தி இருக்கு: காஷ்கர்ல திபெத்தியர்களை எல்லாம் கொன்னுட்டாங்க, பிடிச்சுட்டாங்க. அந்தப் போருக்கு இவர் கொடுத்த பங்கு: நூறு சரம் காசு; அதாவது ஒரு லட்சம் காசு.”)  
+MAP, drawn in code: film/maps.mjs, dandan2
+
+
+## N39
+
+**116** `EP45_116_N39q01_m_talas.jpg` [M] (N39 q01: “கி.பி. 751. தலாஸ் நதி; இன்னைக்கு கஜகஸ்தான் எல்லையில. மேற்க இருந்து அப்பாசிய கலீஃபாவோட படை. கிழக்க இருந்து தாங் படை. கார்லுக் துருக்கியர் அப்பாசியர் பக்கம் சேர்ந்தாங்க. தாங் படை தோத்துச்சு.”)  
+MAP, drawn in code: film/maps.mjs, talas
+
+**117** `EP45_117_N39q01_talas.jpg` [G] (N39 q01: “கி.பி. 751. தலாஸ் நதி; இன்னைக்கு கஜகஸ்தான் எல்லையில. மேற்க இருந்து அப்பாசிய கலீஃபாவோட படை. கிழக்க இருந்து தாங் படை. கார்லுக் துருக்கியர் அப்பாசியர் பக்கம் சேர்ந்தாங்க. தாங் படை தோத்துச்சு.”)  
+A wide shallow river crossing a grassy steppe valley below snow-streaked mountains, seen from a high ridge, on each side of the river a great dust cloud rising far away from two distant armies too small to make out, banners as tiny specks without symbols, heavy summer sky. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**118** `EP45_118_N39q03_m_duhuan.jpg` [M] (N39 q03: “அந்தப் போர்ல பிடிபட்ட சீன வீரர்கள்ல ஒருத்தன் பேரு து ஹுவான். அவனை ஈராக் வரைக்கும் கொண்டு போனாங்க. பதினொரு வருஷம் கழிச்சு, 762-ல, ஒரு வியாபாரக் கப்பல்ல குவாங்ஜோவ் துறைமுகத்துக்குத் திரும்பி வந்தான். தான் பார்த்ததை எழுதினான்.”)  
+MAP, drawn in code: film/maps.mjs, duhuan
+
+**119** `EP45_119_N39q08_m_khotan2.jpg` [M] (N39 q08: “1006-ல கரகானியர் கோட்டானைப் பிடிச்சாங்க. ஏறக்குறைய ஆயிரம் வருஷம் பௌத்த நாடா இருந்த சோலை. போன சுமையோட கோட்டைகள்ல ஒண்ணு அப்படி முடிஞ்சுது.”)  
+MAP, drawn in code: film/maps.mjs, khotan2
