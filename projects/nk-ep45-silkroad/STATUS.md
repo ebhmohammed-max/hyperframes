@@ -10,8 +10,8 @@ Form, types, the plan of the eight parts: `OUTLINE.md`. Sources: `RESEARCH_NOTES
 | Part | Clips | Script | Fact sheet | Narration | Pictures | Composed | Rendered | On Drive |
 |---|---|---|---|---|---|---|---|---|
 | 1 the name | N01–N10 | written | written | **all ten recorded** | 39 rows, all made (12 generated, 23 maps, 4 reproductions) | all ten + title | **all eleven rendered, looked at, measured; joined** (`bash tools/join.sh part 1`) | recordings, pictures, sources: yes; **film: `EP45_SilkRoad_part1.mp4`** (see the table under Drive) |
-| 2 the merchants | N11–N20 | written | written | **all ten recorded** | all made: 8 generated, 17 maps, 6 reproductions (87–92) | all ten | N13, N14 rendered, looked at, measured; N15–N19, then N11 and N12 again, and N20 in the queue | recordings, pictures, sources: yes; film: no |
-| 3 one religion | N21–N30 | written | written | **N21–N29 recorded; N30 not** | 12 maps; 10 of 12 generated pictures made (`strait`, `nara` of N29 not); 1 reproduction (93); others not searched | N21–N28 composed and looked at (12 frames each); N29 waits for its two pictures | N21–N28 in the queue | recordings, pictures, 093: yes; film: no |
+| 2 the merchants | N11–N20 | written | written | **all ten recorded** | all made: 8 generated, 17 maps, 6 reproductions (87–92) | all ten | **all ten rendered and looked at (nine frames each; N11 and N12 rendered a second time after a plate mend); joined** (`bash tools/join.sh part 2`): 16 min 35 s, −14.7 LUFS, peak −3.2 dBFS | recordings, pictures, sources: yes; **film: `EP45_SilkRoad_part2.mp4`** |
+| 3 one religion | N21–N30 | written | written | **N21–N29 recorded; N30 not** | 12 maps; 10 of 12 generated pictures made (`strait`, `nara` of N29 not); 1 reproduction (93); others not searched | N21–N28 composed and looked at (12 frames each); N29 waits for its two pictures | N21–N26 rendered (N21–N23 looked at); N27, N28 in the queue at 18:48 UTC; N29, N30 not | recordings, pictures, 093: yes; film: no |
 | 4 many beliefs | N31–N40 | **written** (ten clips, 1,398–1,483 characters each) | **written, from search snippets only; five items from memory** | no (text files ready: `narration/text/N31.txt`–`N40.txt`) | rows 96–119 in `shots/shots.txt`: 15 maps made and looked at; 1 reproduction (110, the stele rubbing; licence line not read); **0 of 9 generated pictures made** | no (plates written in `script/fx_table.mjs`, never seen on a frame) | no | no |
 | 5 paper and numbers | N41–N50 | **written** (ten clips, 1,387–1,491 characters each) | **written, from search snippets only; seven items from memory** | no (text files ready: `narration/text/N41.txt`–`N50.txt`) | no | no | no | no |
 | 6 crops and tools | N51–N60 | **written** (ten clips, 1,394–1,495 characters each) | **written, from search snippets only; four items from memory** | no (text files ready: `narration/text/N51.txt`–`N60.txt`) | no | no | no | no |
@@ -112,6 +112,7 @@ Folder `EP45_SilkRoad`, id `1bknrBbCfMIFB7tTX2FmR3XVWNOR5jqE4`.
 | `EP45_work_093_dunhuang_cave_1907.jpg` | `1_og-3NnmqCcbtUP8-XHnjkaNiMNAL7ea` | source file of reproduction 093 |
 | `EP45_work_110_xian_stele_rubbing.jpg` | `1be7iCZMFwJnIQienp2gbIt4wI2x_XpaI` | source file of reproduction 110 (330×881; licence line not read) |
 | **`EP45_SilkRoad_part1.mp4`** | `1i_Go9nW_kHsyaHNG2KuUhPSkcr7EeW1K` | **part 1 of the film, 16 min 19 s**, 700,380,064 bytes, md5 `415be6b57ef374a0ab46f0474c3ae5c8` (size and md5 read back from Drive) |
+| **`EP45_SilkRoad_part2.mp4`** | `1iAoaHTkxOg68Uavcxv0xaHD0aAp_EjcO` | **part 2 of the film, 16 min 35 s**, 591,243,630 bytes, md5 `3056364463bda562ca795ba283a6f430` (size and md5 read back from Drive) |
 
 ## After a wipe of the machine
 
