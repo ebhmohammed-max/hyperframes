@@ -290,6 +290,13 @@ ${G.html}${cardHtml}${credHtml}${fadeOut ? `    <div id="p-out" class="clip" dat
     if (p && p.q === c.q && [...(p.text + c.text)].length <= 40 && !/…$/.test(p.text)) { p.text += " " + c.text; p.vEnd = c.vEnd; }
     else merged.push({ ...c });
   }
+  // an era word (கி.பி. / கி.மு.) is never left alone at the end of a caption: it moves to the caption that carries its year
+  for (let i = 0; i < merged.length - 1; i++) {
+    const m = merged[i].text.match(/^(.*?)\s*(கி\.(?:பி|மு)\.)$/s);
+    if (!m || merged[i + 1].q !== merged[i].q) continue;
+    merged[i + 1].text = m[2] + " " + merged[i + 1].text;
+    if (m[1]) merged[i].text = m[1]; else { merged[i + 1].t0 = merged[i].t0; merged.splice(i, 1); i--; }
+  }
   merged.forEach((c, i) => {
     const start = r(Math.max(0.05, c.t0 - 0.07));
     const nx = merged[i + 1];

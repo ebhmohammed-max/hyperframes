@@ -1,6 +1,6 @@
 # EP45 பட்டுப் பாதை: shot list
 
-86 pictures so far: 30 generated pictures of places and things, 52 route maps drawn in code and 4 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
+92 pictures so far: 30 generated pictures of places and things, 52 route maps drawn in code and 10 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
 
 Rules: **no generated face of a real person**; **no writing in any generated picture**; **the maps carry no political borders**.
 
@@ -350,3 +350,33 @@ MAP, drawn in code: film/maps.mjs, korea
 
 **086** `EP45_086_N29q05_m_ends.jpg` [M] (N29 q05: “ஜப்பானியப் பதிவுகள் அவரைத் தென்னிந்தியப் பிராமணர்னு சொல்லுது. அவர் பிறந்த ஊர் மதுரைன்னு சொல்லப்படுது.”)  
 MAP, drawn in code: film/maps.mjs, ends
+
+
+## N12
+
+**087** `EP45_087_N12q00_w_steintower.jpg` [W] (N12 q00: “1907. பிரிட்டிஷ் தொல்லியலாளர் ஆரல் ஸ்டைன் துன்ஹுவாங்குக்கு மேற்குல, ஏறக்குறைய தொண்ணூறு கிலோமீட்டர் தூரத்துல, ஒரு பழைய சீனக் காவல் கோபுரத்தோட இடிபாடுகளைத் தோண்டறார். அங்க அவருக்குக் கிடைச்சது காகிதத்துல எழுதின கடிதங்கள். எட்டு கடிதம்; அதுல அஞ்சு ஏறக்குறைய முழுசா இருந்துச்சு.”)  
+REPRODUCTION, not generated. Find: Ancient watch-tower T. XII on the Dunhuang frontier wall, seen from the north-west. Photograph of Aurel Stein's expedition, 1907; plate in Serindia (Oxford, 1921)
+
+
+## N13
+
+**088** `EP45_088_N13q00_w_letter1.jpg` [W] (N13 q00: “அதே பையில இன்னொரு கடிதம். எழுதினது ஒரு பெண். பேரு மீவ்னை. அவ இருக்கறது துன்ஹுவாங்ல. கணவன் பேரு நனை-தாத். அவளை அங்க விட்டுட்டுப் போனவன் திரும்பி வரல; கடிதத்துக்குப் பதிலும் இல்ல.”)  
+REPRODUCTION, not generated. Find: Sogdian 'Ancient Letter' no. 1: Miwnay to her mother. Ink on paper, about 313 CE; found near Dunhuang in 1907. British Library, London
+
+
+## N16
+
+**089** `EP45_089_N16q00_w_afr_west.jpg` [W] (N16 q00: “இப்போ அவங்க சொந்த ஊருக்குப் போவோம். சமர்கண்ட். 1965-ல அங்க பழைய நகரத்தோட மேட்டுல, மண்ணுக்குள்ள இருந்து ஒரு பெரிய அறை வெளிப்பட்டுச்சு. நாலு சுவர்லயும் ஓவியம்.”)  
+REPRODUCTION, not generated. Find: Afrasiab (old Samarkand), the 'Hall of the Ambassadors': west wall. Wall painting, about 660 CE. Afrasiab Museum, Samarkand
+
+**090** `EP45_090_N16q02_w_afr_envoys.jpg` [W] (N16 q02: “ஓவியத்துல ஒரு தூதரோட உடை மேலயே அவர் பேச்சு எழுதியிருக்கு: நான் சகானியான் நாட்டு அரசர்கிட்ட இருந்து சமர்கண்ட் அரசர்கிட்ட வந்திருக்கேன்.”)  
+REPRODUCTION, not generated. Find: Afrasiab (old Samarkand), the 'Hall of the Ambassadors': envoys on the west wall (detail). Wall painting, about 660 CE. Afrasiab Museum, Samarkand
+
+**091** `EP45_091_N16q04_w_afr_south.jpg` [W] (N16 q04: “வடக்குச் சுவர்ல சீனா: படகுல ஒரு அரசி; குதிரை மேல வேட்டையாடற ஒரு அரசன். தெற்குச் சுவர்ல ஒரு ஊர்வலம்; யானை, ஒட்டகம், குதிரை. கிழக்குச் சுவர் இந்தியான்னு ஒரு விளக்கம்.”)  
+REPRODUCTION, not generated. Find: Afrasiab (old Samarkand), the 'Hall of the Ambassadors': south wall, the procession. Wall painting, about 660 CE. Afrasiab Museum, Samarkand
+
+
+## N17
+
+**092** `EP45_092_N17q01_w_mugh.jpg` [W] (N17 q01: “பெரும்பாலும் சோக்திய மொழி. அது பஞ்சிகெந்த் நகரத்தோட கடைசி ஆட்சியாளர் தேவாஷ்டிச்சோட காப்பகம்.”)  
+REPRODUCTION, not generated. Find: A Sogdian document from the Mount Mugh archive, early 8th century (photograph published by V. A. Livshits, 1962)

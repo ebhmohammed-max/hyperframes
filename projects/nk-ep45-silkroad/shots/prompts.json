@@ -914,5 +914,71 @@
   "file": "EP45_086_N29q05_m_ends.jpg",
   "map": "ends",
   "prompt": "MAP, drawn in code: film/maps.mjs, ends"
+ },
+ {
+  "n": 87,
+  "clip": "N12",
+  "q": 0,
+  "k": 2,
+  "name": "w_steintower",
+  "look": "W",
+  "file": "EP45_087_N12q00_w_steintower.jpg",
+  "work": "Ancient watch-tower T. XII on the Dunhuang frontier wall, seen from the north-west. Photograph of Aurel Stein's expedition, 1907; plate in Serindia (Oxford, 1921)",
+  "prompt": "REPRODUCTION, not generated. Find: Ancient watch-tower T. XII on the Dunhuang frontier wall, seen from the north-west. Photograph of Aurel Stein's expedition, 1907; plate in Serindia (Oxford, 1921)"
+ },
+ {
+  "n": 88,
+  "clip": "N13",
+  "q": 0,
+  "k": 1,
+  "name": "w_letter1",
+  "look": "W",
+  "file": "EP45_088_N13q00_w_letter1.jpg",
+  "work": "Sogdian 'Ancient Letter' no. 1: Miwnay to her mother. Ink on paper, about 313 CE; found near Dunhuang in 1907. British Library, London",
+  "prompt": "REPRODUCTION, not generated. Find: Sogdian 'Ancient Letter' no. 1: Miwnay to her mother. Ink on paper, about 313 CE; found near Dunhuang in 1907. British Library, London"
+ },
+ {
+  "n": 89,
+  "clip": "N16",
+  "q": 0,
+  "k": 0,
+  "name": "w_afr_west",
+  "look": "W",
+  "file": "EP45_089_N16q00_w_afr_west.jpg",
+  "work": "Afrasiab (old Samarkand), the 'Hall of the Ambassadors': west wall. Wall painting, about 660 CE. Afrasiab Museum, Samarkand",
+  "prompt": "REPRODUCTION, not generated. Find: Afrasiab (old Samarkand), the 'Hall of the Ambassadors': west wall. Wall painting, about 660 CE. Afrasiab Museum, Samarkand"
+ },
+ {
+  "n": 90,
+  "clip": "N16",
+  "q": 2,
+  "k": 0,
+  "name": "w_afr_envoys",
+  "look": "W",
+  "file": "EP45_090_N16q02_w_afr_envoys.jpg",
+  "work": "Afrasiab (old Samarkand), the 'Hall of the Ambassadors': envoys on the west wall (detail). Wall painting, about 660 CE. Afrasiab Museum, Samarkand",
+  "prompt": "REPRODUCTION, not generated. Find: Afrasiab (old Samarkand), the 'Hall of the Ambassadors': envoys on the west wall (detail). Wall painting, about 660 CE. Afrasiab Museum, Samarkand"
+ },
+ {
+  "n": 91,
+  "clip": "N16",
+  "q": 4,
+  "k": 0,
+  "name": "w_afr_south",
+  "look": "W",
+  "file": "EP45_091_N16q04_w_afr_south.jpg",
+  "work": "Afrasiab (old Samarkand), the 'Hall of the Ambassadors': south wall, the procession. Wall painting, about 660 CE. Afrasiab Museum, Samarkand",
+  "prompt": "REPRODUCTION, not generated. Find: Afrasiab (old Samarkand), the 'Hall of the Ambassadors': south wall, the procession. Wall painting, about 660 CE. Afrasiab Museum, Samarkand"
+ },
+ {
+  "n": 92,
+  "clip": "N17",
+  "q": 1,
+  "k": 0,
+  "name": "w_mugh",
+  "look": "W",
+  "file": "EP45_092_N17q01_w_mugh.jpg",
+  "work": "A Sogdian document from the Mount Mugh archive, early 8th century (photograph published by V. A. Livshits, 1962)",
+  "prompt": "REPRODUCTION, not generated. Find: A Sogdian document from the Mount Mugh archive, early 8th century (photograph published by V. A. Livshits, 1962)"
  }
 ]

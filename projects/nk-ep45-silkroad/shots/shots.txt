@@ -87,3 +87,10 @@ N28|1|m_dun|M|dun
 N28|3|woodblock|G|close view of two hands in a dim workshop pressing a sheet of pale paper with a soft brush onto an inked wooden printing block carved with dense columns of characters, other carved blocks stacked beside a bowl of black ink, no faces
 N29|0|m_korea|M|korea
 N29|5|m_ends|M|ends
+# reproductions of part 2, added after the numbering was fixed: they stand at the end so that no picture number moves (order within a line: `reuse` in script/fx_table.mjs)
+N12|0|w_steintower|W|Ancient watch-tower T. XII on the Dunhuang frontier wall, seen from the north-west. Photograph of Aurel Stein's expedition, 1907; plate in Serindia (Oxford, 1921)
+N13|0|w_letter1|W|Sogdian 'Ancient Letter' no. 1: Miwnay to her mother. Ink on paper, about 313 CE; found near Dunhuang in 1907. British Library, London
+N16|0|w_afr_west|W|Afrasiab (old Samarkand), the 'Hall of the Ambassadors': west wall. Wall painting, about 660 CE. Afrasiab Museum, Samarkand
+N16|2|w_afr_envoys|W|Afrasiab (old Samarkand), the 'Hall of the Ambassadors': envoys on the west wall (detail). Wall painting, about 660 CE. Afrasiab Museum, Samarkand
+N16|4|w_afr_south|W|Afrasiab (old Samarkand), the 'Hall of the Ambassadors': south wall, the procession. Wall painting, about 660 CE. Afrasiab Museum, Samarkand
+N17|1|w_mugh|W|A Sogdian document from the Mount Mugh archive, early 8th century (photograph published by V. A. Livshits, 1962)
