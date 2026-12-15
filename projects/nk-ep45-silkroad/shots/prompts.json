@@ -980,5 +980,16 @@
   "file": "EP45_092_N17q01_w_mugh.jpg",
   "work": "A Sogdian document from the Mount Mugh archive, early 8th century (photograph published by V. A. Livshits, 1962)",
   "prompt": "REPRODUCTION, not generated. Find: A Sogdian document from the Mount Mugh archive, early 8th century (photograph published by V. A. Livshits, 1962)"
+ },
+ {
+  "n": 93,
+  "clip": "N28",
+  "q": 2,
+  "k": 0,
+  "name": "w_cave",
+  "look": "W",
+  "file": "EP45_093_N28q02_w_cave.jpg",
+  "work": "Cave temple at the Thousand Buddhas, Dunhuang, with bundles of manuscripts brought out of the walled-up chamber. Photograph of Aurel Stein's expedition, 1907 (published 1912 and 1921)",
+  "prompt": "REPRODUCTION, not generated. Find: Cave temple at the Thousand Buddhas, Dunhuang, with bundles of manuscripts brought out of the walled-up chamber. Photograph of Aurel Stein's expedition, 1907 (published 1912 and 1921)"
  }
 ]

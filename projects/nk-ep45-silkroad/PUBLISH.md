@@ -42,3 +42,37 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
    photographer of Richthofen's portrait is not identified.
 7. **Sven Hedin and the Mogao cave mural of Zhang Qian are not shown:** the copies found were stock-agency copies.
 8. The maps carry no political borders. Routes are drawn as smooth lines through named towns.
+
+## 5. Open doubts of part 2 (the merchants, N11–N20)
+
+1. **Letter wrapped in brown silk** and **the boy in the will**: from one secondary essay.
+2. **The list of goods in the letters** comes from secondary summaries that do not agree in every item.
+3. **Afrasiab and Panjikent paintings (N16)** are described from memory of the standard literature; the readings of the walls are disputed among scholars and the film marks them as readings.
+4. **Year 710 of the marriage contract**, **Samarkand 712**, **Dewashtich's death**, **An Lushan as a market broker**, **the census figures**, **the turn of the script to vertical**, **early Sogdian translators**: from memory.
+5. **An Lushan's parentage** is uncertain in the sources; the film says so.
+6. **Bugut inscription and al-Biruni**: one summary page of unknown authority (both are standard facts).
+7. **4,500 km and five months** are our own rough estimate.
+8. The slave contract is read in an English translation quoted on two web pages, not in de la Vaissière's book itself.
+9. **Reproductions of part 2** (`shots/works.tsv`, numbers 87–92). The exact web pages were not recorded and the rights
+   were judged by age only. Three identifications are mine, made from the pictures and not from a caption: which
+   wall of the Afrasiab hall each painting is; that the writing on the white robe in picture 90 is the inscription the
+   voice quotes; that picture 88 is the first of the Ancient Letters (Miwnay's to her mother). Picture 92 is a Mount
+   Mugh document, but which one is not known: it is shown where the voice speaks of the archive, not of the marriage
+   contract. The paintings of Panjikent (N16, lines 6 to 8) are not shown: the copies found were watermarked.
+10. **The honey and the coins** (N11): the coins in the generated picture look modern.
+11. **Xuanzang's Kanchipuram** (N27): the script said "hundreds of monasteries"; his text says about a hundred. Corrected
+    on 15 Dec before the clip was recorded.
+
+## 6. Open doubts of part 3 (one religion, N21–N30)
+
+1. **Bodhisena and Madurai.** Only Wikipedia names Madurai, without a source in the snippet; Japanese records say "south
+   Indian brahmin". The film says "said to be", twice, under the tradition mark. If no better source is found, the last
+   line of N29 leans on it more than it should.
+2. Lines given from memory and to be checked against a text: the Kandahar edict's wording, the BODDO coin, Kumarajiva's
+   "chewed rice", Faxian's "bones of the dead", Xuanzang's figures for Kanchipuram, the date of the Nagapattinam vihara.
+3. Kumarajiva's dates differ between sources (born 343, 344 or 350; died 409 or 413; captured 382, 383 or 384). The film
+   says "about" for birth and capture but gives 413 flat.
+4. "A monastery in every oasis" is a generalisation.
+5. The 65 CE mention rests on one summary page here, though it is the usual statement in the literature.
+6. Japan: the film gives both 552 and 538. Guanyin's change of gender took many centuries and was never complete; the
+   film compresses it.

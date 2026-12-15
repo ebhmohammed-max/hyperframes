@@ -1,6 +1,6 @@
 # EP45 பட்டுப் பாதை: shot list
 
-92 pictures so far: 30 generated pictures of places and things, 52 route maps drawn in code and 10 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
+93 pictures so far: 30 generated pictures of places and things, 52 route maps drawn in code and 11 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
 
 Rules: **no generated face of a real person**; **no writing in any generated picture**; **the maps carry no political borders**.
 
@@ -330,7 +330,7 @@ A wooden merchant sailing ship of the fifth century with a square matting sail a
 **081** `EP45_081_N27q03_m_xuan.jpg` [M] (N27 q03: “கி.பி. 629. சுவான்சாங். வெளிநாடு போகத் தடை இருந்தும் கிளம்பினார். பாமியான் வழியா இந்தியா. நாளந்தாவுல பல வருஷம் படிப்பு.”)  
 MAP, drawn in code: film/maps.mjs, xuan
 
-**082** `EP45_082_N27q04_m_kanchi.jpg` [M] (N27 q04: “அவர் தெற்கயும் வந்தார். பல்லவர் தலைநகர் காஞ்சிபுரத்தைப் பத்தி எழுதியிருக்கார்: இங்க நூத்துக்கணக்கான மடங்கள்; பத்தாயிரம் துறவிகள்.”)  
+**082** `EP45_082_N27q04_m_kanchi.jpg` [M] (N27 q04: “அவர் தெற்கயும் வந்தார். பல்லவர் தலைநகர் காஞ்சிபுரத்தைப் பத்தி எழுதியிருக்கார்: இங்க ஏறக்குறைய நூறு மடங்கள்; பத்தாயிரம் துறவிகள்.”)  
 MAP, drawn in code: film/maps.mjs, kanchi
 
 
@@ -380,3 +380,9 @@ REPRODUCTION, not generated. Find: Afrasiab (old Samarkand), the 'Hall of the Am
 
 **092** `EP45_092_N17q01_w_mugh.jpg` [W] (N17 q01: “பெரும்பாலும் சோக்திய மொழி. அது பஞ்சிகெந்த் நகரத்தோட கடைசி ஆட்சியாளர் தேவாஷ்டிச்சோட காப்பகம்.”)  
 REPRODUCTION, not generated. Find: A Sogdian document from the Mount Mugh archive, early 8th century (photograph published by V. A. Livshits, 1962)
+
+
+## N28
+
+**093** `EP45_093_N28q02_w_cave.jpg` [W] (N28 q02: “1907-ல ஆரல் ஸ்டைன் அங்க வந்தார்; போன சுமையில கடிதப் பையைக் கண்டுபிடிச்ச அதே ஆள், அதே வருஷம். ஆயிரக்கணக்கான ஏடுகளை வாங்கி லண்டனுக்குக் கொண்டு போனார். சீனாவுல பலர் அவரைத் திருடன்னுதான் சொல்றாங்க.”)  
+REPRODUCTION, not generated. Find: Cave temple at the Thousand Buddhas, Dunhuang, with bundles of manuscripts brought out of the walled-up chamber. Photograph of Aurel Stein's expedition, 1907 (published 1912 and 1921)

@@ -94,3 +94,4 @@ N16|0|w_afr_west|W|Afrasiab (old Samarkand), the 'Hall of the Ambassadors': west
 N16|2|w_afr_envoys|W|Afrasiab (old Samarkand), the 'Hall of the Ambassadors': envoys on the west wall (detail). Wall painting, about 660 CE. Afrasiab Museum, Samarkand
 N16|4|w_afr_south|W|Afrasiab (old Samarkand), the 'Hall of the Ambassadors': south wall, the procession. Wall painting, about 660 CE. Afrasiab Museum, Samarkand
 N17|1|w_mugh|W|A Sogdian document from the Mount Mugh archive, early 8th century (photograph published by V. A. Livshits, 1962)
+N28|2|w_cave|W|Cave temple at the Thousand Buddhas, Dunhuang, with bundles of manuscripts brought out of the walled-up chamber. Photograph of Aurel Stein's expedition, 1907 (published 1912 and 1921)
