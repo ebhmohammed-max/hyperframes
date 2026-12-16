@@ -3,8 +3,9 @@
 **பட்டுப் பாதை · உண்மையில பயணம் செஞ்சது என்ன? · ஒரு வரைபடம் · எட்டு சுமைகள்** (The Silk Road · what really travelled? ·
 one map · eight loads) · நிலவன் கதைகள் · 1920×1080, 30 fps · planned 2 h 2 min
 
-> **State (16 Dec 2026): NOT READY TO PUBLISH. Parts 1–5 of 8 are made as part films; the voice of N60–N80, twenty
-> pictures and the joined film are not made. This sheet is a draft and is filled part by part.** Where the work stands:
+> **State (16 Dec 2026, seventh turn): NOT READY TO PUBLISH. Parts 1–6 of 8 are made as part films; the voice of
+> N70–N80 and of the end card, ten pictures, the renders of parts 7 and 8 and the joined film are not made. This sheet is
+> a draft and is filled part by part.** Where the work stands:
 > `STATUS.md`.
 
 Topic as given: "The Real Impact of the Silk Road | Extra Long Historical Documentary", "120+ Minutes".
@@ -27,8 +28,9 @@ Part files so far, on Drive, folder `EP45_SilkRoad`
 | 3 one religion | `EP45_SilkRoad_part3.mp4` | 16 min 21 s | −14.8 LUFS | https://drive.google.com/file/d/13AcuHeBIt6zw3l7djQiYY8UNVsWcjqrN/view |
 | 4 many beliefs | `EP45_SilkRoad_part4.mp4` | 16 min 36 s | −14.9 LUFS | https://drive.google.com/file/d/1mgwtYSUdjPv5nyNnPGzRtrkXojIbE1md/view |
 | 5 paper and numbers | `EP45_SilkRoad_part5.mp4` | 16 min 50 s | −14.9 LUFS | https://drive.google.com/file/d/1RI1u5vAlhQWrrS-MoB9UvRCv77f6Xxwo/view |
+| 6 crops and tools | `EP45_SilkRoad_part6.mp4` | 16 min 2 s | −14.8 LUFS | FILM6LINK |
 
-Parts 6–8: not made (`STATUS.md`).
+Parts 7–8: not made (`STATUS.md`). Part 7: nine of ten clips recorded and composed, renders running.
 
 ## 2. Upload settings
 
@@ -137,7 +139,7 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
    real object would have to say so on screen.
 10. The plates of this part (`script/fx_table.mjs`) were written before the recording and have not been seen on a frame.
 
-## 10. Open doubts of part 5 (paper and numbers, N41–N50): written, not recorded
+## 10. Open doubts of part 5 (paper and numbers, N41–N50): recorded as written
 
 1. The part opens on the word காகிதம்: Tamil ← Persian *kāghaz* ← Sogdian. The source is Wiktionary (which cites the Tamil
    Lexicon and Iranian dictionaries). Where the Sogdian word came from is unknown; the film says so.
@@ -155,7 +157,7 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
 8. The whole fact sheet of this part rests on search snippets; no page was opened in full.
 9. Chess, which the outline named for this part, is left out.
 
-## 11. Open doubts of part 6 (crops and tools, N51–N60): written, not recorded
+## 11. Open doubts of part 6 (crops and tools, N51–N60): recorded as written
 
 1. The sugar mission of 647 (N54) rests on Wikipedia and on one self-published book that quotes the Tang history. "Two
    craftsmen and eight monks" comes from that book alone; another page dates the mission 643–645.
@@ -178,7 +180,7 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
    of what is on it: no free copy was looked for yet.
 11. The plates of N51–N60 were written before the recording; their times and picture cuts have never been seen on a frame.
 
-## 12. Open doubts of part 7 (an empire and a disease, N61–N70): written, not recorded
+## 12. Open doubts of part 7 (an empire and a disease, N61–N70): N61–N69 recorded as written; N70 not recorded
 
 1. N70 says the Ottomans did not "close" the Silk Road in 1453 and that Portuguese ships were already sailing south
    twenty to thirty years earlier. **This paragraph is written from memory; no page was read for it.** Please check it or
