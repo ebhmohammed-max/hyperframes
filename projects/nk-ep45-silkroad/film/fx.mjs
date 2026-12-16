@@ -11,6 +11,8 @@
 //   chips  { w: [words], at | ats: [i, …], … }   single words lifted out of the line, each in its own box
 //   dots, cols                                   counts at one scale (EP43; not used in this film)
 //   loads  { kk, rows: [[text, at] × 8], lit? }  NEW in EP45: the load list, eight numbered bales in two columns
+//          `one: true`: one column of eight smaller rows, for rows longer than a load name (N80 line 1: each load with its time;
+//          a base letter is about 1.25 em wide, so a row of 34 letters is about 1,280 px at 30 px)
 //   slip   { no, kk, rows: [[label, value, at] × 4] }  NEW in EP45: the consignment slip that closes a load
 //   road   { shown, walk?, pops?, notes?, line? } EP44: the road with its four milestones (film/road.mjs), the film's spine
 //   law2   { a: [year, [lines], [lines]], b: […], at: [i, j], same: i, foot: [[text, i], …] }   NEW: two sentences of law side by
@@ -50,6 +52,8 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-ld { display: flex; align-items: center; gap: 24px; opacity: 0; }
     .fx-ldn { flex: none; width: 76px; height: 62px; border: 3px solid ${K.mint}; border-radius: 8px; display: flex; align-items: center; justify-content: center; font: 600 36px/1 "NK Oswald", sans-serif; color: ${K.mint}; }
     .fx-ldt { font: 600 40px/1.5 "NK Serif Tamil", serif; color: ${K.ink}; white-space: nowrap; }
+    .fx-lds.one { top: 150px; } .fx-lds.one .fx-rule { margin: 8px 0 14px 0; } .fx-lds.one .fx-ldc { gap: 12px; } .fx-lds.one .fx-ld { gap: 18px; }
+    .fx-lds.one .fx-ldn { width: 56px; height: 46px; border-width: 2px; font-size: 27px; } .fx-lds.one .fx-ldt { font-size: 30px; }
     .fx-ld.lit .fx-ldn { background: ${K.mint}; color: #14100a; } .fx-ld.lit .fx-ldt { color: ${K.mint}; }
     .fx-q { position: absolute; left: 290px; top: 150px; width: 1340px; height: 600px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
     .fx-qm { height: 58px; font: 700 150px/1 "NK Serif Tamil", serif; color: ${K.red}; opacity: 0; }
@@ -161,8 +165,8 @@ export function buildFx({ cid, win, lead, D }) {
       if (kind === "loads") { // NEW in EP45: the load list. Eight numbered bales in two columns, each named as the voice names it; `lit` lights one of them
         const T = p.rows.map(([, i], k) => at(i, 0.35 + k * 0.2));
         const cell = ([t], k) => `<div id="${id}-w${k}" class="fx-ld${p.lit === k + 1 ? " lit" : ""}"><span class="fx-ldn">${k + 1}</span><span class="fx-ldt">${esc(t)}</span></div>`;
-        blk(id, a0, a1, `      <div id="${id}-d" class="fx-lds"><div id="${id}-k" class="fx-k">${esc(p.kk)}</div><div id="${id}-r" class="fx-rule"></div>
-        <div class="fx-ldg"><div class="fx-ldc">${p.rows.slice(0, 4).map((x, k) => cell(x, k)).join("")}</div><div class="fx-ldc">${p.rows.slice(4).map((x, k) => cell(x, k + 4)).join("")}</div></div>
+        blk(id, a0, a1, `      <div id="${id}-d" class="fx-lds${p.one ? " one" : ""}"><div id="${id}-k" class="fx-k">${esc(p.kk)}</div><div id="${id}-r" class="fx-rule"></div>
+        <div class="fx-ldg">${p.one ? `<div class="fx-ldc">${p.rows.map((x, k) => cell(x, k)).join("")}</div>` : `<div class="fx-ldc">${p.rows.slice(0, 4).map((x, k) => cell(x, k)).join("")}</div><div class="fx-ldc">${p.rows.slice(4).map((x, k) => cell(x, k + 4)).join("")}</div>`}</div>
       </div>`, 2);
         js += fin(`#${id}-k`, a0 + 0.15) + `      tl.fromTo("#${id}-r", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, ${r(a0 + 0.25)});\n` + p.rows.map((_, k) => fin(`#${id}-w${k}`, T[k], "x: -24|x: 0")).join("") + fout(`#${id}-d`, a1);
         snd("click-soft", T[0], 0.12);
