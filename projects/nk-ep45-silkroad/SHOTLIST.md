@@ -1,6 +1,6 @@
 # EP45 பட்டுப் பாதை: shot list
 
-200 pictures so far: 80 generated pictures of places and things, 108 route maps drawn in code and 12 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
+216 pictures so far: 80 generated pictures of places and things, 124 route maps drawn in code and 12 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
 
 Rules: **no generated face of a real person**; **no writing in any generated picture**; **the maps carry no political borders**.
 
@@ -618,7 +618,7 @@ An open saddlebag on the ground beside a resting camel at a desert camp: small c
 
 ## N61
 
-**140** `EP45_140_N61q04_ruin.jpg` [G] (N61 q04: “பதில் ஒரு படையெடுப்பு. 1219-ல இருந்து 1221 வரைக்கும். மெர்வ், நிஷாபூர், ஹெராத், பால்க்: இந்தப் பாதையோட பெரிய நகரங்கள். காகிதத்தை மேற்க அனுப்பின பர்மக் குடும்பத்தோட பால்க். அந்த ஊர்கள்ல இருந்தவங்கள்ல பெரும்பாலானவங்க கொல்லப்பட்டாங்கன்னு அந்தக் கால வரலாறுகள் சொல்லுது.”)  
+**140** `EP45_140_N61q02_ruin.jpg` [G] (N61 q02: “பதிமூணாம் நூற்றாண்டுல அது மாறுச்சு. ஆனா முதல்ல அது ஒரு அழிவு. அதை மறைக்கக் கூடாது.”)  
 A large mud-brick city of Central Asia after a sack: breached walls, roofless houses, a fallen gate, thin smoke rising from many places, an empty road leading in, crows, no people, a wide plain under a heavy grey sky. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
 
 
@@ -642,7 +642,7 @@ A small walled trading port at the marshy mouth of a wide river on a flat steppe
 
 ## N65
 
-**144** `EP45_144_N65q04_paris.jpg` [G] (N65 q04: “கி.பி. 1287. பாரசீகத்தை ஆண்ட மங்கோலிய அரசன் அர்குன் ஐரோப்பிய அரசர்களோட ஒரு கூட்டணி தேடறார். தூதுவரா அனுப்பினது ரப்பான் சௌமாவை.”)  
+**144** `EP45_144_N65q06_paris.jpg` [G] (N65 q06: “கூட்டணி அமையல. ஆனா அவர் பயணக் குறிப்பு சிரியாக் மொழியில மிஞ்சியிருக்கு. பெய்ஜிங்ல பிறந்த ஒருத்தர் பாரிஸைப் பார்த்து எழுதின விவரணை.”)  
 A medieval city on a river island seen from the river bank in autumn 1287: a great Gothic cathedral with two square towers, a royal palace with pointed roofs, a wooden bridge with houses, small boats, in front one traveller in a long eastern robe seen from behind, soft grey light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
 
 
@@ -654,7 +654,7 @@ A grassy hillside cemetery in a mountain valley: dozens of small rounded river s
 
 ## N67
 
-**146** `EP45_146_N67q00_marmot.jpg` [G] (N67 q00: “அந்தக் கல்லறைகள்ல எடுத்த எலும்புகள் சென்ட் பீட்டர்ஸ்பர்க் அருங்காட்சியகம் ஒண்ணுல நூறு வருஷத்துக்கு மேல இருந்துச்சு.”)  
+**146** `EP45_146_N67q04_marmot.jpg` [G] (N67 q04: “ஆய்வோட முதன்மை ஆசிரியர் சொன்னது: கருப்புச் சாவோட மூலக் கிருமியை நாங்க கண்டுபிடிச்சோம். இன்னைக்கு அதுக்கு மிக நெருங்கின உறவுக் கிருமிகள் அதே தியான் ஷான் மலையில, காட்டு எலி வகைகள்ல வாழுது. அதனால அது வெளிய இருந்து வந்தது இல்ல; அங்கயே பிறந்ததுங்கறது அவங்க முடிவு.”)  
 A high alpine meadow in the Tian Shan mountains: two marmots sitting upright at the mouths of their burrows among grass and stones, more burrow mounds scattered over the slope, snow peaks and spruce forest behind, nobody there, clear cold morning light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
 
 
@@ -882,7 +882,7 @@ MAP, drawn in code: film/maps.mjs, serinda
 
 ## N57
 
-**194** `EP45_194_N57q02_m_stir1.jpg` [M] (N57 q02: “மிகப் பழைய சான்று சீனாவுல. சாங்ஷா பக்கத்துக் கல்லறையில ஒரு சுடுமண் குதிரை பொம்மை; கி.பி. 302. இடது பக்கத்துல மட்டும் ஒரு சின்ன வளையம். சவாரிக்கு இல்ல; ஏறறதுக்கு. நான்ஜிங்ல கி.பி. 271-ஐச் சேர்ந்த இதே மாதிரி பொம்மை ஒண்ணு சமீபத்துல அறிவிக்கப்பட்டிருக்கு.”)  
+**194** `EP45_194_N57q02_m_stir1.jpg` [M] (N57 q02: “மிகப் பழைய சான்று சீனாவுல. சாங்ஷா பக்கத்துக் கல்லறையில ஒரு சுடுமண் குதிரை பொம்மை; கி.பி. 302. இடது பக்கத்துல மட்டும் ஒரு சின்ன வளையம். சவாரிக்கு இல்ல; ஏறறதுக்கு. நான்ஜிங்ல கி.பி. 271-ல செஞ்ச இதே மாதிரி பொம்மை ஒண்ணு சமீபத்துல அறிவிக்கப்பட்டிருக்கு.”)  
 MAP, drawn in code: film/maps.mjs, stir1
 
 **195** `EP45_195_N57q03_m_stir1b.jpg` [M] (N57 q03: “கி.பி. 322: நான்ஜிங் பக்கத்துல ஒரு பொம்மை; ரெண்டு பக்கமும் வளையம். கி.பி. 415: வடகிழக்குச் சீனாவுல ஃபெங் சூஃபுங்கற பிரபுவோட கல்லறை. அங்க உண்மையான ஒரு ஜோடி: மரத்துல செஞ்சு, மேல முலாம் பூசின வெண்கலத் தகடு.”)  
@@ -911,3 +911,72 @@ MAP, drawn in code: film/maps.mjs, six
 
 **200** `EP45_200_N60q07_m_mongol0.jpg` [M] (N60 q07: “பதிமூணாம் நூற்றாண்டுல அது ஒரே ஒரு தடவை மாறுச்சு. ஒரே ஆட்சி; கொரியாவுல இருந்து கருங்கடல் வரைக்கும். அப்போ எல்லாமே வேகமா போச்சு. வேண்டாததும். ஏழாவது சுமை: ஒரு பேரரசும் ஒரு நோயும்.”)  
 MAP, drawn in code: film/maps.mjs, mongol0
+
+
+## N61
+
+**201** `EP45_201_N61q03_m_conquest.jpg` [M] (N61 q03: “கி.பி. 1218. செங்கிஸ் கான் ஒத்ரார்ங்கற எல்லை நகரத்துக்கு ஒரு வணிகக் கூட்டத்தை அனுப்பறார்; ஏறக்குறைய நானூத்தி ஐம்பது வணிகர்கள். அந்த ஊர் ஆளுநர் அவங்களைக் கொன்னு சரக்கை எடுத்துக்கிட்டார்.”)  
+MAP, drawn in code: film/maps.mjs, conquest
+
+**202** `EP45_202_N61q04_m_conquest2.jpg` [M] (N61 q04: “பதில் ஒரு படையெடுப்பு. 1219-ல இருந்து 1221 வரைக்கும். மெர்வ், நிஷாபூர், ஹெராத், பால்க்: இந்தப் பாதையோட பெரிய நகரங்கள். காகிதத்தை மேற்க அனுப்பின பர்மக் குடும்பத்தோட பால்க். அந்த ஊர்கள்ல இருந்தவங்கள்ல பெரும்பாலானவங்க கொல்லப்பட்டாங்கன்னு அந்தக் கால வரலாறுகள் சொல்லுது.”)  
+MAP, drawn in code: film/maps.mjs, conquest2
+
+
+## N63
+
+**203** `EP45_203_N63q02_m_weavers.jpg` [M] (N63 q02: “கி.பி. 1221: ஹெராத்ல இருந்து சில நூறு நெசவாளர் குடும்பங்கள் தியான் ஷான் மலைக்கு வடக்க இருக்கற பெஷ்பாலிக்குக்கு மாத்தப்பட்டாங்க. ரெண்டாயிரம் கிலோமீட்டருக்கு மேல.”)  
+MAP, drawn in code: film/maps.mjs, weavers
+
+**204** `EP45_204_N63q03_m_weavers2.jpg` [M] (N63 q03: “ஒகெதெய் காலத்துல சமர்கண்ட்ல இருந்து மூவாயிரம் நெசவாளர் குடும்பங்கள் வட சீனாவுல ஒரு ஊர்ல தங்கத் துணி நெய்ஞ்சுட்டு இருந்தாங்கன்னு சீன ஆவணங்கள் சொல்லுது. ரெண்டாவது சுமையில பார்த்த சோக்தியர்களோட சமர்கண்ட்.”)  
+MAP, drawn in code: film/maps.mjs, weavers2
+
+**205** `EP45_205_N63q05_m_karakorum.jpg` [M] (N63 q05: “மேற்க இருந்தும் ஆட்கள் வந்தாங்க. கி.பி. 1254. பிரான்ஸ் அரசன் அனுப்பின ஒரு துறவி, ருப்ருக் வில்லியம், மங்கோலியத் தலைநகர் காரகோரத்துக்கு வர்றார். அங்க அவர் பார்க்கறது: பாரிஸ்ல பிறந்த ஒரு பொற்கொல்லர். பேரு கியோம் புஷே. பத்து வருஷத்துக்கு மேல முன்னாடி ஹங்கேரிப் படையெடுப்புல பிடிபட்டவர்.”)  
+MAP, drawn in code: film/maps.mjs, karakorum
+
+**206** `EP45_206_N63q05_m_karakorum2.jpg` [M] (N63 q05: “மேற்க இருந்தும் ஆட்கள் வந்தாங்க. கி.பி. 1254. பிரான்ஸ் அரசன் அனுப்பின ஒரு துறவி, ருப்ருக் வில்லியம், மங்கோலியத் தலைநகர் காரகோரத்துக்கு வர்றார். அங்க அவர் பார்க்கறது: பாரிஸ்ல பிறந்த ஒரு பொற்கொல்லர். பேரு கியோம் புஷே. பத்து வருஷத்துக்கு மேல முன்னாடி ஹங்கேரிப் படையெடுப்புல பிடிபட்டவர்.”)  
+MAP, drawn in code: film/maps.mjs, karakorum2
+
+
+## N64
+
+**207** `EP45_207_N64q02_m_pego.jpg` [M] (N64 q02: “அவர் பட்டியல் இது. கருங்கடலுக்கு வடக்க இருக்கற தானா துறைமுகத்துல இருந்து மாட்டு வண்டியில இருபத்தஞ்சு நாள். ஆத்துல ஒம்பது நாள். ஒட்டக வண்டியில இருபது நாள்; மறுபடி நாப்பது நாள். கழுதையில நாப்பத்தஞ்சு நாள்; எழுபது நாள். குதிரையில நாப்பத்தஞ்சு நாள். கடைசியா முப்பது நாள்.”)  
+MAP, drawn in code: film/maps.mjs, pego
+
+**208** `EP45_208_N64q03_m_pego2.jpg` [M] (N64 q03: “கூட்டினா ஏறக்குறைய இருநூத்தி எண்பது நாள். ஒம்பது மாசம். ஒரே ஆள், ஐரோப்பாவோட விளிம்புல இருந்து சீனத் தலைநகர் வரைக்கும். இந்தப் படத்துல இது முதல் தடவை.”)  
+MAP, drawn in code: film/maps.mjs, pego2
+
+
+## N65
+
+**209** `EP45_209_N65q02_m_sauma.jpg` [M] (N65 q02: “அவர் துறவி ஆனார். பிறகு தன் சீடன் மார்க்கோஸோட ஜெருசலேமுக்குப் புனிதப் பயணம் கிளம்பினார். கான்சு வழியா, கோட்டான் வழியா. போர் காரணமா ஜெருசலேமுக்குப் போக முடியல; பாரசீகத்துலயே தங்கிட்டாங்க.”)  
+MAP, drawn in code: film/maps.mjs, sauma
+
+**210** `EP45_210_N65q05_m_sauma2.jpg` [M] (N65 q05: “அவர் கான்ஸ்டான்டினோபிள் போறார். நேபிள்ஸ். ரோம். ஜெனோவா. அந்த வருஷம் செப்டம்பர்ல பாரிஸ்; பிரான்ஸ் அரசன் எழுந்து நின்னு வரவேற்கறான். பாரிஸ் பல்கலைக்கழகத்தைப் பார்த்து வியக்கறார். பிறகு போர்தோவுல இங்கிலாந்து அரசன். 1288-ல போப்.”)  
+MAP, drawn in code: film/maps.mjs, sauma2
+
+
+## N66
+
+**211** `EP45_211_N66q01_m_kj.jpg` [M] (N66 q01: “இன்னைக்கு கிர்கிஸ்தான். தியான் ஷான் மலையோட வடக்கு அடிவாரம்; இசிக்-குல் ஏரிக்கு மேற்க ஒரு பள்ளத்தாக்கு. பாதை அது வழியா போகுது. அங்க காரா-ஜிகாச்னு ஒரு இடம்.”)  
+MAP, drawn in code: film/maps.mjs, kj
+
+
+## N68
+
+**212** `EP45_212_N68q01_m_caffa.jpg` [M] (N68 q01: “கி.பி. 1346. கருங்கடல் கரையில கஃபா; ஜெனோவா வணிகர்களோட துறைமுக நகரம். மங்கோலியப் படை அதை முற்றுகை போடுது. படைக்குள்ள நோய் பரவுது. அவங்க செத்தவங்க உடல்களைக் கவண் எந்திரத்துல வச்சு நகரத்துக்குள்ள வீசினாங்க. கப்பல்ல தப்பிச்சவங்க நோயை இத்தாலிக்குக் கொண்டு போனாங்க.”)  
+MAP, drawn in code: film/maps.mjs, caffa
+
+**213** `EP45_213_N68q06_m_caffa2.jpg` [M] (N68 q06: “1347-ல சமாதானம். தடை நீங்குச்சு. இத்தாலிய நகரங்கள்ல பஞ்சம்; கப்பல்கள் தானாவுக்குப் போய் தானியம் ஏத்துச்சு. பெகொலோத்தியோட அதே தானா. தானியத்தோட எலி; எலியோட தெள்ளுப்பூச்சி; அதோட கிருமி.”)  
+MAP, drawn in code: film/maps.mjs, caffa2
+
+**214** `EP45_214_N68q07_m_plaguesea.jpg` [M] (N68 q07: “பார்க்கரோட வரி: இது ஒரு போர்ச் செயல் இல்ல; சமாதானத்தோட எதிர்பாராத விளைவு. அந்த வருஷம் அக்டோபர்ல ஜெனோவா கப்பல்கள் சிசிலியோட மெஸ்ஸினாவுக்கு வந்துச்சுன்னு ஒரு சிசிலியத் துறவி எழுதறார்.”)  
+MAP, drawn in code: film/maps.mjs, plaguesea
+
+
+## N69
+
+**215** `EP45_215_N69q01_m_spread.jpg` [M] (N69 q01: “1347 நவம்பர்: பிரான்ஸோட மார்செய். 1348 ஜூன்: இங்கிலாந்துக் கரை. 1349: நார்வே. 1350-க்குப் பிறகு வடக்கு ரஷ்யா. ஒரு கண்டத்தைச் சுத்தி, வந்த திசைக்கே.”)  
+MAP, drawn in code: film/maps.mjs, spread
+
+**216** `EP45_216_N69q06_m_kj2.jpg` [M] (N69 q06: “இப்போ இந்தப் படத்தோட கேள்வி. எவ்வளவு காலம் ஆச்சு? காரா-ஜிகாச் கல்லறைகள்: 1338, 1339. மெஸ்ஸினா: 1347. ஏறக்குறைய எட்டு வருஷம். ஏறக்குறைய அஞ்சாயிரம் கிலோமீட்டர்.”)  
+MAP, drawn in code: film/maps.mjs, kj2

@@ -37,6 +37,10 @@ export const T = {
   // part 6 (crops and tools)
   magadha: [85.1, 25.6, "மகதம்"], kathmandu: [85.3, 27.7, "நேபாளம்"], cinabhukti: [74.9, 31.4, "சீனபுக்தி"], shanghai: [121.3, 31.1, "ஷாங்காய்"],
   changsha: [112.97, 28.2, "சாங்ஷா"], nanjing: [118.8, 32.06, "நான்ஜிங்"], hungary: [19.5, 47.0, "ஹங்கேரி"], pingcheng: [113.3, 40.08, ""], constantinople: [28.98, 41.01, ""],
+  // part 7 (an empire and a disease)
+  otrar: [68.3, 42.85, "ஒத்ரார்"], herat: [62.2, 34.35, "ஹெராத்"], karakorum: [102.8, 47.2, "காரகோரம்"], beshbaliq: [89.2, 44.1, "பெஷ்பாலிக்"], tana: [39.4, 47.2, "தானா"],
+  beijing: [116.4, 39.9, "பெய்ஜிங்"], karajigach: [74.9, 42.8, "காரா-ஜிகாச்"], caffa: [35.38, 45.03, "கஃபா"], messina: [15.55, 38.19, "மெஸ்ஸினா"], marseille: [5.37, 43.3, "மார்செய்"],
+  paris: [2.35, 48.86, "பாரிஸ்"], naples: [14.25, 40.85, "நேபிள்ஸ்"], genoa: [8.93, 44.41, "ஜெனோவா"], bordeaux: [-0.58, 44.84, "போர்தோ"], maragha: [46.2, 37.4, ""],
   alexandria: [29.9, 31.2, ""], berenike: [35.47, 23.91, ""], ocelis: [43.4, 12.7, ""], ganges: [88.3, 22.2, ""], rinan: [107.6, 16.6, ""], kanyakumari: [77.54, 8.08, ""],
 };
 // routes: lists of town keys or [lon, lat] way points
@@ -109,6 +113,16 @@ export const R = {
   steppeW: [[120.8, 41.8], [113, 44], [103, 47], [92, 48.5], [80, 47.5], [68, 47.5], [56, 48], [46, 47.5], [38, 47], [30, 46.5], [24, 46.5], "hungary"],
   glassR: ["balkh", [69.5, 37.2], [73.6, 39.0], "kashgar", "aksu", "kucha", "turfan", "hami", "dunhuang", "zhangye", "wuwei", [106, 38.5], [110, 39.5], "pingcheng"],
   karezR: ["rayy", "nishapur", "merv", "bukhara", "samarkand", "fergana", [73.6, 39.9], "kashgar", "aksu", "kucha", "turfan"],
+  // part 7
+  conquest: ["otrar", "bukhara", "samarkand", "balkh", "merv", "nishapur", "herat"],
+  weavers1: ["herat", "merv", "bukhara", "samarkand", [69.3, 41.3], [71.4, 42.9], [77.5, 43.2], [83, 44.3], "beshbaliq"],
+  weavers2: ["samarkand", [69.3, 41.3], [71.4, 42.9], [77.5, 43.2], [83, 44.3], "beshbaliq", "hami", "dunhuang", "zhangye", "wuwei", [106, 38.5], [110, 40], [114.9, 40.8]],
+  steppeE: ["hungary", [24, 46.5], [30, 46.5], [38, 47], [46, 47.5], [56, 48], [68, 47.5], [80, 47.5], [92, 48.5], "karakorum"],
+  pego: ["tana", [48.0, 46.35], [51.9, 47.1], [59.15, 42.3], "otrar", [80.6, 44.0], "hami", "zhangye", "wuwei", [106, 38.5], [110, 39.8], "beijing"],
+  sauma1: ["beijing", [110, 39.8], [106, 38.5], "wuwei", "zhangye", "dunhuang", "miran", "niya", "khotan", "kashgar", [73.6, 39.9], "samarkand", "merv", "nishapur", "rayy", "maragha"],
+  sauma2: ["maragha", [39.7, 41.0], [34, 42.3], "constantinople", [26.2, 40.0], [24.5, 37.5], [21.5, 36.3], [17, 37.6], [15.6, 38.1], "naples", "rome", "genoa", [5.5, 46.5], "paris", "bordeaux"],
+  plagueL: ["karajigach", [71.4, 42.9], "otrar", [59.15, 42.3], [51.9, 47.1], [48.0, 46.35], "tana"],
+  plagueS: ["tana", [37.2, 46.0], [36.6, 45.2], "caffa", [33, 43.6], [29.4, 41.4], "constantinople", [26.2, 40.0], [24.5, 37.5], [21.5, 36.3], [17, 37.2], "messina"],
 };
 // deserts [lon, lat, rx°, ry°, turn°], ranges (lists of [lon, lat]), lakes [lon, lat, rx°, ry°]
 const DESERTS = [[83.2, 39.0, 6.6, 1.75, -4], [104.5, 42.6, 7.5, 2.1, 8], [62.5, 39.6, 3.6, 1.6, 20], [57, 33.3, 3.2, 1.6, -30], [46.5, 22, 5.5, 3.6, -30], [71, 27, 2.2, 1.7, 30], [40.5, 32.4, 2.8, 1.6, 10]];
@@ -388,5 +402,22 @@ export const MAPS = {
   karez: { win: [40, 102, 38], routes: [["karezR", "dash", { arrow: 1 }]], towns: [["turfan", "t", { big: 1 }]], words: [["ஈரான்", 54, 32.2, 46, MP.ink, 0.28]] },
   six: { win: [-8, 128, 38], routes: [["hexi", "hi"], ["north", "hi"], ["west", "hi"], ["peachW", "hi", { arrow: 1 }], ["steppeW", "white", { arrow: 1 }]], towns: [["rome", "b", { big: 1 }], ["turfan", "b"]], words: [["சீனா", 110, 31, 46, MP.ink, 0.3]] },
   mongol0: { win: [20, 142, 40], routes: NET, words: [["கொரியா", 127.6, 37.4, 36, MP.ink, 0.2], ["கருங்கடல்", 34.5, 43.2, 32, MP.dim, 0.2]] },
+  // part 7 (N61-N70)
+  conquest: { win: [40, 96, 38], routes: [["west", "lo"], ["north", "lo"]], towns: [["otrar", "t", { big: 1 }]] },
+  conquest2: { win: [40, 96, 38], routes: [["conquest", "red", { arrow: 1 }]], towns: [["otrar", "t"], ["merv", "t", { big: 1 }], ["nishapur", "l", { big: 1, name: "நிஷாபூர்" }], ["herat", "r", { big: 1 }], ["balkh", "r", { big: 1, name: "பால்க்" }]] },
+  weavers: { win: [46, 104, 38.5], routes: [["weavers1", "hi", { arrow: 1 }]], towns: [["herat", "l", { big: 1 }], ["beshbaliq", "r", { big: 1 }]], words: [["தியான் ஷான்", 80, 41.0, 30, MP.dim, 0.2]] },
+  weavers2: { win: [56, 124, 40], routes: [["weavers2", "hi", { arrow: 1 }]], towns: [["samarkand", "b", { big: 1 }]], marks: [["ring", 114.9, 40.8, 40]], words: [["வட சீனா", 113, 36.2, 40, MP.ink, 0.2]] },
+  karakorum: { win: [-6, 120, 44], towns: [["karakorum", "t", { big: 1 }]] },
+  karakorum2: { win: [-6, 120, 44], routes: [["steppeE", "white", { arrow: 1 }]], towns: [["karakorum", "t", { big: 1 }], ["paris", "r", { big: 1 }], ["hungary", "b"]] },
+  pego: { win: [24, 126, 45], routes: [["pego", "hi", { arrow: 1 }]], towns: [["tana", "b", { big: 1 }]], marks: [["ring", 116.4, 39.9, 40]] },
+  pego2: { win: [24, 126, 45], routes: [["pego", "hi", { arrow: 1 }]], towns: [["tana", "b", { big: 1 }], ["beijing", "l", { big: 1, name: "சீனத் தலைநகர்" }]] },
+  sauma: { win: [24, 126, 37], routes: [["sauma1", "hi", { arrow: 1 }]], towns: [["beijing", "l", { big: 1 }], ["khotan", "b"]], words: [["பாரசீகம்", 53, 31.6, 44, MP.ink, 0.28]] },
+  sauma2: { win: [-10, 56, 42], routes: [["sauma2", "hi", { arrow: 1 }]], towns: [["constantinople", "b", { name: "கான்ஸ்டான்டினோபிள்" }], ["naples", "r"], ["rome", "l"], ["genoa", "t"], ["paris", "l", { big: 1 }], ["bordeaux", "b"]] },
+  kj: { win: [56, 100, 41], routes: [["north", "lo"], ["west", "lo"]], towns: [["karajigach", "t", { big: 1 }]], words: [["தியான் ஷான்", 81.5, 41.4, 32, MP.dim, 0.2]] },
+  caffa: { win: [14, 60, 43], towns: [["caffa", "t", { big: 1 }]] },
+  caffa2: { win: [14, 60, 43], towns: [["caffa", "b"], ["tana", "r", { big: 1 }]] },
+  plaguesea: { win: [0, 52, 42], routes: [["plagueS", "red", { arrow: 1 }]], towns: [["tana", "r"], ["messina", "l", { big: 1 }]] },
+  spread: { win: [-30, 60, 50], marks: [["fire", 15.55, 38.19, 30], ["fire", 5.37, 43.3, 40], ["fire", -2.45, 50.6, 40], ["fire", 5.3, 60.4, 40], ["fire", 31.3, 58.5, 40]] },
+  kj2: { win: [0, 90, 42], routes: [["plagueL", "dash"], ["plagueS", "red", { arrow: 1 }]], towns: [["karajigach", "t", { big: 1 }], ["messina", "b", { big: 1 }]] },
 };
 for (const [k, v] of Object.entries(MAPS)) v._name = k;

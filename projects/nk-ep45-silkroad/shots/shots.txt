@@ -146,13 +146,13 @@ N58|0|glass|G|a small glass workshop in fifth-century north China: a domed clay 
 N59|2|karez|G|a long straight line of round earth mounds with dark shaft openings running across a bare gravel desert from snow mountains towards a green oasis, seen from high above, a small channel of water coming out at the oasis edge, tiny figures at one shaft with a windlass, hard clear light
 N60|0|seeds|G|an open saddlebag on the ground beside a resting camel at a desert camp: small cloth pouches of seeds spilling a little, vine cuttings wrapped in wet cloth, a few dried fruits, a wooden bowl, the camel's legs and a bale behind, no people, first light
 # part 7 (N61-N70), the ten G rows added on 15 Dec before the recording; maps still to be added
-N61|4|ruin|G|a large mud-brick city of Central Asia after a sack: breached walls, roofless houses, a fallen gate, thin smoke rising from many places, an empty road leading in, crows, no people, a wide plain under a heavy grey sky
+N61|2|ruin|G|a large mud-brick city of Central Asia after a sack: breached walls, roofless houses, a fallen gate, thin smoke rising from many places, an empty road leading in, crows, no people, a wide plain under a heavy grey sky
 N62|1|yam|G|a post station alone on the open Mongolian steppe: a few felt tents and a pole corral full of saddled horses, one rider galloping away along a worn track and another arriving far off, a stack of fodder, seen from a rise, huge sky, wind in the grass
 N63|6|silvertree|G|inside the court of a thirteenth-century palace on the steppe: a tall tree made of silver with silver leaves and fruit, four silver pipes curving down from it into four silver basins, at the top a small silver figure of an angel holding a trumpet, wooden pillars and felt hangings behind, a few courtiers seen from behind and far, dim golden light
 N64|0|tana|G|a small walled trading port at the marshy mouth of a wide river on a flat steppe coast in the fourteenth century: two Italian galleys at a wooden quay, bales and barrels, a line of ox wagons with high wheels forming up outside the gate, tiny figures seen from behind, reeds, pale morning haze
-N65|4|paris|G|a medieval city on a river island seen from the river bank in autumn 1287: a great Gothic cathedral with two square towers, a royal palace with pointed roofs, a wooden bridge with houses, small boats, in front one traveller in a long eastern robe seen from behind, soft grey light
+N65|6|paris|G|a medieval city on a river island seen from the river bank in autumn 1287: a great Gothic cathedral with two square towers, a royal palace with pointed roofs, a wooden bridge with houses, small boats, in front one traveller in a long eastern robe seen from behind, soft grey light
 N66|0|graves|G|a grassy hillside cemetery in a mountain valley: dozens of small rounded river stones set in the ground, each with a simple cross cut into it and a few worn lines too faint to read, a large blue lake and snow mountains far behind, wild flowers, no people, quiet evening light
-N67|0|marmot|G|a high alpine meadow in the Tian Shan mountains: two marmots sitting upright at the mouths of their burrows among grass and stones, more burrow mounds scattered over the slope, snow peaks and spruce forest behind, nobody there, clear cold morning light
+N67|4|marmot|G|a high alpine meadow in the Tian Shan mountains: two marmots sitting upright at the mouths of their burrows among grass and stones, more burrow mounds scattered over the slope, snow peaks and spruce forest behind, nobody there, clear cold morning light
 N68|0|caffa|G|a walled trading city with towers on a rocky bay of the Black Sea seen from the hills in the fourteenth century: merchant galleys in the harbour, outside the land wall a large besieging camp of round tents and horse lines far away, nothing happening, heavy still air, dull light
 N69|0|messina|G|a few oared galleys with furled sails lying very still at the quay of a medieval Sicilian harbour town at dusk, the quay empty, shuttered houses, a church tower, mountains of the far shore across a strait, one lantern lit, no people
 N70|3|inn|G|an abandoned caravanserai on an empty desert track: a square mud-brick enclosure with a collapsed gate arch, sand drifted into the courtyard, a dry well, old camel bones, the track fading away to the horizon, no people, long evening shadows
@@ -210,3 +210,20 @@ N58|4|m_glass2|M|glass2
 N59|3|m_karez|M|karez
 N60|3|m_six|M|six
 N60|7|m_mongol0|M|mongol0
+# part 7 maps (N61-N70), added 16 Dec
+N61|3|m_conquest|M|conquest
+N61|4|m_conquest2|M|conquest2
+N63|2|m_weavers|M|weavers
+N63|3|m_weavers2|M|weavers2
+N63|5|m_karakorum|M|karakorum
+N63|5|m_karakorum2|M|karakorum2
+N64|2|m_pego|M|pego
+N64|3|m_pego2|M|pego2
+N65|2|m_sauma|M|sauma
+N65|5|m_sauma2|M|sauma2
+N66|1|m_kj|M|kj
+N68|1|m_caffa|M|caffa
+N68|6|m_caffa2|M|caffa2
+N68|7|m_plaguesea|M|plaguesea
+N69|1|m_spread|M|spread
+N69|6|m_kj2|M|kj2

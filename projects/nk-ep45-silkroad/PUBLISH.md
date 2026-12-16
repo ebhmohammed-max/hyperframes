@@ -153,6 +153,15 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
    stirrups in Alexander's and Rome's armies, the caravan time from Turfan to central China.
 8. Against the old outline this part leaves out jade, lapis lazuli and the lute, and adds the Turfan karez (N59) as a
    warning that a thing on the Silk Road need not date from the Silk Road centuries.
+9. The maps of this part (pictures 183–200, drawn 16 Dec before the recording) show lines that no source gives: the way of
+   the Nepalese gifts of 647 and of the sugar envoys (drawn over Tibet), the hostages' way to Chinabhukti (a legend; drawn
+   dashed), the stirrup's way over the steppe to Hungary, the cotton's sea way from south India to Shanghai, the glass
+   merchants' way from the old Yuezhi land to the Northern Wei capital, the karez from Iran to Turfan (a claim the film
+   doubts; drawn dashed), the princess's way to Khotan (a legend; dashed). "Serinda" stands with a question mark north of
+   the Tarim; nobody knows where it was. Each is a sign of direction, not a surveyed road.
+10. N56 line 2 describes the painted panel of Dandan-Uiliq (the "silk princess", British Museum) but shows only a list
+   of what is on it: no free copy was looked for yet.
+11. The plates of N51–N60 were written before the recording; their times and picture cuts have never been seen on a frame.
 
 ## 12. Open doubts of part 7 (an empire and a disease, N61–N70): written, not recorded
 
@@ -170,6 +179,13 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
 7. N61 opens with the massacres of 1219–21 and 1258 before the "Mongol peace". Say if this should be shorter.
 8. From memory: the seizing of the Otrar goods, "from Korea to the Black Sea", the return of the Church of the East to
    China with steppe peoples, the break-up of the khanates and 1368.
+9. The 16 maps of part 7 (pictures 201–216) were drawn on 16 Dec from memory, not from a published map: the line of the
+   conquest of 1219–21, the two roads of the deported weavers, Pegolotti's road from Tana, Rabban Sauma's road, and the
+   road of the plague from Kara-Djigach to Messina (map 216, a dotted line: the film says nobody knows how it went west,
+   so the line must read as a guess). The place of Kara-Djigach is set beside Bishkek. Check each against an atlas.
+10. Plates of N61–N70 were written before the recording. Not on a map yet: Baghdad in 1258 (N61 line 5, shown on the
+   picture of Baghdad of part 5) and Aleppo (N69 line 2). The plate "1350-க்குப் பிறகு" (N69 line 1) writes the year in
+   digits where the voice says it in words.
 
 ## 13. Open doubts of part 8 (the sea, N71–N80): written, not recorded
 

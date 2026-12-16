@@ -1471,11 +1471,11 @@
  {
   "n": 140,
   "clip": "N61",
-  "q": 4,
+  "q": 2,
   "k": 0,
   "name": "ruin",
   "look": "G",
-  "file": "EP45_140_N61q04_ruin.jpg",
+  "file": "EP45_140_N61q02_ruin.jpg",
   "prompt": "A large mud-brick city of Central Asia after a sack: breached walls, roofless houses, a fallen gate, thin smoke rising from many places, an empty road leading in, crows, no people, a wide plain under a heavy grey sky. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
  },
  {
@@ -1511,11 +1511,11 @@
  {
   "n": 144,
   "clip": "N65",
-  "q": 4,
+  "q": 6,
   "k": 0,
   "name": "paris",
   "look": "G",
-  "file": "EP45_144_N65q04_paris.jpg",
+  "file": "EP45_144_N65q06_paris.jpg",
   "prompt": "A medieval city on a river island seen from the river bank in autumn 1287: a great Gothic cathedral with two square towers, a royal palace with pointed roofs, a wooden bridge with houses, small boats, in front one traveller in a long eastern robe seen from behind, soft grey light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
  },
  {
@@ -1531,11 +1531,11 @@
  {
   "n": 146,
   "clip": "N67",
-  "q": 0,
+  "q": 4,
   "k": 0,
   "name": "marmot",
   "look": "G",
-  "file": "EP45_146_N67q00_marmot.jpg",
+  "file": "EP45_146_N67q04_marmot.jpg",
   "prompt": "A high alpine meadow in the Tian Shan mountains: two marmots sitting upright at the mouths of their burrows among grass and stones, more burrow mounds scattered over the slope, snow peaks and spruce forest behind, nobody there, clear cold morning light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
  },
  {
@@ -2118,5 +2118,181 @@
   "file": "EP45_200_N60q07_m_mongol0.jpg",
   "map": "mongol0",
   "prompt": "MAP, drawn in code: film/maps.mjs, mongol0"
+ },
+ {
+  "n": 201,
+  "clip": "N61",
+  "q": 3,
+  "k": 0,
+  "name": "m_conquest",
+  "look": "M",
+  "file": "EP45_201_N61q03_m_conquest.jpg",
+  "map": "conquest",
+  "prompt": "MAP, drawn in code: film/maps.mjs, conquest"
+ },
+ {
+  "n": 202,
+  "clip": "N61",
+  "q": 4,
+  "k": 0,
+  "name": "m_conquest2",
+  "look": "M",
+  "file": "EP45_202_N61q04_m_conquest2.jpg",
+  "map": "conquest2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, conquest2"
+ },
+ {
+  "n": 203,
+  "clip": "N63",
+  "q": 2,
+  "k": 0,
+  "name": "m_weavers",
+  "look": "M",
+  "file": "EP45_203_N63q02_m_weavers.jpg",
+  "map": "weavers",
+  "prompt": "MAP, drawn in code: film/maps.mjs, weavers"
+ },
+ {
+  "n": 204,
+  "clip": "N63",
+  "q": 3,
+  "k": 0,
+  "name": "m_weavers2",
+  "look": "M",
+  "file": "EP45_204_N63q03_m_weavers2.jpg",
+  "map": "weavers2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, weavers2"
+ },
+ {
+  "n": 205,
+  "clip": "N63",
+  "q": 5,
+  "k": 0,
+  "name": "m_karakorum",
+  "look": "M",
+  "file": "EP45_205_N63q05_m_karakorum.jpg",
+  "map": "karakorum",
+  "prompt": "MAP, drawn in code: film/maps.mjs, karakorum"
+ },
+ {
+  "n": 206,
+  "clip": "N63",
+  "q": 5,
+  "k": 1,
+  "name": "m_karakorum2",
+  "look": "M",
+  "file": "EP45_206_N63q05_m_karakorum2.jpg",
+  "map": "karakorum2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, karakorum2"
+ },
+ {
+  "n": 207,
+  "clip": "N64",
+  "q": 2,
+  "k": 0,
+  "name": "m_pego",
+  "look": "M",
+  "file": "EP45_207_N64q02_m_pego.jpg",
+  "map": "pego",
+  "prompt": "MAP, drawn in code: film/maps.mjs, pego"
+ },
+ {
+  "n": 208,
+  "clip": "N64",
+  "q": 3,
+  "k": 0,
+  "name": "m_pego2",
+  "look": "M",
+  "file": "EP45_208_N64q03_m_pego2.jpg",
+  "map": "pego2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, pego2"
+ },
+ {
+  "n": 209,
+  "clip": "N65",
+  "q": 2,
+  "k": 0,
+  "name": "m_sauma",
+  "look": "M",
+  "file": "EP45_209_N65q02_m_sauma.jpg",
+  "map": "sauma",
+  "prompt": "MAP, drawn in code: film/maps.mjs, sauma"
+ },
+ {
+  "n": 210,
+  "clip": "N65",
+  "q": 5,
+  "k": 0,
+  "name": "m_sauma2",
+  "look": "M",
+  "file": "EP45_210_N65q05_m_sauma2.jpg",
+  "map": "sauma2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, sauma2"
+ },
+ {
+  "n": 211,
+  "clip": "N66",
+  "q": 1,
+  "k": 0,
+  "name": "m_kj",
+  "look": "M",
+  "file": "EP45_211_N66q01_m_kj.jpg",
+  "map": "kj",
+  "prompt": "MAP, drawn in code: film/maps.mjs, kj"
+ },
+ {
+  "n": 212,
+  "clip": "N68",
+  "q": 1,
+  "k": 0,
+  "name": "m_caffa",
+  "look": "M",
+  "file": "EP45_212_N68q01_m_caffa.jpg",
+  "map": "caffa",
+  "prompt": "MAP, drawn in code: film/maps.mjs, caffa"
+ },
+ {
+  "n": 213,
+  "clip": "N68",
+  "q": 6,
+  "k": 0,
+  "name": "m_caffa2",
+  "look": "M",
+  "file": "EP45_213_N68q06_m_caffa2.jpg",
+  "map": "caffa2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, caffa2"
+ },
+ {
+  "n": 214,
+  "clip": "N68",
+  "q": 7,
+  "k": 0,
+  "name": "m_plaguesea",
+  "look": "M",
+  "file": "EP45_214_N68q07_m_plaguesea.jpg",
+  "map": "plaguesea",
+  "prompt": "MAP, drawn in code: film/maps.mjs, plaguesea"
+ },
+ {
+  "n": 215,
+  "clip": "N69",
+  "q": 1,
+  "k": 0,
+  "name": "m_spread",
+  "look": "M",
+  "file": "EP45_215_N69q01_m_spread.jpg",
+  "map": "spread",
+  "prompt": "MAP, drawn in code: film/maps.mjs, spread"
+ },
+ {
+  "n": 216,
+  "clip": "N69",
+  "q": 6,
+  "k": 0,
+  "name": "m_kj2",
+  "look": "M",
+  "file": "EP45_216_N69q06_m_kj2.jpg",
+  "map": "kj2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, kj2"
  }
 ]
