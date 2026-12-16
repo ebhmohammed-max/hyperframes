@@ -5,7 +5,7 @@ the Silk Road | Extra Long Historical Documentary", "120+ Minutes".
 Form, types, the plan of the eight parts: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Line by line and doubts:
 `FACT_SHEET.md`. Pictures: `SHOTLIST.md`. Before publishing: `PUBLISH.md`.
 
-## Where it stands (16 Dec 2026, about 11:25 UTC, end of the seventh turn): IN PROGRESS — the film is NOT finished
+## Where it stands (16 Dec 2026, end of the eighth turn): IN PROGRESS — the film is NOT finished
 
 | Part | Clips | Script | Fact sheet | Narration | Pictures | Composed | Rendered | On Drive |
 |---|---|---|---|---|---|---|---|---|
@@ -15,14 +15,15 @@ Form, types, the plan of the eight parts: `OUTLINE.md`. Sources: `RESEARCH_NOTES
 | 4 many beliefs | N31–N40 | written | written, from search snippets only; five items from memory | **all ten recorded** (N40 on 16 Dec) | all made: 8 generated, 15 maps, 1 reproduction (110) | all ten; every plate of N31–N38 looked at on stills (11 sheets); mended: N31 (load card font), N36 (four plates), map 111 | **all ten rendered and looked at on frames of the render (six to nine each; N31 and N36 are the mended renders); joined** (`bash tools/join.sh part 4`): 16 min 36 s, −14.9 LUFS, peak −3.1 dBFS | recordings N30–N40 and the pictures: yes; **film: `EP45_SilkRoad_part4.mp4`** (see the table under "Drive") |
 | 5 paper and numbers | N41–N50 | written | written, from search snippets only; seven items from memory | **all ten recorded** (N50 on 16 Dec, sixth turn) | **all made**: ten generated (120–129), 23 maps (160–182) | all ten; every plate looked at on stills | **all ten rendered and looked at on frames of the render (seven to nine each; the mended moments N41 4.5 s, N45 5.5 and 10.5, N46 46.8 and 85.5, N49 19.9 and 99.7 are right); joined** (`bash tools/join.sh part 5`): 16 min 50 s, −14.9 LUFS, peak −3.1 dBFS | recordings, pictures: yes; **film: `EP45_SilkRoad_part5.mp4`** (see the table under "Drive") |
 | 6 crops and tools | N51–N60 | written | written, from search snippets only; four items from memory | **all ten recorded** (N60 on 16 Dec, seventh turn; 0 lines flagged) | **all made**: ten generated (130–139, looked at on two small sheets), 18 maps (183–200) | **all ten composed; every plate looked at on stills** (`still_p6_*`, N60 on `still_p7_1`, `still_p7_2`, `still_fix7_1`); mended: N55 line 4, N56 line 0, N57 line 0, N59 line 3, the chip rule; N60 line 1 (a number card off the right edge: now set smaller), N60 line 4 (last value of the slip shortened) | **all ten rendered and looked at (nine frames each; N57, N59 and N60 rendered a second time after the mends); joined** (`bash tools/join.sh part 6`): 16 min 2 s (961.7 s, 662,290,463 bytes), −14.8 LUFS, peak −3.2 dBFS | recordings N50–N60 and the ten pictures: yes; **film: `EP45_SilkRoad_part6.mp4`** (see the table under "Drive") |
-| 7 an empire and a disease | N61–N70 | written (N69 line 7 mended: "அந்த வித்தியாசம் இதுதான்") | written, from search snippets only; the Ottoman paragraph and five other items from memory | **N61–N69 recorded (16 Dec, seventh turn; 0 lines flagged); N70 not** | **all made**: ten generated (140–149, looked at on two small sheets; 147 `caffa` came with black bars and was cropped; 142 and 144 show people from behind), 16 maps (201–216, drawn from memory, `PUBLISH.md` section 12 item 9; 205, 206, 213 drawn again on 16 Dec) | **N61–N69 composed; every plate looked at on stills** (`still_p7_*`, `still_fix7_*`); mended: N63 line 2 and N65 line 2 (number cards shortened), N63 line 5 and N68 line 6 (a town name under a plate: maps moved), chips cut on their real width; N70 not composed | N61–N69 in the render queue of 16 Dec, 10:30 UTC (`bash tools/renderq.sh …`): see `out/renders/`. **N61 and N62 rendered and looked at (nine frames each, `chk_N61`, `chk_N62`)**: N62 good; N61: the question on the load card ran off both edges of the frame, mended in `film/gen.mjs`, composed again, seen on a still, **in render again since 11:22 UTC (not looked at)**. N63–N69: not looked at | recordings N61–N69 and the ten pictures: yes; film: no |
-| 8 the sea, closing | N71–N80, END | **written** (ten clips, 1,380–1,498 characters each) | **written, from search snippets only; four items from memory** | no (text files ready: `narration/text/N71.txt`–`N80.txt`) | ten generated-picture rows (150–159), **none made**; N80 has no generated picture (it reuses earlier ones); **24 maps made (217–240), looked at on three small sheets; drawn from memory** | no; **plates of N71–N80 written (16 Dec) from the text, never seen on a frame**; end card written (`film/end.mjs`), seen as a draft still without the voice | no | no |
+| 7 an empire and a disease | N61–N70 | written | written, from search snippets only; the Ottoman paragraph and five other items from memory | **all ten recorded** (N70 on 16 Dec, eighth turn; 0 lines flagged) | **all made**: ten generated (140–149, looked at on two small sheets; 147 `caffa` came with black bars and was cropped; 142 and 144 show people from behind), 16 maps (201–216, drawn from memory, `PUBLISH.md` section 12 item 9) | **all ten composed; every plate looked at on stills** (`still_p7_*`, `still_fix7_*`; N70 on `still_p8_1`, `still_p8_2`); mends: see the turn notes | **all ten rendered and looked at (nine frames each: `chk_N61b`, `chk_N62`–`chk_N70`; N61 is the render with the mended load card); joined** (`bash tools/join.sh part 7`): 16 min 9 s (968.6 s, 746,686,648 bytes, md5 `1293e2b209d4fd5d2379e61ded3328a6`), −14.7 LUFS, peak −3.2 dBFS; twelve frames at the joints looked at (`part7_joints.jpg`) | recordings and the ten pictures: yes; film: **joined, not uploaded yet** (`out/final/EP45_SilkRoad_part7.mp4`) |
+| 8 the sea, closing | N71–N80, END | written | written, from search snippets only; four items from memory, recorded without the check that `PUBLISH.md` section 13 item 1 asks for | **N71–N79 recorded** (16 Dec, eighth turn; 0 lines flagged); **N80 and the end line: not** | **all made**: ten generated (150–159, looked at on one small sheet; 152, 154, 159 show people from behind, 156 a diver), 24 maps (217–240, drawn from memory, looked at on small sheets) | **N71–N79 composed; every plate looked at on stills** (`still_p8_*`, 206 frames; mends on `still_fix8_1`, `still_fix8b_1`); N80 and the end card: not composed with the voice | N71–N79 in the render queue since 15:04 UTC, 16 Dec (`out/renders/`); none looked at; N80 and END not rendered | recordings N70–N79: yes; **pictures 150–159: not yet** (the upload was refused by a rate limit; the zip is `out/up/EP45_pictures_part8_150-159.zip`); film: no |
 
-Script: 80 clips, 654 lines, 116,145 spoken characters, about 125.7 minutes of voice (`node script/build.mjs`); the target of 120+ minutes is met on paper. **The script of all eight parts is written; 69 of 80 clips are recorded.**
-Recorded so far: N01–N69, 6,672 s of voice (111.2 minutes), 566 lines (summed from `narration/align.json`). `script/align.py` flagged one line in all (N25 line 4;
-set by hand in `script/align_manual.json`); N40–N49: 82 lines, none flagged; N50–N59: 79 lines, none flagged; N60–N69: 80 lines, none flagged.
-**Nobody has listened to any of it.** The spoken text of N01–N69 is frozen. N34 and N39 were recorded although
-`PUBLISH.md` section 9 item 1 asked for a reading of them first. Not recorded: N70–N80 and the end line
+Script: 80 clips, 654 lines, 116,145 spoken characters, about 125.7 minutes of voice (`node script/build.mjs`); the target of 120+ minutes is met on paper. **The script of all eight parts is written; 79 of 80 clips are recorded.**
+Recorded so far: N01–N79, about 7,645 s of voice (127.4 minutes), 646 lines (N01–N69: 6,672 s summed from `narration/align.json`; N70–N79: 972.6 s, the sum of the mp3 lengths). `script/align.py` flagged one line in all (N25 line 4;
+set by hand in `script/align_manual.json`); N40–N49: 82 lines, none flagged; N50–N59: 79; N60–N69: 80; N70–N79: 80, none flagged.
+**Nobody has listened to any of it.** The spoken text of N01–N79 is frozen. N34 and N39 were recorded although
+`PUBLISH.md` section 9 item 1 asked for a reading of them first; N71, N74, N78, N79 were recorded although section 13
+item 1 asked for a check of four passages written from memory. Not recorded: N80 and the end line
 (`narration/text/END.txt`): the tool allows ten recordings and ten pictures in one turn of work.
 
 Rendered clips looked at and measured (integrated loudness, true peak): N01 −16.5 LUFS/−1.5; N02 −17.1/−1.6; N03
@@ -106,6 +107,24 @@ forms or a sign: "+" (N54 line 5), "க்கு" (N59 line 2; N74 line 4), "க
 Still frames of the renders looked at this turn: N42–N51 (one sheet each, at most nine frames); all right.
 
 
+16 Dec, eighth turn (from 14:11 UTC): N70–N79 recorded and aligned (972.6 s, 80 lines, none flagged); pictures 150–159
+generated and looked at on one sheet; N70–N79 composed; all 206 plate frames of N70–N79 looked at (`still_p8_1`–`18`).
+Mended after the stills, each seen again on `still_fix8_1.jpg` or `still_fix8b_1.jpg`: N71 line 5, N73 line 1, N77 line 3
+(number card moved to the right: it lay on a name of the map); N72 line 2 (the card "வரி வரியா" lay on the name
+அலெக்சாண்ட்ரியா on either side: now a chip under the name); N75 line 1 ("2000 கிலோமீட்டர்" → "2000 கி.மீ.": the card
+reached the name தக்குவாபா); N75 line 6 (third row of the card shortened to "9 – 13ஆம் நூற்றாண்டு"); N79 line 7 (the
+map with the name கோழிக்கோடு stood under "1433 … the Ming stopped the voyages" before the voice named the town: the
+route map of Zheng He now stays for that sentence); N74 line 7 (a chip on a one-word sentence stopped the build).
+**The six hidden names and the load card of the delivered parts 2, 3 and 5 are mended in the code** (items 3c-bis, 3c-ter):
+N13 line 7 (the card leaves before the map comes), N14 line 4, N17 line 7, N26 line 2, N45 line 6 (card to the right),
+N22 line 6 (to the right, label shortened to "கங்கைச் சமவெளி – பாக்ட்ரியா"), N11 (question on the load card at 55 px);
+all seen on `still_fixd_1.jpg`. The seven clips are composed again and wait in the render queue; their delivered renders
+are kept as `out/renders_old/<clip>.delivered.mp4`. **Parts 2, 3 and 5 on Drive are still the old films** until the
+seven clips are rendered, looked at, the three parts joined again and uploaded again.
+Renders looked at this turn (nine frames each): N61 (the mended load card is right), N63, N64, N65, N66, N67, N68, N69, N70: all right.
+Found this turn: renders do not move while no turn is running (N63 and N64 show 11,000 s of wall time for a
+1,000 s render), so render time is only what passes inside a turn.
+
 ## What exists
 
 - **Script:** `script/ch01.mjs`, `ch02.mjs`, `ch03.mjs` (ten clips each), `script/script.mjs` (title, marks, the eight
@@ -136,25 +155,17 @@ Still frames of the renders looked at this turn: N42–N51 (one sheet each, at m
    temple in N32, N33, N40. Open: N37 line 1 (plate over the edge of the stele rubbing); nobody has watched it.
 3b. Part 5: finished as a part. Open: nobody has watched it; the `tools/platetime.mjs` hints of N41, N44, N47, N49.
 3c. Part 6: finished as a part. Open: nobody has watched it; the sugar mission and the other doubts of `PUBLISH.md` section 11.
-3c-bis. **Six places in the delivered part films where a number card hides a town name for a few seconds** (seen on
-`out/sheets/ov_1.jpg`, `ov_2.jpg`; not mended): part 2: N13 line 7 (Bactria under "மிளகு"), N14 line 4 (Dunhuang and
-Jiuquan under "3 குடியிருப்பு"), N17 line 7 (Samarkand half under "கி.பி. 722" and "1200 வருஷம்"); part 3: N22 line 6
-(Bactria and Gandhara under "ஒரே ஆட்சி"), N26 line 2 (Kucha under "கி.பி. 384", whose label names it); part 5: N45 line 6
-(the name at the western end under "1000 வருஷம்"). The mend: shorten the card or move the name in `script/fx_table.mjs` or
-`film/maps.mjs`, look at a still, compose and render the six clips again, join parts 2, 3 and 5 again and upload them
-again (the links will change). Planned before the full join. Also in delivered parts and left as they are: N44 line 7
-(a chip that wraps inside its box), N48 line 1 (a card that ends 28 px past the safe line).
-3c-ter. **The load card of part 2 (N11, delivered): its question line is 1,906 px wide at 64 px and reaches both edges of
-the frame (7 px left on each side; seen on `out/sheets/card_cmp.jpg`).** Found on 16 Dec through the same fault in N61,
-where the line (1,922 px) was cut at both edges. Cause: `film/gen.mjs` sized the line by a rough count of 0.62 em a
-letter. Now `tools/statwidth.mjs` measures the eight questions (`cardq` in `tools/statwidth.json`) and `gen.mjs` sets a
-line wider than 1,640 px smaller (N11 55 px, N21 62 px, N51 60 px, N61 54 px). N11 must be composed and rendered
-again with the three other clips of part 2 (N13, N14, N17) before part 2 is joined again. N21 (1,667 px, part 3) and N51
-(1,745 px, part 6) stand inside the safe zone in the delivered films and stay as they are unless their part is joined again.
-3d. Part 7: record N70, align, check its cuts (`node tools/fxdump.mjs --cuts N70`), compose, look at its slip (line 2:
-   two values at the 36 px limit); render N61–N70 (see `out/renders/`); look at a frame sheet of each; join; upload.
-3e. Part 8: generate pictures 150–159; record N71–N80 and the end line; align; check; compose. `ch08` refers back to
-   N71, N77, N78 in places not read again. The coordinates of the 24 maps are from memory.
+3c-bis, 3c-ter. **Delivered parts 2, 3 and 5: six number cards that hid a town name, and the question on the load card of
+part 2 (N11) that reached both frame edges.** Mended in `script/fx_table.mjs` on 16 Dec (eighth turn), seen on
+`out/sheets/still_fixd_1.jpg`. Still to do: render N11, N13, N14, N17, N22, N26, N45 (queued), look at nine frames of
+each, `bash tools/join.sh part 2`, `part 3`, `part 5`, upload the three again (the links will change), correct the Drive
+table and `PUBLISH.md` section 1. Left as they are in delivered parts: N44 line 7 (a chip that wraps inside its box),
+N48 line 1 (a card that ends 28 px past the safe line), N21 and N51 (load card questions at 64 px, inside the safe zone).
+3d. Part 7: finished as a part. Open: nobody has watched it; the doubts of `PUBLISH.md` section 12.
+3e. Part 8: upload `out/up/EP45_pictures_part8_150-159.zip`; record N80 and the end line; align; `node tools/fxdump.mjs
+   --cuts N80`; compose N80; look at its plates (`tools/overlap.mjs` names two places: line 4, the year "1877" near
+   சாங்ஆன் on map `seahub`; line 6, அந்தியோக்கியா on map `whole`); render N71–N80 (N71–N79 queued); look; join; upload.
+   `ch08` refers back to N71, N77, N78 in places not read again. The coordinates of the 24 maps are from memory.
 4. End card: written, seen once as a draft still (the name on slip 6 reached the edge and was made smaller; not seen
    again). To do: record `narration/END.mp3`, `$PY tools/endjson.py`, `node film/end.mjs`, render, look.
 6. Replace the weak ship picture of part 1 and the honey-and-coins picture of N11 (the coins look modern). Find free
@@ -202,6 +213,8 @@ Folder `EP45_SilkRoad`, id `1bknrBbCfMIFB7tTX2FmR3XVWNOR5jqE4`.
 | `EP45_pictures_part6_130-139.zip` | `1PfKLBqiEUYiChZ55693enHYtxOAwqnJC` | ten generated pictures of part 6: `stall`, `vineyard`, `peaches`, `sugarmill`, `cotton`, `canes`, `stirrup`, `glass`, `karez`, `seeds` |
 | `EP45_narration_part7_N60-N69.zip` | `1WCAn3Ptkz16siYVnBJNGFkImc31Ke70q` | ten recordings N60–N69 (mp3) |
 | `EP45_pictures_part7_140-149.zip` | `1mIMhjmEkQ6W6Rfaf1y150NKkwwcujz4F` | ten generated pictures of part 7 as they came: `ruin`, `yam`, `silvertree`, `tana`, `paris`, `graves`, `marmot`, `caffa` (with its black bars; the film uses a cropped copy), `messina`, `inn` |
+| `EP45_narration_part8_N70-N79.zip` | `1OheH4ZY8zY9gwZpophFg7el6DXT7_qGC` | ten recordings N70–N79 (mp3), 7,784,643 bytes |
+| `EP45_pictures_part8_150-159.zip` | **not uploaded yet** | ten generated pictures of part 8: `monsoon`, `papyrus`, `sherds`, `arikamedu`, `wharf`, `takuapa`, `wreck`, `fleet`, `quanzhou`, `galle`; the upload of 16 Dec was refused (rate limit); local copy `out/up/` |
 
 ## After a wipe of the machine
 

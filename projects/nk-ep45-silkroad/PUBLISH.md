@@ -3,9 +3,9 @@
 **பட்டுப் பாதை · உண்மையில பயணம் செஞ்சது என்ன? · ஒரு வரைபடம் · எட்டு சுமைகள்** (The Silk Road · what really travelled? ·
 one map · eight loads) · நிலவன் கதைகள் · 1920×1080, 30 fps · planned 2 h 2 min
 
-> **State (16 Dec 2026, seventh turn): NOT READY TO PUBLISH. Parts 1–6 of 8 are made as part films; the voice of
-> N70–N80 and of the end card, ten pictures, the renders of parts 7 and 8 and the joined film are not made. This sheet is
-> a draft and is filled part by part.** Where the work stands:
+> **State (16 Dec 2026, eighth turn): NOT READY TO PUBLISH. Parts 1–6 of 8 are on Drive as part films; part 7 is joined (16 min 9 s) and not uploaded yet. Not
+> made: the voice of N80 and of the end card, the renders of part 8, new joins of parts 2, 3 and 5 (seven clips mended
+> after delivery), and the one joined film. This sheet is a draft and is filled part by part.** Where the work stands:
 > `STATUS.md`.
 
 Topic as given: "The Real Impact of the Silk Road | Extra Long Historical Documentary", "120+ Minutes".
@@ -79,9 +79,11 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
 10. **The honey and the coins** (N11): the coins in the generated picture look modern.
 11. **Xuanzang's Kanchipuram** (N27): the script said "hundreds of monasteries"; his text says about a hundred. Corrected
     on 15 Dec before the clip was recorded.
-12. **Faults seen in the delivered part 2 film, not mended yet** (16 Dec): the question on the load card (N11, the first
-   six seconds of the part) reaches both edges of the frame; a number card hides a town name for a few seconds in N13
-   line 7, N14 line 4 and N17 line 7. Four clips to render again, then a new join and upload (`STATUS.md`, items 3c-bis, 3c-ter).
+12. **Faults in the part 2 film that is on Drive** (found 16 Dec): the question on the load card (N11, the first six
+   seconds of the part) reaches both edges of the frame; a number card hides a town name for a few seconds in N13
+   line 7, N14 line 4 and N17 line 7. The same kind of fault is in part 3 (N22 line 6, N26 line 2) and part 5 (N45
+   line 6). **All seven are mended in the code and seen on still frames (eighth turn); the seven clips are not rendered
+   yet, and the three part films on Drive are still the old ones** (`STATUS.md`, item 3c-bis).
 
 ## 6. Open doubts of part 3 (one religion, N21–N30)
 
@@ -183,7 +185,7 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
    of what is on it: no free copy was looked for yet.
 11. The plates of N51–N60 were written before the recording; their times and picture cuts have never been seen on a frame.
 
-## 12. Open doubts of part 7 (an empire and a disease, N61–N70): N61–N69 recorded as written; N70 not recorded
+## 12. Open doubts of part 7 (an empire and a disease, N61–N70): recorded as written
 
 1. N70 says the Ottomans did not "close" the Silk Road in 1453 and that Portuguese ships were already sailing south
    twenty to thirty years earlier. **This paragraph is written from memory; no page was read for it.** Please check it or
@@ -207,11 +209,12 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
    picture of Baghdad of part 5) and Aleppo (N69 line 2). The plate "1350-க்குப் பிறகு" (N69 line 1) writes the year in
    digits where the voice says it in words.
 
-## 13. Open doubts of part 8 (the sea, N71–N80): written, not recorded
+## 13. Open doubts of part 8 (the sea, N71–N80): N71–N79 recorded as written; N80 not recorded
 
 1. **Written from memory, no page read:** Hippalos and the older knowledge of the monsoon (N71); the later excavations at
    Arikamedu (N74); Marco Polo's voyage home by Sumatra, Ceylon and the Tamil coast (N78); the end of the Ming voyages
-   and Vasco da Gama in 1498 (N79). Please check these four before recording.
+   and Vasco da Gama in 1498 (N79). **These four were recorded on 16 Dec without that check** (the user said "go on");
+   a correction now means a new recording of the clip.
 2. "A camel carries about 150 kilos" comes from one teaching text. The film's two counts ("one ship = over 1,600 camels",
    N72; "over 200 camels", N76) rest on it. N70 was changed from 200 to 150 kilos to agree.
 3. N78: the Tamil inscription of 1281 at Quanzhou rests on one website, which cites a journal article of 1998. The
@@ -223,3 +226,8 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
 7. N79: "why Tamil on the Galle stone" (a stone for merchants, not for the island's people) is the film's own reading.
 8. Part 8 has ten clips (N71–N80), one more than the outline first planned; the film's voice now runs about 126 minutes.
 9. N80 ends the film with a question to the viewer ("which load?"). There is no channel sign-off line; say if one is wanted.
+10. Plates of part 8 after the stills (16 Dec): a number card no longer lies on a map name in N71 line 5, N72 line 2,
+    N73 line 1, N75 lines 1 and 6, N77 line 3; in N79 line 7 the name கோழிக்கோடு now comes up when the voice says it.
+    Still close: N73 line 6 (the card "8 சென்டிமீட்டர்" ends a few pixels from the names தாய்லாந்து and முசிறி).
+11. Pictures of part 8 show people only from behind or far off (152, 154, 159) and one diver (156). They are made-up
+    views, not photographs of the sites (section 2, the "altered content" row).
