@@ -1,0 +1,2 @@
+C01: dur 17.291s, 3 lines, 83 syll
+C02: dur 17.53s, 3 lines, 84 syll

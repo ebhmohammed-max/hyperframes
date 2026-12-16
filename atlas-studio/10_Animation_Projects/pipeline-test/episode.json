@@ -1,0 +1,136 @@
+{
+  "id": "pipeline-test",
+  "title": "PIPELINE TEST — not channel content",
+  "note": "Synthetic narration, placeholder visuals. Validates: generator -> lint -> check -> snapshot -> render -> join -> loudness. Discard after Phase 6.",
+  "clips": [
+    {
+      "id": "C01",
+      "title": {
+        "eyebrow": "PIPELINE TEST",
+        "main": "Engine Validation"
+      },
+      "lines": [
+        {
+          "q": 0,
+          "text": "Twelve hundred years ago, a road of silk and spice crossed the deserts of the east.",
+          "cue": {
+            "type": "type",
+            "words": [
+              "SILK",
+              "&",
+              "SPICE"
+            ]
+          }
+        },
+        {
+          "q": 1,
+          "text": "Eight thousand kilometres of road, carrying paper, plague, and faith.",
+          "cue": {
+            "type": "number",
+            "value": "8,000",
+            "label": "kilometres of road"
+          }
+        },
+        {
+          "q": 2,
+          "text": "The route began in the markets of Chang'an, past Dunhuang and Kashgar, to Samarkand and beyond.",
+          "cue": {
+            "type": "map",
+            "graticule": [
+              [
+                480,
+                540
+              ],
+              [
+                960,
+                540
+              ],
+              [
+                1440,
+                540
+              ]
+            ],
+            "route": [
+              [
+                420,
+                620
+              ],
+              [
+                760,
+                520
+              ],
+              [
+                1060,
+                560
+              ],
+              [
+                1330,
+                470
+              ],
+              [
+                1580,
+                500
+              ]
+            ],
+            "places": [
+              {
+                "name": "CHANG'AN",
+                "x": 420,
+                "y": 620
+              },
+              {
+                "name": "DUNHUANG",
+                "x": 760,
+                "y": 520
+              },
+              {
+                "name": "KASHGAR",
+                "x": 1330,
+                "y": 470
+              },
+              {
+                "name": "SAMARKAND",
+                "x": 1580,
+                "y": 500
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "lines": [
+        {
+          "q": 0,
+          "text": "No single traveller walked the whole road. Goods changed hands at every oasis.",
+          "cue": {
+            "type": "plate",
+            "src": "001.jpg"
+          }
+        },
+        {
+          "q": 1,
+          "text": "A bolt of silk might cross forty borders before it reached the markets of Rome.",
+          "cue": {
+            "type": "number",
+            "value": "40",
+            "label": "borders crossed"
+          }
+        },
+        {
+          "q": 2,
+          "text": "The road remembered everyone who walked it, and the wind kept the rest.",
+          "cue": {
+            "type": "type",
+            "words": [
+              "THE",
+              "ROAD",
+              "REMEMBERED"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

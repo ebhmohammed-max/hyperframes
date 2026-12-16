@@ -1,0 +1,36 @@
+{
+  "id": "atlas-understory",
+  "status": "DRAFT — placeholder values until the owner answers the channel questions (language, voice, visual identity, episode mix). Nothing here is a design decision yet.",
+  "language": "en",
+  "registry": "https://localhost:8788",
+  "look": {
+    "ground": "#141a1e",
+    "ink": "#eae4d6",
+    "accent": "#c98b3f",
+    "grid": "rgba(255,255,255,0.06)",
+    "statSize": 220,
+    "typeSize": 118,
+    "fontDisplay": "Montserrat",
+    "fontText": "Inter",
+    "fonts": [
+      { "family": "Montserrat", "file": "montserrat-latin-600-normal.woff2", "weight": "600" },
+      { "family": "Montserrat", "file": "montserrat-latin-700-normal.woff2", "weight": "700" },
+      { "family": "Montserrat", "file": "montserrat-latin-800-normal.woff2", "weight": "800" },
+      { "family": "Inter", "file": "inter-latin-400-normal.woff2", "weight": "400" },
+      { "family": "Inter", "file": "inter-latin-600-normal.woff2", "weight": "600" }
+    ]
+  },
+  "captions": { "maxChars": 64, "fontSize": 52, "bottom": 96, "left": 190 },
+  "motion": {
+    "moves": [
+      { "o": "50% 50%", "a": [1.06, 0, 0], "b": [1.14, 0, 0] },
+      { "o": "50% 45%", "a": [1.15, 0, 0], "b": [1.07, 0, 0] },
+      { "o": "40% 50%", "a": [1.12, 34, 0], "b": [1.12, -34, 0] },
+      { "o": "60% 50%", "a": [1.12, -34, 0], "b": [1.12, 34, 0] },
+      { "o": "50% 60%", "a": [1.1, 0, 18], "b": [1.15, 0, -14] },
+      { "o": "35% 40%", "a": [1.07, 0, 0], "b": [1.17, 0, 0] }
+    ]
+  },
+  "audio": { "roomVol": 0.3, "targetLufs": -14, "truePeakDb": -1.5 },
+  "timing": { "lead": 0.4, "tail": 0.6 }
+}
