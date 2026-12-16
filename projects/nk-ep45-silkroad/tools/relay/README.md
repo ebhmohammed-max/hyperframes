@@ -52,3 +52,9 @@ first call, the rest in 7 s; no 429. The two pushes took 170 s together (two ren
 `ep45-relay5`, deleted afterwards; branch reset to the commit before the pieces. `STATUS.md` and `PUBLISH.md` were not
 committed at that moment: they were copied aside before the reset and put back after it (a `git reset --hard` drops
 every change that is not committed).
+
+EP45 part 6 (662 MB, seven pieces, two pushes of four and three, two `execute_query` calls, 16 Dec 2026): the second
+push failed the first time ("fatal: the remote end hung up unexpectedly"; the script still printed its end line, so read
+the whole log and compare `git rev-parse FETCH_HEAD` after a fetch with the local head). The first call moved the four
+pieces that were there (390 MB) and stopped with `src p4 404`; after the second push went through, a second call with the
+new sha finished in 11 s. Function slug `ep45-relay6`, deleted afterwards; branch reset to the commit before the pieces.
