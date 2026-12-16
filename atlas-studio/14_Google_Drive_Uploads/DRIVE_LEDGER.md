@@ -34,3 +34,8 @@ via `list_files` and match the local file. Larger-than-100 MB files use the rela
 | 2026-12-16 | `DRIVE_MARKER.md` (workspace marker) | 540 | `8f7f929703ac7f43000f90f1f154835a` | `1INA7FXqhPutRpORkGR_SxWT1vZHkM8Lk` | ✅ size+md5 read-back |
 | 2026-12-16 | `pipeline-test_1080p.mp4` (PIPELINE TEST — synthetic narration, placeholder visuals, NOT channel content) | 5,622,644 | `d625087aca748562332d78b82fc808f9` | `18E4ucPshMMAZS77qq0U6vMBpA0GoARR1` | ✅ size+md5 read-back |
 | 2026-12-16 | `EP001_Antikythera_1080p.mp4` (EP001 final film, 16:35) | 67,385,776 | `6d7e78599cb4aeae521991f10fa367f5` | `1JKDWW4rEtyaWki8nkawX50XaTivAkwfp` | ✅ size+md5 read-back |
+| 2026-12-16 | `EP001_narration.zip` (9 voice clips + align data, 09_Audio_Assets) | 13,857,793 | `39ed7001147185a41640b4ab844d5c4c` | `181ED0VYRFPNJG9CKCRjBXTlSMTivxW5q` | ✅ size+md5 read-back |
+| 2026-12-16 | `EP001_script.zip` (build.py, SCRIPT.md, episode.json, PUBLISH.md, 06_Scripts) | 67,588 | `6c136badb1d1e90a1113cbd28c8b99d6` | `1SWxoNLd6Gkizp6O6GGggwMw5Ms9LqQga` | ✅ size+md5 read-back |
+| 2026-12-16 | `EP001_research.zip` (RESEARCH_NOTES + FACT_SHEET, 05_Content_Research) | 11,436 | `88aa663becce48f69002349d6304a64b` | `1VR595Zk6KkqKXGnBfx0Gm6Dgy8CdjyFh` | ✅ size+md5 read-back |
+| 2026-12-16 | `EP001_logs.zip` (STATUS, DECISION_LOG, SERIES_LOG, METADATA, 15_Production_Logs) | 10,558 | `5ffa850d41dd058e64ded727612d9458` | `1k8Ttf8-eBnJ5Y9S2Wlsuk17G1SeoivQ-` | ✅ size+md5 read-back |
+| 2026-12-16 | `EP001_thumbnail_designed.png` (code-drawn 1280×720, 13_Final_Exports) | 117,627 | `e86fb78126f03511da6ac0fb1c77b174` | `1t9nduRIGSgKH2r22Xf9VfxZbhsCKRCls` | ✅ size+md5 read-back |

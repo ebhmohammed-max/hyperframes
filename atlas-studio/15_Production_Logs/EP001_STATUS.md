@@ -53,3 +53,14 @@ the AI-disclosure discipline in the metadata package.
   0.4 s pad). C07–C09 need 6 calls — cap resets next turn.
 - Per-clip loudness log above; join gain stays +2.4 dB (target −14 LUFS).
 - QC evidence: 17 files in 12_Quality_Control/ep001/ (pre-render sheets + rendered frames).
+
+## Closure — 16 Dec 2026 (post-delivery)
+
+- Designed thumbnail (code-drawn 1280×720, dusk-cartography, rendered through the engine as
+  a real HyperFrames project — `engine/tools/mkthumb.mjs`, reusable per episode): text +
+  gear regions verified. Recommended over the 6 frame candidates.
+- Durable backups on Drive, all md5-verified: narration (13.9 MB), script, research, logs,
+  thumbnail — see ledger. The reference's own EP-zips also live in this Drive (shared
+  account); they remain untouched and read-only.
+- PUBLISH.md handoff written in the episode directory.
+- Note: writeProject now honors W/H (thumbnail at true 1280×720).

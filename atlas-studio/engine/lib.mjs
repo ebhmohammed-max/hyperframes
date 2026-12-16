@@ -123,9 +123,9 @@ ${audioTags}
 }
 
 /** Write one HyperFrames project directory (index + compositions + config). */
-export function writeProject(dir, { title, dur, hosts, audio, bg, lang, registry, compositions }) {
+export function writeProject(dir, { title, dur, hosts, audio, bg, lang, registry, compositions, W = 1920, H = 1080 }) {
   mkdirSync(dir + "/compositions", { recursive: true });
-  writeFileSync(dir + "/index.html", index({ title, dur, hosts, audio, bg, lang }));
+  writeFileSync(dir + "/index.html", index({ title, dur, hosts, audio, bg, lang, W, H }));
   for (const [name, html] of Object.entries(compositions))
     writeFileSync(`${dir}/compositions/${name}.html`, html);
   writeFileSync(
