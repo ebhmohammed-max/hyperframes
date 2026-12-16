@@ -1,0 +1,641 @@
+{
+ "id": "ep001-antikythera",
+ "title": "The Computer at the Bottom of the Sea",
+ "clips": [
+  {
+   "id": "C01",
+   "title": {
+    "eyebrow": "ATLAS UNDERSTORY · EPISODE ONE",
+    "main": "The Computer at the Bottom of the Sea"
+   },
+   "lines": [
+    {
+     "q": 0,
+     "text": "Forty-five meters down, on a bare Greek sea floor, a sponge diver meets something that stops his heart.",
+     "cue": {
+      "type": "number",
+      "value": "45",
+      "label": "meters down"
+     }
+    },
+    {
+     "q": 1,
+     "text": "He surfaces screaming. A heap of dead men and dead horses, rotting among the rocks.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "HEAP",
+       "OF",
+       "DEAD",
+       "MEN"
+      ]
+     }
+    },
+    {
+     "q": 2,
+     "text": "His captain thinks the gas has gone to his head. He goes down himself, and comes up carrying the arm of a bronze statue.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "BRONZE",
+       "ARM"
+      ]
+     }
+    },
+    {
+     "q": 3,
+     "text": "It is 1900. A sponge boat out of Symi, sheltering off the island of Antikythera, has just found a sunken Roman cargo ship, packed for the west with the finest things in the Greek world.",
+     "cue": {
+      "type": "map",
+      "graticule": [
+       [
+        320,
+        270
+       ],
+       [
+        640,
+        270
+       ],
+       [
+        960,
+        270
+       ],
+       [
+        1280,
+        270
+       ],
+       [
+        1600,
+        270
+       ]
+      ],
+      "route": [
+       [
+        1533,
+        324
+       ],
+       [
+        1298,
+        340
+       ],
+       [
+        863,
+        400
+       ],
+       [
+        640,
+        600
+       ],
+       [
+        323,
+        612
+       ]
+      ],
+      "places": [
+       {
+        "name": "SYMI",
+        "x": 1533,
+        "y": 324
+       },
+       {
+        "name": "ANTIKYTHERA",
+        "x": 323,
+        "y": 612
+       }
+      ]
+     }
+    },
+    {
+     "q": 4,
+     "text": "The divers will spend a year raising its treasure. But the most important thing on that sea floor is not a statue. It is a lump of rock the size of a shoebox.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "A",
+       "LUMP",
+       "OF",
+       "ROCK"
+      ]
+     }
+    },
+    {
+     "q": 5,
+     "text": "Inside that lump is a machine. Geared, cranked, hand-built, two thousand years old. The world's oldest known computer.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "THE",
+       "WORLD'S",
+       "OLDEST",
+       "COMPUTER"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "lines": [
+    {
+     "q": 0,
+     "text": "The captain reports his find to Athens, and the Greek Navy answers. Salvage ships arrive before the year is out, and for months, divers in canvas suits and copper helmets work the wreck by hand."
+    },
+    {
+     "q": 1,
+     "text": "They work by rope and signal, in suits that pump surface air down a hose. Ten minutes on the bottom, a slow climb back, and a body that may never forgive it."
+    },
+    {
+     "q": 2,
+     "text": "The work is deadly. One diver, Giorgos Kritikos, dies in the water. Two others come up paralyzed and never walk again. That is the price of breathing pressurized air at depth, in 1901.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "THE",
+       "PRICE"
+      ]
+     }
+    },
+    {
+     "q": 3,
+     "text": "Still, the treasure keeps coming up. A bronze Philosopher, his face thoughtful in the green light. The Youth of Antikythera. Thirty-six marble statues. Gods and heroes.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "A",
+       "BRONZE",
+       "PHILOSOPHER"
+      ]
+     }
+    },
+    {
+     "q": 4,
+     "text": "One marble horse is dropped on the way up, and lost again, back into the dark."
+    },
+    {
+     "q": 5,
+     "text": "Glassware no modern workshop can match. A bronze lyre. Coins, jewelry, jars. A luxury cargo sailing west, from the old Greek world to the new Roman one."
+    },
+    {
+     "q": 6,
+     "text": "And somewhere in the haul is a shapeless lump of corroded bronze and wood, about the size of a shoebox. Nothing to look at. Nothing to explain.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "A",
+       "SHOEBOX"
+      ]
+     }
+    },
+    {
+     "q": 7,
+     "text": "It goes to the National Archaeological Museum in Athens, into the storerooms, with a catalogue number and no story."
+    },
+    {
+     "q": 8,
+     "text": "For two years, nobody looks twice.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "TWO",
+       "YEARS"
+      ]
+     }
+    },
+    {
+     "q": 9,
+     "text": "Then, in May 1902, a man with sharp eyes picks it up."
+    }
+   ]
+  },
+  {
+   "id": "C03",
+   "lines": [
+    {
+     "q": 0,
+     "text": "Valerios Stais, the museum's director, is sorting fragments on a table. One lump has split, and inside the crack he sees something that should not exist."
+    },
+    {
+     "q": 1,
+     "text": "A gear wheel. Fine, triangular teeth, cut with precision, fused into ancient bronze.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "A",
+       "GEAR",
+       "WHEEL"
+      ]
+     }
+    },
+    {
+     "q": 2,
+     "text": "Stais announces an astronomical machine. And the world of scholarship says no."
+    },
+    {
+     "q": 3,
+     "text": "A geared mechanism, in a wreck from the age of Julius Caesar? The experts call it prochronistic. Out of its time. A medieval clock dropped onto an ancient wreck. A mistake, or worse, a fraud.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "PROCHRONISTIC"
+      ]
+     }
+    },
+    {
+     "q": 4,
+     "text": "A German philologist, Albert Rehm, fights the same battle for years, reading eclipse cycles in the fragments, the first to argue the object was a calculator. Almost nobody believes him either."
+    },
+    {
+     "q": 5,
+     "text": "Think about what that disbelief assumes. That the ancient world could not build a machine. And so the machine goes back on its shelf."
+    },
+    {
+     "q": 6,
+     "text": "The most advanced device of antiquity spends the next fifty years catalogued as a curiosity, in a museum that does not know what it owns."
+    },
+    {
+     "q": 7,
+     "text": "One question, if anyone had dared to ask it. If the gear is real, what is the rest of the machine?",
+     "cue": {
+      "type": "type",
+      "words": [
+       "WHAT",
+       "IS",
+       "THE",
+       "REST"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "lines": [
+    {
+     "q": 0,
+     "text": "The man who finally forces the question is a physicist. Derek de Solla Price, a Yale professor with a side obsession. The history of machines, and where they come from."
+    },
+    {
+     "q": 1,
+     "text": "Price gets permission to X-ray the fragments. In a Greek atomic energy laboratory, radiographer Charalambos Karakalos and his wife Emily fire gamma rays through the corroded bronze."
+    },
+    {
+     "q": 2,
+     "text": "The film comes back, and the rock is transparent. Inside, a nest of gears, layered like a watch. Thirty wheels survive. Twenty-seven of them packed into the largest fragment alone.",
+     "cue": {
+      "type": "number",
+      "value": "30",
+      "label": "wheels"
+     }
+    },
+    {
+     "q": 3,
+     "text": "Counting teeth from blurred radiographs is slow, unglamorous work. The Karakalos family counts them anyway, gear by gear, for years."
+    },
+    {
+     "q": 4,
+     "text": "And the wheels are not decoration. Each meshing pair of gears is a division, a ratio. A chain of ratios is a calculation. The machine multiplies, divides, and carries the remainder forward, every single turn."
+    },
+    {
+     "q": 5,
+     "text": "In 1974, Price publishes his answer under a plain title. Gears from the Greeks.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "GEARS",
+       "FROM",
+       "THE",
+       "GREEKS"
+      ]
+     }
+    },
+    {
+     "q": 6,
+     "text": "His verdict. A calendar computer. You turn a handle, and bronze wheels carry arithmetic forward in time. Dials show the sun's place, the moon's place, the calendar, the sky. For any day you choose."
+    },
+    {
+     "q": 7,
+     "text": "One number is almost a signature. The largest gear carries two hundred and twenty-three teeth. Two hundred twenty-three is not a random count. It is the number of lunar months in the ancient eclipse cycle. The machine was built to predict eclipses.",
+     "cue": {
+      "type": "number",
+      "value": "223",
+      "label": "lunar months"
+     }
+    },
+    {
+     "q": 8,
+     "text": "In the 1990s, Michael Wright and Allan Bromley sharpen the images with a new tomography rig of their own. Later, Wright goes further, and builds the first working reconstruction of the machine, turning in wood and bronze on his desk."
+    },
+    {
+     "q": 9,
+     "text": "Price is wrong about many details. Proving that will take decades. But the door is open, and behind it, the machine is stranger than anyone guessed."
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "lines": [
+    {
+     "q": 0,
+     "text": "There is one thing X-rays cannot beat. The fragments are fused lumps of corrosion and stone. The machine is inside the rock, and rock does not develop film."
+    },
+    {
+     "q": 1,
+     "text": "In 2005, a British X-ray company builds the answer. An eight-tonne scanner they nickname Bladerunner. They ship it to Athens, and set it up in the museum basement.",
+     "cue": {
+      "type": "number",
+      "value": "8",
+      "label": "tonnes"
+     }
+    },
+    {
+     "q": 2,
+     "text": "It is the same scan that slices through a human body. Computed tomography, now slicing through stone. For the first time in two thousand years, the machine's interior stands open, in three dimensions."
+    },
+    {
+     "q": 3,
+     "text": "A second technique rakes light across the surfaces from every angle, until the faint carved letters stand up like relief. Together, the scans recover around three and a half thousand characters of Greek text. A user's manual, printed on the case itself.",
+     "cue": {
+      "type": "number",
+      "value": "3,500",
+      "label": "characters of Greek"
+     }
+    },
+    {
+     "q": 4,
+     "text": "Part of that text is a parapegma. A farmer's calendar of the sky. Which stars rise when, and what weather follows. The machine carried a small library on its own skin."
+    },
+    {
+     "q": 5,
+     "text": "The back of the device now reads like a spreadsheet of the sky. A nineteen-year calendar dial of two hundred and thirty-five lunar months, keeping the moon in step with the sun. A four-turn spiral of two hundred and twenty-three months, with a small glyph on every month that hides an eclipse. The day. Even the hour."
+    },
+    {
+     "q": 6,
+     "text": "A second dial stretches the arithmetic even further. Seventy-six years, the Callippic cycle, for astronomers who wanted the long game."
+    },
+    {
+     "q": 7,
+     "text": "The Babylonians found that eclipse rhythm first. Every two hundred twenty-three months, the shadows come back for an encore. The mechanism turns their rhythm into machinery."
+    },
+    {
+     "q": 8,
+     "text": "And one small dial does something nobody dreamed a machine would do. It counts four years around, and names the festivals. Olympia. Nemea. Isthmia. Pythia.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "THE",
+       "FESTIVALS"
+      ]
+     }
+    },
+    {
+     "q": 9,
+     "text": "The computer predicts the Olympic Games. A machine of eclipses and planetary theory, with a sports calendar on the side."
+    },
+    {
+     "q": 10,
+     "text": "But the manual only deepens one mystery. The back is solved. The front, the display its owner faced every day, is shattered. And the manual describes a cosmos. A golden sun, wandering planets, riding on rings.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "A",
+       "COSMOS"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "lines": [
+    {
+     "q": 0,
+     "text": "So why does any of this matter? Not because the ancients were clever. We knew that. Here is the turn."
+    },
+    {
+     "q": 1,
+     "text": "The Roman orator Cicero, a man who lived and died in the age of this wreck, describes machines like this one. A bronze sphere of the heavens made by Archimedes, looted from his fallen city and carried to Rome, showing the motions of the sun, the moon, and the five planets."
+    },
+    {
+     "q": 2,
+     "text": "He describes another, built on Rhodes, that reproduced the same motions of the sky at every turn. Cicero's own words, near enough."
+    },
+    {
+     "q": 3,
+     "text": "The Antikythera mechanism is not a miracle. It is a survivor. One fossil of a whole family of machines, admired by Rome, and then let die."
+    },
+    {
+     "q": 4,
+     "text": "The Romans kept their water mills and their war engines. What died was subtler. The astronomy that filled little gears with meaning."
+    },
+    {
+     "q": 5,
+     "text": "The knowledge inside it died with its makers. Not one ancient text survives that explains how to build a machine like this."
+    },
+    {
+     "q": 6,
+     "text": "So the question changes. Not how could they build it. How did we lose it?",
+     "cue": {
+      "type": "type",
+      "words": [
+       "HOW",
+       "DID",
+       "WE",
+       "LOSE",
+       "IT"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "lines": [
+    {
+     "q": 0,
+     "text": "One battle is left, and it is the hardest. The inscriptions say the front face showed a cosmos. The sun as a little golden sphere. The planets as markers riding on rings. But the gearing that drove the planets did not survive. Lost, corroded, crumbled to nothing."
+    },
+    {
+     "q": 1,
+     "text": "The problems stack up. The new inscriptions give periods for Venus and Saturn, but the periods for Mercury, Mars and Jupiter are simply missing. The space at the front is tiny. And one little fragment refuses to explain itself. A disk, a gear, and a D-shaped plate, with no agreed job for any of them."
+    },
+    {
+     "q": 2,
+     "text": "Then, in 2016, a historian of the exact sciences, Alexander Jones, reads a battered corner of the front-cover inscription, and finds a number nobody can place. Four hundred and sixty-two. Years. The period of the planet Venus.",
+     "cue": {
+      "type": "number",
+      "value": "462",
+      "label": "years of Venus"
+     }
+    },
+    {
+     "q": 3,
+     "text": "Not the period the Babylonian textbooks used. A better one. Beside it, four hundred and forty-two. Saturn. Whoever built this machine did not copy the sky from the standard tables. They improved the mathematics."
+    },
+    {
+     "q": 4,
+     "text": "Those numbers are the lock and the key at once. To become gears, a period must split into small prime factors. Small enough to cut as teeth, on wheels under a hundred teeth. And in that unexplained fragment, the scans find exactly that. A gear of sixty-three teeth. Sixty-three shares its prime bones with four sixty-two. The designers left fingerprints in the arithmetic.",
+     "cue": {
+      "type": "number",
+      "value": "63",
+      "label": "teeth"
+     }
+    },
+    {
+     "q": 5,
+     "text": "At University College London, Tony Freeth's team spends years on the problem. Their answer, in 2021. A gearing system for the entire front display. Thirty-four gears in front of the main drive wheel, thirty-five behind it. Sixty-nine gears in all.",
+     "cue": {
+      "type": "number",
+      "value": "69",
+      "label": "gears in all"
+     }
+    },
+    {
+     "q": 6,
+     "text": "The trains interleave between the plates and pillars of the main drive wheel, gears packed together like paper in a locket, and every ring finds its place."
+    },
+    {
+     "q": 7,
+     "text": "Rings within rings. Nested tubes carrying each planet's motion out to its marker on the dial. A mechanical cosmos, small enough to hold in two hands."
+    },
+    {
+     "q": 8,
+     "text": "Every ratio in it is tuned to the surviving teeth, the surviving text, and the space inside the surviving fragments. Nothing invented. Everything argued for."
+    },
+    {
+     "q": 9,
+     "text": "For the first time since the ship went down, the front of the machine exists again. On paper, in principle, and the team sets out to build it in metal."
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "lines": [
+    {
+     "q": 0,
+     "text": "So turn the handle. Watch what the machine does."
+    },
+    {
+     "q": 1,
+     "text": "The date pointer walks the calendar. The golden sun rides its ring through the zodiac. Mercury. Venus. Mars. Jupiter. Saturn. Each on its own ring, each at its own true speed, out to the edge of the dial.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "THROUGH",
+       "THE",
+       "ZODIAC"
+      ]
+     }
+    },
+    {
+     "q": 2,
+     "text": "The moon's little silver ball turns on its own axis, waxing and waning. The phase of the moon, for any date you choose."
+    },
+    {
+     "q": 3,
+     "text": "In the modern reconstruction, Venus rides its ring on a marker of lapis lazuli, blue as the evening star. And two pointers track the nodes, the crossing points of sun and moon where all eclipses are born."
+    },
+    {
+     "q": 4,
+     "text": "And the moon's pointer does something that should not be possible in bronze. It speeds up, and it slows down.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "IT",
+       "SPEEDS",
+       "UP"
+      ]
+     }
+    },
+    {
+     "q": 5,
+     "text": "The real moon does not move at a steady speed. It races when it is close to us, and drifts when it is far. Astronomers call that the lunar anomaly. Johannes Kepler explained it in 1609, with elliptical orbits."
+    },
+    {
+     "q": 6,
+     "text": "The mechanism models it with a pin riding in a slot, between two wheels turning on slightly different centers. The pin draws a circle that is not quite a circle. The pen wobbles, and the speed varies. In bronze, more than seventeen centuries before Kepler wrote it down as law."
+    },
+    {
+     "q": 7,
+     "text": "Michael Wright found that pin and slot in his own X-rays, and it settled a century of argument about what this machine could not possibly do."
+    },
+    {
+     "q": 8,
+     "text": "This is the fact that resets the history of technology. Not that the Greeks had gears. That they had a machine doing planetary theory. A computer whose program was the sky itself."
+    },
+    {
+     "q": 9,
+     "text": "Eclipse years with the hour marked, and a dragon hand tracking the seasons. Festival years with Olympia named. The wander of five planets. The moon's uneven race. One box, twenty centimeters deep, cranked by hand.",
+     "cue": {
+      "type": "number",
+      "value": "20",
+      "label": "centimeters deep"
+     }
+    },
+    {
+     "q": 10,
+     "text": "And nothing this complex appears again in the archaeological record for well over a thousand years."
+    }
+   ]
+  },
+  {
+   "id": "C09",
+   "lines": [
+    {
+     "q": 0,
+     "text": "One loose end is a human one. The men who found the machine paid for it."
+    },
+    {
+     "q": 1,
+     "text": "Giorgos Kritikos died at the wreck in 1901, for a cargo of statues. The machine he died for sat on a museum shelf for half a century, misunderstood."
+    },
+    {
+     "q": 2,
+     "text": "The sea has not finished either. In 1976, Jacques Cousteau's team dives the wreck, and among the bronze and the jewelry they raise bones. Four people at least. A young man, a woman, a teenager.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "FOUR",
+       "PEOPLE"
+      ]
+     }
+    },
+    {
+     "q": 3,
+     "text": "In 2016, the divers of the Return to Antikythera project find another skeleton, half-buried under pottery. A young man they name Pamphilos. His bones may yet tell us who he was. The wreck is dated between seventy and sixty years before Christ. The excavation is still going."
+    },
+    {
+     "q": 4,
+     "text": "The sand gives up the ship itself. Giant anchors. A lead war dolphin, a weapon old texts describe for cracking pirate hulls. A bronze spear taller than a man, glass bowls still whole. In 2017 and 2019, more dives. A bronze arm from a lost statue, rising out of the dark. The wreck has not stopped giving."
+    },
+    {
+     "q": 5,
+     "text": "And this is the loop that never closes. The machine is incomplete. Eighty-two fragments survive. A third of the original, maybe less. The rest is under the sand, or gone.",
+     "cue": {
+      "type": "number",
+      "value": "82",
+      "label": "fragments"
+     }
+    },
+    {
+     "q": 6,
+     "text": "Another gear. Another page of the manual. The name of the maker. Rhodes? A school of Hipparchus? The inscriptions are silent."
+    },
+    {
+     "q": 7,
+     "text": "The oldest computer in the world sits in a case in Athens. Nobody has cranked it in two thousand years."
+    },
+    {
+     "q": 8,
+     "text": "But the sea floor is still keeping its secrets. And somewhere off that bare island, the rest of the machine is still waiting.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "STILL",
+       "WAITING"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
