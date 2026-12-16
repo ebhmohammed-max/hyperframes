@@ -6,11 +6,11 @@
 | --- | --- |
 | Topic | ✅ owner-selected: Voynich, 15+ min |
 | Research | ✅ 6 web searches (2026-12-16); RESEARCH_NOTES.md + FACT_SHEET.md (39 claims, sources + confidence) |
-| Script | ⬜ next (guardrails §8 of research notes; series rule: NOT a MOMENT open, NOT an OPEN close) |
+| Script | ⬜ next (guardrails §8 of research notes; series rule: NUM open, FACT close, elimination-relay form) |
 | Voice | voice-00 (carried over, provisional as EP001) |
 | Look kit | ✅ archive-ink (Fraunces/Inter, parchment ground, rust accent) |
 | Record → align → compose → QC → render | ⬜ |
 | Join → verify → Drive | ⬜ |
 | Metadata/thumbnail/package | ⬜ (mkthumb.mjs is reusable) |
 
-Key arc decisions pending script: hook = the object + the 384-year failure; twist beat = 2024 multispectral (1640 decode attempt); close = QUESTION/CIRCLE (undecided, the closed book).
+Key arc decisions pending script: hook = NUM open (240 pages, 35,000 words, not one readable); twist beat = 2024 multispectral (1640 decode attempt); close = FACT (384 years, not one word, still there).

@@ -19,5 +19,5 @@ Q+C question + comments request · REF reflection · FACT plain fact that answer
 ## EP002 — locked 16 Dec 2026
 
 - Owner pick: **Voynich Manuscript, 15+ min** ("The Book No One Can Read"). archive-ink kit; voice-00.
-- Opening/closing: must NOT repeat EP001's MOMENT open or OPEN close. Plan: OBJECT-led open, QUESTION/CIRCLE close.
+- Opening/closing: must NOT repeat EP001's MOMENT open or OPEN close. Plan: **NUM open** ("two hundred forty pages, thirty-five thousand words — not one readable"), **FACT close** (the plain fact that answers it: nobody has read a word in 384 years and the book is still there). Form: **elimination relay** — three centuries of claimants fail in sequence, each failure narrowing what the book can be (distinct from EP001's discovery→decoding investigation).
 - Research complete same day (6 searches): genuine 15th-c book (C14 1404–1438), entropy trap kills substitution ciphers, 400-year failure history from Marci 1640 to 2026 preprints. Core emotional spine: "the best codebreakers of three centuries, and the book gives them nothing."
