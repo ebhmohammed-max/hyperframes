@@ -58,3 +58,8 @@ push failed the first time ("fatal: the remote end hung up unexpectedly"; the sc
 the whole log and compare `git rev-parse FETCH_HEAD` after a fetch with the local head). The first call moved the four
 pieces that were there (390 MB) and stopped with `src p4 404`; after the second push went through, a second call with the
 new sha finished in 11 s. Function slug `ep45-relay6`, deleted afterwards; branch reset to the commit before the pieces.
+
+EP45 part 7 (747 MB, eight pieces, two pushes of four, three `execute_query` calls: 326 MB, 229 MB, the rest in 8 s,
+16 Dec 2026): no 429. Function slug `ep45-relay7`, deleted afterwards; branch reset to the commit before the pieces.
+The same way took a small file the same day: `EP45_pictures_part8_150-159.zip` (2.8 MB, one piece `p00`, one call,
+slug `ep45-relay8`), after the connector's `upload_file` had refused a second upload in one reply (rate limit).

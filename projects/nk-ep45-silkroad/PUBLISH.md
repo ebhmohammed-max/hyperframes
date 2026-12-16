@@ -3,7 +3,7 @@
 **பட்டுப் பாதை · உண்மையில பயணம் செஞ்சது என்ன? · ஒரு வரைபடம் · எட்டு சுமைகள்** (The Silk Road · what really travelled? ·
 one map · eight loads) · நிலவன் கதைகள் · 1920×1080, 30 fps · planned 2 h 2 min
 
-> **State (16 Dec 2026, eighth turn): NOT READY TO PUBLISH. Parts 1–6 of 8 are on Drive as part films; part 7 is joined (16 min 9 s) and not uploaded yet. Not
+> **State (16 Dec 2026, eighth turn): NOT READY TO PUBLISH. Parts 1–7 of 8 are on Drive as part films. Not
 > made: the voice of N80 and of the end card, the renders of part 8, new joins of parts 2, 3 and 5 (seven clips mended
 > after delivery), and the one joined film. This sheet is a draft and is filled part by part.** Where the work stands:
 > `STATUS.md`.
@@ -29,8 +29,11 @@ Part files so far, on Drive, folder `EP45_SilkRoad`
 | 4 many beliefs | `EP45_SilkRoad_part4.mp4` | 16 min 36 s | −14.9 LUFS | https://drive.google.com/file/d/1mgwtYSUdjPv5nyNnPGzRtrkXojIbE1md/view |
 | 5 paper and numbers | `EP45_SilkRoad_part5.mp4` | 16 min 50 s | −14.9 LUFS | https://drive.google.com/file/d/1RI1u5vAlhQWrrS-MoB9UvRCv77f6Xxwo/view |
 | 6 crops and tools | `EP45_SilkRoad_part6.mp4` | 16 min 2 s | −14.8 LUFS | https://drive.google.com/file/d/1GqAtttNvAx7MtcWU_L_7NkN2DOv-YhUZ/view |
+| 7 an empire and a disease | `EP45_SilkRoad_part7.mp4` | 16 min 9 s | −14.7 LUFS | https://drive.google.com/file/d/1zW4K9DH1zeE87cuDfWdgFOBXFgPyi003/view |
 
-Parts 7–8: not made (`STATUS.md`). Part 7: nine of ten clips recorded and composed, renders running.
+Parts 1–7 together: 1 h 54 min 52 s. Part 8 is not made (`STATUS.md`): nine of its ten clips are recorded and composed, their
+renders are running; the last clip and the end card are not recorded. **Parts 2, 3 and 5 on Drive carry faults that are
+mended in the code but not yet rendered** (section 5 item 12); they will be joined and uploaded again.
 
 ## 2. Upload settings
 
