@@ -1,6 +1,6 @@
 # EP45 பட்டுப் பாதை: shot list
 
-230 pictures so far: 80 generated pictures of places and things, 138 route maps drawn in code and 12 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
+240 pictures so far: 80 generated pictures of places and things, 148 route maps drawn in code and 12 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
 
 Rules: **no generated face of a real person**; **no writing in any generated picture**; **the maps carry no political borders**.
 
@@ -1037,3 +1037,45 @@ MAP, drawn in code: film/maps.mjs, takuapa
 
 **230** `EP45_230_N75q05_m_barus.jpg` [M] (N75 q05: “சுமத்ரா தீவுல பாரூஸ். கி.பி. 1088. அங்க ஒரு தமிழ்க் கல்வெட்டு. எழுதினவங்க இன்னொரு பெரிய வணிகர் குழு: திசை ஆயிரத்து ஐந்நூற்றுவர்.”)  
 MAP, drawn in code: film/maps.mjs, barus
+
+
+## N76
+
+**231** `EP45_231_N76q01_m_belitung.jpg` [M] (N76 q01: “1998. இந்தோனேசியா. பெலிதுங் தீவு பக்கத்துல கடல் அட்டை பிடிக்கற ஒருத்தர் கடலடியில ஒரு மேட்டைப் பார்க்கறார். அது கிண்ணங்களோட குவியல். அதுக்கு அடியில ஒரு கப்பல்.”)  
+MAP, drawn in code: film/maps.mjs, belitung
+
+
+## N77
+
+**232** `EP45_232_N77q00_m_chola0.jpg` [M] (N77 q00: “பதினொண்ணாம் நூற்றாண்டு. இந்தக் கடலோட நடுவுல ஒரு அரசு: சோழர்.”)  
+MAP, drawn in code: film/maps.mjs, chola0
+
+**233** `EP45_233_N77q01_m_song.jpg` [M] (N77 q01: “1015-ல சோழ நாட்டுத் தூதர்கள் சீனாவோட சொங் அரசவைக்குப் போய்ச் சேர்ந்தாங்க. அம்பத்திரெண்டு பேர். அவங்க கொண்டு வந்த முத்து, தந்தம், நறுமணப் பொருள்களைச் சீன ஆவணங்கள் பட்டியல் போடுது. 1033-லயும் 1077-லயும் மறுபடி.”)  
+MAP, drawn in code: film/maps.mjs, song
+
+**234** `EP45_234_N77q02_m_strait.jpg` [M] (N77 q02: “நடுவுல ஒரு நீர்ச்சந்தி: மலாக்கா. இந்தியப் பெருங்கடலுக்கும் சீனக் கடலுக்கும் நடுவுல இருக்கற குறுகலான வாசல். அதை அப்போ கையில வச்சிருந்தது சுமத்ராவுல இருந்த ஸ்ரீவிஜய அரசு.”)  
+MAP, drawn in code: film/maps.mjs, strait
+
+**235** `EP45_235_N77q03_m_raid.jpg` [M] (N77 q03: “கி.பி. 1025. ராஜேந்திர சோழன் ஒரு கப்பற்படையை அனுப்பறான். தஞ்சாவூர்ப் பெரிய கோயில் கல்வெட்டு அதைச் சொல்லுது: அலை கடல் நடுவுல பல கலம் செலுத்தி, கடாரத்து அரசனைப் பிடிச்சான். அதுக்குப் பிறகு ஊர்களோட பட்டியல்: ஸ்ரீவிஜயம், பண்ணை, மலையூர், இன்னும் பல.”)  
+MAP, drawn in code: film/maps.mjs, raid
+
+
+## N78
+
+**236** `EP45_236_N78q00_m_qz.jpg` [M] (N78 q00: “சீனாவோட தென்கிழக்குக் கரை. குவான்ஜோவ். பதிமூணாம் நூற்றாண்டுல உலகத்தோட பெரிய துறைமுகங்கள்ல ஒண்ணு. அரேபியர், பாரசீகர், தமிழர்: எல்லாரோட கப்பலும் அங்க நிக்கும்.”)  
+MAP, drawn in code: film/maps.mjs, qz
+
+**237** `EP45_237_N78q04_m_polo.jpg` [M] (N78 q04: “அதே வருஷங்கள்ல மார்கோ போலோ சீனாவுல இருக்கார். அவர் திரும்பிப் போனது கடல் வழியா. சுமத்ரா; இலங்கை; தமிழகக் கரை. பாண்டிய நாட்டுல முத்துக் குளிக்கறதையும், கப்பல்ல குதிரை வந்து இறங்கறதையும் அவர் எழுதறார்.”)  
+MAP, drawn in code: film/maps.mjs, polo
+
+
+## N79
+
+**238** `EP45_238_N79q00_m_zheng.jpg` [M] (N79 q00: “கி.பி. 1405. சீனாவோட மிங் பேரரசர் ஒரு கப்பற்படையை மேற்க அனுப்பறார். தலைவர் ஜெங் ஹ. 1433 வரைக்கும் ஏழு பயணம். பாரசீக வளைகுடா, கிழக்கு ஆப்பிரிக்கா வரைக்கும்.”)  
+MAP, drawn in code: film/maps.mjs, zheng
+
+**239** `EP45_239_N79q02_m_galle.jpg` [M] (N79 q02: “1911. இலங்கை, காலி. ஒரு பிரிட்டிஷ் பொறியாளர் ஒரு மதகுல ஒரு கல் பலகையைக் கண்டுபிடிக்கறார். அதுல மூணு மொழி. சீனம். தமிழ். பாரசீகம்.”)  
+MAP, drawn in code: film/maps.mjs, galle
+
+**240** `EP45_240_N79q07_m_gama.jpg` [M] (N79 q07: “1433-க்குப் பிறகு மிங் அரசு பயணங்களை நிறுத்திடுச்சு. 1498-ல வாஸ்கோ ட காமா கோழிக்கோட்டுக்கு வந்து சேர்ந்தார். அவர் ஒரு கடல் பாதையைக் கண்டுபிடிக்கல. ஆயிரத்தி ஐநூறு வருஷமா ஓடிக்கிட்டிருந்த ஒரு பாதைக்குள்ள நுழைஞ்சார்.”)  
+MAP, drawn in code: film/maps.mjs, gama

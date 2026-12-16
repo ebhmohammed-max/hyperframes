@@ -2448,5 +2448,115 @@
   "file": "EP45_230_N75q05_m_barus.jpg",
   "map": "barus",
   "prompt": "MAP, drawn in code: film/maps.mjs, barus"
+ },
+ {
+  "n": 231,
+  "clip": "N76",
+  "q": 1,
+  "k": 1,
+  "name": "m_belitung",
+  "look": "M",
+  "file": "EP45_231_N76q01_m_belitung.jpg",
+  "map": "belitung",
+  "prompt": "MAP, drawn in code: film/maps.mjs, belitung"
+ },
+ {
+  "n": 232,
+  "clip": "N77",
+  "q": 0,
+  "k": 0,
+  "name": "m_chola0",
+  "look": "M",
+  "file": "EP45_232_N77q00_m_chola0.jpg",
+  "map": "chola0",
+  "prompt": "MAP, drawn in code: film/maps.mjs, chola0"
+ },
+ {
+  "n": 233,
+  "clip": "N77",
+  "q": 1,
+  "k": 0,
+  "name": "m_song",
+  "look": "M",
+  "file": "EP45_233_N77q01_m_song.jpg",
+  "map": "song",
+  "prompt": "MAP, drawn in code: film/maps.mjs, song"
+ },
+ {
+  "n": 234,
+  "clip": "N77",
+  "q": 2,
+  "k": 0,
+  "name": "m_strait",
+  "look": "M",
+  "file": "EP45_234_N77q02_m_strait.jpg",
+  "map": "strait",
+  "prompt": "MAP, drawn in code: film/maps.mjs, strait"
+ },
+ {
+  "n": 235,
+  "clip": "N77",
+  "q": 3,
+  "k": 1,
+  "name": "m_raid",
+  "look": "M",
+  "file": "EP45_235_N77q03_m_raid.jpg",
+  "map": "raid",
+  "prompt": "MAP, drawn in code: film/maps.mjs, raid"
+ },
+ {
+  "n": 236,
+  "clip": "N78",
+  "q": 0,
+  "k": 1,
+  "name": "m_qz",
+  "look": "M",
+  "file": "EP45_236_N78q00_m_qz.jpg",
+  "map": "qz",
+  "prompt": "MAP, drawn in code: film/maps.mjs, qz"
+ },
+ {
+  "n": 237,
+  "clip": "N78",
+  "q": 4,
+  "k": 0,
+  "name": "m_polo",
+  "look": "M",
+  "file": "EP45_237_N78q04_m_polo.jpg",
+  "map": "polo",
+  "prompt": "MAP, drawn in code: film/maps.mjs, polo"
+ },
+ {
+  "n": 238,
+  "clip": "N79",
+  "q": 0,
+  "k": 0,
+  "name": "m_zheng",
+  "look": "M",
+  "file": "EP45_238_N79q00_m_zheng.jpg",
+  "map": "zheng",
+  "prompt": "MAP, drawn in code: film/maps.mjs, zheng"
+ },
+ {
+  "n": 239,
+  "clip": "N79",
+  "q": 2,
+  "k": 1,
+  "name": "m_galle",
+  "look": "M",
+  "file": "EP45_239_N79q02_m_galle.jpg",
+  "map": "galle",
+  "prompt": "MAP, drawn in code: film/maps.mjs, galle"
+ },
+ {
+  "n": 240,
+  "clip": "N79",
+  "q": 7,
+  "k": 0,
+  "name": "m_gama",
+  "look": "M",
+  "file": "EP45_240_N79q07_m_gama.jpg",
+  "map": "gama",
+  "prompt": "MAP, drawn in code: film/maps.mjs, gama"
  }
 ]

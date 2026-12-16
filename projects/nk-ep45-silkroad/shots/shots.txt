@@ -241,3 +241,13 @@ N74|1|m_arika|M|arika
 N74|3|m_pattanam|M|pattanam
 N75|1|m_takuapa|M|takuapa
 N75|5|m_barus|M|barus
+N76|1|m_belitung|M|belitung
+N77|0|m_chola0|M|chola0
+N77|1|m_song|M|song
+N77|2|m_strait|M|strait
+N77|3|m_raid|M|raid
+N78|0|m_qz|M|qz
+N78|4|m_polo|M|polo
+N79|0|m_zheng|M|zheng
+N79|2|m_galle|M|galle
+N79|7|m_gama|M|gama

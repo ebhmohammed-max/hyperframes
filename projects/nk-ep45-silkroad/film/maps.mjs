@@ -44,6 +44,8 @@ export const T = {
   // part 8 (the sea)
   coptos: [32.8, 26.0, ""], quseir: [34.28, 26.1, "குசேர் அல்-கதீம்"], khorrori: [54.43, 17.04, "கோர் ரோரி"], khuanlukpat: [99.1, 7.9, "குவான் லுக் பாட்"],
   arikamedu: [79.86, 11.9, "அரிக்கமேடு"], pattanam: [76.21, 10.16, "பட்டணம்"], takuapa: [98.35, 8.87, "தக்குவாபா"], barus: [98.4, 2.0, "பாரூஸ்"], nagai: [79.85, 10.77, ""],
+  belitung: [107.9, -2.9, "பெலிதுங்"], thanjavur: [79.14, 10.79, "தஞ்சாவூர்"], kedah: [100.4, 5.7, "கடாரம்"], srivijaya: [104.75, -2.99, "ஸ்ரீவிஜயம்"], malacca: [101.3, 2.5, "மலாக்கா"],
+  kaifeng: [114.3, 34.8, "சொங் அரசவை"], galle: [80.22, 6.03, "காலி"], calicut: [75.78, 11.25, "கோழிக்கோடு"],
   alexandria: [29.9, 31.2, ""], berenike: [35.47, 23.91, ""], ocelis: [43.4, 12.7, ""], ganges: [88.3, 22.2, ""], rinan: [107.6, 16.6, ""], kanyakumari: [77.54, 8.08, ""],
 };
 // routes: lists of town keys or [lon, lat] way points
@@ -128,6 +130,12 @@ export const R = {
   // part 8: up the Red Sea to a port, by camel to the Nile at Coptos, down the river to Alexandria (Muziris papyrus); the Bay of Bengal crossing
   redin: ["ocelis", [41.6, 15.2], [38.6, 19.5], "berenike"], desert: ["berenike", [34.2, 25.0], "coptos"],
   nile: ["coptos", [32.2, 26.3], [31.2, 27.2], [30.8, 28.6], [31.2, 30.0], [30.6, 30.9], "alexandria"], bay: ["nagai", [84, 9.5], [90, 8.5], [95, 8.6], "takuapa"],
+  // part 8, N76–N80: the Chola fleet of 1025, the embassy to the Song court, Marco Polo's way home, Zheng He's fleets (all drawn by hand, coast to coast)
+  raid: ["nagai", [84, 8.6], [90, 7.2], [95.2, 6.3], [98.2, 6.0], "kedah", [100.6, 3.6], [102.4, 1.9], [104.2, 0.6], [105.6, -1.2], "srivijaya"],
+  songway: ["nagai", [82.5, 6.5], [90, 5.9], [95.4, 6.3], [98.6, 4.6], [100.8, 2.7], [103.7, 1.15], [105.6, 2.6], [108.2, 6], [110.6, 11], [112.6, 17.5], "guangzhou", [113.6, 28], "kaifeng"],
+  polo: ["quanzhou", [117.5, 21.5], [112.6, 17.5], [110.6, 11], [108.2, 6], [105.6, 2.6], [103.7, 1.15], [100.8, 2.7], [98.6, 4.6], [95.4, 6.3], [88, 6.0], [82.2, 6.2], [80.4, 5.6], [79.2, 6.8], [78.5, 8.2], [78.2, 8.7]],
+  zheng: [[120.8, 31.5], [122.6, 28.5], [119.8, 24.2], [114.5, 21], [112.6, 17.5], [110.6, 11], [108.2, 6], [105.6, 2.6], [103.7, 1.15], [100.8, 2.7], [98.6, 4.6], [95.4, 6.3], [88, 5.9], [81.6, 5.5], [79, 6.2], [76.2, 9.5], "calicut"],
+  zhengG: ["calicut", [70, 16.5], [63, 22.3], [58.8, 24.6], [56.6, 26.3]], zhengA: ["calicut", [70, 7], [60, 3.5], [50, 0.5], [44, -1.5], [40.6, -3.0]],
   plagueS: ["tana", [37.2, 46.0], [36.6, 45.2], "caffa", [33, 43.6], [29.4, 41.4], "constantinople", [26.2, 40.0], [24.5, 37.5], [21.5, 36.3], [17, 37.2], "messina"],
 };
 // deserts [lon, lat, rx°, ry°, turn°], ranges (lists of [lon, lat]), lakes [lon, lat, rx°, ry°]
@@ -440,5 +448,16 @@ export const MAPS = {
   pattanam: { win: [70.5, 85.5, 11.4], cy: 440, towns: [["pattanam", "l", { big: 1 }], ["arikamedu", "r"]] },
   takuapa: { win: [66, 126, 7], routes: [["bay", "dash", { arrow: 1 }]], towns: [["takuapa", "r", { big: 1 }]], words: [["தாய்லாந்து", 101.3, 14.4, 38, "rgba(243,234,210,0.6)", 0.3]] },
   barus: { win: [66, 126, 7], towns: [["takuapa", "r"], ["barus", "r", { big: 1 }]] },
+  // ---- part 8: N76–N80 ----
+  belitung: { win: [70, 130, 2], towns: [["belitung", "r", { big: 1 }]], words: [["இந்தோனேசியா", 101.5, -1, 34, "rgba(243,234,210,0.6)", 0.3]] },
+  chola0: { win: [66, 126, 5], towns: [["thanjavur", "l", { big: 1, name: "சோழர்" }]] },
+  song: { win: [46, 144, 23], routes: [["songway", "sea", { arrow: 1 }]], towns: [["thanjavur", "l", { big: 1, name: "சோழ நாடு" }], ["kaifeng", "l", { big: 1 }]] },
+  strait: { win: [66, 126, 5], towns: [["malacca", "t", { big: 1 }], ["srivijaya", "r", { name: "ஸ்ரீவிஜய அரசு" }]] },
+  raid: { win: [66, 126, 5], routes: [["raid", "red", { arrow: 1 }]], towns: [["thanjavur", "l", { big: 1 }], ["kedah", "r"], ["srivijaya", "r"]] },
+  qz: { win: [70, 130, 20], towns: [["quanzhou", "l", { big: 1, name: "குவான்ஜோவ்" }]] },
+  polo: { win: [62, 134, 15.5], routes: [["polo", "sea", { arrow: 1 }]], towns: [["quanzhou", "l", { name: "குவான்ஜோவ்" }]] },
+  zheng: { win: [26, 134, 14], routes: [["zheng", "sea"], ["zhengG", "sea", { arrow: 1 }], ["zhengA", "sea", { arrow: 1 }]], words: [["சீனா", 108, 23.5, 40, "rgba(243,234,210,0.6)", 0.3]] },
+  galle: { win: [70.5, 85.5, 8], cy: 440, towns: [["galle", "r", { big: 1 }]], words: [["இலங்கை", 80.8, 7.9, 30, "rgba(243,234,210,0.6)", 0.2]] },
+  gama: { win: [50, 100, 12], towns: [["calicut", "r", { big: 1 }]] },
 };
 for (const [k, v] of Object.entries(MAPS)) v._name = k;
