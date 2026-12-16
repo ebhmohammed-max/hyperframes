@@ -456,7 +456,7 @@ export const MAPS = {
   raid: { win: [66, 126, 5], routes: [["raid", "red", { arrow: 1 }]], towns: [["thanjavur", "l", { big: 1 }], ["kedah", "r"], ["srivijaya", "r"]] },
   qz: { win: [70, 130, 20], towns: [["quanzhou", "l", { big: 1, name: "குவான்ஜோவ்" }]] },
   polo: { win: [62, 134, 15.5], routes: [["polo", "sea", { arrow: 1 }]], towns: [["quanzhou", "l", { name: "குவான்ஜோவ்" }]] },
-  zheng: { win: [26, 134, 14], routes: [["zheng", "sea"], ["zhengG", "sea", { arrow: 1 }], ["zhengA", "sea", { arrow: 1 }]], words: [["சீனா", 108, 23.5, 40, "rgba(243,234,210,0.6)", 0.3]] },
+  zheng: { win: [26, 134, 14], routes: [["zheng", "sea"], ["zhengG", "sea", { arrow: 1 }], ["zhengA", "sea", { arrow: 1 }]] }, // the faint word சீனா stood where the year plates of N79 come (lines 0 and 7); taken out
   galle: { win: [70.5, 85.5, 8], cy: 440, towns: [["galle", "r", { big: 1 }]], words: [["இலங்கை", 80.8, 7.9, 30, "rgba(243,234,210,0.6)", 0.2]] },
   gama: { win: [50, 100, 12], towns: [["calicut", "r", { big: 1 }]] },
 };
