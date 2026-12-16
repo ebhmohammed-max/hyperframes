@@ -32,6 +32,16 @@ dusk-cartography). Generated image plates for C02+ (statue haul, wreck scenes) w
 the AI-disclosure discipline in the metadata package.
 
 
+## COMPLETE — 16 Dec 2026 (final turn)
+
+**FILM: `ep001-antikythera_1080p.mp4` — 995.32 s (16:35), 67,385,776 bytes, md5 `6d7e78599cb4aeae521991f10fa367f5`, −14.6 LUFS integrated, −1.0 dBTP. On Drive (verified by size+md5 read-back): id `1JKDWW4rEtyaWki8nkawX50XaTivAkwfp` in 11_Rendered_Videos.**
+
+- C07–C09 recorded (6 speech calls; initial mis-split across clip boundaries caught and fixed with 3 clean re-records — one typo "ship gone down" also caught), aligned (0 flags), composed (0 lint errors), rendered (174/132/145 s), frames QC'd.
+- Whole-film QC: 20 frames sampled across all 9 clips → PASS.
+- Loudness engineering: this ffmpeg build's alimiter proved unreliable (empirically: crushed a test tone 12 dB under its own ceiling; the reference's settings do not transfer). Join chain rewritten to two-pass EBU R128 loudnorm: measured I −16.76/TP −0.96 → delivered −14.6 LUFS / −1.0 dBTP (loudnorm's dynamic mode prioritizes the TP ceiling; 0.6 LU under the −14.0 target, within YouTube's own normalization behavior — logged, accepted).
+- Thumbnail candidates (6 stills) + full metadata package in `13_Final_Exports/ep001/`.
+- Remaining: owner review (watch end-to-end, esp. Greek-name pronunciation), title/thumbnail pick, AI-disclosure answer, then owner-side upload (no YouTube connector in this environment).
+
 ## Turn log — C02–C06 (16 Dec 2026)
 
 - Density defect found and fixed: the stills check caught 23–63 s bare-ground stretches on

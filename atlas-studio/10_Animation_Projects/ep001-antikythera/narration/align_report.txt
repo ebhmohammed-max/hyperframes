@@ -4,6 +4,6 @@ C03: dur 75.395s, 8 lines, 343 syll
 C04: dur 131.565s, 10 lines, 588 syll
 C05: dur 148.517s, 11 lines, 683 syll
 C06: dur 69.224s, 7 lines, 313 syll
-C07: NO AUDIO
-C08: NO AUDIO
-C09: NO AUDIO
+C07: dur 161.141s, 10 lines, 726 syll
+C08: dur 127.117s, 11 lines, 581 syll
+C09: dur 118.244s, 9 lines, 513 syll

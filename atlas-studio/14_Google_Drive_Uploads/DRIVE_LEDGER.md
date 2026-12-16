@@ -33,3 +33,4 @@ via `list_files` and match the local file. Larger-than-100 MB files use the rela
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-16 | `DRIVE_MARKER.md` (workspace marker) | 540 | `8f7f929703ac7f43000f90f1f154835a` | `1INA7FXqhPutRpORkGR_SxWT1vZHkM8Lk` | ✅ size+md5 read-back |
 | 2026-12-16 | `pipeline-test_1080p.mp4` (PIPELINE TEST — synthetic narration, placeholder visuals, NOT channel content) | 5,622,644 | `d625087aca748562332d78b82fc808f9` | `18E4ucPshMMAZS77qq0U6vMBpA0GoARR1` | ✅ size+md5 read-back |
+| 2026-12-16 | `EP001_Antikythera_1080p.mp4` (EP001 final film, 16:35) | 67,385,776 | `6d7e78599cb4aeae521991f10fa367f5` | `1JKDWW4rEtyaWki8nkawX50XaTivAkwfp` | ✅ size+md5 read-back |
