@@ -138,11 +138,26 @@
    "lines": [
     {
      "q": 0,
-     "text": "The captain reports his find to Athens, and the Greek Navy answers. Salvage ships arrive before the year is out, and for months, divers in canvas suits and copper helmets work the wreck by hand."
+     "text": "The captain reports his find to Athens, and the Greek Navy answers. Salvage ships arrive before the year is out, and for months, divers in canvas suits and copper helmets work the wreck by hand.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "THE",
+       "NAVY",
+       "ANSWERS"
+      ]
+     }
     },
     {
      "q": 1,
-     "text": "They work by rope and signal, in suits that pump surface air down a hose. Ten minutes on the bottom, a slow climb back, and a body that may never forgive it."
+     "text": "They work by rope and signal, in suits that pump surface air down a hose. Ten minutes on the bottom, a slow climb back, and a body that may never forgive it.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "TEN",
+       "MINUTES"
+      ]
+     }
     },
     {
      "q": 2,
@@ -169,11 +184,26 @@
     },
     {
      "q": 4,
-     "text": "One marble horse is dropped on the way up, and lost again, back into the dark."
+     "text": "One marble horse is dropped on the way up, and lost again, back into the dark.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "LOST",
+       "AGAIN"
+      ]
+     }
     },
     {
      "q": 5,
-     "text": "Glassware no modern workshop can match. A bronze lyre. Coins, jewelry, jars. A luxury cargo sailing west, from the old Greek world to the new Roman one."
+     "text": "Glassware no modern workshop can match. A bronze lyre. Coins, jewelry, jars. A luxury cargo sailing west, from the old Greek world to the new Roman one.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "A",
+       "BRONZE",
+       "LYRE"
+      ]
+     }
     },
     {
      "q": 6,
@@ -188,7 +218,15 @@
     },
     {
      "q": 7,
-     "text": "It goes to the National Archaeological Museum in Athens, into the storerooms, with a catalogue number and no story."
+     "text": "It goes to the National Archaeological Museum in Athens, into the storerooms, with a catalogue number and no story.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "A",
+       "CATALOGUE",
+       "NUMBER"
+      ]
+     }
     },
     {
      "q": 8,
@@ -212,7 +250,14 @@
    "lines": [
     {
      "q": 0,
-     "text": "Valerios Stais, the museum's director, is sorting fragments on a table. One lump has split, and inside the crack he sees something that should not exist."
+     "text": "Valerios Stais, the museum's director, is sorting fragments on a table. One lump has split, and inside the crack he sees something that should not exist.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "VALERIOS",
+       "STAIS"
+      ]
+     }
     },
     {
      "q": 1,
@@ -242,7 +287,14 @@
     },
     {
      "q": 4,
-     "text": "A German philologist, Albert Rehm, fights the same battle for years, reading eclipse cycles in the fragments, the first to argue the object was a calculator. Almost nobody believes him either."
+     "text": "A German philologist, Albert Rehm, fights the same battle for years, reading eclipse cycles in the fragments, the first to argue the object was a calculator. Almost nobody believes him either.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "A",
+       "CALCULATOR"
+      ]
+     }
     },
     {
      "q": 5,
@@ -250,7 +302,12 @@
     },
     {
      "q": 6,
-     "text": "The most advanced device of antiquity spends the next fifty years catalogued as a curiosity, in a museum that does not know what it owns."
+     "text": "The most advanced device of antiquity spends the next fifty years catalogued as a curiosity, in a museum that does not know what it owns.",
+     "cue": {
+      "type": "number",
+      "value": "50",
+      "label": "years"
+     }
     },
     {
      "q": 7,
@@ -272,11 +329,25 @@
    "lines": [
     {
      "q": 0,
-     "text": "The man who finally forces the question is a physicist. Derek de Solla Price, a Yale professor with a side obsession. The history of machines, and where they come from."
+     "text": "The man who finally forces the question is a physicist. Derek de Solla Price, a Yale professor with a side obsession. The history of machines, and where they come from.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "A",
+       "PHYSICIST"
+      ]
+     }
     },
     {
      "q": 1,
-     "text": "Price gets permission to X-ray the fragments. In a Greek atomic energy laboratory, radiographer Charalambos Karakalos and his wife Emily fire gamma rays through the corroded bronze."
+     "text": "Price gets permission to X-ray the fragments. In a Greek atomic energy laboratory, radiographer Charalambos Karakalos and his wife Emily fire gamma rays through the corroded bronze.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "GAMMA",
+       "RAYS"
+      ]
+     }
     },
     {
      "q": 2,
@@ -289,11 +360,25 @@
     },
     {
      "q": 3,
-     "text": "Counting teeth from blurred radiographs is slow, unglamorous work. The Karakalos family counts them anyway, gear by gear, for years."
+     "text": "Counting teeth from blurred radiographs is slow, unglamorous work. The Karakalos family counts them anyway, gear by gear, for years.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "COUNTING",
+       "TEETH"
+      ]
+     }
     },
     {
      "q": 4,
-     "text": "And the wheels are not decoration. Each meshing pair of gears is a division, a ratio. A chain of ratios is a calculation. The machine multiplies, divides, and carries the remainder forward, every single turn."
+     "text": "And the wheels are not decoration. Each meshing pair of gears is a division, a ratio. A chain of ratios is a calculation. The machine multiplies, divides, and carries the remainder forward, every single turn.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "A",
+       "CALCULATION"
+      ]
+     }
     },
     {
      "q": 5,
@@ -310,7 +395,15 @@
     },
     {
      "q": 6,
-     "text": "His verdict. A calendar computer. You turn a handle, and bronze wheels carry arithmetic forward in time. Dials show the sun's place, the moon's place, the calendar, the sky. For any day you choose."
+     "text": "His verdict. A calendar computer. You turn a handle, and bronze wheels carry arithmetic forward in time. Dials show the sun's place, the moon's place, the calendar, the sky. For any day you choose.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "A",
+       "CALENDAR",
+       "COMPUTER"
+      ]
+     }
     },
     {
      "q": 7,
@@ -323,7 +416,15 @@
     },
     {
      "q": 8,
-     "text": "In the 1990s, Michael Wright and Allan Bromley sharpen the images with a new tomography rig of their own. Later, Wright goes further, and builds the first working reconstruction of the machine, turning in wood and bronze on his desk."
+     "text": "In the 1990s, Michael Wright and Allan Bromley sharpen the images with a new tomography rig of their own. Later, Wright goes further, and builds the first working reconstruction of the machine, turning in wood and bronze on his desk.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "A",
+       "WORKING",
+       "RECONSTRUCTION"
+      ]
+     }
     },
     {
      "q": 9,
@@ -336,7 +437,17 @@
    "lines": [
     {
      "q": 0,
-     "text": "There is one thing X-rays cannot beat. The fragments are fused lumps of corrosion and stone. The machine is inside the rock, and rock does not develop film."
+     "text": "There is one thing X-rays cannot beat. The fragments are fused lumps of corrosion and stone. The machine is inside the rock, and rock does not develop film.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "ROCK",
+       "DOES",
+       "NOT",
+       "DEVELOP",
+       "FILM"
+      ]
+     }
     },
     {
      "q": 1,
@@ -349,7 +460,15 @@
     },
     {
      "q": 2,
-     "text": "It is the same scan that slices through a human body. Computed tomography, now slicing through stone. For the first time in two thousand years, the machine's interior stands open, in three dimensions."
+     "text": "It is the same scan that slices through a human body. Computed tomography, now slicing through stone. For the first time in two thousand years, the machine's interior stands open, in three dimensions.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "SLICING",
+       "THROUGH",
+       "STONE"
+      ]
+     }
     },
     {
      "q": 3,
@@ -362,19 +481,43 @@
     },
     {
      "q": 4,
-     "text": "Part of that text is a parapegma. A farmer's calendar of the sky. Which stars rise when, and what weather follows. The machine carried a small library on its own skin."
+     "text": "Part of that text is a parapegma. A farmer's calendar of the sky. Which stars rise when, and what weather follows. The machine carried a small library on its own skin.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "A",
+       "PARAPEGMA"
+      ]
+     }
     },
     {
      "q": 5,
-     "text": "The back of the device now reads like a spreadsheet of the sky. A nineteen-year calendar dial of two hundred and thirty-five lunar months, keeping the moon in step with the sun. A four-turn spiral of two hundred and twenty-three months, with a small glyph on every month that hides an eclipse. The day. Even the hour."
+     "text": "The back of the device now reads like a spreadsheet of the sky. A nineteen-year calendar dial of two hundred and thirty-five lunar months, keeping the moon in step with the sun. A four-turn spiral of two hundred and twenty-three months, with a small glyph on every month that hides an eclipse. The day. Even the hour.",
+     "cue": {
+      "type": "number",
+      "value": "235",
+      "label": "lunar months"
+     }
     },
     {
      "q": 6,
-     "text": "A second dial stretches the arithmetic even further. Seventy-six years, the Callippic cycle, for astronomers who wanted the long game."
+     "text": "A second dial stretches the arithmetic even further. Seventy-six years, the Callippic cycle, for astronomers who wanted the long game.",
+     "cue": {
+      "type": "number",
+      "value": "76",
+      "label": "years"
+     }
     },
     {
      "q": 7,
-     "text": "The Babylonians found that eclipse rhythm first. Every two hundred twenty-three months, the shadows come back for an encore. The mechanism turns their rhythm into machinery."
+     "text": "The Babylonians found that eclipse rhythm first. Every two hundred twenty-three months, the shadows come back for an encore. The mechanism turns their rhythm into machinery.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "AN",
+       "ENCORE"
+      ]
+     }
     },
     {
      "q": 8,
@@ -409,27 +552,76 @@
    "lines": [
     {
      "q": 0,
-     "text": "So why does any of this matter? Not because the ancients were clever. We knew that. Here is the turn."
+     "text": "So why does any of this matter? Not because the ancients were clever. We knew that. Here is the turn.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "HERE",
+       "IS",
+       "THE",
+       "TURN"
+      ]
+     }
     },
     {
      "q": 1,
-     "text": "The Roman orator Cicero, a man who lived and died in the age of this wreck, describes machines like this one. A bronze sphere of the heavens made by Archimedes, looted from his fallen city and carried to Rome, showing the motions of the sun, the moon, and the five planets."
+     "text": "The Roman orator Cicero, a man who lived and died in the age of this wreck, describes machines like this one. A bronze sphere of the heavens made by Archimedes, looted from his fallen city and carried to Rome, showing the motions of the sun, the moon, and the five planets.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "A",
+       "BRONZE",
+       "SPHERE"
+      ]
+     }
     },
     {
      "q": 2,
-     "text": "He describes another, built on Rhodes, that reproduced the same motions of the sky at every turn. Cicero's own words, near enough."
+     "text": "He describes another, built on Rhodes, that reproduced the same motions of the sky at every turn. Cicero's own words, near enough.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "RHODES"
+      ]
+     }
     },
     {
      "q": 3,
-     "text": "The Antikythera mechanism is not a miracle. It is a survivor. One fossil of a whole family of machines, admired by Rome, and then let die."
+     "text": "The Antikythera mechanism is not a miracle. It is a survivor. One fossil of a whole family of machines, admired by Rome, and then let die.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "A",
+       "SURVIVOR"
+      ]
+     }
     },
     {
      "q": 4,
-     "text": "The Romans kept their water mills and their war engines. What died was subtler. The astronomy that filled little gears with meaning."
+     "text": "The Romans kept their water mills and their war engines. What died was subtler. The astronomy that filled little gears with meaning.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "WATER",
+       "MILLS",
+       "AND",
+       "WAR",
+       "ENGINES"
+      ]
+     }
     },
     {
      "q": 5,
-     "text": "The knowledge inside it died with its makers. Not one ancient text survives that explains how to build a machine like this."
+     "text": "The knowledge inside it died with its makers. Not one ancient text survives that explains how to build a machine like this.",
+     "cue": {
+      "type": "type",
+      "words": [
+       "NOT",
+       "ONE",
+       "TEXT",
+       "SURVIVES"
+      ]
+     }
     },
     {
      "q": 6,

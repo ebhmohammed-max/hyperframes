@@ -58,9 +58,9 @@ function buildCaptions(win, P) {
 }
 
 /** Big-number stat card (cue type "number"): count-up then settle. */
-function cueNumber(cue, w, P, rand) {
+function cueNumber(cue, w, P, rand, exitT) {
   const id = `v${w.q}`;
-  const t0 = w.t0, t1 = w.end;
+  const t0 = w.t0, t1 = exitT;
   const num = cue.value, label = cue.label || "";
   const html = `    <div id="${id}" class="v-num clip" data-start="${r(t0 - 0.25)}" data-duration="${r(t1 - t0 + 0.25)}" data-track-index="${1 + (w.q % 2)}">
       <div id="${id}-kb" class="v-kb">
@@ -77,12 +77,12 @@ function cueNumber(cue, w, P, rand) {
 }
 
 /** Kinetic typography (cue type "type"): words punch in on the line's beats. */
-function cueType(cue, w, P, rand) {
+function cueType(cue, w, P, rand, exitT) {
   const id = `t${w.q}`;
   const words = cue.words || [];
   const span = w.t1 - w.t0;
   const per = Math.max(0.22, Math.min(0.6, span / Math.max(words.length, 1)));
-  let html = `    <div id="${id}" class="v-type clip" data-start="${r(w.t0 - 0.2)}" data-duration="${r(w.end - w.t0 + 0.2)}" data-track-index="${1 + (w.q % 2)}"><div id="${id}-kb" class="v-kb">\n`;
+  let html = `    <div id="${id}" class="v-type clip" data-start="${r(w.t0 - 0.2)}" data-duration="${r(exitT - w.t0 + 0.25)}" data-track-index="${1 + (w.q % 2)}"><div id="${id}-kb" class="v-kb">\n`;
   let js = `      tl.fromTo("#${id}-kb", { opacity: 0 }, { opacity: 1, duration: 0.2 }, ${r(w.t0 - 0.15)});\n`;
   words.forEach((word, i) => {
     const wid = `${id}-w${i}`;
@@ -90,14 +90,14 @@ function cueType(cue, w, P, rand) {
     html += `      <div id="${wid}" class="v-word${i % 2 ? " v-word-alt" : ""}">${esc(word)}</div>\n`;
     js += `      tl.fromTo("#${wid}", { opacity: 0, y: 46, rotate: ${i % 2 ? 1.5 : -1.5} }, { opacity: 1, y: 0, rotate: 0, duration: 0.34, ease: "back.out(1.6)" }, ${t});\n`;
   });
-  js += `      tl.to("#${id}-kb", { scale: 1.03, duration: ${r(w.end - w.t0 - 0.3)}, ease: "none" }, ${r(w.t0)});
-      tl.to("#${id}-kb", { opacity: 0, y: -22, duration: 0.26, ease: "power2.in" }, ${r(w.end - 0.25)});\n`;
+  js += `      tl.to("#${id}-kb", { scale: 1.03, duration: ${r(Math.max(0.3, exitT - w.t0 - 0.35))}, ease: "none" }, ${r(w.t0)});
+      tl.to("#${id}-kb", { opacity: 0, y: -22, duration: 0.26, ease: "power2.in" }, ${r(exitT - 0.24)});\n`;
   html += `    </div></div>\n`;
   return { html, js };
 }
 
 /** Code-drawn map (cue type "map"): route draws itself, places pop as reached. */
-function cueMap(cue, w, P, rand) {
+function cueMap(cue, w, P, rand, exitT) {
   const id = `m${w.q}`;
   const pts = cue.route || [];
   const places = cue.places || [];
@@ -119,16 +119,16 @@ function cueMap(cue, w, P, rand) {
     js += `      tl.fromTo("#${id}-p${i}", { opacity: 0, scale: 0.4, transformOrigin: "${p.x}px ${p.y}px" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, ${t});\n`;
   });
   const mv = P.motion.moves[Math.floor(rand() * P.motion.moves.length)];
-  js += cam(mv, `${id}-svg`, w.t0, w.end);
-  js += `      tl.to("#${id}", { opacity: 0, duration: 0.28, ease: "power2.in" }, ${r(w.end - 0.27)});\n`;
+  js += cam(mv, `${id}-svg`, w.t0, exitT);
+  js += `      tl.to("#${id}", { opacity: 0, duration: 0.28, ease: "power2.in" }, ${r(exitT - 0.27)});\n`;
   return { html, js };
 }
 
 /** Still plate (cue type "plate"): camera move over a generated image. */
-function cuePlate(cue, w, P, rand) {
+function cuePlate(cue, w, P, rand, exitT) {
   const id = `p${w.q}`;
   const mv = P.motion.moves[Math.floor(rand() * P.motion.moves.length)];
-  const t0 = w.t0, t1 = w.end;
+  const t0 = w.t0, t1 = exitT;
   const html = `    <div id="${id}" class="v-plate clip" data-start="${r(t0 - 0.3)}" data-duration="${r(t1 - t0 + 0.3)}" data-track-index="${1 + (w.q % 2)}">
       <div id="${id}-kb" class="v-kb"><img src="assets/plates/${esc(cue.src)}" alt="" /></div>
     </div>\n`;
@@ -158,14 +158,16 @@ function buildClip(clip, ci, ep, P, ROOT) {
     };
   });
 
-  // ── visuals: one cue per line (a line may also carry none: the previous visual holds)
+  // ── visuals: one cue per line; a line without a cue HOLDS the previous visual
+  // (exit = the next cue's entrance, never the line's own end)
   let picHtml = "", picJs = "";
-  for (const w of win) {
-    const cue = w.l.cue;
-    if (!cue || !CUES[cue.type]) continue;
-    const b = CUES[cue.type](cue, w, P, rand);
+  const cueWins = win.filter((w) => w.l.cue && CUES[w.l.cue.type]);
+  cueWins.forEach((w, k) => {
+    const next = cueWins[k + 1];
+    const exit = next ? Math.max(w.t1 + 0.15, next.t0 - 0.25) : w.end;
+    const b = CUES[w.l.cue.type](w.l.cue, w, P, rand, exit);
     picHtml += b.html; picJs += b.js;
-  }
+  });
 
   // ── title card (its own composition, mounted only when the clip opens a chapter)
   const titleScene = clip.title
