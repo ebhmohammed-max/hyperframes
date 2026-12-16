@@ -39,3 +39,6 @@ committed and pushed first, the pieces in a second commit on top, and the branch
 
 EP45 part 2 (591 MB, seven pieces, two pushes of four and three, two `execute_query` calls, 15 Dec 2026): 407 MB in the
 first call, the rest in 9 s; no 429. Function slug `ep45-relay2`, deleted afterwards; branch reset to the commit before the pieces.
+
+EP45 part 3 (564 MB, six pieces, two pushes of three, two `execute_query` calls, 16 Dec 2026): 360 MB in the first call,
+the rest in 11 s; no 429. Function slug `ep45-relay3`, deleted afterwards; branch reset to the commit before the pieces.
