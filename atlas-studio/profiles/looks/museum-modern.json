@@ -1,0 +1,19 @@
+{
+  "name": "museum-modern",
+  "mood": "clean modern scholarship, precise, data-forward",
+  "useFor": "evidence-and-numbers stories, technical histories, comparisons at scale",
+  "ground": "#10171c",
+  "ink": "#e8ecef",
+  "accent": "#c9a86a",
+  "grid": "rgba(232,236,239,0.07)",
+  "statSize": 210,
+  "typeSize": 110,
+  "fontDisplay": "Montserrat",
+  "fontText": "Inter",
+  "fonts": [
+    { "family": "Montserrat", "file": "montserrat-latin-700-normal.woff2", "weight": "700" },
+    { "family": "Montserrat", "file": "montserrat-latin-800-normal.woff2", "weight": "800" },
+    { "family": "Inter", "file": "inter-latin-400-normal.woff2", "weight": "400" },
+    { "family": "Inter", "file": "inter-latin-600-normal.woff2", "weight": "600" }
+  ]
+}

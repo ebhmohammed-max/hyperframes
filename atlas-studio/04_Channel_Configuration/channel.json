@@ -1,0 +1,60 @@
+{
+  "channel": "Atlas Understory",
+  "configured": "2026-12-16",
+  "language": "en",
+  "narration": {
+    "voiceId": null,
+    "note": "pending audition — English storytelling voice to be selected by the owner",
+    "wordsPerMinute": [140, 155],
+    "recordingsPerTurn": 10
+  },
+  "defaultDuration": "15+",
+  "durationBuckets": ["5+", "15+", "35+", "65+"],
+  "visualIdentity": {
+    "mode": "adaptive",
+    "policy": "The look is chosen per episode by subject, era and mood — whatever serves the story best. The choice and its reason are written into the episode's decision log before generation.",
+    "kits": ["archive-ink", "lantern-ember", "museum-modern", "dusk-cartography"],
+    "kitPath": "atlas-studio/profiles/looks/",
+    "rotationRule": "Do not use the same kit three episodes in a row; the series log tracks it (anti-template, per the monetization brief)."
+  },
+  "drive": {
+    "rootFolderId": "1bO9gJ0b1R4fhd5K4g24l13osiammT1A-",
+    "rootName": "Atlas Understory",
+    "ledger": "atlas-studio/14_Google_Drive_Uploads/DRIVE_LEDGER.md",
+    "folders": {
+      "01_System_Architecture": "1SO3kgfl2EEC-5VjmAikU-vBD0YJYzKMJ",
+      "02_Reference_Research": "1rH4_pfbdACYh0_nwbAlPjXFWG3dXwjli",
+      "03_Agent_Instructions": "1rtnQ2NUAO5R4oDGUOq4xXXoYy_H-wFon",
+      "04_Channel_Configuration": "1UdT2z3d9EGFaq3rHHhVzmH8CiGjhxS6Y",
+      "05_Content_Research": "1BKWtLxHKnJkpu-JSTsWXlaUQFcf_ALhH",
+      "06_Scripts": "1LjB4jcIg8us4cDlrQbBQsQfxMKFBx1AB",
+      "07_Storyboards": "1eSnbk8TafmGXt215xKfulVlUxM-aKcBB",
+      "08_Visual_Assets": "17TRMJMolLft6uHDlGng-OegLR5xP2MSM",
+      "09_Audio_Assets": "13QlaD6E6mEKDV1dfePk60ZDCNJwH--lI",
+      "10_Animation_Projects": "1N8TxmgK7MeWYcdpg5dSoL4JlXdx27HiQ",
+      "11_Rendered_Videos": "1OLyJKWwpK6b46xdHLUEqy6kzakPtBhjJ",
+      "12_Quality_Control": "1xrNvW19IZkAR0qVCwqX7HxK7Gk_DNrrK",
+      "13_Final_Exports": "1T2mO-4_uq5SjfQaq94TKd0Fi_wfNMILw",
+      "14_Google_Drive_Uploads": "1Mnps4PSUjRQ8d493XAzodQ9ngqKLpg94",
+      "15_Production_Logs": "1caQ-iLfNY1dhVpLqkt_Kb5cQ-LOXIKQ8",
+      "16_Backups": "1MSKZ9l1iYm3XBR1WK1QRNmKnZoYS6DMe"
+    }
+  },
+  "publishing": {
+    "youtubeConnector": false,
+    "note": "No YouTube connector available — final platform upload is done by the owner; the agent delivers the file + metadata package.",
+    "metadataPackage": "title, description, tags, chapters, thumbnail candidates, AI-disclosure answer for realistic generated imagery"
+  },
+  "scripts": {
+    "bible": "atlas-studio/docs/production-briefs/Script Writing Bible.txt",
+    "governs": "all scripts over 3 minutes",
+    "scorecardFloor": 88
+  },
+  "workflowTrigger": {
+    "phrase": "Let's move on to the next",
+    "questions": [
+      "Which topic should we work on next? (4 suggestions + Other)",
+      "Duration: 5+ / 15+ / 35+ / 65+ minutes"
+    ]
+  }
+}

@@ -268,7 +268,16 @@ function main() {
   const ROOT = process.argv[2];
   if (!ROOT) throw new Error("usage: node gen-episode.mjs <episode-dir> [clip ids...]");
   const ep = J(join(ROOT, "episode.json"));
-  const P = existsSync(join(ROOT, "profile.json")) ? J(join(ROOT, "profile.json")) : J(join(ENGINE, "..", "profiles", "default.json"));
+  const P = J(join(ENGINE, "..", "profiles", "default.json"));
+  // an episode profile.json overrides the default (top-level keys); it may be
+  // just {"look": "lantern-ember"} — everything else inherits
+  if (existsSync(join(ROOT, "profile.json"))) Object.assign(P, J(join(ROOT, "profile.json")));
+  // adaptive visual identity: P.look may name a kit in profiles/looks/<name>.json
+  if (typeof P.look === "string") {
+    const kit = J(join(ENGINE, "..", "profiles", "looks", `${P.look}.json`));
+    P.look = kit;
+    P.lookName = kit.name;
+  }
   // fonts + registry resolution
   P._fontcss = P.look.fonts.map((f) =>
     `@font-face{font-family:"${f.family}";src:url("assets/fonts/${f.file}") format("woff2");font-weight:${f.weight};font-display:block;}`).join("\n    ");

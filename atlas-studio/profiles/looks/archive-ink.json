@@ -1,0 +1,19 @@
+{
+  "name": "archive-ink",
+  "mood": "paper trails, engravings, 19th-century investigation",
+  "useFor": "forgery and cold-case stories, document-led mysteries, museum provenance",
+  "ground": "#ede4d0",
+  "ink": "#221d15",
+  "accent": "#8a3324",
+  "grid": "rgba(34,29,21,0.10)",
+  "statSize": 200,
+  "typeSize": 104,
+  "fontDisplay": "Fraunces",
+  "fontText": "Inter",
+  "fonts": [
+    { "family": "Fraunces", "file": "fraunces-latin-600-normal.woff2", "weight": "600" },
+    { "family": "Fraunces", "file": "fraunces-latin-700-normal.woff2", "weight": "700" },
+    { "family": "Inter", "file": "inter-latin-400-normal.woff2", "weight": "400" },
+    { "family": "Inter", "file": "inter-latin-600-normal.woff2", "weight": "600" }
+  ]
+}

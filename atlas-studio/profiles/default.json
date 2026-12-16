@@ -1,25 +1,8 @@
 {
   "id": "atlas-understory",
-  "status": "DRAFT — placeholder values until the owner answers the channel questions (language, voice, visual identity, episode mix). Nothing here is a design decision yet.",
   "language": "en",
   "registry": "https://localhost:8788",
-  "look": {
-    "ground": "#141a1e",
-    "ink": "#eae4d6",
-    "accent": "#c98b3f",
-    "grid": "rgba(255,255,255,0.06)",
-    "statSize": 220,
-    "typeSize": 118,
-    "fontDisplay": "Montserrat",
-    "fontText": "Inter",
-    "fonts": [
-      { "family": "Montserrat", "file": "montserrat-latin-600-normal.woff2", "weight": "600" },
-      { "family": "Montserrat", "file": "montserrat-latin-700-normal.woff2", "weight": "700" },
-      { "family": "Montserrat", "file": "montserrat-latin-800-normal.woff2", "weight": "800" },
-      { "family": "Inter", "file": "inter-latin-400-normal.woff2", "weight": "400" },
-      { "family": "Inter", "file": "inter-latin-600-normal.woff2", "weight": "600" }
-    ]
-  },
+  "look": "museum-modern",
   "captions": { "maxChars": 64, "fontSize": 52, "bottom": 96, "left": 190 },
   "motion": {
     "moves": [

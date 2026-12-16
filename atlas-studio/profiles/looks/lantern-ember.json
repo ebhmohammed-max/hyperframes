@@ -1,0 +1,19 @@
+{
+  "name": "lantern-ember",
+  "mood": "candlelit interiors, night journeys, intimate biography",
+  "useFor": "single-life stories, rediscovered places, quiet dramatic reveal",
+  "ground": "#191310",
+  "ink": "#f0e3cf",
+  "accent": "#d08a2d",
+  "grid": "rgba(240,227,207,0.06)",
+  "statSize": 220,
+  "typeSize": 112,
+  "fontDisplay": "Fraunces",
+  "fontText": "Inter",
+  "fonts": [
+    { "family": "Fraunces", "file": "fraunces-latin-600-normal.woff2", "weight": "600" },
+    { "family": "Fraunces", "file": "fraunces-latin-700-normal.woff2", "weight": "700" },
+    { "family": "Inter", "file": "inter-latin-400-normal.woff2", "weight": "400" },
+    { "family": "Inter", "file": "inter-latin-600-normal.woff2", "weight": "600" }
+  ]
+}
