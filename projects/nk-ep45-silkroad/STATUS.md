@@ -5,15 +5,15 @@ the Silk Road | Extra Long Historical Documentary", "120+ Minutes".
 Form, types, the plan of the eight parts: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Line by line and doubts:
 `FACT_SHEET.md`. Pictures: `SHOTLIST.md`. Before publishing: `PUBLISH.md`.
 
-## Where it stands (16 Dec 2026, 07:00 UTC, end of the fifth turn): IN PROGRESS — the film is NOT finished
+## Where it stands (16 Dec 2026, 07:30 UTC, end of the fifth turn): IN PROGRESS — the film is NOT finished
 
 | Part | Clips | Script | Fact sheet | Narration | Pictures | Composed | Rendered | On Drive |
 |---|---|---|---|---|---|---|---|---|
 | 1 the name | N01–N10 | written | written | **all ten recorded** | 39 rows, all made (12 generated, 23 maps, 4 reproductions) | all ten + title | **all eleven rendered, looked at, measured; joined** (`bash tools/join.sh part 1`) | recordings, pictures, sources: yes; **film: `EP45_SilkRoad_part1.mp4`** (see the table under Drive) |
 | 2 the merchants | N11–N20 | written | written | **all ten recorded** | all made: 8 generated, 17 maps, 6 reproductions (87–92) | all ten | **all ten rendered and looked at (nine frames each; N11 and N12 rendered a second time after a plate mend); joined** (`bash tools/join.sh part 2`): 16 min 35 s, −14.7 LUFS, peak −3.2 dBFS | recordings, pictures, sources: yes; **film: `EP45_SilkRoad_part2.mp4`** |
 | 3 one religion | N21–N30 | written | written | **all ten recorded** | all made: 12 generated, 12 maps, 1 reproduction (93); other reproductions not searched | all ten | **all ten rendered and looked at (seven to twelve frames each); joined** (`bash tools/join.sh part 3`): 16 min 21 s, −14.8 LUFS, peak −3.1 dBFS | recordings, pictures, 093: yes; **film: `EP45_SilkRoad_part3.mp4`** (see the table under "Drive") |
-| 4 many beliefs | N31–N40 | written | written, from search snippets only; five items from memory | **all ten recorded** (N40 on 16 Dec) | all made: 8 generated, 15 maps, 1 reproduction (110) | all ten; **every plate of N31–N38 looked at on stills (11 sheets); mended: N31 (load card font), N36 (four plates), map 111** | N32, N33, N34, N37–N40 rendered; N32, N33, N37, N38, N39 looked at on frames of the render (good); **N31, N35, N36: see the line "Renders" below the table**; **not joined** | recordings N30–N40 and the pictures: yes; **film: no** |
-| 5 paper and numbers | N41–N50 | written | written, from search snippets only; seven items from memory | **N41–N49 recorded (16 Dec); N50 not** | **all made**: ten generated (120–129, all looked at), 23 maps (160–182; 172 and 179 drawn again after a mend) | N41–N49 composed; **every plate looked at on stills (14 sheets); mended: N44, N45, N46, N49 plates, N41 load card**; plate times of N41–N50 set from the recording (`tools/fxdump.mjs`) | queued (`bash tools/renderq.sh N41 … N49`), **none rendered yet** | recordings N40–N49 and the ten pictures: yes; film: no |
+| 4 many beliefs | N31–N40 | written | written, from search snippets only; five items from memory | **all ten recorded** (N40 on 16 Dec) | all made: 8 generated, 15 maps, 1 reproduction (110) | all ten; every plate of N31–N38 looked at on stills (11 sheets); mended: N31 (load card font), N36 (four plates), map 111 | **all ten rendered and looked at on frames of the render (six to nine each; N31 and N36 are the mended renders); joined** (`bash tools/join.sh part 4`): 16 min 36 s, −14.9 LUFS, peak −3.1 dBFS | recordings N30–N40 and the pictures: yes; **film: `EP45_SilkRoad_part4.mp4`** (see the table under "Drive") |
+| 5 paper and numbers | N41–N50 | written | written, from search snippets only; seven items from memory | **N41–N49 recorded (16 Dec); N50 not** | **all made**: ten generated (120–129, all looked at), 23 maps (160–182; 172 and 179 drawn again after a mend) | N41–N49 composed; **every plate looked at on stills (14 sheets); mended: N44, N45, N46, N49 plates, N41 load card**; plate times of N41–N50 set from the recording (`tools/fxdump.mjs`) | rendering in a queue (`bash tools/renderq.sh N41 … N49`; N41 done at 07:29, see `out/renders/`), **none looked at yet** | recordings N40–N49 and the ten pictures: yes; film: no |
 | 6 crops and tools | N51–N60 | written | written, from search snippets only; four items from memory | no (text files ready) | ten generated-picture rows (130–139), **none made**; **18 maps made (183–200), looked at on two sheets** (186 drawn again, not looked at again; 200 is faint by design) | no; **plates of N51–N60 written (16 Dec) from the text, never seen on a frame**: after the recording check the cut points with `node tools/fxdump.mjs --cuts N51 … N60` | no | no |
 | 7 an empire and a disease | N61–N70 | written (N69 line 7 mended: "அந்த வித்தியாசம் இதுதான்") | written, from search snippets only; the Ottoman paragraph and five other items from memory | no (text files ready) | ten generated-picture rows (140–149, set to new lines on 16 Dec), **none made**; **16 maps made (201–216), looked at on two sheets; drawn from memory** (`PUBLISH.md` section 12 item 9) | no; **plates of N61–N70 written (16 Dec) from the text, never seen on a frame** | no | no |
 | 8 the sea, closing | N71–N80, END | **written** (ten clips, 1,380–1,498 characters each) | **written, from search snippets only; four items from memory** | no (text files ready: `narration/text/N71.txt`–`N80.txt`) | ten generated-picture rows in `shots/shots.txt` (150–159), **none made**; no maps | no | no | no |
@@ -88,10 +88,9 @@ N40 line 4; N41 lines 0, 1; N44 line 6; N47 line 3; N49 lines 6, 7).
    copies found were watermarked.
 3. Part 3: finished as a part. Reproductions still to find (Kanishka's coin, a Gandhara Buddha, Bamiyan before 2001,
    the Diamond Sutra, the Nara Buddha). Open: nobody has watched it.
-3a. Part 4: render N31, N35, N36 (the mended ones); look at one frame sheet of N31, N34, N35, N36, N40; then
-   `bash tools/join.sh part 4`, measure, upload. Reproductions still to find: a Turfan Manichaean leaf, the Dandan-Uiliq
-   letter, Wirkak's bird-priest relief, the Qianling statues, the Cao'an statue. `altar` (a picture of part 2) stands in
-   for the fire temple in N32, N33, N40.
+3a. Part 4: finished as a part. Reproductions still to find: a Turfan Manichaean leaf, the Dandan-Uiliq letter, Wirkak's
+   bird-priest relief, the Qianling statues, the Cao'an statue. `altar` (a picture of part 2) stands in for the fire
+   temple in N32, N33, N40. Open: N37 line 1 (plate over the edge of the stele rubbing); nobody has watched it.
 3b. Part 5: record N50 and compose it; render N41–N50; look at one frame sheet a clip (mended moments: N41 4.5 s; N45
    5.5, 10.5; N46 46.8, 85.5; N49 19.9, 99.7); join; upload.
 3c. Part 6: generate pictures 130–139; record N51–N59 (N60 with part 7); align; check the cuts and plate times; compose.
@@ -137,6 +136,7 @@ Folder `EP45_SilkRoad`, id `1bknrBbCfMIFB7tTX2FmR3XVWNOR5jqE4`.
 | `EP45_narration_part5_N40-N49.zip` | `1rqnxDInOg8pZ9du3tNF7CSkZQ04Ul40G` | ten recordings N40–N49 (mp3) |
 | `EP45_pictures_part5_120-129.zip` | `1Y8Qy7Bmn0OisAuMXIzM8oWrw6wlTz_l7` | ten generated pictures of part 5: `vat`, `cailun`, `slips`, `ragmill`, `baghdad`, `stationers`, `palmleaf`, `gwalior`, `rods`, `counting` |
 | **`EP45_SilkRoad_part3.mp4`** | `13AcuHeBIt6zw3l7djQiYY8UNVsWcjqrN` | **part 3 of the film, 16 min 21 s**, 563,565,035 bytes, md5 `e3ef95d9cb6606c480f01de724ecce02` (size and md5 read back from Drive) |
+| **`EP45_SilkRoad_part4.mp4`** | `1mgwtYSUdjPv5nyNnPGzRtrkXojIbE1md` | **part 4 of the film, 16 min 36 s**, 606,183,705 bytes, md5 `a17ab24601c6908c3013bcfae2d45355` (size and md5 read back from Drive) |
 
 ## After a wipe of the machine
 
