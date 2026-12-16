@@ -1381,11 +1381,11 @@
  {
   "n": 131,
   "clip": "N52",
-  "q": 0,
+  "q": 1,
   "k": 0,
   "name": "vineyard",
   "look": "G",
-  "file": "EP45_131_N52q00_vineyard.jpg",
+  "file": "EP45_131_N52q01_vineyard.jpg",
   "prompt": "A wide green valley in Central Asia below snow mountains: vineyards on low trellises, fields of flowering alfalfa, a herd of tall fine horses grazing, a mud-walled farmstead, two small riders seen from behind and far, clear summer light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
  },
  {
@@ -1421,11 +1421,11 @@
  {
   "n": 135,
   "clip": "N56",
-  "q": 0,
+  "q": 5,
   "k": 0,
   "name": "canes",
   "look": "G",
-  "file": "EP45_135_N56q00_canes.jpg",
+  "file": "EP45_135_N56q05_canes.jpg",
   "prompt": "Two monks in dark robes walking away along a stone-paved road towards the distant land walls and domes of a great late Roman city by the sea, each leaning on a long hollow cane staff, seen from behind and far, cypress trees, hazy evening light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
  },
  {
@@ -1451,11 +1451,11 @@
  {
   "n": 138,
   "clip": "N59",
-  "q": 0,
+  "q": 2,
   "k": 0,
   "name": "karez",
   "look": "G",
-  "file": "EP45_138_N59q00_karez.jpg",
+  "file": "EP45_138_N59q02_karez.jpg",
   "prompt": "A long straight line of round earth mounds with dark shaft openings running across a bare gravel desert from snow mountains towards a green oasis, seen from high above, a small channel of water coming out at the oasis edge, tiny figures at one shaft with a windlass, hard clear light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
  },
  {
@@ -1920,5 +1920,203 @@
   "file": "EP45_182_N50q02_m_two5.jpg",
   "map": "two5",
   "prompt": "MAP, drawn in code: film/maps.mjs, two5"
+ },
+ {
+  "n": 183,
+  "clip": "N51",
+  "q": 2,
+  "k": 0,
+  "name": "m_fruit",
+  "look": "M",
+  "file": "EP45_183_N51q02_m_fruit.jpg",
+  "map": "fruit",
+  "prompt": "MAP, drawn in code: film/maps.mjs, fruit"
+ },
+ {
+  "n": 184,
+  "clip": "N52",
+  "q": 2,
+  "k": 0,
+  "name": "m_seed",
+  "look": "M",
+  "file": "EP45_184_N52q02_m_seed.jpg",
+  "map": "seed",
+  "prompt": "MAP, drawn in code: film/maps.mjs, seed"
+ },
+ {
+  "n": 185,
+  "clip": "N52",
+  "q": 6,
+  "k": 0,
+  "name": "m_nepal",
+  "look": "M",
+  "file": "EP45_185_N52q06_m_nepal.jpg",
+  "map": "nepal",
+  "prompt": "MAP, drawn in code: film/maps.mjs, nepal"
+ },
+ {
+  "n": 186,
+  "clip": "N53",
+  "q": 3,
+  "k": 0,
+  "name": "m_peach",
+  "look": "M",
+  "file": "EP45_186_N53q03_m_peach.jpg",
+  "map": "peach",
+  "prompt": "MAP, drawn in code: film/maps.mjs, peach"
+ },
+ {
+  "n": 187,
+  "clip": "N53",
+  "q": 5,
+  "k": 0,
+  "name": "m_cina",
+  "look": "M",
+  "file": "EP45_187_N53q05_m_cina.jpg",
+  "map": "cina",
+  "prompt": "MAP, drawn in code: film/maps.mjs, cina"
+ },
+ {
+  "n": 188,
+  "clip": "N54",
+  "q": 3,
+  "k": 0,
+  "name": "m_sugar",
+  "look": "M",
+  "file": "EP45_188_N54q03_m_sugar.jpg",
+  "map": "sugar",
+  "prompt": "MAP, drawn in code: film/maps.mjs, sugar"
+ },
+ {
+  "n": 189,
+  "clip": "N54",
+  "q": 5,
+  "k": 0,
+  "name": "m_sugar2",
+  "look": "M",
+  "file": "EP45_189_N54q05_m_sugar2.jpg",
+  "map": "sugar2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, sugar2"
+ },
+ {
+  "n": 190,
+  "clip": "N55",
+  "q": 5,
+  "k": 0,
+  "name": "m_cotton2",
+  "look": "M",
+  "file": "EP45_190_N55q05_m_cotton2.jpg",
+  "map": "cotton2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, cotton2"
+ },
+ {
+  "n": 191,
+  "clip": "N55",
+  "q": 6,
+  "k": 0,
+  "name": "m_cotton3",
+  "look": "M",
+  "file": "EP45_191_N55q06_m_cotton3.jpg",
+  "map": "cotton3",
+  "prompt": "MAP, drawn in code: film/maps.mjs, cotton3"
+ },
+ {
+  "n": 192,
+  "clip": "N56",
+  "q": 1,
+  "k": 0,
+  "name": "m_khotan6",
+  "look": "M",
+  "file": "EP45_192_N56q01_m_khotan6.jpg",
+  "map": "khotan6",
+  "prompt": "MAP, drawn in code: film/maps.mjs, khotan6"
+ },
+ {
+  "n": 193,
+  "clip": "N56",
+  "q": 4,
+  "k": 0,
+  "name": "m_serinda",
+  "look": "M",
+  "file": "EP45_193_N56q04_m_serinda.jpg",
+  "map": "serinda",
+  "prompt": "MAP, drawn in code: film/maps.mjs, serinda"
+ },
+ {
+  "n": 194,
+  "clip": "N57",
+  "q": 2,
+  "k": 0,
+  "name": "m_stir1",
+  "look": "M",
+  "file": "EP45_194_N57q02_m_stir1.jpg",
+  "map": "stir1",
+  "prompt": "MAP, drawn in code: film/maps.mjs, stir1"
+ },
+ {
+  "n": 195,
+  "clip": "N57",
+  "q": 3,
+  "k": 0,
+  "name": "m_stir1b",
+  "look": "M",
+  "file": "EP45_195_N57q03_m_stir1b.jpg",
+  "map": "stir1b",
+  "prompt": "MAP, drawn in code: film/maps.mjs, stir1b"
+ },
+ {
+  "n": 196,
+  "clip": "N57",
+  "q": 5,
+  "k": 0,
+  "name": "m_stir2",
+  "look": "M",
+  "file": "EP45_196_N57q05_m_stir2.jpg",
+  "map": "stir2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, stir2"
+ },
+ {
+  "n": 197,
+  "clip": "N58",
+  "q": 4,
+  "k": 0,
+  "name": "m_glass2",
+  "look": "M",
+  "file": "EP45_197_N58q04_m_glass2.jpg",
+  "map": "glass2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, glass2"
+ },
+ {
+  "n": 198,
+  "clip": "N59",
+  "q": 3,
+  "k": 0,
+  "name": "m_karez",
+  "look": "M",
+  "file": "EP45_198_N59q03_m_karez.jpg",
+  "map": "karez",
+  "prompt": "MAP, drawn in code: film/maps.mjs, karez"
+ },
+ {
+  "n": 199,
+  "clip": "N60",
+  "q": 3,
+  "k": 0,
+  "name": "m_six",
+  "look": "M",
+  "file": "EP45_199_N60q03_m_six.jpg",
+  "map": "six",
+  "prompt": "MAP, drawn in code: film/maps.mjs, six"
+ },
+ {
+  "n": 200,
+  "clip": "N60",
+  "q": 7,
+  "k": 0,
+  "name": "m_mongol0",
+  "look": "M",
+  "file": "EP45_200_N60q07_m_mongol0.jpg",
+  "map": "mongol0",
+  "prompt": "MAP, drawn in code: film/maps.mjs, mongol0"
  }
 ]

@@ -136,14 +136,14 @@ N48|6|rods|G|a low wooden counting board in an office of Tang-dynasty China cove
 N49|6|counting|G|the counting room of a merchant's warehouse in a medieval Mediterranean harbour town: a heavy table with paper ledgers, a sand tray, an ink pot and stacked coins, bales and jars along the wall, through an arched window a harbour with lateen-sailed ships, one merchant seen from behind, nothing written legible, late light
 # part 6 (N51-N60), the ten G rows added on 15 Dec before the recording (the line number is 0 until the plates are written); maps still to be added
 N51|0|stall|G|a fruit and vegetable stall in an old Asian bazaar seen close: heaps of grapes, peaches, walnuts, pomegranates, carrots, cucumbers and sesame in woven baskets, cones of brown sugar, a brass scale, no signs and no writing, the seller only as a sleeve at the edge, warm morning light under an awning
-N52|0|vineyard|G|a wide green valley in Central Asia below snow mountains: vineyards on low trellises, fields of flowering alfalfa, a herd of tall fine horses grazing, a mud-walled farmstead, two small riders seen from behind and far, clear summer light
+N52|1|vineyard|G|a wide green valley in Central Asia below snow mountains: vineyards on low trellises, fields of flowering alfalfa, a herd of tall fine horses grazing, a mud-walled farmstead, two small riders seen from behind and far, clear summer light
 N53|0|peaches|G|an orchard of trees heavy with golden-yellow peaches inside the walled garden of a Tang-dynasty palace, tiled pavilion roofs behind the wall, a basket of the yellow fruit on a stone bench, one gardener seen from behind and far, soft early light
 N54|0|sugarmill|G|a sugar works in a village of the Ganges plain in the seventh century: bundles of cut cane, a stone press turned by two oxen, wide iron pans of boiling juice over clay furnaces, pale brown lumps cooling on mats, smoke, three small workers seen from behind, late light
 N55|0|cotton|G|a field of ripe cotton with open white bolls at the edge of a desert oasis, mud-brick walls and poplars behind, bare red hills in the distance, baskets of picked cotton, two small pickers seen from behind, bright dry autumn light
-N56|0|canes|G|two monks in dark robes walking away along a stone-paved road towards the distant land walls and domes of a great late Roman city by the sea, each leaning on a long hollow cane staff, seen from behind and far, cypress trees, hazy evening light
+N56|5|canes|G|two monks in dark robes walking away along a stone-paved road towards the distant land walls and domes of a great late Roman city by the sea, each leaning on a long hollow cane staff, seen from behind and far, cypress trees, hazy evening light
 N57|0|stirrup|G|close view of the flank of a saddled steppe horse standing in grass: a wooden saddle with felt cloth, a leather strap and a plain iron stirrup hanging free, the rider's felt boot just reaching for it, other horses blurred far behind, low cold light
 N58|0|glass|G|a small glass workshop in fifth-century north China: a domed clay furnace glowing, a worker seen from behind blowing a bubble of pale green glass on a long pipe, finished bowls and bottles of blue and green glass on a wooden shelf, dark interior, fire light
-N59|0|karez|G|a long straight line of round earth mounds with dark shaft openings running across a bare gravel desert from snow mountains towards a green oasis, seen from high above, a small channel of water coming out at the oasis edge, tiny figures at one shaft with a windlass, hard clear light
+N59|2|karez|G|a long straight line of round earth mounds with dark shaft openings running across a bare gravel desert from snow mountains towards a green oasis, seen from high above, a small channel of water coming out at the oasis edge, tiny figures at one shaft with a windlass, hard clear light
 N60|0|seeds|G|an open saddlebag on the ground beside a resting camel at a desert camp: small cloth pouches of seeds spilling a little, vine cuttings wrapped in wet cloth, a few dried fruits, a wooden bowl, the camel's legs and a bale behind, no people, first light
 # part 7 (N61-N70), the ten G rows added on 15 Dec before the recording; maps still to be added
 N61|4|ruin|G|a large mud-brick city of Central Asia after a sack: breached walls, roofless houses, a fallen gate, thin smoke rising from many places, an empty road leading in, crows, no people, a wide plain under a heavy grey sky
@@ -191,3 +191,22 @@ N49|7|m_numsum|M|numsum
 N50|0|m_florence|M|florence
 N50|1|m_damascus|M|damascus
 N50|2|m_two5|M|two5
+# part 6 maps (N51-N60), added 16 Dec
+N51|2|m_fruit|M|fruit
+N52|2|m_seed|M|seed
+N52|6|m_nepal|M|nepal
+N53|3|m_peach|M|peach
+N53|5|m_cina|M|cina
+N54|3|m_sugar|M|sugar
+N54|5|m_sugar2|M|sugar2
+N55|5|m_cotton2|M|cotton2
+N55|6|m_cotton3|M|cotton3
+N56|1|m_khotan6|M|khotan6
+N56|4|m_serinda|M|serinda
+N57|2|m_stir1|M|stir1
+N57|3|m_stir1b|M|stir1b
+N57|5|m_stir2|M|stir2
+N58|4|m_glass2|M|glass2
+N59|3|m_karez|M|karez
+N60|3|m_six|M|six
+N60|7|m_mongol0|M|mongol0

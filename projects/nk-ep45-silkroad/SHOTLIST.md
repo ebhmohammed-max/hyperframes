@@ -1,6 +1,6 @@
 # EP45 பட்டுப் பாதை: shot list
 
-182 pictures so far: 80 generated pictures of places and things, 90 route maps drawn in code and 12 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
+200 pictures so far: 80 generated pictures of places and things, 108 route maps drawn in code and 12 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
 
 Rules: **no generated face of a real person**; **no writing in any generated picture**; **the maps carry no political borders**.
 
@@ -534,7 +534,7 @@ A covered market street in ninth-century Baghdad lined with stationers' and book
 
 ## N46
 
-**126** `EP45_126_N46q05_palmleaf.jpg` [G] (N46 q05: “தமிழ் நிலம்? இங்க பனை ஓலை பத்தொம்பதாம் நூற்றாண்டு வரைக்கும் நின்னுச்சு. உ. வே. சாமிநாதையர் சங்க இலக்கியத்தைத் தேடி ஊர் ஊரா போனப்போ அவருக்குக் கிடைச்சது ஓலைச் சுவடிகள்தான்.”)  
+**126** `EP45_126_N46q05_palmleaf.jpg` [G] (N46 q05: “தமிழ் நிலம்? இங்க பனை ஓலை பத்தொம்பதாம் நூற்றாண்டு வரைக்கும் நின்னுச்சு. உ.வே.சாமிநாதையர் சங்க இலக்கியத்தைத் தேடி ஊர் ஊரா போனப்போ அவருக்குக் கிடைச்சது ஓலைச் சுவடிகள்தான்.”)  
 A bundle of long narrow palm-leaf manuscript strips between two wooden boards threaded on a cord, lying open on a woven mat beside an iron stylus and a small brass oil lamp, the incised lines too fine to read, a stone-pillared hall in soft darkness behind, warm lamp light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
 
 
@@ -564,7 +564,7 @@ A fruit and vegetable stall in an old Asian bazaar seen close: heaps of grapes, 
 
 ## N52
 
-**131** `EP45_131_N52q00_vineyard.jpg` [G] (N52 q00: “ஜாங் சியான். கி.மு. ரெண்டாம் நூற்றாண்டுல ஹான் பேரரசர் மேற்க அனுப்பின தூதுவர். அவர் சொன்ன ஃபெர்கானா குதிரைகளுக்காக ஒரு படையே போனதை முதல் சுமையில பார்த்தோம்.”)  
+**131** `EP45_131_N52q01_vineyard.jpg` [G] (N52 q01: “அந்தக் குதிரைகளுக்குத் தீவனம் வேணும். ஃபெர்கானாவுல அதுங்க தின்னது அல்ஃபால்ஃபாங்கற ஒரு புல். ஹான் வரலாறு சொல்லுது: தூதுவர்கள் அந்தப் புல்லோட விதையையும் திராட்சை விதையையும் கொண்டு வந்தாங்க; பேரரசர் அரண்மனையைச் சுத்தி அதை விதைச்சார்.”)  
 A wide green valley in Central Asia below snow mountains: vineyards on low trellises, fields of flowering alfalfa, a herd of tall fine horses grazing, a mud-walled farmstead, two small riders seen from behind and far, clear summer light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
 
 
@@ -588,7 +588,7 @@ A field of ripe cotton with open white bolls at the edge of a desert oasis, mud-
 
 ## N56
 
-**135** `EP45_135_N56q00_canes.jpg` [G] (N56 q00: “இந்தப் பாதைக்குப் பேரு கொடுத்த பொருள். துணி இல்ல; பட்டுப்புழு. அது சீனாவை விட்டு எப்படி வெளிய போச்சு? ரெண்டு கதை.”)  
+**135** `EP45_135_N56q05_canes.jpg` [G] (N56 q05: “மூங்கில் கைத்தடிக்குள்ள ஒளிச்சுக் கொண்டு வந்தாங்கன்னு அடிக்கடி சொல்வாங்க. அது ப்ரோகோபியஸ் எழுதினது இல்ல; வேற ஒரு ஆசிரியரோட வேற கதை. வருஷமும் அவர் சொல்லல; ஆறாம் நூற்றாண்டோட நடுப்பகுதிங்கறது கணிப்பு.”)  
 Two monks in dark robes walking away along a stone-paved road towards the distant land walls and domes of a great late Roman city by the sea, each leaning on a long hollow cane staff, seen from behind and far, cypress trees, hazy evening light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
 
 
@@ -606,7 +606,7 @@ A small glass workshop in fifth-century north China: a domed clay furnace glowin
 
 ## N59
 
-**138** `EP45_138_N59q00_karez.jpg` [G] (N59 q00: “கடைசியா ஒரு எச்சரிக்கைக் கதை. மறுபடி துர்ஃபான்.”)  
+**138** `EP45_138_N59q02_karez.jpg` [G] (N59 q02: “இன்னைக்கு அங்க ஆயிரத்துக்கு மேல காரேஸ் இருக்கு; மொத்த நீளம் பல ஆயிரம் கிலோமீட்டர். சுற்றுலா வழிகாட்டிகள் சொல்றது: இது ரெண்டாயிரம் வருஷம் பழசு; பட்டுப் பாதையோட அதிசயம்.”)  
 A long straight line of round earth mounds with dark shaft openings running across a bare gravel desert from snow mountains towards a green oasis, seen from high above, a small channel of water coming out at the oasis edge, tiny figures at one shaft with a windlass, hard clear light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
 
 
@@ -827,3 +827,87 @@ MAP, drawn in code: film/maps.mjs, damascus
 
 **182** `EP45_182_N50q02_m_two5.jpg` [M] (N50 q02: “இப்போ கணக்கு. காகிதம். கிளம்பின இடம்: சீனா. சுமந்தவங்க: கைதிகள் இல்ல; எழுத்தர்கள், வணிகர்கள், துறவிகள். காலம்: ஏறக்குறைய ஆயிரம் வருஷம்.”)  
 MAP, drawn in code: film/maps.mjs, two5
+
+
+## N51
+
+**183** `EP45_183_N51q02_m_fruit.jpg` [M] (N51 q02: “ஆனா ரெண்டுமே பாரசீகத்துலயோ ஆர்மீனியாவுலயோ பிறக்கல. ரெண்டையும் முதல்ல பயிர் பண்ணது சீனா. கிரேக்கர்களுக்கு அது யார்கிட்ட இருந்து கிடைச்சுதோ அவங்க பேரை வச்சுட்டாங்க.”)  
+MAP, drawn in code: film/maps.mjs, fruit
+
+
+## N52
+
+**184** `EP45_184_N52q02_m_seed.jpg` [M] (N52 q02: “சீனாவுக்கு வந்த முதல் ரெண்டு வெளிநாட்டுப் பயிர்கள்: ஒரு புல், ஒரு பழம். குதிரைக்காக ஒண்ணு; மதுவுக்காக ஒண்ணு.”)  
+MAP, drawn in code: film/maps.mjs, seed
+
+**185** `EP45_185_N52q06_m_nepal.jpg` [M] (N52 q06: “தேதி தெரிஞ்ச ஒண்ணு: பாலக் கீரை. கி.பி. 647-ல நேபாள அரசன் தாங் அரசவைக்கு அனுப்பின பரிசுகள்ல அது இருந்துச்சுன்னு தாங் ஆவணம் சொல்லுது.”)  
+MAP, drawn in code: film/maps.mjs, nepal
+
+
+## N53
+
+**186** `EP45_186_N53q03_m_peach.jpg` [M] (N53 q03: “அதனால ஆய்வாளர்களோட கணிப்பு: கி.மு. ரெண்டாம், முதலாம் நூற்றாண்டுல பட்டு வியாபாரத்தோட இது பாரசீகத்துக்குப் போச்சு; அங்க இருந்து ஆர்மீனியா, கிரேக்கம், ரோம். சீன எல்லையில இருந்து ரோம் வரைக்கும் ஏறக்குறைய இருநூறு வருஷம். இது ஆவணம் இல்ல; ரெண்டு மௌனத்துக்கு நடுவுல போட்ட கணக்கு.”)  
+MAP, drawn in code: film/maps.mjs, peach
+
+**187** `EP45_187_N53q05_m_cina.jpg` [M] (N53 q05: “பஞ்சாப்ல அவர் ஒரு ஊருக்குப் போறார். அதோட பேரு சீனபுக்தி. அங்க மக்கள் சொன்ன கதை: குஷாண அரசர் கனிஷ்கர் காலத்துல மஞ்சள் நதிக்கு மேற்க இருந்த சிற்றரசர்கள் அவருக்குப் பிணையா இளவரசர்களை அனுப்பினாங்க. குளிர் காலத்துல அவங்க தங்கின இடம் இது.”)  
+MAP, drawn in code: film/maps.mjs, cina
+
+
+## N54
+
+**188** `EP45_188_N54q03_m_sugar.jpg` [M] (N54 q03: “கி.பி. 647. தாங் பேரரசர் தைசோங் இந்தியாவோட மகத நாட்டுக்குத் தூதுவர்களை அனுப்பறார். வேலை: சர்க்கரை காய்ச்சற முறையைக் கத்துக்கிட்டு வரணும்.”)  
+MAP, drawn in code: film/maps.mjs, sugar
+
+**189** `EP45_189_N54q05_m_sugar2.jpg` [M] (N54 q05: “ஒரு துறவியோட வாழ்க்கை வரலாறு இன்னொரு விவரம் தருது: தூதுவர் போத் கயாவுல இருந்த மகாபோதி மடத்துல சர்க்கரை செய்யத் தெரிஞ்சவங்களைக் கேட்டார். ரெண்டு கைவினைஞர்களும் எட்டு துறவிகளும் சீனாவுக்குப் போனாங்க.”)  
+MAP, drawn in code: film/maps.mjs, sugar2
+
+
+## N55
+
+**190** `EP45_190_N55q05_m_cotton2.jpg` [M] (N55 q05: “அங்க இருந்து சீனாவோட நடுப்பகுதிக்கு எவ்வளவு தூரம்? ஒட்டகத்துக்குச் சில மாசம். பருத்திக்கு? ஏறக்குறைய எழுநூறு வருஷம். கி.பி. 1289-லதான் சீன அரசு பருத்திக்குன்னு தனி அலுவலகங்கள் வச்சு, அதை வரியா வாங்க ஆரம்பிச்சுது.”)  
+MAP, drawn in code: film/maps.mjs, cotton2
+
+**191** `EP45_191_N55q06_m_cotton3.jpg` [M] (N55 q06: “அதுவும் நல்ல ரகம் வந்தது பட்டுப் பாதையில இல்ல. தென்னிந்தியாவுல இருந்து தெற்குச் சீனா வழியா. ஹுவாங் தாவ்போங்கற ஒரு பெண் தெற்குத் தீவு ஒண்ணுல நூக்கற, நெய்ற முறையைக் கத்துக்கிட்டு வந்து ஷாங்காய் பக்கத்துல பரப்பினாங்கன்னு சொல்றாங்க.”)  
+MAP, drawn in code: film/maps.mjs, cotton3
+
+
+## N56
+
+**192** `EP45_192_N56q01_m_khotan6.jpg` [M] (N56 q01: “முதல் கதை கோட்டான்ல. சுவான்சாங் கேட்டது: கோட்டான் அரசன் கிழக்கு நாட்டு இளவரசி ஒருத்தியைப் பெண் கேட்டான். தூதுவன் அவகிட்ட சொன்னான்: எங்க நாட்டுல பட்டு இல்ல; உனக்கு உடுத்த வேணும்னா நீயே கொண்டு வா. அவ பட்டுப்புழு முட்டையையும் முசுக்கொட்டை விதையையும் தன் தலை அலங்காரத்துக்குள்ள ஒளிச்சு வச்சா. எல்லைக் காவலன் இளவரசியோட தலையைச் சோதிக்கத் துணியல.”)  
+MAP, drawn in code: film/maps.mjs, khotan6
+
+**193** `EP45_193_N56q04_m_serinda.jpg` [M] (N56 q04: “ரெண்டாவது கதை ரோமப் பேரரசுல. ஆறாம் நூற்றாண்டு வரலாற்றாசிரியர் ப்ரோகோபியஸ் எழுதறார்: இந்தியாவுல இருந்து வந்த சில துறவிகள் பேரரசர் ஜஸ்டினியன்கிட்ட வந்தாங்க. செரிந்தாங்கற நாட்டுல பல வருஷம் இருந்தோம்; முட்டையைக் கொண்டு வர்றோம்னு சொன்னாங்க. கொண்டு வந்தாங்க.”)  
+MAP, drawn in code: film/maps.mjs, serinda
+
+
+## N57
+
+**194** `EP45_194_N57q02_m_stir1.jpg` [M] (N57 q02: “மிகப் பழைய சான்று சீனாவுல. சாங்ஷா பக்கத்துக் கல்லறையில ஒரு சுடுமண் குதிரை பொம்மை; கி.பி. 302. இடது பக்கத்துல மட்டும் ஒரு சின்ன வளையம். சவாரிக்கு இல்ல; ஏறறதுக்கு. நான்ஜிங்ல கி.பி. 271-ஐச் சேர்ந்த இதே மாதிரி பொம்மை ஒண்ணு சமீபத்துல அறிவிக்கப்பட்டிருக்கு.”)  
+MAP, drawn in code: film/maps.mjs, stir1
+
+**195** `EP45_195_N57q03_m_stir1b.jpg` [M] (N57 q03: “கி.பி. 322: நான்ஜிங் பக்கத்துல ஒரு பொம்மை; ரெண்டு பக்கமும் வளையம். கி.பி. 415: வடகிழக்குச் சீனாவுல ஃபெங் சூஃபுங்கற பிரபுவோட கல்லறை. அங்க உண்மையான ஒரு ஜோடி: மரத்துல செஞ்சு, மேல முலாம் பூசின வெண்கலத் தகடு.”)  
+MAP, drawn in code: film/maps.mjs, stir1b
+
+**196** `EP45_196_N57q05_m_stir2.jpg` [M] (N57 q05: “ஹங்கேரியிலயும் சுத்தி இருக்கற நாடுகள்லயும் ஆரம்பகால அவார் கல்லறைகள்ல 111 இரும்பு அங்கவடிகள் கிடைச்சிருக்கு. பெரும்பாலானது ஏழாம் நூற்றாண்டு ஆரம்பம்.”)  
+MAP, drawn in code: film/maps.mjs, stir2
+
+
+## N58
+
+**197** `EP45_197_N58q04_m_glass2.jpg` [M] (N58 q04: “யுவேஜி நாட்டுல இருந்து வணிகர்கள் தலைநகருக்கு வந்தாங்க. கல்லை உருக்கி அஞ்சு நிறக் கண்ணாடி செய்யத் தெரியும்னு சொன்னாங்க. மலையில தோண்டி, தலைநகர்லயே உருக்கினாங்க. செஞ்சு முடிச்சப்போ அதோட ஒளி மேற்க இருந்து வர்ற கண்ணாடியை விட அதிகம்.”)  
+MAP, drawn in code: film/maps.mjs, glass2
+
+
+## N59
+
+**198** `EP45_198_N59q03_m_karez.jpg` [M] (N59 q03: “இந்த முறை பிறந்தது ஈரான்ல; அங்க அது ரெண்டாயிரத்தி ஐநூறு வருஷத்துக்கு மேல பழசு. அதனால ஒரு விளக்கம்: இது பட்டுப் பாதை வழியா பாரசீகத்துல இருந்து வந்துச்சு. இன்னொரு விளக்கம்: ஹான் காலத்துலயே சீனர்கள் இதைக் கொண்டு வந்தாங்க.”)  
+MAP, drawn in code: film/maps.mjs, karez
+
+
+## N60
+
+**199** `EP45_199_N60q03_m_six.jpg` [M] (N60 q03: “பீச்: சீனாவுல இருந்து ரோமுக்கு ஏறக்குறைய இருநூறு வருஷம். அங்கவடி: சீனாவுல இருந்து ரோமப் படைக்கு முன்னூறு வருஷம். பருத்தி: துர்ஃபான்ல இருந்து சீனாவோட நடுப்பகுதிக்கு எழுநூறு வருஷம். இதை யாரும் கேக்கல; யாரும் அனுப்பல.”)  
+MAP, drawn in code: film/maps.mjs, six
+
+**200** `EP45_200_N60q07_m_mongol0.jpg` [M] (N60 q07: “பதிமூணாம் நூற்றாண்டுல அது ஒரே ஒரு தடவை மாறுச்சு. ஒரே ஆட்சி; கொரியாவுல இருந்து கருங்கடல் வரைக்கும். அப்போ எல்லாமே வேகமா போச்சு. வேண்டாததும். ஏழாவது சுமை: ஒரு பேரரசும் ஒரு நோயும்.”)  
+MAP, drawn in code: film/maps.mjs, mongol0
