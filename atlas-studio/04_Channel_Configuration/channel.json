@@ -3,17 +3,30 @@
   "configured": "2026-12-16",
   "language": "en",
   "narration": {
-    "voiceId": null,
-    "note": "pending audition — English storytelling voice to be selected by the owner",
-    "wordsPerMinute": [140, 155],
+    "voiceId": "voice-00",
+    "note": "PROVISIONAL: the audition was skipped, so voice-00 was auto-assigned (not the owner's pick). Re-audition on request (add_voice with a fresh index); a different voice can still become the channel voice.",
+    "wordsPerMinute": [
+      140,
+      155
+    ],
     "recordingsPerTurn": 10
   },
   "defaultDuration": "15+",
-  "durationBuckets": ["5+", "15+", "35+", "65+"],
+  "durationBuckets": [
+    "5+",
+    "15+",
+    "35+",
+    "65+"
+  ],
   "visualIdentity": {
     "mode": "adaptive",
     "policy": "The look is chosen per episode by subject, era and mood — whatever serves the story best. The choice and its reason are written into the episode's decision log before generation.",
-    "kits": ["archive-ink", "lantern-ember", "museum-modern", "dusk-cartography"],
+    "kits": [
+      "archive-ink",
+      "lantern-ember",
+      "museum-modern",
+      "dusk-cartography"
+    ],
     "kitPath": "atlas-studio/profiles/looks/",
     "rotationRule": "Do not use the same kit three episodes in a row; the series log tracks it (anti-template, per the monetization brief)."
   },

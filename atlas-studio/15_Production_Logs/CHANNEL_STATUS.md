@@ -25,3 +25,9 @@ recorded here and in `channel.json` when chosen.
 Production has NOT started. The next documentary begins when the owner gives a topic (or says
 "Let's move on to the next", which triggers the two questions: topic with 4 suggestions, and
 duration).
+
+## Voice — provisional
+
+The English narration audition was skipped, so the system auto-assigned `voice-00`. It is NOT
+the owner's choice; it is a placeholder that can audition again (or be replaced by a fresh
+battle) before the first recording. Nothing has been recorded with it.
