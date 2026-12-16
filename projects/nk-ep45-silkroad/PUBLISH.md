@@ -3,8 +3,9 @@
 **பட்டுப் பாதை · உண்மையில பயணம் செஞ்சது என்ன? · ஒரு வரைபடம் · எட்டு சுமைகள்** (The Silk Road · what really travelled? ·
 one map · eight loads) · நிலவன் கதைகள் · 1920×1080, 30 fps · planned 2 h 2 min
 
-> **State (15 Dec 2026): NOT READY TO PUBLISH. Part 1 of 8 is being made. This sheet is a draft and is filled part by
-> part.** Where the work stands: `STATUS.md`.
+> **State (16 Dec 2026): NOT READY TO PUBLISH. Parts 1–5 of 8 are made as part films; the voice of N60–N80, twenty
+> pictures and the joined film are not made. This sheet is a draft and is filled part by part.** Where the work stands:
+> `STATUS.md`.
 
 Topic as given: "The Real Impact of the Silk Road | Extra Long Historical Documentary", "120+ Minutes".
 The form and the plan of the eight parts: `OUTLINE.md`. Facts and doubts: `FACT_SHEET.md`. Sources and how each was
@@ -12,8 +13,22 @@ read: `RESEARCH_NOTES.md`. The narration so far: `SCRIPT_TA.md`. Pictures: `SHOT
 
 ## 1. The film file
 
-Not made yet. Planned: eight part files and one joined film on Drive, folder `EP45_SilkRoad`
-(https://drive.google.com/drive/folders/1bknrBbCfMIFB7tTX2FmR3XVWNOR5jqE4).
+**The one film to publish is not made yet.** It will be `EP45_SilkRoad_FULL_1080p.mp4` (`bash tools/join.sh full`), made
+when all 80 clips, the title and the end card are rendered. Do not publish the part files as the film: they are steps
+of the work, without the end card, and nobody has watched one of them running.
+
+Part files so far, on Drive, folder `EP45_SilkRoad`
+(https://drive.google.com/drive/folders/1bknrBbCfMIFB7tTX2FmR3XVWNOR5jqE4); 1920×1080, 30 fps, H.264, AAC 192k:
+
+| Part | File | Length | Loudness | Link |
+|---|---|---|---|---|
+| 1 the name | `EP45_SilkRoad_part1.mp4` | 16 min 19 s | −14.9 LUFS | https://drive.google.com/file/d/1i_Go9nW_kHsyaHNG2KuUhPSkcr7EeW1K/view |
+| 2 the merchants | `EP45_SilkRoad_part2.mp4` | 16 min 35 s | −14.7 LUFS | https://drive.google.com/file/d/1iAoaHTkxOg68Uavcxv0xaHD0aAp_EjcO/view |
+| 3 one religion | `EP45_SilkRoad_part3.mp4` | 16 min 21 s | −14.8 LUFS | https://drive.google.com/file/d/13AcuHeBIt6zw3l7djQiYY8UNVsWcjqrN/view |
+| 4 many beliefs | `EP45_SilkRoad_part4.mp4` | 16 min 36 s | −14.9 LUFS | https://drive.google.com/file/d/1mgwtYSUdjPv5nyNnPGzRtrkXojIbE1md/view |
+| 5 paper and numbers | `EP45_SilkRoad_part5.mp4` | 16 min 50 s | −14.9 LUFS | https://drive.google.com/file/d/1RI1u5vAlhQWrrS-MoB9UvRCv77f6Xxwo/view |
+
+Parts 6–8: not made (`STATUS.md`).
 
 ## 2. Upload settings
 

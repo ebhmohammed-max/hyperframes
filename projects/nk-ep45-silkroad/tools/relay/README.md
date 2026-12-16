@@ -46,3 +46,9 @@ the rest in 11 s; no 429. Function slug `ep45-relay3`, deleted afterwards; branc
 EP45 part 4 (606 MB, seven pieces, two pushes of four and three, two `execute_query` calls, 16 Dec 2026): 571 MB in the
 first call, the rest in 2 s; no 429. The first push took 150 s (two renders were running). Function slug `ep45-relay4`,
 deleted afterwards; branch reset to the commit before the pieces.
+
+EP45 part 5 (598 MB, seven pieces, two pushes of four and three, two `execute_query` calls, 16 Dec 2026): 474 MB in the
+first call, the rest in 7 s; no 429. The two pushes took 170 s together (two renders were running). Function slug
+`ep45-relay5`, deleted afterwards; branch reset to the commit before the pieces. `STATUS.md` and `PUBLISH.md` were not
+committed at that moment: they were copied aside before the reset and put back after it (a `git reset --hard` drops
+every change that is not committed).
