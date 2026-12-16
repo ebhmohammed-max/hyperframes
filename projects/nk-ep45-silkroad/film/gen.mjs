@@ -86,6 +86,7 @@ const MMOVES = [{ o: "50% 44%", a: [1.0, 0, 0], b: [1.06, 0, 0] }, { o: "50% 44%
 const WMOVES = [{ o: "50% 42.4%", a: [1.0, 0, 0], b: [1.04, 0, 0] }, { o: "50% 42.4%", a: [1.04, 0, 0], b: [1.0, 0, 0] }]; // centre of the mat box (tools/mat.py)
 /** Credit line of a reproduction (look W): what it is, who published it, when (the shot row, or shots/credits.json). */
 const CREDITS = existsSync(join(ROOT, "shots/credits.json")) ? JSON.parse(readFileSync(join(ROOT, "shots/credits.json"), "utf8")) : {};
+const CARDQ = existsSync(join(ROOT, "tools/statwidth.json")) ? JSON.parse(readFileSync(join(ROOT, "tools/statwidth.json"), "utf8")).cardq || {} : {}; // real widths of the load-card questions at 64 px
 const credit = (w0, n) => ({ not: false, t: (CREDITS[n] || w0 || "").trim() });
 const pad3 = (n) => String(n).padStart(3, "0");
 const plateOf = (name) => { const s_ = SHOTS.find((x) => x.name === name); if (!s_) throw new Error("no shot named " + name); return pad3(s_.n); };
@@ -189,7 +190,7 @@ export function build(cid, opt = {}) {
   let cardCss = "", cardHtml = "", cardJs = "";
   if (hasCard) {
     const no = Number(clip.sec), tl_ = [...clip.title.replace(/[\u0BBE-\u0BCD\u0BD7]/g, "")].length, ql = [...clip.stamp.replace(/[\u0BBE-\u0BCD\u0BD7]/g, "")].length;
-    const tfs = Math.min(190, Math.floor(1500 / (1.16 * tl_))) /* the bold serif takes about 1.14 em a letter: at 0.78 the names of loads 4 and 5 ran off both edges */, qfs = Math.min(64, Math.floor(1640 / (0.62 * ql)));
+    const tfs = Math.min(190, Math.floor(1500 / (1.16 * tl_))) /* the bold serif takes about 1.14 em a letter: at 0.78 the names of loads 4 and 5 ran off both edges */, qw = CARDQ[clip.stamp] /* measured at 64 px by tools/statwidth.mjs */, qfs = qw ? Math.min(64, Math.floor((64 * 1640) / qw)) : Math.min(64, Math.floor(1640 / (0.74 * ql))); // 0.62 em a letter was too little: the question of load 7 (N61) ran off both edges
     const first = SHOTS.find((x) => x.name === "m_blank" && existsSync(join(ROOT, "out/img", pad3(x.n) + ".jpg")));
     const BG = first ? cardBg(pad3(first.n), CARD) : { css: "", html: "", js: "" };
     const bales = Array.from({ length: NCH }, (_, k) => `<div id="k-b${k + 1}" class="k-b${k + 1 < no ? " done" : k + 1 === no ? " now" : ""}">${k + 1}</div>`).join("");

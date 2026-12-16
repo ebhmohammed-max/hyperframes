@@ -79,6 +79,9 @@ To be written when the film is joined (chapter times come from `tools/chapters.p
 10. **The honey and the coins** (N11): the coins in the generated picture look modern.
 11. **Xuanzang's Kanchipuram** (N27): the script said "hundreds of monasteries"; his text says about a hundred. Corrected
     on 15 Dec before the clip was recorded.
+12. **Faults seen in the delivered part 2 film, not mended yet** (16 Dec): the question on the load card (N11, the first
+   six seconds of the part) reaches both edges of the frame; a number card hides a town name for a few seconds in N13
+   line 7, N14 line 4 and N17 line 7. Four clips to render again, then a new join and upload (`STATUS.md`, items 3c-bis, 3c-ter).
 
 ## 6. Open doubts of part 3 (one religion, N21–N30)
 
