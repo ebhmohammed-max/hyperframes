@@ -227,3 +227,17 @@ N68|6|m_caffa2|M|caffa2
 N68|7|m_plaguesea|M|plaguesea
 N69|1|m_spread|M|spread
 N69|6|m_kj2|M|kj2
+N71|4|m_opensea|M|opensea
+N72|2|m_egy1|M|egy1
+N72|2|m_egy2|M|egy2
+N72|2|m_egy3|M|egy3
+N73|1|m_sherd1|M|sherd1
+N73|3|m_sherd2|M|sherd2
+N73|4|m_sherd3|M|sherd3
+N73|6|m_sherd4|M|sherd4
+N73|7|m_sherd5|M|sherd5
+N74|0|m_ports0|M|ports0
+N74|1|m_arika|M|arika
+N74|3|m_pattanam|M|pattanam
+N75|1|m_takuapa|M|takuapa
+N75|5|m_barus|M|barus

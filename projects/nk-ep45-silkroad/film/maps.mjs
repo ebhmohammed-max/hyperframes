@@ -41,6 +41,9 @@ export const T = {
   otrar: [68.3, 42.85, "ஒத்ரார்"], herat: [62.2, 34.35, "ஹெராத்"], karakorum: [102.8, 47.2, "காரகோரம்"], beshbaliq: [89.2, 44.1, "பெஷ்பாலிக்"], tana: [39.4, 47.2, "தானா"],
   beijing: [116.4, 39.9, "பெய்ஜிங்"], karajigach: [74.9, 42.8, "காரா-ஜிகாச்"], caffa: [35.38, 45.03, "கஃபா"], messina: [15.55, 38.19, "மெஸ்ஸினா"], marseille: [5.37, 43.3, "மார்செய்"],
   paris: [2.35, 48.86, "பாரிஸ்"], naples: [14.25, 40.85, "நேபிள்ஸ்"], genoa: [8.93, 44.41, "ஜெனோவா"], bordeaux: [-0.58, 44.84, "போர்தோ"], maragha: [46.2, 37.4, ""],
+  // part 8 (the sea)
+  coptos: [32.8, 26.0, ""], quseir: [34.28, 26.1, "குசேர் அல்-கதீம்"], khorrori: [54.43, 17.04, "கோர் ரோரி"], khuanlukpat: [99.1, 7.9, "குவான் லுக் பாட்"],
+  arikamedu: [79.86, 11.9, "அரிக்கமேடு"], pattanam: [76.21, 10.16, "பட்டணம்"], takuapa: [98.35, 8.87, "தக்குவாபா"], barus: [98.4, 2.0, "பாரூஸ்"], nagai: [79.85, 10.77, ""],
   alexandria: [29.9, 31.2, ""], berenike: [35.47, 23.91, ""], ocelis: [43.4, 12.7, ""], ganges: [88.3, 22.2, ""], rinan: [107.6, 16.6, ""], kanyakumari: [77.54, 8.08, ""],
 };
 // routes: lists of town keys or [lon, lat] way points
@@ -122,6 +125,9 @@ export const R = {
   sauma1: ["beijing", [110, 39.8], [106, 38.5], "wuwei", "zhangye", "dunhuang", "miran", "niya", "khotan", "kashgar", [73.6, 39.9], "samarkand", "merv", "nishapur", "rayy", "maragha"],
   sauma2: ["maragha", [39.7, 41.0], [34, 42.3], "constantinople", [26.2, 40.0], [24.5, 37.5], [21.5, 36.3], [17, 37.6], [15.6, 38.1], "naples", "rome", "genoa", [5.5, 46.5], "paris", "bordeaux"],
   plagueL: ["karajigach", [71.4, 42.9], "otrar", [59.15, 42.3], [51.9, 47.1], [48.0, 46.35], "tana"],
+  // part 8: up the Red Sea to a port, by camel to the Nile at Coptos, down the river to Alexandria (Muziris papyrus); the Bay of Bengal crossing
+  redin: ["ocelis", [41.6, 15.2], [38.6, 19.5], "berenike"], desert: ["berenike", [34.2, 25.0], "coptos"],
+  nile: ["coptos", [32.2, 26.3], [31.2, 27.2], [30.8, 28.6], [31.2, 30.0], [30.6, 30.9], "alexandria"], bay: ["nagai", [84, 9.5], [90, 8.5], [95, 8.6], "takuapa"],
   plagueS: ["tana", [37.2, 46.0], [36.6, 45.2], "caffa", [33, 43.6], [29.4, 41.4], "constantinople", [26.2, 40.0], [24.5, 37.5], [21.5, 36.3], [17, 37.2], "messina"],
 };
 // deserts [lon, lat, rx°, ry°, turn°], ranges (lists of [lon, lat]), lakes [lon, lat, rx°, ry°]
@@ -419,5 +425,20 @@ export const MAPS = {
   plaguesea: { win: [0, 52, 42], routes: [["plagueS", "red", { arrow: 1 }]], towns: [["tana", "r"], ["messina", "l", { big: 1 }]] },
   spread: { win: [-30, 60, 50], marks: [["fire", 15.55, 38.19, 30], ["fire", 5.37, 43.3, 40], ["fire", -2.45, 50.6, 40], ["fire", 5.3, 60.4, 40], ["fire", 31.3, 58.5, 40]] },
   kj2: { win: [0, 90, 42], routes: [["plagueL", "dash"], ["plagueS", "red", { arrow: 1 }]], towns: [["karajigach", "t", { big: 1 }], ["messina", "b", { big: 1 }]] },
+  // ---- part 8: the sea (N71–N75) ----
+  opensea: { win: [34, 94, 14], routes: [["monsoon", "sea", { arrow: 1 }]], towns: [["muziris", "r", { big: 1 }]], words: [["அரேபியா", 47, 21.5, 40, "rgba(243,234,210,0.6)", 0.3]] },
+  egy1: { win: [17, 51, 27.6], routes: [["redin", "sea", { arrow: 1 }]] },
+  egy2: { win: [17, 51, 27.6], routes: [["redin", "sealo"], ["nile", "lo"], ["desert", "hi", { arrow: 1 }]], words: [["நைல்", 29.4, 28.0, 30, "rgba(243,234,210,0.6)", 0.3]] },
+  egy3: { win: [17, 51, 27.6], routes: [["redin", "sealo"], ["desert", "lo"], ["nile", "hi", { arrow: 1 }]], towns: [["alexandria", "r", { big: 1, name: "அலெக்சாண்ட்ரியா" }]], words: [["நைல்", 29.4, 28.0, 30, "rgba(243,234,210,0.6)", 0.3]] },
+  sherd1: { win: [17, 51, 27.6], towns: [["quseir", "l", { big: 1 }]], words: [["எகிப்து", 26.5, 28.6, 44, "rgba(243,234,210,0.6)", 0.3]] },
+  sherd2: { win: [17, 51, 27.6], towns: [["quseir", "l"], ["berenike", "l", { big: 1, name: "பெரெனிகே" }]], words: [["எகிப்து", 26.5, 28.6, 44, "rgba(243,234,210,0.6)", 0.3]] },
+  sherd3: { win: [26, 86, 17.5], towns: [["khorrori", "r", { big: 1 }], ["muziris", "r"]], marks: [["ring", 34.28, 26.1, 14], ["ring", 35.47, 23.91, 14]], words: [["ஓமன்", 56.5, 21.5, 38, "rgba(243,234,210,0.6)", 0.3]] },
+  sherd4: { win: [66, 126, 9], towns: [["khuanlukpat", "r", { big: 1 }], ["muziris", "l"]], words: [["தாய்லாந்து", 101.3, 15.8, 38, "rgba(243,234,210,0.6)", 0.3]] },
+  sherd5: { win: [14, 126, 20], towns: [["muziris", "b", { big: 1, name: "தமிழகம்" }]], marks: [["ring", 34.28, 26.1, 12], ["ring", 35.47, 23.91, 12], ["ring", 54.43, 17.04, 12], ["ring", 99.1, 7.9, 12]], words: [["எகிப்து", 29, 27.5, 36, "rgba(243,234,210,0.6)", 0.3], ["தாய்லாந்து", 101.5, 16.5, 36, "rgba(243,234,210,0.6)", 0.3]] },
+  ports0: { win: [70.5, 85.5, 11.4], cy: 440, marks: [["ring", 79.86, 11.9, 22], ["ring", 76.21, 10.16, 22]] },
+  arika: { win: [70.5, 85.5, 11.4], cy: 440, towns: [["arikamedu", "r", { big: 1 }]], marks: [["ring", 76.21, 10.16, 18]] },
+  pattanam: { win: [70.5, 85.5, 11.4], cy: 440, towns: [["pattanam", "l", { big: 1 }], ["arikamedu", "r"]] },
+  takuapa: { win: [66, 126, 7], routes: [["bay", "dash", { arrow: 1 }]], towns: [["takuapa", "r", { big: 1 }]], words: [["தாய்லாந்து", 101.3, 14.4, 38, "rgba(243,234,210,0.6)", 0.3]] },
+  barus: { win: [66, 126, 7], towns: [["takuapa", "r"], ["barus", "r", { big: 1 }]] },
 };
 for (const [k, v] of Object.entries(MAPS)) v._name = k;

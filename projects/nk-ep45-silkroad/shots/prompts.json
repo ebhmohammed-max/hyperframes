@@ -2294,5 +2294,159 @@
   "file": "EP45_216_N69q06_m_kj2.jpg",
   "map": "kj2",
   "prompt": "MAP, drawn in code: film/maps.mjs, kj2"
+ },
+ {
+  "n": 217,
+  "clip": "N71",
+  "q": 4,
+  "k": 0,
+  "name": "m_opensea",
+  "look": "M",
+  "file": "EP45_217_N71q04_m_opensea.jpg",
+  "map": "opensea",
+  "prompt": "MAP, drawn in code: film/maps.mjs, opensea"
+ },
+ {
+  "n": 218,
+  "clip": "N72",
+  "q": 2,
+  "k": 0,
+  "name": "m_egy1",
+  "look": "M",
+  "file": "EP45_218_N72q02_m_egy1.jpg",
+  "map": "egy1",
+  "prompt": "MAP, drawn in code: film/maps.mjs, egy1"
+ },
+ {
+  "n": 219,
+  "clip": "N72",
+  "q": 2,
+  "k": 1,
+  "name": "m_egy2",
+  "look": "M",
+  "file": "EP45_219_N72q02_m_egy2.jpg",
+  "map": "egy2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, egy2"
+ },
+ {
+  "n": 220,
+  "clip": "N72",
+  "q": 2,
+  "k": 2,
+  "name": "m_egy3",
+  "look": "M",
+  "file": "EP45_220_N72q02_m_egy3.jpg",
+  "map": "egy3",
+  "prompt": "MAP, drawn in code: film/maps.mjs, egy3"
+ },
+ {
+  "n": 221,
+  "clip": "N73",
+  "q": 1,
+  "k": 1,
+  "name": "m_sherd1",
+  "look": "M",
+  "file": "EP45_221_N73q01_m_sherd1.jpg",
+  "map": "sherd1",
+  "prompt": "MAP, drawn in code: film/maps.mjs, sherd1"
+ },
+ {
+  "n": 222,
+  "clip": "N73",
+  "q": 3,
+  "k": 0,
+  "name": "m_sherd2",
+  "look": "M",
+  "file": "EP45_222_N73q03_m_sherd2.jpg",
+  "map": "sherd2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, sherd2"
+ },
+ {
+  "n": 223,
+  "clip": "N73",
+  "q": 4,
+  "k": 0,
+  "name": "m_sherd3",
+  "look": "M",
+  "file": "EP45_223_N73q04_m_sherd3.jpg",
+  "map": "sherd3",
+  "prompt": "MAP, drawn in code: film/maps.mjs, sherd3"
+ },
+ {
+  "n": 224,
+  "clip": "N73",
+  "q": 6,
+  "k": 0,
+  "name": "m_sherd4",
+  "look": "M",
+  "file": "EP45_224_N73q06_m_sherd4.jpg",
+  "map": "sherd4",
+  "prompt": "MAP, drawn in code: film/maps.mjs, sherd4"
+ },
+ {
+  "n": 225,
+  "clip": "N73",
+  "q": 7,
+  "k": 0,
+  "name": "m_sherd5",
+  "look": "M",
+  "file": "EP45_225_N73q07_m_sherd5.jpg",
+  "map": "sherd5",
+  "prompt": "MAP, drawn in code: film/maps.mjs, sherd5"
+ },
+ {
+  "n": 226,
+  "clip": "N74",
+  "q": 0,
+  "k": 0,
+  "name": "m_ports0",
+  "look": "M",
+  "file": "EP45_226_N74q00_m_ports0.jpg",
+  "map": "ports0",
+  "prompt": "MAP, drawn in code: film/maps.mjs, ports0"
+ },
+ {
+  "n": 227,
+  "clip": "N74",
+  "q": 1,
+  "k": 1,
+  "name": "m_arika",
+  "look": "M",
+  "file": "EP45_227_N74q01_m_arika.jpg",
+  "map": "arika",
+  "prompt": "MAP, drawn in code: film/maps.mjs, arika"
+ },
+ {
+  "n": 228,
+  "clip": "N74",
+  "q": 3,
+  "k": 0,
+  "name": "m_pattanam",
+  "look": "M",
+  "file": "EP45_228_N74q03_m_pattanam.jpg",
+  "map": "pattanam",
+  "prompt": "MAP, drawn in code: film/maps.mjs, pattanam"
+ },
+ {
+  "n": 229,
+  "clip": "N75",
+  "q": 1,
+  "k": 1,
+  "name": "m_takuapa",
+  "look": "M",
+  "file": "EP45_229_N75q01_m_takuapa.jpg",
+  "map": "takuapa",
+  "prompt": "MAP, drawn in code: film/maps.mjs, takuapa"
+ },
+ {
+  "n": 230,
+  "clip": "N75",
+  "q": 5,
+  "k": 0,
+  "name": "m_barus",
+  "look": "M",
+  "file": "EP45_230_N75q05_m_barus.jpg",
+  "map": "barus",
+  "prompt": "MAP, drawn in code: film/maps.mjs, barus"
  }
 ]
