@@ -15,3 +15,9 @@ Q+C question + comments request · REF reflection · FACT plain fact that answer
 | EP | Subject | Form | Kit | Words | Opening | Closing |
 | --- | --- | --- | --- | --- | --- | --- |
 | 001 | The Antikythera Mechanism | discovery→decoding investigation (evidence unlocks, two eras interleaved) | dusk-cartography | 2,371 | MOMENT | OPEN |
+
+## EP002 — locked 16 Dec 2026
+
+- Owner pick: **Voynich Manuscript, 15+ min** ("The Book No One Can Read"). archive-ink kit; voice-00.
+- Opening/closing: must NOT repeat EP001's MOMENT open or OPEN close. Plan: OBJECT-led open, QUESTION/CIRCLE close.
+- Research complete same day (6 searches): genuine 15th-c book (C14 1404–1438), entropy trap kills substitution ciphers, 400-year failure history from Marci 1640 to 2026 preprints. Core emotional spine: "the best codebreakers of three centuries, and the book gives them nothing."
