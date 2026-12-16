@@ -5,7 +5,7 @@ the Silk Road | Extra Long Historical Documentary", "120+ Minutes".
 Form, types, the plan of the eight parts: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Line by line and doubts:
 `FACT_SHEET.md`. Pictures: `SHOTLIST.md`. Before publishing: `PUBLISH.md`.
 
-## Where it stands (16 Dec 2026, about 10:10 UTC, seventh turn): IN PROGRESS — the film is NOT finished
+## Where it stands (16 Dec 2026, about 11:25 UTC, end of the seventh turn): IN PROGRESS — the film is NOT finished
 
 | Part | Clips | Script | Fact sheet | Narration | Pictures | Composed | Rendered | On Drive |
 |---|---|---|---|---|---|---|---|---|
