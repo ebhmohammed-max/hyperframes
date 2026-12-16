@@ -330,7 +330,7 @@ export const MAPS = {
   khotan2: { win: [70, 99.5, 39.8], routes: [["north", "lo"], ["south", "lo"], ["hexi", "lo"], ["kara", "white", { arrow: 1 }]], towns: [["kashgar", "t", { big: 1 }], ["khotan", "b", { big: 1 }]] },
   // part 5 (N41-N50)
   word: { win: [28, 122, 31], routes: [["wordR", "hi", { arrow: 1 }]], towns: [["samarkand", "l", { big: 1 }]], words: [["பாரசீகம்", 53, 32, 44, MP.ink, 0.28]] },
-  word2: { win: [28, 122, 31], routes: [["paper1", "hi"], ["wordR", "hi", { arrow: 1 }]], towns: [["samarkand", "l", { big: 1 }]], words: [["பாரசீகம்", 53, 32, 44, MP.ink, 0.28], ["சீனா", 108, 30, 44, MP.ink, 0.28]] },
+  word2: { win: [6, 122, 31], routes: [["paper1", "hi"], ["wordR", "hi", { arrow: 1 }]], towns: [["samarkand", "l", { big: 1 }]], words: [["பாரசீகம்", 53, 32, 44, MP.ink, 0.28], ["சீனா", 108, 30, 44, MP.ink, 0.28]] },
   fangmatan: { win: [88, 124, 35.5], routes: [["hexi", "lo"]], towns: [["fangmatan", "b", { big: 1 }], ["changan", "r"]] },
   xuanquan: { win: [84, 112, 39.5], routes: [["hexi", "lo"], ["north", "lo"], ["south", "lo"]], towns: [["xuanquan", "t", { big: 1 }], ["dunhuang", "b"]] },
   loulan: { win: [70, 99.5, 39.8], routes: [["north", "lo"], ["south", "lo"], ["hexi", "lo"]], towns: [["loulan", "t", { big: 1 }], ["dunhuang", "b"]] },
@@ -348,7 +348,7 @@ export const MAPS = {
   numwest: { win: [28, 92, 29], routes: [["num1", "dash", { arrow: 1 }]], towns: [["baghdad", "t", { big: 1 }]] },
   khwarazm: { win: [35, 85, 38], towns: [["khwarazm", "t", { big: 1 }], ["baghdad", "b"]] },
   pisa: { win: [-12, 50, 38], routes: [["num2", "lo"]], towns: [["pisa", "t", { big: 1 }], ["bejaia", "b", { big: 1 }]] },
-  numsum: { win: [-12, 100, 33], routes: [["num1", "dash"], ["num2", "hi", { arrow: 1 }]], towns: [["baghdad", "t"], ["pisa", "t", { big: 1 }]] },
+  numsum: { win: [-24, 100, 33], routes: [["num1", "dash"], ["num2", "hi", { arrow: 1 }]], towns: [["baghdad", "t"], ["pisa", "t", { big: 1 }]] },
   florence: { win: [-12, 50, 42], towns: [["florence", "t", { big: 1 }]] },
   damascus: { win: [12, 70, 36], towns: [["damascus", "b", { big: 1 }]] },
   two5: { win: [-20, 125, 34], routes: [["paper1", "white"], ["paper2", "white"], ["paper3", "white"], ["paper4", "white", { arrow: 1 }], ["num1", "hi"], ["num2", "hi", { arrow: 1 }], ["numE", "dash", { arrow: 1 }]] },

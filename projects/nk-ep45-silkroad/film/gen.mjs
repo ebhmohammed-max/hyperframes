@@ -189,7 +189,7 @@ export function build(cid, opt = {}) {
   let cardCss = "", cardHtml = "", cardJs = "";
   if (hasCard) {
     const no = Number(clip.sec), tl_ = [...clip.title.replace(/[\u0BBE-\u0BCD\u0BD7]/g, "")].length, ql = [...clip.stamp.replace(/[\u0BBE-\u0BCD\u0BD7]/g, "")].length;
-    const tfs = Math.min(190, Math.floor(1500 / (0.78 * tl_))), qfs = Math.min(64, Math.floor(1640 / (0.62 * ql)));
+    const tfs = Math.min(190, Math.floor(1500 / (1.16 * tl_))) /* the bold serif takes about 1.14 em a letter: at 0.78 the names of loads 4 and 5 ran off both edges */, qfs = Math.min(64, Math.floor(1640 / (0.62 * ql)));
     const first = SHOTS.find((x) => x.name === "m_blank" && existsSync(join(ROOT, "out/img", pad3(x.n) + ".jpg")));
     const BG = first ? cardBg(pad3(first.n), CARD) : { css: "", html: "", js: "" };
     const bales = Array.from({ length: NCH }, (_, k) => `<div id="k-b${k + 1}" class="k-b${k + 1 < no ? " done" : k + 1 === no ? " now" : ""}">${k + 1}</div>`).join("");
