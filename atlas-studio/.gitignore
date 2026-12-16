@@ -1,0 +1,10 @@
+# heavy and per-episode artifacts stay out of git (Drive is the durable store)
+11_Rendered_Videos/*
+12_Quality_Control/sheets/
+13_Final_Exports/*
+**/out/
+**/renders/
+*.mp4
+*.mov
+*.wav
+!**/.gitkeep
