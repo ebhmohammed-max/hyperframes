@@ -321,7 +321,7 @@ export const MAPS = {
   uyghur: { win: [72, 134, 41.0], routes: [["hexi", "lo"], ["bogu", "white", { arrow: 1 }]], towns: [["luoyang", "r", { big: 1 }], ["karabalgasun", "r", { big: 1 }]] },
   uymove: { win: [80, 120, 43.5], routes: [["bogu", "lo"], ["north", "lo"], ["hexi", "lo"], ["uymove", "hi", { arrow: 1 }]], towns: [["karabalgasun", "r"], ["turfan", "b", { big: 1 }]] },
   fujian: { win: [90, 134, 29.8], routes: [["hexi", "lo"]], towns: [["changan", "t"], ["quanzhou", "l", { big: 1 }]], marks: [["ring", 118.6, 24.9, 50]] },
-  alopen: { win: [36, 118, 36.5], routes: [["maniE", "hi", { arrow: 1 }]], towns: [["changan", "t", { big: 1 }]], words: [["தாச்சின் ?", 45.5, 38.2, 40, MP.ink, 0.2]] },
+  alopen: { win: [14, 124, 36.5], routes: [["maniE", "hi", { arrow: 1 }]], towns: [["changan", "t", { big: 1 }]], words: [["தாச்சின் ?", 38.5, 35.2, 40, MP.ink, 0.2]] },
   book: { win: [56, 96, 40.3], routes: [["book", "hi", { arrow: 1 }]], towns: [["merv", "b", { big: 1 }], ["turfan", "b", { big: 1 }]] },
   dandan: { win: [70, 99.5, 39.8], routes: [["north", "lo"], ["south", "lo"], ["hexi", "lo"]], towns: [["khotan", "b"], ["dandan", "t", { big: 1 }]], marks: [["ring", 81.07, 37.77, 44]], words: [["தக்லமக்கான்", 84.6, 39.4, 40, MP.dim, 0.3]] },
   dandan2: { win: [70, 99.5, 39.8], routes: [["north", "lo"], ["south", "lo"], ["hexi", "lo"]], towns: [["khotan", "b"], ["dandan", "t"], ["kashgar", "t", { big: 1 }]], marks: [["fire", 75.99, 39.47, 40]] },
