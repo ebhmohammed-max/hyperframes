@@ -31,6 +31,12 @@ import { r, esc, sfx, FONTS } from "../kit/gen/lib.mjs";
 import { road, tw, MX, WX0, HALF } from "./road.mjs";
 import { worldPlate, WORLD_CSS } from "./world.mjs";
 import { seatPlate, bridgePlate, clockPlate, SEAT_CSS } from "./seat.mjs";
+import { readFileSync, existsSync } from "node:fs";
+// Real widths in px of the number-card values (at 108 px) and of the chips (at 66 px), measured in the browser by tools/statwidth.mjs
+// (16 Dec 2026: the rough letter counts let the cards of N60 line 1 and N65 line 2 run off the right edge). Run that tool after any
+// change of a card or a chip in script/fx_table.mjs; a text that is not in the file falls back on the rough count.
+const WPATH = new URL("../tools/statwidth.json", import.meta.url), WREAL = existsSync(WPATH) ? JSON.parse(readFileSync(WPATH, "utf8")) : { stat: {}, chip: {} };
+const STAT_MAX = 1702; // widest value of a number card: 64 + 8 + 30 px before it, 40 px after it, right edge inside 1,844 px
 
 export const K = { ink: "#f3ead2", dim: "rgba(243,234,210,0.62)", mint: "#f0a93b", blue: "#5ec4c9", red: "#e0614a", deep: "#0a0d12" }; // lamp-lit paper white, saffron silk (the accent), sea-lane teal, cinnabar red, night
 export const FULL = () => false; // no graphic of this film takes the pictures away from a line: they run on, darkened, under a plate
@@ -238,7 +244,8 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
         const VW = { "\u0BBE": 0.5, "\u0BC6": 0.7, "\u0BC7": 0.7, "\u0BC8": 0.7, "\u0BCA": 1.2, "\u0BCB": 1.2, "\u0BCC": 1.5 };
         const CU = (t) => [...t].reduce((a, c) => a + (c === " " ? 0.45 : VW[c] ?? (/\p{M}/u.test(c) ? 0 : 1)), 0), CW = [], TC_ = [];
         p.w.forEach((t, k) => {
-          if (CU(t) <= 22.5 || !t.includes(" ")) { CW.push(t); TC_.push(TC0[k]); return; }
+          const wide = WREAL.chip?.[t] != null ? WREAL.chip[t] > 1462 : CU(t) > 22.5; // 1,462 px: the text room of a chip that may be 1,540 px wide
+          if (!wide || !t.includes(" ")) { CW.push(t); TC_.push(TC0[k]); return; }
           const ws = t.split(" "); let best = 1, bd = 1e9;
           for (let i = 1; i < ws.length; i++) { const d = Math.abs(CU(ws.slice(0, i).join(" ")) - CU(ws.slice(i).join(" "))); if (d < bd) { bd = d; best = i; } }
           CW.push(ws.slice(0, best).join(" "), ws.slice(best).join(" ")); TC_.push(TC0[k], TC0[k] + 0.25);
@@ -312,9 +319,11 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
       const s1 = Math.min(si + 1 < STATS.length ? U(w, STATS[si + 1][3]) - 0.15 : tE, until != null ? U(w, until) - 0.2 : 1e9);
       stills.push([r(s1 - 0.4), `q${w.q} stat ${big}`]);
       if (s1 - s0 < 1.0) throw new Error(`${cid} line ${w.q}: number card ${big} shorter than 1 s`);
+      const bw = WREAL.stat?.[big] ?? tw(big) * 104, bpx = bw > STAT_MAX ? Math.floor(108 * STAT_MAX / bw) : 108; // a value too wide for the frame is set smaller
+      if (bpx < 88) throw new Error(`${cid} line ${w.q}: number card "${big}" would be set at ${bpx} px: shorten the value, put the rest in the label`);
       css += `
     #${id}-c { position: absolute; ${side === "r" ? "right: 64px; border-right: 8px solid " + K.mint + "; border-left: 0 !important; text-align: right; padding: 14px 30px 18px 40px;" : "left: 64px; padding: 14px 40px 18px 30px;"} top: 150px; background: linear-gradient(170deg, rgba(26,33,43,0.95) 0%, rgba(10,13,18,0.95) 100%); border-left: 8px solid ${K.mint}; box-shadow: 0 10px 40px rgba(0,0,0,0.6); opacity: 0; }
-    #${id}-b { font: 600 108px/1.2 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${K.mint}; white-space: nowrap;${/[\u0B80-\u0BFF]/.test(big) ? " padding-bottom: 14px;" : ""} }
+    #${id}-b { font: 600 ${bpx}px/1.2 "NK Oswald", "NK Sans Tamil", sans-serif; color: ${K.mint}; white-space: nowrap;${/[\u0B80-\u0BFF]/.test(big) ? " padding-bottom: 14px;" : ""} }
     #${id}-l { font: 600 34px/1.4 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; }
     #${id}-s { margin-top: 4px; font: 500 25px/1.4 "NK Sans Tamil", sans-serif; color: ${K.dim}; white-space: nowrap; }`;
       blk(id, s0, s1, `      <div id="${id}-c"><div id="${id}-b">${esc(big)}</div><div id="${id}-l">${esc(lab)}</div>${src ? `<div id="${id}-s">${esc(src)}</div>` : ""}</div>`, 1);

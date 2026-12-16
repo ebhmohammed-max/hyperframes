@@ -421,15 +421,15 @@ export const MAPS = {
   conquest2: { win: [40, 96, 38], routes: [["conquest", "red", { arrow: 1 }]], towns: [["otrar", "t"], ["merv", "t", { big: 1 }], ["nishapur", "l", { big: 1, name: "நிஷாபூர்" }], ["herat", "r", { big: 1 }], ["balkh", "r", { big: 1, name: "பால்க்" }]] },
   weavers: { win: [46, 104, 38.5], routes: [["weavers1", "hi", { arrow: 1 }]], towns: [["herat", "l", { big: 1 }], ["beshbaliq", "r", { big: 1 }]], words: [["தியான் ஷான்", 80, 41.0, 30, MP.dim, 0.2]] },
   weavers2: { win: [56, 124, 40], routes: [["weavers2", "hi", { arrow: 1 }]], towns: [["samarkand", "b", { big: 1 }]], marks: [["ring", 114.9, 40.8, 40]], words: [["வட சீனா", 113, 36.2, 40, MP.ink, 0.2]] },
-  karakorum: { win: [-6, 120, 44], towns: [["karakorum", "t", { big: 1 }]] },
-  karakorum2: { win: [-6, 120, 44], routes: [["steppeE", "white", { arrow: 1 }]], towns: [["karakorum", "t", { big: 1 }], ["paris", "r", { big: 1 }], ["hungary", "b"]] },
+  karakorum: { win: [-6, 120, 47], towns: [["karakorum", "b", { big: 1 }]] }, // name below the dot: the year plate of N63 line 5 stands top right
+  karakorum2: { win: [-6, 120, 47], routes: [["steppeE", "white", { arrow: 1 }]], towns: [["karakorum", "b", { big: 1 }], ["paris", "r", { big: 1 }], ["hungary", "b"]] },
   pego: { win: [24, 126, 45], routes: [["pego", "hi", { arrow: 1 }]], towns: [["tana", "b", { big: 1 }]], marks: [["ring", 116.4, 39.9, 40]] },
   pego2: { win: [24, 126, 45], routes: [["pego", "hi", { arrow: 1 }]], towns: [["tana", "b", { big: 1 }], ["beijing", "l", { big: 1, name: "சீனத் தலைநகர்" }]] },
   sauma: { win: [24, 126, 37], routes: [["sauma1", "hi", { arrow: 1 }]], towns: [["beijing", "l", { big: 1 }], ["khotan", "b"]], words: [["பாரசீகம்", 53, 31.6, 44, MP.ink, 0.28]] },
   sauma2: { win: [-10, 56, 42], routes: [["sauma2", "hi", { arrow: 1 }]], towns: [["constantinople", "b", { name: "கான்ஸ்டான்டினோபிள்" }], ["naples", "r"], ["rome", "l"], ["genoa", "t"], ["paris", "l", { big: 1 }], ["bordeaux", "b"]] },
   kj: { win: [56, 100, 41], routes: [["north", "lo"], ["west", "lo"]], towns: [["karajigach", "t", { big: 1 }]], words: [["தியான் ஷான்", 81.5, 41.4, 32, MP.dim, 0.2]] },
   caffa: { win: [14, 60, 43], towns: [["caffa", "t", { big: 1 }]] },
-  caffa2: { win: [14, 60, 43], towns: [["caffa", "b"], ["tana", "r", { big: 1 }]] },
+  caffa2: { win: [3, 49, 44.5], towns: [["caffa", "b"], ["tana", "r", { big: 1 }]] }, // window moved west: the number card of N68 line 6 stands top left
   plaguesea: { win: [0, 52, 42], routes: [["plagueS", "red", { arrow: 1 }]], towns: [["tana", "r"], ["messina", "l", { big: 1 }]] },
   spread: { win: [-30, 60, 50], marks: [["fire", 15.55, 38.19, 30], ["fire", 5.37, 43.3, 40], ["fire", -2.45, 50.6, 40], ["fire", 5.3, 60.4, 40], ["fire", 31.3, 58.5, 40]] },
   kj2: { win: [0, 90, 42], routes: [["plagueL", "dash"], ["plagueS", "red", { arrow: 1 }]], towns: [["karajigach", "t", { big: 1 }], ["messina", "b", { big: 1 }]] },
