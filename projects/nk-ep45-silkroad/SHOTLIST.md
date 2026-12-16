@@ -1,6 +1,6 @@
 # EP45 பட்டுப் பாதை: shot list
 
-159 pictures so far: 80 generated pictures of places and things, 67 route maps drawn in code and 12 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
+182 pictures so far: 80 generated pictures of places and things, 90 route maps drawn in code and 12 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
 
 Rules: **no generated face of a real person**; **no writing in any generated picture**; **the maps carry no political borders**.
 
@@ -731,3 +731,99 @@ A great medieval Chinese harbour seen from a hill: a wide river mouth crowded wi
 
 **159** `EP45_159_N79q02_galle.jpg` [G] (N79 q02: “1911. இலங்கை, காலி. ஒரு பிரிட்டிஷ் பொறியாளர் ஒரு மதகுல ஒரு கல் பலகையைக் கண்டுபிடிக்கறார். அதுல மூணு மொழி. சீனம். தமிழ். பாரசீகம்.”)  
 A tall dark stone slab with a carved border standing in a quiet museum hall, its face divided into three blocks of fine worn inscription too faint to read, soft side light from a high window, polished floor, one visitor seen from behind and far. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N41
+
+**160** `EP45_160_N41q02_m_word.jpg` [M] (N41 q02: “பொருள் போன பாதையிலயே அதோட பேரும் போயிருக்கு. சமர்கண்ட்ல இருந்து நம்ம ஊர் வரைக்கும்.”)  
+MAP, drawn in code: film/maps.mjs, word
+
+
+## N42
+
+**161** `EP45_161_N42q03_m_fangmatan.jpg` [M] (N42 q03: “1986. சீனாவோட கான்சு மாகாணம்; ஃபாங்மாதான்ங்கற இடத்துல ஒரு கல்லறை. காலம் கி.மு. ரெண்டாம் நூற்றாண்டோட ஆரம்பம். இறந்தவரோட மார்பு மேல ஒரு காகிதத் துண்டு. நீளம் அஞ்சரை சென்டிமீட்டர். அதுல மையால வரைஞ்ச ஒரு வரைபடம்: மலை, ஆறு, பாதை.”)  
+MAP, drawn in code: film/maps.mjs, fangmatan
+
+**162** `EP45_162_N42q05_m_xuanquan.jpg` [M] (N42 q05: “இன்னொரு இடம். துன்ஹுவாங் பக்கத்துல ஷுவான்ச்சுவான்ங்கற ஹான் காலத்து அஞ்சல் நிலையம். 1990-ல இருந்து 1992 வரைக்கும் தோண்டினாங்க. அங்க நானூத்தி அறுபதுக்கு மேல காகிதத் துண்டுகள் கிடைச்சுது. பலது பொருள் சுத்தி வைக்கப் பயன்பட்டது.”)  
+MAP, drawn in code: film/maps.mjs, xuanquan
+
+
+## N43
+
+**163** `EP45_163_N43q02_m_loulan.jpg` [M] (N43 q02: “லௌலான். தக்லமக்கான் பாலைவனத்தோட கிழக்கு ஓரத்துல ஒரு காவல் நகரம். அங்க மூணாம், நாலாம் நூற்றாண்டு ஆவணங்கள் கிடைச்சுது. ஒரே அலுவலகம்; வழக்கமான பதிவுக்கு மரச் சீவல்; கடிதத்துக்குக் காகிதம். ரெண்டும் கலந்து கிடக்கு.”)  
+MAP, drawn in code: film/maps.mjs, loulan
+
+**164** `EP45_164_N43q05_m_paperbag.jpg` [M] (N43 q05: “அதே காலத்துல காகிதம் வெளிநாட்டவங்க கையிலயும் போயிடுச்சு. ரெண்டாவது சுமையில பார்த்த சோக்தியக் கடிதங்கள்: கி.பி. 313 வாக்குல, துன்ஹுவாங் பக்கத்துல. மீவ்னை தன் அம்மாவுக்கு எழுதினது காகிதத்துலதான். அந்தப் பையில இருந்த ஒரு உறை மேல விலாசம்: சமர்கண்ட்.”)  
+MAP, drawn in code: film/maps.mjs, paperbag
+
+
+## N45
+
+**165** `EP45_165_N45q00_m_baghdad.jpg` [M] (N45 q00: “சமர்கண்ட்ல இருந்து அடுத்த நிறுத்தம் பாக்தாத். கி.பி. 794, 795 வாக்குல அங்க காகிதப் பட்டறைகள் ஆரம்பிச்சுதுன்னு பிந்தின வரலாற்றாசிரியர்கள் சொல்றாங்க. கலீஃபா ஹாரூன் அல்-ரஷீத் காலம்.”)  
+MAP, drawn in code: film/maps.mjs, baghdad
+
+**166** `EP45_166_N45q01_m_balkh5.jpg` [M] (N45 q01: “அதை ஆரம்பிச்சது அவரோட அமைச்சர் குடும்பம்: பர்மக் குடும்பம். அவங்க ஊர் பால்க்; இன்னைக்கு வடக்கு ஆப்கானிஸ்தான். மூணாவது சுமையில பௌத்தம் கடந்து போன அதே பாக்ட்ரியா. காகிதம் என்னன்னு அவங்களுக்கு ஏற்கனவே தெரியும்.”)  
+MAP, drawn in code: film/maps.mjs, balkh5
+
+**167** `EP45_167_N45q04_m_egypt5.jpg` [M] (N45 q04: “அடுத்தது எகிப்து. மூவாயிரம் வருஷத்துக்கு மேல பாப்பிரஸ்ல எழுதின நாடு. பத்தாம் நூற்றாண்டோட கடைசிக்குள்ள அது முழுசா காகிதத்துக்கு மாறிடுச்சு.”)  
+MAP, drawn in code: film/maps.mjs, egypt5
+
+**168** `EP45_168_N45q05_m_xativa.jpg` [M] (N45 q05: “கி.பி. 1056. ஸ்பெயின்ல ஷாத்திவாங்கற ஊர். அந்தத் தீபகற்பத்துல பதிவான முதல் காகித ஆலை. மூலப்பொருள் பழைய கந்தலும் பழைய கயிறும். அங்க இருந்து கிறிஸ்தவ ஐரோப்பாவுக்கு.”)  
+MAP, drawn in code: film/maps.mjs, xativa
+
+**169** `EP45_169_N45q06_m_papersum.jpg` [M] (N45 q06: “இப்போ கணக்கு. சாய் லுன்னோட அறிக்கை கி.பி. 105. ஷாத்திவா ஆலை 1056. ஒம்பதரை நூற்றாண்டு. படத்தோட ஆரம்பத்துல சொன்ன ஏறக்குறைய ஆயிரம் வருஷம் இதுதான்.”)  
+MAP, drawn in code: film/maps.mjs, papersum
+
+
+## N46
+
+**170** `EP45_170_N46q02_m_kashmir.jpg` [M] (N46 q02: “ஆனா நூல் எழுத அதைப் பயன்படுத்தல. சமஸ்கிருதத்துல கிடைச்ச மிகப் பழைய காகிதக் கையெழுத்துப் படி காஷ்மீர்ல; காலம் கி.பி. 1089.”)  
+MAP, drawn in code: film/maps.mjs, kashmir
+
+**171** `EP45_171_N46q03_m_seapaper.jpg` [M] (N46 q03: “காகிதம் பெரிய அளவுல வந்தது கடல் வழியா. கெய்ரோவுல ஒரு யூத வழிபாட்டுத் தலத்துல கிடைச்ச வணிகர் கடிதங்கள் சொல்லுது: பதினோராம் நூற்றாண்டுல குஜராத், மலபார் துறைமுகங்களுக்கு வந்த யூத வணிகர்கள் காகிதத்தை நிறைய இறக்குமதி பண்ணாங்க.”)  
+MAP, drawn in code: film/maps.mjs, seapaper
+
+**172** `EP45_172_N46q07_m_word2.jpg` [M] (N46 q07: “அதனால காகிதம்ங்கற வார்த்தை முதல்ல வந்துச்சு; பொருள் பரவ இன்னும் பல நூற்றாண்டு ஆச்சு. அந்த வார்த்தை சொல்ற பாதை: சீனா, சமர்கண்ட், பாரசீகம், பிறகு நம்ம ஊர்.”)  
+MAP, drawn in code: film/maps.mjs, word2
+
+
+## N47
+
+**173** `EP45_173_N47q05_m_sambor.jpg` [M] (N47 q05: “கல்லுல கிடைச்ச, தேதி தெரிஞ்ச மிகப் பழைய பூஜ்ஜியம் இந்தியாவுல இல்ல. கம்போடியாவுல; மீகாங் நதிக்கரையில ஒரு கோயில் கல்வெட்டு. அதுல வருஷம்: ஆறு, ஒரு புள்ளி, அஞ்சு. சக ஆண்டு 605; அதாவது கி.பி. 683. இந்திய எண் முறை அப்பவே கடல் கடந்து போயிருக்கு.”)  
+MAP, drawn in code: film/maps.mjs, sambor
+
+**174** `EP45_174_N47q06_m_gwalior.jpg` [M] (N47 q06: “இந்தியாவுக்குள்ள: குவாலியர்ல ஒரு சின்னக் கோயில்; கி.பி. 876. ஒரு பூந்தோட்டத்துக்குக் கொடுத்த நிலம்: நீளம் 270 முழம். அந்த எண்ணுல இன்னைக்கு நாம எழுதற அதே சின்ன வட்டம்.”)  
+MAP, drawn in code: film/maps.mjs, gwalior
+
+
+## N48
+
+**175** `EP45_175_N48q00_m_numeast.jpg` [M] (N48 q00: “இந்த எண்கள் பட்டுப் பாதையில ரெண்டு பக்கமும் போச்சு. முதல்ல கிழக்க. இது ஒரு சுமை போய்ச் சேர்ந்தும் ஏத்துக்கப்படாத கதை.”)  
+MAP, drawn in code: film/maps.mjs, numeast
+
+
+## N49
+
+**176** `EP45_176_N49q00_m_numwest.jpg` [M] (N49 q00: “மேற்க. கி.பி. எழுநூத்தி எழுபதுகள். புதுசா கட்டின பாக்தாத். இந்தியாவுல இருந்து வந்த ஒரு தூதுக் குழுவோட ஒரு வானியல் அறிஞர் வர்றார்; கையில ஒரு சித்தாந்த நூல். அதை அரபு மொழியில மாத்தச் சொல்றார் கலீஃபா அல்-மன்சூர்.”)  
+MAP, drawn in code: film/maps.mjs, numwest
+
+**177** `EP45_177_N49q01_m_khwarazm.jpg` [M] (N49 q01: “அடுத்த தலைமுறையில ஒரு அறிஞர்: அல்-குவாரிஸ்மி. பேரே ஊரைச் சொல்லுது: குவாரிஸம்; ஆரல் கடலுக்குத் தெற்க, இன்னைக்கு உஸ்பெகிஸ்தான்.”)  
+MAP, drawn in code: film/maps.mjs, khwarazm
+
+**178** `EP45_178_N49q06_m_pisa.jpg` [M] (N49 q06: “கி.பி. 1202. இத்தாலியோட பிசா நகரத்து லியோனார்டோ; இன்னைக்கு ஃபிபொனாச்சின்னு தெரிஞ்சவர். அவன் அப்பா வட ஆப்பிரிக்காவுல பெஜாயா துறைமுகத்துல சுங்க எழுத்தர். அங்கதான் அவன் இந்தக் கணக்கைக் கத்துக்கிட்டான். அவன் நூலோட முதல் வரி: இந்தியர்களோட ஒம்பது குறிகள் இவை. இதோட ஸெஃபிரும்ங்கற குறியையும் சேர்த்தா எந்த எண்ணையும் எழுதலாம்.”)  
+MAP, drawn in code: film/maps.mjs, pisa
+
+**179** `EP45_179_N49q07_m_numsum.jpg` [M] (N49 q07: “பிரம்மகுப்தர்ல இருந்து ஃபிபொனாச்சி வரைக்கும்: 628-ல இருந்து 1202. ஐநூத்தி எழுபத்திநாலு வருஷம்.”)  
+MAP, drawn in code: film/maps.mjs, numsum
+
+
+## N50
+
+**180** `EP45_180_N50q00_m_florence.jpg` [M] (N50 q00: “ஐரோப்பாவும் உடனே ஏத்துக்கல. கி.பி. 1299-ல ஃப்ளோரன்ஸ் நகரத்துல பணம் மாத்தறவங்க சங்கம் கணக்குப் புத்தகத்துல இந்தப் புது எண்களை எழுதக் கூடாதுன்னு தடை போட்டுச்சுன்னு சொல்லப்படுது. காரணம்: ஒரு பூஜ்ஜியத்தை ஆறா, ஒம்பதா மாத்தறது சுலபம்.”)  
+MAP, drawn in code: film/maps.mjs, florence
+
+**181** `EP45_181_N50q01_m_damascus.jpg` [M] (N50 q01: “இங்க ரெண்டு மூட்டையும் சந்திக்குது. பழைய முறையில மணல் பலகையில எழுதி, அழிச்சு அழிச்சுக் கணக்கு போடுவாங்க; விடை மட்டும் மிஞ்சும். கி.பி. 952-ல டமாஸ்கஸ்ல அல்-உக்லீதிஸி எழுதின நூல் சொல்லுது: மணல் பலகை வேண்டாம்; மையும் காகிதமும் போதும். காகிதத்துல கணக்கோட ஒவ்வொரு படியும் மிஞ்சும்; சரி பார்க்கலாம்.”)  
+MAP, drawn in code: film/maps.mjs, damascus
+
+**182** `EP45_182_N50q02_m_two5.jpg` [M] (N50 q02: “இப்போ கணக்கு. காகிதம். கிளம்பின இடம்: சீனா. சுமந்தவங்க: கைதிகள் இல்ல; எழுத்தர்கள், வணிகர்கள், துறவிகள். காலம்: ஏறக்குறைய ஆயிரம் வருஷம்.”)  
+MAP, drawn in code: film/maps.mjs, two5

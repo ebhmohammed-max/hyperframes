@@ -167,3 +167,27 @@ N76|1|wreck|G|underwater on a sandy seabed in clear tropical water: a low mound 
 N77|3|fleet|G|a great fleet of medieval South Indian sailing ships with tall prows and square sails crossing the open ocean, seen from high above and far, dozens of ships in loose lines trailing white wakes, no flags readable, low sun, long shadows on the swell
 N78|0|quanzhou|G|a great medieval Chinese harbour seen from a hill: a wide river mouth crowded with Chinese junks with ribbed sails and Arab ships with lateen sails, long stone quays with warehouses, two tall stone pagodas above the tiled roofs of the city, small crowds far away, hazy golden afternoon
 N79|2|galle|G|a tall dark stone slab with a carved border standing in a quiet museum hall, its face divided into three blocks of fine worn inscription too faint to read, soft side light from a high window, polished floor, one visitor seen from behind and far
+# part 5 maps (N41-N50), added on 16 Dec
+N41|2|m_word|M|word
+N42|3|m_fangmatan|M|fangmatan
+N42|5|m_xuanquan|M|xuanquan
+N43|2|m_loulan|M|loulan
+N43|5|m_paperbag|M|paperbag
+N45|0|m_baghdad|M|baghdad
+N45|1|m_balkh5|M|balkh5
+N45|4|m_egypt5|M|egypt5
+N45|5|m_xativa|M|xativa
+N45|6|m_papersum|M|papersum
+N46|2|m_kashmir|M|kashmir
+N46|3|m_seapaper|M|seapaper
+N46|7|m_word2|M|word2
+N47|5|m_sambor|M|sambor
+N47|6|m_gwalior|M|gwalior
+N48|0|m_numeast|M|numeast
+N49|0|m_numwest|M|numwest
+N49|1|m_khwarazm|M|khwarazm
+N49|6|m_pisa|M|pisa
+N49|7|m_numsum|M|numsum
+N50|0|m_florence|M|florence
+N50|1|m_damascus|M|damascus
+N50|2|m_two5|M|two5

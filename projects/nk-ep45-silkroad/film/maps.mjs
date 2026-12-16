@@ -29,6 +29,11 @@ export const T = {
   // part 4 (many beliefs)
   karabalgasun: [102.66, 47.43, "உய்குர் தலைநகர்"], quanzhou: [118.6, 24.9, "ஃபூஜியன்"], dandan: [81.07, 37.77, "தந்தான்-உய்லிக்"], talas: [71.4, 42.9, "தலாஸ்"],
   guangzhou: [113.26, 23.13, "குவாங்ஜோவ்"], kufa: [44.4, 32.03, ""],
+  // part 5
+  fangmatan: [105.9, 34.4, "ஃபாங்மாதான்"], xuanquan: [95.33, 40.27, "ஷுவான்ச்சுவான்"], loulan: [89.9, 40.5, "லௌலான்"], baghdad: [44.4, 33.3, "பாக்தாத்"],
+  cairo: [31.24, 30.04, "எகிப்து"], xativa: [-0.52, 38.99, "ஷாத்திவா"], kashmir: [74.8, 34.1, "காஷ்மீர்"], sambor: [106.0, 12.77, "கம்போடியா"], gwalior: [78.17, 26.22, "குவாலியர்"],
+  khwarazm: [60.6, 41.4, "குவாரிஸம்"], pisa: [10.4, 43.72, "பிசா"], bejaia: [5.08, 36.75, "பெஜாயா"], florence: [11.25, 43.77, "ஃப்ளோரன்ஸ்"], damascus: [36.3, 33.5, "டமாஸ்கஸ்"],
+  gujarat: [72.6, 21.6, "குஜராத்"], malabar: [75.8, 11.25, "மலபார்"],
   alexandria: [29.9, 31.2, ""], berenike: [35.47, 23.91, ""], ocelis: [43.4, 12.7, ""], ganges: [88.3, 22.2, ""], rinan: [107.6, 16.6, ""], kanyakumari: [77.54, 8.08, ""],
 };
 // routes: lists of town keys or [lon, lat] way points
@@ -78,6 +83,15 @@ export const R = {
   duland: ["talas", [69.3, 41.3], "samarkand", "bukhara", "merv", "nishapur", "rayy", "hamadan", "kufa"],
   dusea: ["kufa", "gulf", [50.5, 27.5], [56.5, 26.2], [60, 23.5], [66, 20], [72, 14], [76.4, 8.2], [80, 5.4], [90, 5.9], [95.4, 6.3], [98.6, 4.6], [100.8, 2.7], [103.7, 1.15], [105.6, 2.6], [108.2, 6], [110.6, 11], [112.6, 17.5], "guangzhou"],
   kara: ["kashgar", "yarkand", "khotan"],
+  // part 5: paper westward (four legs), numbers west and east, the word "kagitham" to the Tamil country
+  paper1: ["changan", "lanzhou", "wuwei", "zhangye", "dunhuang", "hami", "turfan", "kucha", "aksu", "kashgar", [73.6, 39.9], "fergana", [69.3, 40.3], "samarkand"],
+  paper2: ["samarkand", "bukhara", "merv", "nishapur", "rayy", "hamadan", "baghdad"],
+  paper3: ["baghdad", [41.5, 34.3], "damascus", [34.6, 31.4], "cairo"],
+  paper4: ["cairo", [25.5, 31.4], [20.2, 31.6], [15.5, 31.3], [10.6, 33.9], [9.6, 36.2], [3.2, 36.4], [-1.6, 35.1], "xativa"],
+  wordR: ["samarkand", "balkh", [69.2, 34.6], "taxila", [72.6, 29.5], [72.2, 25.5], "barygaza", [74.6, 17.2], [76.6, 12.6], "madurai"],
+  num1: [[76.5, 25], [69, 27.6], [60.5, 30.4], [52, 32.4], "baghdad"],
+  num2: ["baghdad", [41.5, 34.3], "damascus", [34.6, 31.4], "cairo", [25.5, 31.4], [20.2, 31.6], [15.5, 31.3], [10.6, 33.9], [9.6, 36.2], "bejaia", [7.6, 39.6], [9.4, 42.4], "pisa"],
+  numE: [[76.5, 25], [80.5, 27.2], [76.6, 30.2], "taxila", [69.2, 34.6], "balkh", [71.0, 37.0], [74.6, 37.6], "yarkand", "khotan", "niya", [85.5, 38.1], "miran", "dunhuang", "zhangye", "wuwei", "lanzhou", "changan"],
 };
 // deserts [lon, lat, rx°, ry°, turn°], ranges (lists of [lon, lat]), lakes [lon, lat, rx°, ry°]
 const DESERTS = [[83.2, 39.0, 6.6, 1.75, -4], [104.5, 42.6, 7.5, 2.1, 8], [62.5, 39.6, 3.6, 1.6, 20], [57, 33.3, 3.2, 1.6, -30], [46.5, 22, 5.5, 3.6, -30], [71, 27, 2.2, 1.7, 30], [40.5, 32.4, 2.8, 1.6, 10]];
@@ -314,5 +328,29 @@ export const MAPS = {
   talas: { win: [50, 115, 40], routes: [["talasT", "white", { arrow: 1 }], ["talasA", "red", { arrow: 1 }]], towns: [["talas", "t", { big: 1 }], ["changan", "b"]] },
   duhuan: { win: [24, 124, 21], routes: [["duland", "lo"], ["dusea", "sea", { arrow: 1 }]], towns: [["guangzhou", "l", { big: 1 }]], words: [["ஈராக்", 41.5, 33.4, 38, MP.ink, 0.2]] },
   khotan2: { win: [70, 99.5, 39.8], routes: [["north", "lo"], ["south", "lo"], ["hexi", "lo"], ["kara", "white", { arrow: 1 }]], towns: [["kashgar", "t", { big: 1 }], ["khotan", "b", { big: 1 }]] },
+  // part 5 (N41-N50)
+  word: { win: [28, 122, 31], routes: [["wordR", "hi", { arrow: 1 }]], towns: [["samarkand", "l", { big: 1 }]], words: [["பாரசீகம்", 53, 32, 44, MP.ink, 0.28]] },
+  word2: { win: [28, 122, 31], routes: [["paper1", "hi"], ["wordR", "hi", { arrow: 1 }]], towns: [["samarkand", "l", { big: 1 }]], words: [["பாரசீகம்", 53, 32, 44, MP.ink, 0.28], ["சீனா", 108, 30, 44, MP.ink, 0.28]] },
+  fangmatan: { win: [88, 124, 35.5], routes: [["hexi", "lo"]], towns: [["fangmatan", "b", { big: 1 }], ["changan", "r"]] },
+  xuanquan: { win: [84, 112, 39.5], routes: [["hexi", "lo"], ["north", "lo"], ["south", "lo"]], towns: [["xuanquan", "t", { big: 1 }], ["dunhuang", "b"]] },
+  loulan: { win: [70, 99.5, 39.8], routes: [["north", "lo"], ["south", "lo"], ["hexi", "lo"]], towns: [["loulan", "t", { big: 1 }], ["dunhuang", "b"]] },
+  paperbag: { win: [55, 115, 40], routes: [["letter", "white", { arrow: 1 }]], towns: [["dunhuang", "b"], ["samarkand", "b", { big: 1 }]] },
+  baghdad: { win: [30, 80, 36], routes: [["paper2", "hi", { arrow: 1 }]], towns: [["samarkand", "t"], ["baghdad", "b", { big: 1 }]] },
+  balkh5: { win: [38, 80, 35.5], routes: [["paper2", "lo"]], towns: [["balkh", "b", { big: 1, name: "பால்க்" }], ["baghdad", "b"]] },
+  egypt5: { win: [14, 72, 34], routes: [["paper2", "lo"], ["paper3", "hi", { arrow: 1 }]], towns: [["baghdad", "t"], ["cairo", "b", { big: 1 }]] },
+  xativa: { win: [-12, 60, 37], routes: [["paper3", "lo"], ["paper4", "hi", { arrow: 1 }]], towns: [["cairo", "b"], ["xativa", "t", { big: 1 }]] },
+  papersum: { win: [-20, 125, 34], routes: [["paper1", "hi"], ["paper2", "hi"], ["paper3", "hi"], ["paper4", "hi", { arrow: 1 }]], towns: [["changan", "t", { big: 1 }], ["xativa", "t", { big: 1 }]] },
+  kashmir: { win: [58, 96, 33], towns: [["kashmir", "r", { big: 1 }]] },
+  seapaper: { win: [12, 88, 20], routes: [["redsea", "sea"], ["monsoon", "sea", { arrow: 1 }]], towns: [["cairo", "l", { big: 1, name: "கெய்ரோ" }], ["gujarat", "r"], ["malabar", "r"]] },
+  sambor: { win: [66, 118, 19.5], towns: [["sambor", "t", { big: 1 }]] },
+  gwalior: { win: [66, 118, 19.5], towns: [["sambor", "t"], ["gwalior", "r", { big: 1 }]] },
+  numeast: { win: [60, 125, 31], routes: [["numE", "hi", { arrow: 1 }]], towns: [["changan", "t", { big: 1 }]] },
+  numwest: { win: [28, 92, 29], routes: [["num1", "dash", { arrow: 1 }]], towns: [["baghdad", "t", { big: 1 }]] },
+  khwarazm: { win: [35, 85, 38], towns: [["khwarazm", "t", { big: 1 }], ["baghdad", "b"]] },
+  pisa: { win: [-12, 50, 38], routes: [["num2", "lo"]], towns: [["pisa", "t", { big: 1 }], ["bejaia", "b", { big: 1 }]] },
+  numsum: { win: [-12, 100, 33], routes: [["num1", "dash"], ["num2", "hi", { arrow: 1 }]], towns: [["baghdad", "t"], ["pisa", "t", { big: 1 }]] },
+  florence: { win: [-12, 50, 42], towns: [["florence", "t", { big: 1 }]] },
+  damascus: { win: [12, 70, 36], towns: [["damascus", "b", { big: 1 }]] },
+  two5: { win: [-20, 125, 34], routes: [["paper1", "white"], ["paper2", "white"], ["paper3", "white"], ["paper4", "white", { arrow: 1 }], ["num1", "hi"], ["num2", "hi", { arrow: 1 }], ["numE", "dash", { arrow: 1 }]] },
 };
 for (const [k, v] of Object.entries(MAPS)) v._name = k;
