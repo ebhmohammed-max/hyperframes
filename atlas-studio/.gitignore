@@ -8,3 +8,8 @@
 *.mov
 *.wav
 !**/.gitkeep
+
+# episode source data is committed; generated film projects and staged assets are
+# rebuilt by engine/gen-episode.mjs (+ mknarr.py) in seconds — keep them out of git
+10_Animation_Projects/*/film/
+10_Animation_Projects/*/assets/
