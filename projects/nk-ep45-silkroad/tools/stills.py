@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Stills of every graphic before a render.  $PY tools/stills.py [clips…] [--<prefix>]  → /tmp/stills/<clip>/ and out/sheets/still_<prefix><n>.jpg
+"""Stills of every graphic before a render.  $PY tools/stills.py [clips…] [--<prefix>] [--only=<regex on the label>]  → /tmp/stills/<clip>/ and out/sheets/still_<prefix><n>.jpg
 Times: chapter card, each line with a graphic (stat, big, vs: near the end of the line; flash: inside each word), title."""
 import json, os, subprocess, sys, glob, re
 from PIL import Image, ImageDraw
 A = json.load(open("narration/align.json")); L = json.load(open("script/lines.json"))
 CL = {c["id"]: c for c in json.load(open("script/clips.json"))}
 clips = [c for c in sys.argv[1:] if not c.startswith("--")] or ["TITLE"] + list(CL)
-prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--")), "E45S")
+prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--") and "=" not in c), "E45S")
+# --only=<regex>: keep only the moments whose label matches (e.g. --only="chips|stat" after a mend of those plates); a clip left with none is skipped
+only = next((re.compile(c.split("=", 1)[1]) for c in sys.argv[1:] if c.startswith("--only=")), None)
 shots = []
 for c in clips:
     if c == "TITLE": ts = [(1.4, "road"), (4.6, "four stones"), (7.6, "title")]
@@ -34,6 +36,8 @@ for c in clips:
                         S_ = [x for x in re.split(r"(?<=[.?!:])\s+", l.get("say") or l["cap"]) if x]; tot = sum(len(x) + 1 for x in S_); off = sum(len(x) + 1 for x in S_[:int(u)])  # share of the letters spoken before sentence u
                         ts.append((lead + a["a0"] + (a["a1"] - a["a0"]) * off / tot - 1.2, f"q{l['q']} {g} until {u}"))
     ts = sorted((round(t, 2), n) for t, n in ts)
+    if only: ts = [x for x in ts if only.search(f"{c} {x[1]}")]  # matched against "<clip> <label>", e.g. "N53 q3 chips"
+    if not ts: continue
     d = f"/tmp/stills/{c}"; subprocess.run(["rm", "-rf", d])
     subprocess.run(["hyperframes", "snapshot", "--at", ",".join(str(t) for t, _ in ts), "--no-end", "-o", d], cwd=f"film/{c}", capture_output=True)
     fs = sorted(glob.glob(d + "/frame-*.png")); assert len(fs) == len(ts), (c, len(fs), len(ts))

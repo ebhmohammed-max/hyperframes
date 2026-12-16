@@ -78,7 +78,7 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-yb { margin: 4px 0 0 auto; width: 100%; height: 5px; background: ${K.mint}; transform-origin: 100% 50%; }
     .fx-ys { margin-top: 8px; font: 600 36px/1.4 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; text-shadow: 0 0 6px rgba(0,0,0,0.95), 0 2px 14px rgba(0,0,0,0.9); }
     .fx-chs { position: absolute; left: 130px; top: 320px; width: 1660px; text-align: center; }
-    .fx-ch { display: inline-block; margin: 0 16px; padding: 8px 36px 14px 36px; border: 3px solid ${K.ink}; background: rgba(10,13,18,0.88); box-shadow: 0 8px 30px rgba(0,0,0,0.6); font: 600 66px/1.4 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; opacity: 0; }
+    .fx-ch { display: inline-block; margin: 0 16px; padding: 8px 36px 14px 36px; border: 3px solid ${K.ink}; background: rgba(10,13,18,0.88); box-shadow: 0 8px 30px rgba(0,0,0,0.6); font: 600 66px/1.4 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: normal; max-width: 1540px; opacity: 0; }
     .fx-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; }
     .fx-slip { position: absolute; left: 960px; top: 168px; width: max-content; min-width: 1040px; max-width: 1560px; padding: 26px 64px 34px 64px; background: linear-gradient(175deg, #f3e8cc 0%, #e2d0a6 100%); border: 1px solid #b89b62; border-radius: 10px; box-shadow: 0 18px 60px rgba(0,0,0,0.75), inset 0 0 70px rgba(120,80,30,0.28); transform-origin: 50% 50%; opacity: 0; }
     .fx-slh { display: flex; align-items: center; gap: 22px; padding-bottom: 14px; margin-bottom: 16px; border-bottom: 3px double #8c2f1f; }
@@ -226,9 +226,21 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
       tl.to("#${id}-y", { opacity: 0, x: 40, duration: 0.3, ease: "power2.in" }, ${r(a1 - 0.32)});\n`;
         snd("impact-bass-2", a0 + 0.05, 0.1);
       } else if (kind === "chips") {
-        const tc = at(p.at), step = p.step || 0.6, TC_ = p.w.map((_, k) => p.ats ? at(p.ats[k], 0.3 + k * 0.3) : tc + k * step);
-        blk(id, a0, a1, `      <div id="${id}-c" class="fx-chs">${p.w.map((t, k) => `<span id="${id}-c${k}" class="fx-ch" style="transform: rotate(${k % 2 ? 1.5 : -1.5}deg)">${esc(t)}</span>`).join("")}</div>`, 5);
-        p.w.forEach((_, k) => { js += `      tl.fromTo("#${id}-c${k}", { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.25, ease: "power3.out" }, ${r(TC_[k])});\n`; snd("key-press", TC_[k], 0.2); });
+        const tc = at(p.at), step = p.step || 0.6, TC0 = p.w.map((_, k) => p.ats ? at(p.ats[k], 0.3 + k * 0.3) : tc + k * step);
+        // A chip is one line in a row of 1,660 px; a chip wider than about 1,630 px ran off the right edge (N50 line 0, N53 line 3, N54 line 6
+        // on stills, 16 Dec 2026). CU is a rough width in letters: a consonant or vowel 1, a space 0.45, the wide vowel signs 0.5 to 1.5, other
+        // signs 0. Over 22.5 (a chip of 23.7 still fitted, one of 24.1 did not) the chip is cut at the space nearest its middle into two chips, the second 0.25 s later. The style sheet also lets
+        // a chip wrap at 1,540 px, so that nothing can leave the frame even where this estimate is wrong.
+        const VW = { "\u0BBE": 0.5, "\u0BC6": 0.7, "\u0BC7": 0.7, "\u0BC8": 0.7, "\u0BCA": 1.2, "\u0BCB": 1.2, "\u0BCC": 1.5 };
+        const CU = (t) => [...t].reduce((a, c) => a + (c === " " ? 0.45 : VW[c] ?? (/\p{M}/u.test(c) ? 0 : 1)), 0), CW = [], TC_ = [];
+        p.w.forEach((t, k) => {
+          if (CU(t) <= 22.5 || !t.includes(" ")) { CW.push(t); TC_.push(TC0[k]); return; }
+          const ws = t.split(" "); let best = 1, bd = 1e9;
+          for (let i = 1; i < ws.length; i++) { const d = Math.abs(CU(ws.slice(0, i).join(" ")) - CU(ws.slice(i).join(" "))); if (d < bd) { bd = d; best = i; } }
+          CW.push(ws.slice(0, best).join(" "), ws.slice(best).join(" ")); TC_.push(TC0[k], TC0[k] + 0.25);
+        });
+        blk(id, a0, a1, `      <div id="${id}-c" class="fx-chs">${CW.map((t, k) => `<span id="${id}-c${k}" class="fx-ch" style="transform: rotate(${k % 2 ? 1.5 : -1.5}deg)">${esc(t)}</span>`).join("")}</div>`, 5);
+        CW.forEach((_, k) => { js += `      tl.fromTo("#${id}-c${k}", { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.25, ease: "power3.out" }, ${r(TC_[k])});\n`; snd("key-press", TC_[k], 0.2); });
         js += fout(`#${id}-c`, a1);
       } else if (kind === "dots") { // two counts at one scale: one dot = p.unit things. The second count floods in as a field of dots.
         const PITCH = 9.9, COLS = 125, full = Math.floor(p.count / COLS), rest = p.count - full * COLS, FY = 222;
