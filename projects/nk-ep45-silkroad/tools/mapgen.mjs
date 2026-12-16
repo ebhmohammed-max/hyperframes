@@ -21,7 +21,7 @@ mkdirSync("/tmp/maps", { recursive: true }); mkdirSync(join(ROOT, "out/raw"), { 
 const { createRequire } = await import("node:module");
 const puppeteer = createRequire("/tmp/hf/node_modules/")("puppeteer-core");
 const browser = await puppeteer.launch({ executablePath: CH, headless: "shell", args: ["--no-sandbox", "--disable-gpu", "--allow-file-access-from-files"] });
-const page = await browser.newPage(); let bad = 0;
+const page = await browser.newPage(); let bad = 0; const BOX = {};
 await page.setViewport({ width: 1920, height: 1080, deviceScaleFactor: 1.5 });
 for (const [name, out] of jobs) {
   if (only.length && !only.includes(name)) continue;
@@ -32,6 +32,7 @@ for (const [name, out] of jobs) {
   await page.goto("file://" + h, { waitUntil: "load" });
   await page.evaluate(() => document.fonts.ready);
   const boxes = await page.evaluate(() => [...document.querySelectorAll("svg text")].map((t) => { const b = t.getBBox(); return [t.textContent, b.x, b.y, b.x + b.width, b.y + b.height]; }));
+  BOX[name] = boxes.map(([t, ...b]) => [t, ...b.map(Math.round)]);
   for (const [t, x0, y0, x1, y1] of boxes) if (x0 < SAFE[0] || y0 < SAFE[1] || x1 > SAFE[2] || y1 > SAFE[3]) { bad++; console.log(`  UNSAFE ${name}: "${t}" x ${Math.round(x0)}–${Math.round(x1)}, y ${Math.round(y0)}–${Math.round(y1)}`); }
   if (check) continue;
   await page.screenshot({ path: png });
@@ -39,5 +40,6 @@ for (const [name, out] of jobs) {
   console.log(name, "→", out);
 }
 await browser.close();
+if (check && !only.length) writeFileSync(join(ROOT, "tools/mapboxes.json"), JSON.stringify(BOX) + "\n"); // where every name stands on every map: read by tools/overlap.mjs
 for (const w of WARN) console.log("  UNSAFE " + w);
 console.log(bad + WARN.length ? `${bad + WARN.length} names to move` : "every name stands inside the safe zone");

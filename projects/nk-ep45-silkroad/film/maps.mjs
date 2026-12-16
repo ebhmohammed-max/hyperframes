@@ -415,11 +415,11 @@ export const MAPS = {
   glass2: { win: [56, 124, 39], routes: [["glassR", "hi", { arrow: 1 }]], marks: [["ring", 113.3, 40.08, 40]], words: [["யுவேஜி", 66.5, 34.6, 40, MP.ink, 0.2], ["வடக்கு வெய்", 113.5, 36.4, 40, MP.ink, 0.2]] },
   karez: { win: [40, 102, 38], routes: [["karezR", "dash", { arrow: 1 }]], towns: [["turfan", "t", { big: 1 }]], words: [["ஈரான்", 54, 32.2, 46, MP.ink, 0.28]] },
   six: { win: [-8, 128, 38], routes: [["hexi", "hi"], ["north", "hi"], ["west", "hi"], ["peachW", "hi", { arrow: 1 }], ["steppeW", "white", { arrow: 1 }]], towns: [["rome", "b", { big: 1 }], ["turfan", "b"]], words: [["சீனா", 110, 31, 46, MP.ink, 0.3]] },
-  mongol0: { win: [20, 142, 40], routes: NET, words: [["கொரியா", 127.6, 37.4, 36, MP.ink, 0.2], ["கருங்கடல்", 34.5, 43.2, 32, MP.dim, 0.2]] },
+  mongol0: { win: [20, 142, 40], routes: NET, words: [["கொரியா", 127.6, 37.4, 36, MP.ink, 0.2], ["கருங்கடல்", 34.5, 41.8, 32, MP.dim, 0.2]] },
   // part 7 (N61-N70)
   conquest: { win: [40, 96, 38], routes: [["west", "lo"], ["north", "lo"]], towns: [["otrar", "t", { big: 1 }]] },
   conquest2: { win: [40, 96, 38], routes: [["conquest", "red", { arrow: 1 }]], towns: [["otrar", "t"], ["merv", "t", { big: 1 }], ["nishapur", "l", { big: 1, name: "நிஷாபூர்" }], ["herat", "r", { big: 1 }], ["balkh", "r", { big: 1, name: "பால்க்" }]] },
-  weavers: { win: [46, 104, 38.5], routes: [["weavers1", "hi", { arrow: 1 }]], towns: [["herat", "l", { big: 1 }], ["beshbaliq", "r", { big: 1 }]], words: [["தியான் ஷான்", 80, 41.0, 30, MP.dim, 0.2]] },
+  weavers: { win: [46, 104, 38.5], routes: [["weavers1", "hi", { arrow: 1 }]], towns: [["herat", "l", { big: 1 }], ["beshbaliq", "r", { big: 1 }]], words: [["தியான் ஷான்", 80, 39.5, 30, MP.dim, 0.2]] },
   weavers2: { win: [56, 124, 40], routes: [["weavers2", "hi", { arrow: 1 }]], towns: [["samarkand", "b", { big: 1 }]], marks: [["ring", 114.9, 40.8, 40]], words: [["வட சீனா", 113, 36.2, 40, MP.ink, 0.2]] },
   karakorum: { win: [-6, 120, 47], towns: [["karakorum", "b", { big: 1 }]] }, // name below the dot: the year plate of N63 line 5 stands top right
   karakorum2: { win: [-6, 120, 47], routes: [["steppeE", "white", { arrow: 1 }]], towns: [["karakorum", "b", { big: 1 }], ["paris", "r", { big: 1 }], ["hungary", "b"]] },
