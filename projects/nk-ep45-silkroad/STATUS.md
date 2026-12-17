@@ -5,7 +5,7 @@ the Silk Road | Extra Long Historical Documentary", "120+ Minutes".
 Form, types, the plan of the eight parts: `OUTLINE.md`. Sources: `RESEARCH_NOTES.md`. Line by line and doubts:
 `FACT_SHEET.md`. Pictures: `SHOTLIST.md`. Before publishing: `PUBLISH.md`.
 
-## Where it stands (17 Dec 2026, end of the ninth turn): THE FILM IS MADE as one file on the work machine; its upload to Drive did NOT finish; the eight part files are on Drive
+## Where it stands (17 Dec 2026, end of the tenth turn): THE FILM IS MADE AND ON DRIVE as one file; nobody has watched it
 
 **Read this block first; the table below it keeps the history of each part and is older where it differs.**
 
@@ -17,7 +17,12 @@ Form, types, the plan of the eight parts: `OUTLINE.md`. Sources: `RESEARCH_NOTES
   row of word boxes lay on a town name or a faint region word of a map: found this turn with the new
   `tools/chipmap.mjs`; the map now goes dark under the boxes, `dim: true`); N79 (the faint word சீனா under the year
   plates); N80 line 2 (boxes across two town names → a card); the end card (the three phrases stood off centre).
-- **Films:** **the whole film, `EP45_SilkRoad_FULL_1080p.mp4`, 2 h 11 min 33 s, 5,111,401,493 bytes, −14.8 LUFS, was joined but its upload to Drive did not finish in this turn** (the file lives only in `out/final/`, which is not kept; `bash tools/join.sh full` makes it again from the renders, and those are not kept either). **On Drive: the eight part files**, parts 2, 3, 5 and 7 joined and uploaded again after the mends (the older files are in the Drive trash).
+- **Films:** **the whole film, `EP45_SilkRoad_FULL_1080p.mp4`, 2 h 11 min 33 s, 5,111,401,493 bytes, −14.8 LUFS, is on
+  Drive** (https://drive.google.com/file/d/1VU-Qso1G5TZxzzyq1pQL-UuZo40JIQ11/view; size and md5 read back, tenth turn). The eight part files are
+  on Drive too; parts 2, 3, 5 and 7 were joined and uploaded again after the mends, the older files are in the Drive trash.
+- **Checked by machine over the whole file (tenth turn):** no silence over 1.2 s but 1.9 s at the passage into the end
+  card and the last 3.7 s of the end card; no black stretch but the 1.5 s lead-in of the eight load cards (at the chapter
+  times); no picture standing still for 14 s or more. A scan, not a viewing.
 - **Not done:** see "Not done yet" (items 6, 8, 9 and the doubts of `PUBLISH.md`).
 
 | Part | Clips | Script | Fact sheet | Narration | Pictures | Composed | Rendered | On Drive |
@@ -153,10 +158,18 @@ stand. N80 line 2 had the same clash and became a card. Six clips rendered again
 looked at on frames of the render (`out/sheets/chk_N12`, `chk_N19`, `chk_N21`, `chk_N26`, `chk_N70`, `chips_c`).
 `tools/chipmap.mjs` is coarse (it measures boxes, not glyphs); plates it did not name were not looked at for this.
 Parts 2, 3, 5 and 7 were joined again, uploaded, read back (size and md5) and the older files moved to the Drive trash.
-The whole film was joined (5.1 GB). Its upload stopped at 43 % ("Not done yet", item 5). `PUBLISH.md`: sections 1, 2, 3 (chapter times of the real file), 5 item 12 and 13
+The whole film was joined (5.1 GB). Its upload stopped at 43 % and was finished in the tenth turn. `PUBLISH.md`: sections 1, 2, 3 (chapter times of the real file), 5 item 12 and 13
 brought up to date; row 45 of `projects/SERIES_LOG.md` written.
 Not measured: the loudness of the new joins of parts 2, 3, 5 and 7 (their sound is the same recordings and the same
 gain as before; the whole film was measured).
+
+**Tenth turn (17 Dec):** finished the upload of the whole film. The first session was refused by Google after 2.0 GB; a
+second session took 1.7 GB and was refused too; the first was then fed for 75 minutes by a loop running inside the
+database (2.2 → 4.4 GB), and, once it was seen that Google counts requests and not bytes, the last 0.7 GB went in ten
+minutes with requests of 64 MiB. Drive reads back 5,111,401,493 bytes and md5 `ff6385f4b6646a84052b30466023e350`, the
+same as the file on the work machine. Both relay functions deleted, the helper table dropped, the branch at its head.
+While waiting: the whole file was scanned for silences, black stretches and frozen pictures (see the block at the top).
+`tools/relay/relay.ts` is now the version that finished the film; `tools/relay/README.md` tells what was learnt.
 
 ## What exists
 
@@ -199,18 +212,14 @@ N24 line 0, N60 line 6 (boxes between two names, both whole), N73 line 7.
    `ch08` refers back to N71, N77, N78 in places not read again. The coordinates of the 24 maps of part 8 are from memory.
 4. End card: recorded, composed with the voice's times, rendered, seen on a frame. Open: the channel handle on it
    (`PUBLISH.md` section 13 item 13).
-5. `bash tools/join.sh full` ran on 17 Dec (7,892.9 s, 5,111,401,493 bytes, −14.8 LUFS; frames at the chapter times looked at). **Its upload to Drive is not finished: 2,212,495,360 of 5,111,401,493 bytes
-   (43 %) are on Drive in an open upload session.** What happened: the file was cut into 53 pieces of 97,517,568 bytes,
-   pushed to GitHub in six temporary commits (the branch was put back afterwards) and sent on by the relay function
-   `ep45-relay9`. The first 2.0 GB went in about a minute; then Google answered "429, Sorry…" to every upload call but
-   three (64, 81 and 67 MB) through thirty minutes of spaced tries, also when the function was called in other regions
-   (`?forceFunctionRegion=`). To take it up again (the session is open until 24 Dec 07:14 UTC): call the relay with the
-   session address and the piece commits, which are kept outside Git in `out/up/full_session.txt` (and in the session
-   notes of the agent); the relay asks Drive how far it is and continues there; change `base` to the commit that holds the
-   piece wanted (the batches end at pieces 6, 16, 26, 36, 46, 52). The piece commits are not on any branch; if GitHub no
-   longer serves them, or after 24 Dec, start over: `bash tools/join.sh full`, new pieces, new session, and send slowly
-   (budget 5 s a call, a minute between calls). `ep45-relay9` is left in place for this (delete it afterwards).
-   **Until then the eight part files are the film** (`PUBLISH.md` section 1 tells how to join them without encoding).
+5. **Done.** `bash tools/join.sh full` (17 Dec): `EP45_SilkRoad_FULL_1080p.mp4`, 7,892.9 s, 5,111,401,493 bytes, md5
+   `ff6385f4b6646a84052b30466023e350`, −14.8 LUFS, LRA 3.4, true peak −3.1 dBFS; frames at the eight chapter times and of
+   the end card looked at (`out/sheets/full_chapters.jpg`). **On Drive, size and md5 read back** (tenth turn). The upload
+   took 2 h 15 min: after the first 2 GB Google refused most upload requests of that session, and it counts requests, not
+   bytes, which was found only near the end (requests of 64 MiB then sent the last 460 MB in seven minutes). The middle
+   part was sent by a loop that ran inside the database. All of it, and what to do next time, is in
+   `tools/relay/README.md`, last section. An upload session opened and left
+   unfinished on the way (1.7 GB) expires by itself on 24 Dec; nothing of it shows in the folder.
 6. Replace the weak ship picture of part 1 and the honey-and-coins picture of N11 (the coins look modern). Find free
    copies of Hedin's portrait and of the Mogao cave 323 mural.
 7. Done on 17 Dec: `PUBLISH.md` sections 2 and 3 (settings, description, chapter times), row 45 of `projects/SERIES_LOG.md`.
@@ -224,8 +233,9 @@ N24 line 0, N60 line 6 (boxes between two names, both whole), N73 line 7.
   turns: about eight for the voice alone.
 - Rendering takes about five to six seconds of work for every second of film: about 80 minutes for one part, about
   eleven hours for the whole film.
-- Sending one large file to Drive through the relay: after about 2 GB in one go Google refuses further pieces ("429")
-  for at least thirty minutes, letting about 70 MB through now and then. Part files of 0.6 GB each went through without this.
+- Sending one large file to Drive through the relay: after about 110 upload requests in one session Google answers
+  "429" and lets one to three requests a minute through. With requests of 16 MiB that was 2 GB at once and then 16 to
+  46 MB a minute; the 5.1 GB film took 2 h 15 min. Larger requests (64 MiB) are the cure (`tools/relay/README.md`).
 
 ## Drive
 
@@ -263,7 +273,7 @@ Folder `EP45_SilkRoad`, id `1bknrBbCfMIFB7tTX2FmR3XVWNOR5jqE4`.
 | **`EP45_SilkRoad_part7.mp4`** | `1oeZzKRpgjv8k6B_gMD-j-Stv0F_HYffj` | **part 7 of the film, 16 min 9 s, joined again on 17 Dec**, 744,487,319 bytes, md5 `e47eac50891fd4b961a09a9baa70fd4c` (size and md5 read back from Drive) |
 | **`EP45_SilkRoad_part8.mp4`** | `1mCCug0PsJUQt5D1YUK0MoOe7J-KJuvEE` | **part 8 of the film with the end card, 16 min 42 s**, 658,201,168 bytes, md5 `c48f8ac9c2c97f6f1620d9fdd3e2c769` (size and md5 read back from Drive, 17 Dec) |
 | `EP45_narration_N80_END.zip` | `17knUCJPFOf0ZEUTXNA19XuUXV7YXilcL` | the last two recordings: N80 and the end line (mp3) |
-
+| **`EP45_SilkRoad_FULL_1080p.mp4`** | `1VU-Qso1G5TZxzzyq1pQL-UuZo40JIQ11` | **THE FILM: 2 h 11 min 33 s**, 5,111,401,493 bytes, md5 `ff6385f4b6646a84052b30466023e350` (size and md5 read back from Drive, 17 Dec) |
 
 Files of the same names that are in the Drive trash (older joins, before the mends of 17 Dec): part 2
 `1iAoaHTkxOg68Uavcxv0xaHD0aAp_EjcO`, part 3 `13AcuHeBIt6zw3l7djQiYY8UNVsWcjqrN`, part 5

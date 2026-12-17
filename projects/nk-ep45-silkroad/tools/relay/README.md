@@ -63,3 +63,40 @@ EP45 part 7 (747 MB, eight pieces, two pushes of four, three `execute_query` cal
 16 Dec 2026): no 429. Function slug `ep45-relay7`, deleted afterwards; branch reset to the commit before the pieces.
 The same way took a small file the same day: `EP45_pictures_part8_150-159.zip` (2.8 MB, one piece `p00`, one call,
 slug `ep45-relay8`), after the connector's `upload_file` had refused a second upload in one reply (rate limit).
+
+## A file over 2 GB: Google's limit on upload requests, and a loop that runs in the database (EP45 whole film, 17 Dec 2026)
+
+The whole film (5,111,401,493 bytes, 53 pieces of 97,517,568 bytes) did not go the way the part films went. It is on
+Drive, with the right size and md5, after 2 h 15 min; with what was learnt it should take a few minutes.
+
+- **Pieces:** six temporary commits (pieces 0–6, 7–16, 17–26, 27–36, 37–46, 47–52), each built on top of the head without
+  touching the working tree (`/tmp/relaybatch.sh` in the session; the steps are `git read-tree HEAD` into a second index,
+  `git hash-object -w` and `git update-index --add --cacheinfo` for each piece, `git write-tree`, `git commit-tree -p HEAD`,
+  `git push -f origin <commit>:refs/heads/<branch>`), force-pushed one after the other; the branch was put back at the end.
+  **GitHub went on serving every one of these commits by its sha after the branch had moved on** (for at least two and a
+  half hours), so all the pieces can be pushed first and sent afterwards. Before each new batch the local objects of the
+  batch before were pruned (a 5 GB film would otherwise need 5 GB more in `.git`).
+- **The limit:** the first 2.0 GB went to Drive in about three minutes, in requests of 16 MiB; then Google answered
+  "429 Sorry…" to nearly every request. A second upload session for the same file, opened 25 minutes later, took 1.7 GB
+  at once while the first was still refused, and was then refused too: the limit belongs to the session. Calling the
+  function in other regions (`?forceFunctionRegion=`) changed nothing.
+- **What the limit counts: requests, not bytes.** Measured on the throttled session: with requests of 16 MiB, 16 to
+  46 MB a minute passed (one to three requests); with requests of 2 MiB, 3 MB a minute; with requests of 64 MiB, the
+  last 460 MB went in seven minutes. A request of 64 MiB that is accepted takes 1.5 s, so nothing slows the bytes down.
+  The status question at the start of each call is a request too. Each session let about 105 to 120 requests through
+  before it was throttled (2.0 GB and 1.7 GB in 16 MiB requests).
+- **So, next time (not tried from the start):** cut the file into pieces of 67,108,864 bytes (64 MiB, under GitHub's
+  100 MB a file) and send one piece a request (`ch` = `piece` = 67108864). A film of 5 GB is then about 80 requests
+  and may never meet the limit. If it does: one request a minute goes through.
+- **The loop:** rather than calling the relay by hand for an hour, one SQL statement loops inside the database: a `DO`
+  block that calls the function (`extensions.http_post`), reads the answer, sleeps 40 s after a good call and 60 s after
+  a 429, and stops at `st: final`, writing the answer (with the Drive file id) into a table `public.relay_log` made
+  beforehand. `set statement_timeout = '80min';` goes in front of the `DO` in the same call (the default is 2 min). The
+  connector gives up waiting after about 30 s and reports "could not be reached": **the statement goes on running.**
+  Watch it with
+  `select application_name, wait_event, now() - query_start from pg_stat_activity where query like 'set statement_timeout%'`
+  (the loop writes its offset into `application_name` with `set_config`), stop it with `pg_cancel_backend(pid)`. Never
+  run two loops on one upload session. Do not call the relay from outside while the loop is inside a call.
+  The loop does not need the work machine: it keeps going in the database between turns of work.
+- Afterwards: both functions (`ep45-relay9`, `ep45-relay10`) deleted, the table dropped, the branch back at its head.
+  The second upload session (1.7 GB, never finished) expires by itself on 24 Dec; it leaves no file.

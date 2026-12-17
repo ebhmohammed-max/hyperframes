@@ -3,8 +3,8 @@
 **பட்டுப் பாதை · உண்மையில பயணம் செஞ்சது என்ன? · ஒரு வரைபடம் · எட்டு சுமைகள்** (The Silk Road · what really travelled? ·
 one map · eight loads) · நிலவன் கதைகள் · 1920×1080, 30 fps · 2 h 11 min 33 s
 
-> **State (17 Dec 2026, ninth turn): THE FILM IS MADE AS ONE FILE, `EP45_SilkRoad_FULL_1080p.mp4` (2 h 11 min 33 s,
-> 5.11 GB), and its upload to Drive did NOT finish (the eight part files are on Drive). It is NOT CHECKED BY A PERSON: nobody has watched it running or listened to the voice;
+> **State (17 Dec 2026, tenth turn): THE FILM IS MADE AS ONE FILE, `EP45_SilkRoad_FULL_1080p.mp4` (2 h 11 min 33 s,
+> 5.11 GB), and it is on Drive (https://drive.google.com/file/d/1VU-Qso1G5TZxzzyq1pQL-UuZo40JIQ11/view; size and md5 read back). It is NOT CHECKED BY A PERSON: nobody has watched it running or listened to the voice;
 > every clip was looked at on about nine still frames. No source was read in full. Before publishing: watch it, and go
 > through sections 4 to 13 (the doubts) and the brackets of the description.** Where the work stands: `STATUS.md`.
 
@@ -17,21 +17,12 @@ read: `RESEARCH_NOTES.md`. The narration so far: `SCRIPT_TA.md`. Pictures: `SHOT
 **The film to publish: `EP45_SilkRoad_FULL_1080p.mp4`** (`bash tools/join.sh full`, 17 Dec 2026): the opening, the title,
 the eight loads and the end card; 80 clips; **2 h 11 min 33 s** (7,892.9 s); 5,111,401,493 bytes; 1920×1080, 30 fps,
 H.264, AAC 192k, 48 kHz; **−14.8 LUFS**, loudness range 3.4, true peak −3.1 dBFS; md5
-`ff6385f4b6646a84052b30466023e350`. **Not on Drive yet.** Its upload stopped at
-2.2 of 5.1 GB on 17 Dec: after the first 2 GB Google answered "429, Sorry…" to the relay and kept doing so for thirty
-minutes of spaced tries. The upload session stays open until 24 Dec and can be taken up again (`STATUS.md`, "Not done
-yet", item 5).
-**Until then the film exists on Drive as the eight part files below, and they are the whole film:** the picture of the
-parts is the same stream, cut at the load cards. To make the one file from them without encoding again, download the
-eight files into one folder and run:
-
-```
-printf "file '%s'\n" EP45_SilkRoad_part{1..8}.mp4 > list.txt
-ffmpeg -f concat -safe 0 -i list.txt -c copy EP45_SilkRoad_FULL_1080p.mp4
-```
-
-(This join of the parts was not tried here; the sound of each part was encoded on its own, so listen across the seven
-joints for a click.) The measurements above are of the file joined from the clips on the work machine.
+`ff6385f4b6646a84052b30466023e350`. **On Drive: https://drive.google.com/file/d/1VU-Qso1G5TZxzzyq1pQL-UuZo40JIQ11/view** (size and md5 read
+back from Drive, 17 Dec).
+Checked by machine over the whole file (17 Dec, ffmpeg `silencedetect`, `blackdetect`, `freezedetect`): the only
+silences longer than 1.2 s are 1.9 s where the last clip passes into the end card and the last 3.7 s of the end card; the
+only black stretches are the 1.5 s lead-in of each of the eight load cards, and they fall on the chapter times; no
+picture stands still for 14 s or more. That is a scan for dead air and dropped pictures, not a viewing.
 Looked at: one frame at each of the eight chapter times and one of the end card (`out/sheets/full_chapters.jpg`); each
 chapter time lands on its load card. The picture of the clips is copied, not encoded again, so what was seen on the
 frames of each clip holds for the film.
@@ -39,7 +30,7 @@ frames of each clip holds for the film.
 Drive folder `EP45_SilkRoad`: https://drive.google.com/drive/folders/1bknrBbCfMIFB7tTX2FmR3XVWNOR5jqE4
 
 The same film in eight part files (for looking through a part at a time; **do not publish them as the film**: only
-part 8 carries the end card). Parts 2, 3, 5 and 7 were joined again on 17 Dec after 13 clips were mended (section 5
+part 8 carries the end card). Joined in order they are the same film; the one file above saves that step. Parts 2, 3, 5 and 7 were joined again on 17 Dec after 13 clips were mended (section 5
 item 12); the older files of the same names are in the Drive trash.
 
 | Part | File | Length | Size | Loudness | Link |
