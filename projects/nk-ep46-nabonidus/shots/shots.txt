@@ -1,0 +1,39 @@
+# EP46 shots. One row per picture: clip|line|name|look|subject. APPEND ONLY: the picture number is the row number.
+# Looks: G a place or a thing as it might have looked (generated; never offered as proof) · M a map drawn in code (film/maps.mjs; the
+#        subject is the map's name there; tools/mapgen.mjs renders it) · W a reproduction of a work (shots/works.tsv), none so far.
+N01|0|gate|G|the city of Babylon in 539 BC seen from the plain outside at first light: a long double wall of mud-brick with square towers, a tall gate faced with deep blue glazed bricks, the Euphrates and date palms beside it, a column of soldiers very far away filing in through the open gate with no fighting
+N01|1|hall|G|an empty throne hall of a Babylonian palace: tall mud-brick walls with a frieze of blue and yellow glazed bricks, a low stepped dais with an empty wooden throne, shafts of dusty light from high openings, nobody there
+N01|2|m_two|M|two
+N01|3|pit|G|a deep square excavation shaft dug down beside the foot of an ancient mud-brick temple platform in Mesopotamia, wooden ladders and rope baskets, tiny workers far below in loincloths carrying earth, oil lamps, layers of older brickwork in the shaft walls
+N02|0|court_night|G|an inner courtyard of a Babylonian royal palace at night, torches in wall brackets, glazed brick walls gleaming, a group of cloaked men seen only as small dark shapes at a far doorway, tense stillness
+N02|3|m_harran|M|harran
+N02|4|basalt_stele|G|a tall round-topped stele of dark basalt standing in the court of a mud-brick temple in northern Mesopotamia, its carved surface weathered and unreadable, low evening sun, a crescent standard on a pole beside it
+N02|5|ruin_temple|G|the ruin of a large mud-brick temple on the plain of Harran: collapsed walls, heaps of fallen brick overgrown with dry grass, a broken gateway, crows, grey sky
+N02|6|dream_night|G|a king's sleeping chamber in a Babylonian palace at night, empty: a low bed with wool blankets, a clay lamp burning, a high window through which a bright crescent moon is seen, deep blue shadows
+N02|7|esagila|G|the temple precinct of Marduk at Babylon: the huge stepped ziggurat of mud-brick rising over a walled court, a blue glazed shrine at its top, priests in white as tiny figures crossing the court, late sun
+N03|0|mudwall_rain|G|rain falling on an old Mesopotamian temple wall of sun-dried mud-brick, the surface melting into runnels of mud, fallen lumps at its foot, puddles
+N03|1|old_foundation|G|a trench cut along the base of a mud-brick temple exposing a much older foundation of baked bricks laid in bitumen, a taut measuring cord pegged along it, workers' tools lying about, nobody close
+N03|2|deposit_box|G|inside a foundation corner of an ancient Mesopotamian temple: a small box built of baked bricks, its lid slab moved aside, in it a barrel-shaped clay cylinder lying on reed matting, its surface dusty and unreadable, lamp light
+N03|3|m_sippar|M|sippar
+N03|5|leaning_wall|G|a tall mud-brick temple wall in Babylonia visibly leaning and cracked from top to bottom, propped with palm-trunk beams, bricks bulging, a few small figures far away looking up at it
+N04|2|found_deposit|G|at the bottom of a deep excavation shaft: a corner of very ancient baked-brick foundation just cleared of earth, a lamp set on it, hands with a brush at the edge of the frame, dust hanging in a shaft of daylight from above
+N04|6|new_temple|G|a newly built Babylonian temple of mud-brick with whitewashed walls and stepped buttresses shining in the sun, long cedar beams being hauled up a ramp to the roof by teams of tiny figures
+N05|0|lost_city|G|a low, bare, featureless mound on a flat river plain in Iraq at dusk, a braided river in the distance, nothing standing, a single bird, wide empty sky
+N05|4|gully|G|after a cloudburst: a fresh gully cut by rainwater through a mound of earth beside a mud-brick ruin, wet clay, pooled water, and in the side of the gully a straight line of ancient baked bricks washed clean
+N06|0|m_ur|M|ur
+N06|2|ur_ziggurat|G|the great ziggurat of Ur in the sixth century BC: a broad stepped tower of mud-brick faced with baked brick, three long stairways meeting at a gate, a walled court and palm gardens beside it, river haze
+N07|1|army_west|G|a Babylonian army on the march across a dry steppe at dawn seen from far away and above: a long column of infantry with spears, a few chariots, pack donkeys, a trail of dust, heading towards the dark western horizon
+N07|3|m_toTema|M|toTema
+N07|4|tema_oasis|G|the oasis town of Tayma in north-west Arabia in the sixth century BC: dense date-palm groves inside a long town wall of stone and mud-brick, a well with a wooden wheel, sandstone outcrops and open desert beyond, golden light
+N07|5|m_six|M|six
+N08|1|m_apart|M|apart
+N08|2|akitu|G|the New Year festival procession in Babylon seen from far away: a wide processional street between high walls of blue glazed brick, a veiled divine statue carried on a litter, a dense crowd of tiny figures lining the way, banners, bright morning
+N09|5|qumran|G|pale limestone cliffs with dark cave openings above the shore of the Dead Sea, harsh sun, no people, heat haze
+N10|1|tema_dig|G|a present-day archaeological excavation at an oasis in Saudi Arabia: square trenches cut into ancient stone walls, shade nets on poles, measuring rods, a few workers in sun hats far away, palm groves behind
+N10|3|hait_rock|G|a black basalt rock face at the edge of a volcanic lava field in northern Arabia, palm groves of an oasis in the valley below, afternoon light, no people
+N10|4|m_padakku|M|padakku
+N12|2|opis_river|G|a wide slow river in the Mesopotamian plain at dawn, reed banks, two armies as lines of tiny figures facing each other far away on the flat far bank, dust rising, seen from a low rise
+N12|3|m_fall|M|fall
+N13|4|m_carmania|M|carmania
+N14|5|harran_mosque|G|the ruins of a medieval great mosque on a dry plain in upper Mesopotamia: a tall square stone minaret, broken arches, worn stone steps at a gateway in the foreground, late afternoon, no people
+N14|6|m_finds|M|finds
