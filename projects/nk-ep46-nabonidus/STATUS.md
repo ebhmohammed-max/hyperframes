@@ -1,41 +1,42 @@
 # EP46 status (Nabonidus): IN PROGRESS, not finished
 
-Written 17 Dec 2026, at the end of the third working turn. The finished film has not been delivered.
+Written 17 Dec 2026, at the end of the fourth working turn. The finished film has not been delivered.
 
-## What happened
-The workspace was reset before this turn. Git kept the script, the code and the documents. Everything git ignores was lost:
-all 16 recordings, all 20 generated pictures, the 11 maps and the 11 rendered pieces. Nothing had been saved on Drive.
-This turn made as much as the tool limits allow again (ten pictures and ten recordings a turn) and saved each file on
-Drive as soon as it existed.
+## Background
+The workspace was reset before the third turn; everything git ignores was lost and had to be made again (ten pictures and
+ten recordings a turn). Every recording, picture and rendered piece is now saved in the Drive folder `EP46_Nabonidus`
+(id `1c-301-TwuF5l7weSeBXhB_xTyrzyLtv7`) in the turn it is made. `tools/restore.sh` puts them back after a reset.
 
-## Done (and where it is)
-- Script (15 clips, 120 lines, 2,424 words), the look, plates, 36 shot rows (25 pictures, 11 maps): in git, unchanged.
-- Recordings made again (voice-02), each compared word for word with `narration/text/`: N01, N02, N03, N06, N08, N11,
-  N12, N13, N14, END. They run 2–9 % shorter than the lost ones; `narration/align.json` is of the new files.
-- Pictures made again: 001, 002, 004, 005, 007, 008, 009, 010, 021, 027.
-- Maps drawn again (11, `node tools/mapgen.mjs`).
-- Rendered (7 of 17 pieces): TITLE 10.0 s, END 12.0 s, N01 81.8 s, N02 98.9 s, N06 92.8 s, N08 99.5 s, N11 92.6 s.
-  One or two frames of N01, N02, N06, N08 and N11 were looked at; none was watched through.
-  Loudness: N01 -16.4, N02 -17.2, N06 -16.4, N08 -16.5, N11 -16.9 LUFS (peaks -1.4 to -1.6 dBFS); the join gain stays +2.5 dB.
-- Drive folder `EP46_Nabonidus` (id `1c-301-TwuF5l7weSeBXhB_xTyrzyLtv7`): `EP46_narration_a.zip`, `EP46_pictures_a.zip`,
-  `EP46_clip_<id>.mp4` for every rendered piece. `tools/restore.sh` puts them back after a reset.
+## Done
+- Script (15 clips, 120 lines, 2,424 words), the look, plates, 36 shot rows (25 pictures, 11 maps): in git.
+- Recordings: all 16 (N01–N15, END), voice-02. The text sent for each was compared word for word with `narration/text/`;
+  none was listened to. `narration/align.json` is of these files.
+- Pictures: 20 of 25 (001, 002, 004, 005, 007–013, 015–019, 021, 022, 024, 027). Of these:
+  - 016 came back as a modern dig (gloves, plastic buckets): not used, to make again (`shots/redo.md`).
+  - 012 and 019 came back with modern things at the right; they are used through a crop window (`CROP` in
+    `tools/sheet.py`) and are a little softer than their neighbours.
+- Maps: 11.
+- Rendered (10 of 17 pieces): TITLE 10.0, END 12.0, N01 81.8, N02 98.9, N03 86.9, N05 93.5, N06 92.8, N07 97.6,
+  N08 99.5, N11 92.6 s. One or two frames of each narrated clip were looked at; none was watched through.
+  Loudness -16.4 to -17.2 LUFS, peaks -1.4 to -1.6 dBFS; the join gain stays +2.5 dB.
+- On Drive: `EP46_narration_a.zip`, `_b.zip`; `EP46_pictures_a.zip`, `_b.zip`; `EP46_clip_<id>.mp4` for the ten pieces.
 
 ## Not done
-- Recordings: N04, N05, N07, N09, N10, N15 (texts in `narration/text/`).
-- Pictures (15): 011, 012, 013, 015, 016, 017, 018, 019, 022, 024, 028, 029, 030, 032, 035. Ten a turn: two more turns.
-  Of these 028, 029, 030, 032 and 035 were never made, so the clips that use them (N09, N10, N12–N15) have never been
-  seen complete.
-- Render of N03, N04, N05, N07, N09, N10, N12, N13, N14, N15; the join (`tools/join.sh full`); loudness of the joined film;
-  chapter times and section 1 of `PUBLISH.md`; delivery of the film; final check of row 46 in `projects/SERIES_LOG.md`.
+- Pictures (6): 028, 029, 030, 032, 035 (never made) and 016 again (wording in `shots/redo.md`).
+- Render of N04 (waits for 016), N09 (028), N10 (029, 030), N12 (032), N13 (028), N14 (016, 035), N15 (030):
+  about 630 s of film, 55–60 minutes of queue. These six clips besides N04 have never been seen complete.
+- The join (`tools/join.sh full`); loudness of the joined film; chapter times and section 1 of `PUBLISH.md`
+  (`tools/chapters.py`); delivery of the film; final check of row 46 in `projects/SERIES_LOG.md`.
 
 ## Order of the next turn
-1. Recordings N04, N05, N07, N09, N10, N15 → `EP46_narration_b.zip` on Drive; `align.py` with those ids.
-2. Pictures 011, 012, 013, 015 (N03 complete), 016, 017, 018, 019, 022, 024 → `EP46_pictures_b.zip` on Drive.
-3. `node film/gen.mjs` for all clips; render each clip that prints no MISSING; upload each mp4.
-4. The turn after: 028, 029, 030, 032, 035; the last renders; join; deliver.
+1. Pictures 028, 029, 030, 032, 035 (prompts in `shots/prompts.json`) and 016 (`shots/redo.md`); look at each;
+   `EP46_pictures_c.zip` to Drive; `cp images/raw/*.jpg out/raw/; $PY tools/sheet.py 1 36`.
+2. `node film/gen.mjs N04 N09 N10 N12 N13 N14 N15` (no MISSING), stills of the plates not yet seen, then one queue:
+   `renderq.sh N04 N09 N10 N12 N13 N14 N15`; upload each mp4.
+3. `bash tools/join.sh full`; loudness; `$PY tools/chapters.py`; `PUBLISH.md`; deliver; `SERIES_LOG.md`; commit.
 
 ## Known doubts (full list: PUBLISH.md, section 4)
 - Sippar–Babylon: Wikipedia prints "some 69 km"; the coordinates give about 60 km. The film says 60.
 - The 26 lines at al-Ḥāʾiṭ: no published reading found; that none exists is not proven.
 - No specialist has read the script. Livius translations were read in parts and through search extracts.
-- The new recordings were checked against the text by comparing the text sent, not by listening.
+- The recordings were checked against the text by comparing the text sent, not by listening.
