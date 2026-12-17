@@ -5,6 +5,14 @@ Rebuilt from v1 through Story Architecture (`STORY_ARCHITECTURE.md`, Drive-saved
 
 ---
 
+## PACKAGE (Bible Stage 0 — draft first: working title · thumbnail concept · one-sentence promise)
+
+- **Working title:** *The Fleet That Fed Rome* — honest, delivered on by the hook (fleet/lines motif; no clickbait inflation).
+- **Thumbnail concept (no fabricated likeness — ship/landscape only):** the corbita silhouette from plate 201 heeled hard in a slate storm-sea, low horizon, one shaft of warm light on the sail; oversized **"15 DAYS"** numeral (EB Garamond bold) half-sunk behind the wave line, small Oswald label "ROME'S GRAIN MARGIN" in gold rule beneath. Palette = storm-slate vs grain-gold (matches film grade). Honest per Title/Thumbnail Alignment Test: the 15-day margin is the verified claim the video pays off; no faces, no AI-disclosure needed, no implication of a real person.
+- **One-sentence promise:** *Rome fed a million people who grew none of their own food — on a fifteen-day margin, moved by a private fleet the empire could not see.* (Matches MBQ + Head-Fake; no view/outcome promises.)
+
+---
+
 ## COLD OPEN — 0:00–0:50 · hook H1
 
 **[0:00 CONTEXT — first frame shows the subject: granary interior, shaft of light; text card "A.D. 51"]**
