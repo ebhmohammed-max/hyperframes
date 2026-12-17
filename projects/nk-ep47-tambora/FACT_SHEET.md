@@ -75,7 +75,7 @@ reading · **O** our explanation.
 | Bengal: seasons out of order in 1816; cholera spreading from 1817; a link to Tambora is argued | H | Gillen D'Arcy Wood and others | Debated; the film says so |
 
 ## 8. Pictures
-- Every picture is drawn for the film in the manner of an aquatint of the 1810s. None is a document. None shows a real person's face.
+- Every picture is generated for the film in the series style (a realistic documentary still). None is a photograph of the time (there were none in 1816), none is a document, none shows a real person's face.
 - The frost at Madras is not pictured. The Madras pictures show the sea front and the observatory in ordinary weather.
 - The charts carry no political borders. The hatched areas are signs for a region, not measured outlines. The ring on the sound chart
   is a true circle of 2,600 km round Tambora.

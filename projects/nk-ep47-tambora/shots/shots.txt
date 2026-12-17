@@ -1,5 +1,5 @@
 # clip|line|name|look|subject      (append only: the running number of a picture is its row)
-# G = generated print (hand-coloured aquatint manner), M = chart drawn in code (film/maps.mjs)
+# G = generated picture (series style: a realistic documentary still), M = chart drawn in code (film/maps.mjs)
 N01|0|thermometer|G|a mercury thermometer of the 1810s with a brass scale plate hanging on the outside wall of a wooden farmhouse beside a small-paned window, frost on the lower panes, bare garden beyond under a grey sky
 N02|0|m_ne|M|ne
 N02|0|frost_field|G|a hill farm in New England in May 1816: rows of young corn seedlings blackened and killed by frost in a stony field, a dry-stone wall, a white clapboard farmhouse and barn, bare hills behind, hard cold morning light, a farmer far away seen from behind

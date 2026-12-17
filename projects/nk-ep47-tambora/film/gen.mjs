@@ -4,7 +4,7 @@
 // blank paper. No film grain, no flicker, no vignette, no black bars.
 // Part cards: the case sheet on the left (six ruled rows; the rows already told are written and ticked, this part's row is written
 // now, the rows to come are empty), beside it the part's place in the case, its title, its date and its matter.
-// Pictures: G = a generated print (hand-coloured aquatint manner; the camera drifts slowly), M = a chart drawn in code (film/maps.mjs).
+// Pictures: G = a generated picture in the series style (realistic documentary still; the camera drifts slowly), M = a chart drawn in code (film/maps.mjs).
 // one narration clip → one HyperFrames composition in film/Nxx/.
 //   node film/gen.mjs N01            → film/N01/ (index.html + compositions/pic|cap|ovl.html)
 //   node film/gen.mjs N01 --to 5     → only lines q00..q05 (preview), fades out after the last one

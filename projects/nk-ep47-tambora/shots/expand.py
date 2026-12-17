@@ -1,22 +1,23 @@
 #!/usr/bin/env python3
 """shots/shots.txt -> shots/prompts.json, SHOTLIST.md.  Run from the project folder:  python3 shots/expand.py
 EP47 picture code. The film is a page; every picture is a print set into it. Kinds of picture:
-- G: a place or a thing as it might have looked, generated for this film in the manner of a hand-coloured aquatint of the 1810s
-  (the kind of print the years 1815 and 1816 themselves were pictured in). People only far away, no face.
+- G: a place or a thing as it might have looked, generated for this film in the series style
+  (a realistic documentary still, as in EP46 and before). People only far away, no face.
 - M: a chart drawn in code (film/maps.mjs), rendered to a still by tools/mapgen.mjs. The charts carry no political borders.
 Rules of this film:
 - No generated face of any real person. No writing in any generated picture: every text is a plate set in type by the film.
-- A generated picture is never offered as proof. It is drawn, and looks drawn: nobody can take it for a photograph or for a print of the time.
+- A generated picture is never offered as proof; where the voice speaks of a find or a document, the plate carries the claim.
 - The frost at Madras is NOT pictured anywhere: the film treats it as unproven."""
 import json, collections, os, re
 NOPE = "no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it"
-FRAME = "the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars"
+FRAME = "full-bleed 16:9 image filling the whole frame edge to edge with no black bars"
 CROP = "composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
-STYLE = "Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon"
+# 17 Dec 2026, the user: the picture style stays the series style (as in EP46 and before). The aquatint prints of the first try are dropped.
+STYLE = "Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon"
 TAIL = STYLE + ", " + NOPE + ", " + FRAME + ", " + CROP
 CAST = {}
 LOOK = {
- "G": ("a place or a thing, generated as a print", "No person shown close, no face"),
+ "G": ("a place or a thing, generated", "Documentary photography in natural light, no person shown close, no face"),
  "M": ("a chart drawn in code (film/maps.mjs)", ""),
  "W": ("a reproduction of a work of the period", ""),
  "D": ("a detail of a reproduction, filling the frame (shots/details.tsv)", ""),
