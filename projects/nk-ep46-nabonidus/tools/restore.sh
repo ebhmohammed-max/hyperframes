@@ -5,7 +5,8 @@
 #   EP46_narration_<x>.zip   Nxx.mp3, END.mp3 (flat)
 #   EP46_pictures_<x>.zip    NNN.jpg as generated (flat)
 #   bash tools/setup.sh && bash tools/restore.sh
-# Rendered clips are not on Drive (too large to save one by one); render them again: tools/renderq.sh.
+#   EP46_clip_<id>.mp4       rendered pieces (40–50 MB each), optional: a clip is valid only while its recording, pictures
+#                            and plates are unchanged; render.sh skips a clip whose mp4 exists
 set -e
 . /tmp/hfenv.sh
 cd "$(dirname "$0")/.."
@@ -14,6 +15,7 @@ mkdir -p out/raw out/img out/sheets out/renders out/final look narration images/
 for z in $GD/EP46_narration_*.zip; do [ -e "$z" ] && unzip -o -q "$z" -d narration/; done
 for z in $GD/EP46_pictures_*.zip;  do [ -e "$z" ] && unzip -o -q "$z" -d images/raw/; done
 cp images/raw/*.jpg out/raw/ 2>/dev/null || true
+for m in $GD/EP46_clip_*.mp4; do [ -e "$m" ] && { b=$(basename "$m" .mp4); cp "$m" out/renders/${b#EP46_clip_}.mp4; }; done
 ln -sfn ../narration shared/vo; ln -sfn ../out/img shared/plates
 node tools/mapgen.mjs                      # the 11 maps → out/raw
 $PY tools/sheet.py 1 36 || true            # out/img; lists the pictures still missing
