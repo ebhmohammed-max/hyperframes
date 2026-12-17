@@ -194,7 +194,7 @@ export function build(cid, opt = {}) {
   let cardCss = "", cardHtml = "", cardJs = "";
   if (hasCard) {
     const no = Number(clip.sec), X0 = 720, W = 1080;
-    const tfs = Math.min(150, Math.floor(W / (1.08 * tw(clip.title)))), qfs = Math.min(58, Math.floor(W / (0.8 * tw(clip.stamp))));
+    const tfs = Math.min(150, Math.floor(W / (1.08 * tw(clip.title)))), qfs = Math.min(58, Math.floor(W / (1.02 * tw(clip.stamp))));
     const BG = cardBg();
     const ours = clip.card.includes(18), tab = annal("k-tab", { x: 190, y: 150, w: 400, rowH: 34, label: ours ? clip.yr : "" });
     const st = clip.card.filter((k) => k < 18).map((k) => ROWS[k]), note = ours ? "பலகையில இல்லாத வரி" : st.every((x) => x === "lost") ? "பலகையில இந்த வரி உடைஞ்சு போயிருக்கு" : st.every((x) => x === "frag") ? "பலகையில சில சொற்கள் மட்டும் மிஞ்சியிருக்கு" : "";

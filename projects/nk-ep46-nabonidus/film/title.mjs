@@ -9,7 +9,7 @@ import { L, WALL, CLAY, INCISED, annal, ANNAL_DEFS, tw } from "./annal.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const D = 10, TT = 0.5, T2 = 1.7, T3 = 2.5, TN = 3.3, TV = [5.0, 5.8, 6.6];
-const tab = annal("t-tab", { x: 190, y: 150, w: 400, rowH: 34 }), VERBS = TITLE[1].split(" · "), X0 = 700, nfs = Math.min(132, Math.floor(1.75 * 1120 / tw(TITLE[0]))) /* tw() counts wide: measured on the render of 17 Dec, the name stood 546 px wide */;
+const tab = annal("t-tab", { x: 190, y: 150, w: 400, rowH: 34 }), VERBS = TITLE[1].split(" · "), X0 = 700, nfs = Math.min(132, Math.floor(1120 / tw(TITLE[0])));
 
 const css = `    ${FONTS.sansTa}
     ${FONTS.anek}
