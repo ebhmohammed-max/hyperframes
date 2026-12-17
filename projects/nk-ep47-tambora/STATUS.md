@@ -17,8 +17,8 @@
 - `script/align.py`: 0 lines flagged.
 - `tools/caplines.mjs`: 0 of 181 captions over two lines.
 - `tools/lint_empty.mjs`: no plate stands empty over 2 s.
-- `tools/statwidth.mjs`: 0 number cards too wide; 4 chips wrap inside their box (N01 line 5, N03 line 2, N05 line 4, N06 line 1), not yet looked at in a frame.
-- `tools/platecheck.mjs`: 44 words flagged. 21 are separators and units (`·`, `°C`, `கி.மீ.`). The other 23 are source labels (`மேரி ஷெல்லி · ஃப்ராங்கன்ஸ்டைன் முன்னுரை, 1831`) and other grammatical forms of a spoken word (`புத்தகங்கள்` for `புத்தகங்களுக்கும்`, `சோதனை` for `சோதிச்சுது`). Read one by one; none adds a fact the voice does not give.
+- `tools/statwidth.mjs`: 0 number cards too wide; 4 chips are too wide for one slip (N01 line 5, N03 line 2, N05 line 4, N06 line 1); the generator cuts each in two. All four looked at in a frame: good. In N05 line 4 the slips lay on the number card `2,600 கி.மீ.`; the card now leaves before they come.
+- `tools/platecheck.mjs`: 44 words flagged. 21 are separators and units (`·`, `°C`, `கி.மீ.`). The other 23 are source labels (`மேரி ஷெல்லி · ஃப்ராங்கன்ஸ்டைன் முன்னுரை, 1831`) and other grammatical forms of a spoken word (`புத்தகங்கள்` for `புத்தகங்களுக்கும்`, `சோதனை` for `சோதிச்சுது`). Read one by one. The source labels do add something the voice does not say in that line: the name of the work and its year (Mary Shelley's 1831 preface, Byron's "Darkness"); both are in `FACT_SHEET.md`.
 
 ## Not checked
 - Nobody has listened to the recordings. The sent text of N02 was not compared word for word with the script. Years are sent with a hyphen before the suffix; how that sounds is not checked.

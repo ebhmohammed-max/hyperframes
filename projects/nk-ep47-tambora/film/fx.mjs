@@ -56,7 +56,7 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-pk { position: absolute; left: 0; top: 0; width: 1400px; text-align: center; font: 600 30px/1.5 ${SAN}; letter-spacing: 0.05em; color: ${L.blue}; white-space: nowrap; opacity: 0; }
     .fx-pa, .fx-pb { position: absolute; top: 84px; width: 640px; text-align: center; padding: 18px 0 26px 0; opacity: 0; }
     .fx-pa { left: 0; } .fx-pb { left: 760px; }
-    .fx-pn { font: 600 150px/1.3 ${NUM}; white-space: nowrap; }
+    .fx-pn { font: 600 150px/1.3 ${NUM}; font-variant-numeric: lining-nums; white-space: nowrap; }
     .fx-pa .fx-pn { color: ${L.ink}; } .fx-pb .fx-pn { color: ${L.red}; }
     .fx-pl { margin-top: 12px; font: 600 36px/1.5 ${SAN}; white-space: nowrap; color: ${L.ink2}; }
     .fx-pv { position: absolute; left: 699px; top: 130px; width: 2px; height: 240px; background: ${L.ink}; transform-origin: 50% 0%; }
@@ -70,7 +70,7 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-tr { margin: 6px auto 20px auto; width: 260px; height: 4px; background: ${L.red}; transform-origin: 50% 50%; }
     .fx-tm { font: 600 46px/1.5 ${SAN}; color: ${L.blue}; white-space: nowrap; opacity: 0; }
     .fx-yr { position: absolute; right: 96px; top: 122px; text-align: right; padding: 2px 30px 12px 30px; ${SLIP} opacity: 0; }
-    .fx-yn { font: 600 112px/1.12 ${NUM}; letter-spacing: 0.01em; color: ${L.ink}; white-space: nowrap; }
+    .fx-yn { font: 600 112px/1.32 ${NUM}; letter-spacing: 0.01em; color: ${L.ink}; white-space: nowrap; }
     .fx-ye { font: 700 52px/1 ${SAN}; letter-spacing: 0; color: ${L.ink2}; padding-right: 20px; }
     .fx-yb { margin: 0 0 0 auto; width: 100%; height: 3px; background: ${L.red}; transform-origin: 100% 50%; }
     .fx-ys { margin-top: 8px; font: 600 33px/1.4 ${SAN}; color: ${L.ink2}; white-space: nowrap; }
@@ -81,7 +81,7 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-dots { position: absolute; left: 130px; top: 150px; width: 1660px; height: 680px; }
     .fx-da { position: absolute; left: 0; top: 0; width: 380px; } .fx-db { position: absolute; left: 420px; top: 0; width: 1240px; }
     .fx-dl { font: 600 44px/1.4 ${SAN}; color: ${K.ink}; white-space: nowrap; opacity: 0; }
-    .fx-dn { font: 600 124px/1.12 ${NUM}; color: ${K.mint}; white-space: nowrap; opacity: 0; }
+    .fx-dn { font: 600 124px/1.12 ${NUM}; font-variant-numeric: lining-nums; color: ${K.mint}; white-space: nowrap; opacity: 0; }
     .fx-d1 { position: absolute; left: 6px; top: 244px; width: 7px; height: 7px; border-radius: 50%; background: ${K.mint}; opacity: 0; }
     .fx-d1r { position: absolute; left: -11.5px; top: 226.5px; width: 38px; height: 38px; border-radius: 50%; border: 2.5px solid ${K.mint}; opacity: 0; }
     .fx-df { position: absolute; left: 420px; background-image: radial-gradient(circle at 50% 50%, ${K.mint} 0, ${K.mint} 3.3px, rgba(35,95,124,0) 3.9px); }`;
