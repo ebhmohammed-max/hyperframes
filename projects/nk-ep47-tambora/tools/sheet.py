@@ -14,7 +14,7 @@ TOP = {18: 0}  # 018: the window takes the top of the picture, so the sun stands
 # sun stays whole inside the window the hazy sky is carried 45 px further up (PADTOP: the top rows stretched). 023 flew a Dutch
 # tricolour over the fort; in April 1815 Java was under British rule, so the picture is cut below the flag (the bare staff stays).
 CROP = {18: (45, 9, 1319, 737), 23: (0, 150, 1376, 768)}  # boxes are in the picture AFTER the black-bar trim (018: 11 px left, 13 px top)
-PADTOP = {18: 45}
+PADTOP = {18: 140}  # 45 was too little: the camera's drift cut the sun at the window's upper edge (seen in the first N04 render)
 def paper_margin(g):
     """EP47: a print can come back with a margin of blank paper and a plate line (the style test did, on all four sides).
     A row or column belongs to the margin while it is light and almost uniform. Returns (left, top, right, bottom) in px."""
@@ -44,9 +44,16 @@ for i, n in enumerate(range(a, b + 1)):
     if min(pm) >= 4:  # a margin on all four sides (a chart has plain paper on one side only, and is left alone): cut it and 8 px more for the plate line
         print("paper", n, pm); w0, h0 = im.size; l_, t_, r_, b_ = [v + 8 for v in pm]; im = im.crop((l_, t_, w0 - r_, h0 - b_))
     if n in CROP: im = im.crop(CROP[n])
-    if n in PADTOP:
-        w0, h0 = im.size; pad = PADTOP[n]; ext = im.crop((0, 0, w0, 10)).resize((w0, pad), Image.BILINEAR)
-        cv0 = Image.new("RGB", (w0, h0 + pad)); cv0.paste(ext, (0, 0)); cv0.paste(im, (0, pad)); im = cv0
+    if n in PADTOP:  # more sky above: the top rows' colour per column, smoothed, with the picture's own grain put back (plain stretching smeared the grain into streaks)
+        import numpy as np
+        w0, h0 = im.size; pad = PADTOP[n]; A = np.asarray(im).astype(np.float32)
+        base = A[:12].mean(axis=0); k = 161; ker = np.ones(k) / k
+        base = np.stack([np.convolve(np.pad(base[:, c], k // 2, mode="edge"), ker, mode="valid") for c in range(3)], axis=1)
+        sd = float((A[2:40, 100:400].mean(axis=2) - A[2:40, 100:400].mean(axis=2).mean()).std()); rg = np.random.default_rng(n)
+        side = np.concatenate([base[:150], base[-150:]]).mean(axis=0)  # the sky's colour away from the sun's halo
+        t = np.linspace(1, 0, pad, dtype=np.float32)[:, None, None]; t = t * t * (3 - 2 * t)  # 1 at the top of the new sky, 0 where it meets the picture
+        ext = base[None, :, :] * (1 - t) + side[None, None, :] * t + rg.normal(0, sd, (pad, w0, 1)).astype(np.float32)
+        im = Image.fromarray(np.clip(np.concatenate([ext, A], axis=0), 0, 255).astype(np.uint8))
     w, h = im.size
     if i == 0: print("size", w, h, os.path.getsize(p))
     # EP47: the print window of the page is 1800 x 800 at (60, 92), centre y = 492. The pictures come back wider than 16:9 (about 2.3:1),
