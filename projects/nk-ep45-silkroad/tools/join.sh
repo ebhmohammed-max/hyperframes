@@ -7,7 +7,7 @@
 # The sound gets ONE gain for the whole film (tools/gain.txt, dB) and a peak limiter, then AAC 192k. Measured on N01 (15 Dec 2026):
 # -16.5 LUFS, peak -1.5 dBFS, the same as the earlier films, so the gain stays +2.5 dB (about -14.7 LUFS after the limiter).
 # Measure a joined file again (ffmpeg -af ebur128=peak=true) and correct gain.txt if it is off by 0.5 or more.
-# Size: about 0.46 MB per film second (a part of 16 minutes is about 450 MB, the whole film about 3.4 GB).
+# Size: about 0.65 MB per film second (a part of 16 minutes is 560 to 750 MB; the whole film, 7,893 s, came to 5.1 GB).
 set -e
 . /tmp/hfenv.sh
 cd "$(dirname "$0")/.."

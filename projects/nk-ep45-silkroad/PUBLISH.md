@@ -1,12 +1,12 @@
 # EP45 publish sheet
 
 **பட்டுப் பாதை · உண்மையில பயணம் செஞ்சது என்ன? · ஒரு வரைபடம் · எட்டு சுமைகள்** (The Silk Road · what really travelled? ·
-one map · eight loads) · நிலவன் கதைகள் · 1920×1080, 30 fps · planned 2 h 2 min
+one map · eight loads) · நிலவன் கதைகள் · 1920×1080, 30 fps · 2 h 11 min 33 s
 
-> **State (16 Dec 2026, eighth turn): NOT READY TO PUBLISH. Parts 1–7 of 8 are on Drive as part films. Not
-> made: the voice of N80 and of the end card, the renders of part 8, new joins of parts 2, 3 and 5 (seven clips mended
-> after delivery), and the one joined film. This sheet is a draft and is filled part by part.** Where the work stands:
-> `STATUS.md`.
+> **State (17 Dec 2026, ninth turn): THE FILM IS MADE AS ONE FILE, `EP45_SilkRoad_FULL_1080p.mp4` (2 h 11 min 33 s,
+> 5.11 GB), and its upload to Drive did NOT finish (the eight part files are on Drive). It is NOT CHECKED BY A PERSON: nobody has watched it running or listened to the voice;
+> every clip was looked at on about nine still frames. No source was read in full. Before publishing: watch it, and go
+> through sections 4 to 13 (the doubts) and the brackets of the description.** Where the work stands: `STATUS.md`.
 
 Topic as given: "The Real Impact of the Silk Road | Extra Long Historical Documentary", "120+ Minutes".
 The form and the plan of the eight parts: `OUTLINE.md`. Facts and doubts: `FACT_SHEET.md`. Sources and how each was
@@ -14,26 +14,47 @@ read: `RESEARCH_NOTES.md`. The narration so far: `SCRIPT_TA.md`. Pictures: `SHOT
 
 ## 1. The film file
 
-**The one film to publish is not made yet.** It will be `EP45_SilkRoad_FULL_1080p.mp4` (`bash tools/join.sh full`), made
-when all 80 clips, the title and the end card are rendered. Do not publish the part files as the film: they are steps
-of the work, without the end card, and nobody has watched one of them running.
+**The film to publish: `EP45_SilkRoad_FULL_1080p.mp4`** (`bash tools/join.sh full`, 17 Dec 2026): the opening, the title,
+the eight loads and the end card; 80 clips; **2 h 11 min 33 s** (7,892.9 s); 5,111,401,493 bytes; 1920×1080, 30 fps,
+H.264, AAC 192k, 48 kHz; **−14.8 LUFS**, loudness range 3.4, true peak −3.1 dBFS; md5
+`ff6385f4b6646a84052b30466023e350`. **Not on Drive yet.** Its upload stopped at
+2.2 of 5.1 GB on 17 Dec: after the first 2 GB Google answered "429, Sorry…" to the relay and kept doing so for thirty
+minutes of spaced tries. The upload session stays open until 24 Dec and can be taken up again (`STATUS.md`, "Not done
+yet", item 5).
+**Until then the film exists on Drive as the eight part files below, and they are the whole film:** the picture of the
+parts is the same stream, cut at the load cards. To make the one file from them without encoding again, download the
+eight files into one folder and run:
 
-Part files so far, on Drive, folder `EP45_SilkRoad`
-(https://drive.google.com/drive/folders/1bknrBbCfMIFB7tTX2FmR3XVWNOR5jqE4); 1920×1080, 30 fps, H.264, AAC 192k:
+```
+printf "file '%s'\n" EP45_SilkRoad_part{1..8}.mp4 > list.txt
+ffmpeg -f concat -safe 0 -i list.txt -c copy EP45_SilkRoad_FULL_1080p.mp4
+```
 
-| Part | File | Length | Loudness | Link |
-|---|---|---|---|---|
-| 1 the name | `EP45_SilkRoad_part1.mp4` | 16 min 19 s | −14.9 LUFS | https://drive.google.com/file/d/1i_Go9nW_kHsyaHNG2KuUhPSkcr7EeW1K/view |
-| 2 the merchants | `EP45_SilkRoad_part2.mp4` | 16 min 35 s | −14.7 LUFS | https://drive.google.com/file/d/1iAoaHTkxOg68Uavcxv0xaHD0aAp_EjcO/view |
-| 3 one religion | `EP45_SilkRoad_part3.mp4` | 16 min 21 s | −14.8 LUFS | https://drive.google.com/file/d/13AcuHeBIt6zw3l7djQiYY8UNVsWcjqrN/view |
-| 4 many beliefs | `EP45_SilkRoad_part4.mp4` | 16 min 36 s | −14.9 LUFS | https://drive.google.com/file/d/1mgwtYSUdjPv5nyNnPGzRtrkXojIbE1md/view |
-| 5 paper and numbers | `EP45_SilkRoad_part5.mp4` | 16 min 50 s | −14.9 LUFS | https://drive.google.com/file/d/1RI1u5vAlhQWrrS-MoB9UvRCv77f6Xxwo/view |
-| 6 crops and tools | `EP45_SilkRoad_part6.mp4` | 16 min 2 s | −14.8 LUFS | https://drive.google.com/file/d/1GqAtttNvAx7MtcWU_L_7NkN2DOv-YhUZ/view |
-| 7 an empire and a disease | `EP45_SilkRoad_part7.mp4` | 16 min 9 s | −14.7 LUFS | https://drive.google.com/file/d/1zW4K9DH1zeE87cuDfWdgFOBXFgPyi003/view |
+(This join of the parts was not tried here; the sound of each part was encoded on its own, so listen across the seven
+joints for a click.) The measurements above are of the file joined from the clips on the work machine.
+Looked at: one frame at each of the eight chapter times and one of the end card (`out/sheets/full_chapters.jpg`); each
+chapter time lands on its load card. The picture of the clips is copied, not encoded again, so what was seen on the
+frames of each clip holds for the film.
 
-Parts 1–7 together: 1 h 54 min 52 s. Part 8 is not made (`STATUS.md`): nine of its ten clips are recorded and composed, their
-renders are running; the last clip and the end card are not recorded. **Parts 2, 3 and 5 on Drive carry faults that are
-mended in the code but not yet rendered** (section 5 item 12); they will be joined and uploaded again.
+Drive folder `EP45_SilkRoad`: https://drive.google.com/drive/folders/1bknrBbCfMIFB7tTX2FmR3XVWNOR5jqE4
+
+The same film in eight part files (for looking through a part at a time; **do not publish them as the film**: only
+part 8 carries the end card). Parts 2, 3, 5 and 7 were joined again on 17 Dec after 13 clips were mended (section 5
+item 12); the older files of the same names are in the Drive trash.
+
+| Part | File | Length | Size | Loudness | Link |
+|---|---|---|---|---|---|
+| 1 the name | `EP45_SilkRoad_part1.mp4` | 16 min 19 s | 700,380,064 | −14.9 LUFS | https://drive.google.com/file/d/1i_Go9nW_kHsyaHNG2KuUhPSkcr7EeW1K/view |
+| 2 the merchants | `EP45_SilkRoad_part2.mp4` | 16 min 35 s | 584,014,389 | −14.7 LUFS (measured on the join before the mend; the sound is the same) | https://drive.google.com/file/d/1phNJesb1Yn7vkd-hs-_ZEwcQzcw_wOOC/view |
+| 3 one religion | `EP45_SilkRoad_part3.mp4` | 16 min 21 s | 555,966,496 | −14.8 LUFS (as for part 2) | https://drive.google.com/file/d/1wB1ojfXiUDH3mRr2VQ29H14iy_pfHf8a/view |
+| 4 many beliefs | `EP45_SilkRoad_part4.mp4` | 16 min 36 s | 606,183,705 | −14.9 LUFS | https://drive.google.com/file/d/1mgwtYSUdjPv5nyNnPGzRtrkXojIbE1md/view |
+| 5 paper and numbers | `EP45_SilkRoad_part5.mp4` | 16 min 50 s | 598,046,813 | −14.9 LUFS (as for part 2) | https://drive.google.com/file/d/12mV2kVt877OL65D6YvJOc4jSgqPo6YcD/view |
+| 6 crops and tools | `EP45_SilkRoad_part6.mp4` | 16 min 2 s | 662,290,463 | −14.8 LUFS | https://drive.google.com/file/d/1GqAtttNvAx7MtcWU_L_7NkN2DOv-YhUZ/view |
+| 7 an empire and a disease | `EP45_SilkRoad_part7.mp4` | 16 min 9 s | 744,487,319 | −14.7 LUFS (as for part 2) | https://drive.google.com/file/d/1oeZzKRpgjv8k6B_gMD-j-Stv0F_HYffj/view |
+| 8 the sea, and the end card | `EP45_SilkRoad_part8.mp4` | 16 min 42 s | 658,201,168 | −14.8 LUFS | https://drive.google.com/file/d/1mCCug0PsJUQt5D1YUK0MoOe7J-KJuvEE/view |
+
+The recordings (`EP45_narration_*.zip`, the last one `EP45_narration_N80_END.zip`), the generated pictures
+(`EP45_pictures_*.zip`) and the reproductions are in the same folder; the list with their ids is in `STATUS.md`.
 
 ## 2. Upload settings
 
@@ -43,14 +64,15 @@ mended in the code but not yet rendered** (section 5 item 12); they will be join
 | Age restriction | Not asked for | The plague part (N66–N69) tells of deaths in numbers and shows gravestones; no body is shown |
 | The "altered content" question on the upload form | **Yours to answer on the form** | 80 pictures of places and things are made-up views, not photographs of the past or of the sites, and the voice is not a person's recording (`../YOUTUBE_POLICY.md`) |
 | Title | பட்டுப் பாதை: உண்மையில பயணம் செஞ்சது என்ன? ஒரு வரைபடம், எட்டு சுமைகள் | The title on the film |
-| Thumbnail | The eight slips in a row (a frame of N80, about 0:39 into that clip), or the whole map with the sea routes and "தமிழகம்" (N80, about 1:36) | No made-up face; the film's own evidence |
+| Thumbnail | The eight slips in a row (N80, 0:39 into that clip: **about 2:10:15 in the film**), or the whole map with the sea routes and "தமிழகம்" (N80, 1:36 into the clip: about 2:11:12 in the film) | No made-up face; the film's own evidence |
 | Category | Education | |
 | Comments | Open | Viewers will bring "Marco Polo", "the Ottomans closed the road", "the plague came from China": the film answers each (N65, N70, N67) |
 | Uploads that day | This film only | `../YOUTUBE_POLICY.md`, section 14 |
 
 ## 3. Description (adapt it, and fill the brackets)
 
-Chapter times are those of the joined file (`python3 tools/chapters.py`).
+Chapter times are those of the joined file (`python3 tools/chapters.py`, run on 17 Dec with every clip rendered; one frame
+at each time was looked at).
 
 ```
 பட்டுப் பாதை. இந்தப் பேரைக் கேட்டதும் ஒரு படம் மனசுல வரும்: பாலைவனம், ஒட்டக வரிசை, பட்டு மூட்டை, சீனாவுல இருந்து ரோம் வரைக்கும் ஒரே சாலை. அந்தப் படத்துல மூணு தப்பு இருக்கு. அது ஒரு சாலை இல்ல. அந்தக் காலத்துல அதுக்கு அந்தப் பேரு இல்ல. அதுல போன முக்கியமான சுமை பட்டு இல்ல.
@@ -60,7 +82,15 @@ Chapter times are those of the joined file (`python3 tools/chapters.py`).
 திரையில ஒவ்வொரு வாக்கியத்துக்கும் மேல அது எந்த வகைன்னு ஒரு குறி இருக்கு: பதிவான உண்மை / அந்தக் காலத்து எழுத்து / சொல்லப்படுவது / மதிப்பீடு / ஆய்வாளர் விளக்கம் / எங்க விளக்கம்.
 
 அத்தியாயங்கள்
-@@CH@@
+0:00 தொடக்கம்
+1:46 சுமை 1 · பேரு
+16:18 சுமை 2 · வணிகர்கள்
+32:53 சுமை 3 · ஒரு மதம்
+49:14 சுமை 4 · இன்னும் பல நம்பிக்கைகள்
+1:05:50 சுமை 5 · காகிதமும் எண்களும்
+1:22:40 சுமை 6 · பயிர்களும் கருவிகளும்
+1:38:41 சுமை 7 · ஒரு பேரரசும் ஒரு நோயும்
+1:54:50 சுமை 8 · கடல்
 
 படத்துல எளிமையா சொன்னது
 - வரைபடங்கள்ல நாட்டு எல்லைகள் இல்ல; ஊர்கள் ஏறக்குறைய சரியான இடத்துல, பாதைகள் ஊர்களை இணைக்கிற மென்மையான கோடுகள்; அளந்த தடங்கள் அல்ல.
@@ -144,11 +174,13 @@ were judged by age, not read on the source pages (`shots/works.tsv`); the portra
 10. **The honey and the coins** (N11): the coins in the generated picture look modern.
 11. **Xuanzang's Kanchipuram** (N27): the script said "hundreds of monasteries"; his text says about a hundred. Corrected
     on 15 Dec before the clip was recorded.
-12. **Faults in the part 2 film that is on Drive** (found 16 Dec): the question on the load card (N11, the first six
-   seconds of the part) reaches both edges of the frame; a number card hides a town name for a few seconds in N13
-   line 7, N14 line 4 and N17 line 7. The same kind of fault is in part 3 (N22 line 6, N26 line 2) and part 5 (N45
-   line 6). **All seven are mended in the code and seen on still frames (eighth turn); the seven clips are not rendered
-   yet, and the three part films on Drive are still the old ones** (`STATUS.md`, item 3c-bis).
+12. **Faults found in the part films after they were first delivered, all mended (16–17 Dec).** (a) The question on the
+   load card of N11 reached both edges of the frame; a number card hid a town name for a few seconds in N13 line 7, N14
+   line 4, N17 line 7 (part 2), N22 line 6, N26 line 2 (part 3) and N45 line 6 (part 5). (b) Found on 17 Dec with
+   `tools/chipmap.mjs` and frames of the renders: a row of word boxes ("chips") lay on a town name or a faint region
+   word of the map in N12 lines 1 and 8, N19 line 4 (part 2), N21 line 6, N22 line 1, N26 line 8 (part 3) and N70 line 1
+   (part 7); in these seven places the map now goes dark under the boxes. All thirteen clips were rendered again and
+   looked at; parts 2, 3, 5 and 7 were joined again. **Which files on Drive are the mended ones: section 1.**
 
 ## 6. Open doubts of part 3 (one religion, N21–N30)
 
@@ -274,7 +306,7 @@ were judged by age, not read on the source pages (`shots/works.tsv`); the portra
    picture of Baghdad of part 5) and Aleppo (N69 line 2). The plate "1350-க்குப் பிறகு" (N69 line 1) writes the year in
    digits where the voice says it in words.
 
-## 13. Open doubts of part 8 (the sea, N71–N80): N71–N79 recorded as written; N80 not recorded
+## 13. Open doubts of part 8 (the sea, N71–N80, and the end card): recorded as written
 
 1. **Written from memory, no page read:** Hippalos and the older knowledge of the monsoon (N71); the later excavations at
    Arikamedu (N74); Marco Polo's voyage home by Sumatra, Ceylon and the Tamil coast (N78); the end of the Ming voyages
@@ -296,3 +328,15 @@ were judged by age, not read on the source pages (`shots/works.tsv`); the portra
     Still close: N73 line 6 (the card "8 சென்டிமீட்டர்" ends a few pixels from the names தாய்லாந்து and முசிறி).
 11. Pictures of part 8 show people only from behind or far off (152, 154, 159) and one diver (156). They are made-up
     views, not photographs of the sites (section 2, the "altered content" row).
+12. N80 and the end line were recorded on 17 Dec (ninth turn; 8 lines, none flagged by the timing program). In N80
+    line 2 the sentence "காலத்தைத் தீர்மானிச்சது தூரம் இல்ல" was a row of boxes across both town names of the map; it
+    is now a card on a dark ground. The list of the eight slips in N80 line 1 is set small (30 px, eight rows): it is
+    readable on a 1080p frame, less so on a phone.
+13. The end card (12 s): the eight slips with their times, the three phrases "ஒரு வரைபடம் · எட்டு சுமைகள் · எட்டு வேற வேற
+    காலம்", the request to subscribe and a drawn subscribe button with the handle `@NilavanKadhaigal`. **Check the
+    handle**: it is carried over from the earlier films' end cards. The three phrases were first set in three fixed
+    columns and stood off centre; they now stand in one centred row (seen on a frame of the render).
+14. The times on the end card and in N80 line 1 are the film's own summary of each load ("a hundred years", "five
+    months", "a thousand years", "each its own count", "a thousand years; six hundred", "up to seven hundred years",
+    "nine months; eight years", "forty days"). Each rests on the slip spoken at the end of its part; none is more
+    exact than the doubts of that part allow.
