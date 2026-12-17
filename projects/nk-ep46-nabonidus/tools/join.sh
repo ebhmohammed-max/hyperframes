@@ -1,9 +1,9 @@
 #!/bin/bash
 # Join rendered clips, in film order, without encoding the picture again (stream copy).
-#   bash tools/join.sh part <n>   → out/final/EP45_SilkRoad_part<n>.mp4   (part 1 = N01, TITLE, N02 … N10; part n = its ten clips;
+#   bash tools/join.sh part <n>   → out/final/EP46_Nabonidus_part<n>.mp4   (part 1 = N01, TITLE, N02 … N10; part n = its ten clips;
 #                                    the last part ends with END)
-#   bash tools/join.sh full       → out/final/EP45_SilkRoad_FULL_1080p.mp4 (every part; needs every clip in out/renders/)
-#   bash tools/join.sh preview <clips…> → out/final/EP45_preview.mp4 (any clips, in the order given; for a look, not for release)
+#   bash tools/join.sh full       → out/final/EP46_Nabonidus_FULL_1080p.mp4 (every part; needs every clip in out/renders/)
+#   bash tools/join.sh preview <clips…> → out/final/EP46_preview.mp4 (any clips, in the order given; for a look, not for release)
 # The sound gets ONE gain for the whole film (tools/gain.txt, dB) and a peak limiter, then AAC 192k. Measured on N01 (15 Dec 2026):
 # -16.5 LUFS, peak -1.5 dBFS, the same as the earlier films, so the gain stays +2.5 dB (about -14.7 LUFS after the limiter).
 # Measure a joined file again (ffmpeg -af ebur128=peak=true) and correct gain.txt if it is off by 0.5 or more.
@@ -20,14 +20,14 @@ for c in C:
     if sys.argv[1] not in ("full", str(c["part"])): continue
     out.append(c["id"])
     if c["id"] == "N01": out.append("TITLE")  # the title follows the opening
-if sys.argv[1] in ("full", "8"): out.append("END")
+if sys.argv[1] in ("full", str(last)): out.append("END")
 print(" ".join(out))
 PY
 }
 case "$1" in
-  part) ORDER=$(ids $2); o=out/final/EP45_SilkRoad_part$2.mp4;;
-  full) ORDER=$(ids full); o=out/final/EP45_SilkRoad_FULL_1080p.mp4;;
-  preview) shift; ORDER="$*"; o=out/final/EP45_preview.mp4;;
+  part) ORDER=$(ids $2); o=out/final/EP46_Nabonidus_part$2.mp4;;
+  full) ORDER=$(ids full); o=out/final/EP46_Nabonidus_FULL_1080p.mp4;;
+  preview) shift; ORDER="$*"; o=out/final/EP46_preview.mp4;;
   *) echo "usage: join.sh part <n> | full | preview <clips…>"; exit 1;;
 esac
 [ -n "$ORDER" ] || { echo "no clips"; exit 1; }
