@@ -1,0 +1,413 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "thermometer",
+  "look": "G",
+  "file": "EP47_001_N01q00_thermometer.jpg",
+  "prompt": "A mercury thermometer of the 1810s with a brass scale plate hanging on the outside wall of a wooden farmhouse beside a small-paned window, frost on the lower panes, bare garden beyond under a grey sky. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N02",
+  "q": 0,
+  "k": 0,
+  "name": "m_ne",
+  "look": "M",
+  "file": "EP47_002_N02q00_m_ne.jpg",
+  "map": "ne",
+  "prompt": "MAP, drawn in code: film/maps.mjs, ne"
+ },
+ {
+  "n": 3,
+  "clip": "N02",
+  "q": 0,
+  "k": 1,
+  "name": "frost_field",
+  "look": "G",
+  "file": "EP47_003_N02q00_frost_field.jpg",
+  "prompt": "A hill farm in New England in May 1816: rows of young corn seedlings blackened and killed by frost in a stony field, a dry-stone wall, a white clapboard farmhouse and barn, bare hills behind, hard cold morning light, a farmer far away seen from behind. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 4,
+  "clip": "N02",
+  "q": 1,
+  "k": 0,
+  "name": "m_snow",
+  "look": "M",
+  "file": "EP47_004_N02q01_m_snow.jpg",
+  "map": "snow",
+  "prompt": "MAP, drawn in code: film/maps.mjs, snow"
+ },
+ {
+  "n": 5,
+  "clip": "N02",
+  "q": 1,
+  "k": 1,
+  "name": "june_snow",
+  "look": "G",
+  "file": "EP47_005_N02q01_june_snow.jpg",
+  "prompt": "A New England village green in early June 1816 with snow falling on trees in full green leaf: white clapboard meeting house with a steeple, rail fences, a few tiny figures in dark coats far away, snow lying on green grass and on the leaves. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 6,
+  "clip": "N02",
+  "q": 3,
+  "k": 0,
+  "name": "corn_unripe",
+  "look": "G",
+  "file": "EP47_006_N02q03_corn_unripe.jpg",
+  "prompt": "Inside a New England barn in autumn 1816: a few thin unripe ears of maize hanging from a beam where there is room for hundreds, empty bins, a pitchfork, grey light through the open barn door, no person. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 7,
+  "clip": "N02",
+  "q": 6,
+  "k": 0,
+  "name": "wagons_west",
+  "look": "G",
+  "file": "EP47_007_N02q06_wagons_west.jpg",
+  "prompt": "A line of covered farm wagons drawn by oxen and horses leaving a New England hill village on a muddy road in 1817, families walking beside them seen from behind and far away, bare fields, the road leading west toward distant blue hills. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N02",
+  "q": 7,
+  "k": 0,
+  "name": "atlantic",
+  "look": "G",
+  "file": "EP47_008_N02q07_atlantic.jpg",
+  "prompt": "The grey North Atlantic under low cloud in 1816, a three-masted sailing ship small in the middle distance, a far coastline under sheets of rain at the horizon. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N03",
+  "q": 0,
+  "k": 0,
+  "name": "m_europe",
+  "look": "M",
+  "file": "EP47_009_N03q00_m_europe.jpg",
+  "map": "europe",
+  "prompt": "MAP, drawn in code: film/maps.mjs, europe"
+ },
+ {
+  "n": 10,
+  "clip": "N03",
+  "q": 0,
+  "k": 1,
+  "name": "rain_village",
+  "look": "G",
+  "file": "EP47_010_N03q00_rain_village.jpg",
+  "prompt": "Steady heavy rain on a village in western Europe in the summer of 1816: a flooded lane, a swollen stream under a stone bridge, half-timbered houses with dripping thatch, a church tower in mist, two tiny figures under a cloak far away. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N03",
+  "q": 1,
+  "k": 0,
+  "name": "eng_garden",
+  "look": "G",
+  "file": "EP47_011_N03q01_eng_garden.jpg",
+  "prompt": "An English country garden in a cold wet July of 1816: a wooden weather-instrument box on a post beside a brick wall, a rain gauge, dripping fruit trees with no fruit, a brick manor house behind, low grey cloud. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 12,
+  "clip": "N03",
+  "q": 2,
+  "k": 0,
+  "name": "rot_field",
+  "look": "G",
+  "file": "EP47_012_N03q02_rot_field.jpg",
+  "prompt": "A waterlogged wheat field in France in the late summer of 1816: uncut grain beaten flat and rotting in standing water, a few ruined sheaves, a cart stuck in the mud, crows, rain clouds. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 13,
+  "clip": "N03",
+  "q": 2,
+  "k": 1,
+  "name": "green_grapes",
+  "look": "G",
+  "file": "EP47_013_N03q02_green_grapes.jpg",
+  "prompt": "A vineyard on a Swiss hillside in November 1816: small hard green unripe grapes still hanging on vines whose leaves have fallen, frost on the ground, a lake and snowy mountains behind, a basket left empty. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 14,
+  "clip": "N03",
+  "q": 3,
+  "k": 0,
+  "name": "bread_riot",
+  "look": "G",
+  "file": "EP47_014_N03q03_bread_riot.jpg",
+  "prompt": "A market square of a European town in 1816 seen from a high window far above: a dense crowd of very small figures pressing round a grain merchant's house and a baker's shop, an overturned cart, a file of soldiers at one side, wet cobbles. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 15,
+  "clip": "N03",
+  "q": 5,
+  "k": 0,
+  "name": "lake_villa",
+  "look": "G",
+  "file": "EP47_015_N03q05_lake_villa.jpg",
+  "prompt": "A square villa with shuttered windows on a hillside above Lake Geneva in pouring rain in June 1816, dark water, the far mountains hidden in cloud, dripping trees, a small sailing boat pulled up on the shore. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 16,
+  "clip": "N04",
+  "q": 0,
+  "k": 0,
+  "name": "crowd_sky",
+  "look": "G",
+  "file": "EP47_016_N04q00_crowd_sky.jpg",
+  "prompt": "Townspeople of 1816 standing in a street and looking up at a dim dull-red sun in a hazy sky, all seen from behind and far away as small dark figures, church spire and chimneys, an uneasy brownish light. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 17,
+  "clip": "N04",
+  "q": 1,
+  "k": 0,
+  "name": "dry_fog",
+  "look": "G",
+  "file": "EP47_017_N04q01_dry_fog.jpg",
+  "prompt": "A harbour town on the east coast of the United States in 1816 under a dry reddish-brown haze: wharves, masts of sailing ships, brick warehouses, the sun a small dull red disc that casts almost no light. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 18,
+  "clip": "N04",
+  "q": 2,
+  "k": 0,
+  "name": "sunspots",
+  "look": "G",
+  "file": "EP47_018_N04q02_sunspots.jpg",
+  "prompt": "The disc of the sun large in the sky, dimmed to a dull orange by haze so that it can be looked at, with a few small dark spots on its face, above the roofs and a church tower of a town; a tiny figure on a roof looking up, seen from behind. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 19,
+  "clip": "N04",
+  "q": 6,
+  "k": 0,
+  "name": "rods",
+  "look": "G",
+  "file": "EP47_019_N04q06_rods.jpg",
+  "prompt": "The roofs of a small American town in 1816 with a tall iron lightning rod standing on every chimney and ridge, a church steeple with a rod, dark storm clouds and a distant flash of lightning. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 20,
+  "clip": "N04",
+  "q": 8,
+  "k": 0,
+  "name": "m_world0",
+  "look": "M",
+  "file": "EP47_020_N04q08_m_world0.jpg",
+  "map": "world0",
+  "prompt": "MAP, drawn in code: film/maps.mjs, world0"
+ },
+ {
+  "n": 21,
+  "clip": "N04",
+  "q": 8,
+  "k": 1,
+  "name": "m_world1",
+  "look": "M",
+  "file": "EP47_021_N04q08_m_world1.jpg",
+  "map": "world1",
+  "prompt": "MAP, drawn in code: film/maps.mjs, world1"
+ },
+ {
+  "n": 22,
+  "clip": "N05",
+  "q": 0,
+  "k": 0,
+  "name": "m_java",
+  "look": "M",
+  "file": "EP47_022_N05q00_m_java.jpg",
+  "map": "java",
+  "prompt": "MAP, drawn in code: film/maps.mjs, java"
+ },
+ {
+  "n": 23,
+  "clip": "N05",
+  "q": 0,
+  "k": 1,
+  "name": "java_dusk",
+  "look": "G",
+  "file": "EP47_023_N05q00_java_dusk.jpg",
+  "prompt": "A coastal town on Java at dusk in April 1815: a whitewashed colonial fort with a flagstaff, tiled roofs, coconut palms, outrigger boats on the beach, small figures stopping in the street to listen toward the eastern horizon, heavy still air. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 24,
+  "clip": "N05",
+  "q": 2,
+  "k": 0,
+  "name": "m_tambora",
+  "look": "M",
+  "file": "EP47_024_N05q02_m_tambora.jpg",
+  "map": "tambora",
+  "prompt": "MAP, drawn in code: film/maps.mjs, tambora"
+ },
+ {
+  "n": 25,
+  "clip": "N05",
+  "q": 2,
+  "k": 1,
+  "name": "tambora_far",
+  "look": "G",
+  "file": "EP47_025_N05q02_tambora_far.jpg",
+  "prompt": "A very large broad volcano on a tropical island seen across the sea from the deck rail of a sailing ship in April 1815, a towering dark column of ash rising from its summit and spreading into a flat cloud, the sea strewn with floating pumice. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 26,
+  "clip": "N05",
+  "q": 3,
+  "k": 0,
+  "name": "three_columns",
+  "look": "G",
+  "file": "EP47_026_N05q03_three_columns.jpg",
+  "prompt": "Night, April 1815: three separate columns of flame rising from the summit of an enormous volcano and joining into one mass of fire very high above it, glowing ash cloud, in the foreground the black outlines of a village of thatched stilt houses and palms. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 27,
+  "clip": "N05",
+  "q": 3,
+  "k": 1,
+  "name": "liquid_fire",
+  "look": "G",
+  "file": "EP47_027_N05q03_liquid_fire.jpg",
+  "prompt": "Night, April 1815: the whole flank of an enormous volcano glowing like a body of liquid fire, streams of fire pouring down every side, burning stones falling, the red light thrown on a dark sea, a tiny native boat far out. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 28,
+  "clip": "N05",
+  "q": 4,
+  "k": 0,
+  "name": "m_sound",
+  "look": "M",
+  "file": "EP47_028_N05q04_m_sound.jpg",
+  "map": "sound",
+  "prompt": "MAP, drawn in code: film/maps.mjs, sound"
+ },
+ {
+  "n": 29,
+  "clip": "N05",
+  "q": 6,
+  "k": 0,
+  "name": "ash_village",
+  "look": "G",
+  "file": "EP47_029_N05q06_ash_village.jpg",
+  "prompt": "A village on the island of Sumbawa after the eruption of 1815: thatched houses crushed under thick grey ash, bare broken palm trunks, a grey silent landscape under a dark sky, the truncated volcano far behind, no person. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 30,
+  "clip": "N05",
+  "q": 7,
+  "k": 0,
+  "name": "m_link",
+  "look": "M",
+  "file": "EP47_030_N05q07_m_link.jpg",
+  "map": "link",
+  "prompt": "MAP, drawn in code: film/maps.mjs, link"
+ },
+ {
+  "n": 31,
+  "clip": "N06",
+  "q": 0,
+  "k": 0,
+  "name": "office_1913",
+  "look": "G",
+  "file": "EP47_031_N06q00_office_1913.jpg",
+  "prompt": "A weather office of about 1913 with no person in it: a heavy wooden desk with papers, a brass barograph under a glass case, a row of thermometers, shelves of bound volumes, a tall window with a wind vane seen on a roof outside. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 32,
+  "clip": "N06",
+  "q": 1,
+  "k": 0,
+  "name": "laki",
+  "look": "G",
+  "file": "EP47_032_N06q01_laki.jpg",
+  "prompt": "A volcanic fissure in Iceland in 1783: a long row of fire fountains along a crack in a black lava plain, a low bluish haze spreading over the land, a turf farmhouse and a few sheep far in the foreground. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 33,
+  "clip": "N06",
+  "q": 3,
+  "k": 0,
+  "name": "ice_core",
+  "look": "G",
+  "file": "EP47_033_N06q03_ice_core.jpg",
+  "prompt": "A long clear cylinder of glacier ice lying in a wooden tray on a work bench, fine horizontal layers visible in it, one thin greyish band standing out among the layers, a measuring rule without numbers beside it, cold blue light. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 34,
+  "clip": "N07",
+  "q": 0,
+  "k": 0,
+  "name": "m_madras",
+  "look": "M",
+  "file": "EP47_034_N07q00_m_madras.jpg",
+  "map": "madras",
+  "prompt": "MAP, drawn in code: film/maps.mjs, madras"
+ },
+ {
+  "n": 35,
+  "clip": "N07",
+  "q": 0,
+  "k": 1,
+  "name": "madras_fort",
+  "look": "G",
+  "file": "EP47_035_N07q00_madras_fort.jpg",
+  "prompt": "The sea front of Madras about 1815 in bright hot morning light: heavy surf on a long sandy beach, masula surf boats and catamarans, the low walls and flagstaff of Fort St George, white colonnaded buildings, palmyra palms, sailing ships at anchor in the roads. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 36,
+  "clip": "N07",
+  "q": 2,
+  "k": 0,
+  "name": "library",
+  "look": "G",
+  "file": "EP47_036_N07q02_library.jpg",
+  "prompt": "A reading room of an old library with no person in it: tall shelves of leather-bound journals, a rolling ladder, one large volume lying open on a reading desk under a green-shaded lamp, the pages shown only as grey lines. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 37,
+  "clip": "N07",
+  "q": 3,
+  "k": 0,
+  "name": "observatory",
+  "look": "G",
+  "file": "EP47_037_N07q03_observatory.jpg",
+  "prompt": "The Madras Observatory about 1815: a low whitewashed single-storey building with a flat roof and a small verandah in a garden of neem and palmyra trees, a tall granite pillar for instruments, a brass telescope on a stand, hard tropical sunlight, a far small figure in white. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 38,
+  "clip": "N07",
+  "q": 3,
+  "k": 1,
+  "name": "register",
+  "look": "G",
+  "file": "EP47_038_N07q03_register.jpg",
+  "prompt": "A large bound register of daily weather observations lying open on a teak desk in an observatory in India about 1815, both pages ruled in narrow columns filled with small illegible ink marks, a quill, an inkstand, a mercury thermometer and a brass barometer beside it. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 39,
+  "clip": "N07",
+  "q": 5,
+  "k": 0,
+  "name": "m_bengal",
+  "look": "M",
+  "file": "EP47_039_N07q05_m_bengal.jpg",
+  "map": "bengal",
+  "prompt": "MAP, drawn in code: film/maps.mjs, bengal"
+ },
+ {
+  "n": 40,
+  "clip": "N07",
+  "q": 5,
+  "k": 1,
+  "name": "bengal_flood",
+  "look": "G",
+  "file": "EP47_040_N07q05_bengal_flood.jpg",
+  "prompt": "The delta of Bengal in the rains of 1816: brown flood water spread over the fields, thatched huts on raised mounds, country boats with square sails, palms and bamboo, a heavy grey monsoon sky. No person shown close, no face. Hand-coloured aquatint in the manner of English topographical prints of the 1810s: fine etched ink outlines, granular aquatint tone, thin transparent watercolour washes in cold greys, slate blue, dull green and pale ochre, quiet and exact, not a photograph, not an oil painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, the picture itself fills the whole 16:9 frame edge to edge: no border, no paper margin, no plate mark, no frame, no mount, no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ }
+]

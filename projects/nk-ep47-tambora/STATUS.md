@@ -1,0 +1,26 @@
+# EP47 · கோடை வராத வருஷம் (1816) · status
+
+**In progress.** This file says what exists and what was checked; it is rewritten at delivery.
+
+## Done
+- Script frozen: 7 clips, 57 lines, 1,042 words (`SCRIPT_TA.md`, `OUTLINE.md`, `FACT_SHEET.md`).
+- Narration recorded (N01–N07, END) and aligned: 57 lines, 0 flagged. Voice 552.4 s; film about 10.2 minutes with title and end.
+- New look, "the weather register" (`film/look.mjs`): paper page, print window, case sheet on the part cards, captions in the bottom margin.
+- 11 charts drawn by program (`tools/mapgen.mjs`); 9 of 29 prints made (001, 003, 005, 006, 007, 008, 010, 011, 012).
+- Proof renders of TITLE, END and N02 (the one clip with all its pictures) looked at; faults patched and rendered again.
+
+## Not done
+- 20 prints: 013–019, 023, 025–027, 029, 031–033, 035–038, 040 (the tool gives 10 per turn).
+- Renders of N01, N03–N07; join; loudness; chapters; `PUBLISH.md`.
+
+## Checks run
+- `script/align.py`: 0 lines flagged.
+- `tools/caplines.mjs`: 0 of 181 captions over two lines.
+- `tools/lint_empty.mjs`: no plate stands empty over 2 s.
+- `tools/statwidth.mjs`: 0 number cards too wide; 4 chips wrap inside their box (N01 line 5, N03 line 2, N05 line 4, N06 line 1), not yet looked at in a frame.
+- `tools/platecheck.mjs`: 44 words flagged. 21 are separators and units (`·`, `°C`, `கி.மீ.`). The other 23 are source labels (`மேரி ஷெல்லி · ஃப்ராங்கன்ஸ்டைன் முன்னுரை, 1831`) and other grammatical forms of a spoken word (`புத்தகங்கள்` for `புத்தகங்களுக்கும்`, `சோதனை` for `சோதிச்சுது`). Read one by one; none adds a fact the voice does not give.
+
+## Not checked
+- Nobody has listened to the recordings. The sent text of N02 was not compared word for word with the script. Years are sent with a hyphen before the suffix; how that sounds is not checked.
+- The frost at Madras: we did not see Goldingham's register; the film says so and pictures no frost.
+- `tools/gain.txt` (2.5) is EP46's value; loudness is to be measured on the joined film.
