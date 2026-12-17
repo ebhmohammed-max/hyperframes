@@ -8,6 +8,7 @@
 - New look, "the weather register" (`film/look.mjs`): paper page, print window, case sheet on the part cards, captions in the bottom margin.
 - 11 charts drawn by program (`tools/mapgen.mjs`); 9 of 29 prints made (001, 003, 005, 006, 007, 008, 010, 011, 012).
 - Proof renders of TITLE, END and N02 (the one clip with all its pictures) looked at; faults patched and rendered again.
+- On Drive (folder `EP47_Tambora`): `EP47_narration_a.zip`, `EP47_pictures_a.zip` (9 prints), `EP47_clip_TITLE.mp4`, `EP47_clip_END.mp4`, `EP47_clip_N02.mp4`. `tools/restore.sh` brings them back.
 
 ## Not done
 - 20 prints: 013–019, 023, 025–027, 029, 031–033, 035–038, 040 (the tool gives 10 per turn).
