@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #0a0f1a;
+        --ink: #f3ead9;
+        --gold: #d9a441;
+        --teal: #5fb3b8;
+        --font-display: Georgia, "Times New Roman", serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); }
+      #root { width: 100%; height: 100%; position: relative; font-family: var(--font-display); }
+      .scene { position: absolute; inset: 0; overflow: hidden; }
+      .scene img { position: absolute; inset: 0; width: 100%; height: 100%;
+        object-fit: cover; transform-origin: center center; will-change: transform; }
+      .ov { position: absolute; inset: 0; display: flex; align-items: center;
+        justify-content: center; pointer-events: none; opacity: 0; }
+      .t-main { color: var(--ink); font-size: 104px; font-weight: 700; letter-spacing: 0.04em;
+        text-align: center; text-shadow: 0 6px 40px rgba(0,0,0,0.8); }
+      .t-sub { position: absolute; bottom: 120px; color: var(--gold); font-size: 34px;
+        letter-spacing: 0.5em; text-transform: uppercase; }
+      .t-stat { position: absolute; left: 90px; bottom: 90px; background: rgba(10,15,26,0.82);
+        border-left: 6px solid var(--gold); color: var(--ink); font-size: 40px;
+        padding: 22px 34px; letter-spacing: 0.02em; }
+      .t-quote { color: var(--ink); font-style: italic; font-size: 56px; max-width: 1500px;
+        text-align: center; line-height: 1.35; text-shadow: 0 4px 30px rgba(0,0,0,0.85); }
+      .t-labels { position: absolute; right: 90px; bottom: 90px; background: rgba(10,15,26,0.82);
+        border-left: 6px solid var(--teal); color: var(--ink); font-size: 36px;
+        letter-spacing: 0.18em; padding: 18px 30px; }
+      .t-banner { position: absolute; top: 90px; left: 50%; transform: translateX(-50%);
+        background: rgba(10,15,26,0.88); border: 2px solid var(--gold); color: var(--ink);
+        font-size: 40px; letter-spacing: 0.1em; padding: 18px 40px; white-space: nowrap; }
+      .t-outro { display: flex; flex-direction: column; align-items: center; gap: 34px;
+        color: var(--ink); font-size: 46px; letter-spacing: 0.34em; }
+      .strata { display: block; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="908.46"
+         data-width="1920" data-height="1080">
+    <div class="clip scene" id="s01_hook" data-start="0.0" data-duration="34.77" data-track-index="0">
+      <img src="assets/stills/V01_granary.jpg" alt="">
+    </div>
+    <div class="clip scene" id="s02_title" data-start="34.77" data-duration="37.23" data-track-index="0">
+      <img src="assets/stills/V02_sea_sail.jpg" alt="">
+    </div>
+    <div class="clip ov ov-title" id="s02_title_ov11534" data-start="37.77" data-duration="28" data-track-index="2"><span class="t-main">THE FLEET THAT FED ROME</span></div>
+    <div class="clip ov ov-sub" id="s02_title_ov59947" data-start="40.77" data-duration="24" data-track-index="2"><span class="t-sub">ATLAS UNDERSTORY</span></div>
+    <div class="clip scene" id="s03_map" data-start="72.0" data-duration="20.84" data-track-index="0">
+      <img src="assets/stills/V03_map_base.jpg" alt="">
+    </div>
+    <div class="clip ov ov-labels" id="s03_map_ov785" data-start="76.0" data-duration="16.64" data-track-index="2"><span class="t-labels">EGYPT · NORTH AFRICA · SICILY</span></div>
+    <div class="clip scene" id="s04_fields" data-start="92.84" data-duration="11.46" data-track-index="0">
+      <img src="assets/stills/V04_fields.jpg" alt="">
+    </div>
+    <div class="clip scene" id="s05_dole" data-start="104.3" data-duration="47.06" data-track-index="0">
+      <img src="assets/stills/V05_dole_line.jpg" alt="">
+    </div>
+    <div class="clip ov ov-stat" id="s05_dole_ov36230" data-start="107.3" data-duration="12" data-track-index="2"><span class="t-stat">≈200,000 recipients · ≈33 kg / month</span></div>
+    <div class="clip scene" id="s06_masts" data-start="151.36" data-duration="39.18" data-track-index="0">
+      <img src="assets/stills/V06_harbor_masts.jpg" alt="">
+    </div>
+    <div class="clip ov ov-stat" id="s06_masts_ov53034" data-start="161.36" data-duration="16" data-track-index="2"><span class="t-stat">800–3,000 voyages per year</span></div>
+    <div class="clip scene" id="s07_corbita" data-start="190.54" data-duration="21.61" data-track-index="0">
+      <img src="assets/stills/V07_corbita.jpg" alt="">
+    </div>
+    <div class="clip scene" id="s08_hold" data-start="212.15" data-duration="57.09" data-track-index="0">
+      <img src="assets/stills/V08_hold_sacks.jpg" alt="">
+    </div>
+    <div class="clip scene" id="s09_isis" data-start="269.24" data-duration="17.66" data-track-index="0">
+      <img src="assets/stills/V09_isis.jpg" alt="">
+    </div>
+    <div class="clip ov ov-stat" id="s09_isis_ov45308" data-start="275.24" data-duration="11.460000000000036" data-track-index="2"><span class="t-stat">Lucian's Isis · c. AD 150 · 55 m</span></div>
+    <div class="clip scene" id="s10_guild" data-start="286.9" data-duration="14.35" data-track-index="0">
+      <img src="assets/stills/V10_navicularii.jpg" alt="">
+    </div>
+    <div class="clip scene" id="s11_deck" data-start="301.25" data-duration="23.18" data-track-index="0">
+      <img src="assets/stills/V11_voyage.jpg" alt="">
+    </div>
+    <div class="clip ov ov-stat" id="s11_deck_ov39510" data-start="309.25" data-duration="14.980000000000018" data-track-index="2"><span class="t-stat">out 10–14 days · back ≈70 days</span></div>
+    <div class="clip scene" id="s12_storm" data-start="324.43" data-duration="19.18" data-track-index="0">
+      <img src="assets/stills/V12_storm.jpg" alt="">
+    </div>
+    <div class="clip scene" id="s13_lighters" data-start="343.61" data-duration="69.04" data-track-index="0">
+      <img src="assets/stills/V13_lighters.jpg" alt="">
+    </div>
+    <div class="clip scene" id="s14_works" data-start="412.65" data-duration="19.67" data-track-index="0">
+      <img src="assets/stills/V14_harbor_works.jpg" alt="">
+    </div>
+    <div class="clip scene" id="s15_light" data-start="432.32" data-duration="11.24" data-track-index="0">
+      <img src="assets/stills/V15_lighthouse.jpg" alt="">
+    </div>
+    <div class="clip scene" id="s16_hstorm" data-start="443.56" data-duration="9.55" data-track-index="0">
+      <img src="assets/stills/V16_harbor_storm.jpg" alt="">
+    </div>
+    <div class="clip ov ov-stat" id="s16_hstorm_ov9572" data-start="448.56" data-duration="4.350000000000023" data-track-index="2"><span class="t-stat">AD 62 — ships lost INSIDE the harbor</span></div>
+    <div class="clip scene" id="s17_hex" data-start="453.11" data-duration="22.68" data-track-index="0">
+      <img src="assets/stills/V17_hexagon.jpg" alt="">
+    </div>
+    <div class="clip scene" id="s18_tow" data-start="475.79" data-duration="11.58" data-track-index="0">
+      <img src="assets/stills/V18_ox_tow.jpg" alt="">
+    </div>
+    <div class="clip scene" id="s19_horrea" data-start="487.37" data-duration="11.58" data-track-index="0">
+      <img src="assets/stills/V19_horrea.jpg" alt="">
+    </div>
+    <div class="clip scene" id="s20_games" data-start="498.95" data-duration="59.15" data-track-index="0">
+      <img src="assets/stills/V20_bread_games.jpg" alt="">
+    </div>
+    <div class="clip ov ov-quote" id="s20_games_ov55078" data-start="506.95" data-duration="18" data-track-index="2"><span class="t-quote">“the utter ruin of the state” — Tiberius, AD 22</span></div>
+    <div class="clip scene" id="s21_mapturn" data-start="558.1" data-duration="179.45" data-track-index="0">
+      <img src="assets/stills/V03_map_base.jpg" alt="">
+    </div>
+    <div class="clip ov ov-route" id="s21_mapturn_ov6186" data-start="564.1" data-duration="20" data-track-index="2"><span class="t-banner">AD 330 — grain to Constantinople</span></div>
+    <div class="clip ov ov-dim" id="s21_mapturn_ov87533" data-start="584.1" data-duration="16" data-track-index="2" style="background:rgba(120,20,20,0.28)"><span class="t-banner">439 — Carthage falls</span></div>
+    <div class="clip scene" id="s22_quay" data-start="737.55" data-duration="110.05" data-track-index="0">
+      <img src="assets/stills/V22_empty_quay.jpg" alt="">
+    </div>
+    <div class="clip scene" id="s23_outro" data-start="847.6" data-duration="60.86" data-track-index="0">
+      <img src="assets/stills/V02_sea_sail.jpg" alt="">
+    </div>
+    <div class="clip ov ov-outro" id="s23_outro_ov35960" data-start="851.6" data-duration="22" data-track-index="2"><span class="t-outro">THE WORLD BENEATH THE OBVIOUS</span>
+      <svg width="120" height="72" viewBox="0 0 120 72" class="strata"><path d="M60 8 L96 30 L60 52 L24 30 Z" fill="none" stroke="#d9a441" stroke-width="4"/><path d="M30 44 L60 60 L90 44" fill="none" stroke="#5fb3b8" stroke-width="4"/><path d="M36 56 L60 68 L84 56" fill="none" stroke="#5fb3b8" stroke-width="4"/></svg></div>
+    </div>
+    <audio id="vo" src="assets/narration_final.mp3" data-start="0" data-duration="908.643"></audio>
+    <audio id="bed" src="assets/bed.mp3" data-start="0" data-duration="908.46"></audio>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s01_hook img", {scale:1.05}, {scale:1.16, duration:34.77, ease:"none"}, 0.0);
+  tl.fromTo("#s02_title img", {scale:1.04, x:0}, {scale:1.12, x:-40, duration:37.23, ease:"none"}, 34.77);
+  tl.fromTo("#s02_title_ov11534", {opacity:0}, {opacity:1, duration:0.6, ease:"power2.out"}, 37.77);
+  tl.to("#s02_title_ov11534", {opacity:0, duration:0.5, ease:"power2.in"}, 65.27000000000001);
+  tl.fromTo("#s02_title_ov59947", {opacity:0}, {opacity:1, duration:0.6, ease:"power2.out"}, 40.77);
+  tl.to("#s02_title_ov59947", {opacity:0, duration:0.5, ease:"power2.in"}, 64.27000000000001);
+  tl.fromTo("#s03_map img", {scale:1.02}, {scale:1.1, duration:20.84, ease:"none"}, 72.0);
+  tl.fromTo("#s03_map_ov785", {opacity:0}, {opacity:1, duration:0.6, ease:"power2.out"}, 76.0);
+  tl.to("#s03_map_ov785", {opacity:0, duration:0.5, ease:"power2.in"}, 92.14);
+  tl.fromTo("#s04_fields img", {scale:1.16, x:50}, {scale:1.16, x:-50, duration:11.46, ease:"none"}, 92.84);
+  tl.fromTo("#s05_dole img", {scale:1.04}, {scale:1.14, duration:47.06, ease:"none"}, 104.3);
+  tl.fromTo("#s05_dole_ov36230", {opacity:0}, {opacity:1, duration:0.6, ease:"power2.out"}, 107.3);
+  tl.to("#s05_dole_ov36230", {opacity:0, duration:0.5, ease:"power2.in"}, 118.8);
+  tl.fromTo("#s06_masts img", {scale:1.16, x:-50}, {scale:1.16, x:50, duration:39.18, ease:"none"}, 151.36);
+  tl.fromTo("#s06_masts_ov53034", {opacity:0}, {opacity:1, duration:0.6, ease:"power2.out"}, 161.36);
+  tl.to("#s06_masts_ov53034", {opacity:0, duration:0.5, ease:"power2.in"}, 176.86);
+  tl.fromTo("#s07_corbita img", {scale:1.04}, {scale:1.13, duration:21.61, ease:"none"}, 190.54);
+  tl.fromTo("#s08_hold img", {scale:1.05}, {scale:1.15, duration:57.09, ease:"none"}, 212.15);
+  tl.fromTo("#s09_isis img", {scale:1.04, y:30}, {scale:1.14, y:-30, duration:17.66, ease:"none"}, 269.24);
+  tl.fromTo("#s09_isis_ov45308", {opacity:0}, {opacity:1, duration:0.6, ease:"power2.out"}, 275.24);
+  tl.to("#s09_isis_ov45308", {opacity:0, duration:0.5, ease:"power2.in"}, 286.20000000000005);
+  tl.fromTo("#s10_guild img", {scale:1.05}, {scale:1.14, duration:14.35, ease:"none"}, 286.9);
+  tl.fromTo("#s11_deck img", {scale:1.04, x:0}, {scale:1.12, x:-40, duration:23.18, ease:"none"}, 301.25);
+  tl.fromTo("#s11_deck_ov39510", {opacity:0}, {opacity:1, duration:0.6, ease:"power2.out"}, 309.25);
+  tl.to("#s11_deck_ov39510", {opacity:0, duration:0.5, ease:"power2.in"}, 323.73);
+  tl.to("#s12_storm img", {keyframes:[{x:6, y:-3, scale:1.06}, {x:-6, y:2, scale:1.073}, {x:6, y:2, scale:1.085}, {x:-6, y:-3, scale:1.097}, {x:6, y:2, scale:1.11}, {x:-6, y:2, scale:1.123}, {x:6, y:-3, scale:1.135}, {x:-6, y:2, scale:1.147}, {x:6, y:2, scale:1.16}], duration:19.18, ease:"steps(8)"}, 324.43);
+  tl.fromTo("#s13_lighters img", {scale:1.15, x:50}, {scale:1.15, x:-50, duration:69.04, ease:"none"}, 343.61);
+  tl.fromTo("#s14_works img", {scale:1.15, x:-50}, {scale:1.15, x:50, duration:19.67, ease:"none"}, 412.65);
+  tl.fromTo("#s15_light img", {scale:1.03}, {scale:1.13, duration:11.24, ease:"none"}, 432.32);
+  tl.to("#s16_hstorm img", {keyframes:[{x:6, y:-3, scale:1.06}, {x:-6, y:2, scale:1.073}, {x:6, y:2, scale:1.085}, {x:-6, y:-3, scale:1.097}, {x:6, y:2, scale:1.11}, {x:-6, y:2, scale:1.123}, {x:6, y:-3, scale:1.135}, {x:-6, y:2, scale:1.147}, {x:6, y:2, scale:1.16}], duration:9.55, ease:"steps(8)"}, 443.56);
+  tl.fromTo("#s16_hstorm_ov9572", {opacity:0}, {opacity:1, duration:0.6, ease:"power2.out"}, 448.56);
+  tl.to("#s16_hstorm_ov9572", {opacity:0, duration:0.5, ease:"power2.in"}, 452.41);
+  tl.fromTo("#s17_hex img", {scale:1.05, rotation:-1.5}, {scale:1.14, rotation:1.5, duration:22.68, ease:"none"}, 453.11);
+  tl.fromTo("#s18_tow img", {scale:1.15, x:60}, {scale:1.15, x:-60, duration:11.58, ease:"none"}, 475.79);
+  tl.fromTo("#s19_horrea img", {scale:1.05}, {scale:1.16, duration:11.58, ease:"none"}, 487.37);
+  tl.fromTo("#s20_games img", {scale:1.04}, {scale:1.13, duration:59.15, ease:"none"}, 498.95);
+  tl.fromTo("#s20_games_ov55078", {opacity:0}, {opacity:1, duration:0.6, ease:"power2.out"}, 506.95);
+  tl.to("#s20_games_ov55078", {opacity:0, duration:0.5, ease:"power2.in"}, 524.45);
+  tl.fromTo("#s21_mapturn img", {scale:1.04}, {scale:1.12, duration:179.45, ease:"none"}, 558.1);
+  tl.fromTo("#s21_mapturn_ov6186", {opacity:0}, {opacity:1, duration:0.6, ease:"power2.out"}, 564.1);
+  tl.to("#s21_mapturn_ov6186", {opacity:0, duration:0.5, ease:"power2.in"}, 583.6);
+  tl.fromTo("#s21_mapturn_ov87533", {opacity:0}, {opacity:1, duration:0.6, ease:"power2.out"}, 584.1);
+  tl.to("#s21_mapturn_ov87533", {opacity:0, duration:0.5, ease:"power2.in"}, 599.6);
+  tl.fromTo("#s22_quay img", {scale:1.16}, {scale:1.05, duration:110.05, ease:"none"}, 737.55);
+  tl.fromTo("#s23_outro img", {scale:1.1, x:0}, {scale:1.04, x:-40, duration:60.86, ease:"none"}, 847.6);
+  tl.fromTo("#s23_outro_ov35960", {opacity:0}, {opacity:1, duration:0.6, ease:"power2.out"}, 851.6);
+  tl.to("#s23_outro_ov35960", {opacity:0, duration:0.5, ease:"power2.in"}, 873.1);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

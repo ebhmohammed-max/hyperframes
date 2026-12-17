@@ -1,0 +1,47 @@
+{
+ "_status": "PROVISIONAL \u2014 regenerate after narration_11 + expansion B1-B5 + gaps are synthesized (see SCRIPT.md EXPANSION v1.1)",
+ "total": 60,
+ "audio": {
+  "src": "assets/narration_01.mp3",
+  "dur": 32.679
+ },
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "start": 0,
+   "dur": 33,
+   "still": "assets/../stills/V01_granary.jpg",
+   "motion": "push",
+   "kb": [
+    1.05,
+    1.16
+   ]
+  },
+  {
+   "id": "s02_title",
+   "start": 33,
+   "dur": 27,
+   "still": "V02_sea_sail.jpg",
+   "motion": "drift",
+   "kb": [
+    1.04,
+    1.12
+   ],
+   "overlays": [
+    {
+     "kind": "title",
+     "text": "THE FLEET THAT FED ROME",
+     "at": 3,
+     "dur": 28
+    },
+    {
+     "kind": "sub",
+     "text": "ATLAS UNDERSTORY",
+     "at": 6,
+     "dur": 24
+    }
+   ]
+  }
+ ],
+ "_notes": "PROVISIONAL times assume v1 narration (457 s) + title breathing 35 s + transitions. Regenerate after: narration_11, B1\u2013B5 expansion, gap-padded audio build (build_audio.py), atempo 0.94. Scenes must tile [0,total) with no gaps. still paths are relative to production/film/ (stills live at ../stills/)."
+}

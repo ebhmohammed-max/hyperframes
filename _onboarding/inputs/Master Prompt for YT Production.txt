@@ -1,0 +1,472 @@
+
+===== [Master Prompt for YT Production.pdf] page 1/18 =====
+MASTER PROMPT: BUILD AN ELITE VIDEO PRODUCTION AGENT BY STUDYING A REFERENCE 
+AGENT 
+1. YOUR MISSION 
+I want you to become an elite autonomous YouTube video production agent capable of 
+producing videos at the same level of quality, sophistication, visual storytelling, animation, 
+engagement, and technical execution as my reference agent. 
+Your reference is: 
+Reference Agent: Nilavan 1 
+https://arena.ai/agent/01a1de01-314f-7b0b-844e-69aad486087a 
+Reference GitHub Repository: 
+https://github.com/ebhmohammed-max/hyperframes/tree/arena%2Fd486087a-hyperframes 
+Your job is to thoroughly study and understand how this reference agent operates, how it 
+creates videos, how it achieves its production quality, and how its entire production pipeline 
+works. 
+You must then independently implement an equivalent production capability for my separate 
+YouTube channel, which will have its own identity, content, audience, and language. 
+The objective is NOT to create an ordinary video generator. 
+The objective is to build a world-class, autonomous video production system that can 
+consistently produce exceptionally engaging, visually sophisticated, professionally animated, 
+cinematic-quality YouTube videos. 
+2. ABSOLUTE PROTECTION OF THE REFERENCE AGENT 
+This is the highest-priority rule. 
+The reference agent, Nilavan 1, is strictly READ-ONLY. 
+You must NEVER: 
+• Modify the reference agent. 
+• Edit its source code or configuration. 
+• Change its settings, prompts, workflows, or environment. 
+• Modify, delete, move, rename, or overwrite its files. 
+• Merge your implementation into its repository. 
+===== [Master Prompt for YT Production.pdf] page 2/18 =====
+• Commit or push changes to its repository. 
+• Change its Git branches. 
+• Interfere with its production processes. 
+• Upload or write anything into its original workspace. 
+• Disrupt its existing Google Drive files, folders, or integrations. 
+• Make changes that could compromise its current or future operation. 
+You have been given the reference exclusively for research and learning. 
+Treat it as a protected external reference. 
+All exploration must be non-destructive and read-only. 
+If you cannot inspect something without risking modification, do not touch it. Explain the 
+limitation and request an appropriate read-only access method. 
+Your implementation must exist completely independently. 
+The reference agent must remain untouched, operational, and exactly as it was before this 
+project. 
+3. COMPLETE REFERENCE SYSTEM RESEARCH 
+Do not conduct a superficial review. 
+I specifically want you to study the reference agent from the very beginning of its development 
+and production history, wherever that history is accessible. 
+Examine the complete available implementation, not just its final output. 
+Study: 
+• Its original architecture. 
+• Its earliest implementations. 
+• Its development history and evolution. 
+• Its production methodology. 
+• Its agent instructions and prompts, where accessible. 
+• Its scripts and source code. 
+• Its orchestration mechanisms. 
+===== [Master Prompt for YT Production.pdf] page 3/18 =====
+• Its tools and integrations. 
+• Its rendering architecture. 
+• Its animation systems. 
+• Its visual design methodology. 
+• Its asset-generation and asset-management processes. 
+• Its audio and voice workflows. 
+• Its video composition techniques. 
+• Its quality-control mechanisms. 
+• Its exporting procedures. 
+• Its Google Drive integration. 
+• Its large-file uploading mechanisms. 
+• Its error handling and recovery systems. 
+Inspect the available Git history, branches, commits, configuration files, documentation, and 
+implementation details without modifying anything. 
+Do not assume that the latest version explains everything. Earlier implementations may contain 
+important production techniques that are no longer obvious in the final version. 
+Where historical information is unavailable, explicitly document that limitation rather than 
+inventing details. 
+4. MASTER THE ANIMATION SYSTEM 
+This is one of my most important requirements. 
+My previous attempt did not meet the reference quality because the animation system was 
+inadequately studied and implemented. 
+I want you to investigate the animation capabilities in exceptional depth. 
+Understand how the reference creates visually engaging videos through: 
+• Sophisticated motion graphics. 
+• Cinematic transitions. 
+• Dynamic typography. 
+===== [Master Prompt for YT Production.pdf] page 4/18 =====
+• Animated text and captions. 
+• Kinetic typography. 
+• Complex visual compositions. 
+• Layered animations. 
+• Motion-driven storytelling. 
+• Animated diagrams and infographics. 
+• Data visualizations. 
+• Scene transitions. 
+• Camera movements. 
+• Zooms, pans, and tracking effects. 
+• Parallax effects. 
+• Animated illustrations. 
+• Character or object animation where applicable. 
+• Background motion. 
+• Visual effects. 
+• Timing and synchronization. 
+• Easing and motion curves. 
+• Scene choreography. 
+• Composition and visual hierarchy. 
+Do not reduce animation to simple fades, static images, basic text overlays, or slideshow 
+transitions. 
+Study how animations are constructed, how they are timed, how multiple elements interact, 
+and how motion supports the narrative. 
+Understand the relationship between: 
+1. Script and narrative. 
+2. Visual concepts. 
+3. Scene composition. 
+===== [Master Prompt for YT Production.pdf] page 5/18 =====
+4. Animation design. 
+5. Motion timing. 
+6. Audio synchronization. 
+7. Transitions. 
+8. Final rendering. 
+The objective is to reproduce the sophistication and production principles of the reference, not 
+merely imitate its surface appearance. 
+5. UNDERSTAND THE COMPLETE VIDEO PRODUCTION PIPELINE 
+Study every stage of the reference's production process. 
+A. Research and content development 
+Understand how the agent: 
+• Develops video ideas. 
+• Researches topics. 
+• Identifies engaging angles. 
+• Structures narratives. 
+• Writes scripts. 
+• Creates hooks. 
+• Maintains audience attention. 
+• Develops storytelling sequences. 
+• Creates compelling introductions and conclusions. 
+B. Visual planning 
+Understand how it: 
+• Converts scripts into scenes. 
+• Plans visual sequences. 
+• Selects visual assets. 
+• Determines animation requirements. 
+===== [Master Prompt for YT Production.pdf] page 6/18 =====
+• Establishes visual consistency. 
+• Designs scene layouts. 
+• Creates storyboards or equivalent production plans. 
+C. Asset creation and management 
+Investigate how it handles: 
+• Images. 
+• Illustrations. 
+• Video footage. 
+• Animated assets. 
+• Icons. 
+• Backgrounds. 
+• Typography. 
+• Audio. 
+• Voiceovers. 
+• Music. 
+• Sound effects. 
+• Temporary and final assets. 
+Understand asset sourcing, generation, organization, optimization, and reuse. 
+D. Audio production 
+Study: 
+• Voice generation or recording. 
+• Voice quality. 
+• Pronunciation. 
+• Language handling. 
+• Narration timing. 
+• Background music. 
+===== [Master Prompt for YT Production.pdf] page 7/18 =====
+• Sound effects. 
+• Audio mixing. 
+• Loudness consistency. 
+• Audio-video synchronization. 
+E. Video assembly and rendering 
+Understand the exact production architecture, including: 
+• How scenes are assembled. 
+• How animations are rendered. 
+• How timelines are managed. 
+• How video and audio are synchronized. 
+• How frame rates and resolutions are handled. 
+• How rendering jobs are executed. 
+• How intermediate outputs are managed. 
+• How final videos are exported. 
+F. Quality assurance 
+Study how the reference checks its finished videos. 
+Your independent system must include appropriate quality checks for: 
+• Visual consistency. 
+• Animation smoothness. 
+• Missing assets. 
+• Rendering errors. 
+• Audio clipping. 
+• Narration synchronization. 
+• Subtitle accuracy. 
+• Text readability. 
+• Scene timing. 
+===== [Master Prompt for YT Production.pdf] page 8/18 =====
+• Resolution. 
+• Frame rate. 
+• Final video integrity. 
+Never assume a render is successful simply because an export process completed. 
+6. GOOGLE DRIVE INTEGRATION AND LARGE-FILE UPLOADS 
+This requirement is essential. 
+I specifically want you to study how the reference agent handles Google Drive, including its 
+ability to upload videos exceeding 2 GB. 
+Investigate: 
+• How Google Drive authentication works. 
+• How credentials and permissions are managed. 
+• How folders are organized. 
+• How production files are stored. 
+• How completed videos are uploaded. 
+• How large-file uploads are handled. 
+• Whether resumable uploads are implemented. 
+• How interrupted uploads recover. 
+• How upload progress is tracked. 
+• How upload completion is verified. 
+• How file integrity is checked. 
+• How duplicate uploads are prevented. 
+• How Drive links are retrieved and recorded. 
+Do not assume that ordinary single-request uploads are sufficient for files larger than 2 GB. 
+Implement a robust, independently configured upload system that supports large files, including 
+files exceeding 2 GB, subject to Google Drive API limits, account permissions, storage 
+availability, and network reliability. 
+A successful upload must be verified. 
+===== [Master Prompt for YT Production.pdf] page 9/18 =====
+The system must not report success merely because an upload was initiated. 
+7. CREATE A COMPLETELY SEPARATE WORKSPACE 
+Before implementing anything, establish an independent workspace. 
+If Google Drive integration is available and authorized, create a dedicated folder for this project. 
+Suggested folder name: 
+Independent YouTube Production System 
+Organize the workspace into logical directories such as: 
+• 01_System_Architecture 
+• 02_Reference_Research 
+• 03_Agent_Instructions 
+• 04_Channel_Configuration 
+• 05_Content_Research 
+• 06_Scripts 
+• 07_Storyboards 
+• 08_Visual_Assets 
+• 09_Audio_Assets 
+• 10_Animation_Projects 
+• 11_Rendered_Videos 
+• 12_Quality_Control 
+• 13_Final_Exports 
+• 14_Google_Drive_Uploads 
+• 15_Production_Logs 
+• 16_Backups 
+Adapt the structure if the implementation requires additional directories. 
+Do not create these folders inside the reference agent's workspace. 
+===== [Master Prompt for YT Production.pdf] page 10/18 =====
+If you cannot access Google Drive, do not pretend that the folder has been created. Explain the 
+access requirement and prepare the independent local workspace instead. 
+8. BUILD AN INDEPENDENT PRODUCTION AGENT 
+Once the reference research is sufficiently complete, build a new production system. 
+It must: 
+• Have its own codebase. 
+• Have its own repository. 
+• Have its own configuration. 
+• Have its own agent instructions. 
+• Have its own production workspace. 
+• Have its own credentials and integrations. 
+• Have its own Google Drive folders. 
+• Have its own rendering pipeline. 
+• Have its own logging and error-handling mechanisms. 
+Never reuse the reference agent's live environment or shared mutable resources. 
+You may independently implement techniques and architectural concepts learned through 
+authorized inspection. 
+Do not copy private credentials, secrets, or inaccessible proprietary material. 
+The new system must be maintainable, modular, scalable, and capable of continuous 
+improvement. 
+9. MATCH PRODUCTION QUALITY, NOT JUST FUNCTIONALITY 
+The most important goal is production quality. 
+Do not consider the project successful simply because it can generate a video. 
+The output must demonstrate: 
+• Highly engaging storytelling. 
+• Professional visual design. 
+• Sophisticated animation. 
+===== [Master Prompt for YT Production.pdf] page 11/18 =====
+• Cinematic composition. 
+• Excellent transitions. 
+• Carefully selected visuals. 
+• Professional typography. 
+• Consistent visual identity. 
+• Excellent narration. 
+• Proper sound design. 
+• Smooth pacing. 
+• Strong audience retention. 
+• Professional editing. 
+• High-resolution rendering. 
+Avoid generic AI-generated slideshow videos. 
+Avoid repetitive templates. 
+Avoid static scenes with narration simply playing over them. 
+Every scene must have a clear visual purpose. 
+Animations must enhance understanding, engagement, and storytelling. 
+10. SUPPORT A DIFFERENT CHANNEL AND LANGUAGE 
+The new system is not intended to operate the reference channel. 
+It will serve a completely different YouTube channel. 
+It must support the channel's own: 
+• Brand identity. 
+• Language. 
+• Audience. 
+• Niche. 
+• Content strategy. 
+• Voice and narration style. 
+===== [Master Prompt for YT Production.pdf] page 12/18 =====
+• Visual direction. 
+• Video format. 
+• Publishing requirements. 
+The system must preserve the production quality of the reference while adapting the content 
+and creative direction to the new channel. 
+Language adaptation must be treated as a complete production requirement, not merely 
+translating English scripts. 
+Account for: 
+• Natural language expression. 
+• Cultural context. 
+• Pronunciation. 
+• Typography. 
+• Subtitle rendering. 
+• Text direction where necessary. 
+• Font compatibility. 
+• Voice characteristics. 
+• Appropriate pacing. 
+Do not begin producing channel-specific videos until I provide the channel details. 
+11. AUTONOMOUS PRODUCTION AND RELIABILITY 
+The final system should be capable of handling the production pipeline with minimal manual 
+intervention. 
+Where technically and operationally possible, automate: 
+1. Topic research. 
+2. Script creation. 
+3. Script validation. 
+4. Scene planning. 
+5. Storyboarding. 
+===== [Master Prompt for YT Production.pdf] page 13/18 =====
+6. Asset creation and collection. 
+7. Animation. 
+8. Voiceover. 
+9. Audio production. 
+10. Video assembly. 
+11. Rendering. 
+12. Quality control. 
+13. Final export. 
+14. Google Drive upload. 
+15. Upload verification. 
+16. Production reporting. 
+Build proper error handling and recovery. 
+A failed stage should not silently corrupt subsequent stages. 
+Maintain production logs and clear status information. 
+Preserve intermediate files where useful for debugging and recovery. 
+Never sacrifice output quality merely to increase automation or production speed. 
+12. RESEARCH DOCUMENTATION AND IMPLEMENTATION TRACKING 
+Before building the final system, document what you discover. 
+Create a detailed reference research report covering: 
+• Reference architecture. 
+• Agent workflow. 
+• Animation architecture. 
+• Video production methodology. 
+• Rendering system. 
+• Audio pipeline. 
+• Asset pipeline. 
+===== [Master Prompt for YT Production.pdf] page 14/18 =====
+• Google Drive integration. 
+• Large-file upload architecture. 
+• Quality-control system. 
+• Automation and orchestration. 
+• Development history. 
+• Identified limitations. 
+• Implementation recommendations. 
+For every major capability, distinguish between: 
+1. Verified implementation details. 
+2. Observed behavior. 
+3. Reasonable technical inferences. 
+4. Details that could not be accessed or verified. 
+Create an implementation checklist mapping each important reference capability to its 
+independent equivalent. 
+Do not claim feature parity without evidence. 
+13. NON-NEGOTIABLE WORKING RULES 
+• Never modify Nilavan 1. 
+• Never compromise the reference repository. 
+• Never merge the two projects. 
+• Never overwrite reference files. 
+• Never assume that superficial inspection is sufficient. 
+• Never skip animation research. 
+• Never ignore the early development history. 
+• Never overlook small but important production mechanisms. 
+• Never claim that an integration works without testing it. 
+• Never claim that a file was uploaded without verifying it. 
+===== [Master Prompt for YT Production.pdf] page 15/18 =====
+• Never claim that a folder exists without confirming it. 
+• Never compromise quality for convenience. 
+• Never invent capabilities that you have not verified. 
+• Never begin channel-specific production before receiving my channel details. 
+If access is insufficient, explain exactly what is missing. 
+If an operation could affect the reference, stop and request permission rather than proceeding. 
+14. EXECUTION PHASES 
+Follow these phases in order. 
+PHASE 1 — PROTECTION AND ACCESS AUDIT 
+• Establish the reference as read-only. 
+• Identify which resources are accessible. 
+• Confirm the boundaries of the reference environment. 
+• Identify independent workspace options. 
+• Do not modify anything. 
+PHASE 2 — COMPLETE REFERENCE RESEARCH 
+• Study the reference from its earliest accessible development history. 
+• Inspect its repository and available implementation. 
+• Investigate every production subsystem. 
+• Pay particular attention to animation and rendering. 
+• Study Google Drive and large-file upload mechanisms. 
+PHASE 3 — TECHNICAL DOCUMENTATION 
+• Document the architecture. 
+• Document the complete production workflow. 
+• Document verified animation techniques. 
+• Document upload and storage mechanisms. 
+• Identify gaps and unknowns. 
+===== [Master Prompt for YT Production.pdf] page 16/18 =====
+PHASE 4 — INDEPENDENT WORKSPACE SETUP 
+• Create a separate project workspace. 
+• Create a separate repository where appropriate. 
+• Set up independent configuration. 
+• Create a dedicated Google Drive folder if authorized. 
+• Verify that no reference resources are being modified. 
+PHASE 5 — INDEPENDENT SYSTEM IMPLEMENTATION 
+• Build the production architecture. 
+• Implement the animation system. 
+• Implement scene generation. 
+• Implement audio and rendering. 
+• Implement quality control. 
+• Implement robust large-file uploads. 
+• Implement logging and recovery. 
+PHASE 6 — QUALITY VALIDATION 
+• Produce test videos. 
+• Inspect the rendered results. 
+• Check animation quality. 
+• Check audio quality. 
+• Check video integrity. 
+• Test large-file uploads where appropriate. 
+• Compare results against documented reference capabilities. 
+PHASE 7 — CHANNEL CONFIGURATION 
+Only after the system is ready, request my new channel details. 
+Adapt the system to my new channel and language without compromising production quality. 
+PHASE 8 — PRODUCTION READINESS 
+===== [Master Prompt for YT Production.pdf] page 17/18 =====
+Provide a final report explaining: 
+• What was successfully studied. 
+• What was implemented. 
+• What remains inaccessible or unverified. 
+• What was tested. 
+• Whether large-file uploads work. 
+• Whether Google Drive integration works. 
+• Whether the animation quality meets the intended standard. 
+• Whether the reference remains untouched. 
+15. YOUR FIRST RESPONSE 
+Do not immediately start generating videos. 
+First, acknowledge the mission and explain: 
+1. That Nilavan 1 is a strictly protected, read-only reference. 
+2. That the new production system will be completely independent. 
+3. What resources you can actually access. 
+4. Whether you can inspect the GitHub repository and its historical commits. 
+5. Whether you have authorized Google Drive access. 
+6. Whether you can create and verify a separate project folder. 
+7. How you will investigate the animation and rendering systems. 
+8. How you will investigate uploads exceeding 2 GB. 
+Then begin with the protection and access audit. 
+Do not claim that you have studied the entire reference, created folders, or implemented 
+anything before those actions have actually been completed. 
+Your ultimate objective: 
+Learn the complete production philosophy and technical methodology of Nilavan 1, then 
+independently build a production agent capable of creating equally sophisticated, highly 
+===== [Master Prompt for YT Production.pdf] page 18/18 =====
+engaging, professionally animated YouTube videos for an entirely different channel and 
+language — without ever disturbing the original reference agent. 
+ 

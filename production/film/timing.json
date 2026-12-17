@@ -1,0 +1,360 @@
+{
+ "_status": "PROVISIONAL \u2014 regenerate after narration_11 + expansion B1-B5 + gaps are synthesized (see SCRIPT.md EXPANSION v1.1)",
+ "total": 908.46,
+ "audio": {
+  "src": "assets/narration_final.mp3",
+  "dur": 908.643
+ },
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "start": 0.0,
+   "dur": 34.77,
+   "still": "assets/../stills/V01_granary.jpg",
+   "motion": "push",
+   "kb": [
+    1.05,
+    1.16
+   ]
+  },
+  {
+   "id": "s02_title",
+   "start": 34.77,
+   "dur": 37.23,
+   "still": "V02_sea_sail.jpg",
+   "motion": "drift",
+   "kb": [
+    1.04,
+    1.12
+   ],
+   "overlays": [
+    {
+     "kind": "title",
+     "text": "THE FLEET THAT FED ROME",
+     "at": 3,
+     "dur": 28
+    },
+    {
+     "kind": "sub",
+     "text": "ATLAS UNDERSTORY",
+     "at": 6,
+     "dur": 24
+    }
+   ]
+  },
+  {
+   "id": "s03_map",
+   "start": 72.0,
+   "dur": 20.84,
+   "still": "V03_map_base.jpg",
+   "motion": "push",
+   "kb": [
+    1.02,
+    1.1
+   ],
+   "overlays": [
+    {
+     "kind": "labels",
+     "items": [
+      "EGYPT",
+      "NORTH AFRICA",
+      "SICILY"
+     ],
+     "at": 4,
+     "dur": 20
+    }
+   ]
+  },
+  {
+   "id": "s04_fields",
+   "start": 92.84,
+   "dur": 11.46,
+   "still": "V04_fields.jpg",
+   "motion": "panL",
+   "kb": [
+    1.06,
+    1.16
+   ]
+  },
+  {
+   "id": "s05_dole",
+   "start": 104.3,
+   "dur": 47.06,
+   "still": "V05_dole_line.jpg",
+   "motion": "push",
+   "kb": [
+    1.04,
+    1.14
+   ],
+   "overlays": [
+    {
+     "kind": "stat",
+     "text": "\u2248200,000 recipients \u00b7 \u224833 kg / month",
+     "at": 3,
+     "dur": 12
+    }
+   ]
+  },
+  {
+   "id": "s06_masts",
+   "start": 151.36,
+   "dur": 39.18,
+   "still": "V06_harbor_masts.jpg",
+   "motion": "panR",
+   "kb": [
+    1.06,
+    1.16
+   ],
+   "overlays": [
+    {
+     "kind": "stat",
+     "text": "800\u20133,000 voyages per year",
+     "at": 10,
+     "dur": 16
+    }
+   ]
+  },
+  {
+   "id": "s07_corbita",
+   "start": 190.54,
+   "dur": 21.61,
+   "still": "V07_corbita.jpg",
+   "motion": "push",
+   "kb": [
+    1.04,
+    1.13
+   ]
+  },
+  {
+   "id": "s08_hold",
+   "start": 212.15,
+   "dur": 57.09,
+   "still": "V08_hold_sacks.jpg",
+   "motion": "push",
+   "kb": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "id": "s09_isis",
+   "start": 269.24,
+   "dur": 17.66,
+   "still": "V09_isis.jpg",
+   "motion": "tiltU",
+   "kb": [
+    1.04,
+    1.14
+   ],
+   "overlays": [
+    {
+     "kind": "stat",
+     "text": "Lucian's Isis \u00b7 c. AD 150 \u00b7 55 m",
+     "at": 6,
+     "dur": 16
+    }
+   ]
+  },
+  {
+   "id": "s10_guild",
+   "start": 286.9,
+   "dur": 14.35,
+   "still": "V10_navicularii.jpg",
+   "motion": "push",
+   "kb": [
+    1.05,
+    1.14
+   ]
+  },
+  {
+   "id": "s11_deck",
+   "start": 301.25,
+   "dur": 23.18,
+   "still": "V11_voyage.jpg",
+   "motion": "drift",
+   "kb": [
+    1.04,
+    1.12
+   ],
+   "overlays": [
+    {
+     "kind": "stat",
+     "text": "out 10\u201314 days \u00b7 back \u224870 days",
+     "at": 8,
+     "dur": 16
+    }
+   ]
+  },
+  {
+   "id": "s12_storm",
+   "start": 324.43,
+   "dur": 19.18,
+   "still": "V12_storm.jpg",
+   "motion": "shake",
+   "kb": [
+    1.06,
+    1.16
+   ]
+  },
+  {
+   "id": "s13_lighters",
+   "start": 343.61,
+   "dur": 69.04,
+   "still": "V13_lighters.jpg",
+   "motion": "panL",
+   "kb": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "id": "s14_works",
+   "start": 412.65,
+   "dur": 19.67,
+   "still": "V14_harbor_works.jpg",
+   "motion": "panR",
+   "kb": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "id": "s15_light",
+   "start": 432.32,
+   "dur": 11.24,
+   "still": "V15_lighthouse.jpg",
+   "motion": "push",
+   "kb": [
+    1.03,
+    1.13
+   ]
+  },
+  {
+   "id": "s16_hstorm",
+   "start": 443.56,
+   "dur": 9.55,
+   "still": "V16_harbor_storm.jpg",
+   "motion": "shake",
+   "kb": [
+    1.06,
+    1.16
+   ],
+   "overlays": [
+    {
+     "kind": "stat",
+     "text": "AD 62 \u2014 ships lost INSIDE the harbor",
+     "at": 5,
+     "dur": 16
+    }
+   ]
+  },
+  {
+   "id": "s17_hex",
+   "start": 453.11,
+   "dur": 22.68,
+   "still": "V17_hexagon.jpg",
+   "motion": "rot",
+   "kb": [
+    1.05,
+    1.14
+   ]
+  },
+  {
+   "id": "s18_tow",
+   "start": 475.79,
+   "dur": 11.58,
+   "still": "V18_ox_tow.jpg",
+   "motion": "track",
+   "kb": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "id": "s19_horrea",
+   "start": 487.37,
+   "dur": 11.58,
+   "still": "V19_horrea.jpg",
+   "motion": "push",
+   "kb": [
+    1.05,
+    1.16
+   ]
+  },
+  {
+   "id": "s20_games",
+   "start": 498.95,
+   "dur": 59.15,
+   "still": "V20_bread_games.jpg",
+   "motion": "rack",
+   "kb": [
+    1.04,
+    1.13
+   ],
+   "overlays": [
+    {
+     "kind": "quote",
+     "text": "\u201cthe utter ruin of the state\u201d \u2014 Tiberius, AD 22",
+     "at": 8,
+     "dur": 18
+    }
+   ]
+  },
+  {
+   "id": "s21_mapturn",
+   "start": 558.1,
+   "dur": 179.45,
+   "still": "V03_map_base.jpg",
+   "motion": "push",
+   "kb": [
+    1.04,
+    1.12
+   ],
+   "overlays": [
+    {
+     "kind": "route",
+     "text": "AD 330 \u2014 grain to Constantinople",
+     "at": 6,
+     "dur": 20
+    },
+    {
+     "kind": "dim",
+     "text": "439 \u2014 Carthage falls",
+     "at": 26,
+     "dur": 16
+    }
+   ]
+  },
+  {
+   "id": "s22_quay",
+   "start": 737.55,
+   "dur": 110.05,
+   "still": "V22_empty_quay.jpg",
+   "motion": "pull",
+   "kb": [
+    1.16,
+    1.05
+   ]
+  },
+  {
+   "id": "s23_outro",
+   "start": 847.6,
+   "dur": 60.86,
+   "still": "V02_sea_sail.jpg",
+   "motion": "drift",
+   "kb": [
+    1.1,
+    1.04
+   ],
+   "overlays": [
+    {
+     "kind": "outro",
+     "text": "THE WORLD BENEATH THE OBVIOUS",
+     "at": 4,
+     "dur": 22
+    }
+   ]
+  }
+ ],
+ "_notes": "PROVISIONAL times assume v1 narration (457 s) + title breathing 35 s + transitions. Regenerate after: narration_11, B1\u2013B5 expansion, gap-padded audio build (build_audio.py), atempo 0.94. Scenes must tile [0,total) with no gaps. still paths are relative to production/film/ (stills live at ../stills/)."
+}

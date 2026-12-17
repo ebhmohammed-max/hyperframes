@@ -1,0 +1,175 @@
+{
+ "atempo": 0.866,
+ "raw_dur": 760.241633,
+ "final_dur": 908.956735,
+ "internal_silence_raw": 107.00618700000008,
+ "manifest": [
+  {
+   "file": "p00.wav",
+   "start": 0.0,
+   "dur": 40.031
+  },
+  {
+   "file": "g00.wav",
+   "gap": 1.938
+  },
+  {
+   "file": "p01.wav",
+   "start": 39.96,
+   "dur": 56.935
+  },
+  {
+   "file": "g01.wav",
+   "gap": 1.189
+  },
+  {
+   "file": "p02.wav",
+   "start": 96.852,
+   "dur": 60.186
+  },
+  {
+   "file": "g02.wav",
+   "gap": 1.938
+  },
+  {
+   "file": "p03.wav",
+   "start": 156.999,
+   "dur": 38.917
+  },
+  {
+   "file": "g03.wav",
+   "gap": 1.189
+  },
+  {
+   "file": "p04.wav",
+   "start": 195.905,
+   "dur": 107.926
+  },
+  {
+   "file": "g04.wav",
+   "gap": 1.189
+  },
+  {
+   "file": "p05.wav",
+   "start": 303.826,
+   "dur": 57.864
+  },
+  {
+   "file": "g05.wav",
+   "gap": 2.29
+  },
+  {
+   "file": "p06.wav",
+   "start": 361.663,
+   "dur": 23.777
+  },
+  {
+   "file": "g06.wav",
+   "gap": 2.819
+  },
+  {
+   "file": "p07.wav",
+   "start": 385.375,
+   "dur": 23.87
+  },
+  {
+   "file": "g07.wav",
+   "gap": 1.189
+  },
+  {
+   "file": "p08.wav",
+   "start": 409.153,
+   "dur": 103.933
+  },
+  {
+   "file": "g08.wav",
+   "gap": 1.189
+  },
+  {
+   "file": "p09.wav",
+   "start": 513.003,
+   "dur": 40.867
+  },
+  {
+   "file": "g09.wav",
+   "gap": 2.29
+  },
+  {
+   "file": "p10.wav",
+   "start": 553.802,
+   "dur": 60.186
+  },
+  {
+   "file": "g10.wav",
+   "gap": 1.189
+  },
+  {
+   "file": "p11.wav",
+   "start": 613.896,
+   "dur": 81.548
+  },
+  {
+   "file": "g11.wav",
+   "gap": 2.29
+  },
+  {
+   "file": "p12.wav",
+   "start": 695.41,
+   "dur": 26.471
+  },
+  {
+   "file": "g12.wav",
+   "gap": 1.189
+  },
+  {
+   "file": "p13.wav",
+   "start": 721.817,
+   "dur": 36.223
+  },
+  {
+   "file": "g13.wav",
+   "gap": 2.29
+  },
+  {
+   "file": "p14.wav",
+   "start": 757.959,
+   "dur": 58.607
+  },
+  {
+   "file": "g14.wav",
+   "gap": 1.938
+  },
+  {
+   "file": "p15.wav",
+   "start": 816.536,
+   "dur": 8.081
+  },
+  {
+   "file": "g15.wav",
+   "gap": 1.189
+  },
+  {
+   "file": "p16.wav",
+   "start": 824.58,
+   "dur": 43.839
+  },
+  {
+   "file": "g16.wav",
+   "gap": 1.409
+  },
+  {
+   "file": "p17.wav",
+   "start": 868.344,
+   "dur": 3.344
+  },
+  {
+   "file": "g17.wav",
+   "gap": 1.409
+  },
+  {
+   "file": "p18.wav",
+   "start": 871.637,
+   "dur": 6.18
+  }
+ ]
+}

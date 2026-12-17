@@ -209,3 +209,11 @@ google_drive/
 
 # split-relay delivery artifacts (re-derivable from the render; see docs/REASSEMBLY.md)
 AU001_MASTER_part*
+
+# Production media (regenerable build artifacts; delivered copies live on Drive)
+*.mp4
+*.mp3
+production/v2/out/
+
+# WAV intermediates (regenerable)
+production/v2/narration/work/*.wav

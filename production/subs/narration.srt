@@ -1,0 +1,455 @@
+1
+00:00:00,000 --> 00:00:04,830
+In A.D. 51, the granaries of Rome had about fifteen days of grain left.
+
+2
+00:00:04,830 --> 00:00:10,205
+A city of a million people, the largest city on Earth, with two weeks of bread.
+
+3
+00:00:10,205 --> 00:00:17,485
+The emperor did the only thing he could think of: he ordered ships to sail in winter. The seas were closed.
+
+4
+00:00:17,485 --> 00:00:21,090
+The winds were wrong. And somehow, the grain arrived.
+
+5
+00:00:21,090 --> 00:00:26,193
+So how do you feed a million people who grow almost none of their own food?
+
+6
+00:00:26,193 --> 00:00:31,704
+You build an invisible machine, a machine of ships, harbors, contracts, and fear.
+
+7
+00:00:31,704 --> 00:00:34,765
+This is the story of the fleet that fed Rome.
+
+8
+00:01:11,999 --> 00:01:16,211
+Start with the problem. Rome's countryside couldn't feed Rome.
+
+9
+00:01:16,211 --> 00:01:23,344
+The soil around the city had been swallowed by villas and vineyards; grain was less profitable than wine.
+
+10
+00:01:23,344 --> 00:01:28,983
+So the capital imported all of its bread wheat. Every loaf. Where did it come from?
+
+11
+00:01:28,983 --> 00:01:37,407
+Three breadbaskets: Sicily and Sardinia close by, North Africa, modern Tunisia and Libya, and Egypt, which after thirty B.C.
+
+12
+00:01:37,407 --> 00:01:39,649
+became the single largest source.
+
+13
+00:01:39,649 --> 00:01:46,986
+The historian Josephus claimed Africa alone could have fed Rome for eight months a year, and Egypt for four.
+
+14
+00:01:46,986 --> 00:01:58,331
+And then there were the recipients of the grain dole: roughly two hundred thousand adult male citizens, each entitled to about thirty-three kilograms of grain a month.
+
+15
+00:01:58,331 --> 00:02:04,105
+Modern historians still argue whether that fed a family, or just the man at its head.
+
+16
+00:02:04,105 --> 00:02:06,509
+Picture the first day of the month.
+
+17
+00:02:06,509 --> 00:02:12,551
+Every citizen head of household holds a wooden token, a tessera, stamped for his ration.
+
+18
+00:02:12,551 --> 00:02:21,547
+At the Porticus Minucia, queues wound through the porticoes while clerks checked tokens and doled out unground grain, sack by sack.
+
+19
+00:02:21,547 --> 00:02:27,933
+The dole was not a meal ticket; it was the city's calendar. Rome did not just eat this grain.
+
+20
+00:02:27,933 --> 00:02:31,367
+It counted it, queued for it, and voted around it.
+
+21
+00:02:31,367 --> 00:02:33,151
+Now the numbers that matter.
+
+22
+00:02:33,151 --> 00:02:41,179
+To keep this city alive, early imperial Rome needed somewhere between eight hundred and three thousand sea voyages every year.
+
+23
+00:02:41,179 --> 00:02:52,583
+Sources disagree on the exact count, depending on what you include, but even the low estimate means something close to five big merchant ships arriving every single navigable day.
+
+24
+00:02:52,583 --> 00:02:59,082
+Grain, sacks, rope, hulls, harbors, tokens, warehouses: an entire civilization balanced on a sea road.
+
+25
+00:02:59,082 --> 00:03:04,370
+It would be nearly two thousand years before any city matched that scale of supply.
+
+26
+00:03:04,370 --> 00:03:10,551
+And every link in that chain could break. Let's start with the weakest one: the ships themselves.
+
+27
+00:03:10,551 --> 00:03:17,430
+The Romans called them corbitae: broad, round-bottomed baskets of wood, built for volume, not speed.
+
+28
+00:03:17,430 --> 00:03:21,077
+Most were small, seventy to a hundred and fifty tons.
+
+29
+00:03:21,077 --> 00:03:25,273
+The big grain freighters pushed three hundred and fifty tons.
+
+30
+00:03:25,273 --> 00:03:30,708
+Call it a modern shipping container's worth of wheat, hanging on wooden planks.
+
+31
+00:03:30,708 --> 00:03:37,313
+And the cargo rules were brutal. Grain traveled in sacks, never loose, because wet grain swells.
+
+32
+00:03:37,313 --> 00:03:41,647
+It germinates. It can split a ship's hull open from the inside.
+
+33
+00:03:41,647 --> 00:03:48,183
+Every cargo had to be dried like timber, or weevils and mold would finish what the sea started.
+
+34
+00:03:48,183 --> 00:03:53,274
+Then there was the Isis. The sophist Lucian saw her at Piraeus around A.D.
+
+35
+00:03:53,274 --> 00:03:58,571
+150: fifty-five meters long, a hold deep enough to stand in for four stories.
+
+36
+00:03:58,571 --> 00:04:00,607
+And a wreck could ruin a man.
+
+37
+00:04:00,607 --> 00:04:09,875
+One foundered ship, heavy with grain and too big to moor safely in most ports, represented a loss no ordinary merchant could absorb.
+
+38
+00:04:09,875 --> 00:04:17,387
+That is why the state offered insurance: guaranteed buyers, tax breaks, compensation for hulls lost at sea.
+
+39
+00:04:17,387 --> 00:04:22,371
+The empire underwrote the wind. Shipowners did not sail for patriotism.
+
+40
+00:04:22,371 --> 00:04:29,251
+They sailed because Rome made losing a ship survivable, and keeping the grain flowing, profitable.
+
+41
+00:04:29,251 --> 00:04:33,502
+Casson calculated she could carry twelve hundred tons of grain.
+
+42
+00:04:33,502 --> 00:04:37,010
+Rickman thought the ancient figures were tall tales.
+
+43
+00:04:37,010 --> 00:04:43,488
+Either way, ships that size were real enough to move empires. Who owned all this? Not the state.
+
+44
+00:04:43,488 --> 00:04:55,970
+Private shipowners: the navicularii, guilds of merchants who contracted with the government, earned tax breaks and legal privileges, and carried the emperor's grain alongside their own.
+
+45
+00:04:55,970 --> 00:05:02,244
+Lose a ship in a winter storm, and state insurance might cover you. And what a voyage it was.
+
+46
+00:05:02,244 --> 00:05:06,360
+Eastbound with the wind, as little as ten days to Alexandria.
+
+47
+00:05:06,360 --> 00:05:13,040
+Westbound, laden, fighting contrary winds: a month. On average, Casson counted nearly seventy days.
+
+48
+00:05:13,040 --> 00:05:16,211
+The big Egypt ships made one round trip a year.
+
+49
+00:05:16,211 --> 00:05:24,442
+And from mid-November to March, the sea was closed: the mare clausum, because the Mediterranean in winter did not forgive.
+
+50
+00:05:24,442 --> 00:05:29,163
+The apostle Paul took one of these ships, late in the season, A.D. 62.
+
+51
+00:05:29,163 --> 00:05:35,840
+Two hundred and seventy-six people aboard. Off Crete, the wind turned; the ship went down on Malta.
+
+52
+00:05:35,840 --> 00:05:40,696
+Every winter, Rome gambled that its grain ships would beat the calendar.
+
+53
+00:05:40,696 --> 00:05:43,259
+But suppose the ships survive the sea.
+
+54
+00:05:43,259 --> 00:05:49,800
+Then a worse problem: getting a three-hundred-ton hull into a river that keeps filling with sand.
+
+55
+00:05:49,800 --> 00:05:55,938
+Ostia, Rome's original port, was dying. The Tiber silted up its own mouth, year after year.
+
+56
+00:05:55,938 --> 00:06:05,582
+Deep-draft freighters couldn't cross the sandbars, so lighter boats rowed out through the surf, hand-bauled the sacks, and ferried them ashore.
+
+57
+00:06:05,582 --> 00:06:10,101
+Slow. Dangerous. A storm could destroy a season's supply at anchor.
+
+58
+00:06:52,654 --> 00:06:53,931
+So in A.D.
+
+59
+00:06:53,931 --> 00:07:03,246
+42, Emperor Claudius dug an entirely new harbor: two hundred and fifty hectares of open sea, four kilometers north of Ostia.
+
+60
+00:07:03,246 --> 00:07:16,242
+For its lighthouse, engineers took a giant ship, the very vessel that had once carried an obelisk from Egypt, filled it with concrete, sank it, and built their tower on top.
+
+61
+00:07:16,242 --> 00:07:24,355
+A ship becomes the foundation of a harbor. That's Rome in one image. It opened in A.D. 64. And then, in A.D.
+
+62
+00:07:24,355 --> 00:07:29,839
+62, before the official opening, mind you, a storm hit. Grain ships sank.
+
+63
+00:07:29,839 --> 00:07:36,149
+Inside the harbor built to protect them. Trajan's engineers got the message. In A.D.
+
+64
+00:07:36,149 --> 00:07:49,370
+103 they dug a second basin: a perfect hexagon of sheltered water, roughly a third of a square kilometer, lined with docks and warehouses, the Empire's largest storage complex.
+
+65
+00:07:48,845 --> 00:07:55,777
+A ship could unload, store, and reload behind breakwaters that took the sea's worst out of play.
+
+66
+00:07:55,777 --> 00:08:06,537
+Then the chain: sacks into lighters, lighters into ox-drawn barges, thirty kilometers up the Tiber, and then into the horrea, Rome's state granaries.
+
+67
+00:08:06,537 --> 00:08:12,314
+Thick concrete walls, raised floors, vent shafts to keep the wheat cool and dry.
+
+68
+00:08:12,314 --> 00:08:19,752
+Portus remained Rome's main port for over five hundred years. Engineering solved the sea and the river.
+
+69
+00:08:19,752 --> 00:08:26,179
+But grain doesn't move for free, and in Rome, bread was never just food. It was a weapon.
+
+70
+00:08:26,179 --> 00:08:33,689
+In 123 B.C., the reformer Gaius Gracchus passed a law: citizens could buy grain at a fixed, cheap price.
+
+71
+00:08:33,689 --> 00:08:37,805
+Fifty-five years later, the tribune Clodius made it free.
+
+72
+00:08:37,805 --> 00:08:41,776
+Five modii a month, paid for partly by annexing Cyprus.
+
+73
+00:08:41,776 --> 00:08:46,759
+Once Rome's poor ate for free, no politician could ever take it back.
+
+74
+00:08:46,759 --> 00:08:54,172
+Then came the human machinery. Saccarii, the sack-porters, carried the grain ship to shore, sack by sack.
+
+75
+00:08:54,172 --> 00:08:56,220
+Lighter crews rowed the surf.
+
+76
+00:08:56,220 --> 00:09:01,938
+Ox-drivers walked the towpaths for thirty kilometers, step by step, hour by hour.
+
+77
+00:09:01,938 --> 00:09:09,422
+None of them appear in the histories of emperors. But every loaf in Rome passed through their hands first.
+
+78
+00:09:09,422 --> 00:09:12,034
+The fleet was not only wood and sail.
+
+79
+00:09:12,034 --> 00:09:18,106
+It was a standing army of dockworkers, teamsters, and clerks, paid in tokens and time.
+
+80
+00:09:18,106 --> 00:09:23,033
+In fifty-seven B.C., riots over shortages and prices paralyzed the city.
+
+81
+00:09:23,033 --> 00:09:31,930
+The Senate handed one man, Pompey, a five-year command over the entire grain supply: armies, fleets, his own deputies, state cash.
+
+82
+00:09:31,930 --> 00:09:39,116
+He'd already cleaned up Mediterranean piracy with five hundred ships a decade earlier. Grain prices fell.
+
+83
+00:09:39,116 --> 00:09:43,427
+The streets went quiet. Emperors understood the stakes. In A.D.
+
+84
+00:09:43,427 --> 00:09:50,818
+22, Tiberius told the Senate that neglecting the grain supply meant, his words, the utter ruin of the state.
+
+85
+00:09:50,818 --> 00:09:58,346
+Juvenal gave it a sneer that outlived the empire: bread and circuses. Here's the part that's usually left out.
+
+86
+00:09:58,346 --> 00:10:09,091
+Rome's bread machine mostly ran on private money: speculators, loans, merchant capital, with the state as regulator, insurer, and distributor of last resort.
+
+87
+00:10:09,091 --> 00:10:15,181
+For two hundred years, the machine held. Grain flowed, the dole landed, the games roared.
+
+88
+00:10:15,181 --> 00:10:16,687
+Until the map changed.
+
+89
+00:11:15,198 --> 00:11:21,152
+First, in A.D. 330, Egypt's grain was redirected to a new capital: Constantinople.
+
+90
+00:11:21,152 --> 00:11:24,202
+Rome's biggest breadbasket was reassigned.
+
+91
+00:11:24,202 --> 00:11:30,883
+Then Africa became the load-bearing wall: the province that had fed Rome since the Republic.
+
+92
+00:11:30,883 --> 00:11:34,586
+Through a grain strike by the general Gildo in A.D.
+
+93
+00:11:34,586 --> 00:11:42,211
+397, Rome had already learned what African leverage looked like. In 429, the Vandals crossed into Africa.
+
+94
+00:11:42,211 --> 00:11:52,523
+On October nineteenth, four thirty-nine, Genseric's forces took Carthage in a surprise attack: grain stores, naval yards, the whole apparatus.
+
+95
+00:11:52,523 --> 00:11:54,048
+Rome lost the annona.
+
+96
+00:11:54,048 --> 00:11:56,944
+The machine did not die everywhere at once.
+
+97
+00:11:56,944 --> 00:12:04,489
+In the East, Constantinople kept its grain supply running in reduced form, all the way into the seventh century.
+
+98
+00:12:04,489 --> 00:12:10,215
+The West lost its fleet. The East kept its ships, and outlived the West by centuries.
+
+99
+00:12:10,215 --> 00:12:17,558
+Same system, different half of the empire: one kept feeding its capital, the other quietly stopped mattering.
+
+100
+00:12:17,558 --> 00:12:27,257
+For five hundred years, the arrival of the first fleet was the city's annual festival of relief: crowds on the quays, prices falling with the news.
+
+101
+00:12:27,257 --> 00:12:32,865
+After four thirty-nine, the quays did not fill. The ships simply went somewhere else.
+
+102
+00:12:32,865 --> 00:12:38,011
+A capital that had measured time by sailings learned to measure it by absence.
+
+103
+00:12:38,011 --> 00:12:45,399
+In four sixty-eight, East and West combined their last great fleet to take Africa back. It failed at Cape Bon.
+
+104
+00:12:45,399 --> 00:12:50,034
+That was the end of the attempt. The consequences read like a census.
+
+105
+00:12:50,034 --> 00:13:00,310
+Rome's population fell from about a million to seven or eight hundred thousand by the year four hundred, and to perhaps half a million by four fifty-two.
+
+106
+00:13:00,310 --> 00:13:04,675
+The granaries, the barges, the guilds: no longer needed at scale.
+
+107
+00:13:04,675 --> 00:13:10,586
+Some reduced form of the dole limped on for decades; no one ever passed a law ending it.
+
+108
+00:13:10,586 --> 00:13:17,436
+It simply stopped mattering. This is the version of the fall of Rome that doesn't fit on a battle map.
+
+109
+00:13:17,436 --> 00:13:22,138
+The empire didn't only fall at its gates; it fell at its supply lines.
+
+110
+00:13:22,138 --> 00:13:25,899
+Africa went, and with it the bloodstream of the capital.
+
+111
+00:13:25,899 --> 00:13:32,481
+The fleet that fed Rome for five hundred years was cut in one season, by one capture, of one city.
+
+112
+00:13:32,481 --> 00:13:41,011
+And remember where this story began: fifteen days of grain, a winter sea, and a machine that only worked while every link held.
+
+113
+00:14:07,607 --> 00:14:14,355
+Rome's grain fleet is the biggest logistics system you've never heard of: the world beneath the obvious.
+
+114
+00:14:14,355 --> 00:14:20,584
+If you want more of the hidden systems that shaped history, subscribe. New documentaries coming.
