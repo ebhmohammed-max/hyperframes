@@ -10,7 +10,10 @@ S = Image.new("RGB", (cols * tw, rows * th), (20, 20, 20)); d = ImageDraw.Draw(S
 # pictures that came back upright: top edge of the 16:9 window, chosen by hand (108: the dog and the hands, not the face)
 TOP = {}
 # pictures whose subject came out too small: a 16:9 window of the raw picture (left, top, right, bottom), chosen by hand
-CROP = {}
+CROP = {
+    12: (0, 200, 960, 740),   # EP46 old_foundation: the right third came back as a modern dig (tent, wheelbarrow, buckets)
+    19: (0, 150, 950, 684),   # EP46 gully: a crouching figure in modern-looking clothes at the right
+}
 for i, n in enumerate(range(a, b + 1)):
     p = f"out/raw/{n:03d}.jpg"
     if not os.path.exists(p): print("missing", n); continue
