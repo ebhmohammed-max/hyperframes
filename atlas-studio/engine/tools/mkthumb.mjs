@@ -29,7 +29,20 @@ const gear = `
   </g>`;
 
 let motifSvg = "";
-if (motif === "book") {
+if (motif === "bird") {
+  // stylised soapstone-raptor on its column, right of text (same glyph as the end card)
+  const bx = 770, by = 56, sc = 2.3;
+  motifSvg = `
+  <g class="motif" transform="translate(${bx} ${by}) scale(${sc})" fill="${K.accent}">
+    <ellipse cx="100" cy="90" rx="26" ry="34"/>
+    <circle cx="100" cy="52" r="16"/>
+    <polygon points="112,46 134,54 112,62"/>
+    <polygon points="86,118 114,118 124,152 76,152"/>
+    <rect x="86" y="158" width="6" height="12"/><rect x="97" y="158" width="6" height="12"/><rect x="108" y="158" width="6" height="12"/>
+    <rect x="80" y="166" width="40" height="8"/><rect x="84" y="174" width="32" height="76"/><rect x="74" y="250" width="52" height="8"/>
+  </g>
+  <path d="M ${bx + 84 * sc} ${by + 76 * sc} Q ${bx + 98 * sc} ${by + 96 * sc} ${bx + 116 * sc} ${by + 82 * sc}" stroke="${K.ground}" stroke-width="${4 * sc}" fill="none" opacity="0.9"/>`;
+} else if (motif === "book") {
   // open codex, right of text: two pages, "text" line strokes, abstract glyph clusters (stylized, not facsimile)
   const gx = 905, gy = 385, PW = 300, PH = 420;
   let text = "";
