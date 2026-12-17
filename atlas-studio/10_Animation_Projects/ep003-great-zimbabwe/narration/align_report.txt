@@ -1,9 +1,9 @@
 C01: dur 57.635s, 7 lines, 243 syll, FLAGGED [4]
-C02: NO AUDIO
-C03: NO AUDIO
-C04: NO AUDIO
-C05: NO AUDIO
-C06: NO AUDIO
-C07: NO AUDIO
-C08: NO AUDIO
-C09: NO AUDIO
+C02: dur 71.971s, 6 lines, 317 syll
+C03: dur 51.004s, 4 lines, 221 syll
+C04: dur 76.539s, 6 lines, 359 syll
+C05: dur 47.94s, 4 lines, 223 syll
+C06: dur 81.935s, 6 lines, 356 syll
+C07: dur 65.997s, 5 lines, 303 syll
+C08: dur 62.734s, 5 lines, 268 syll
+C09: dur 43.745s, 4 lines, 192 syll
