@@ -175,9 +175,9 @@ export const MAPS = {
   // N06: Ur in the south
   ur: { win: [38.5, 51.5, 32.1], rivers: ["euph", "tigr"], towns: [["babylon", "l"], ["sippar", "l"], ["ur", "b", { big: 1 }]] },
   // N07: he leaves for Tema, about 800 km in a straight line
-  toTema: { win: AR, rivers: ["euph", "tigr"], routes: [["babtema", "ink"]], towns: [["babylon", "r", { big: 1 }], ["tema", "l", { big: 1 }]], words: [["800 கி.மீ.", 42.9, 30.3, 42, MP.ink, 0.02]] },
+  toTema: { win: AR, rivers: ["euph", "tigr"], routes: [["babtema", "ink"]], towns: [["babylon", "r", { big: 1 }], ["tema", "l", { big: 1 }]], words: [["800 கி.மீ.", 44.4, 29.8, 42, MP.ink, 0.02]] },
   // N07: the six towns of the Harran stele
-  six: { win: [31.5, 47.5, 26.1], routes: [["arabia", "hi"], ["pad", "lo"]], towns: [["tema", "t", { big: 1 }], ["dadanu", "l"], ["padakku", "r"], ["hibra", "l"], ["yadihu", "r", { small: 1 }], ["yatribu", "b", { big: 1 }]] },
+  six: { win: [29.5, 45.5, 26.1], routes: [["arabia", "hi"], ["pad", "lo"]], towns: [["tema", "t", { big: 1 }], ["dadanu", "l"], ["padakku", "r"], ["hibra", "l"], ["yadihu", "r", { small: 1 }], ["yatribu", "b", { big: 1 }]] },
   // N08: the king in Tema, the court in Akkad
   apart: { win: AR, rivers: ["euph", "tigr"], towns: [["babylon", "r", { big: 1 }], ["tema", "l", { big: 1 }]], words: [["அக்காட்", 46.4, 31.9, 40, MP.dim, 0.24]] },
   // N10: one name in two places, over 1,000 km apart

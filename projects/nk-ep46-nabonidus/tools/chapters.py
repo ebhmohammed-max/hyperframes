@@ -26,7 +26,7 @@ for c in order:
     elif c in ch and ch[c].get("title"):
         h, m, sec = int(t // 3600), int(t % 3600 // 60), int(t % 60)  # YouTube wants h:mm:ss after the first hour
         stamp = f"{h}:{m:02d}:{sec:02d}" if h else f"{m}:{sec:02d}"
-        print(f"{stamp} சுமை {ch[c]['sec']} · {ch[c]['title']}")
+        print(f"{stamp} பதிவு {ch[c]['sec']} · {ch[c]['title']}")
     t += d
 print(f"total {t:.1f} s = {int(t // 60)} min {int(t % 60)} s; {n} of {len(order)} lengths from renders; {g} clips not yet recorded (counted as 96 s)"
-      + ("" if len(C) >= 79 else f"; SCRIPT INCOMPLETE: {len(C)} of 79 clips written"))
+      + ("" if len(C) >= 15 else f"; SCRIPT INCOMPLETE: {len(C)} of 15 clips written"))
