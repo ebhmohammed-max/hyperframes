@@ -8,6 +8,8 @@ Updated: 2026-12-17 (**Ep.01 v2 DELIVERED** — master QC-passed, uploaded to Dr
 - Drive: folder `EP01_v2_MASTER_parts` (17 × ≤95 MB parts, read-back md5 17/17) + narration.srt/vtt + QC report + DELIVERY_README (all md5-verified) in channel folder `1bO9gJ0b1R4fhd5K4g24l13osiammT1A-`; reassembly `cat parts/*` verified locally
 - Deviation: Supabase relay skipped (connector has no storage tool) — split-to-Drive used instead; integrity equivalent
 - Scorecard: `SCORECARD_v2.md` (98/110 + executed QC section)
+- YouTube package complete: thumbnail `production/v2/thumbnail_au01.jpg` (1280x720, Drive md5 11a0ffb9...) + metadata draft `production/v2/YOUTUBE_METADATA_DRAFT.md` (Drive) + Bible Stage-0 package in SCRIPT_v2.md (commit 37b63b9)
+
 
 ## Readiness
 - [x] Repository fully assessed — `AGENT_READINESS.md`, `_onboarding/CAPABILITY_REPORT.md` (§1–11)
