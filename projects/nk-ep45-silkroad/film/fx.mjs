@@ -8,7 +8,7 @@
 //   quote  { t, src, … }                         a judgement quoted: large serif on the dark
 //   term   { w, kk?, m?, at?, mat?, … }          a word or a title that the line explains: the word alone, large, its meaning under it
 //   doc    { kk, rows: [[text, at?, cls?], …], foot?, … }            a rule or an arrangement set out point by point (cls: hi, red, dim)
-//   chips  { w: [words], at | ats: [i, …], … }   single words lifted out of the line, each in its own box
+//   chips  { w: [words], at | ats: [i, …], dim?, … }   single words lifted out of the line, each in its own box (dim: true darkens the picture, for chips over a map's names)
 //   dots, cols                                   counts at one scale (EP43; not used in this film)
 //   loads  { kk, rows: [[text, at] × 8], lit? }  NEW in EP45: the load list, eight numbered bales in two columns
 //          `one: true`: one column of eight smaller rows, for rows longer than a load name (N80 line 1: each load with its time;
@@ -164,7 +164,7 @@ export function buildFx({ cid, win, lead, D }) {
       const tr = p.track || TRACK[kind] || 2;
       for (const [b0, b1] of used[tr] || []) if (a0 < b1 && b0 < a1) throw new Error(`${cid} line ${w.q}: two plates of track ${tr} at the same time (${kind})`);
       (used[tr] ||= []).push([a0, a1]);
-      if (DIMS.has(kind)) spans.push([a0, a1]);
+      if (DIMS.has(kind) || p.dim) spans.push([a0, a1]); // `dim: true` on a chips plate: the picture goes dark under it (chips that lay on the town names of a map, tools/chipmap.mjs, 17 Dec 2026)
       stills.push([r(a1 - 0.45), `q${w.q} ${kind}${p.m ? " " + p.m : ""}`]); if (["world", "page", "road", "seat", "law2", "bridge", "clock", "cols"].includes(kind) && a1 - a0 > 5) stills.push([r((a0 + a1) / 2), `q${w.q} ${kind} mid`]);
       const at = (i, min = 0.3) => Math.min(a1 - 0.8, Math.max(a0 + min, i != null ? U(w, i) - 0.05 : 0));
 
