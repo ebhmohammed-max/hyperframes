@@ -164,7 +164,7 @@ function buildClip(clip, ci, ep, P, ROOT) {
   const cueWins = win.filter((w) => w.l.cue && CUES[w.l.cue.type]);
   cueWins.forEach((w, k) => {
     const next = cueWins[k + 1];
-    const exit = next ? Math.max(w.t1 + 0.15, next.t0 - 0.25) : w.end;
+    const exit = next ? Math.max(w.t1 + 0.15, next.t0 - 0.25) : D;
     const b = CUES[w.l.cue.type](w.l.cue, w, P, rand, exit);
     picHtml += b.html; picJs += b.js;
   });
