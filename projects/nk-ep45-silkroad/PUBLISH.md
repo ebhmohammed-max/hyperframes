@@ -39,12 +39,74 @@ mended in the code but not yet rendered** (section 5 item 12); they will be join
 
 | Setting | Value | Why |
 |---|---|---|
-| Audience | Not made for kids | History for a general audience |
-| The "altered content" question on the upload form | **Yours to answer on the form** | The pictures of places and things are made-up views, not photographs of the past, and the voice is not a person's recording |
+| Audience | **Not made for kids** | History for a general audience |
+| Age restriction | Not asked for | The plague part (N66–N69) tells of deaths in numbers and shows gravestones; no body is shown |
+| The "altered content" question on the upload form | **Yours to answer on the form** | 80 pictures of places and things are made-up views, not photographs of the past or of the sites, and the voice is not a person's recording (`../YOUTUBE_POLICY.md`) |
+| Title | பட்டுப் பாதை: உண்மையில பயணம் செஞ்சது என்ன? ஒரு வரைபடம், எட்டு சுமைகள் | The title on the film |
+| Thumbnail | The eight slips in a row (a frame of N80, about 0:39 into that clip), or the whole map with the sea routes and "தமிழகம்" (N80, about 1:36) | No made-up face; the film's own evidence |
+| Category | Education | |
+| Comments | Open | Viewers will bring "Marco Polo", "the Ottomans closed the road", "the plague came from China": the film answers each (N65, N70, N67) |
+| Uploads that day | This film only | `../YOUTUBE_POLICY.md`, section 14 |
 
-## 3. Description
+## 3. Description (adapt it, and fill the brackets)
 
-To be written when the film is joined (chapter times come from `tools/chapters.py`).
+Chapter times are those of the joined file (`python3 tools/chapters.py`).
+
+```
+பட்டுப் பாதை. இந்தப் பேரைக் கேட்டதும் ஒரு படம் மனசுல வரும்: பாலைவனம், ஒட்டக வரிசை, பட்டு மூட்டை, சீனாவுல இருந்து ரோம் வரைக்கும் ஒரே சாலை. அந்தப் படத்துல மூணு தப்பு இருக்கு. அது ஒரு சாலை இல்ல. அந்தக் காலத்துல அதுக்கு அந்தப் பேரு இல்ல. அதுல போன முக்கியமான சுமை பட்டு இல்ல.
+
+இந்தப் படம் சாலையைப் பின்தொடரல. ஒரே வரைபடத்தை வச்சுக்கிட்டு, அதுல போன எட்டுச் சுமைகளை ஒண்ணொண்ணா எடுக்குது: ஒரு பேரு, வணிகர்கள், ஒரு மதம், இன்னும் பல நம்பிக்கைகள், காகிதமும் எண்களும், பயிர்களும் கருவிகளும், ஒரு பேரரசும் ஒரு நோயும், கடல். ஒவ்வொரு சுமைக்கும் அதே மூணு கேள்வி: எங்க கிளம்புச்சு? யார் சுமந்தாங்க? எவ்வளவு காலம் ஆச்சு? கடைசியில எட்டுச் சீட்டையும் பக்கத்துல பக்கத்துல வச்சுப் பார்க்கறோம்.
+
+திரையில ஒவ்வொரு வாக்கியத்துக்கும் மேல அது எந்த வகைன்னு ஒரு குறி இருக்கு: பதிவான உண்மை / அந்தக் காலத்து எழுத்து / சொல்லப்படுவது / மதிப்பீடு / ஆய்வாளர் விளக்கம் / எங்க விளக்கம்.
+
+அத்தியாயங்கள்
+@@CH@@
+
+படத்துல எளிமையா சொன்னது
+- வரைபடங்கள்ல நாட்டு எல்லைகள் இல்ல; ஊர்கள் ஏறக்குறைய சரியான இடத்துல, பாதைகள் ஊர்களை இணைக்கிற மென்மையான கோடுகள்; அளந்த தடங்கள் அல்ல.
+- பழைய நூல்கள், கல்வெட்டுகள், கடிதங்கள்ல இருந்து வர்ற வரிகள் எங்க தமிழாக்கம்; சொல்லுக்குச் சொல் அல்ல.
+- "ஒரு ஒட்டகம் ஏறக்குறைய 150 கிலோ" ஒரு மதிப்பீடு; "ஒரு கப்பல் = 1600 ஒட்டகம்" கணக்கு அதை வச்சுப் போட்டது.
+- முசிறி ஒப்பந்தத்துல (வியன்னா பாப்பிரஸ்) மிளகோட எடைக்கு ஆய்வாளர்கள் ரெண்டு கணக்கு சொல்றாங்க; படம் குறைஞ்ச கணக்கை வச்சுப் போகுது.
+- பட்டணம்தான் முசிறின்னு எல்லா ஆய்வாளர்களும் ஒத்துக்கல.
+- கருப்புச் சாவோட தொடக்கம் தியான் ஷான் பக்கம்ங்கறது 2022 ஆய்வோட முடிவு; விவாதம் முடியல.
+- காகிதம் தலாஸ் போர்ல பிடிபட்ட கைதிகள் வழியா போச்சுங்கறது பின்னாடி எழுதின கதை; படம் அதை "சொல்லப்படுவது"ன்னு காட்டுது.
+- 1025 சோழர் படையெடுப்புக்கான காரணம் ஆய்வாளர்களோட விளக்கம்; கல்வெட்டு காரணம் சொல்லல.
+- காலி கல்லுல ஏன் தமிழ்ங்கறதுக்கு நாங்க சொன்னது எங்க விளக்கம்.
+- இடங்களோட காட்சிப் படங்கள் விளக்கத்துக்காக உருவாக்கினவை; அந்த இடங்களோட புகைப்படங்கள் அல்ல.
+
+ஆதாரங்கள்
+[List a source only if you have opened it yourself. What the film really used is in the paragraph under this box.]
+- Valerie Hansen, The Silk Road: A New History (2012)
+- Étienne de la Vaissière, Sogdian Traders: A History (2005)
+- Nicholas Sims-Williams, translations of the Sogdian Ancient Letters
+- Berthold Laufer, Sino-Iranica (1919); Edward H. Schafer, The Golden Peaches of Samarkand (1963)
+- Francesco Balducci Pegolotti, La pratica della mercatura (about 1340)
+- Maria A. Spyrou and others, "The source of the Black Death in fourteenth-century central Eurasia", Nature (2022)
+- Pliny, Natural History; Periplus of the Erythraean Sea; the Muziris papyrus (P. Vindob. G 40822)
+- Iravatham Mahadevan on the Tamil-Brahmi sherds of the Red Sea coast
+- The Thanjavur inscription of Rajendra Chola; the Takua Pa, Barus and Quanzhou Tamil inscriptions; the Galle trilingual stone
+
+படங்கள் (படத்துல வர்ற வரிசையில)
+- Ferdinand von Richthofen, portrait, about 1890s; his map of Central Asia, 1877
+- Flora, wall painting from the Villa Arianna, Stabiae, 1st century CE. Museo Archeologico Nazionale di Napoli
+- Tabula Peutingeriana, segment XI (after Konrad Miller's edition)
+- M. A. Stein, watch-tower T. XII near Dunhuang, 1907 (Serindia, 1921)
+- Sogdian Ancient Letter 1, about 313–314 CE. British Library
+- Afrasiab, Hall of the Ambassadors, wall paintings, about 660 CE. Afrasiab Museum, Samarkand
+- A Sogdian document from Mount Mugh, early 8th century
+- M. A. Stein, cave temple at Dunhuang with the manuscript bundles, 1907
+- The Xi'an stele of 781, ink rubbing
+
+இந்த படம் எப்படி செய்யப்பட்டது
+மேலே உள்ள ஆதாரங்களை வச்சு இந்த சேனலுக்காக எழுதப்பட்டது. [இங்கே உங்கள் பங்கு: எழுதியது / சரிபார்த்தது / தொகுத்தது]
+```
+
+**The source lines, as they were really used. None of these works was opened and read in full.** The script rests on
+passages that web searches returned and on memory; `FACT_SHEET.md` marks every line READ, QUOTED or MEMORY, part by
+part, and sections 4 to 13 below list the doubts. `RESEARCH_NOTES.md` describes the reading for part 1 only; for parts 2
+to 8 the fact sheet is the only record. The list in the box is therefore a list of the works the film's statements go
+back to, not of works consulted: **strike every line you have not opened yourself.** The rights of the reproductions
+were judged by age, not read on the source pages (`shots/works.tsv`); the portrait's photographer is not identified.
 
 ## 4. Before pressing publish: open doubts so far (part 1)
 

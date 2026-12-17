@@ -42,8 +42,10 @@ const css = `    ${FONTS.serifTa}
     .e-no { font: 500 20px/1.2 "NK Oswald", sans-serif; letter-spacing: 0.12em; color: #8a5a1c; white-space: nowrap; }
     .e-nm { font: 700 25px/1.6 "NK Serif Tamil", serif; color: #1d1a15; white-space: nowrap; }
     .e-tm { font: 600 22px/1.4 "NK Sans Tamil", sans-serif; color: #7a2e12; width: 366px; opacity: 0; }
-    .e-big { position: absolute; top: 540px; width: 520px; text-align: center; font: 700 44px/1.6 "NK Serif Tamil", serif; white-space: nowrap; opacity: 0; text-shadow: 0 2px 16px rgba(0,0,0,0.95); }
-    #e-b0 { left: 180px; color: ${K.ink}; } #e-b1 { left: 700px; color: ${K.ink}; } #e-b2 { left: 1220px; color: ${K.mint}; }
+    /* the three phrases: one centred row with equal gaps (three fixed columns of 520 px let the third, 585 px wide, run to the right: seen on the render of 17 Dec) */
+    #e-row { position: absolute; left: 0; top: 540px; width: 1920px; display: flex; justify-content: center; gap: 84px; }
+    .e-big { flex: none; font: 700 44px/1.6 "NK Serif Tamil", serif; white-space: nowrap; opacity: 0; text-shadow: 0 2px 16px rgba(0,0,0,0.95); }
+    #e-b0 { color: ${K.ink}; } #e-b1 { color: ${K.ink}; } #e-b2 { color: ${K.mint}; }
     #e-l3 { position: absolute; left: 0; top: 664px; width: 1920px; text-align: center; font: 600 36px/1.6 "NK Sans Tamil", sans-serif; color: ${K.ink}; white-space: nowrap; opacity: 0; }
     #e-sub { position: absolute; left: ${X0}px; top: 768px; width: 370px; height: 96px; opacity: 0; }
     .e-face { position: absolute; left: 0; top: 0; width: 370px; height: 96px; border-radius: 48px; display: flex; align-items: center; justify-content: center; gap: 16px; }
@@ -64,9 +66,11 @@ const html = `    <div id="e-bg" data-layout-ignore></div>
     <div id="e-bar-b" class="e-bar" data-layout-ignore></div>
     <div id="e-all" class="clip" data-start="0" data-duration="${D}" data-track-index="2" data-layout-allow-overflow>
 ${LOADS.map((nm, i) => `      <div id="e-s${i}" class="e-slip" style="left: ${SX + (i % 4) * (SW + GAP)}px; top: ${SY + Math.floor(i / 4) * (SH + GAP)}px;"><div class="e-no">${i + 1}</div><div class="e-nm">${esc(nm)}</div><div id="e-t${i}" class="e-tm">${esc(TIMES[i])}</div></div>`).join("\n")}
+      <div id="e-row">
       <div id="e-b0" class="e-big">${esc(S[0].text.replace(/\.$/, ""))}</div>
       <div id="e-b1" class="e-big">${esc(S[1].text.replace(/\.$/, ""))}</div>
       <div id="e-b2" class="e-big">${esc(S[2].text.replace(/\.$/, ""))}</div>
+      </div>
       <div id="e-l3">${esc(ASK.text)}</div>
       <div id="e-sub">
         <div id="e-sub-red" class="e-face"><span class="e-play"><i></i></span><span class="e-stx">SUBSCRIBE</span></div>
