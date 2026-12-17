@@ -8,9 +8,13 @@ cols = 5; tw, th = 384, 216
 rows = (b - a + 1 + cols - 1) // cols
 S = Image.new("RGB", (cols * tw, rows * th), (20, 20, 20)); d = ImageDraw.Draw(S)
 # pictures that came back upright: top edge of the 16:9 window, chosen by hand (108: the dog and the hands, not the face)
-TOP = {}
+TOP = {18: 0}  # 018: the window takes the top of the picture, so the sun stands clear of its upper edge
 # pictures whose subject came out too small or with something wrong at an edge: a window of the raw picture (left, top, right, bottom), chosen by hand
-CROP = {}
+# EP47 (series-style pictures): 018 came back as an old film frame (black gate with round corners): the gate is cut off, and so that the
+# sun stays whole inside the window the hazy sky is carried 45 px further up (PADTOP: the top rows stretched). 023 flew a Dutch
+# tricolour over the fort; in April 1815 Java was under British rule, so the picture is cut below the flag (the bare staff stays).
+CROP = {18: (45, 9, 1319, 737), 23: (0, 150, 1376, 768)}  # boxes are in the picture AFTER the black-bar trim (018: 11 px left, 13 px top)
+PADTOP = {18: 45}
 def paper_margin(g):
     """EP47: a print can come back with a margin of blank paper and a plate line (the style test did, on all four sides).
     A row or column belongs to the margin while it is light and almost uniform. Returns (left, top, right, bottom) in px."""
@@ -40,6 +44,9 @@ for i, n in enumerate(range(a, b + 1)):
     if min(pm) >= 4:  # a margin on all four sides (a chart has plain paper on one side only, and is left alone): cut it and 8 px more for the plate line
         print("paper", n, pm); w0, h0 = im.size; l_, t_, r_, b_ = [v + 8 for v in pm]; im = im.crop((l_, t_, w0 - r_, h0 - b_))
     if n in CROP: im = im.crop(CROP[n])
+    if n in PADTOP:
+        w0, h0 = im.size; pad = PADTOP[n]; ext = im.crop((0, 0, w0, 10)).resize((w0, pad), Image.BILINEAR)
+        cv0 = Image.new("RGB", (w0, h0 + pad)); cv0.paste(ext, (0, 0)); cv0.paste(im, (0, pad)); im = cv0
     w, h = im.size
     if i == 0: print("size", w, h, os.path.getsize(p))
     # EP47: the print window of the page is 1800 x 800 at (60, 92), centre y = 492. The pictures come back wider than 16:9 (about 2.3:1),

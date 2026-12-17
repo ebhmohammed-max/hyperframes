@@ -6,13 +6,18 @@
 - Script frozen: 7 clips, 57 lines, 1,042 words (`SCRIPT_TA.md`, `OUTLINE.md`, `FACT_SHEET.md`).
 - Narration recorded (N01–N07, END) and aligned: 57 lines, 0 flagged. Voice 552.4 s; film about 10.2 minutes with title and end.
 - New look, "the weather register" (`film/look.mjs`): paper page, print window, case sheet on the part cards, captions in the bottom margin.
-- 11 charts drawn by program (`tools/mapgen.mjs`); 10 of 29 pictures made (001, 003, 005, 006, 007, 008, 010, 011, 012, 013).
+- 11 charts drawn by program (`tools/mapgen.mjs`); 19 of 29 pictures made: 001, 003, 005–008, 010–019, 023, 025, 026.
 - **Picture style (the user, 17 Dec 2026): the series style, realistic documentary stills as in EP46.** The first nine pictures, made as hand-coloured aquatints, were refused and made again; the old ones lie in `images/aquatint_dropped/` (not used, not in git). The page look around the pictures stays (the user chose "keep").
 - Proof renders of TITLE, END and N02 (the one clip with all its pictures) looked at; faults patched and rendered again.
 - On Drive (folder `EP47_Tambora`): `EP47_narration_a.zip`, `EP47_pictures_a.zip` (10 pictures, series style), `EP47_clip_TITLE.mp4`, `EP47_clip_END.mp4`, `EP47_clip_N02.mp4` (rendered again with the series-style pictures; 9 frames looked at). The first pictures zip and the first N02 clip (aquatints) are in the Drive trash. `tools/restore.sh` brings the files back.
 
 ## Not done
-- 19 pictures: 014–019, 023, 025–027, 029, 031–033, 035–038, 040 (the tool gives 10 per turn). 011 to make again: the rain gauge came out as a lamp post that looks modern.
+- 10 pictures: 027, 029, 031, 032, 033, 035, 036, 037, 038, 040 (the tool gives 10 per turn).
+- Picture faults met and what was done (`tools/sheet.py`, `CROP`, `PADTOP`, `TOP`):
+  - 011: the rain gauge came out as a modern-looking lamp post. Made again with a sentence of exclusions; good.
+  - 023 (Java, April 1815): a Dutch tricolour flew over the fort; Java was under British rule then. The picture is cut below the flag.
+  - 018 (sunspots): came back as an old film frame with a black gate. The gate is cut off; the picture keeps a film grain and one faint
+    vertical scratch that the other pictures do not have. To make again if a turn has a free picture.
 - Renders of N01, N03–N07; join; loudness; chapters; `PUBLISH.md`.
 
 ## Checks run
