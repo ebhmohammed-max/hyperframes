@@ -1,9 +1,17 @@
 # EP46 publish sheet
 
-**State: NOT READY TO PUBLISH.** Section 1 is filled when the film is joined and on Drive. Read section 4 before publishing.
+**State: the film is made and on Drive (17 Dec 2026). It has not been watched through or listened to by anyone:** read sections 4 and 5 before publishing.
 
 ## 1. The film file
-(to fill: file name, size, md5, length, Drive link)
+| | |
+|---|---|
+| File | `EP46_Nabonidus_FULL_1080p.mp4` |
+| Size | 769,712,139 bytes (734 MB) |
+| md5 | `1b4b629aafc04cf8b504a931a7afde46` (the same on Drive and on the work machine) |
+| Length | 23 min 15 s (1,395.3 s): inside the 20–30 minutes asked for |
+| Picture and sound | 1920×1080, 30 fps, H.264; AAC 48 kHz stereo; -14.8 LUFS, peak -3.2 dBFS |
+| Drive | folder `EP46_Nabonidus`: https://drive.google.com/drive/folders/1c-301-TwuF5l7weSeBXhB_xTyrzyLtv7 ; file id `1wetIGj3rICv_hoLRNKQWnEJGj2Dx4tQt` |
+| Order | N01, title card, N02 … N15, end card (17 pieces; each is also in the folder as `EP46_clip_<id>.mp4`) |
 
 ## 2. Upload settings
 
@@ -25,7 +33,14 @@
 அடுத்த வருஷம் நகரத்தை விட்டுப் போனார். இந்தப் படம் பாபிலோனிய நாளேட்டோட வடிவத்துலயே, வருஷம் வருஷமா போகுது; பலகை உடைஞ்ச இடத்தை நிரப்பாம விடுது.
 
 அத்தியாயங்கள்:
-(to fill from `python3 tools/chapters.py` after the join)
+0:00 தொடக்கம்
+1:31 பதிவு 1 · ஆட்சி ஏற்ற ஆண்டு
+3:10 பதிவு 2 · ஆண்டு 2
+9:17 பதிவு 3 · ஆண்டு 3
+10:54 பதிவு 4 · ஆண்டு 7 முதல் 11
+15:48 பதிவு 5 · ஆண்டு 13
+17:21 பதிவு 6 · ஆண்டு 17
+20:22 பதிவு 7 · 2,400 வருஷம் கழிச்சு
 
 ஆதாரங்கள் (படத்துல சொல்லப்படறவை): நபோனிடஸ் நாளேடு (ABC 7, BM 35382) · சிப்பார் உருளை · ஹர்ரான் கல்வெட்டுகள் · Royal Chronicle ·
 Verse Account · சைரஸ் உருளை · 4Q242 (கும்ரான்) · பெரோசஸ் · Saudi Heritage Commission அறிவிப்பு (ஜூலை 2021).
@@ -47,3 +62,10 @@ Verse Account · சைரஸ் உருளை · 4Q242 (கும்ரான
 10. **The 26 lines at al-Ḥāʾiṭ.** "Not yet fully published, as far as we saw" (N15): no edition was found on 17 Dec 2026. If one exists, the last sentence of the film is out of date.
 11. **Pictures.** All 25 are generated. The "new temple" (N04) is shown as a white stepped tower; the white is our reading of the name Ebabbar and not a recorded fact about the building's look. The cuneiform on the drawn tablet is decorative, not a transcription.
 12. **Modern coastline.** The maps draw today's Persian Gulf shore; in the sixth century BC the head of the gulf lay differently, and how far is debated.
+13. **Three pictures needed repair.** The generator returned modern excavations for three ancient scenes. 016 (the found deposit, N04 and N14) was made again and is now an ancient scene; a coil of rope still lies behind the baskets. 012 (N03) and 019 (N05) are windows cut out of the first result, enlarged about 2×, and are softer than their neighbours. 029 (N10) shows a present-day excavation on purpose, and 035 (N14) the ruined mosque of Harran with its tower on purpose.
+
+## 5. What was checked and what was not
+
+- **Checked:** every recording was made from the text in `narration/text/` (the text sent was compared word for word); two or three frames of each of the 15 narrated clips and of the two joints with the title and end cards were looked at; loudness of every clip and of the joined film was measured; the joined file reads through without a decoding error; size and md5 on Drive equal the local file.
+- **Not checked:** nobody has listened to the narration (pronunciation of names such as நபோனிடஸ், நராம்-சின், அல்-ஹாயித் is unheard); no clip was watched from start to end, so a caption out of step with the voice, or a plate that covers something for a second, would not have been seen; the chapter times come from clip lengths and were not tried on YouTube.
+- **Before publishing:** watch the film once at normal speed with sound.

@@ -1,42 +1,38 @@
-# EP46 status (Nabonidus): IN PROGRESS, not finished
+# EP46 status (Nabonidus): FILM MADE AND DELIVERED
 
-Written 17 Dec 2026, at the end of the fourth working turn. The finished film has not been delivered.
+Written 17 Dec 2026, at the end of the fifth working turn after the reset.
 
-## Background
-The workspace was reset before the third turn; everything git ignores was lost and had to be made again (ten pictures and
-ten recordings a turn). Every recording, picture and rendered piece is now saved in the Drive folder `EP46_Nabonidus`
-(id `1c-301-TwuF5l7weSeBXhB_xTyrzyLtv7`) in the turn it is made. `tools/restore.sh` puts them back after a reset.
+## The film
+- `EP46_Nabonidus_FULL_1080p.mp4`: 769,712,139 bytes, 23 min 15 s (1,395.3 s), md5 `1b4b629aafc04cf8b504a931a7afde46`,
+  -14.8 LUFS, peak -3.2 dBFS (join gain +2.5 dB, unchanged).
+- On Drive: folder `EP46_Nabonidus` (id `1c-301-TwuF5l7weSeBXhB_xTyrzyLtv7`), file id `1wetIGj3rICv_hoLRNKQWnEJGj2Dx4tQt`;
+  size and md5 on Drive equal the local file.
+- Also in the folder: the 17 pieces (`EP46_clip_<id>.mp4`), `EP46_narration_a.zip`, `_b.zip` (16 recordings),
+  `EP46_pictures_a.zip`, `_b.zip`, `_c.zip` (25 pictures; 016 in `_c` replaces 016 in `_b`). `tools/restore.sh` puts
+  them back after a reset; unpack `_c` last.
+- Upload sheet: `PUBLISH.md` (settings, description, chapters, 13 doubts, what was and was not checked).
 
-## Done
-- Script (15 clips, 120 lines, 2,424 words), the look, plates, 36 shot rows (25 pictures, 11 maps): in git.
-- Recordings: all 16 (N01–N15, END), voice-02. The text sent for each was compared word for word with `narration/text/`;
-  none was listened to. `narration/align.json` is of these files.
-- Pictures: 20 of 25 (001, 002, 004, 005, 007–013, 015–019, 021, 022, 024, 027). Of these:
-  - 016 came back as a modern dig (gloves, plastic buckets): not used, to make again (`shots/redo.md`).
-  - 012 and 019 came back with modern things at the right; they are used through a crop window (`CROP` in
-    `tools/sheet.py`) and are a little softer than their neighbours.
-- Maps: 11.
-- Rendered (10 of 17 pieces): TITLE 10.0, END 12.0, N01 81.8, N02 98.9, N03 86.9, N05 93.5, N06 92.8, N07 97.6,
-  N08 99.5, N11 92.6 s. One or two frames of each narrated clip were looked at; none was watched through.
-  Loudness -16.4 to -17.2 LUFS, peaks -1.4 to -1.6 dBFS; the join gain stays +2.5 dB.
-- On Drive: `EP46_narration_a.zip`, `_b.zip`; `EP46_pictures_a.zip`, `_b.zip`; `EP46_clip_<id>.mp4` for the ten pieces.
+## The pieces
+- Script: 15 clips, 120 lines, 2,424 words. Recordings: 16 (voice-02). Pictures: 25 generated. Maps: 11.
+- Clip lengths (s): N01 81.8, TITLE 10.0, N02 98.9, N03 86.9, N04 93.2, N05 93.5, N06 92.8, N07 97.6, N08 99.5,
+  N09 106.6, N10 87.7, N11 92.6, N12 89.7, N13 91.4, N14 86.6, N15 74.3, END 12.0.
+- Loudness of the clips before the gain: -16.4 to -17.2 LUFS, peaks -1.2 to -1.6 dBFS.
 
-## Not done
-- Pictures (6): 028, 029, 030, 032, 035 (never made) and 016 again (wording in `shots/redo.md`).
-- Render of N04 (waits for 016), N09 (028), N10 (029, 030), N12 (032), N13 (028), N14 (016, 035), N15 (030):
-  about 630 s of film, 55–60 minutes of queue. These six clips besides N04 have never been seen complete.
-- The join (`tools/join.sh full`); loudness of the joined film; chapter times and section 1 of `PUBLISH.md`
-  (`tools/chapters.py`); delivery of the film; final check of row 46 in `projects/SERIES_LOG.md`.
+## Pictures that needed repair
+- 016 came back as a modern dig and was made again (`shots/redo.md`); the second is the one in the film.
+- 012 and 019 are windows of the first result (`CROP` in `tools/sheet.py`), a little soft.
+- 016, 028 and 030 came back with black bars of exactly 12 px; `tools/sheet.py` now trims from 10 px (it was "over 12").
 
-## Order of the next turn
-1. Pictures 028, 029, 030, 032, 035 (prompts in `shots/prompts.json`) and 016 (`shots/redo.md`); look at each;
-   `EP46_pictures_c.zip` to Drive; `cp images/raw/*.jpg out/raw/; $PY tools/sheet.py 1 36`.
-2. `node film/gen.mjs N04 N09 N10 N12 N13 N14 N15` (no MISSING), stills of the plates not yet seen, then one queue:
-   `renderq.sh N04 N09 N10 N12 N13 N14 N15`; upload each mp4.
-3. `bash tools/join.sh full`; loudness; `$PY tools/chapters.py`; `PUBLISH.md`; deliver; `SERIES_LOG.md`; commit.
+## Not checked (also in PUBLISH.md, section 5)
+- Nobody listened to the narration. No clip was watched from start to end: two or three frames of each were looked at.
+- No specialist has read the script; the translations were read in parts and through search extracts.
 
-## Known doubts (full list: PUBLISH.md, section 4)
-- Sippar–Babylon: Wikipedia prints "some 69 km"; the coordinates give about 60 km. The film says 60.
-- The 26 lines at al-Ḥāʾiṭ: no published reading found; that none exists is not proven.
-- No specialist has read the script. Livius translations were read in parts and through search extracts.
-- The recordings were checked against the text by comparing the text sent, not by listening.
+## How the film went to Drive (734 MB; the connector's upload stops at 100 MB)
+The way of `../nk-ep45-silkroad/tools/relay/README.md`, with these figures:
+- 12 pieces of 67,108,864 bytes (`split -b 67108864`), two temporary commits of six pieces, about 70 s a push.
+- Edge function `ep46-relay` in the Supabase project `kprkrrqnjzladixmyzcp`.
+- **A request of 64 MiB (`ch` = 67108864) failed at once: status 546, `WORKER_RESOURCE_LIMIT`.** The EP45 note that 64 MiB
+  "worked" does not hold for a fresh function; with `ch` = 16777216 the film went in two calls (336 MB, then the rest,
+  13 to 16 s each), no 429. Nothing was lost by the failed call: the function asks Google for the offset every time.
+- Afterwards: function deleted, branch reset to the commit before the pieces and force-pushed, `relay_tmp/` removed,
+  local objects pruned.
