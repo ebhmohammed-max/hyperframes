@@ -18,7 +18,7 @@ o="$ROOT/out/final/${EP}_1080p.mp4"
 
 # pass 1: measure
 M=$("$ENV/ffmpeg" -nostdin -hide_banner -f concat -safe 0 -i "$ROOT/out/final/join.txt" \
-  -map 0:a:0 -af loudnorm=I=-14:TP=-1.5:LRA=20:print_format=json -f null - 2>&1)
+  -map 0:a:0 -af loudnorm=I=-14:TP=-2.5:LRA=20:print_format=json -f null - 2>&1)
 J=$(echo "$M" | python3 -c "
 import sys, re, json
 t = sys.stdin.read()
@@ -31,7 +31,7 @@ echo "measured: I=$I TP=$TP LRA=$LRA thresh=$TH"
 # pass 2: apply (linear when possible, dynamic otherwise)
 "$ENV/ffmpeg" -nostdin -hide_banner -loglevel warning -y -f concat -safe 0 -i "$ROOT/out/final/join.txt" \
   -map 0:v:0 -map 0:a:0 -c:v copy \
-  -af "loudnorm=I=-14:TP=-1.5:LRA=20:measured_I=$I:measured_TP=$TP:measured_LRA=$LRA:measured_thresh=$TH:offset=0:linear=true,aresample=48000" \
+  -af "loudnorm=I=-14:TP=-2.5:LRA=20:measured_I=$I:measured_TP=$TP:measured_LRA=$LRA:measured_thresh=$TH:offset=0:linear=true,aresample=48000" \
   -c:a aac -b:a 192k -ar 48000 -movflags +faststart "$o"
 
 echo "FILM $o $(stat -c %s "$o") $(ffprobe -v error -show_entries format=duration -of csv=p=0 "$o") $(md5sum "$o" | cut -c1-32)"

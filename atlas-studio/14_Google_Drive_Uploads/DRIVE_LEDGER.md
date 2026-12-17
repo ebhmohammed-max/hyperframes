@@ -39,3 +39,9 @@ via `list_files` and match the local file. Larger-than-100 MB files use the rela
 | 2026-12-16 | `EP001_research.zip` (RESEARCH_NOTES + FACT_SHEET, 05_Content_Research) | 11,436 | `88aa663becce48f69002349d6304a64b` | `1VR595Zk6KkqKXGnBfx0Gm6Dgy8CdjyFh` | ✅ size+md5 read-back |
 | 2026-12-16 | `EP001_logs.zip` (STATUS, DECISION_LOG, SERIES_LOG, METADATA, 15_Production_Logs) | 10,558 | `5ffa850d41dd058e64ded727612d9458` | `1k8Ttf8-eBnJ5Y9S2Wlsuk17G1SeoivQ-` | ✅ size+md5 read-back |
 | 2026-12-16 | `EP001_thumbnail_designed.png` (code-drawn 1280×720, 13_Final_Exports) | 117,627 | `e86fb78126f03511da6ac0fb1c77b174` | `1t9nduRIGSgKH2r22Xf9VfxZbhsCKRCls` | ✅ size+md5 read-back |
+| 2026-12-16 | `EP002_Voynich_1080p.mp4` (EP002 final film, 17:17) | 85,198,728 | `9d1100f114689e9cbce75fe19199c2ba` | `105f9secl0Yc9rHma3yQq9D3dRP_0fy-T` | ✅ size+md5 read-back |
+| 2026-12-16 | `EP002_narration.zip` (9 voice clips + align data, 09_Audio_Assets) | 13,516,081 | `1fbd3f94e1249743ade80fd9fc4e7614` | `1pD6AIj4Qvw0elMu6bIg4k762HuMogGbN` | ✅ size+md5 read-back |
+| 2026-12-16 | `EP002_script.zip` (build.py, SCRIPT.md, episode.json, PUBLISH.md, 06_Scripts) | 63,663 | `138d646dfeb41209f7364afb1a5677e6` | `1ZRmHdNdBJBoksRG6BeFhO44RMGEqhx1w` | ✅ size+md5 read-back |
+| 2026-12-16 | `EP002_research.zip` (RESEARCH_NOTES + FACT_SHEET, 05_Content_Research) | 22,629 | `bb70af780ac83742dc254057853f00e5` | `1Wr8qQTAMJOwyHoihl7GAPnN4oYe0ufkT` | ✅ size+md5 read-back |
+| 2026-12-16 | `EP002_logs.zip` (STATUS, SERIES_LOG, METADATA, 15_Production_Logs) | 6,189 | `679a2e02d54b2a1c45351189995f8bee` | `1NBFQrhOf3ndhWvtYLbJSmfmABi4YxhCs` | ✅ size+md5 read-back |
+| 2026-12-16 | `EP002_thumbnail_designed.png` (code-drawn 1280×720, 13_Final_Exports) | 88,298 | `453b4e6ec9d46305da8c24e559c75e41` | `1UF_m68v46dgnr4M4wMV3AGPU2HKVB8YO` | ✅ size+md5 read-back |

@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 import { scene, index, writeProject } from "../lib.mjs";
 
 const ENGINE = join(dirname(fileURLToPath(import.meta.url)), "..");
-const [outdir, eyebrow, line1, line2, line3, kit = "dusk-cartography"] = process.argv.slice(2);
+const [outdir, eyebrow, line1, line2, line3, kit = "dusk-cartography", motif = "gear"] = process.argv.slice(2);
 const K = JSON.parse(readFileSync(join(ENGINE, "..", "profiles", "looks", `${kit}.json`), "utf8"));
 const FF = K.fonts.map((f) =>
   `@font-face{font-family:"${f.family}";src:url("assets/fonts/${f.file}") format("woff2");font-weight:${f.weight};font-display:block;}`).join("\n    ");
@@ -28,6 +28,29 @@ const gear = `
     ${teeth.replace(/stroke="none"/g, `stroke="${K.accent}"`).replace(/<rect /g, `<rect stroke-width="5" fill="none" `)}
   </g>`;
 
+let motifSvg = "";
+if (motif === "book") {
+  // open codex, right of text: two pages, "text" line strokes, abstract glyph clusters (stylized, not facsimile)
+  const gx = 905, gy = 385, PW = 300, PH = 420;
+  let text = "";
+  for (let r = 0; r < 9; r++) {
+    const w1 = 210 - (r % 3) * 34;
+    text += `<line x1="${gx - PW + 42}" y1="${gy - PH / 2 + 60 + r * 38}" x2="${gx - PW + 42 + w1}" y2="${gy - PH / 2 + 60 + r * 38}" opacity="0.8"/>`;
+    const w2 = 190 - ((r + 1) % 3) * 30;
+    text += `<line x1="${gx + 40}" y1="${gy - PH / 2 + 60 + r * 38}" x2="${gx + 40 + w2}" y2="${gy - PH / 2 + 60 + r * 38}" opacity="0.8"/>`;
+  }
+  const glyphs = [[gx + 90, gy - 90], [gx + 190, gy - 90], [gx + 90, gy + 10], [gx + 190, gy + 10], [gx + 90, gy + 110], [gx + 190, gy + 110]]
+    .map(([x, y], i) => `<g class="glyph"><circle cx="${x}" cy="${y}" r="13"/><path d="M ${x} 0 m -13 0 a 13 13 0 1 0 26 0" transform="translate(0 ${y}) scale(1 0)"/><rect x="${x - 10}" y="${y + 18}" width="20" height="7" rx="3"/></g>`).join("");
+  motifSvg = `
+  <g class="motif" stroke="${K.accent}" fill="none" stroke-width="6">
+    <path d="M ${gx} ${gy - PH / 2 - 14} L ${gx} ${gy + PH / 2 + 14}" stroke-width="8"/>
+    <path d="M ${gx - PW} ${gy - PH / 2} q 60 -22 ${PW} -8 q 60 -14 ${PW} 8 L ${gx + PW} ${gy + PH / 2} q -60 22 -${PW} 8 q -60 14 -${PW} -8 Z"/>
+    <g stroke-width="3" stroke="${K.ink}" opacity="0.55">${text}</g>
+    <g stroke-width="5">${glyphs}</g>
+  </g>`;
+} else {
+  motifSvg = gear;
+}
 const thumb = scene({
   id: "thumb", W: 1280, H: 720,
   css: `    ${FF}
@@ -44,7 +67,7 @@ const thumb = scene({
     .svg { position: absolute; inset: 0; }`,
   html: `    <div class="vig"></div>
     <svg class="grid" width="1280" height="720">${[0, 1, 2, 3].map((i) => `<line x1="${i * 426}" y1="0" x2="${i * 426}" y2="720"/><line x1="0" y1="${i * 240}" x2="1280" y2="${i * 240}"/>`).join("")}</svg>
-    <svg class="svg" width="1280" height="720" viewBox="0 0 1280 720">${gear}
+    <svg class="svg" width="1280" height="720" viewBox="0 0 1280 720">${motifSvg}
       <circle cx="${cx + R + 30}" cy="${cy - R - 30}" r="6" fill="${K.ink}"/></svg>
     <div class="txt">
       <div class="eyebrow">${eyebrow}</div>
@@ -53,7 +76,7 @@ const thumb = scene({
       <div class="l3">${line3}</div>
     </div>
     <div class="ep">EPISODE ONE</div>\n`,
-  js: `      tl.fromTo(".txt", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: "power2.out" }, 0.3);\n      tl.fromTo(".gear", { opacity: 0, rotation: -14, transformOrigin: "${cx}px ${cy}px" }, { opacity: 1, rotation: 0, duration: 0.5, ease: "power2.out" }, 0.2);\n`,
+  js: `      tl.fromTo(".txt", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: "power2.out" }, 0.3);\n      tl.fromTo(".motif", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 0.2);\n`,
 });
 
 mkdirSync(join(outdir, "assets", "fonts"), { recursive: true });

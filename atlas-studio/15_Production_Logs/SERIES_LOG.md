@@ -15,6 +15,7 @@ Q+C question + comments request · REF reflection · FACT plain fact that answer
 | EP | Subject | Form | Kit | Words | Opening | Closing |
 | --- | --- | --- | --- | --- | --- | --- |
 | 001 | The Antikythera Mechanism | discovery→decoding investigation (evidence unlocks, two eras interleaved) | dusk-cartography | 2,371 | MOMENT | OPEN |
+| 002 | The Voynich Manuscript | elimination relay (claimants fail in sequence; each failure narrows the space) | archive-ink | 2,323 | NUM | FACT |
 
 ## EP002 — locked 16 Dec 2026
 
