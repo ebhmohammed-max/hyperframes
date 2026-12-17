@@ -1,0 +1,79 @@
+{
+ "id": "ep003-great-zimbabwe",
+ "title": "The City They Erased",
+ "subtitle": "Great Zimbabwe",
+ "clips": [
+  {
+   "id": "C01",
+   "sec": "HOOK",
+   "lines": [
+    {
+     "q": 0,
+     "text": "In southern Africa, a wall rises out of the savanna. Dry granite, laid without a drop of mortar. Great Zimbabwe.",
+     "img": [
+      "aerial-enclosure"
+     ]
+    },
+    {
+     "q": 1,
+     "text": "The largest ancient stone city south of the pyramids. Ten thousand people lived inside its walls.",
+     "img": [
+      "wall-detail",
+      "conical-tower"
+     ],
+     "fx": {
+      "stat": {
+       "big": "11 m",
+       "label": "height of the highest walls",
+       "source": "Great Zimbabwe National Monument, UNESCO",
+       "at": 1
+      }
+     }
+    },
+    {
+     "q": 2,
+     "text": "Gold from its region reached the coasts of Africa. Chinese porcelain, Persian glass, buried in its ruins.",
+     "img": [
+      "gold-beads",
+      "celadon"
+     ]
+    },
+    {
+     "q": 3,
+     "text": "And when the outside world finally examined it, the answer to one simple question was refused. In print. By law.",
+     "img": [
+      "engraving-camp"
+     ],
+     "fx": {
+      "letter": {
+       "at": 1,
+       "lines": 4
+      }
+     }
+    },
+    {
+     "q": 4,
+     "text": "Who built Great Zimbabwe?",
+     "img": [
+      "hill-complex"
+     ]
+    },
+    {
+     "q": 5,
+     "text": "The ruins had already told the truth. The lie took three centuries to die, and it was killed by evidence.",
+     "img": [
+      "museum-case"
+     ]
+    },
+    {
+     "q": 6,
+     "text": "This is the story of the city they erased, and the scholarship that brought it back.",
+     "img": [
+      "savanna-dawn",
+      "cattle-dawn"
+     ]
+    }
+   ]
+  }
+ ]
+}

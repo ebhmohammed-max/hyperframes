@@ -12,7 +12,7 @@ for c in "$@"; do
   o="$ROOT/out/renders/$c.mp4"
   [ -s "$o" ] && { echo "skip $c"; continue; }
   t0=$(date +%s)
-  (cd "$ROOT/film/$c" && npx -y hyperframes render --quality looks --crf 18 --browser-gpu --no-low-memory-mode --output "$o" > "/tmp/render_$c.log" 2>&1)
+  (cd "$ROOT/film/$c" && npx -y hyperframes render --quality looks --crf 23 --browser-gpu --no-low-memory-mode --output "$o" > "/tmp/render_$c.log" 2>&1)
   if [ -s "$o" ]; then
     echo "DONE $c $(( $(date +%s) - t0 ))s $(ffprobe -v error -show_entries format=duration -of csv=p=0 "$o")"
   else
