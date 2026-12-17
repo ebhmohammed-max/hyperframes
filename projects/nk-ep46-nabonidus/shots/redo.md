@@ -3,9 +3,10 @@
 `shots/shots.txt` is append-only and keeps the first wording. A picture that came back wrong is made again with the wording
 below (sent as written, to the same file `images/raw/NNN.jpg`).
 
-## 016 found_deposit (N04 line 2; N14 lines 0 and 1): to make again
-The first result (17 Dec 2026) is a modern dig: work gloves, a white cap, plastic buckets, steel shovels. It is not used;
-N04 and N14 wait for the new picture.
+## 016 found_deposit (N04 line 2; N14 lines 0 and 1): made again, in use
+The first result (17 Dec 2026) was a modern dig: work gloves, a white cap, plastic buckets, steel shovels. The second,
+made the same day with the wording below, is an ancient scene (bare hands, a clay lamp, reed baskets, a wooden hoe) and
+is the one in the film. A coil of rope lies behind the baskets although the wording excludes it; it was left.
 
 Prompt:
 

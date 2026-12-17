@@ -23,7 +23,7 @@ for i, n in enumerate(range(a, b + 1)):
     rows = list(g.resize((1, gh)).getdata()); colsm = list(g.resize((gw, 1)).getdata())
     t = next((k for k, v in enumerate(rows) if v > 6), 0); bt = next((k for k, v in enumerate(reversed(rows)) if v > 6), 0)
     lf = next((k for k, v in enumerate(colsm) if v > 6), 0); rt = next((k for k, v in enumerate(reversed(colsm)) if v > 6), 0)
-    if max(t, bt) > 12 or max(lf, rt) > 12:
+    if max(t, bt) >= 10 or max(lf, rt) >= 10:  # EP46: 016, 028 and 030 came back with bars of exactly 12 px
         print("trim", n, t, bt, lf, rt); im = im.crop((lf + (2 if lf else 0), t + (2 if t else 0), gw - rt - (2 if rt else 0), gh - bt - (2 if bt else 0)))
     if n in CROP: im = im.crop(CROP[n])
     w, h = im.size
