@@ -30,6 +30,6 @@ part of a page, not the whole work. No printed book was opened. Nothing here was
 
 - Naram-Sin ruled in the 23rd century BC (middle chronology about 2254–2218). From there to 554 BC is about 1,700 years; the king wrote 3,200.
 - 18 cubits at about 0.5 m = about 9 m.
-- Straight-line distances from coordinates: Babylon–Sippar about 60 km (Wikipedia prints 69 km; by coordinates 59–60); Babylon–Taymāʾ about 790 km; Taymāʾ–Medina about 370 km; Harran–al-Ḥāʾiṭ about 1,200 km.
+- Straight-line distances from coordinates: Babylon–Sippar about 60 km (Wikipedia prints 69 km; by coordinates 59–60); Babylon–Taymāʾ 785 km (film: about 800); Taymāʾ–Medina 367 km (film: about 370); Harran–al-Ḥāʾiṭ 1,216 km (film: over 1,000); Babylon–Harran 688 km. Computed from the coordinates in `film/maps.mjs` (`T`).
 - 16 Tašrītu of year 17 = 12 October 539 BC; 3 Araḫsamna = 29 October (17 days later). These are the usual conversions; not recomputed here.
 - The return in year 13 (543 BC) is Beaulieu's dating; other scholars differ by a year or two.

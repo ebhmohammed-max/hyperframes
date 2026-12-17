@@ -1,22 +1,26 @@
 #!/bin/bash
-# After a wipe: put back what git does not keep (out/, the narration mp3 files, works/src/), from the three zips of the
-# Drive folder EP44_KeepLeft. Download them first with the Drive connector (download_file; they land in <repo>/google_drive/):
-#   EP44_KeepLeft_narration.zip   N01…N06.mp3, END.mp3, align.json, end.json (flat)
-#   EP44_KeepLeft_pictures.zip    raw/001…013.jpg (as generated; 008, 011, 012 matted)
-#   EP44_works_src.zip           works/src/NNN.jpg, the files the mats and details are made from
-#   bash tools/restore.sh        (needs /tmp/nkvenv with pillow: bash tools/setup.sh)
+# After a workspace reset: put back what git does not keep (narration mp3 files, generated pictures, out/), from the zips
+# of the Drive folder EP46_Nabonidus (id 1c-301-TwuF5l7weSeBXhB_xTyrzyLtv7). Download every EP46_narration_*.zip and
+# EP46_pictures_*.zip first with the Drive connector (download_file; they land in <repo>/google_drive/):
+#   EP46_narration_<x>.zip   Nxx.mp3, END.mp3 (flat)
+#   EP46_pictures_<x>.zip    NNN.jpg as generated (flat)
+#   bash tools/setup.sh && bash tools/restore.sh
+# Rendered clips are not on Drive (too large to save one by one); render them again: tools/renderq.sh.
 set -e
 . /tmp/hfenv.sh
 cd "$(dirname "$0")/.."
 GD=../../google_drive
-mkdir -p out/raw out/img out/sheets out/renders out/final narration
-unzip -o -q $GD/EP44_KeepLeft_narration.zip -d narration/
-unzip -o -q $GD/EP44_KeepLeft_pictures.zip -d out/
-unzip -o -q $GD/EP44_works_src.zip -d .
-$PY tools/mat.py               # the three reproductions on their mats again (shots/works.tsv)
-$PY tools/sheet.py 1 13        # out/img (the 1920x1080 copies the film reads) and a contact sheet
+mkdir -p out/raw out/img out/sheets out/renders out/final look narration images/raw
+for z in $GD/EP46_narration_*.zip; do [ -e "$z" ] && unzip -o -q "$z" -d narration/; done
+for z in $GD/EP46_pictures_*.zip;  do [ -e "$z" ] && unzip -o -q "$z" -d images/raw/; done
+cp images/raw/*.jpg out/raw/ 2>/dev/null || true
 ln -sfn ../narration shared/vo; ln -sfn ../out/img shared/plates
-node script/build.mjs && $PY shots/expand.py
+node tools/mapgen.mjs                      # the 11 maps → out/raw
+$PY tools/sheet.py 1 36 || true            # out/img; lists the pictures still missing
+FX_STRICT=1 node script/build.mjs && $PY shots/expand.py
+have=$(cd narration && ls N[0-9][0-9].mp3 2>/dev/null | sed 's/.mp3//' | tr '\n' ' ')
+[ -n "$have" ] && $PY script/align.py $have
+[ -s narration/END.mp3 ] && $PY tools/endjson.py
 node film/title.mjs; node film/end.mjs
-for c in N01 N02 N03 N04 N05 N06; do node film/gen.mjs $c; done
-echo "restored; render with: bash tools/render.sh TITLE END N01 … N06 (about 25 minutes), then bash tools/join.sh"
+[ -n "$have" ] && node film/gen.mjs $have  # prints MISSING for clips whose pictures are not all there
+echo "restored: $have; render with: bash tools/renderq.sh TITLE END <clips> (by start_process), then bash tools/join.sh full"
