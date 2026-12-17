@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync, symlinkSync, rmSync, readFileSync, existsSync
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { r, scene, index, esc, sfx, FONTS } from "../kit/gen/lib.mjs";
-import { L as LK, WALL, annal, ANNAL_DEFS } from "./annal.mjs";
+import { L as LK, WALL, annal, ANNAL_DEFS, tw } from "./annal.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const YT = "#e8201f";
@@ -34,7 +34,7 @@ const css = `    ${FONTS.sansTa}
     #e-all { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
     #e-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; }
     .e-big { position: absolute; left: ${X0}px; font: 700 84px/1.4 "NK Anek Tamil", sans-serif; color: ${LK.cream}; white-space: nowrap; opacity: 0; text-shadow: 0 6px 30px rgba(0,0,0,0.7); }
-    #e-b0 { top: 170px; } #e-b1 { top: 170px; left: ${X0 + 560}px; } #e-b2 { top: 300px; font-size: 64px; color: ${LK.gold}; }
+    #e-b0 { top: 170px; } #e-b1 { top: 170px; left: ${X0 + Math.round(84 * tw(S[0].text)) + 44}px; } #e-b2 { top: 300px; font-size: ${Math.min(64, Math.floor(1100 / tw(S[2].text)))}px; color: ${LK.gold}; }
     #e-rule { position: absolute; left: ${X0}px; top: 428px; width: 600px; height: 4px; background: ${LK.gold}; transform-origin: 0% 50%; }
     #e-l3 { position: absolute; left: ${X0}px; top: 520px; width: 1100px; font: 500 36px/1.6 "NK Anek Tamil", sans-serif; color: ${LK.cream}; opacity: 0; }
     #e-sub { position: absolute; left: ${X0}px; top: 700px; width: 370px; height: 96px; opacity: 0; }
