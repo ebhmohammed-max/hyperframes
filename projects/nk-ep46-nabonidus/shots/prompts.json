@@ -1,0 +1,373 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "gate",
+  "look": "G",
+  "file": "EP46_001_N01q00_gate.jpg",
+  "prompt": "The city of Babylon in 539 BC seen from the plain outside at first light: a long double wall of mud-brick with square towers, a tall gate faced with deep blue glazed bricks, the Euphrates and date palms beside it, a column of soldiers very far away filing in through the open gate with no fighting. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 1,
+  "k": 0,
+  "name": "hall",
+  "look": "G",
+  "file": "EP46_002_N01q01_hall.jpg",
+  "prompt": "An empty throne hall of a Babylonian palace: tall mud-brick walls with a frieze of blue and yellow glazed bricks, a low stepped dais with an empty wooden throne, shafts of dusty light from high openings, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 3,
+  "clip": "N01",
+  "q": 2,
+  "k": 0,
+  "name": "m_two",
+  "look": "M",
+  "file": "EP46_003_N01q02_m_two.jpg",
+  "map": "two",
+  "prompt": "MAP, drawn in code: film/maps.mjs, two"
+ },
+ {
+  "n": 4,
+  "clip": "N01",
+  "q": 3,
+  "k": 0,
+  "name": "pit",
+  "look": "G",
+  "file": "EP46_004_N01q03_pit.jpg",
+  "prompt": "A deep square excavation shaft dug down beside the foot of an ancient mud-brick temple platform in Mesopotamia, wooden ladders and rope baskets, tiny workers far below in loincloths carrying earth, oil lamps, layers of older brickwork in the shaft walls. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 5,
+  "clip": "N02",
+  "q": 0,
+  "k": 0,
+  "name": "court_night",
+  "look": "G",
+  "file": "EP46_005_N02q00_court_night.jpg",
+  "prompt": "An inner courtyard of a Babylonian royal palace at night, torches in wall brackets, glazed brick walls gleaming, a group of cloaked men seen only as small dark shapes at a far doorway, tense stillness. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 6,
+  "clip": "N02",
+  "q": 3,
+  "k": 0,
+  "name": "m_harran",
+  "look": "M",
+  "file": "EP46_006_N02q03_m_harran.jpg",
+  "map": "harran",
+  "prompt": "MAP, drawn in code: film/maps.mjs, harran"
+ },
+ {
+  "n": 7,
+  "clip": "N02",
+  "q": 4,
+  "k": 0,
+  "name": "basalt_stele",
+  "look": "G",
+  "file": "EP46_007_N02q04_basalt_stele.jpg",
+  "prompt": "A tall round-topped stele of dark basalt standing in the court of a mud-brick temple in northern Mesopotamia, its carved surface weathered and unreadable, low evening sun, a crescent standard on a pole beside it. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N02",
+  "q": 5,
+  "k": 0,
+  "name": "ruin_temple",
+  "look": "G",
+  "file": "EP46_008_N02q05_ruin_temple.jpg",
+  "prompt": "The ruin of a large mud-brick temple on the plain of Harran: collapsed walls, heaps of fallen brick overgrown with dry grass, a broken gateway, crows, grey sky. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N02",
+  "q": 6,
+  "k": 0,
+  "name": "dream_night",
+  "look": "G",
+  "file": "EP46_009_N02q06_dream_night.jpg",
+  "prompt": "A king's sleeping chamber in a Babylonian palace at night, empty: a low bed with wool blankets, a clay lamp burning, a high window through which a bright crescent moon is seen, deep blue shadows. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 10,
+  "clip": "N02",
+  "q": 7,
+  "k": 0,
+  "name": "esagila",
+  "look": "G",
+  "file": "EP46_010_N02q07_esagila.jpg",
+  "prompt": "The temple precinct of Marduk at Babylon: the huge stepped ziggurat of mud-brick rising over a walled court, a blue glazed shrine at its top, priests in white as tiny figures crossing the court, late sun. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N03",
+  "q": 0,
+  "k": 0,
+  "name": "mudwall_rain",
+  "look": "G",
+  "file": "EP46_011_N03q00_mudwall_rain.jpg",
+  "prompt": "Rain falling on an old Mesopotamian temple wall of sun-dried mud-brick, the surface melting into runnels of mud, fallen lumps at its foot, puddles. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 12,
+  "clip": "N03",
+  "q": 1,
+  "k": 0,
+  "name": "old_foundation",
+  "look": "G",
+  "file": "EP46_012_N03q01_old_foundation.jpg",
+  "prompt": "A trench cut along the base of a mud-brick temple exposing a much older foundation of baked bricks laid in bitumen, a taut measuring cord pegged along it, workers' tools lying about, nobody close. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 13,
+  "clip": "N03",
+  "q": 2,
+  "k": 0,
+  "name": "deposit_box",
+  "look": "G",
+  "file": "EP46_013_N03q02_deposit_box.jpg",
+  "prompt": "Inside a foundation corner of an ancient Mesopotamian temple: a small box built of baked bricks, its lid slab moved aside, in it a barrel-shaped clay cylinder lying on reed matting, its surface dusty and unreadable, lamp light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 14,
+  "clip": "N03",
+  "q": 3,
+  "k": 0,
+  "name": "m_sippar",
+  "look": "M",
+  "file": "EP46_014_N03q03_m_sippar.jpg",
+  "map": "sippar",
+  "prompt": "MAP, drawn in code: film/maps.mjs, sippar"
+ },
+ {
+  "n": 15,
+  "clip": "N03",
+  "q": 5,
+  "k": 0,
+  "name": "leaning_wall",
+  "look": "G",
+  "file": "EP46_015_N03q05_leaning_wall.jpg",
+  "prompt": "A tall mud-brick temple wall in Babylonia visibly leaning and cracked from top to bottom, propped with palm-trunk beams, bricks bulging, a few small figures far away looking up at it. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 16,
+  "clip": "N04",
+  "q": 2,
+  "k": 0,
+  "name": "found_deposit",
+  "look": "G",
+  "file": "EP46_016_N04q02_found_deposit.jpg",
+  "prompt": "At the bottom of a deep excavation shaft: a corner of very ancient baked-brick foundation just cleared of earth, a lamp set on it, hands with a brush at the edge of the frame, dust hanging in a shaft of daylight from above. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 17,
+  "clip": "N04",
+  "q": 6,
+  "k": 0,
+  "name": "new_temple",
+  "look": "G",
+  "file": "EP46_017_N04q06_new_temple.jpg",
+  "prompt": "A newly built Babylonian temple of mud-brick with whitewashed walls and stepped buttresses shining in the sun, long cedar beams being hauled up a ramp to the roof by teams of tiny figures. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 18,
+  "clip": "N05",
+  "q": 0,
+  "k": 0,
+  "name": "lost_city",
+  "look": "G",
+  "file": "EP46_018_N05q00_lost_city.jpg",
+  "prompt": "A low, bare, featureless mound on a flat river plain in Iraq at dusk, a braided river in the distance, nothing standing, a single bird, wide empty sky. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 19,
+  "clip": "N05",
+  "q": 4,
+  "k": 0,
+  "name": "gully",
+  "look": "G",
+  "file": "EP46_019_N05q04_gully.jpg",
+  "prompt": "After a cloudburst: a fresh gully cut by rainwater through a mound of earth beside a mud-brick ruin, wet clay, pooled water, and in the side of the gully a straight line of ancient baked bricks washed clean. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 20,
+  "clip": "N06",
+  "q": 0,
+  "k": 0,
+  "name": "m_ur",
+  "look": "M",
+  "file": "EP46_020_N06q00_m_ur.jpg",
+  "map": "ur",
+  "prompt": "MAP, drawn in code: film/maps.mjs, ur"
+ },
+ {
+  "n": 21,
+  "clip": "N06",
+  "q": 2,
+  "k": 0,
+  "name": "ur_ziggurat",
+  "look": "G",
+  "file": "EP46_021_N06q02_ur_ziggurat.jpg",
+  "prompt": "The great ziggurat of Ur in the sixth century BC: a broad stepped tower of mud-brick faced with baked brick, three long stairways meeting at a gate, a walled court and palm gardens beside it, river haze. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 22,
+  "clip": "N07",
+  "q": 1,
+  "k": 0,
+  "name": "army_west",
+  "look": "G",
+  "file": "EP46_022_N07q01_army_west.jpg",
+  "prompt": "A Babylonian army on the march across a dry steppe at dawn seen from far away and above: a long column of infantry with spears, a few chariots, pack donkeys, a trail of dust, heading towards the dark western horizon. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 23,
+  "clip": "N07",
+  "q": 3,
+  "k": 0,
+  "name": "m_toTema",
+  "look": "M",
+  "file": "EP46_023_N07q03_m_toTema.jpg",
+  "map": "toTema",
+  "prompt": "MAP, drawn in code: film/maps.mjs, toTema"
+ },
+ {
+  "n": 24,
+  "clip": "N07",
+  "q": 4,
+  "k": 0,
+  "name": "tema_oasis",
+  "look": "G",
+  "file": "EP46_024_N07q04_tema_oasis.jpg",
+  "prompt": "The oasis town of Tayma in north-west Arabia in the sixth century BC: dense date-palm groves inside a long town wall of stone and mud-brick, a well with a wooden wheel, sandstone outcrops and open desert beyond, golden light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 25,
+  "clip": "N07",
+  "q": 5,
+  "k": 0,
+  "name": "m_six",
+  "look": "M",
+  "file": "EP46_025_N07q05_m_six.jpg",
+  "map": "six",
+  "prompt": "MAP, drawn in code: film/maps.mjs, six"
+ },
+ {
+  "n": 26,
+  "clip": "N08",
+  "q": 1,
+  "k": 0,
+  "name": "m_apart",
+  "look": "M",
+  "file": "EP46_026_N08q01_m_apart.jpg",
+  "map": "apart",
+  "prompt": "MAP, drawn in code: film/maps.mjs, apart"
+ },
+ {
+  "n": 27,
+  "clip": "N08",
+  "q": 2,
+  "k": 0,
+  "name": "akitu",
+  "look": "G",
+  "file": "EP46_027_N08q02_akitu.jpg",
+  "prompt": "The New Year festival procession in Babylon seen from far away: a wide processional street between high walls of blue glazed brick, a veiled divine statue carried on a litter, a dense crowd of tiny figures lining the way, banners, bright morning. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 28,
+  "clip": "N09",
+  "q": 5,
+  "k": 0,
+  "name": "qumran",
+  "look": "G",
+  "file": "EP46_028_N09q05_qumran.jpg",
+  "prompt": "Pale limestone cliffs with dark cave openings above the shore of the Dead Sea, harsh sun, no people, heat haze. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 29,
+  "clip": "N10",
+  "q": 1,
+  "k": 0,
+  "name": "tema_dig",
+  "look": "G",
+  "file": "EP46_029_N10q01_tema_dig.jpg",
+  "prompt": "A present-day archaeological excavation at an oasis in Saudi Arabia: square trenches cut into ancient stone walls, shade nets on poles, measuring rods, a few workers in sun hats far away, palm groves behind. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 30,
+  "clip": "N10",
+  "q": 3,
+  "k": 0,
+  "name": "hait_rock",
+  "look": "G",
+  "file": "EP46_030_N10q03_hait_rock.jpg",
+  "prompt": "A black basalt rock face at the edge of a volcanic lava field in northern Arabia, palm groves of an oasis in the valley below, afternoon light, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 31,
+  "clip": "N10",
+  "q": 4,
+  "k": 0,
+  "name": "m_padakku",
+  "look": "M",
+  "file": "EP46_031_N10q04_m_padakku.jpg",
+  "map": "padakku",
+  "prompt": "MAP, drawn in code: film/maps.mjs, padakku"
+ },
+ {
+  "n": 32,
+  "clip": "N12",
+  "q": 2,
+  "k": 0,
+  "name": "opis_river",
+  "look": "G",
+  "file": "EP46_032_N12q02_opis_river.jpg",
+  "prompt": "A wide slow river in the Mesopotamian plain at dawn, reed banks, two armies as lines of tiny figures facing each other far away on the flat far bank, dust rising, seen from a low rise. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 33,
+  "clip": "N12",
+  "q": 3,
+  "k": 0,
+  "name": "m_fall",
+  "look": "M",
+  "file": "EP46_033_N12q03_m_fall.jpg",
+  "map": "fall",
+  "prompt": "MAP, drawn in code: film/maps.mjs, fall"
+ },
+ {
+  "n": 34,
+  "clip": "N13",
+  "q": 4,
+  "k": 0,
+  "name": "m_carmania",
+  "look": "M",
+  "file": "EP46_034_N13q04_m_carmania.jpg",
+  "map": "carmania",
+  "prompt": "MAP, drawn in code: film/maps.mjs, carmania"
+ },
+ {
+  "n": 35,
+  "clip": "N14",
+  "q": 5,
+  "k": 0,
+  "name": "harran_mosque",
+  "look": "G",
+  "file": "EP46_035_N14q05_harran_mosque.jpg",
+  "prompt": "The ruins of a medieval great mosque on a dry plain in upper Mesopotamia: a tall square stone minaret, broken arches, worn stone steps at a gateway in the foreground, late afternoon, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no readable writing, no captions, no lettering, no numbers, no logos, no watermark, sixth century BC Mesopotamia unless the subject says otherwise: sun-dried mud-brick architecture, no domes, no arches of later ages, no minarets, no camels with saddles of later type, no glass, no steel, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 36,
+  "clip": "N14",
+  "q": 6,
+  "k": 0,
+  "name": "m_finds",
+  "look": "M",
+  "file": "EP46_036_N14q06_m_finds.jpg",
+  "map": "finds",
+  "prompt": "MAP, drawn in code: film/maps.mjs, finds"
+ }
+]

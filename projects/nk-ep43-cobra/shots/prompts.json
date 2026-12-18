@@ -1,0 +1,250 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "ledger_desk",
+  "look": "G",
+  "file": "EP43_001_N01q00_ledger_desk.jpg",
+  "prompt": "A clerk's wooden desk on the shaded veranda of a district revenue office in south India in the 1870s: a large open account ledger with ruled blank pages, a brass inkwell and a steel-nib pen, a small pile of worn copper coins, a hand-held brass balance; beside the desk on the stone floor three round lidded wicker baskets; hard morning sunlight outside, deep shade inside, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 1,
+  "k": 0,
+  "name": "baskets_veranda",
+  "look": "G",
+  "file": "EP43_002_N01q01_baskets_veranda.jpg",
+  "prompt": "A long line of round lidded wicker baskets and cloth-tied earthen pots set down on the stone steps and veranda of a whitewashed colonial district office in south India in the 1870s, seen from across a dusty yard; far away and small, a few villagers in white dhotis waiting with their backs to the camera under a banyan tree; hot dry-season light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 3,
+  "clip": "N01",
+  "q": 2,
+  "k": 0,
+  "name": "cobra_hood",
+  "look": "G",
+  "file": "EP43_003_N01q02_cobra_hood.jpg",
+  "prompt": "An Indian spectacled cobra in dry grass at the edge of a paddy field at dusk, raised with its hood spread, seen in profile from a few metres away, the rest of its body coiled in the grass, soft low light, shallow depth of field. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 4,
+  "clip": "N01",
+  "q": 3,
+  "k": 0,
+  "name": "lecture_hall",
+  "look": "G",
+  "file": "EP43_004_N01q03_lecture_hall.jpg",
+  "prompt": "An empty university lecture hall with rising rows of old wooden benches and a wide clean blackboard with nothing written on it, grey daylight from tall windows, chalk dust in the air, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 5,
+  "clip": "N02",
+  "q": 1,
+  "k": 0,
+  "name": "village_monsoon",
+  "look": "G",
+  "file": "EP43_005_N02q01_village_monsoon.jpg",
+  "prompt": "A cluster of low thatched mud huts beside flooded paddy fields in rural Bengal in the monsoon of the 1860s at dusk, a narrow raised mud path between the fields, tall wet grass, one small oil lamp glowing in a doorway, heavy grey sky, nobody close. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 6,
+  "clip": "N02",
+  "q": 1,
+  "k": 1,
+  "name": "w_fayrer",
+  "look": "W",
+  "file": "EP43_006_N02q01_w_fayrer.jpg",
+  "work": "Sir Joseph Fayrer (1824–1907), photograph by Fradelle, London. Wellcome Collection, CC BY 4.0",
+  "prompt": "REPRODUCTION, not generated. Find: Sir Joseph Fayrer (1824–1907), photograph by Fradelle, London. Wellcome Collection, CC BY 4.0"
+ },
+ {
+  "n": 7,
+  "clip": "N02",
+  "q": 2,
+  "k": 0,
+  "name": "medicine_chest",
+  "look": "G",
+  "file": "EP43_007_N02q02_medicine_chest.jpg",
+  "prompt": "A nineteenth-century army surgeon's wooden medicine chest standing open on a table by a shuttered window in India: rows of small glass-stoppered bottles with plain blank labels, a brass syringe, a mortar and pestle, folded cotton; warm side light, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N02",
+  "q": 3,
+  "k": 0,
+  "name": "naga_stones",
+  "look": "G",
+  "file": "EP43_008_N02q03_naga_stones.jpg",
+  "prompt": "A row of old carved stone snake tablets under a great peepal tree at the edge of a south Indian village: weathered granite slabs carved with coiled and entwined cobras, smeared with turmeric and vermilion, fresh flowers and a small clay lamp before them, morning light through the leaves, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N03",
+  "q": 1,
+  "k": 0,
+  "name": "coins_heap",
+  "look": "G",
+  "file": "EP43_009_N03q01_coins_heap.jpg",
+  "prompt": "A treasury table in a colonial district office in India in the 1870s: a heap of worn copper and small silver coins seen from a little distance, a few tied cloth money bags, an iron-bound strongbox with its lid open, the edge of a closed ledger; side light from a barred window, nobody there, the coins too far and too worn to show any lettering. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 10,
+  "clip": "N03",
+  "q": 2,
+  "k": 0,
+  "name": "press_room",
+  "look": "G",
+  "file": "EP43_010_N03q02_press_room.jpg",
+  "prompt": "A Victorian newspaper printing room in London in the 1870s: a large iron flatbed printing press, cases of metal type, and tall stacks of folded newspapers tied with string seen from the side so that no print can be read; gaslight and grey window light, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N03",
+  "q": 2,
+  "k": 1,
+  "name": "scrub_land",
+  "look": "G",
+  "file": "EP43_011_N03q02_scrub_land.jpg",
+  "prompt": "A vast flat stretch of dry uncultivated scrub in south India at noon: thickets of prickly pear cactus, thorn bushes, termite mounds and scattered boulders running to the horizon, heat haze, a pale sky, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 12,
+  "clip": "N04",
+  "q": 0,
+  "k": 0,
+  "name": "specimen_room",
+  "look": "G",
+  "file": "EP43_012_N04q00_specimen_room.jpg",
+  "prompt": "A room of a natural history society in Bombay in the 1880s: tall teak cabinets and shelves with rows of glass jars holding preserved snakes in spirit, a writing desk with blank letter paper, a pen and a brass lamp, sunlight through wooden louvred shutters, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 13,
+  "clip": "N04",
+  "q": 1,
+  "k": 0,
+  "name": "w_cobra_plate",
+  "look": "W",
+  "file": "EP43_013_N04q01_w_cobra_plate.jpg",
+  "work": "Annada Prasad Bagchi, The cobra (Naja tripudians), colour plate from Joseph Fayrer, The Thanatophidia of India (London, 1872)",
+  "prompt": "REPRODUCTION, not generated. Find: Annada Prasad Bagchi, The cobra (Naja tripudians), colour plate from Joseph Fayrer, The Thanatophidia of India (London, 1872)"
+ },
+ {
+  "n": 14,
+  "clip": "N04",
+  "q": 2,
+  "k": 0,
+  "name": "snake_eggs",
+  "look": "G",
+  "file": "EP43_014_N04q02_snake_eggs.jpg",
+  "prompt": "A clutch of about a dozen white oval leathery snake eggs lying on dry leaves in a shallow woven bamboo basket on the mud floor of a forest hut in the Western Ghats, soft light from a doorway, a hand-woven lid beside it, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 15,
+  "clip": "N05",
+  "q": 1,
+  "k": 0,
+  "name": "w_madras",
+  "look": "W",
+  "file": "EP43_015_N05q01_w_madras.jpg",
+  "work": "Government House, Madras, albumen photograph of the later nineteenth century (photographer not identified)",
+  "prompt": "REPRODUCTION, not generated. Find: Government House, Madras, albumen photograph of the later nineteenth century (photographer not identified)"
+ },
+ {
+  "n": 16,
+  "clip": "N05",
+  "q": 3,
+  "k": 0,
+  "name": "empty_basket",
+  "look": "G",
+  "file": "EP43_016_N05q03_empty_basket.jpg",
+  "prompt": "One round wicker snake basket standing open and empty on the stone floor of a shaded veranda in south India at dusk, its lid lying beside it, a long low sun shadow across the floor, the dusty yard beyond out of focus, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 17,
+  "clip": "N06",
+  "q": 1,
+  "k": 0,
+  "name": "record_room",
+  "look": "G",
+  "file": "EP43_017_N06q01_record_room.jpg",
+  "prompt": "A records room of a colonial government office in India around 1880: floor-to-ceiling wooden racks packed with hundreds of thick bound registers and bundles of paper tied in red cloth, a ladder, a single high window with dusty light, nobody there, the spines blank. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 18,
+  "clip": "N07",
+  "q": 0,
+  "k": 0,
+  "name": "skins_table",
+  "look": "G",
+  "file": "EP43_018_N07q00_skins_table.jpg",
+  "prompt": "A heap of old dried animal skins on a wooden table in the dim office of a taluk treasury in western India in the 1850s: small grey and brown pelts, some of them torn across and roughly sewn together again with coarse thread, beside them a closed ledger and an inkwell; light from a doorway, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 19,
+  "clip": "N07",
+  "q": 1,
+  "k": 0,
+  "name": "w_hanoi",
+  "look": "W",
+  "file": "EP43_019_N07q01_w_hanoi.jpg",
+  "work": "Hanoi, Rue Paul Bert, picture postcard of about 1900–1905 (publisher not identified)",
+  "prompt": "REPRODUCTION, not generated. Find: Hanoi, Rue Paul Bert, picture postcard of about 1900–1905 (publisher not identified)"
+ },
+ {
+  "n": 20,
+  "clip": "N07",
+  "q": 1,
+  "k": 1,
+  "name": "sewer_tunnel",
+  "look": "G",
+  "file": "EP43_020_N07q01_sewer_tunnel.jpg",
+  "prompt": "A brick sewer tunnel under a colonial city in 1902 seen along its length, a shallow stream of water in the channel, a lantern standing on a ledge, and several brown rats running along the ledge away from the camera, damp brick, deep shadow. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 21,
+  "clip": "N06",
+  "q": 2,
+  "k": 0,
+  "name": "w_daboia",
+  "look": "W",
+  "file": "EP43_021_N06q02_w_daboia.jpg",
+  "work": "Annada Prasad Bagchi, Russell's viper (Daboia russellii), drawing for Joseph Fayrer, The Thanatophidia of India (1872)",
+  "prompt": "REPRODUCTION, not generated. Find: Annada Prasad Bagchi, Russell's viper (Daboia russellii), drawing for Joseph Fayrer, The Thanatophidia of India (1872)"
+ },
+ {
+  "n": 22,
+  "clip": "N04",
+  "q": 2,
+  "k": 1,
+  "name": "d_cobra",
+  "look": "D",
+  "file": "EP43_022_N04q02_d_cobra.jpg",
+  "of": 13,
+  "prompt": "DETAIL, not generated: detail of 013: the two hoods"
+ },
+ {
+  "n": 23,
+  "clip": "N07",
+  "q": 1,
+  "k": 2,
+  "name": "d_hanoi",
+  "look": "D",
+  "file": "EP43_023_N07q01_d_hanoi.jpg",
+  "of": 19,
+  "prompt": "DETAIL, not generated: detail of 019: the street and the rickshaws"
+ },
+ {
+  "n": 24,
+  "clip": "N06",
+  "q": 3,
+  "k": 0,
+  "name": "d_daboia",
+  "look": "D",
+  "file": "EP43_024_N06q03_d_daboia.jpg",
+  "of": 21,
+  "prompt": "DETAIL, not generated: detail of 021: the coils"
+ }
+]

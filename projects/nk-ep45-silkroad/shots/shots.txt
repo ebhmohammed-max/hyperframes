@@ -1,0 +1,253 @@
+# EP45 shots. One row per picture: clip|line|name|look|subject. APPEND ONLY: the picture number is the row number.
+# Looks: G a place or a thing as it might have looked (generated) · W a reproduction of a work of the period (shots/works.tsv) ·
+#        M a route map drawn in code (film/maps.mjs; the subject is the map's name there; tools/mapgen.mjs renders it).
+N01|0|caravan|G|a long camel caravan crossing high sand dunes of a Central Asian desert at golden dusk, seen from far away on a dune crest, some thirty two-humped Bactrian camels in single file carrying cloth-wrapped bundles, a few walking drivers as tiny distant figures, long shadows, dust in warm light
+N01|0|m_myth|M|myth
+N01|1|m_netRome|M|netRome
+N01|4|m_blank|M|blank
+N01|6|m_net|M|net
+N02|0|w_richthofen|W|Ferdinand von Richthofen (1833–1905), portrait photograph with his signature, about 1890s. Wikimedia Commons
+N02|2|w_map1877|W|Ferdinand von Richthofen, Karte von Central-Asien: map of Central Asia with the routes of trade between 128 BCE and 150 CE, from his book China, vol. 1, Berlin 1877
+N03|0|m_east|M|east
+N03|2|m_tarim|M|tarim
+N03|3|oasis|G|an ancient oasis town on the edge of the Taklamakan desert seen from a low hill: flat-roofed mudbrick houses, rows of tall poplar trees and green fields fed by a narrow canal of glacier meltwater, snow-covered mountains far behind, bare desert beginning right at the edge of the fields, a few donkeys and tiny distant figures on a dusty track
+N03|4|pass|G|a narrow stony pack trail climbing to a high mountain pass in the Pamir mountains, a short line of laden yaks and small horses with two drivers seen from far below as tiny figures, bare brown slopes, snow peaks and glaciers above, a small pile of stones marking the trail
+N03|4|m_west|M|west
+N03|5|m_whole|M|whole
+N04|0|m_zq0|M|zq0
+N04|0|steppe|G|mounted nomad horsemen of the ancient Eurasian steppe seen from far away as small dark silhouettes along a grassy ridge at dawn, about twenty riders with bows, felt tents and a horse herd in the wide valley below, endless grassland, low mist
+N04|2|m_zq1|M|zq1
+N04|3|m_zq2|M|zq2
+N04|4|m_zq3|M|zq3
+N04|5|m_shendu|M|shendu
+N05|0|horses|G|a herd of tall, lean, fine-boned horses with shining golden and bay coats grazing and trotting in a green river valley of Central Asia, the Fergana valley, snow-capped mountains behind, poplars along a stream, no riders, no saddles
+N05|3|m_li|M|li
+N05|7|tower|G|the weathered ruin of an ancient Chinese Han dynasty beacon watchtower of rammed earth and layers of reeds, alone on a flat gravel desert near Dunhuang, a low eroded line of old frontier wall running to the horizon, last red light of sunset, no people
+N06|0|cocoons|G|close view of white silkworm cocoons floating in a wide clay basin of steaming hot water, a pair of hands drawing fine shining silk filaments up from the cocoons towards a simple wooden reel, mulberry leaves and a bamboo tray of cocoons beside the basin, only the hands and forearms visible
+N06|3|bolts|G|inside a mudbrick storeroom of an ancient Chinese frontier garrison: neat stacks of tightly rolled bolts of plain undyed cream silk cloth, long strings of round bronze coins with square holes threaded on cords, open sacks of millet grain on the earth floor, a shaft of dusty sunlight, no people
+N07|0|m_two|M|two
+N07|2|w_flora|W|Flora, wall painting from the Villa Arianna at Stabiae, 1st century CE. Museo Archeologico Nazionale, Naples
+N07|6|m_names|M|names
+N08|0|m_gan|M|gan
+N08|3|m_sea166|M|sea166
+N09|1|m_tamil|M|tamil
+N09|1|hoard|G|a broken old earthen pot half buried in freshly dug red soil of South India, a heap of worn ancient gold and silver coins spilling out of it, the coins soil-stained with details too worn to make out, a digging tool and tree roots at the edge, close view from above, no people
+N09|2|m_monsoon|M|monsoon
+N09|3|muziris|G|an ancient two-masted wooden merchant sailing ship of the Roman period with furled sails anchored off a palm-lined shore of the Malabar coast at sunrise, small local boats carrying sacks between ship and beach, heaps of sacks of black pepper and coiled ropes on the sand, a few tiny distant figures
+N09|4|w_peutinger|W|Tabula Peutingeriana (medieval copy of a Roman road map), the end of India with Muziris and a temple of Augustus; detail of the 1887–88 facsimile by Konrad Miller
+N09|5|m_seahub|M|seahub
+N07|1|m_palmyra|M|palmyra
+N10|0|astana|G|an ancient desert graveyard of low eroded earthen burial mounds and sunken tomb ramps on a wide gravel plain at the edge of an oasis, bare red sandstone mountains behind, dry heat haze, no people
+N10|2|seven|G|a lone merchant of the seventh century walking far away across a wide stony desert leading a very small caravan of two Bactrian camels, four oxen and one donkey loaded with bundles, long evening shadows, seen from a high distant viewpoint
+N10|6|m_sam|M|sam
+N11|0|m_sogd|M|sogd
+N11|1|m_sogd2|M|sogd2
+N11|2|m_four|M|four
+N11|3|honey|G|a small earthen bowl of golden honey with a wooden spoon beside a little heap of worn ancient silver coins on a coarse woven cloth, warm window light from the side, close still life, the coins too worn to show any design, no people
+N11|5|samarkand|G|an ancient walled city of sun-dried mud brick on a low hill above irrigated orchards and a winding river, seventh-century Central Asia, flat roofs and a citadel, dust and morning haze, snow mountains far behind, seen from far away, tiny distant figures on the road
+N12|0|watchtower|G|the eroded ruin of an ancient Chinese frontier watchtower of rammed earth and layers of reed bundles standing alone in a gravel desert, a shallow excavation trench in the rubbish heap at its foot, hard noon light, no people
+N12|0|m_bag0|M|bag0
+N12|3|m_bag1|M|bag1
+N12|4|m_bag2|M|bag2
+N13|0|frontier|G|a narrow street of an ancient oasis frontier town with high mud walls at dusk, an oil lamp in one doorway, the small far figure of a woman seen from behind holding a child by the hand at the end of the street, cold blue evening light
+N13|1|altar|G|the inside of a small ancient mud-brick fire temple, a low flame burning on a stone altar in a bare plastered room, a shaft of light from a roof opening, smoke in the air, no people
+N13|6|goods|G|a merchant's goods of the fourth century laid out on a coarse cloth: dried musk pods, a heap of black peppercorns, white camphor crystals in a wooden bowl, small silver ingots, gold dust in a leather pouch and folded plain woollen cloth, soft side light, close still life from above, no people
+N14|1|m_chain|M|chain
+N14|2|courtyard|G|the courtyard of a merchants' lodging house in an ancient Chinese frontier town, camels kneeling while bundles are unloaded, storerooms with wooden doors around the yard, tiled roofs, early morning smoke, seen from a rooftop far above, tiny distant figures
+N14|6|m_kesh|M|kesh
+N14|6|m_wirkak|M|wirkak
+N15|0|m_turfan2|M|turfan2
+N15|3|scale|G|an ancient bronze balance scale on a market table weighing lumps of aromatic resin, around it small heaps of gold dust, silver bars, skeins of pale raw silk thread, turmeric roots and brown sugar lumps, an awning's shade and bright desert light beyond, close view, no people
+N17|0|m_mugh|M|mugh
+N17|6|m_arab|M|arab
+N18|4|m_anlu|M|anlu
+N19|2|m_script|M|script
+N20|2|m_yaghnob|M|yaghnob
+N20|6|m_s2c|M|s2c
+N20|9|m_dharma|M|dharma
+N21|0|bodhi|G|a very old great pipal fig tree with a broad crown at dawn on the flat Ganges plain, a bare flat stone seat at its foot, mist over rice fields behind, soft golden light, no people
+N21|0|m_bodh|M|bodh
+N21|4|m_kand|M|kand
+N22|0|m_kushan|M|kushan
+N22|4|workshop|G|an ancient stone carver's open yard in a dry mountain valley, blocks of grey schist, an unfinished standing draped figure roughed out in stone seen from behind with deep parallel robe folds, iron chisels and a mallet on a bench, dust in slanting light, no faces
+N23|0|valley|G|a high green valley between barren mountains of the Hindu Kush with a long pale sandstone cliff full of small cave openings, a small caravan of loaded pack animals resting by a stream below, clear morning light, seen from far
+N23|0|m_bamiyan|M|bamiyan
+N23|7|niches|G|a tall sandstone cliff with two enormous empty arched niches cut into the rock and many small cave openings around them, rubble at the foot, cold blue evening light, snow mountains beyond, no people
+N24|1|kizil|G|a steep ochre cliff face above a river valley with rows of small rock-cut cave doorways and wooden walkways, poplar trees and a thin river below, the snowy Tian Shan range behind, late afternoon light
+N24|3|mogao|G|a low cliff of pale conglomerate above a dry riverbed lined with poplars in a desert oasis, the cliff face honeycombed with hundreds of dark doorways on several levels, sand dunes behind the cliff, clear morning light
+N25|2|m_luo|M|luo
+N25|5|scribes|G|a lamp-lit wooden hall in ancient China seen from the back of the room, an elderly foreign monk in a patched robe seated on a low platform holding a narrow palm-leaf manuscript, a group of Chinese scribes seated on mats before him writing with brushes on long paper scrolls, all figures seen from behind or far, warm light
+N26|0|kucha|G|an oasis city of mud-brick walls with a tall whitewashed stupa and monastery courtyards, orchards around it, the snow-covered Tian Shan mountains rising behind, a caravan entering the gate, early morning, seen from a rise
+N26|0|m_kuma|M|kuma
+N27|1|m_faxian|M|faxian
+N27|2|storm|G|a wooden merchant sailing ship of the fifth century with a square matting sail and two masts labouring in heavy seas under dark storm clouds, waves breaking over the bow, seen from a distance across the water
+N27|3|m_xuan|M|xuan
+N27|4|m_kanchi|M|kanchi
+N28|1|m_dun|M|dun
+N28|3|woodblock|G|close view of two hands in a dim workshop pressing a sheet of pale paper with a soft brush onto an inked wooden printing block carved with dense columns of characters, other carved blocks stacked beside a bowl of black ink, no faces
+N29|0|m_korea|M|korea
+N29|5|m_ends|M|ends
+# reproductions of part 2, added after the numbering was fixed: they stand at the end so that no picture number moves (order within a line: `reuse` in script/fx_table.mjs)
+N12|0|w_steintower|W|Ancient watch-tower T. XII on the Dunhuang frontier wall, seen from the north-west. Photograph of Aurel Stein's expedition, 1907; plate in Serindia (Oxford, 1921)
+N13|0|w_letter1|W|Sogdian 'Ancient Letter' no. 1: Miwnay to her mother. Ink on paper, about 313 CE; found near Dunhuang in 1907. British Library, London
+N16|0|w_afr_west|W|Afrasiab (old Samarkand), the 'Hall of the Ambassadors': west wall. Wall painting, about 660 CE. Afrasiab Museum, Samarkand
+N16|2|w_afr_envoys|W|Afrasiab (old Samarkand), the 'Hall of the Ambassadors': envoys on the west wall (detail). Wall painting, about 660 CE. Afrasiab Museum, Samarkand
+N16|4|w_afr_south|W|Afrasiab (old Samarkand), the 'Hall of the Ambassadors': south wall, the procession. Wall painting, about 660 CE. Afrasiab Museum, Samarkand
+N17|1|w_mugh|W|A Sogdian document from the Mount Mugh archive, early 8th century (photograph published by V. A. Livshits, 1962)
+N28|2|w_cave|W|Cave temple at the Thousand Buddhas, Dunhuang, with bundles of manuscripts brought out of the walled-up chamber. Photograph of Aurel Stein's expedition, 1907 (published 1912 and 1921)
+# part 3, N29: two pictures added on 15 Dec (the clip had only maps); to be generated in the turn after the ten of N21-N28
+N29|1|strait|G|a small wooden sailing ship of the sixth century with a single mat sail crossing a grey sea strait toward a far wooded coast with low mountains, seen from high above and far away, overcast morning light, calm swell
+N29|3|nara|G|the great timber hall of an eighth-century Buddhist temple in Japan seen from far across a wide gravel court, tiled hipped roof, rows of very small robed monks standing in the court seen from behind, banners on tall poles without any symbols, morning haze
+# part 4 (N31-N40), rows added on 15 Dec before the recording; the eight G pictures are to be generated in the next turn
+N31|0|turfan|G|the ruins of a large ancient mud-brick city in a desert oasis seen from a rise: roofless walls, eroded towers and a broken stupa mound of pale earth, bare red sandstone hills behind, a line of green vineyards and poplars at the edge, low evening sun, no people
+N31|3|m_five|M|five
+N40|0|closed|G|the empty courtyard of a Chinese Buddhist monastery of the ninth century after it was closed: the wooden gates shut and barred with a plank, an empty stone pedestal where a statue stood, a large bronze bell lying on the ground beside a cart, fallen leaves on the paving, grey morning light, no people
+N32|2|m_fireroad|M|fireroad
+N33|0|m_peroz|M|peroz
+N33|5|qianling|G|a broad stone-paved ceremonial avenue leading to a grassy tomb hill in north China, on both sides rows of weathered life-size stone statues of standing men in long robes, every statue without its head, the bodies seen from behind and from far, overcast light, no visitors
+N34|0|m_mani0|M|mani0
+N34|0|babylonia|G|a flat river plain of lower Mesopotamia at dawn: date palm groves along an irrigation canal, reed beds, a small village of mud-brick houses with flat roofs, a reed boat drawn up on the bank, mist over the water, no people close
+N34|3|m_mani1|M|mani1
+N35|2|orkhon|G|a wide green river valley of the Mongolian steppe seen from a hill: a large rectangular citadel with high rammed-earth walls and corner towers, hundreds of round white felt tents spread around it, herds of horses, tiny riders far away, big sky with clouds
+N35|3|m_uyghur|M|uyghur
+N35|6|m_uymove|M|uymove
+N35|7|m_fujian|M|fujian
+N36|0|stelefind|G|a tall dark limestone slab with a rounded carved top lying half uncovered in a freshly dug earth pit beside old brick foundations, spades and baskets of earth at the edge, two workmen in plain seventeenth-century Chinese clothes seen from behind and far, the face of the slab in shadow and blank, dusty morning light
+N36|1|w_stele|W|The Xi'an stele ("Memorial of the propagation in China of the luminous religion from Daqin"), set up in 781: ink rubbing of the front. Stele: Beilin Museum, Xi'an
+N36|3|m_alopen|M|alopen
+N37|5|m_book|M|book
+N38|0|m_dandan|M|dandan
+N38|0|dandan|G|the remains of an ancient settlement buried by desert sand: rows of bleached wooden posts and the tops of wattle walls sticking out of rippled dunes, dead poplar trunks, wind blowing sand along the crests, empty desert to the horizon, late light, no people
+N38|4|m_dandan2|M|dandan2
+N39|1|m_talas|M|talas
+N39|1|talas|G|a wide shallow river crossing a grassy steppe valley below snow-streaked mountains, seen from a high ridge, on each side of the river a great dust cloud rising far away from two distant armies too small to make out, banners as tiny specks without symbols, heavy summer sky
+N39|3|m_duhuan|M|duhuan
+N39|8|m_khotan2|M|khotan2
+# part 5 (N41-N50), the ten G rows added on 15 Dec before the recording; maps and reused pictures are still to be added (rows from 130)
+N41|0|vat|G|a papermaker's workshop in an old Asian town: a large wooden vat of milky pulp, a fine bamboo screen mould resting on its rim with a wet sheet on it, stacks of pressed sheets under a stone weight, more sheets drying on a sunlit mud wall, one worker seen from behind and far, soft morning light through a doorway
+N42|0|cailun|G|the yard of an imperial workshop in Han-dynasty China: heaps of old rags, tree bark, hemp waste and worn fishing nets beside stone mortars and soaking pits, steam from a boiling cauldron, tiled workshop roofs behind, three small workers in plain robes seen from behind, grey winter light
+N43|1|slips|G|the archive room of an ancient Chinese government office: wooden shelves loaded with hundreds of rolled bundles of narrow bamboo and wooden slips tied with cord, a low writing table with brush, ink stone and a small knife, a handcart piled with more bundles in the doorway, no writing legible, dusty window light
+N44|4|ragmill|G|a papermaking mill beside an irrigation canal in a medieval Central Asian city: a wooden water wheel driving heavy wooden hammers that pound wet rags in stone troughs, heaps of old linen and cotton cloth, sheets drying on lines, mud-brick walls and a turquoise dome far behind, two workers seen from behind, bright dry light
+N45|0|baghdad|G|a great round walled city on a flat plain beside a wide river seen from far away at dawn: concentric mud-brick walls, four gates, a green dome at the centre, boats and a bridge of boats on the river, palm groves, haze, no people close
+N45|3|stationers|G|a covered market street in ninth-century Baghdad lined with stationers' and booksellers' stalls: stacks of blank paper sheets, bound books with leather covers on shelves, reed pens and ink pots, shafts of light from roof openings, a few small figures in robes and turbans seen from behind, no writing legible
+N46|5|palmleaf|G|a bundle of long narrow palm-leaf manuscript strips between two wooden boards threaded on a cord, lying open on a woven mat beside an iron stylus and a small brass oil lamp, the incised lines too fine to read, a stone-pillared hall in soft darkness behind, warm lamp light
+N47|6|gwalior|G|a small plain temple cut out of a single sandstone rock beside a steep path climbing to a great hill fort in central India, a low doorway and a short carved tower, the fort walls high above on the cliff, dry scrub, one small figure seen from behind on the path, late afternoon light
+N48|6|rods|G|a low wooden counting board in an office of Tang-dynasty China covered with rows of short thin bamboo counting rods laid in vertical and horizontal groups with empty gaps between some groups, a heap of spare rods in a lacquer box, the sleeve of a seated official seen from behind at the edge, calm window light
+N49|6|counting|G|the counting room of a merchant's warehouse in a medieval Mediterranean harbour town: a heavy table with paper ledgers, a sand tray, an ink pot and stacked coins, bales and jars along the wall, through an arched window a harbour with lateen-sailed ships, one merchant seen from behind, nothing written legible, late light
+# part 6 (N51-N60), the ten G rows added on 15 Dec before the recording (the line number is 0 until the plates are written); maps still to be added
+N51|0|stall|G|a fruit and vegetable stall in an old Asian bazaar seen close: heaps of grapes, peaches, walnuts, pomegranates, carrots, cucumbers and sesame in woven baskets, cones of brown sugar, a brass scale, no signs and no writing, the seller only as a sleeve at the edge, warm morning light under an awning
+N52|1|vineyard|G|a wide green valley in Central Asia below snow mountains: vineyards on low trellises, fields of flowering alfalfa, a herd of tall fine horses grazing, a mud-walled farmstead, two small riders seen from behind and far, clear summer light
+N53|0|peaches|G|an orchard of trees heavy with golden-yellow peaches inside the walled garden of a Tang-dynasty palace, tiled pavilion roofs behind the wall, a basket of the yellow fruit on a stone bench, one gardener seen from behind and far, soft early light
+N54|0|sugarmill|G|a sugar works in a village of the Ganges plain in the seventh century: bundles of cut cane, a stone press turned by two oxen, wide iron pans of boiling juice over clay furnaces, pale brown lumps cooling on mats, smoke, three small workers seen from behind, late light
+N55|0|cotton|G|a field of ripe cotton with open white bolls at the edge of a desert oasis, mud-brick walls and poplars behind, bare red hills in the distance, baskets of picked cotton, two small pickers seen from behind, bright dry autumn light
+N56|5|canes|G|two monks in dark robes walking away along a stone-paved road towards the distant land walls and domes of a great late Roman city by the sea, each leaning on a long hollow cane staff, seen from behind and far, cypress trees, hazy evening light
+N57|0|stirrup|G|close view of the flank of a saddled steppe horse standing in grass: a wooden saddle with felt cloth, a leather strap and a plain iron stirrup hanging free, the rider's felt boot just reaching for it, other horses blurred far behind, low cold light
+N58|0|glass|G|a small glass workshop in fifth-century north China: a domed clay furnace glowing, a worker seen from behind blowing a bubble of pale green glass on a long pipe, finished bowls and bottles of blue and green glass on a wooden shelf, dark interior, fire light
+N59|2|karez|G|a long straight line of round earth mounds with dark shaft openings running across a bare gravel desert from snow mountains towards a green oasis, seen from high above, a small channel of water coming out at the oasis edge, tiny figures at one shaft with a windlass, hard clear light
+N60|0|seeds|G|an open saddlebag on the ground beside a resting camel at a desert camp: small cloth pouches of seeds spilling a little, vine cuttings wrapped in wet cloth, a few dried fruits, a wooden bowl, the camel's legs and a bale behind, no people, first light
+# part 7 (N61-N70), the ten G rows added on 15 Dec before the recording; maps still to be added
+N61|2|ruin|G|a large mud-brick city of Central Asia after a sack: breached walls, roofless houses, a fallen gate, thin smoke rising from many places, an empty road leading in, crows, no people, a wide plain under a heavy grey sky
+N62|1|yam|G|a post station alone on the open Mongolian steppe: a few felt tents and a pole corral full of saddled horses, one rider galloping away along a worn track and another arriving far off, a stack of fodder, seen from a rise, huge sky, wind in the grass
+N63|6|silvertree|G|inside the court of a thirteenth-century palace on the steppe: a tall tree made of silver with silver leaves and fruit, four silver pipes curving down from it into four silver basins, at the top a small silver figure of an angel holding a trumpet, wooden pillars and felt hangings behind, a few courtiers seen from behind and far, dim golden light
+N64|0|tana|G|a small walled trading port at the marshy mouth of a wide river on a flat steppe coast in the fourteenth century: two Italian galleys at a wooden quay, bales and barrels, a line of ox wagons with high wheels forming up outside the gate, tiny figures seen from behind, reeds, pale morning haze
+N65|6|paris|G|a medieval city on a river island seen from the river bank in autumn 1287: a great Gothic cathedral with two square towers, a royal palace with pointed roofs, a wooden bridge with houses, small boats, in front one traveller in a long eastern robe seen from behind, soft grey light
+N66|0|graves|G|a grassy hillside cemetery in a mountain valley: dozens of small rounded river stones set in the ground, each with a simple cross cut into it and a few worn lines too faint to read, a large blue lake and snow mountains far behind, wild flowers, no people, quiet evening light
+N67|4|marmot|G|a high alpine meadow in the Tian Shan mountains: two marmots sitting upright at the mouths of their burrows among grass and stones, more burrow mounds scattered over the slope, snow peaks and spruce forest behind, nobody there, clear cold morning light
+N68|0|caffa|G|a walled trading city with towers on a rocky bay of the Black Sea seen from the hills in the fourteenth century: merchant galleys in the harbour, outside the land wall a large besieging camp of round tents and horse lines far away, nothing happening, heavy still air, dull light
+N69|0|messina|G|a few oared galleys with furled sails lying very still at the quay of a medieval Sicilian harbour town at dusk, the quay empty, shuttered houses, a church tower, mountains of the far shore across a strait, one lantern lit, no people
+N70|3|inn|G|an abandoned caravanserai on an empty desert track: a square mud-brick enclosure with a collapsed gate arch, sand drifted into the courtyard, a dry well, old camel bones, the track fading away to the horizon, no people, long evening shadows
+# part 8 (N71-N80), the ten G rows added on 15 Dec before the recording; maps still to be added
+N71|2|monsoon|G|a wooden sailing ship with sewn planks and one great square sail running before the wind on a dark green open sea under towering monsoon clouds, rain falling in the distance, seen from far and slightly above, no land, dramatic stormy light
+N72|0|papyrus|G|a torn brown sheet of ancient papyrus with columns of small faded ink writing too fine to read, held flat between two glass plates on a reading table in an old library, a magnifying glass and a pair of cotton gloves beside it, tall bookshelves in soft darkness behind, a desk lamp
+N73|1|sherds|G|an archaeological trench in sand at the ruins of an ancient port on a desert coast: a wooden tray with rows of broken pottery pieces, a brush and a small trowel, low stone wall remains, the blue sea and bare mountains behind, one archaeologist kneeling seen from behind and far, harsh noon light
+N74|1|arikamedu|G|low ruined walls of old flat bricks on the bank of a quiet tropical lagoon on the south-east coast of India, coconut palms and mango trees, a fishing canoe drawn up, broken pottery in the earth of the bank, no people, humid morning light
+N74|5|wharf|G|an excavation pit in wet dark earth among coconut palms in Kerala: an old brick platform with a row of thick wooden posts beside it, and next to it the long narrow remains of a dugout canoe in the mud, measuring poles and planks around the edge, two small figures seen from behind, grey monsoon light
+N75|1|takuapa|G|three large weathered stone statues of standing figures leaning together, held in the roots of a great tree in a tropical forest on a hill in southern Thailand, beside them an upright stone slab covered with worn lines too faint to read, ferns, shafts of green light, no people
+N76|1|wreck|G|underwater on a sandy seabed in clear tropical water: a low mound of hundreds of ceramic bowls stacked in tight rows and several large storage jars half buried, dark ship timbers under them, small fish, shafts of sunlight from above, a diver very small and far, blue-green light
+N77|3|fleet|G|a great fleet of medieval South Indian sailing ships with tall prows and square sails crossing the open ocean, seen from high above and far, dozens of ships in loose lines trailing white wakes, no flags readable, low sun, long shadows on the swell
+N78|0|quanzhou|G|a great medieval Chinese harbour seen from a hill: a wide river mouth crowded with Chinese junks with ribbed sails and Arab ships with lateen sails, long stone quays with warehouses, two tall stone pagodas above the tiled roofs of the city, small crowds far away, hazy golden afternoon
+N79|2|galle|G|a tall dark stone slab with a carved border standing in a quiet museum hall, its face divided into three blocks of fine worn inscription too faint to read, soft side light from a high window, polished floor, one visitor seen from behind and far
+# part 5 maps (N41-N50), added on 16 Dec
+N41|2|m_word|M|word
+N42|3|m_fangmatan|M|fangmatan
+N42|5|m_xuanquan|M|xuanquan
+N43|2|m_loulan|M|loulan
+N43|5|m_paperbag|M|paperbag
+N45|0|m_baghdad|M|baghdad
+N45|1|m_balkh5|M|balkh5
+N45|4|m_egypt5|M|egypt5
+N45|5|m_xativa|M|xativa
+N45|6|m_papersum|M|papersum
+N46|2|m_kashmir|M|kashmir
+N46|3|m_seapaper|M|seapaper
+N46|7|m_word2|M|word2
+N47|5|m_sambor|M|sambor
+N47|6|m_gwalior|M|gwalior
+N48|0|m_numeast|M|numeast
+N49|0|m_numwest|M|numwest
+N49|1|m_khwarazm|M|khwarazm
+N49|6|m_pisa|M|pisa
+N49|7|m_numsum|M|numsum
+N50|0|m_florence|M|florence
+N50|1|m_damascus|M|damascus
+N50|2|m_two5|M|two5
+# part 6 maps (N51-N60), added 16 Dec
+N51|2|m_fruit|M|fruit
+N52|2|m_seed|M|seed
+N52|6|m_nepal|M|nepal
+N53|3|m_peach|M|peach
+N53|5|m_cina|M|cina
+N54|3|m_sugar|M|sugar
+N54|5|m_sugar2|M|sugar2
+N55|5|m_cotton2|M|cotton2
+N55|6|m_cotton3|M|cotton3
+N56|1|m_khotan6|M|khotan6
+N56|4|m_serinda|M|serinda
+N57|2|m_stir1|M|stir1
+N57|3|m_stir1b|M|stir1b
+N57|5|m_stir2|M|stir2
+N58|4|m_glass2|M|glass2
+N59|3|m_karez|M|karez
+N60|3|m_six|M|six
+N60|7|m_mongol0|M|mongol0
+# part 7 maps (N61-N70), added 16 Dec
+N61|3|m_conquest|M|conquest
+N61|4|m_conquest2|M|conquest2
+N63|2|m_weavers|M|weavers
+N63|3|m_weavers2|M|weavers2
+N63|5|m_karakorum|M|karakorum
+N63|5|m_karakorum2|M|karakorum2
+N64|2|m_pego|M|pego
+N64|3|m_pego2|M|pego2
+N65|2|m_sauma|M|sauma
+N65|5|m_sauma2|M|sauma2
+N66|1|m_kj|M|kj
+N68|1|m_caffa|M|caffa
+N68|6|m_caffa2|M|caffa2
+N68|7|m_plaguesea|M|plaguesea
+N69|1|m_spread|M|spread
+N69|6|m_kj2|M|kj2
+N71|4|m_opensea|M|opensea
+N72|2|m_egy1|M|egy1
+N72|2|m_egy2|M|egy2
+N72|2|m_egy3|M|egy3
+N73|1|m_sherd1|M|sherd1
+N73|3|m_sherd2|M|sherd2
+N73|4|m_sherd3|M|sherd3
+N73|6|m_sherd4|M|sherd4
+N73|7|m_sherd5|M|sherd5
+N74|0|m_ports0|M|ports0
+N74|1|m_arika|M|arika
+N74|3|m_pattanam|M|pattanam
+N75|1|m_takuapa|M|takuapa
+N75|5|m_barus|M|barus
+N76|1|m_belitung|M|belitung
+N77|0|m_chola0|M|chola0
+N77|1|m_song|M|song
+N77|2|m_strait|M|strait
+N77|3|m_raid|M|raid
+N78|0|m_qz|M|qz
+N78|4|m_polo|M|polo
+N79|0|m_zheng|M|zheng
+N79|2|m_galle|M|galle
+N79|7|m_gama|M|gama

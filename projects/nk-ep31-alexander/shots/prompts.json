@@ -1,0 +1,1262 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "babylon_palace_on_euphrates_dusk",
+  "look": "P",
+  "file": "EP31_001_N01q00_babylon_palace_on_euphrates_dusk.jpg",
+  "prompt": "The royal palace of ancient Babylon at dusk: high walls of blue glazed brick and crenellated towers standing beside the wide slow Euphrates, date palms along the bank, a few small boats, warm lamplight in the upper windows. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 1,
+  "k": 0,
+  "name": "soldiers_filing_past_curtained_bed",
+  "look": "S",
+  "file": "EP31_002_N01q01_soldiers_filing_past_curtained_bed.jpg",
+  "prompt": "Inside a vast dim palace chamber with tall brick columns: a long single file of unarmed soldiers in plain tunics, seen from behind, walking slowly past a low bed with pale curtains at the far end of the room where a figure lies still under a sheet, indistinct in the lamplight. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 3,
+  "clip": "N01",
+  "q": 3,
+  "k": 0,
+  "name": "pike_column_marching_across_plain",
+  "look": "B",
+  "file": "EP31_003_N01q03_pike_column_marching_across_plain.jpg",
+  "prompt": "An endless column of infantry carrying very long pikes on their shoulders, marching away from the camera across a dry plain toward a distant range of snow mountains, pack animals beside them, dust rising. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 4,
+  "clip": "N02",
+  "q": 1,
+  "k": 0,
+  "name": "charred_papyrus_fragments_and_reed_pen",
+  "look": "X",
+  "file": "EP31_004_N02q01_charred_papyrus_fragments_and_reed_pen.jpg",
+  "prompt": "A few torn and charred fragments of old papyrus scroll, their surface blank and worn, lying beside a reed pen and an empty clay inkpot. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 5,
+  "clip": "N02",
+  "q": 2,
+  "k": 0,
+  "name": "five_old_books_on_stone_shelf",
+  "look": "X",
+  "file": "EP31_005_N02q02_five_old_books_on_stone_shelf.jpg",
+  "prompt": "Five thick old books bound in plain worn leather standing in a row on a stone shelf, a clay oil lamp burning beside them, the spines blank. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 6,
+  "clip": "N03",
+  "q": 0,
+  "k": 0,
+  "name": "macedonian_plain_horses_below_mountains",
+  "look": "P",
+  "file": "EP31_006_N03q00_macedonian_plain_horses_below_mountains.jpg",
+  "prompt": "A wide green plain below dark forested mountains with snow on the highest peak, a herd of horses grazing by a river, one herdsman far away, morning mist. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 7,
+  "clip": "N03",
+  "q": 2,
+  "k": 0,
+  "name": "recruits_drilling_with_long_pikes",
+  "look": "S",
+  "file": "EP31_007_N03q02_recruits_drilling_with_long_pikes.jpg",
+  "prompt": "A field outside a timber-walled town: rows of Macedonian soldiers of the fourth century BC in plain tunics, bronze helmets and small round shields, carrying very long pikes drilling, seen from behind, each man holding a pike more than five metres long in both hands, the pikes slanting forward together like a moving fence. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N03",
+  "q": 4,
+  "k": 0,
+  "name": "cavalry_wedge_charging_in_dust",
+  "look": "B",
+  "file": "EP31_008_N03q04_cavalry_wedge_charging_in_dust.jpg",
+  "prompt": "A wedge of horsemen in bronze helmets with long lances charging at full gallop across a dry field, seen from behind and to one side, dust thrown up by the hooves, a dense line of infantry far ahead. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N04",
+  "q": 0,
+  "k": 0,
+  "name": "pella_palace_courtyard_at_dawn",
+  "look": "P",
+  "file": "EP31_009_N04q00_pella_palace_courtyard_at_dawn.jpg",
+  "prompt": "The courtyard of a royal house in ancient Macedonia at dawn: a colonnade of plain stone columns around a floor of black and white river pebbles, a woman servant seen from behind carrying a wrapped newborn child toward an open door, swallows under the roof. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 10,
+  "clip": "N04",
+  "q": 4,
+  "k": 0,
+  "name": "boy_turning_black_horse_toward_sun",
+  "look": "S",
+  "file": "EP31_010_N04q04_boy_turning_black_horse_toward_sun.jpg",
+  "prompt": "A horse market in a dusty field: a boy of about twelve with tousled tawny hair in a short white tunic, seen only from behind, his face never visible holding the bridle of a tall black stallion and turning its head toward the low sun so that both their long shadows fall behind them, a group of men watching from far away. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N04",
+  "q": 1,
+  "k": 0,
+  "name": "great_temple_burning_at_night",
+  "look": "P",
+  "file": "EP31_011_N04q01_great_temple_burning_at_night.jpg",
+  "prompt": "A great marble temple with a forest of tall columns burning at night, flames in the roof timbers and sparks drifting over a harbour town, small figures with water jars far away. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 12,
+  "clip": "N05",
+  "q": 1,
+  "k": 0,
+  "name": "teacher_and_boys_in_shaded_grove",
+  "look": "S",
+  "file": "EP31_012_N05q01_teacher_and_boys_in_shaded_grove.jpg",
+  "prompt": "A shaded grove with stone benches beside a spring under a rock face: an older bearded teacher in a plain cloak, seen from behind, walking with three boys in short tunics, rolled scrolls left on a bench. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 13,
+  "clip": "N05",
+  "q": 1,
+  "k": 1,
+  "name": "scroll_case_and_dagger_under_pillow",
+  "look": "X",
+  "file": "EP31_013_N05q01_scroll_case_and_dagger_under_pillow.jpg",
+  "prompt": "A rolled papyrus scroll in a worn leather case and a short dagger with a bronze hilt lying half under a plain linen pillow on a narrow camp bed. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 14,
+  "clip": "N05",
+  "q": 5,
+  "k": 0,
+  "name": "stone_lion_monument_on_quiet_plain",
+  "look": "P",
+  "file": "EP31_014_N05q05_stone_lion_monument_on_quiet_plain.jpg",
+  "prompt": "A tall stone lion seated upright on a high stone pedestal beside dark cypress trees on a quiet plain with bare hills behind, evening light, nobody there. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 15,
+  "clip": "N06",
+  "q": 5,
+  "k": 0,
+  "name": "king_walking_alone_into_theatre",
+  "look": "S",
+  "file": "EP31_015_N06q05_king_walking_alone_into_theatre.jpg",
+  "prompt": "The stone entrance passage of an open-air theatre in ancient Macedonia on a bright morning: a broad, bearded Macedonian king in middle age in a dark cloak, seen only from behind or from far away, his face never visible, in a white cloak, walking alone out of the shadow of the passage into the sunlight, a crowd in white on the tiered seats far beyond, his guards standing well back behind him. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 16,
+  "clip": "N07",
+  "q": 0,
+  "k": 0,
+  "name": "empty_throne_room_with_single_chair",
+  "look": "P",
+  "file": "EP31_016_N07q00_empty_throne_room_with_single_chair.jpg",
+  "prompt": "A plain royal hall in ancient Macedonia with timber roof beams and painted plaster walls: a single high-backed wooden chair on a low stone platform, a dark red-purple cloak laid over its arm, morning light from a doorway, nobody in the room. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 17,
+  "clip": "N07",
+  "q": 3,
+  "k": 0,
+  "name": "philosopher_by_large_clay_jar_in_sun",
+  "look": "S",
+  "file": "EP31_017_N07q03_philosopher_by_large_clay_jar_in_sun.jpg",
+  "prompt": "A sunny street corner in an ancient Greek city: an old thin man in a ragged cloak lying on the ground in the sun beside a very large clay storage jar turned on its side, seen from behind; the long shadow of a standing young man in a cloak falls across him, the young man himself out of frame except for his sandalled feet. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 18,
+  "clip": "N08",
+  "q": 0,
+  "k": 0,
+  "name": "dugout_boats_crossing_wide_river_night",
+  "look": "B",
+  "file": "EP31_018_N08q00_dugout_boats_crossing_wide_river_night.jpg",
+  "prompt": "A very wide river at night under a half moon: dozens of rough dug-out log boats and rafts crowded with soldiers and long pikes crossing toward a dark reedy bank, seen from far away and from behind. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 19,
+  "clip": "N08",
+  "q": 3,
+  "k": 0,
+  "name": "ruined_city_walls_smoke_at_dawn",
+  "look": "P",
+  "file": "EP31_019_N08q03_ruined_city_walls_smoke_at_dawn.jpg",
+  "prompt": "The broken walls and gate of an ancient Greek city at dawn, thin smoke rising from the roofs behind them, an empty road leading to the gate, crows in the sky, nobody in sight. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 20,
+  "clip": "N08",
+  "q": 4,
+  "k": 0,
+  "name": "one_house_standing_among_ruins",
+  "look": "P",
+  "file": "EP31_020_N08q04_one_house_standing_among_ruins.jpg",
+  "prompt": "A single small stone house with a tiled roof and a fig tree by its door standing untouched in a street where every other building is a heap of fallen stone and charred beams, soft evening light, nobody there. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 21,
+  "clip": "N09",
+  "q": 1,
+  "k": 0,
+  "name": "persian_audience_hall_tall_columns",
+  "look": "P",
+  "file": "EP31_021_N09q01_persian_audience_hall_tall_columns.jpg",
+  "prompt": "A vast Persian royal audience hall of the Achaemenid age: a forest of very tall fluted stone columns with double-bull capitals, a broad stairway, tiny distant figures of courtiers in long robes far below, warm morning light, seen from far away. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 22,
+  "clip": "N09",
+  "q": 5,
+  "k": 0,
+  "name": "spear_planted_in_beach_before_ship",
+  "look": "S",
+  "file": "EP31_022_N09q05_spear_planted_in_beach_before_ship.jpg",
+  "prompt": "The high curved prow of an ancient Greek warship nosing onto an empty sandy beach, a single long spear standing upright planted in the wet sand ahead of it, a young Macedonian king in his twenties with tousled shoulder-length tawny hair, clean-shaven, in a white linen cuirass with a dark red-purple cloak, seen only from behind or as a small distant figure, his face never visible a small figure on the prow, more galleys behind on a calm strait at dawn. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 23,
+  "clip": "N09",
+  "q": 6,
+  "k": 0,
+  "name": "grassy_burial_mound_with_wreaths",
+  "look": "P",
+  "file": "EP31_023_N09q06_grassy_burial_mound_with_wreaths.jpg",
+  "prompt": "A round grassy burial mound on a windy plain near the sea, fresh wreaths of green leaves and flowers laid at its foot, the weathered remains of an old walled town on a low hill behind, tall dry grass, nobody close. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 24,
+  "clip": "N10",
+  "q": 0,
+  "k": 0,
+  "name": "cavalry_line_on_steep_river_bank",
+  "look": "B",
+  "file": "EP31_024_N10q00_cavalry_line_on_steep_river_bank.jpg",
+  "prompt": "A small fast river with a steep, crumbling far bank of clay; along the top of that bank a long line of Persian cavalry in bright trousers and soft caps waits with javelins, a block of infantry on rising ground far behind them, late afternoon light, seen from across the water. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 25,
+  "clip": "N10",
+  "q": 2,
+  "k": 0,
+  "name": "horsemen_fording_river_in_spray",
+  "look": "B",
+  "file": "EP31_025_N10q02_horsemen_fording_river_in_spray.jpg",
+  "prompt": "A wedge of Macedonian cavalry plunging across a shallow river in sheets of spray toward a steep bank, seen from behind and from a distance; the leading rider far ahead wears a helmet with two tall white plumes and a dark red-purple cloak, his face not visible. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 26,
+  "clip": "N10",
+  "q": 6,
+  "k": 0,
+  "name": "bronze_armour_laid_on_temple_steps",
+  "look": "P",
+  "file": "EP31_026_N10q06_bronze_armour_laid_on_temple_steps.jpg",
+  "prompt": "Rows of captured bronze shields, helmets and cuirasses laid out in neat lines on the marble steps of a Greek temple high on a rocky hill, morning sun on the metal, the columns of the temple rising behind, nobody close to the camera. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 27,
+  "clip": "N11",
+  "q": 4,
+  "k": 0,
+  "name": "war_galleys_drawn_up_on_beach",
+  "look": "P",
+  "file": "EP31_027_N11q04_war_galleys_drawn_up_on_beach.jpg",
+  "prompt": "A long row of wooden war galleys drawn up stern-first on a pebble beach, their oars stacked and sails furled, the crews tiny figures walking away inland along a coast road toward a walled harbour town, flat evening light. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 28,
+  "clip": "N11",
+  "q": 5,
+  "k": 0,
+  "name": "harbour_city_burning_at_night",
+  "look": "P",
+  "file": "EP31_028_N11q05_harbour_city_burning_at_night.jpg",
+  "prompt": "An ancient walled harbour city on a hillside burning at night, seen from far out on the dark water: orange fire along the walls and towers reflected in the bay, a few ships with dark sails leaving the harbour, stars above. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 29,
+  "clip": "N12",
+  "q": 1,
+  "k": 0,
+  "name": "ox_cart_with_great_knot_in_temple",
+  "look": "X",
+  "file": "EP31_029_N12q01_ox_cart_with_great_knot_in_temple.jpg",
+  "prompt": "An ancient wooden ox-cart standing alone in a dim stone temple hall, its yoke bound to the pole by a huge intricate knot of smooth bark rope with no visible ends, a shaft of dusty light from a high opening falling on the knot. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 30,
+  "clip": "N12",
+  "q": 5,
+  "k": 0,
+  "name": "bronze_cup_and_folded_letter",
+  "look": "X",
+  "file": "EP31_030_N12q05_bronze_cup_and_folded_letter.jpg",
+  "prompt": "A plain bronze drinking cup filled with a dark liquid and beside it a folded papyrus letter with a broken clay seal, lying on a rough wooden camp table, the canvas wall of a tent behind, a single oil lamp. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 31,
+  "clip": "N10",
+  "q": 4,
+  "k": 0,
+  "name": "split_plumed_helmet_on_river_mud",
+  "look": "X",
+  "file": "EP31_031_N10q04_split_plumed_helmet_on_river_mud.jpg",
+  "prompt": "A bronze cavalry helmet with two tall white plumes lying on trampled river mud, its crown split by a deep sword cut, a broken cavalry spear beside it, hoof prints full of water around it, low evening light, nobody in the picture. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 32,
+  "clip": "N10",
+  "q": 5,
+  "k": 0,
+  "name": "chained_prisoners_led_away_at_dusk",
+  "look": "S",
+  "file": "EP31_032_N10q05_chained_prisoners_led_away_at_dusk.jpg",
+  "prompt": "A long line of Greek mercenary soldiers stripped of their armour, their wrists in iron chains, walking away along a dusty road under mounted guards with long spears, seen from behind and from a distance at dusk, a river and a low ridge far behind, no faces visible. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 33,
+  "clip": "N11",
+  "q": 3,
+  "k": 0,
+  "name": "fleet_of_galleys_off_walled_harbour",
+  "look": "P",
+  "file": "EP31_033_N11q03_fleet_of_galleys_off_walled_harbour.jpg",
+  "prompt": "An ancient walled harbour city on a low headland seen from a hill, and out on the open sea beyond it a great fleet of several hundred oared war galleys riding at anchor in long lines, hazy morning light, small figures on the city walls, nobody close to the camera. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 34,
+  "clip": "N11",
+  "q": 6,
+  "k": 0,
+  "name": "old_queen_on_fortress_terrace",
+  "look": "S",
+  "file": "EP31_034_N11q06_old_queen_on_fortress_terrace.jpg",
+  "prompt": "An elderly noblewoman in a long dark robe and a pale veil standing on the stone terrace of a hill fortress above a rocky coast, seen from behind, looking down at a small column of soldiers climbing the road toward the gate, warm late light, her face not visible. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 35,
+  "clip": "N12",
+  "q": 4,
+  "k": 0,
+  "name": "cold_river_from_snowy_mountains",
+  "look": "P",
+  "file": "EP31_035_N12q04_cold_river_from_snowy_mountains.jpg",
+  "prompt": "A clear, fast, cold river running out of high snow-covered mountains across a hot dry plain and past the mud-brick walls of an ancient city, heat haze over the plain, tents of an army camp along the bank, a few distant figures at the water, midday summer light. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 36,
+  "clip": "N13",
+  "q": 0,
+  "k": 0,
+  "name": "great_persian_host_on_the_march",
+  "look": "B",
+  "file": "EP31_036_N13q00_great_persian_host_on_the_march.jpg",
+  "prompt": "An enormous Persian royal army on the march across a wide plain, seen from a hill far away: endless columns of infantry and cavalry in bright clothes, baggage wagons and covered carriages, and in the middle a tall gilded royal chariot under a parasol, dust rising to the horizon. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 37,
+  "clip": "N13",
+  "q": 2,
+  "k": 0,
+  "name": "narrow_coastal_plain_between_sea_and_mountains",
+  "look": "P",
+  "file": "EP31_037_N13q02_narrow_coastal_plain_between_sea_and_mountains.jpg",
+  "prompt": "A narrow strip of flat coastal plain only a few kilometres wide, squeezed between a calm grey sea on one side and steep wooded mountains on the other, a small river crossing it to the sea, cold clear November light, empty of people. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 38,
+  "clip": "N13",
+  "q": 4,
+  "k": 0,
+  "name": "empty_royal_chariot_abandoned_at_dusk",
+  "look": "X",
+  "file": "EP31_038_N13q04_empty_royal_chariot_abandoned_at_dusk.jpg",
+  "prompt": "An empty gilded Persian royal chariot standing abandoned on a trampled battlefield at dusk, its traces cut and horses gone, a great composite bow and a purple-and-white mantle left lying in it, broken spears on the ground around, nobody in the picture. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 39,
+  "clip": "N13",
+  "q": 5,
+  "k": 0,
+  "name": "veiled_women_in_royal_tent",
+  "look": "S",
+  "file": "EP31_039_N13q05_veiled_women_in_royal_tent.jpg",
+  "prompt": "The inside of a vast and rich Persian royal tent at night, lit by hanging bronze lamps, carpets and silver vessels: a small group of women in long robes and veils sitting close together on cushions with a small child among them, all seen from behind, a guard's shadow at the entrance. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 40,
+  "clip": "N14",
+  "q": 1,
+  "k": 0,
+  "name": "island_city_with_high_sea_walls",
+  "look": "P",
+  "file": "EP31_040_N14q01_island_city_with_high_sea_walls.jpg",
+  "prompt": "An ancient city built on a rocky island about a kilometre off a flat coast: very high stone walls rising straight out of the sea all round it, towers, crowded roofs and a temple above them, two harbours with war galleys, open water between island and shore, bright Mediterranean light. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 41,
+  "clip": "N14",
+  "q": 3,
+  "k": 0,
+  "name": "causeway_being_built_into_sea",
+  "look": "B",
+  "file": "EP31_041_N14q03_causeway_being_built_into_sea.jpg",
+  "prompt": "Thousands of soldiers and labourers building a broad stone-and-timber causeway from a flat shore out into the sea toward a distant walled island city: men carrying baskets of rubble and dragging cedar logs, piles driven into the shallows, seen from behind and from above. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 42,
+  "clip": "N14",
+  "q": 4,
+  "k": 0,
+  "name": "siege_towers_at_end_of_causeway",
+  "look": "B",
+  "file": "EP31_042_N14q04_siege_towers_at_end_of_causeway.jpg",
+  "prompt": "The far end of a long causeway in deep water close under the high walls of an island city: two very tall wooden siege towers hung with raw hides standing at its tip, screens of hide beside them, small enemy galleys rowing in from the side, arrows in the air as thin lines, seen from far behind. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 43,
+  "clip": "N14",
+  "q": 5,
+  "k": 0,
+  "name": "fire_ship_burning_against_towers",
+  "look": "B",
+  "file": "EP31_043_N14q05_fire_ship_burning_against_towers.jpg",
+  "prompt": "At dusk a broad old transport ship blazing from stem to stern, its bow lifted high, driven onto the end of a causeway where two tall wooden siege towers have caught fire, huge flames and black smoke over the water, the dark walls of an island city behind, tiny figures running back along the causeway. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 44,
+  "clip": "N15",
+  "q": 0,
+  "k": 0,
+  "name": "war_galleys_rowing_in_line_toward_island",
+  "look": "B",
+  "file": "EP31_044_N15q00_war_galleys_rowing_in_line_toward_island.jpg",
+  "prompt": "A great fleet of oared war galleys with bronze rams rowing in line abreast across a blue sea toward a walled island city, seen from behind and above, their oars all striking together, sails furled, morning light. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 45,
+  "clip": "N15",
+  "q": 1,
+  "k": 0,
+  "name": "ram_ships_under_the_sea_wall",
+  "look": "B",
+  "file": "EP31_045_N15q01_ram_ships_under_the_sea_wall.jpg",
+  "prompt": "Two war galleys lashed together side by side carrying a roofed battering ram on their decks, working against the base of a very high sea wall, other ships with tall boarding towers beside them, stones falling from the wall into the sea, seen from a distance across the water. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 46,
+  "clip": "N15",
+  "q": 3,
+  "k": 0,
+  "name": "breached_sea_wall_smoke_over_city",
+  "look": "P",
+  "file": "EP31_046_N15q03_breached_sea_wall_smoke_over_city.jpg",
+  "prompt": "A walled island city seen from the sea at evening: a wide breach broken in its southern sea wall, empty galleys moored against the rubble with boarding bridges down, thick smoke rising from the city behind the wall, no figures close enough to see. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 47,
+  "clip": "N15",
+  "q": 5,
+  "k": 0,
+  "name": "temple_courtyard_crowded_with_refugees",
+  "look": "S",
+  "file": "EP31_047_N15q05_temple_courtyard_crowded_with_refugees.jpg",
+  "prompt": "The columned courtyard of an ancient Phoenician temple crowded with frightened townspeople sitting and standing close together, women holding children, all seen from behind and from above, armed soldiers standing still at the gate without entering, smoke in the sky beyond the roof. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 48,
+  "clip": "N15",
+  "q": 7,
+  "k": 0,
+  "name": "sandy_isthmus_joining_headland_to_coast",
+  "look": "P",
+  "file": "EP31_048_N15q07_sandy_isthmus_joining_headland_to_coast.jpg",
+  "prompt": "A timeless view from high above a coast: a rocky headland with an old stone town on it, joined to the mainland by a broad neck of pale sand with beaches on both sides, blue sea north and south of the neck, soft afternoon light, no modern buildings, no ships. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 49,
+  "clip": "N16",
+  "q": 0,
+  "k": 0,
+  "name": "sealed_scroll_and_open_treasure_chest",
+  "look": "X",
+  "file": "EP31_049_N16q00_sealed_scroll_and_open_treasure_chest.jpg",
+  "prompt": "A rolled letter of fine parchment closed with a large royal seal of red wax, lying on a low table covered with a purple cloth, beside it an open chest filled with gold coins and a gold drinking cup, lamplight, nobody in the picture. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 50,
+  "clip": "N16",
+  "q": 5,
+  "k": 0,
+  "name": "hill_fortress_with_siege_mound",
+  "look": "B",
+  "file": "EP31_050_N16q05_hill_fortress_with_siege_mound.jpg",
+  "prompt": "A fortified city on a high mound at the edge of a sandy desert, and against its wall a huge ramp of heaped earth being raised by thousands of small figures, siege engines waiting at its foot, heat haze, seen from far away. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 51,
+  "clip": "N16",
+  "q": 6,
+  "k": 0,
+  "name": "shield_pierced_by_heavy_bolt",
+  "look": "X",
+  "file": "EP31_051_N16q06_shield_pierced_by_heavy_bolt.jpg",
+  "prompt": "A round bronze-faced shield lying on sand, pierced right through by a thick heavy catapult bolt, a dented bronze cuirass beside it, long evening shadows, nobody in the picture. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 52,
+  "clip": "N17",
+  "q": 0,
+  "k": 0,
+  "name": "crowd_welcoming_army_at_desert_fortress",
+  "look": "S",
+  "file": "EP31_052_N17q00_crowd_welcoming_army_at_desert_fortress.jpg",
+  "prompt": "The mud-brick gate of an Egyptian frontier fortress at the edge of the desert near the sea: a crowd of townspeople in white linen standing along the road with palm branches, a column of soldiers with long pikes arriving in the distance, everyone seen from behind, bright hard light. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 53,
+  "clip": "N17",
+  "q": 2,
+  "k": 0,
+  "name": "memphis_temples_and_palms_on_nile",
+  "look": "P",
+  "file": "EP31_053_N17q02_memphis_temples_and_palms_on_nile.jpg",
+  "prompt": "The ancient Egyptian capital Memphis beside the Nile: great temple pylons with tall flagpoles, colossal seated statues, white walls, date palms, boats with tall sails on the wide river, golden morning light, small figures only. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 54,
+  "clip": "N17",
+  "q": 3,
+  "k": 0,
+  "name": "sacred_bull_in_temple_court",
+  "look": "S",
+  "file": "EP31_054_N17q03_sacred_bull_in_temple_court.jpg",
+  "prompt": "A great black bull with a white mark on its forehead and a gold disc between its horns standing calmly in the sunlit courtyard of an Egyptian temple, priests with shaved heads in white linen beside it seen from behind, incense smoke, painted columns. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 55,
+  "clip": "N17",
+  "q": 4,
+  "k": 0,
+  "name": "carved_relief_of_pharaoh_offering",
+  "look": "X",
+  "file": "EP31_055_N17q04_carved_relief_of_pharaoh_offering.jpg",
+  "prompt": "A sunlit wall of an Egyptian temple carved in sunk relief: a king in the tall double crown and royal kilt, shown in the stiff sideways Egyptian manner, holding out offering jars to a seated god, the stone worn and sand-coloured, no readable signs. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 56,
+  "clip": "N18",
+  "q": 0,
+  "k": 0,
+  "name": "narrow_land_between_sea_and_lake",
+  "look": "P",
+  "file": "EP31_056_N18q00_narrow_land_between_sea_and_lake.jpg",
+  "prompt": "An empty strip of low sandy land with scrub and a few fishermen's huts, lying between the blue open sea on one side and a wide still lake on the other, a small rocky island just offshore, seabirds, clear winter light, nobody close. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 57,
+  "clip": "N18",
+  "q": 1,
+  "k": 0,
+  "name": "birds_eating_flour_lines_on_ground",
+  "look": "S",
+  "file": "EP31_057_N18q01_birds_eating_flour_lines_on_ground.jpg",
+  "prompt": "Bare sandy ground marked out with long straight lines of white flour laid in a grid like the streets of a future city, and great flocks of birds from the lake settling on the lines to eat, a few surveyors with rods and soldiers standing far off seen from behind. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 58,
+  "clip": "N18",
+  "q": 3,
+  "k": 0,
+  "name": "caravan_crossing_dunes_to_oasis",
+  "look": "P",
+  "file": "EP31_058_N18q03_caravan_crossing_dunes_to_oasis.jpg",
+  "prompt": "A small column of riders on camels and horses crossing an immense empty desert of dunes and bare rock, and far ahead a green oasis of palm groves with a mud-brick temple on a rocky hill above it, two ravens in the sky, late light. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 59,
+  "clip": "N18",
+  "q": 4,
+  "k": 0,
+  "name": "dark_doorway_of_oracle_temple",
+  "look": "S",
+  "file": "EP31_059_N18q04_dark_doorway_of_oracle_temple.jpg",
+  "prompt": "The inner doorway of a small ancient mud-brick and stone oracle temple on a hill in a desert oasis: a single figure in a plain cloak seen from behind stepping from blinding sunlight into the dark doorway, priests in white waiting outside, palm tops below. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 60,
+  "clip": "N19",
+  "q": 0,
+  "k": 0,
+  "name": "army_gathering_on_great_plain",
+  "look": "B",
+  "file": "EP31_060_N19q00_army_gathering_on_great_plain.jpg",
+  "prompt": "A vast army gathering on an open plain under a huge sky: horsemen of the steppe in trousers and caps, archers, infantry with wicker shields, camels and wagons, rows of tents to the horizon, seen from a low hill far away, dust in the afternoon light. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 61,
+  "clip": "N19",
+  "q": 1,
+  "k": 0,
+  "name": "pontoon_bridge_across_wide_river",
+  "look": "B",
+  "file": "EP31_061_N19q01_pontoon_bridge_across_wide_river.jpg",
+  "prompt": "An army crossing a broad brown river on two long bridges of boats lashed side by side, infantry with long pikes and cavalry leading their horses, the far bank empty and flat, seen from high on the near bank. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 62,
+  "clip": "N19",
+  "q": 3,
+  "k": 0,
+  "name": "eclipsed_red_moon_over_army_camp",
+  "look": "P",
+  "file": "EP31_062_N19q03_eclipsed_red_moon_over_army_camp.jpg",
+  "prompt": "A deep red eclipsed moon hanging in a black sky full of stars over a silent army camp of tents and dying fires beside a river, tiny figures of soldiers standing and looking up, no faces visible. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 63,
+  "clip": "N19",
+  "q": 6,
+  "k": 0,
+  "name": "plain_covered_with_campfires_at_night",
+  "look": "P",
+  "file": "EP31_063_N19q06_plain_covered_with_campfires_at_night.jpg",
+  "prompt": "A wide dark plain at night covered to the horizon with thousands of small campfires of an enormous army, seen from a ridge where a few cloaked officers stand in silhouette looking down, cold stars above. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 64,
+  "clip": "N20",
+  "q": 1,
+  "k": 0,
+  "name": "scythed_chariots_and_elephants_in_line",
+  "look": "B",
+  "file": "EP31_064_N20q01_scythed_chariots_and_elephants_in_line.jpg",
+  "prompt": "A line of Persian war chariots with long curved blades fixed to their wheels and yokes, four horses each, standing ready on levelled ground, and behind them a few war elephants with drivers, dust and banners, seen from far in front and slightly above. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 65,
+  "clip": "N20",
+  "q": 4,
+  "k": 0,
+  "name": "cavalry_wedge_charging_into_gap",
+  "look": "B",
+  "file": "EP31_065_N20q04_cavalry_wedge_charging_into_gap.jpg",
+  "prompt": "A great wedge of cavalry charging across a dusty plain into a gap in a long enemy line, seen from high behind them, the point of the wedge far ahead in thick dust, long lances levelled, the rest of the battle only shapes in the haze. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 66,
+  "clip": "N20",
+  "q": 6,
+  "k": 0,
+  "name": "royal_chariot_fleeing_in_dust",
+  "look": "B",
+  "file": "EP31_066_N20q06_royal_chariot_fleeing_in_dust.jpg",
+  "prompt": "A tall royal chariot driven away at full speed across a plain in a storm of dust, seen from far behind, scattered horsemen around it, abandoned shields and standards on the ground in the foreground, evening sun low and red through the dust. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 67,
+  "clip": "N21",
+  "q": 1,
+  "k": 0,
+  "name": "babylon_blue_gate_road_strewn_with_flowers",
+  "look": "P",
+  "file": "EP31_067_N21q01_babylon_blue_gate_road_strewn_with_flowers.jpg",
+  "prompt": "The great gate of ancient Babylon, faced with deep blue glazed brick and rows of golden bulls and dragons in relief, its doors standing open; the straight processional road in front of it strewn with flowers and lined with small smoking silver incense altars, townspeople in long robes waiting far off along the walls, the head of a column of soldiers with long pikes approaching, seen from behind. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 68,
+  "clip": "N21",
+  "q": 5,
+  "k": 0,
+  "name": "silver_ingots_stacked_in_palace_vault",
+  "look": "X",
+  "file": "EP31_068_N21q05_silver_ingots_stacked_in_palace_vault.jpg",
+  "prompt": "A dim stone treasury vault with brick arches: neat stacks of dull silver ingots and rows of sealed clay jars reaching back into the dark, one torch on the wall. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 69,
+  "clip": "N22",
+  "q": 0,
+  "k": 0,
+  "name": "narrow_snowy_mountain_pass_between_cliffs",
+  "look": "P",
+  "file": "EP31_069_N22q00_narrow_snowy_mountain_pass_between_cliffs.jpg",
+  "prompt": "A narrow mountain pass in winter between two sheer walls of grey rock, deep snow on the ledges, a rough wall of piled stones closing the pass far ahead, low cloud, a small column of soldiers at the entrance, seen from behind and far away. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 70,
+  "clip": "N22",
+  "q": 5,
+  "k": 0,
+  "name": "persepolis_palace_burning_at_night",
+  "look": "P",
+  "file": "EP31_070_N22q05_persepolis_palace_burning_at_night.jpg",
+  "prompt": "A great Persian palace on a high stone terrace burning at night, seen from far out on the plain: flames and sparks rising from cedar roofs between very tall stone columns, the broad double stairway lit orange, tiny dark figures on the terrace, mountains behind. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 71,
+  "clip": "N23",
+  "q": 3,
+  "k": 0,
+  "name": "riders_galloping_across_desert_at_night",
+  "look": "B",
+  "file": "EP31_071_N23q03_riders_galloping_across_desert_at_night.jpg",
+  "prompt": "A small band of horsemen riding hard across a waterless stony desert at night under a bright moon, seen from behind and from far away, a long trail of pale dust, bare hills on the horizon. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 72,
+  "clip": "N23",
+  "q": 4,
+  "k": 0,
+  "name": "covered_wagon_abandoned_in_desert_dawn",
+  "look": "S",
+  "file": "EP31_072_N23q04_covered_wagon_abandoned_in_desert_dawn.jpg",
+  "prompt": "A plain covered ox-wagon with a hide roof standing alone beside a dry track in a stony desert at dawn, two oxen still in the yoke, and one soldier in a bronze helmet walking toward it from the camera's side carrying his helmet full of water, seen from behind. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 73,
+  "clip": "N24",
+  "q": 2,
+  "k": 0,
+  "name": "white_headband_beside_plain_helmet",
+  "look": "X",
+  "file": "EP31_073_N24q02_white_headband_beside_plain_helmet.jpg",
+  "prompt": "A long band of white and purple cloth laid beside a plain, dented bronze soldier's helmet and a worn wide-brimmed felt hat, on a camp chest. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 74,
+  "clip": "N24",
+  "q": 6,
+  "k": 0,
+  "name": "camel_riders_crossing_desert_at_speed",
+  "look": "B",
+  "file": "EP31_074_N24q06_camel_riders_crossing_desert_at_speed.jpg",
+  "prompt": "Three riders in desert robes on tall fast camels crossing an immense empty desert of gravel and dunes at a run, seen from far away and from behind, long evening shadows. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 75,
+  "clip": "N25",
+  "q": 1,
+  "k": 0,
+  "name": "army_column_climbing_snow_pass",
+  "look": "B",
+  "file": "EP31_075_N25q01_army_column_climbing_snow_pass.jpg",
+  "prompt": "A long thin column of soldiers and pack mules climbing through deep snow toward a high pass between enormous white peaks, wrapped in cloaks, seen from behind and far below, wind blowing snow off the ridge. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 76,
+  "clip": "N25",
+  "q": 4,
+  "k": 0,
+  "name": "soldiers_crossing_river_on_skin_floats",
+  "look": "B",
+  "file": "EP31_076_N25q04_soldiers_crossing_river_on_skin_floats.jpg",
+  "prompt": "A very wide brown river in a flat desert land, and hundreds of soldiers crossing it lying on bulging floats made of stitched leather tent hides, holding their weapons clear of the water, seen from the bank behind them, the far shore a low line. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 77,
+  "clip": "N26",
+  "q": 1,
+  "k": 0,
+  "name": "new_walled_town_on_river_steppe",
+  "look": "P",
+  "file": "EP31_077_N26q01_new_walled_town_on_river_steppe.jpg",
+  "prompt": "A new town of mud-brick walls and half-built towers rising beside a broad cold river at the edge of an endless grass steppe, wooden scaffolding, small figures of soldiers carrying bricks, far away, a huge pale sky. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 78,
+  "clip": "N26",
+  "q": 4,
+  "k": 0,
+  "name": "horse_archers_circling_on_steppe",
+  "look": "B",
+  "file": "EP31_078_N26q04_horse_archers_circling_on_steppe.jpg",
+  "prompt": "A ring of nomad horse archers in pointed caps galloping in a wide circle around a tight crowd of foot soldiers trapped on a small island in a shallow river, seen from high and far away, dust and arrows only as thin lines in the air. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 79,
+  "clip": "N27",
+  "q": 0,
+  "k": 0,
+  "name": "empty_steppe_riders_vanishing_in_dust",
+  "look": "P",
+  "file": "EP31_079_N27q00_empty_steppe_riders_vanishing_in_dust.jpg",
+  "prompt": "An immense empty grass steppe under a heavy sky, a burnt-out village of mud walls in the middle distance, and on the far horizon a few riders disappearing into their own dust. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 80,
+  "clip": "N27",
+  "q": 7,
+  "k": 0,
+  "name": "banquet_hall_at_night_with_couches",
+  "look": "S",
+  "file": "EP31_080_N27q07_banquet_hall_at_night_with_couches.jpg",
+  "prompt": "A long hall in an eastern palace at night set for a feast: low couches with cushions along both walls, small tables with wine cups and bowls of fruit, torches in iron stands, men in tunics and cloaks reclining and talking, all seen from the far end of the room and from behind. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 81,
+  "clip": "N28",
+  "q": 4,
+  "k": 0,
+  "name": "apple_and_overturned_cup_on_low_table",
+  "look": "X",
+  "file": "EP31_081_N28q04_apple_and_overturned_cup_on_low_table.jpg",
+  "prompt": "A low banquet table after a quarrel: an overturned bronze wine cup and spilled dark wine, a single apple rolled to the edge, a crushed wreath of leaves, and the shaft of a spear leaning in the shadow behind. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 82,
+  "clip": "N28",
+  "q": 6,
+  "k": 0,
+  "name": "closed_royal_tent_guards_waiting_at_dawn",
+  "look": "S",
+  "file": "EP31_082_N28q06_closed_royal_tent_guards_waiting_at_dawn.jpg",
+  "prompt": "A large closed tent of heavy cloth in a camp at cold dawn, its door flaps tied shut, two guards with spears standing outside with their backs to the camera and a group of officers waiting at a distance, smoke from dead fires. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 83,
+  "clip": "N29",
+  "q": 0,
+  "k": 0,
+  "name": "sheer_rock_fortress_in_snow",
+  "look": "P",
+  "file": "EP31_083_N29q00_sheer_rock_fortress_in_snow.jpg",
+  "prompt": "A colossal isolated mountain of sheer rock rising out of deep snow, a small fortified village with a wall on its flat summit, tiny tents of an army camp in the snow at its foot, pale winter light. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 84,
+  "clip": "N29",
+  "q": 3,
+  "k": 0,
+  "name": "climbers_on_ice_cliff_at_night_with_ropes",
+  "look": "B",
+  "file": "EP31_084_N29q03_climbers_on_ice_cliff_at_night_with_ropes.jpg",
+  "prompt": "A sheer cliff of rock and ice at night under the moon, and a scattered line of tiny climbers hauling themselves up it on ropes fixed to iron pegs, seen from far away across the valley, snow below. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 85,
+  "clip": "N29",
+  "q": 6,
+  "k": 0,
+  "name": "veiled_bride_and_groom_sharing_bread",
+  "look": "S",
+  "file": "EP31_085_N29q06_veiled_bride_and_groom_sharing_bread.jpg",
+  "prompt": "A wedding in a mountain fortress hall: a young bride in a long embroidered dress and a veil that hides her face, and a groom, a young Macedonian king in his twenties with tousled shoulder-length tawny hair, clean-shaven, in a white linen cuirass with a dark red-purple cloak, seen only from behind or as a small distant figure, his face never visible, both seen from behind, standing before a small table with a single loaf of bread cut in two, guests in the shadows. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 86,
+  "clip": "N30",
+  "q": 1,
+  "k": 0,
+  "name": "gold_cup_passed_between_hands",
+  "look": "X",
+  "file": "EP31_086_N30q01_gold_cup_passed_between_hands.jpg",
+  "prompt": "A shallow gold drinking cup being passed from one man's hands to another's above a banquet couch, only the hands and forearms in the picture, torchlight on the gold. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 87,
+  "clip": "N30",
+  "q": 6,
+  "k": 0,
+  "name": "blank_scrolls_and_iron_chain_in_tent",
+  "look": "X",
+  "file": "EP31_087_N30q06_blank_scrolls_and_iron_chain_in_tent.jpg",
+  "prompt": "A writer's place in an army tent: a small folding table with rolled papyrus scrolls, a reed pen and an inkpot, the top sheet blank, and on the ground beside the empty stool a length of iron chain. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 88,
+  "clip": "N31",
+  "q": 0,
+  "k": 0,
+  "name": "baggage_wagons_burning_in_mountain_camp",
+  "look": "B",
+  "file": "EP31_088_N31q00_baggage_wagons_burning_in_mountain_camp.jpg",
+  "prompt": "An army camp in a high mountain valley at night: a long row of loaded baggage wagons burning, lines of soldiers standing well back and watching, seen from behind and from far away, snow peaks faint in the dark. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 89,
+  "clip": "N31",
+  "q": 3,
+  "k": 0,
+  "name": "walled_hill_town_in_green_mountain_valley",
+  "look": "P",
+  "file": "EP31_089_N31q03_walled_hill_town_in_green_mountain_valley.jpg",
+  "prompt": "A fortified town with walls of stone and mud brick and square towers on a rise in a green mountain valley, a fast river below it, terraced fields, the tents of a besieging army on the slope opposite, clear morning light. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 90,
+  "clip": "N32",
+  "q": 0,
+  "k": 0,
+  "name": "bridge_of_boats_across_wide_river",
+  "look": "B",
+  "file": "EP31_090_N32q00_bridge_of_boats_across_wide_river.jpg",
+  "prompt": "A very wide brown river crossed by a bridge of wooden boats lashed side by side with planks laid across them, a long column of infantry with long pikes and horses crossing it, seen from a hill far away, a hazy plain beyond. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 91,
+  "clip": "N32",
+  "q": 2,
+  "k": 0,
+  "name": "ascetics_seated_under_banyan_tree",
+  "look": "S",
+  "file": "EP31_091_N32q02_ascetics_seated_under_banyan_tree.jpg",
+  "prompt": "Outside an ancient Indian city of brick houses: a group of thin old ascetics with long grey hair and beards, each with a plain cloth round the waist, sitting on the bare ground under a huge banyan tree, seen from behind, the long shadows of standing soldiers falling across the dust in front of them. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 92,
+  "clip": "N33",
+  "q": 0,
+  "k": 0,
+  "name": "war_elephants_lined_on_far_river_bank",
+  "look": "B",
+  "file": "EP31_092_N33q00_war_elephants_lined_on_far_river_bank.jpg",
+  "prompt": "A wide river in flood, brown and fast under heavy grey monsoon clouds; along the far bank a line of war elephants with riders stands at intervals in front of a great army with standards, seen from the near bank across the water. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 93,
+  "clip": "N33",
+  "q": 3,
+  "k": 0,
+  "name": "boats_crossing_river_in_night_storm",
+  "look": "B",
+  "file": "EP31_093_N33q03_boats_crossing_river_in_night_storm.jpg",
+  "prompt": "A stormy night on a wide river: lightning lights up dozens of boats and rafts full of soldiers and horses crossing beside a thickly wooded island, rain driving across the water, seen from far away. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 94,
+  "clip": "N34",
+  "q": 0,
+  "k": 0,
+  "name": "elephants_spaced_before_infantry_line",
+  "look": "B",
+  "file": "EP31_094_N34q00_elephants_spaced_before_infantry_line.jpg",
+  "prompt": "An Indian army drawn up for battle on a wet plain: war elephants standing at even intervals along the front like the towers of a wall, dense infantry with long bows behind and between them, chariots and horsemen on the wings, seen from far away under rain clouds. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 95,
+  "clip": "N34",
+  "q": 6,
+  "k": 0,
+  "name": "old_black_horse_by_river_at_sunset",
+  "look": "S",
+  "file": "EP31_095_N34q06_old_black_horse_by_river_at_sunset.jpg",
+  "prompt": "An old black warhorse with a white mark on its forehead standing alone and unsaddled on a grassy river bank at sunset, its head low, a folded saddle cloth and a bridle on the ground beside it, army tents far behind, nobody close. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 96,
+  "clip": "N35",
+  "q": 0,
+  "k": 0,
+  "name": "army_marching_through_monsoon_mud",
+  "look": "B",
+  "file": "EP31_096_N35q00_army_marching_through_monsoon_mud.jpg",
+  "prompt": "A long column of tired soldiers and pack animals marching through deep mud and sheets of monsoon rain beside a swollen river, cloaks pulled over their heads, seen from behind, dark green country under low cloud. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 97,
+  "clip": "N35",
+  "q": 5,
+  "k": 0,
+  "name": "twelve_stone_altars_on_river_bank",
+  "look": "P",
+  "file": "EP31_097_N35q05_twelve_stone_altars_on_river_bank.jpg",
+  "prompt": "Twelve very tall square altars of dressed stone standing in a row on a flat river bank, smoke rising from the nearest one, a wide river and an endless plain beyond under a clearing sky, a few tiny figures at their feet. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 98,
+  "clip": "N36",
+  "q": 0,
+  "k": 0,
+  "name": "river_fleet_sailing_downstream",
+  "look": "B",
+  "file": "EP31_098_N36q00_river_fleet_sailing_downstream.jpg",
+  "prompt": "Hundreds of river boats of every size, some with horses aboard, moving in long lines down a broad calm river between flat green banks, columns of soldiers marching along both banks, seen from a height in clear morning light. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 99,
+  "clip": "N36",
+  "q": 2,
+  "k": 0,
+  "name": "lone_figure_on_top_of_fortress_wall",
+  "look": "S",
+  "file": "EP31_099_N36q02_lone_figure_on_top_of_fortress_wall.jpg",
+  "prompt": "The high mud-brick wall of an Indian fortress town seen from outside and far below: a broken scaling ladder at its foot, and on top of the wall a single small figure in bright armour with a round shield, standing alone against the sky, seen from behind. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 100,
+  "clip": "N37",
+  "q": 0,
+  "k": 0,
+  "name": "ships_stranded_on_tidal_mudflats",
+  "look": "P",
+  "file": "EP31_100_N37q00_ships_stranded_on_tidal_mudflats.jpg",
+  "prompt": "The mouth of a great river where it meets the open ocean: several oared ships lying stranded and tilted on wide wet mudflats at low tide, the sea far out, small figures of sailors standing beside the hulls, grey morning light. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 101,
+  "clip": "N37",
+  "q": 3,
+  "k": 0,
+  "name": "army_column_in_endless_sand_dunes",
+  "look": "B",
+  "file": "EP31_101_N37q03_army_column_in_endless_sand_dunes.jpg",
+  "prompt": "A thin straggling column of exhausted soldiers and a few pack animals crossing endless high sand dunes under a white sun, cloaks over their heads, seen from behind and from far away, heat haze, no water anywhere. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 102,
+  "clip": "N37",
+  "q": 4,
+  "k": 0,
+  "name": "helmet_of_water_poured_on_sand",
+  "look": "X",
+  "file": "EP31_102_N37q04_helmet_of_water_poured_on_sand.jpg",
+  "prompt": "A plain bronze helmet held upside down in two hands, the last of the water in it being poured out onto dry desert sand, only the hands and forearms in the picture, hard sunlight. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 103,
+  "clip": "N38",
+  "q": 1,
+  "k": 0,
+  "name": "stone_tomb_on_stepped_base_on_plain",
+  "look": "P",
+  "file": "EP31_103_N38q01_stone_tomb_on_stepped_base_on_plain.jpg",
+  "prompt": "A small plain tomb of pale stone with a gabled roof standing on a base of six great steps, alone on a wide empty plain ringed by bare hills, a few trees beside it, late light, nobody there. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 104,
+  "clip": "N38",
+  "q": 2,
+  "k": 0,
+  "name": "great_wedding_tent_rows_of_couples",
+  "look": "S",
+  "file": "EP31_104_N38q02_great_wedding_tent_rows_of_couples.jpg",
+  "prompt": "Inside an enormous royal pavilion hung with rich cloth on gilded posts: a long row of couples seen from behind, bridegrooms in cloaks and brides in long veils, seated side by side on couches before low tables, hundreds of lamps, guests in the shadows. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 105,
+  "clip": "N39",
+  "q": 0,
+  "k": 0,
+  "name": "king_on_platform_before_angry_army",
+  "look": "B",
+  "file": "EP31_105_N39q00_king_on_platform_before_angry_army.jpg",
+  "prompt": "A great crowd of veteran soldiers on a river plain, many with raised fists, seen from behind; far in front of them a single small figure, a young Macedonian king in his twenties with tousled shoulder-length tawny hair, clean-shaven, in a white linen cuirass with a dark red-purple cloak, seen only from behind or as a small distant figure, his face never visible, stands on a wooden platform with a few officers, a wide river and date palms beyond, hard summer light. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 106,
+  "clip": "N39",
+  "q": 5,
+  "k": 0,
+  "name": "great_banquet_circles_one_large_bowl",
+  "look": "S",
+  "file": "EP31_106_N39q05_great_banquet_circles_one_large_bowl.jpg",
+  "prompt": "An open-air feast at dusk seen from a height: thousands of men sitting in wide rings on the ground around a central table with one very large silver mixing bowl, men in short cloaks in the inner ring and men in long Persian robes around them, torches, nobody near the camera. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 107,
+  "clip": "N40",
+  "q": 0,
+  "k": 0,
+  "name": "hill_city_with_ringed_walls_in_autumn",
+  "look": "P",
+  "file": "EP31_107_N40q00_hill_city_with_ringed_walls_in_autumn.jpg",
+  "prompt": "An ancient royal city on a hill below a snow-topped mountain, its walls rising in several rings one inside another, golden autumn trees on the plain, a stadium with a crowd below the walls, clear cold light, seen from far away. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 108,
+  "clip": "N40",
+  "q": 5,
+  "k": 0,
+  "name": "towering_funeral_pyre_many_storeys",
+  "look": "P",
+  "file": "EP31_108_N40q05_towering_funeral_pyre_many_storeys.jpg",
+  "prompt": "A gigantic square funeral pyre of timber built in many receding storeys beside the brick walls of Babylon, each storey hung with gilded ornaments and coloured cloth, tiny workmen on scaffolding, the pyre not yet lit, evening sky. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 109,
+  "clip": "N41",
+  "q": 0,
+  "k": 0,
+  "name": "robed_priests_stopping_riders_outside_city",
+  "look": "S",
+  "file": "EP31_109_N41q00_robed_priests_stopping_riders_outside_city.jpg",
+  "prompt": "A dusty road outside the high brick walls of ancient Babylon: a small group of old priests in long fringed robes and tall caps standing in the road with raised hands, seen from behind, before a halted column of horsemen whose leader is only a small figure in a red-purple cloak, palms and a canal beside the road, the sun low behind the city. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 110,
+  "clip": "N41",
+  "q": 3,
+  "k": 0,
+  "name": "great_harbour_basin_being_dug_by_river",
+  "look": "P",
+  "file": "EP31_110_N41q03_great_harbour_basin_being_dug_by_river.jpg",
+  "prompt": "A huge rectangular harbour basin being dug beside the Euphrates below the walls of Babylon: thousands of tiny workmen with baskets on earth ramps, new war galleys on timber slipways along the edge, stacks of cedar logs, hazy spring light, seen from a height. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 111,
+  "clip": "N41",
+  "q": 5,
+  "k": 0,
+  "name": "wine_cups_and_lamps_after_night_feast",
+  "look": "X",
+  "file": "EP31_111_N41q05_wine_cups_and_lamps_after_night_feast.jpg",
+  "prompt": "A low table after a long night of drinking: a very large two-handled silver drinking cup lying on its side, smaller cups, a spilled wine jug, wilted garlands of flowers and two guttering oil lamps, grey dawn light entering from one side. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 112,
+  "clip": "N42",
+  "q": 1,
+  "k": 0,
+  "name": "camp_bed_beside_pool_in_bath_house",
+  "look": "P",
+  "file": "EP31_112_N42q01_camp_bed_beside_pool_in_bath_house.jpg",
+  "prompt": "A bathing room in a Babylonian palace: a stone pool of still water under a vaulted brick ceiling, steam in the air, and beside the pool a low camp bed with rumpled linen sheets and a cloak thrown over it, one lamp burning, nobody in the room. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 113,
+  "clip": "N42",
+  "q": 3,
+  "k": 0,
+  "name": "sick_man_carried_on_litter_to_altar",
+  "look": "S",
+  "file": "EP31_113_N42q03_sick_man_carried_on_litter_to_altar.jpg",
+  "prompt": "A palace garden by a river at early morning: four servants seen from behind carrying a low couch on poles on which a figure lies wrapped in a cloak, indistinct, toward a small stone altar where a thin smoke rises, palm trees and a brick wall behind. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 114,
+  "clip": "N42",
+  "q": 5,
+  "k": 0,
+  "name": "officers_sleeping_on_temple_floor_at_night",
+  "look": "S",
+  "file": "EP31_114_N42q05_officers_sleeping_on_temple_floor_at_night.jpg",
+  "prompt": "The dark inner hall of a Babylonian temple at night: seven men wrapped in cloaks lying asleep on the stone floor before a curtained shrine, their helmets and swords laid beside them, one small lamp, moonlight from a high opening, no face visible. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 115,
+  "clip": "N43",
+  "q": 0,
+  "k": 0,
+  "name": "astronomer_priest_on_temple_roof_under_clouds",
+  "look": "S",
+  "file": "EP31_115_N43q00_astronomer_priest_on_temple_roof_under_clouds.jpg",
+  "prompt": "The flat roof of a high temple tower in Babylon at dusk: an astronomer priest in a long robe, seen from behind, sitting with a small blank tablet of wet clay on his knee and a reed stylus in his hand, looking up at a sky completely covered by low cloud, the city and river far below. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 116,
+  "clip": "N43",
+  "q": 5,
+  "k": 0,
+  "name": "veiled_old_woman_seated_in_dark_room",
+  "look": "S",
+  "file": "EP31_116_N43q05_veiled_old_woman_seated_in_dark_room.jpg",
+  "prompt": "A dim room in a Persian palace: an old woman in dark robes, a veil drawn completely over her head, sitting turned away on a low couch, an untouched tray of food and a cup on the floor beside her, a thin line of daylight from a shuttered window, seen from behind. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 117,
+  "clip": "N44",
+  "q": 0,
+  "k": 0,
+  "name": "infantry_and_cavalry_facing_each_other_outside_walls",
+  "look": "B",
+  "file": "EP31_117_N44q00_infantry_and_cavalry_facing_each_other_outside_walls.jpg",
+  "prompt": "Outside the brick walls of Babylon: a dense body of infantry with long pikes on one side and a body of cavalry on the other, drawn up facing each other across an empty strip of ground, nobody moving, seen from far away and from a height, dust and hard light. A wide, distant view of an army of the fourth century BC: lines of men, horses and dust under a big sky, seen from far away or from behind the lines, no single face visible, no wounds and no blood. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 118,
+  "clip": "N44",
+  "q": 3,
+  "k": 0,
+  "name": "empty_throne_with_diadem_and_armour",
+  "look": "X",
+  "file": "EP31_118_N44q03_empty_throne_with_diadem_and_armour.jpg",
+  "prompt": "An empty gilded chair with a plain white cloth diadem lying on its seat, a bronze cuirass and a sceptre leaning against it, and around it on the floor four separate helmets of different shapes, each turned away from the others. A still life: the things alone on a dark table or stone ledge, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 119,
+  "clip": "N44",
+  "q": 4,
+  "k": 0,
+  "name": "mother_and_boy_on_fortress_wall_under_guard",
+  "look": "S",
+  "file": "EP31_119_N44q04_mother_and_boy_on_fortress_wall_under_guard.jpg",
+  "prompt": "The rampart of a grim stone fortress on a hill above a grey sea at dusk: a woman in a long eastern robe and a boy of about twelve standing together at the parapet, seen from behind and from far away, two armed guards standing some way behind them. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 120,
+  "clip": "N45",
+  "q": 0,
+  "k": 0,
+  "name": "golden_funeral_carriage_drawn_by_mules",
+  "look": "S",
+  "file": "EP31_120_N45q00_golden_funeral_carriage_drawn_by_mules.jpg",
+  "prompt": "A magnificent funeral carriage on a desert road: a small golden temple with columns and a vaulted roof on four great wheels, hung with nets and bells, drawn by a long team of mules in gilded harness, road workers walking ahead and an escort of soldiers behind, seen from far away and from the side, dust in low light. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 121,
+  "clip": "N45",
+  "q": 2,
+  "k": 0,
+  "name": "domed_tomb_at_crossroads_of_colonnaded_city",
+  "look": "P",
+  "file": "EP31_121_N45q02_domed_tomb_at_crossroads_of_colonnaded_city.jpg",
+  "prompt": "Ancient Alexandria in Egypt at its height: two very wide straight streets lined with stone colonnades crossing at the centre of the city, and beside the crossing a walled sacred enclosure with a tall tomb building of pale stone rising above palm trees, small figures in the streets, the sea and a tall lighthouse far beyond. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 122,
+  "clip": "N45",
+  "q": 3,
+  "k": 0,
+  "name": "roman_visitor_before_coffin_in_tomb_chamber",
+  "look": "S",
+  "file": "EP31_122_N45q03_roman_visitor_before_coffin_in_tomb_chamber.jpg",
+  "prompt": "A dim underground tomb chamber lit by lamps: a single man in a Roman toga, seen from behind, standing with a gold wreath in his hands before a raised coffin of translucent pale stone on a stone platform, the shape inside it only a shadow, attendants in the darkness behind. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 123,
+  "clip": "N45",
+  "q": 4,
+  "k": 0,
+  "name": "ruined_harbour_city_after_great_wave",
+  "look": "P",
+  "file": "EP31_123_N45q04_ruined_harbour_city_after_great_wave.jpg",
+  "prompt": "An ancient harbour city at dawn after an earthquake and a great sea wave: fallen colonnades, a ship lying on its side among the houses, pools of sea water in the streets, broken walls, a few small figures searching far away, a calm grey sea beyond. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 124,
+  "clip": "N46",
+  "q": 0,
+  "k": 0,
+  "name": "bier_carried_in_procession_open_hands_hanging",
+  "look": "S",
+  "file": "EP31_124_N46q00_bier_carried_in_procession_open_hands_hanging.jpg",
+  "prompt": "A funeral procession on a road at dusk, seen from behind and from far away: men carrying a draped bier on their shoulders, from under the cloth two bare open hands hang down at the sides, empty, a long silent crowd following, torches, dust. A scene of the fourth century BC with clothing, weapons and buildings of that time; every person an invented figure seen from behind, from far away, helmeted or in shadow, no face shown clearly. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 125,
+  "clip": "N46",
+  "q": 2,
+  "k": 0,
+  "name": "great_library_hall_with_scroll_shelves",
+  "look": "P",
+  "file": "EP31_125_N46q02_great_library_hall_with_scroll_shelves.jpg",
+  "prompt": "The great hall of an ancient library in Alexandria: high stone shelves filled with thousands of rolled papyrus scrolls in pigeonholes, reading tables, tall windows with sea light, two small scholars in cloaks at the far end, seen from behind. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 126,
+  "clip": "N46",
+  "q": 6,
+  "k": 0,
+  "name": "quiet_street_of_old_alexandria_at_night",
+  "look": "P",
+  "file": "EP31_126_N46q06_quiet_street_of_old_alexandria_at_night.jpg",
+  "prompt": "A quiet street of ancient Alexandria on a moonlit night: worn paving stones, a broken column at a corner, closed doors and a few palm trees, one small lamp burning in a niche, the glow of a lighthouse far away over the roofs, nobody there. The eastern Mediterranean and Asia of the fourth century BC: the place itself in clear natural light, buildings whole and in use as they were then, nobody close to the camera. Cinematic still from a historical documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no inscriptions, no watermark, no map, no modern objects, no blood, no wounds, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ }
+]

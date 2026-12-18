@@ -1,0 +1,33 @@
+# EP34 shot list source. clip|line (0-based)|name|look|subject.  Looks and cast: shots/expand.py ({ISLE}, {CHURCH}, {TRAWL}, {VALLAM}).
+# Rules of this film: no real person's face and no politician (invented figures from behind, far away or in shadow); no flag, no uniform,
+# no weapon, no scene of an arrest; the church as a place (no statue, no holy figure); no writing and no map in any picture (the
+# agreement, the line and the maps are drawn in code).
+# Rows are only ever added at the end of the file: the running number of a picture is its row number.
+# N01 opening: the pilgrim boats of the feast
+N01|0|pilgrim_boats_leaving_harbour_at_dawn|S|a line of wooden fishing boats leaving a small fishing harbour on the south-east coast of India at dawn, one behind the other, each boat crowded with families sitting on the deck, women in saris and men in shirts and lungis, all seen from behind or from far away, no fishing nets on the boats, calm sea, pale orange sky
+N01|2|small_island_with_white_church_from_the_sea|P|{ISLE}, seen from the sea in morning light, {CHURCH}, near the beach, no other building anywhere, turquoise shallow water, a few dozen small boats anchored off the beach far away
+N01|2|pilgrims_with_candles_at_night|S|at night on the sand of a tiny island, a large crowd of pilgrims seen from behind, many holding small candles, all facing {CHURCH}, far in the background and lit by strings of plain electric bulbs, shelters of bamboo and tarpaulin at the sides
+N01|3|trawler_heading_out_at_dusk|P|{TRAWL}, heading out alone across a calm shallow sea at dusk, fishing nets piled on its deck, the crew small dark figures far from the camera, the last light on the horizon
+# N02 preamble: the island and the two reckonings
+N02|0|empty_island_at_noon|P|the empty middle of {ISLE}, at noon: white sand, low thorn bushes, dry grass, the sea visible close by on both sides, no people, no building, no boat
+N02|2|palm_leaf_records_of_an_estate|X|a bundle of old palm-leaf record strips tied with cord, their written faces turned down, beside an iron stylus, a brass seal and a ring of old iron keys, the record office of a south Indian estate of the nineteenth century
+N02|3|colonial_record_volumes_and_rolled_charts|X|a row of old leather-bound record volumes with blank spines and several rolled-up sea charts tied with faded ribbon, lying on the shelf of an archive on a tropical island, the charts closed so nothing drawn on them can be seen
+N02|4|fisheries_conference_table_1921|H|a long teak table in a colonial government office in 1921, rolled charts, inkwells and blotters on it, six men in light tropical suits seated along both sides, all seen from behind or from far away across the room
+# N03 Article 1: the line (the maps are drawn in code; one picture for the open of the clip)
+N03|0|chart_tools_on_blank_chart_paper|X|brass dividers, a parallel ruler, a sharpened pencil and a small magnifying glass lying on a large sheet of completely blank pale chart paper, as on the table of a hydrographic surveyor in the 1970s
+# N04 Article 4: sovereignty and the three readings
+N04|2|court_corridor_with_lawyers_far_away|P|a long high corridor of a large Indian court building of red sandstone with white columns and arches, afternoon light falling across the floor, two lawyers in black gowns walking away from the camera far down the corridor
+N04|5|jetty_on_the_northern_coast|P|a small concrete jetty on the flat northern coast of Sri Lanka in clear morning light, palmyra palms along the shore, a calm pale lagoon, three boats tied up: each is {VALLAM}; nobody close
+# N05 Article 5: pilgrims and fishermen
+N05|2|pilgrims_queue_at_the_church_in_daylight|S|on {ISLE}, in morning light, a long line of pilgrims seen from behind walking across the sand towards {CHURCH}, palm-leaf shelters beside the path, the sea behind
+N05|4|nets_drying_on_the_island_beach|P|fishing nets spread out to dry over the white sand and low bushes of {ISLE}, two wooden boats pulled up on the beach, three fishermen resting in the shade of a tarpaulin far away, seen from behind
+# N06 Article 6 and the letters of 1976
+N06|2|typewriter_and_blank_letter_1976|X|a manual typewriter of the 1970s with a blank sheet of paper in it, two fountain pens, a blotter and a brass paperweight on a government desk, evening lamp light
+# N07 outside the paper: the sea today
+N07|1|trawlers_packed_in_a_harbour|P|a fishing harbour on the south-east coast of India seen from above at daybreak, several hundred wooden trawlers moored side by side and packed tight, hull against hull, each one like {TRAWL}, men small and far away on the quay
+N07|1|trawl_net_hauled_on_deck_at_night|S|on the wet deck of a wooden trawler at night under one work lamp, a heavy trawl net full of small fish and shrimp being hauled in over the side by three crewmen seen from behind
+N07|3|small_boat_and_gill_net_at_sunrise|S|{VALLAM}, on a calm sea close to a flat shore at sunrise, one fisherman in a sarong and shirt seen from behind, standing in the boat and hauling a thin nylon gill net by hand, palmyra palms on the shore far away
+N07|3|hands_mending_a_torn_net|S|a torn nylon fishing net spread on the sand in front of a thatched hut, the hands and forearms of a fisherman mending the tear with a wooden netting needle, only the hands in the picture
+# N08 Article 8 and the open questions
+N08|4|court_record_room|P|a record room of a court: tall steel shelves filled from floor to ceiling with bundles of case papers tied in cloth, a narrow aisle between them, dust in a shaft of light from a high window, nobody there
+N08|6|calm_strait_at_first_light|P|the open shallow sea of a strait at first light, perfectly calm, pale gold and grey, one small boat far away on the line of the horizon, nothing else
