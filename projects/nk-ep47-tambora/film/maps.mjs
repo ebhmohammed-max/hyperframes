@@ -125,6 +125,6 @@ export const MAPS = {
   // N07 line 0: Madras
   madras: { win: IND, towns: [["madras", "r", { big: 1 }]] },
   // N07 line 5: Bengal
-  bengal: { win: IND, washes: [[88.8, 23.6, 3.4, 2.4, "blue", 0]], words: [["வங்காளம்", 88.8, 27.2, 46, MP.blue, 0.06], ["இந்தியா", 77.5, 21.5, 40, MP.dim, 0.3]], towns: [["madras", "r", { dim: 1 }]] },
+  bengal: { win: IND, washes: [[88.8, 23.6, 3.4, 2.4, "blue", 0]], words: [["வங்காளம்", 92.6, 27.0, 46, MP.blue, 0.06], ["இந்தியா", 77.5, 21.5, 40, MP.dim, 0.3]], towns: [["madras", "r", { dim: 1 }]] },
 };
 for (const [k, v] of Object.entries(MAPS)) v._name = k;

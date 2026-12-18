@@ -249,12 +249,12 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
         p.w.forEach(([day, val], k) => { const y = yv(Number(val)), last = k === p.w.length - 1;
           lab += `<g id="${id}-l${k}" opacity="0"><line x1="${X + 26}" y1="${y.toFixed(1)}" x2="${X + 130}" y2="${y.toFixed(1)}" stroke="${last ? L.red : L.ink}" stroke-width="3"/>${TXT(X + 150, y + 22, val, 84, last ? L.red : L.ink, { w: 600 }).replace('NK Anek Tamil, NK Sans Tamil', 'NK Cormorant, NK Anek Tamil')}${TXT(X + 270, y + 16, day, 46, L.ink2, {})}</g>`;
           jl += fin(`#${id}-l${k}`, T[k] + (k ? 0.5 : 0.1), "x: -16|x: 0", 0.35) + (k ? `      tl.to("#${id}-c", { scaleY: ${r((Y1 + 34 - y) / H)}, duration: 0.6, ease: "power2.inOut" }, ${r(T[k])});\n` : ""); snd("click-soft", T[k] + (k ? 0.5 : 0.1), 0.14); });
-        // the freezing point: a blue line with a small ice crystal, no word (the word is not in the line)
+        // the freezing point: a blue line with a small ice crystal, no word (the word is not in the line). The line stops at the tube: carried on to the right it struck through a reading one degree away (33 against 32)
         const cx = X - 250, star = [0, 60, 120].map((a_) => `<line x1="${(cx - 22 * Math.cos((a_ * Math.PI) / 180)).toFixed(1)}" y1="${(fy - 22 * Math.sin((a_ * Math.PI) / 180)).toFixed(1)}" x2="${(cx + 22 * Math.cos((a_ * Math.PI) / 180)).toFixed(1)}" y2="${(fy + 22 * Math.sin((a_ * Math.PI) / 180)).toFixed(1)}" stroke="${L.blue}" stroke-width="4" stroke-linecap="round"/>`).join("");
         blk(id, a0, a1, `      <svg id="${id}-s" class="fx-svg" viewBox="0 0 1920 1080">
         <rect x="${X - 20}" y="${Y0 - 30}" width="40" height="${Y1 - Y0 + 60}" rx="20" fill="${L.paperHi}" stroke="${L.ink}" stroke-width="3.5"/><circle cx="${X}" cy="${Y1 + 52}" r="44" fill="${L.paperHi}" stroke="${L.ink}" stroke-width="3.5"/>
         <circle cx="${X}" cy="${Y1 + 52}" r="34" fill="${L.red}"/><rect id="${id}-c" x="${X - 10}" y="${Y0}" width="20" height="${H}" fill="${L.red}"/>
-        ${ticks}<g id="${id}-f" opacity="0"><line x1="${cx + 40}" y1="${fy.toFixed(1)}" x2="${X + 760}" y2="${fy.toFixed(1)}" stroke="${L.blue}" stroke-width="3" stroke-dasharray="12 9"/>${star}</g>${lab}</svg>`, 2);
+        ${ticks}<g id="${id}-f" opacity="0"><line x1="${cx + 40}" y1="${fy.toFixed(1)}" x2="${X - 24}" y2="${fy.toFixed(1)}" stroke="${L.blue}" stroke-width="3" stroke-dasharray="12 9"/>${star}</g>${lab}</svg>`, 2);
         js += fin(`#${id}-s`, a0 + 0.1) + `      tl.fromTo("#${id}-c", { scaleY: 0, svgOrigin: "${X} ${Y1 + 34}" }, { scaleY: ${r(S0)}, duration: 0.8, ease: "power2.out" }, ${r(Math.max(a0 + 0.2, T[0] - 0.7))});\n` + jl + fin(`#${id}-f`, T[1] - 0.1, "", 0.5) + fout(`#${id}-s`, a1);
         stills.push([r(T.at(-1) + 1.2), `q${w.q} thermo full`]);
       } else if (kind === "peak") { // NEW in EP47: the mountain before and after. Heights to scale (p.h, metres); the width is not to scale.
@@ -269,7 +269,7 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
         <path d="${low}" fill="${L.ink2}"/><path id="${id}-t0" d="${top}" fill="${L.ink2}"/><path id="${id}-t1" d="${top}" fill="rgba(181,57,27,0.14)" stroke="${L.red}" stroke-width="3.5" stroke-dasharray="12 9" opacity="0"/>
         <g id="${id}-a" opacity="0">${dimL(430, y0, L.ink)}<line x1="446" y1="${y0.toFixed(1)}" x2="${CX - 20}" y2="${y0.toFixed(1)}" stroke="${L.ink}" stroke-width="2" stroke-dasharray="6 8"/>${NF(TXT(410, y0 + 110, p.w[0], 68, L.ink, { a: "end", w: 600 }))}</g>
         <g id="${id}-b" opacity="0">${dimL(1490, y1, L.red)}<line x1="${(CX + hw1 + 8).toFixed(1)}" y1="${y1.toFixed(1)}" x2="1474" y2="${y1.toFixed(1)}" stroke="${L.red}" stroke-width="2" stroke-dasharray="6 8"/>${NF(TXT(1512, y1 + 150, p.w[1], 84, L.red, { w: 600 }))}</g>
-        <g id="${id}-c" opacity="0">${TXT(CX + 150, y0 + 70, p.w[2], 50, L.red, { w: 600 })}</g></svg>`, 2);
+        <g id="${id}-c" opacity="0">${p.w[2].split("|").map((ln, i) => TXT(CX + 160, y0 + 66 + i * 62, ln, 50, L.red, { w: 600 })).join("")}</g></svg>`, 2);
         js += fin(`#${id}-s`, a0 + 0.1) + fin(`#${id}-a`, ta, "y: 14|y: 0") + `      tl.to("#${id}-t0", { opacity: 0, y: -26, duration: 0.5, ease: "power2.in" }, ${r(tb - 0.15)});\n` + fin(`#${id}-t1`, tb + 0.1, "", 0.5) + fin(`#${id}-b`, tb + 0.2, "y: 14|y: 0") + fin(`#${id}-c`, tc, "x: -16|x: 0") + fout(`#${id}-s`, a1);
         snd("impact-bass-2", tb - 0.1, 0.12); snd("pop", tc, 0.08);
         stills.push([r(tb - 0.5), `q${w.q} peak before`]);
@@ -295,11 +295,11 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
         <path id="${id}-pl" d="M${VX} ${(vy - 44).toFixed(1)}C${VX - 14} ${(vy - 90).toFixed(1)} ${VX + 16} ${(vv + 50).toFixed(1)} ${VX} ${vv.toFixed(1)}" fill="none" stroke="${L.red}" stroke-width="12" stroke-linecap="round" opacity="0"/>
         <circle cx="250" cy="96" r="150" fill="${L.ochre}" opacity="0.16"/><g>${rays}</g><g id="${id}-lo">${low}</g><g id="${id}-bk" opacity="0">${back}</g>
         <g id="${id}-ash" fill="${L.ink2}" opacity="0">${ash}</g><g clip-path="url(#${id}-vc)"><g id="${id}-v" fill="${L.blue}">${drops}</g><path d="${arc(RV, 170, 1760)}" fill="none" stroke="${L.blue}" stroke-width="22" opacity="0.2"/></g></g>
-        <g id="${id}-a1" opacity="0">${TXT(1450, 548, p.w[0], 56, L.ink, { w: 700 })}</g><g id="${id}-a2" opacity="0">${TXT(1450, 604, p.w[1], 42, L.ink2, {})}</g>
-        <g id="${id}-s1" opacity="0">${TXT(940, 512, p.w[2], 56, L.blue, { w: 700 })}</g><g id="${id}-s2" opacity="0">${TXT(940, 568, p.w[3], 42, L.blue, {})}</g></svg>`, 2);
+        <g id="${id}-a1" opacity="0">${TXT(1400, 470, p.w[0], 56, L.ink, { w: 700 })}</g><g id="${id}-a2" opacity="0">${p.w[1].split("|").map((ln, i) => TXT(1400, 524 + i * 52, ln, 42, L.ink2, {})).join("")}</g>
+        <g id="${id}-s1" opacity="0">${TXT(1190, 490, p.w[2], 56, L.blue, { w: 700 })}</g><g id="${id}-s2" opacity="0">${TXT(1190, 546, p.w[3], 42, L.blue, {})}</g></svg>`, 2);
         js += fin(`#${id}-s`, a0 + 0.1) + fin(`#${id}-pl`, a0 + 0.5, "", 0.6) + fin(`#${id}-ash`, t1 - 0.2, "", 0.5) + fin(`#${id}-a1`, t1) + fin(`#${id}-a2`, t2) +
           `      tl.to("#${id}-ash", { y: 96, opacity: 0.12, duration: 1.8, ease: "power1.in" }, ${r(t2 + 0.3)});
-      tl.fromTo("#${id}-vr", { attr: { x: ${VX}, width: 0 } }, { attr: { x: ${WIN.x}, width: ${WIN.w} }, duration: 1.6, ease: "power2.out" }, ${r(t3 - 0.1)});\n` + fin(`#${id}-s1`, t3 + 0.2) + fin(`#${id}-s2`, t4) +
+      tl.fromTo("#${id}-vr", { attr: { x: ${VX}, width: 0 } }, { attr: { x: ${WIN.x}, width: ${WIN.w} }, duration: 1.6, ease: "power2.out" }, ${r(t3 - 0.1)});\n` + fout(`#${id}-a1`, t3 - 0.1) + fout(`#${id}-a2`, t3 - 0.1) + fin(`#${id}-s1`, t3 + 0.2) + fin(`#${id}-s2`, t4) +
           `      tl.to("#${id}-lo", { opacity: 0.3, duration: 0.8, ease: "power1.inOut" }, ${r(t3 + 1.2)});\n` + fin(`#${id}-bk`, t3 + 1.3, "", 0.7) + fout(`#${id}-s`, a1);
         snd("whoosh-short", t3 - 0.1, 0.08);
         stills.push([r(t2 + 0.2), `q${w.q} veil ash`]);
