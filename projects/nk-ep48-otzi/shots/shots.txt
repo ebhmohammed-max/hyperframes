@@ -1,0 +1,42 @@
+# clip|line|name|look|subject      (append only: the running number of a picture is its row)
+# G = generated picture (series style: a realistic documentary still), M = chart drawn in code (film/maps.mjs)
+N01|0|thermometer|G|a mercury thermometer of the 1810s with a brass scale plate hanging on the outside wall of a wooden farmhouse beside a small-paned window, frost on the lower panes, bare garden beyond under a grey sky
+N02|0|m_ne|M|ne
+N02|0|frost_field|G|a hill farm in New England in May 1816: rows of young corn seedlings blackened and killed by frost in a stony field, a dry-stone wall, a white clapboard farmhouse and barn, bare hills behind, hard cold morning light, a farmer far away seen from behind
+N02|1|m_snow|M|snow
+N02|1|june_snow|G|a New England village green in early June 1816 with snow falling on trees in full green leaf: white clapboard meeting house with a steeple, rail fences, a few tiny figures in dark coats far away, snow lying on green grass and on the leaves
+N02|3|corn_unripe|G|inside a New England barn in autumn 1816: a few thin unripe ears of maize hanging from a beam where there is room for hundreds, empty bins, a pitchfork, grey light through the open barn door, no person
+N02|6|wagons_west|G|a line of covered farm wagons drawn by oxen and horses leaving a New England hill village on a muddy road in 1817, families walking beside them seen from behind and far away, bare fields, the road leading west toward distant blue hills
+N02|7|atlantic|G|the grey North Atlantic under low cloud in 1816, a three-masted sailing ship small in the middle distance, a far coastline under sheets of rain at the horizon
+N03|0|m_europe|M|europe
+N03|0|rain_village|G|steady heavy rain on a village in western Europe in the summer of 1816: a flooded lane, a swollen stream under a stone bridge, half-timbered houses with dripping thatch, a church tower in mist, two tiny figures under a cloak far away
+N03|1|eng_garden|G|an English country garden in a cold wet July of 1816: a wooden weather-instrument box on a post beside a brick wall, a rain gauge, dripping fruit trees with no fruit, a brick manor house behind, low grey cloud
+N03|2|rot_field|G|a waterlogged wheat field in France in the late summer of 1816: uncut grain beaten flat and rotting in standing water, a few ruined sheaves, a cart stuck in the mud, crows, rain clouds
+N03|2|green_grapes|G|a vineyard on a Swiss hillside in November 1816: small hard green unripe grapes still hanging on vines whose leaves have fallen, frost on the ground, a lake and snowy mountains behind, a basket left empty
+N03|3|bread_riot|G|a market square of a European town in 1816 seen from a high window far above: a dense crowd of very small figures pressing round a grain merchant's house and a baker's shop, an overturned cart, a file of soldiers at one side, wet cobbles
+N03|5|lake_villa|G|a square villa with shuttered windows on a hillside above Lake Geneva in pouring rain in June 1816, dark water, the far mountains hidden in cloud, dripping trees, a small sailing boat pulled up on the shore
+N04|0|crowd_sky|G|townspeople of 1816 standing in a street and looking up at a dim dull-red sun in a hazy sky, all seen from behind and far away as small dark figures, church spire and chimneys, an uneasy brownish light
+N04|1|dry_fog|G|a harbour town on the east coast of the United States in 1816 under a dry reddish-brown haze: wharves, masts of sailing ships, brick warehouses, the sun a small dull red disc that casts almost no light
+N04|2|sunspots|G|the disc of the sun large in the sky, dimmed to a dull orange by haze so that it can be looked at, with a few small dark spots on its face, above the roofs and a church tower of a town; a tiny figure on a roof looking up, seen from behind
+N04|6|rods|G|the roofs of a small American town in 1816 with a tall iron lightning rod standing on every chimney and ridge, a church steeple with a rod, dark storm clouds and a distant flash of lightning
+N04|8|m_world0|M|world0
+N04|8|m_world1|M|world1
+N05|0|m_java|M|java
+N05|0|java_dusk|G|a coastal town on Java at dusk in April 1815: a whitewashed colonial fort with a flagstaff, tiled roofs, coconut palms, outrigger boats on the beach, small figures stopping in the street to listen toward the eastern horizon, heavy still air
+N05|2|m_tambora|M|tambora
+N05|2|tambora_far|G|a very large broad volcano on a tropical island seen across the sea from the deck rail of a sailing ship in April 1815, a towering dark column of ash rising from its summit and spreading into a flat cloud, the sea strewn with floating pumice
+N05|3|three_columns|G|night, April 1815: three separate columns of flame rising from the summit of an enormous volcano and joining into one mass of fire very high above it, glowing ash cloud, in the foreground the black outlines of a village of thatched stilt houses and palms
+N05|3|liquid_fire|G|night, April 1815: the whole flank of an enormous volcano glowing like a body of liquid fire, streams of fire pouring down every side, burning stones falling, the red light thrown on a dark sea, a tiny native boat far out
+N05|4|m_sound|M|sound
+N05|6|ash_village|G|a village on the island of Sumbawa after the eruption of 1815: thatched houses crushed under thick grey ash, bare broken palm trunks, a grey silent landscape under a dark sky, the truncated volcano far behind, no person
+N05|7|m_link|M|link
+N06|0|office_1913|G|a weather office of about 1913 with no person in it: a heavy wooden desk with papers, a brass barograph under a glass case, a row of thermometers, shelves of bound volumes, a tall window with a wind vane seen on a roof outside
+N06|1|laki|G|a volcanic fissure in Iceland in 1783: a long row of fire fountains along a crack in a black lava plain, a low bluish haze spreading over the land, a turf farmhouse and a few sheep far in the foreground
+N06|3|ice_core|G|a long clear cylinder of glacier ice lying in a wooden tray on a work bench, fine horizontal layers visible in it, one thin greyish band standing out among the layers, a measuring rule without numbers beside it, cold blue light
+N07|0|m_madras|M|madras
+N07|0|madras_fort|G|the sea front of Madras about 1815 in bright hot morning light: heavy surf on a long sandy beach, masula surf boats and catamarans, the low walls and flagstaff of Fort St George, white colonnaded buildings, palmyra palms, sailing ships at anchor in the roads
+N07|2|library|G|a reading room of an old library with no person in it: tall shelves of leather-bound journals, a rolling ladder, one large volume lying open on a reading desk under a green-shaded lamp, the pages shown only as grey lines
+N07|3|observatory|G|the Madras Observatory about 1815: a low whitewashed single-storey building with a flat roof and a small verandah in a garden of neem and palmyra trees, a tall granite pillar for instruments, a brass telescope on a stand, hard tropical sunlight, a far small figure in white
+N07|3|register|G|a large bound register of daily weather observations lying open on a teak desk in an observatory in India about 1815, both pages ruled in narrow columns filled with small illegible ink marks, a quill, an inkstand, a mercury thermometer and a brass barometer beside it
+N07|5|m_bengal|M|bengal
+N07|5|bengal_flood|G|the delta of Bengal in the rains of 1816: brown flood water spread over the fields, thatched huts on raised mounds, country boats with square sails, palms and bamboo, a heavy grey monsoon sky
