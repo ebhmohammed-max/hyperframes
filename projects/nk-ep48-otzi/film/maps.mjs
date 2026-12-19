@@ -1,16 +1,15 @@
-// EP47: the charts. THE LOOK IS NEW: an engraved chart on the film's paper. The land is the page itself, the sea a pale wash with
-// water-lining along the coasts, a faint graticule, names in ink. Blue hatching marks where the cold and the rain were; vermilion is
-// kept for the mountain. Every chart is one drawing made here from the same parts: the land (film/land.json, Natural Earth 1:50m,
-// no political borders anywhere), a graticule, washes, words, towns, and a ring of equal distance.
-// tools/mapgen.mjs renders each spec named in shots/shots.txt (look M) to a still; the film shows it like any other picture.
-// Accuracy: towns to about 0.1°. The washes are SIGNS for a region ("about here"), not outlines of where the weather was measured.
-// The ring of the `sound` chart is a true circle of 2,600 km on the globe round Tambora (computed below), not a circle on the sheet.
+// EP48: the charts, in the look of the evidence table: dark land on a darker sea, coasts ruled in ice blue, a faint graticule, names in
+// chalk white. Ice-blue hatching is a SIGN for a region ("about here"), ember orange is kept for the place of the find.
+// Every chart is one drawing made here from the same parts: the land (film/land.json, Natural Earth 1:50m, no political borders
+// anywhere), a graticule, washes, words, towns, marks. tools/mapgen.mjs renders each spec named in shots/shots.txt (look M) to a still.
+// Accuracy: the find spot (Tisenjoch) 10.84° E, 46.78° N; the copper district of southern Tuscany about 11.0° E, 43.1° N (a region, not a mine);
+// Anatolia is a wash over the middle of the peninsula. The straight lines are signs of "came from", not routes.
 import { readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 const HERE = dirname(fileURLToPath(import.meta.url));
 const LAND = JSON.parse(readFileSync(join(HERE, "land.json"), "utf8"));
-export const MP = { sea: "#dfe6e3", land: "#f1ebdc", coast: "#1b2730", ink: "#1b2730", ink2: "#3a4954", dim: "rgba(27,39,48,0.6)", halo: "#f4eee0", blue: "#235f7c", red: "#b5391b", gold: "#b5391b", teal: "#235f7c" };
+export const MP = { sea: "#0a171e", land: "#22333c", coast: "#6fa9bd", ink: "#e9eff1", ink2: "#b7c5cb", dim: "rgba(233,239,241,0.6)", halo: "#0c1317", blue: "#7cc4dc", red: "#f07a48", gold: "#d8a94a", teal: "#7cc4dc" };
 
 // places: key → [lon, lat, Tamil name]
 export const T = {
@@ -102,29 +101,13 @@ export function mapSvg(spec) {
 }
 
 /** the charts of the film. Names stand only where the voice of that clip says them. */
-const WORLD = [-102, 138, 27], NE = [-86, -56, 43.2], EU = [-16, 28, 49.5], INDO = [91, 135, -3.2], IND = [56, 112, 18.5];
-const W_NE = [-71.3, 44.2, 3.6, 2.4, "blue", -30], W_EU = [5.5, 49.5, 9.5, 5.6, "blue", -8];
+const FIND = [10.84, 46.78];
 export const MAPS = {
-  // N02 line 0: "the north-east corner of America. New England."
-  ne: { win: NE, washes: [W_NE], words: [["நியூ இங்கிலாந்து", -66.2, 40.6, 46, MP.blue, 0.04], ["அமெரிக்கா", -79.5, 39.2, 40, MP.dim, 0.3]] },
-  // N02 line 1: snow on 6 June at Albany (New York) and at Dennysville (Maine)
-  snow: { win: [-80, -62, 43.6], towns: [["albany", "l", { big: 1 }]], marks: [["dot", -67.23, 44.9, 9, "ink"]], words: [["மெய்ன்", -69.1, 45.55, 46, MP.ink, 0.06], ["நியூயார்க்", -75.6, 43.35, 36, MP.dim, 0.1]] },
-  // N03 line 0: England, France, Germany, Switzerland
-  europe: { win: EU, washes: [W_EU], words: [["இங்கிலாந்து", -1.3, 52.75, 34, MP.ink, 0.02], ["ஃப்ரான்ஸ்", 2.3, 47.0, 38, MP.ink, 0.04], ["ஜெர்மனி", 10.3, 51.1, 38, MP.ink, 0.04], ["ஸ்விட்சர்லாந்து", 8.6, 45.0, 32, MP.ink, 0.0], ["மேற்கு ஐரோப்பா", -7.6, 45.6, 42, MP.blue, 0.06]], marks: [["dot", 8.2, 46.8, 6, "ink"]] },
-  // N04 line 8: where the weather was bad; then "on the other side of the earth" (the point is not named before part 4)
-  world0: { win: WORLD, washes: [[-71.3, 44.2, 6, 4, "blue", -30], [5.5, 49.5, 10, 5.4, "blue", -8]] },
-  world1: { win: WORLD, washes: [[-71.3, 44.2, 6, 4, "blue", -30], [5.5, 49.5, 10, 5.4, "blue", -8]], marks: [["fire", 117.99, -8.25, 20]] },
-  // N05 line 0: Java, in today's Indonesia
-  java: { win: INDO, words: [["ஜாவா", 110.3, -9.9, 46, MP.ink, 0.1], ["இந்தோனேசியா", 113.5, 2.6, 40, MP.dim, 0.34]] },
-  // N05 line 2: east of Java, the island of Sumbawa, Mount Tambora
-  tambora: { win: INDO, marks: [["fire", 117.99, -8.25, 26]], words: [["ஜாவா", 110.3, -9.9, 40, MP.dim, 0.1], ["சும்பாவா", 118.2, -10.9, 38, MP.ink, 0.06], ["தம்போரா", 118.0, -5.9, 50, MP.red, 0.04]] },
-  // N05 line 4: heard on Sumatra, 2,600 km away
-  sound: { win: [88, 136, -2.6], marks: [["ring", 117.99, -8.25, 2600], ["fire", 117.99, -8.25, 22]], words: [["சுமத்ரா", 97.2, -3.0, 46, MP.ink, 0.08], ["தம்போரா", 118.0, -5.8, 40, MP.red, 0.04]] },
-  // N05 line 7: fourteen months before the snow of New England
-  link: { win: WORLD, washes: [[-71.3, 44.2, 6, 4, "blue", -30]], marks: [["fire", 117.99, -8.25, 20]], words: [["நியூ இங்கிலாந்து", -66, 33.5, 34, MP.blue, 0.02], ["தம்போரா", 106.5, -15.5, 34, MP.red, 0.02]] },
-  // N07 line 0: Madras
-  madras: { win: IND, towns: [["madras", "r", { big: 1 }]] },
-  // N07 line 5: Bengal
-  bengal: { win: IND, washes: [[88.8, 23.6, 3.4, 2.4, "blue", 0]], words: [["வங்காளம்", 92.6, 27.0, 46, MP.blue, 0.06], ["இந்தியா", 77.5, 21.5, 40, MP.dim, 0.3]], towns: [["madras", "r", { dim: 1 }]] },
+  // N02 line 0: "between Italy and Austria, the Alps"
+  alps: { win: [3, 19, 46.0], washes: [[10.6, 46.75, 5.2, 0.95, "blue", -6]], marks: [["fire", ...FIND, 20]], words: [["இத்தாலி", 10.8, 44.55, 50, MP.ink, 0.2], ["ஆஸ்திரியா", 15.6, 47.2, 44, MP.ink, 0.12], ["ஆல்ப்ஸ் மலை", 6.6, 45.3, 40, MP.blue, 0.06]] },
+  // N09 line 5: the copper of the axe came from Tuscany, hundreds of kilometres to the south
+  copper: { win: [2, 22, 44.9], marks: [["link", 11.0, 43.1, ...FIND], ["dot", 11.0, 43.1, 11, "red"], ["fire", ...FIND, 18]], words: [["டஸ்கனி", 13.3, 42.95, 46, MP.red, 0.06], ["ஆல்ப்ஸ்", 7.4, 47.0, 40, MP.blue, 0.1]] },
+  // N09 line 7: nine tenths of his ancestry from Anatolia (today's Turkey), with farming, into Europe
+  anat: { win: [-10, 46, 42.5], washes: [[33, 39, 5.4, 2.0, "blue", 0]], marks: [["link", 33, 39, ...FIND], ["fire", ...FIND, 16]], words: [["அனடோலியா", 33.2, 38.6, 46, MP.ink, 0.06], ["ஐரோப்பா", 9, 48.9, 44, MP.dim, 0.34]] },
 };
 for (const [k, v] of Object.entries(MAPS)) v._name = k;

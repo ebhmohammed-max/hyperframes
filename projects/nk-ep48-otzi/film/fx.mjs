@@ -1,3 +1,4 @@
+// EP48 (the evidence table, film/look.mjs; new kinds: route, nail; the EP47 kinds thermo, peak, veil are kept but not used).
 // EP47 picture language beyond the pictures themselves. One layer ("gfx", between the pictures and the running head), filled only
 // where a script line asks for it in script/fx_table.mjs. THE LOOK IS NEW IN THIS FILM ("the weather register", film/look.mjs):
 //   a paper slip with serif type = a text of the time (a quotation, a newspaper line, a register entry);
@@ -33,13 +34,13 @@ const STAT_MAX = 1640; // widest value of a number card: 96 + 34 px before it, 4
 
 export const K = { ink: L.ink, dim: L.dim, mint: L.blue, blue: L.blueHi, red: L.red, deep: L.paper }; // ink, blue pencil (the accent of our own figures), pale blue, vermilion, the page
 export const FULL = () => false; // no graphic of this film takes the pictures away from a line: they run on, as a ghost, under a plate
-const DIMS = new Set(["doc", "page", "quote", "pair", "term", "dots", "cols", "thermo", "peak", "veil"]), TRACK = { year: 3, chips: 5 };
+const DIMS = new Set(["doc", "page", "quote", "pair", "term", "dots", "cols", "thermo", "peak", "veil", "route", "nail"]), TRACK = { year: 3, chips: 5 };
 
 export function buildFx({ cid, win, lead, D }) {
-  const SER = `"NK Tiro Tamil", "NK Serif Tamil", serif`, SAN = `"NK Anek Tamil", "NK Sans Tamil", sans-serif`, NUM = `"NK Cormorant", "NK Tiro Tamil", "NK Serif Tamil", serif`;
+  const SER = `"NK Tiro Tamil", "NK Serif Tamil", serif`, SAN = `"NK Anek Tamil", "NK Sans Tamil", sans-serif`, NUM = `"NK Anek Tamil", "NK Sans Tamil", sans-serif` /* EP48: the Cormorant figures are old-style (1 reads as I); the table sets every figure in the sans */;
   let css = `    ${FONTS.sansTa}\n    ${FONTS.serifTa}\n    ${FONTS.corm}\n    ${FONTS.anek}\n    ${FONTS.tiro}
-    .fxb { position: absolute; inset: 0; }
-    .fx-dim { position: absolute; left: ${WIN.x}px; top: ${WIN.y}px; width: ${WIN.w}px; height: ${WIN.h}px; background: rgba(236,229,214,0.88); opacity: 0; }
+    .fxb { position: absolute; inset: 0; font-variant-numeric: lining-nums; }
+    .fx-dim { position: absolute; left: ${WIN.x}px; top: ${WIN.y}px; width: ${WIN.w}px; height: ${WIN.h}px; background: rgba(9,14,18,0.86); opacity: 0; }
     .fx-doc { position: absolute; left: 180px; top: 164px; width: 1560px; }
     .fx-glz { padding: 6px 20px 10px 44px; border-left: 8px solid ${L.blue}; }
     .fx-k { font: 600 31px/1.5 ${SAN}; letter-spacing: 0.05em; color: ${L.blue}; white-space: nowrap; opacity: 0; }
@@ -240,6 +241,39 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
         });
         blk(id, a0, a1, `      <svg id="${id}-t" class="fx-svg" viewBox="0 0 1920 1080">${s_}</svg>`, 2);
         js += fin(`#${id}-t`, a0 + 0.1, "", 0.4) + j_ + fout(`#${id}-t`, a1);
+      } else if (kind === "route") { // NEW in EP48: the last day and a half as heights. The points are the pollen findings; the straight lines between them are OURS (the path is not known).
+        // p.pts: [[hours before death, metres, height label, at, time label], …] · p.sum: [text, at] · p.kk: heading. Plate rule, one exception: the heights and hours were said in the three lines before this one.
+        const X0 = 560, X1 = 1560, Y0 = 330, Y1 = 680, H0 = p.lo ?? 500, H1 = p.hi ?? 3500, TT = p.pts[0][0];
+        const xx = (h) => X0 + ((TT - h) / TT) * (X1 - X0), yy = (m) => Y1 - ((m - H0) / (H1 - H0)) * (Y1 - Y0);
+        const T = p.pts.map((q, k) => at(q[3], 0.5 + k * 0.7)); for (let k = 1; k < T.length; k++) T[k] = Math.max(T[k], T[k - 1] + 0.9);
+        let g_ = "", j_ = "";
+        for (let m = 1000; m <= 3000; m += 1000) g_ += `<line x1="${X0 - 180}" y1="${yy(m).toFixed(1)}" x2="${X1 + 200}" y2="${yy(m).toFixed(1)}" stroke="${L.faint}" stroke-width="1.5" stroke-dasharray="4 10"/>` + TXT(X0 - 200, r(yy(m) + 12), `${m / 1000},000 மீ.`, 32, L.dim, { a: "end", w: 500 });
+        p.pts.forEach(([h, m, lab, , tl_], k) => { const x = xx(h), y = yy(m), last = k === p.pts.length - 1, low = k > 0 && !last && m < p.pts[k - 1][1], col = last ? L.red : L.ink;
+          if (k) { const px_ = xx(p.pts[k - 1][0]), py_ = yy(p.pts[k - 1][1]), len = Math.hypot(x - px_, y - py_);
+            g_ += `<line id="${id}-s${k}" x1="${px_.toFixed(1)}" y1="${py_.toFixed(1)}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="${L.blue}" stroke-width="5" stroke-linecap="round" stroke-dasharray="${len.toFixed(1)}" stroke-dashoffset="${len.toFixed(1)}"/>`;
+            j_ += `      tl.to("#${id}-s${k}", { attr: { "stroke-dashoffset": 0 }, duration: 0.8, ease: "power1.inOut" }, ${r(T[k] - 0.8)});\n`; }
+          g_ += `<g id="${id}-p${k}" opacity="0"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="20" fill="${L.paper}" stroke="${col}" stroke-width="4"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="9" fill="${col}"/>` +
+            TXT(r(x), r(low ? y + 78 : y - 40), lab, 54, col, { a: "middle" }) + `<line x1="${x.toFixed(1)}" y1="${(y + (low ? 96 : 24)).toFixed(1)}" x2="${x.toFixed(1)}" y2="${Y1 + 44}" stroke="${L.faint}" stroke-width="1.5"/>` + TXT(r(x), Y1 + 84, tl_, 32, L.ink2, { a: "middle", w: 500 }) + `</g>`;
+          j_ += fin(`#${id}-p${k}`, T[k], "", 0.4); snd("click-soft", T[k], 0.14); });
+        const ts = p.sum ? at(p.sum[1], 2.6) : 0;
+        if (p.sum) { g_ += TXT(960, Y1 + 168, p.sum[0], 46, L.red, { a: "middle", id: `${id}-sum`, op: 0 }); j_ += fin(`#${id}-sum`, Math.max(ts, T.at(-1) + 0.6), "", 0.45); }
+        if (p.kk) g_ += TXT(960, 190, p.kk, 31, L.blue, { w: 600, a: "middle" });
+        blk(id, a0, a1, `      <svg id="${id}-r" class="fx-svg" viewBox="0 0 1920 1080"><line x1="${X0 - 180}" y1="${Y1 + 44}" x2="${X1 + 200}" y2="${Y1 + 44}" stroke="${L.ink}" stroke-width="2.5"/>${g_}</svg>`, 2);
+        js += fin(`#${id}-r`, a0 + 0.1, "", 0.4) + j_ + fout(`#${id}-r`, a1);
+        stills.push([r(T[1] + 0.5), `q${w.q} route mid`]);
+      } else if (kind === "nail") { // NEW in EP48: a fingernail as a clock. A DIAGRAM, not a picture of his nail: it grows from the root (left) to the tip (right), so a line further right is older.
+        // p.w: [[weeks before death, label, at], …] · p.span: weeks the drawn nail holds · p.strong: [index, at] the line that turns ember · p.kk: heading
+        const X0 = 500, X1 = 1420, YC = 500, HH = 150, span = p.span || 18, xw = (wk) => X0 + (wk / span) * (X1 - X0 - 70);
+        const T = p.w.map((q, k) => at(q[2], 0.5 + k * 0.6)); for (let k = 1; k < T.length; k++) T[k] = Math.max(T[k], T[k - 1] + 0.6);
+        let g_ = "", j_ = "";
+        p.w.forEach(([wk, lab], k) => { const x = xw(wk), below = k % 2 === 1;
+          g_ += `<g id="${id}-l${k}" opacity="0"><path id="${id}-c${k}" d="M${x.toFixed(1)} ${YC - HH + 12}Q${(x + 16).toFixed(1)} ${YC} ${x.toFixed(1)} ${YC + HH - 12}" fill="none" stroke="${L.ink}" stroke-width="6" stroke-linecap="round"/>` + TXT(r(x), below ? YC + HH + 66 : YC - HH - 30, lab, 46, L.ink, { a: "middle" }) + `</g>`;
+          j_ += fin(`#${id}-l${k}`, T[k], "", 0.4); snd("click-soft", T[k], 0.14); });
+        if (p.strong) { const ts = Math.max(at(p.strong[1], 2.4), T.at(-1) + 0.6); j_ += `      tl.to("#${id}-c${p.strong[0]}", { attr: { stroke: "${L.red}", "stroke-width": 13 }, duration: 0.5, ease: "power2.out" }, ${r(ts)});\n`; stills.push([r(ts + 0.8), `q${w.q} nail strong`]); }
+        blk(id, a0, a1, `      <svg id="${id}-n" class="fx-svg" viewBox="0 0 1920 1080">${p.kk ? TXT(X0 - 60, 232, p.kk, 31, L.blue, { w: 600 }) : ""}
+        <path d="M${X0} ${YC - HH}L${X1 - 170} ${YC - HH}Q${X1} ${YC - HH} ${X1} ${YC}Q${X1} ${YC + HH} ${X1 - 170} ${YC + HH}L${X0} ${YC + HH}Z" fill="${L.paperHi}" stroke="${L.ink}" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M${X0} ${YC - HH}Q${X0 + 70} ${YC} ${X0} ${YC + HH}" fill="${L.wash}" stroke="${L.blue}" stroke-width="3"/>${g_}</svg>`, 2);
+        js += fin(`#${id}-n`, a0 + 0.1, "", 0.4) + j_ + fout(`#${id}-n`, a1);
       } else if (kind === "thermo") { // NEW in EP47: a thermometer. The column stands at the first reading, then falls to each next one as it is said.
         const lo = p.lo ?? 20, hi = p.hi ?? 60, Y0 = 210, Y1 = 770, X = 620, yv = (v) => Y1 - ((v - lo) / (hi - lo)) * (Y1 - Y0), H = Y1 + 34 - Y0;
         const T = p.w.map((_, k) => at(p.at[k], 0.4 + k * 0.5)); for (let k = 1; k < T.length; k++) T[k] = Math.max(T[k], T[k - 1] + 0.7);
@@ -318,7 +352,7 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
       if (bpx < 88) throw new Error(`${cid} line ${w.q}: number card "${big}" would be set at ${bpx} px: shorten the value, put the rest in the label`);
       css += `
     #${id}-c { position: absolute; ${side === "r" ? "right: 96px; text-align: right;" : "left: 96px;"} top: 124px; padding: 6px 40px 14px 34px; ${OURS} opacity: 0; }
-    #${id}-b { font: 600 ${bpx}px/1.2 "NK Cormorant", "NK Tiro Tamil", serif; color: ${L.red}; white-space: nowrap;${/[\u0B80-\u0BFF]/.test(big) ? " padding-bottom: 14px;" : ""} }
+    #${id}-b { font: 600 ${bpx}px/1.2 "NK Anek Tamil", "NK Sans Tamil", sans-serif; color: ${L.red}; white-space: nowrap;${/[\u0B80-\u0BFF]/.test(big) ? " padding-bottom: 14px;" : ""} }
     #${id}-l { font: 600 34px/1.4 "NK Anek Tamil", "NK Sans Tamil", sans-serif; color: ${L.ink}; white-space: nowrap; }
     #${id}-s { margin-top: 4px; font: 500 25px/1.4 "NK Anek Tamil", "NK Sans Tamil", sans-serif; color: ${L.dim}; white-space: nowrap; }`;
       blk(id, s0, s1, `      <div id="${id}-c"><div id="${id}-b">${esc(big)}</div><div id="${id}-l">${esc(lab)}</div>${src ? `<div id="${id}-s">${esc(src)}</div>` : ""}</div>`, 1);

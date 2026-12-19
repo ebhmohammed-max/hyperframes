@@ -6,12 +6,12 @@ from PIL import Image, ImageDraw
 A = json.load(open("narration/align.json")); L = json.load(open("script/lines.json"))
 CL = {c["id"]: c for c in json.load(open("script/clips.json"))}
 clips = [c for c in sys.argv[1:] if not c.startswith("--")] or ["TITLE"] + list(CL)
-prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--") and "=" not in c), "E47S")
+prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--") and "=" not in c), "E48S")
 # --only=<regex>: keep only the moments whose label matches (e.g. --only="chips|stat" after a mend of those plates); a clip left with none is skipped
 only = next((re.compile(c.split("=", 1)[1]) for c in sys.argv[1:] if c.startswith("--only=")), None)
 shots = []
 for c in clips:
-    if c == "TITLE": ts = [(2.0, "year"), (4.0, "summer struck"), (8.6, "full")]
+    if c == "TITLE": ts = [(1.2, "dial"), (3.0, "hand turning"), (8.6, "full")]
     elif c == "END": ts = [(1.6, "half a degree"), (2.9, "one mountain"), (5.0, "a year"), (9.9, "full, pressed")]
     elif os.path.exists(f"film/{c}/stills.json"): ts = [(t, n) for t, n in json.load(open(f"film/{c}/stills.json"))]  # EP43: the generator lists the moments
     else:

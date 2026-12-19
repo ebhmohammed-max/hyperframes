@@ -1,21 +1,21 @@
 #!/bin/bash
 # After a workspace reset: put back what git does not keep (narration mp3 files, generated pictures, out/), from the zips
-# of the Drive folder EP47_Tambora (id 1PSV-omjDW8qpKRNEpMLtadXW8E_gvlTJ). Download every EP47_narration_*.zip and
-# EP47_pictures_*.zip first with the Drive connector (download_file; they land in <repo>/google_drive/):
-#   EP47_narration_<x>.zip   Nxx.mp3, END.mp3 (flat)
-#   EP47_pictures_<x>.zip    NNN.jpg as generated (flat)
+# of the Drive folder EP48_Otzi (id 1Sa2gSHx0lx22EpjnvAPdfmjB1xYVHpQd). Download every EP48_narration_*.zip and
+# EP48_pictures_*.zip first with the Drive connector (download_file; they land in <repo>/google_drive/):
+#   EP48_narration_<x>.zip   Nxx.mp3, END.mp3 (flat)
+#   EP48_pictures_<x>.zip    NNN.jpg as generated (flat)
 #   bash tools/setup.sh && bash tools/restore.sh
-#   EP47_clip_<id>.mp4       rendered pieces (40–50 MB each), optional: a clip is valid only while its recording, pictures
+#   EP48_clip_<id>.mp4       rendered pieces (40–50 MB each), optional: a clip is valid only while its recording, pictures
 #                            and plates are unchanged; render.sh skips a clip whose mp4 exists
 set -e
 . /tmp/hfenv.sh
 cd "$(dirname "$0")/.."
 GD=../../google_drive
 mkdir -p out/raw out/img out/sheets out/renders out/final look narration images/raw
-for z in $GD/EP47_narration_*.zip; do [ -e "$z" ] && unzip -o -q "$z" -d narration/; done
-for z in $GD/EP47_pictures_*.zip;  do [ -e "$z" ] && unzip -o -q "$z" -d images/raw/; done
+for z in $GD/EP48_narration_*.zip; do [ -e "$z" ] && unzip -o -q "$z" -d narration/; done
+for z in $GD/EP48_pictures_*.zip;  do [ -e "$z" ] && unzip -o -q "$z" -d images/raw/; done
 cp images/raw/*.jpg out/raw/ 2>/dev/null || true
-for m in $GD/EP47_clip_*.mp4; do [ -e "$m" ] && { b=$(basename "$m" .mp4); cp "$m" out/renders/${b#EP47_clip_}.mp4; }; done
+for m in $GD/EP48_clip_*.mp4; do [ -e "$m" ] && { b=$(basename "$m" .mp4); cp "$m" out/renders/${b#EP48_clip_}.mp4; }; done
 ln -sfn ../narration shared/vo; ln -sfn ../out/img shared/plates
 node tools/mapgen.mjs                      # the 11 maps → out/raw
 $PY tools/sheet.py 1 40 || true            # out/img; lists the pictures still missing

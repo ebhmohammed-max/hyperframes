@@ -8,13 +8,13 @@ cols = 5; tw, th = 384, 216
 rows = (b - a + 1 + cols - 1) // cols
 S = Image.new("RGB", (cols * tw, rows * th), (20, 20, 20)); d = ImageDraw.Draw(S)
 # pictures that came back upright: top edge of the 16:9 window, chosen by hand (108: the dog and the hands, not the face)
-TOP = {18: 0}  # 018: the window takes the top of the picture, so the sun stands clear of its upper edge
+TOP = {}
 # pictures whose subject came out too small or with something wrong at an edge: a window of the raw picture (left, top, right, bottom), chosen by hand
 # EP47 (series-style pictures): 018 came back as an old film frame (black gate with round corners): the gate is cut off, and so that the
 # sun stays whole inside the window the hazy sky is carried 45 px further up (PADTOP: the top rows stretched). 023 flew a Dutch
 # tricolour over the fort; in April 1815 Java was under British rule, so the picture is cut below the flag (the bare staff stays).
-CROP = {18: (45, 9, 1319, 737), 23: (0, 150, 1376, 768)}  # boxes are in the picture AFTER the black-bar trim (018: 11 px left, 13 px top)
-PADTOP = {18: 140}  # 45 was too little: the camera's drift cut the sun at the window's upper edge (seen in the first N04 render)
+CROP = {}  # EP48: boxes are in the picture AFTER the black-bar trim
+PADTOP = {}
 def paper_margin(g):
     """EP47: a print can come back with a margin of blank paper and a plate line (the style test did, on all four sides).
     A row or column belongs to the margin while it is light and almost uniform. Returns (left, top, right, bottom) in px."""

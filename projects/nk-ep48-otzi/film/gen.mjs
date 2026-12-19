@@ -194,16 +194,16 @@ export function build(cid, opt = {}) {
     ${FONTS.corm}
     ${FONTS.anek}
     ${FONTS.tiro}
-    #k-card { position: absolute; inset: 0; z-index: 88; }
+    #k-card { position: absolute; inset: 0; z-index: 88; font-variant-numeric: lining-nums; }
 ${BG.css}
     #k-all { position: absolute; inset: 0; }
     #k-shw { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; }${SH.css}
     #k-vr { position: absolute; left: 894px; top: 214px; width: 2px; height: 610px; background: ${LK.ink}; opacity: 0.5; transform-origin: 50% 0%; }
     #k-lab { position: absolute; left: ${X0}px; top: ${TY - 76}px; font: 600 38px/1.4 "NK Anek Tamil", sans-serif; letter-spacing: 0.1em; color: ${LK.red}; white-space: nowrap; opacity: 0; }
-    #k-lab i { font: 500 40px/1 "NK Cormorant", serif; font-style: normal; letter-spacing: 0.02em; color: ${LK.dim}; padding-left: 22px; }
+    #k-lab i { font-variant-numeric: lining-nums; font: 500 32px/1 "NK Anek Tamil", sans-serif; font-style: normal; letter-spacing: 0.02em; color: ${LK.dim}; padding-left: 22px; }
     #k-t { position: absolute; left: ${X0 - 4}px; top: ${TY}px; font: 400 ${tfs}px/1.4 "NK Tiro Tamil", "NK Serif Tamil", serif; color: ${LK.ink}; white-space: nowrap; opacity: 0; }
     #k-rule { position: absolute; left: ${X0}px; top: ${Math.round(TY + 14 + tfs * 1.4)}px; width: 420px; height: 4px; background: ${LK.red}; transform-origin: 0% 50%; }
-    #k-y { position: absolute; left: ${X0}px; top: ${Math.round(TY + 50 + tfs * 1.4)}px; padding: 0 26px 6px 26px; ${SLIP} font: 600 60px/1.3 "NK Cormorant", "NK Tiro Tamil", serif; letter-spacing: 0.01em; color: ${LK.ink}; white-space: nowrap; opacity: 0; }
+    #k-y { font-variant-numeric: lining-nums; position: absolute; left: ${X0}px; top: ${Math.round(TY + 50 + tfs * 1.4)}px; padding: 0 26px 6px 26px; ${SLIP} font: 600 50px/1.5 "NK Anek Tamil", sans-serif; letter-spacing: 0.03em; color: ${LK.ink}; white-space: nowrap; opacity: 0; }
     #k-q { position: absolute; left: ${X0}px; top: ${Math.round(TY + 176 + tfs * 1.4)}px; font: 500 ${qfs}px/1.45 "NK Anek Tamil", sans-serif; color: ${LK.ink2}; white-space: nowrap; opacity: 0; }`;
     cardHtml = `    <div id="k-card" class="clip" data-start="0" data-duration="${r(CARD + 0.5)}" data-track-index="4" data-layout-allow-overflow>
 ${BG.html}      <div id="k-all">
@@ -253,7 +253,7 @@ ${credCss}
     .p-mg { position: absolute; ${PAPER} background-attachment: fixed; z-index: 85; pointer-events: none; }
     #p-mg-t { left: 0; top: 0; width: 1920px; height: ${WIN.y}px; } #p-mg-b { left: 0; top: ${WIN.y + WIN.h}px; width: 1920px; height: ${1080 - WIN.y - WIN.h}px; }
     #p-mg-l { left: 0; top: ${WIN.y}px; width: ${WIN.x}px; height: ${WIN.h}px; } #p-mg-r { left: ${WIN.x + WIN.w}px; top: ${WIN.y}px; width: ${1920 - WIN.x - WIN.w}px; height: ${WIN.h}px; }
-    #p-edge { position: absolute; left: ${WIN.x}px; top: ${WIN.y}px; width: ${WIN.w}px; height: ${WIN.h}px; box-sizing: border-box; border: 2px solid rgba(27,39,48,0.78); box-shadow: inset 0 0 0 1px rgba(255,255,255,0.25), inset 0 0 46px rgba(27,39,48,0.16), 0 0 0 7px ${LK.paper}, 0 0 0 8px rgba(27,39,48,0.2); z-index: 86; pointer-events: none; }
+    #p-edge { position: absolute; left: ${WIN.x}px; top: ${WIN.y}px; width: ${WIN.w}px; height: ${WIN.h}px; box-sizing: border-box; border: 1.5px solid rgba(124,196,220,0.6); box-shadow: inset 0 0 60px rgba(0,0,0,0.35), 0 0 0 9px ${LK.paper}, 0 0 0 10px rgba(124,196,220,0.22); z-index: 86; pointer-events: none; }
     #p-out { position: absolute; inset: 0; z-index: 90; }
     #p-out-fill { position: absolute; inset: 0; ${PAPER} opacity: 0; }`,
     html: `${P.html}    <div id="p-mg-t" class="p-mg" data-layout-ignore></div>
@@ -371,7 +371,7 @@ ${G.html}${cardHtml}${credHtml}${fadeOut ? `    <div id="p-out" class="clip" dat
       tl.to("#s-card", { opacity: 0, x: 50, duration: 0.4, ease: "power2.in" }, ${r(T0 + 4.5)});\n`;
   }
   // running head, right: the film's name in the opening, the part of the case afterwards
-  const run0 = r(hasCard ? CARD + 0.4 : 0.3), runHtml = `    <div id="o-run" class="clip" data-start="${run0}" data-duration="${r(D - run0 - 0.05)}" data-track-index="3"><div id="o-run-in">${hasCard || clip.sec !== "HOOK" ? `${esc(CLIPS.filter((c) => c.title && Number(c.sec) <= Number(clip.sec)).at(-1).kind)} · <b>${Number(clip.sec)}</b> / <b>${NCH_}</b>` : `கோடை வராத வருஷம் · <b>1816</b>`}</div></div>\n`;
+  const run0 = r(hasCard ? CARD + 0.4 : 0.3), runHtml = `    <div id="o-run" class="clip" data-start="${run0}" data-duration="${r(D - run0 - 0.05)}" data-track-index="3"><div id="o-run-in">${hasCard || clip.sec !== "HOOK" ? `${esc(CLIPS.filter((c) => c.title && Number(c.sec) <= Number(clip.sec)).at(-1).kind)} · <b>${Number(clip.sec)}</b> / <b>${NCH_}</b>` : `பனி மனிதன் ஓட்ஸி · வழக்கு எண் <b>1</b>`}</div></div>\n`;
   const runJs = `      tl.fromTo("#o-run-in", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, ${run0});\n      tl.to("#o-run-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${r(D - 0.6)});\n`;
   const ovl = scene({
     id: "ovl",
@@ -382,15 +382,15 @@ ${G.html}${cardHtml}${credHtml}${fadeOut ? `    <div id="p-out" class="clip" dat
     .o-tag { position: absolute; left: ${WIN.x + 2}px; top: 18px; width: 760px; height: 60px; }
     .o-in { opacity: 0; display: inline-flex; align-items: center; gap: 16px; padding: 6px 4px 6px 0; }
     .o-dot { width: 24px; height: 24px; box-sizing: border-box; background: ${LK.ink}; margin: 0 6px; }
-    .o-F .o-dot { background: ${LK.ink}; } .o-W .o-dot { background: ${LK.paperHi}; border: 2.5px solid ${LK.ink}; width: 34px; height: 24px; margin: 0 2px; box-shadow: 3px 3px 0 rgba(27,39,48,0.35); }
+    .o-F .o-dot { background: ${LK.ink}; } .o-W .o-dot { background: ${LK.paperHi}; border: 2.5px solid ${LK.ink}; width: 34px; height: 24px; margin: 0 2px; box-shadow: 3px 3px 0 rgba(0,0,0,0.45); }
     .o-T .o-dot { background: transparent; border: 3px dashed ${LK.ink2}; border-radius: 50%; } .o-E .o-dot { background: ${LK.blue}; border-radius: 50%; } .o-H .o-dot { background: transparent; border: 4px solid ${LK.blue}; border-radius: 50%; }
     .o-O .o-dot { background: transparent; border-bottom: 5px solid ${LK.blue}; height: 22px; } .o-O .o-tx { color: ${LK.blue}; font-style: italic; } .o-T .o-tx { font-style: italic; }
-    .o-no { font: 600 34px/1.2 "NK Cormorant", serif; color: ${LK.red}; letter-spacing: 0.02em; padding-right: 14px; border-right: 1.5px solid ${LK.faint}; white-space: nowrap; }
+    .o-no { font-variant-numeric: lining-nums; font: 600 30px/1.2 "NK Anek Tamil", sans-serif; color: ${LK.red}; letter-spacing: 0.02em; padding-right: 14px; border-right: 1.5px solid ${LK.faint}; white-space: nowrap; }
     .o-of { font-size: 24px; color: ${LK.dim}; }
     .o-tx { font: 600 30px/1.4 "NK Anek Tamil", "NK Sans Tamil", sans-serif; color: ${LK.ink}; white-space: nowrap; }
     #o-run { position: absolute; right: ${1920 - WIN.x - WIN.w + 2}px; top: 22px; width: 900px; height: 56px; text-align: right; }
     #o-run-in { display: inline-block; font: 500 28px/1.6 "NK Anek Tamil", "NK Sans Tamil", sans-serif; letter-spacing: 0.08em; color: ${LK.dim}; white-space: nowrap; opacity: 0; }
-    #o-run-in b { font: 600 34px/1 "NK Cormorant", serif; letter-spacing: 0.02em; color: ${LK.ink}; padding: 0 2px; }`,
+    #o-run-in b { font-variant-numeric: lining-nums; font: 600 28px/1 "NK Anek Tamil", sans-serif; letter-spacing: 0.02em; color: ${LK.ink}; padding: 0 2px; }`,
     html: (oHtml || `    <div id="g0" class="o-tag clip" data-start="0" data-duration="0.1" data-track-index="1"></div>\n`) + sHtml + runHtml, js: oJs + sJs + runJs,
   });
 
@@ -412,7 +412,7 @@ ${G.html}${cardHtml}${credHtml}${fadeOut ? `    <div id="p-out" class="clip" dat
   // ── write
   const dir = join(ROOT, "film", cid);
   mkdirSync(join(dir, "compositions"), { recursive: true });
-  writeFileSync(join(dir, "index.html"), index({ title: `EP47 ${cid} ${clip.slug}`, dur: D, bg: "#ece5d6", hosts: [{ id: "pic" }, { id: "gfx" }, { id: "ovl" }, { id: "cap", kind: "captions" }], audio }));
+  writeFileSync(join(dir, "index.html"), index({ title: `EP48 ${cid} ${clip.slug}`, dur: D, bg: "#0c1317", hosts: [{ id: "pic" }, { id: "gfx" }, { id: "ovl" }, { id: "cap", kind: "captions" }], audio }));
   writeFileSync(join(dir, "compositions/pic.html"), pic);
   writeFileSync(join(dir, "compositions/gfx.html"), gfx);
   writeFileSync(join(dir, "compositions/cap.html"), cap);
