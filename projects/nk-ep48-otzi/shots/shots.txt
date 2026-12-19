@@ -1,42 +1,45 @@
 # clip|line|name|look|subject      (append only: the running number of a picture is its row)
 # G = generated picture (series style: a realistic documentary still), M = chart drawn in code (film/maps.mjs)
-N01|0|thermometer|G|a mercury thermometer of the 1810s with a brass scale plate hanging on the outside wall of a wooden farmhouse beside a small-paned window, frost on the lower panes, bare garden beyond under a grey sky
-N02|0|m_ne|M|ne
-N02|0|frost_field|G|a hill farm in New England in May 1816: rows of young corn seedlings blackened and killed by frost in a stony field, a dry-stone wall, a white clapboard farmhouse and barn, bare hills behind, hard cold morning light, a farmer far away seen from behind
-N02|1|m_snow|M|snow
-N02|1|june_snow|G|a New England village green in early June 1816 with snow falling on trees in full green leaf: white clapboard meeting house with a steeple, rail fences, a few tiny figures in dark coats far away, snow lying on green grass and on the leaves
-N02|3|corn_unripe|G|inside a New England barn in autumn 1816: a few thin unripe ears of maize hanging from a beam where there is room for hundreds, empty bins, a pitchfork, grey light through the open barn door, no person
-N02|6|wagons_west|G|a line of covered farm wagons drawn by oxen and horses leaving a New England hill village on a muddy road in 1817, families walking beside them seen from behind and far away, bare fields, the road leading west toward distant blue hills
-N02|7|atlantic|G|the grey North Atlantic under low cloud in 1816, a three-masted sailing ship small in the middle distance, a far coastline under sheets of rain at the horizon
-N03|0|m_europe|M|europe
-N03|0|rain_village|G|steady heavy rain on a village in western Europe in the summer of 1816: a flooded lane, a swollen stream under a stone bridge, half-timbered houses with dripping thatch, a church tower in mist, two tiny figures under a cloak far away
-N03|1|eng_garden|G|an English country garden in a cold wet July of 1816: a wooden weather-instrument box on a post beside a brick wall, a rain gauge, dripping fruit trees with no fruit, a brick manor house behind, low grey cloud
-N03|2|rot_field|G|a waterlogged wheat field in France in the late summer of 1816: uncut grain beaten flat and rotting in standing water, a few ruined sheaves, a cart stuck in the mud, crows, rain clouds
-N03|2|green_grapes|G|a vineyard on a Swiss hillside in November 1816: small hard green unripe grapes still hanging on vines whose leaves have fallen, frost on the ground, a lake and snowy mountains behind, a basket left empty
-N03|3|bread_riot|G|a market square of a European town in 1816 seen from a high window far above: a dense crowd of very small figures pressing round a grain merchant's house and a baker's shop, an overturned cart, a file of soldiers at one side, wet cobbles
-N03|5|lake_villa|G|a square villa with shuttered windows on a hillside above Lake Geneva in pouring rain in June 1816, dark water, the far mountains hidden in cloud, dripping trees, a small sailing boat pulled up on the shore
-N04|0|crowd_sky|G|townspeople of 1816 standing in a street and looking up at a dim dull-red sun in a hazy sky, all seen from behind and far away as small dark figures, church spire and chimneys, an uneasy brownish light
-N04|1|dry_fog|G|a harbour town on the east coast of the United States in 1816 under a dry reddish-brown haze: wharves, masts of sailing ships, brick warehouses, the sun a small dull red disc that casts almost no light
-N04|2|sunspots|G|the disc of the sun large in the sky, dimmed to a dull orange by haze so that it can be looked at, with a few small dark spots on its face, above the roofs and a church tower of a town; a tiny figure on a roof looking up, seen from behind
-N04|6|rods|G|the roofs of a small American town in 1816 with a tall iron lightning rod standing on every chimney and ridge, a church steeple with a rod, dark storm clouds and a distant flash of lightning
-N04|8|m_world0|M|world0
-N04|8|m_world1|M|world1
-N05|0|m_java|M|java
-N05|0|java_dusk|G|a coastal town on Java at dusk in April 1815: a whitewashed colonial fort with a flagstaff, tiled roofs, coconut palms, outrigger boats on the beach, small figures stopping in the street to listen toward the eastern horizon, heavy still air
-N05|2|m_tambora|M|tambora
-N05|2|tambora_far|G|a very large broad volcano on a tropical island seen across the sea from the deck rail of a sailing ship in April 1815, a towering dark column of ash rising from its summit and spreading into a flat cloud, the sea strewn with floating pumice
-N05|3|three_columns|G|night, April 1815: three separate columns of flame rising from the summit of an enormous volcano and joining into one mass of fire very high above it, glowing ash cloud, in the foreground the black outlines of a village of thatched stilt houses and palms
-N05|3|liquid_fire|G|night, April 1815: the whole flank of an enormous volcano glowing like a body of liquid fire, streams of fire pouring down every side, burning stones falling, the red light thrown on a dark sea, a tiny native boat far out
-N05|4|m_sound|M|sound
-N05|6|ash_village|G|a village on the island of Sumbawa after the eruption of 1815: thatched houses crushed under thick grey ash, bare broken palm trunks, a grey silent landscape under a dark sky, the truncated volcano far behind, no person
-N05|7|m_link|M|link
-N06|0|office_1913|G|a weather office of about 1913 with no person in it: a heavy wooden desk with papers, a brass barograph under a glass case, a row of thermometers, shelves of bound volumes, a tall window with a wind vane seen on a roof outside
-N06|1|laki|G|a volcanic fissure in Iceland in 1783: a long row of fire fountains along a crack in a black lava plain, a low bluish haze spreading over the land, a turf farmhouse and a few sheep far in the foreground
-N06|3|ice_core|G|a long clear cylinder of glacier ice lying in a wooden tray on a work bench, fine horizontal layers visible in it, one thin greyish band standing out among the layers, a measuring rule without numbers beside it, cold blue light
-N07|0|m_madras|M|madras
-N07|0|madras_fort|G|the sea front of Madras about 1815 in bright hot morning light: heavy surf on a long sandy beach, masula surf boats and catamarans, the low walls and flagstaff of Fort St George, white colonnaded buildings, palmyra palms, sailing ships at anchor in the roads
-N07|2|library|G|a reading room of an old library with no person in it: tall shelves of leather-bound journals, a rolling ladder, one large volume lying open on a reading desk under a green-shaded lamp, the pages shown only as grey lines
-N07|3|observatory|G|the Madras Observatory about 1815: a low whitewashed single-storey building with a flat roof and a small verandah in a garden of neem and palmyra trees, a tall granite pillar for instruments, a brass telescope on a stand, hard tropical sunlight, a far small figure in white
-N07|3|register|G|a large bound register of daily weather observations lying open on a teak desk in an observatory in India about 1815, both pages ruled in narrow columns filled with small illegible ink marks, a quill, an inkstand, a mercury thermometer and a brass barometer beside it
-N07|5|m_bengal|M|bengal
-N07|5|bengal_flood|G|the delta of Bengal in the rains of 1816: brown flood water spread over the fields, thatched huts on raised mounds, country boats with square sails, palms and bamboo, a heavy grey monsoon sky
+N01|0|pass_dawn|G|a high alpine pass at about 3,200 metres at first light in early summer: bare dark rock ridges, old snowfields, a shallow rocky hollow in the foreground half filled with snow, distant glaciated peaks, cold blue shadows, nobody there
+N01|2|table_finds|G|objects of the Copper Age laid out in a row on grey archival cloth on a conservation table: a small copper axe with a long bent wooden haft, a small flint dagger with a wooden handle, a hide quiver, a shoe of hide and grass netting, a cylindrical birch-bark container, cool even museum light, no person
+N01|6|gully_empty|G|a narrow rock gully about seven metres long between two low rock ribs on a high alpine ridge at dusk, filled with grey slushy ice and a little meltwater, loose stones around, heavy overcast sky, nobody there
+N02|0|m_alps|M|alps
+N02|1|melt_1991|G|a small alpine glacier in late summer after a hot season: dirty grey ice streaked with brown dust, meltwater streams running over the ice, bare wet rock at the margin, a high ridge above, hard clear September light, nobody there
+N02|2|hikers|G|two hikers of the year 1991 seen from behind and far away, in red and blue anoraks with rucksacks, walking down across trackless rock slabs and patches of old snow below a high alpine ridge, wide view, bright cold afternoon
+N02|3|gully_find|G|two hikers of the year 1991 seen from behind and far away standing still at the edge of a rocky hollow filled with meltwater and slush ice on a high alpine ridge, looking down into it, the hollow in shadow so nothing in it can be made out, wide view
+N02|5|recovery|G|a mountain rescue party of the year 1991 seen from far away on a high alpine ridge: four men in old-fashioned anoraks working with ice axes and ski poles at a rock hollow filled with ice, a small helicopter standing on the snowfield behind them, grey weather
+N02|6|lab_axe|G|an ancient small copper axe with a long wooden haft bent at a right angle lying on a plain table in a university institute room in 1991, a desk lamp, cardboard boxes and tissue paper beside it, no person
+N02|11|storm|G|a snowstorm on a high alpine ridge: snow driven sideways across dark rock, visibility closing in, a cairn of stones half buried, nobody there
+N03|0|xray_room|G|a hospital radiology reading room around the year 2001: a wall light box glowing with several large sheets of X-ray film seen at an angle and slightly out of focus so nothing can be read, a chair, a dim room, no person
+N03|1|arrowhead|G|a small leaf-shaped arrowhead of grey flint, finely chipped, with a short tang, lying alone on dark grey cloth, macro photograph, raking light
+N03|3|back_view|G|a lone man of the Copper Age seen from behind and far away walking up a snow slope toward a rocky pass, wearing a striped coat of light and dark hide, hide leggings and a fur cap, carrying a long stave and a frame pack, small in a wide mountain landscape
+N03|8|shaft|G|a broken wooden arrow shaft without a head, with remains of feather fletching, lying on wet stones beside melting snow, close view, grey light
+N04|3|ibex|G|a male alpine ibex with long curved ridged horns standing on a rock ledge high above a valley, patches of snow, early summer morning light
+N04|3|einkorn|G|ears and loose grains of einkorn wheat in a shallow wooden bowl beside strips of dried dark meat and a lump of pale fat on a flat stone, natural daylight, close view, no person
+N04|6|bracken|G|fronds of bracken fern on a forest floor in a mountain valley, some fronds still curled, dappled light
+N04|7|rest_spot|G|a sheltered resting place among boulders just below a high alpine pass: a small heap of grey embers on bare ground, a hide bag and a wooden frame pack leaning on a rock, a wide quiet view down a long valley, nobody there
+N05|1|pollen|G|pollen grains of several trees seen through a light microscope: translucent yellow and brown grains, round and with air sacs, on a pale bright field
+N05|3|timberline|G|the tree line in the central Alps at about 2,500 metres: the last scattered stone pines and spruces, dwarf shrubs, boulders, bare slopes and snow above, clear morning
+N05|4|valley_trees|G|the floor of a warm alpine valley in late spring at about 1,000 metres: hop-hornbeam trees in fresh green leaf with hanging pale catkins, a stony stream, steep wooded slopes rising on both sides, soft light
+N05|5|climb|G|a lone man of the Copper Age seen from behind and very far away, a small dark figure climbing a steep snowfield toward a notch in a rock ridge above 3,000 metres, late light, long shadow
+N06|2|flint_dagger|G|a small dagger with a short grey flint blade and a wooden handle beside its woven grass sheath, lying on a piece of brown hide, close view, soft light
+N06|4|village|G|a small farming hamlet of the Copper Age on a valley floor in the Alps, about 3300 BC: a few timber huts with thatched roofs, smoke, wattle fences, small plots of grain, goats, people only as tiny figures far away, wooded slopes behind, morning haze
+N06|6|bow_quiver|G|an unfinished longbow stave of yew, rough-hewn and without a string, leaning against a rock beside a hide quiver from which plain wooden arrow shafts without heads stick out, snow patches, grey light, no person
+N07|1|copper_axe|G|a Copper Age axe lying on bare rock beside old snow: a small trapezoid copper blade bound with dark birch tar and narrow leather strips into the forked end of a long yew haft bent at a right angle, close view, cold light
+N07|3|gear_laid|G|a brown bearskin cap with a chin strap, a pair of shoes of hide stuffed with dry grass, and a cylindrical birch-bark container lying on rock at the edge of melting snow, close view, no person
+N07|6|detective|G|a desk in a present-day police office in a German city at dusk: grey case folders, a ring binder, a desk lamp, photographs lying face down, a window with rain, no person
+N07|6|thirty_m|G|the view from behind a low rock rib across about thirty metres of old snow to a shallow rocky hollow on a high alpine ridge, as someone hiding there would see it, empty, nobody there, flat grey light
+N08|5|soot_awl|G|a pointed bone awl and a small heap of fine black charcoal soot on a flat stone, a few dried herbs beside them, close view, soft daylight
+N08|7|fungus|G|bracket fungi of the birch polypore growing on the white trunk of a birch tree in a mountain wood, close view
+N09|2|valley_home|G|a wide green valley on the south side of the Alps in morning light: a river, terraces with small grain plots, mixed woodland, high mountains with snow far behind, a few thatched huts very small in the distance
+N09|4|clothes|G|a museum reconstruction of Copper Age mountain clothing on a plain wooden stand without any head or face: a knee-length coat sewn from vertical strips of light and dark goat and sheep hide, hide leggings, a belt with a pouch, a bearskin cap resting beside it, shoes stuffed with grass, dark neutral background
+N09|5|m_copper|M|copper
+N09|7|m_anat|M|anat
+N09|7|farmers|G|early farmers about 5,000 years ago on a broad plain, seen from far away: two oxen pulling a simple wooden ard plough, a small figure behind it, plots of pale grain, low mud-and-timber houses, dust in warm light
+N09|9|workshop|G|a sculptor's studio where a life-size reconstruction figure of a prehistoric man is being built: the unfinished grey clay figure seen from behind, half covered with a cloth, modelling tools on a bench, daylight from a high window, no face visible
+N10|1|ice_wall|G|inside a crevasse of a glacier: walls of dense blue ice with trapped air bubbles and thin dark dust layers, light filtering from above, nobody there
+N10|3|snow_slope|G|a field of old spring snow lying over a rocky ridge at 3,200 metres, melt runnels and dirty patches on its surface, the dark edge of a rock gully just showing below it, sunshine and thin cloud
+N10|4|gully_melt|G|a rock gully on a high alpine ridge with the ice melted down to a pool of clear meltwater: stones, scraps of dry grass and bits of old leather lying in the shallow water, close wide view, bright day, nobody there
+N10|7|museum|G|a museum gallery with a dark wall and one small square window glowing with cold bluish light, three visitors seen from behind as silhouettes waiting in front of it, nothing visible through the window but frost
+N11|7|stele|G|a prehistoric standing stone of the Alps about 5,000 years old: a tall slab engraved with simple shapes of daggers, a belt and suns, standing in a mountain meadow, evening light, no person
+N11|9|descent|G|a single line of footprints going down a long snow slope from a high alpine ridge toward a dark valley far below, dusk, the first lights of the sky, nobody there

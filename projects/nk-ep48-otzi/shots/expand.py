@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 """shots/shots.txt -> shots/prompts.json, SHOTLIST.md.  Run from the project folder:  python3 shots/expand.py
-EP47 picture code. The film is a page; every picture is a print set into it. Kinds of picture:
+EP48 picture code. Every picture stands in the window of the evidence table. Kinds of picture:
 - G: a place or a thing as it might have looked, generated for this film in the series style
-  (a realistic documentary still, as in EP46 and before). People only far away, no face.
+  (a realistic documentary still, as in EP46 and before). People only far away and from behind, no face.
 - M: a chart drawn in code (film/maps.mjs), rendered to a still by tools/mapgen.mjs. The charts carry no political borders.
 Rules of this film:
-- No generated face of any real person. No writing in any generated picture: every text is a plate set in type by the film.
-- A generated picture is never offered as proof; where the voice speaks of a find or a document, the plate carries the claim.
-- The frost at Madras is NOT pictured anywhere: the film treats it as unproven."""
+- The body itself is NEVER pictured: no generated mummy, no generated X-ray or scan that could be read as the real one.
+  What the scans showed is drawn in code as a plain diagram (film/fx.mjs) and named as a drawing.
+- No generated face of any real person (the finders, the researchers, the detective). No reconstruction of his face.
+- No writing in any generated picture: every text is a plate set in type by the film.
+- A generated picture is never offered as proof; where the voice speaks of a find, the plate carries the claim.
+- The objects (axe, dagger, bow, quiver, shoes, cap) are pictured as likenesses after the published descriptions, not as the museum pieces."""
 import json, collections, os, re
 NOPE = "no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it"
 FRAME = "full-bleed 16:9 image filling the whole frame edge to edge with no black bars"
@@ -35,7 +38,7 @@ for raw in open("shots/shots.txt", encoding="utf8"):
     n = len(rows) + 1
     L = LOOK[look]
     row = {"n": n, "clip": clip, "q": q, "k": per[(clip, q)] - 1, "name": name, "look": look,
-           "file": f"EP47_{n:03d}_{clip}q{q:02d}_{name}.jpg"}
+           "file": f"EP48_{n:03d}_{clip}q{q:02d}_{name}.jpg"}
     if look == "W": row["work"] = subj; row["prompt"] = "REPRODUCTION, not generated. Find: " + subj
     elif look == "M": row["map"] = subj; row["prompt"] = "MAP, drawn in code: film/maps.mjs, " + subj
     elif look == "D": row["of"] = int(subj.split(":")[0].split()[-1]); row["prompt"] = "DETAIL, not generated: " + subj
@@ -46,7 +49,7 @@ for k, v in names.items():
     if v > 1: print("duplicate name", k); bad += 1
 json.dump(rows, open("shots/prompts.json", "w"), indent=1, ensure_ascii=False)
 nw = sum(1 for r_ in rows if r_["look"] in "WD"); nm = sum(1 for r_ in rows if r_["look"] == "M")
-md = [f"# EP47 கோடை வராத வருஷம்: shot list\n\n{len(rows)} pictures so far: {len(rows) - nw - nm} generated prints of places and things, {nm} charts drawn in code and {nw} reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.\n",
+md = [f"# EP48 பனி மனிதன் ஓட்ஸி: shot list\n\n{len(rows)} pictures so far: {len(rows) - nw - nm} generated prints of places and things, {nm} charts drawn in code and {nw} reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.\n",
       "Rules: **no generated face of a real person**; **no writing in any generated picture**; **the maps carry no political borders**.\n",
       "Looks: " + "; ".join(f"**{k}** {v[0]}" for k, v in LOOK.items()) + ".\n"]
 cur = None
