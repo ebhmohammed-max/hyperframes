@@ -366,8 +366,11 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
   for (const [a, b] of spans.sort((x, y) => x[0] - y[0])) { const L = runs.at(-1); if (L && a - L[1] < 0.7) L[1] = Math.max(L[1], b); else runs.push([a, b]); }
   let dim = "";
   runs.forEach(([a, b], k) => {
+    // EP48 (20 Dec 2026): a plate on the LAST line left 0.7 s before the clip end and took the darkening with it, so the picture came
+    // up bright for a moment before the table covered it (seen at the end of N01). Such a darkening now stays to the end of the clip.
+    const last = b > D - 1.3; if (last) b = D - 0.02;
     dim += `    <div id="xd${k}" class="fxb clip" data-start="${r(a)}" data-duration="${r(b - a)}" data-track-index="0" data-layout-allow-overflow><div id="xd${k}-i" class="fx-dim"></div></div>\n`;
-    js += `      tl.fromTo("#xd${k}-i", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, ${r(a)});\n      tl.to("#xd${k}-i", { opacity: 0, duration: 0.35, ease: "power2.in" }, ${r(b - 0.36)});\n`;
+    js += `      tl.fromTo("#xd${k}-i", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, ${r(a)});\n` + (last ? "" : `      tl.to("#xd${k}-i", { opacity: 0, duration: 0.35, ease: "power2.in" }, ${r(b - 0.36)});\n`);
   });
   html = dim + html;
   if (!html) html = `    <div id="x0" class="fxb clip" data-start="0" data-duration="0.1" data-track-index="1"></div>\n`;
