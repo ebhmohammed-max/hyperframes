@@ -14,6 +14,10 @@ TOP = {}
 # sun stays whole inside the window the hazy sky is carried 45 px further up (PADTOP: the top rows stretched). 023 flew a Dutch
 # tricolour over the fort; in April 1815 Java was under British rule, so the picture is cut below the flag (the bare staff stays).
 CROP = {}  # EP48: boxes are in the picture AFTER the black-bar trim
+# EP48 027 (cap, shoes, birch-bark container on rock): it came back with modern laced leather shoes and a metal buckle on the chin strap,
+# and a window without them is only 800 px wide and cuts the cap. The picture is not used: its place is taken by 002, the table
+# with the finds (axe, dagger, quiver, shoe with grass, birch-bark container), which shows what N07 line 3 lists. images/raw/027.jpg stays as generated.
+SAME = {27: 2}
 PADTOP = {}
 def paper_margin(g):
     """EP47: a print can come back with a margin of blank paper and a plate line (the style test did, on all four sides).
@@ -30,7 +34,7 @@ def paper_margin(g):
         out.append(n)
     return out
 for i, n in enumerate(range(a, b + 1)):
-    p = f"out/raw/{n:03d}.jpg"
+    p = f"out/raw/{SAME.get(n, n):03d}.jpg"
     if not os.path.exists(p): print("missing", n); continue
     im = Image.open(p).convert("RGB")
     # trim baked-in black bars (rows / columns that are almost black)
