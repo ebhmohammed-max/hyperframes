@@ -16,13 +16,17 @@ for z in $GD/EP48_narration_*.zip; do [ -e "$z" ] && unzip -o -q "$z" -d narrati
 for z in $GD/EP48_pictures_*.zip;  do [ -e "$z" ] && unzip -o -q "$z" -d images/raw/; done
 cp images/raw/*.jpg out/raw/ 2>/dev/null || true
 for m in $GD/EP48_clip_*.mp4; do [ -e "$m" ] && { b=$(basename "$m" .mp4); cp "$m" out/renders/${b#EP48_clip_}.mp4; }; done
+# a second render of a clip is on Drive as EP48_clip_<id>_v2.mp4 (the connector cannot replace a file): it takes the place of the first
+for m in out/renders/*_v2.mp4; do [ -e "$m" ] && mv -f "$m" "${m%_v2.mp4}.mp4"; done
+rm -rf shared/vo shared/plates             # they must be links; a real directory here breaks every render
 ln -sfn ../narration shared/vo; ln -sfn ../out/img shared/plates
 node tools/mapgen.mjs                      # the 11 maps → out/raw
-$PY tools/sheet.py 1 40 || true            # out/img; lists the pictures still missing
+$PY tools/sheet.py 1 43 || true            # out/img; lists the pictures still missing
 FX_STRICT=1 node script/build.mjs && $PY shots/expand.py
 have=$(cd narration && ls N[0-9][0-9].mp3 2>/dev/null | sed 's/.mp3//' | tr '\n' ' ')
-[ -n "$have" ] && $PY script/align.py $have
+# narration/align.json is in git (with the hand correction of N01): align.py is NOT run again here. After a new recording:
+#   $PY script/align.py <clip> && python3 script/align_fix.py
 [ -s narration/END.mp3 ] && $PY tools/endjson.py
 node film/title.mjs; node film/end.mjs
 [ -n "$have" ] && node film/gen.mjs $have  # prints MISSING for clips whose pictures are not all there
-echo "restored: $have; render with: bash tools/renderq.sh TITLE END <clips> (by start_process), then bash tools/join.sh full"
+echo "restored: $have; render with: bash tools/render.sh TITLE END <clips> (by start_process), then bash tools/join.sh full"
