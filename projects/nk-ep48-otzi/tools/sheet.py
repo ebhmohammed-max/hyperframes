@@ -19,6 +19,11 @@ CROP = {}  # EP48: boxes are in the picture AFTER the black-bar trim
 # with the finds (axe, dagger, quiver, shoe with grass, birch-bark container), which shows what N07 line 3 lists. images/raw/027.jpg stays as generated.
 SAME = {27: 2}
 PADTOP = {}
+# EP48 043 (footprints going down at dusk): the dark valley came back with the lights of a present-day town. The line it stands under
+# is about a man who went down 5,300 years ago, so the lights are put out: inside the box, every warm or bright point (and 4 px
+# around it) takes the colour of the dark ground next to it. Box in the picture after the trims: (left, top, right, bottom).
+LIGHTS = {43: (300, 215, 720, 470)}
+LIGHTS_PT = {43: [(616, 280), (659, 238), (612, 282), (662, 236)]}  # (a test "brighter than the ground around" also caught the snow edges and left smears)
 def paper_margin(g):
     """EP47: a print can come back with a margin of blank paper and a plate line (the style test did, on all four sides).
     A row or column belongs to the margin while it is light and almost uniform. Returns (left, top, right, bottom) in px."""
@@ -48,6 +53,16 @@ for i, n in enumerate(range(a, b + 1)):
     if min(pm) >= 4:  # a margin on all four sides (a chart has plain paper on one side only, and is left alone): cut it and 8 px more for the plate line
         print("paper", n, pm); w0, h0 = im.size; l_, t_, r_, b_ = [v + 8 for v in pm]; im = im.crop((l_, t_, w0 - r_, h0 - b_))
     if n in CROP: im = im.crop(CROP[n])
+    if n in LIGHTS:
+        import numpy as np
+        from PIL import ImageFilter
+        bx = LIGHTS[n]; reg = im.crop(bx); R = np.asarray(reg).astype(np.int16)
+        lum = R.mean(axis=2); warm = (R[:, :, 0] > R[:, :, 2] - 6) & (lum > 26)  # the valley is dark blue; a lamp is white or yellow
+        yy, xx = np.mgrid[0:R.shape[0], 0:R.shape[1]]
+        for px, py in LIGHTS_PT.get(n, []): warm |= (xx - (px - bx[0])) ** 2 + (yy - (py - bx[1])) ** 2 <= 49  # cold white lamps, named one by one
+        m = Image.fromarray((warm * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(2))
+        dark = reg.filter(ImageFilter.MinFilter(15)).filter(ImageFilter.GaussianBlur(5))
+        print("lights", n, int(warm.sum()), "px put out"); im.paste(Image.composite(dark, reg, m), bx[:2])
     if n in PADTOP:  # more sky above: the top rows' colour per column, smoothed, with the picture's own grain put back (plain stretching smeared the grain into streaks)
         import numpy as np
         w0, h0 = im.size; pad = PADTOP[n]; A = np.asarray(im).astype(np.float32)
