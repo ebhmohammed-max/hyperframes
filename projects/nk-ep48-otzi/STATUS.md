@@ -1,6 +1,6 @@
 # EP48 · பனி மனிதன் ஓட்ஸி · status
 
-Last update: 20 Dec 2026 (turn 4 of this film). Branch `arena/d486087a-hyperframes`. Drive folder `EP48_Otzi`, id `1Sa2gSHx0lx22EpjnvAPdfmjB1xYVHpQd`.
+Last update: 21 Dec 2026 (turn 5 of this film): **the film is finished and on Drive.** Branch `arena/d486087a-hyperframes`. Drive folder `EP48_Otzi`, id `1Sa2gSHx0lx22EpjnvAPdfmjB1xYVHpQd`.
 
 ## Done
 - Script frozen: 11 clips (N01–N11), 106 lines, 1,637 words. Form: the clock run backwards. Opening YOU, closing REF.
@@ -25,12 +25,27 @@ Last update: 20 Dec 2026 (turn 4 of this film). Branch `arena/d486087a-hyperfram
   `EP48_clip_N05.mp4` `1LTNAFmY16NS8tVJL9q4VLG6IP-pWbiyp`; `EP48_clip_N06.mp4` `1NLnhhIihFsN1qADScvOy7RoUJXATf97Z`;
   `EP48_clip_N07.mp4` `1avDr_fm9dU6bEqib9YhWEVP7lXTQxmTE`; `EP48_clip_N08.mp4` `1mlkLTYrKScOe5FP8_jgt_aJsNTRNm1-_`.
 
+## Done on 21 Dec (turn 5)
+- Pictures **032, 033, 036–043** generated and looked at; all used. Drive: `EP48_pictures_d.zip` `1WJCTwuO1a64YpBSjozIUJYbwa5tkAscj` (as generated).
+  **043** (the way down at dusk) came back with the lights of a present-day town in the valley: painted out by program in `tools/sheet.py`
+  (`LIGHTS`: warm points inside a box; `LIGHTS_PT`: four named cold lamps, discs of 7 px; 743 px in all). Three earlier tries by a
+  "brighter than the ground around" rule left a dark rectangle or smears: do not go back to them.
+- Checks before the last renders: `caplines.mjs` 0 of 319 captions on more than two lines; `lint_empty.mjs` no screen without a plate over 2 s;
+  `statwidth.mjs` 159 texts, 0 too wide; `platecheck.mjs` lists 86 plate words that the voice does not say (a list, not a fault).
+- Rendered and looked at in frames (18 each): **N09** (91.6 s), **N10** (84.1 s), **N11** (77.2 s; rendered after the 043 mend, no lights in its last frames).
+  Drive: `EP48_clip_N09.mp4` `13JBLIUBdQ99NSPPj-41y-IzkBp01ew1-`; `EP48_clip_N10.mp4` `1hw7k3R2IHqcQpoiXQ55YrtsNs7yFwMMJ`; `EP48_clip_N11.mp4` `1C4skrgqQ11djmB1iRBzQ8fio_8ccPE6n`.
+- **The film:** `tools/join.sh full` → `out/final/EP48_Otzi_FULL_1080p.mp4`, 520,041,986 bytes, 949.6 s (15 min 50 s),
+  md5 `60f72bc5624b0c8383fc0e4fa7740245`; -14.7 LUFS, peak -3.2 dBFS (gain 2.5 dB, `tools/gain.txt`); decoded from start to end without an error;
+  21 frames of the joined film looked at. **Drive: file id `1nJAZ0GVEE2JO6p7aQUmiQGghp0L3h_EY`**, size and md5 equal the local file.
+  Sent by the relay (`../nk-ep45-silkroad/tools/relay/README.md`): 6 pieces of 97,517,568 bytes in two pushes, edge function `ep48-relay`.
+  The first call, with blocks of 64 MB, sent the first piece and then failed (`WORKER_RESOURCE_LIMIT`); the second, with blocks of 16 MB,
+  took up at byte 97,517,568 and finished in 10.5 s. One base (the sha of the second push) served all six pieces. Afterwards: the branch was reset to the commit before the pieces and pushed with force, the edge function was deleted.
+- `PUBLISH.md` written (file, upload settings, description with chapters and sources, doubts, checked / not checked).
+- N02 has no darkening plate at all, so the 20 Dec mend of `film/fx.mjs` does not concern it; N02 did not need a second render.
+
 ## Not done
-- Pictures **032, 033, 036–043** (10 pictures, one turn). Prompts: field `prompt` of `shots/prompts.json`.
-  Copy `images/raw` → `out/raw`, `tools/sheet.py`, look at each, zip to Drive as `EP48_pictures_d.zip`.
-- Renders: **N09–N11** (wait for the last ten pictures).
-  Before each: `tools/stills.py <clip>`; after: `tools/frames.py`; upload each clip.
-- `tools/join.sh full`, loudness, relay of the full film to Drive, `PUBLISH.md`, checks `platecheck.mjs`, `caplines.mjs`, `lint_empty.mjs`, `statwidth.mjs`.
+- Nothing on the list. Nobody has listened to the narration or watched the film through: see `PUBLISH.md`, sections 4 and 5.
+- Open offer: picture 027 (his gear laid out) can be generated again and N07, N08 rendered again; the table of finds (002) stands in for it now.
 
 ## After a reset of the workspace
 `git fetch` + fast-forward, `bash tools/setup.sh`, download the Drive zips of this folder (`download_file` → `google_drive/`),
@@ -38,7 +53,7 @@ unzip narration zips into `narration/`, picture zips into `images/raw/`, then `c
 `$PY tools/sheet.py 1 43`, `node script/build.mjs`, `python3 script/align_fix.py` (after `align.py` only), `node film/gen.mjs <clips>`.
 Or, after the downloads: `bash tools/restore.sh` (it does all of this and never runs `align.py`). Do not use the old `EP48_clip_N01.mp4`.
 
-## Doubts so far
+## Doubts (the full list is in `PUBLISH.md`)
 - Nobody has listened to the narration; texts were sent from `narration/text/Nxx.txt` and not compared word for word afterwards.
 - Facts come from search extracts only; the [M] items of `FACT_SHEET.md` are unconfirmed general knowledge.
 - The aligner flagged N01 lines 1–2; mended by hand from the pause list. Other clips: not flagged, not listened to.

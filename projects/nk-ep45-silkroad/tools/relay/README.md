@@ -100,3 +100,9 @@ Drive, with the right size and md5, after 2 h 15 min; with what was learnt it sh
   The loop does not need the work machine: it keeps going in the database between turns of work.
 - Afterwards: both functions (`ep45-relay9`, `ep45-relay10`) deleted, the table dropped, the branch back at its head.
   The second upload session (1.7 GB, never finished) expires by itself on 24 Dec; it leaves no file.
+
+## EP48 (21 Dec 2026)
+520 MB, 6 pieces, two pushes, two calls. A call with `ch: 67108864` (blocks of 64 MB) sent one piece and then died with
+`WORKER_RESOURCE_LIMIT`; the next call with `ch: 16777216` took up where it stopped and finished the other 422 MB in 10.5 s.
+Keep the block at 16 MB. Size and md5 on Drive equalled the local file. Function slug `ep48-relay`, deleted afterwards;
+branch reset to the commit before the pieces.
