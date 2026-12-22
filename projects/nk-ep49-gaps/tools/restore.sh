@@ -1,6 +1,6 @@
 #!/bin/bash
 # After a workspace reset: put back what git does not keep (narration mp3 files, generated pictures, out/), from the zips
-# of the Drive folder EP49_Gaps (id 1Sa2gSHx0lx22EpjnvAPdfmjB1xYVHpQd). Download every EP49_narration_*.zip and
+# of the Drive folder EP49_Gaps (id 1dAzKf9i9arcA_qYxKm2dGAcVaP9Gk5as). Download every EP49_narration_*.zip and
 # EP49_pictures_*.zip first with the Drive connector (download_file; they land in <repo>/google_drive/):
 #   EP49_narration_<x>.zip   Nxx.mp3, END.mp3 (flat)
 #   EP49_pictures_<x>.zip    NNN.jpg as generated (flat)

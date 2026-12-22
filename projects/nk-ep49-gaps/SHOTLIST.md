@@ -1,6 +1,6 @@
 # EP49 வரலாற்றுல இருந்த இடைவெளிகள்: shot list
 
-22 pictures so far: 20 generated prints of places and things, 2 charts drawn in code and 0 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
+23 pictures so far: 20 generated prints of places and things, 3 charts drawn in code and 0 reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.
 
 Rules: **no generated face of a real person**; **no writing in any generated picture**; **the maps carry no political borders**.
 
@@ -92,3 +92,9 @@ Inside a clean laboratory for ancient DNA: gloved hands in white sleeves holding
 
 **022** `EP49_022_N07q06_mound_dusk.jpg` [G] (N07 q06: “ஆறாவது சாவி எப்படி இருக்கும்? இன்னும் தோண்டாத ஒரு மேட்டுல இருக்கற, ரெண்டு மொழியில எழுதின ஒரு பலகையா? ஏற்கனவே ஏதோ ஒரு அருங்காட்சியக அலமாரியில இருக்கற ஒரு துண்டா?”)  
 A long low unexcavated mound of earth rising from a flat dry plain in north-west India at dusk, scattered potsherds and thorn bushes on its slope, a dry river bed beside it, the last orange light on the horizon, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N06
+
+**023** `EP49_023_N06q00_m_europe.jpg` [M] (N06 q00: “1347-ல இருந்து அஞ்சே வருஷத்துல ஐரோப்பாவோட மக்கள்ல மூணுல ஒரு பங்குல இருந்து பாதி வரைக்கும் செத்தாங்கன்னு ஒரு மதிப்பீடு. அதுக்குப் பேரு கறுப்பு மரணம்.”)  
+MAP, drawn in code: film/maps.mjs, europe

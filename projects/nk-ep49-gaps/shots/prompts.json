@@ -220,5 +220,16 @@
   "look": "G",
   "file": "EP49_022_N07q06_mound_dusk.jpg",
   "prompt": "A long low unexcavated mound of earth rising from a flat dry plain in north-west India at dusk, scattered potsherds and thorn bushes on its slope, a dry river bed beside it, the last orange light on the horizon, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 23,
+  "clip": "N06",
+  "q": 0,
+  "k": 0,
+  "name": "m_europe",
+  "look": "M",
+  "file": "EP49_023_N06q00_m_europe.jpg",
+  "map": "europe",
+  "prompt": "MAP, drawn in code: film/maps.mjs, europe"
  }
 ]

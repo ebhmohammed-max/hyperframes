@@ -45,11 +45,11 @@ export const LOCK = (c, w = 2.8) => `<svg class="kr-ic" width="64" height="26" v
  *  else: the ring never names a part before its turn. The last row (the lock without a key) keeps its lock even when told.
  *  → { html, css, n } for a block of width w at (x, y). (Exported as sheet() and clock() too: the engine calls it by those names.) */
 export function ring(id, { x, y, w, upto, rowH = 86, all = false }) {
-  const parts = CLIPS.filter((c) => c.title), n = parts.length, YW = 112, KW = 262, IC = 84;
+  const parts = CLIPS.filter((c) => c.title), n = parts.length, YW = 96, KW = 244, IC = 76;
   let rows = "";
   parts.forEach((c, k) => {
     const no = k + 1, st = all || no < upto ? "done" : no === upto ? "now" : "todo", open = no < n;
-    const fs = Math.min(31, Math.floor((w - IC - YW - KW - 8) / (1.08 * tw(c.stamp))));
+    const fs = Math.max(25, Math.min(31, Math.floor((w - IC - YW - KW - 8) / (1.08 * tw(c.stamp)))));
     rows += `<div class="kr-row kr-${st}${open ? "" : " kr-shut"}"${st === "now" ? ` id="${id}-now"` : ""}>${st === "todo" || !open ? LOCK(st === "todo" ? "rgba(245,236,217,0.4)" : L.ink) : KEY(L.red)}${st === "todo" ? "" : `<span class="kr-y">${esc(c.yr)}</span><span class="kr-k">${esc(c.kind)}</span><span class="kr-t" style="font-size: ${fs}px">${esc(c.stamp)}</span>`}</div>`;
   });
   const css = `
@@ -64,7 +64,7 @@ export function ring(id, { x, y, w, upto, rowH = 86, all = false }) {
     #${id} .kr-t { font: 400 31px/1.3 "NK Tiro Tamil", "NK Serif Tamil", serif; color: ${L.ink2}; }
     #${id} .kr-now .kr-y, #${id} .kr-now .kr-t { color: ${L.ink}; }
     #${id} .kr-shut .kr-k { color: ${L.ink}; }`;
-  const html = `<div id="${id}"><div class="kr-head"><span>சாவிக் கொத்து</span><i>சாவி கிடைச்ச வருஷ வரிசையில</i></div><div class="kr-body">${rows}</div></div>`;
+  const html = `<div id="${id}"><div class="kr-head"><span>சாவிக் கொத்து</span><i>வருஷ வரிசையில</i></div><div class="kr-body">${rows}</div></div>`;
   return { html, css, n };
 }
 export const sheet = ring, clock = ring;

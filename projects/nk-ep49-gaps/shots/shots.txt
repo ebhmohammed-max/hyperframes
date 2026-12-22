@@ -22,3 +22,4 @@ N06|4|valley_stones|G|a few small rounded grey boulders, each with a simple cros
 N06|5|m_plague|M|plague
 N06|7|lab_tooth|G|inside a clean laboratory for ancient DNA: gloved hands in white sleeves holding a single old human tooth with steel tweezers above a sterile steel tray under bright white light, the worker in a full white protective suit seen only from the chest down, no face
 N07|6|mound_dusk|G|a long low unexcavated mound of earth rising from a flat dry plain in north-west India at dusk, scattered potsherds and thorn bushes on its slope, a dry river bed beside it, the last orange light on the horizon, nobody there
+N06|0|m_europe|M|europe
