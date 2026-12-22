@@ -1,8 +1,8 @@
 # EP49 · வரலாற்றுல இருந்த இடைவெளிகள் · fact sheet
 
-Topic given by the user: "Hidden Gaps In History We Now Understand". Gathered 22 Dec 2026: twelve web searches, two abstracts read on the publisher's page (PNAS 2013, Nature 2011).
+Topic given by the user: "Hidden Gaps In History We Now Understand". Gathered 22 Dec 2026: sixteen web searches (thirteen before the recording, three after it), two abstracts read on the publisher's page (PNAS 2013, Nature 2011).
 **Limit of this sheet:** search extracts and abstracts; no paper was read in full; no specialist read the script.
-**The change against EP48 (the "1% better"):** EP48 went to the recording with ten facts marked [M] (general knowledge, unconfirmed). Here every spoken fact was found in a source BEFORE the recording; what could not be found was taken out of the script or reworded (list in section 8). Marks: **[S]** in a search extract · **[P]** on a page that was read · **[I]** our inference or sum, said as such or tagged "our reading".
+**The change against EP48 (the "1% better"):** EP48 went to the recording with ten facts marked [M] (general knowledge, unconfirmed). Here the aim was that every spoken fact is found in a source BEFORE the recording; what could not be found was taken out of the script or reworded (section 8). **The aim was met for most lines, not for all:** four statements were recorded first and looked up afterwards (section 9). All four were then found in a source and none needed a new recording, but the order was wrong for them, and the claim "every fact before the recording" would not be true. Marks: **[S]** in a search extract · **[P]** on a page that was read · **[I]** our inference or sum, said as such or tagged "our reading".
 
 ## 1. Ashoka (key: one word, 1837)
 - 14th century: Firuz Shah Tughlaq had two pillars brought to Delhi (from Topra and Meerut); nobody could read the letters. [S] upsceducation.in, theitihasa.com
@@ -52,3 +52,14 @@ Topic given by the user: "Hidden Gaps In History We Now Understand". Gathered 22
 - "118 stones of one year, 1338" → "of two years, 1338 and 1339"; "eight years before" → "seven or eight".
 - "Plague does not spread in winter" (Twigg's argument) → taken out.
 - Hrozný's desk "in a military office" (picture prompt) → a plain study.
+
+## 9. Recorded first, looked up afterwards (22 Dec, after the recording)
+- N03: Hrozný's sentence of 1915 ("nu NINDA-an ezzatteni watar-ma ekutteni", "now you will eat bread and drink water") and his conclusion that Hittite is Indo-European. Found afterwards in a search extract; agrees with the script. [S]
+- N04 line 4: "about 640 km between the two places". Found afterwards: Britannica (Harappa) gives "about 400 miles (644 km)". [S] **Remaining doubt:** from the coordinates used for the chart (72.87° E, 30.63° N and 68.14° E, 27.33° N) the straight line is nearer 590 km; a road route is given as 688 km. The spoken figure is the printed one and is said with "about".
+- N05 line 1: "for over a hundred years researchers studied the stone temples and inscriptions". Found afterwards: the École française d'Extrême-Orient worked in Cambodia from about 1900 and the Conservation d'Angkor dates from 1908; the Sanskrit inscriptions were read from 1879. [S] cambodianess.com, khmerstudies.org (Biard)
+- N06 line 1: "from the 1980s some researchers denied it: plague does not spread this fast, it is another disease". Found afterwards: Graham Twigg, 1984 (doubts on the speed of spread among others); Samuel Cohn, 2002 ("spread about as fast per day as modern bubonic plague did in a year"). [S] the-independent.com (29 June 2002), erenow.org (The Black Death in London)
+
+## 10. Still resting on search extracts only
+- The two pillars brought to Delhi by Firuz Shah Tughlaq (the page that was to confirm it returned an error).
+- The count of "over 1,400 sites" (one page says over 1,500).
+- "More than 100 attempts" at the Indus signs (newspaper reports of January 2025).

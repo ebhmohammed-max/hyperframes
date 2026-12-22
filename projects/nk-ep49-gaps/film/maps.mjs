@@ -1,20 +1,22 @@
-// EP48: the charts, in the look of the evidence table: dark land on a darker sea, coasts ruled in ice blue, a faint graticule, names in
-// chalk white. Ice-blue hatching is a SIGN for a region ("about here"), ember orange is kept for the place of the find.
-// Every chart is one drawing made here from the same parts: the land (film/land.json, Natural Earth 1:50m, no political borders
-// anywhere), a graticule, washes, words, towns, marks. tools/mapgen.mjs renders each spec named in shots/shots.txt (look M) to a still.
-// Accuracy: the find spot (Tisenjoch) 10.84° E, 46.78° N; the copper district of southern Tuscany about 11.0° E, 43.1° N (a region, not a mine);
-// Anatolia is a wash over the middle of the peninsula. The straight lines are signs of "came from", not routes.
+// EP49: the charts, in the look of the key ring: umber land on a darker ground, coasts ruled in dull brass, a faint graticule, names in
+// ivory. Verdigris hatching is OUR sign for a region ("about here", never a border); brass is kept for the key: the place or the link
+// that closed the gap. Every chart is one drawing made here from the same parts: the land (film/land.json, Natural Earth 1:50m, no
+// political borders anywhere), a graticule, washes, words, towns, marks. tools/mapgen.mjs renders each spec named in shots/shots.txt
+// (look M) to a still.
+// Accuracy: Harappa 72.87° E, 30.63° N; Mohenjo-daro 68.14° E, 27.33° N (the straight line between them is a sign of "the same seal",
+// not a road; the voice's "about 640 km" is the often printed 400 miles, the straight line is nearer 590 km). The burial grounds of
+// Kara-Djigach and Burana lie in the Chüy valley, about 74.9° E, 42.8° N: one brass dot stands for both. The wash over the Tian Shan
+// is the authors' "somewhere in this region". No line runs from there to the Black Sea: how the disease went west is not known.
 import { readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 const HERE = dirname(fileURLToPath(import.meta.url));
 const LAND = JSON.parse(readFileSync(join(HERE, "land.json"), "utf8"));
-export const MP = { sea: "#0a171e", land: "#22333c", coast: "#6fa9bd", ink: "#e9eff1", ink2: "#b7c5cb", dim: "rgba(233,239,241,0.6)", halo: "#0c1317", blue: "#7cc4dc", red: "#f07a48", gold: "#d8a94a", teal: "#7cc4dc" };
+export const MP = { sea: "#120c07", land: "#32261a", coast: "#8f7446", glow: "#c99a4a", ink: "#f5ecd9", ink2: "#cdbfa3", dim: "rgba(245,236,217,0.6)", halo: "#0f0a06", blue: "#78c9b2", red: "#eab54a", gold: "#eab54a", teal: "#78c9b2" };
 
 // places: key → [lon, lat, Tamil name]
 export const T = {
-  albany: [-73.76, 42.65, "ஆல்பனி"], dennysville: [-67.23, 44.9, ""], madras: [80.27, 13.08, "மெட்ராஸ்"], tambora: [117.99, -8.25, "தம்போரா"],
-  geneva: [6.14, 46.2, "ஜெனீவா"], bologna: [11.34, 44.49, "பொலோனியா"],
+  harappa: [72.87, 30.63, "ஹரப்பா"], mohenjo: [68.14, 27.33, "மொகஞ்சதாரோ"],
 };
 const merc = (lat) => Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360));
 /** projection for a window [lon0, lon1, centre latitude]; the centre latitude lands on y = cy (the middle of the print window) */
@@ -63,9 +65,9 @@ export function mapSvg(spec) {
   <clipPath id="c-land"><path d="${land}"/></clipPath>
 </defs>
 <rect width="1920" height="1080" fill="${MP.sea}"/>
-<path d="${land}" fill="none" stroke="${MP.blue}" stroke-width="52" stroke-linejoin="round" opacity="0.05"/>
-<path d="${land}" fill="none" stroke="${MP.blue}" stroke-width="30" stroke-linejoin="round" opacity="0.07"/>
-<path d="${land}" fill="none" stroke="${MP.blue}" stroke-width="13" stroke-linejoin="round" opacity="0.13"/>
+<path d="${land}" fill="none" stroke="${MP.glow}" stroke-width="52" stroke-linejoin="round" opacity="0.05"/>
+<path d="${land}" fill="none" stroke="${MP.glow}" stroke-width="30" stroke-linejoin="round" opacity="0.07"/>
+<path d="${land}" fill="none" stroke="${MP.glow}" stroke-width="13" stroke-linejoin="round" opacity="0.13"/>
 <path d="${land}" fill="${MP.land}" stroke="${MP.coast}" stroke-width="1.7" stroke-linejoin="round"/>`;
   // graticule
   const g = spec.grat || (px < 12 ? 30 : px < 40 ? 10 : 5); let gr = "";
@@ -100,14 +102,13 @@ export function mapSvg(spec) {
   return s;
 }
 
-/** the charts of the film. Names stand only where the voice of that clip says them. */
-const FIND = [10.84, 46.78];
+/** the charts of the film. Names stand only where the voice has said them by that line. */
 export const MAPS = {
-  // N02 line 0: "between Italy and Austria, the Alps"
-  alps: { win: [3, 19, 46.0], washes: [[10.6, 46.75, 5.2, 0.95, "blue", -6]], marks: [["fire", ...FIND, 20]], words: [["இத்தாலி", 10.8, 44.55, 50, MP.ink, 0.2], ["ஆஸ்திரியா", 15.6, 47.2, 44, MP.ink, 0.12], ["ஆல்ப்ஸ் மலை", 6.6, 45.3, 40, MP.blue, 0.06]] },
-  // N09 line 5: the copper of the axe came from Tuscany, hundreds of kilometres to the south
-  copper: { win: [2, 22, 44.9], marks: [["link", 11.0, 43.1, ...FIND], ["dot", 11.0, 43.1, 11, "red"], ["fire", ...FIND, 18]], words: [["டஸ்கனி", 13.3, 42.95, 46, MP.red, 0.06], ["ஆல்ப்ஸ்", 7.4, 47.0, 40, MP.blue, 0.1]] },
-  // N09 line 7: nine tenths of his ancestry from Anatolia (today's Turkey), with farming, into Europe
-  anat: { win: [-10, 46, 42.5], washes: [[33, 39, 5.4, 2.0, "blue", 0]], marks: [["link", 33, 39, ...FIND], ["fire", ...FIND, 16]], words: [["அனடோலியா", 33.2, 38.6, 46, MP.ink, 0.06], ["ஐரோப்பா", 9, 48.9, 44, MP.dim, 0.34]] },
+  // N04 line 4: Harappa and Mohenjo-daro, the same seal at both; the wash is the sign for the region of the sites (line 8). Used again in N07.
+  indus: { win: [58, 84, 27.6], washes: [[71.6, 27.6, 5.6, 3.9, "blue", -38]], marks: [["link", 72.87, 30.63, 68.14, 27.33]], towns: [["harappa", "r", { big: 1 }], ["mohenjo", "l", { big: 1 }]] },
+  // N06 line 0: Europe, 1347 and the five years after. One name; the figures stand on the plates.
+  europe: { win: [-14, 46, 49.5], words: [["ஐரோப்பா", 13.5, 49.2, 64, MP.ink, 0.34]] },
+  // N06 line 5: the valley in Kyrgyzstan (brass: the key lay here) and the Black Sea, far to the west; line 9: "somewhere in this mountain region"
+  plague: { win: [22, 92, 42.5], washes: [[77.5, 41.8, 7.2, 2.1, "blue", -8]], marks: [["dot", 74.9, 42.8, 12, "red"]], words: [["கிர்கிஸ்தான்", 76.2, 46.6, 44, MP.red, 0.06], ["கருங்கடல்", 34.3, 42.7, 34, MP.ink, 0.04]] },
 };
 for (const [k, v] of Object.entries(MAPS)) v._name = k;

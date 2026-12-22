@@ -45,7 +45,7 @@ export const LOCK = (c, w = 2.8) => `<svg class="kr-ic" width="64" height="26" v
  *  else: the ring never names a part before its turn. The last row (the lock without a key) keeps its lock even when told.
  *  → { html, css, n } for a block of width w at (x, y). (Exported as sheet() and clock() too: the engine calls it by those names.) */
 export function ring(id, { x, y, w, upto, rowH = 86, all = false }) {
-  const parts = CLIPS.filter((c) => c.title), n = parts.length, YW = 96, KW = 244, IC = 76;
+  const parts = CLIPS.filter((c) => c.title), n = parts.length, YW = 96, KW = 250, IC = 76;
   let rows = "";
   parts.forEach((c, k) => {
     const no = k + 1, st = all || no < upto ? "done" : no === upto ? "now" : "todo", open = no < n;
@@ -60,7 +60,7 @@ export function ring(id, { x, y, w, upto, rowH = 86, all = false }) {
     #${id} .kr-row { display: flex; align-items: center; height: ${rowH}px; white-space: nowrap; border-bottom: 1px solid rgba(245,236,217,0.12); }
     #${id} .kr-ic { flex: none; width: 64px; margin-right: ${IC - 64}px; }
     #${id} .kr-y { flex: none; width: ${YW}px; font: 600 31px/1.3 "NK Anek Tamil", sans-serif; font-variant-numeric: lining-nums tabular-nums; color: ${L.ink2}; }
-    #${id} .kr-k { flex: none; width: ${KW}px; font: 600 29px/1.3 "NK Anek Tamil", sans-serif; color: ${L.red}; }
+    #${id} .kr-k { flex: none; width: ${KW}px; font: 600 27px/1.3 "NK Anek Tamil", sans-serif; color: ${L.red}; }
     #${id} .kr-t { font: 400 31px/1.3 "NK Tiro Tamil", "NK Serif Tamil", serif; color: ${L.ink2}; }
     #${id} .kr-now .kr-y, #${id} .kr-now .kr-t { color: ${L.ink}; }
     #${id} .kr-shut .kr-k { color: ${L.ink}; }`;

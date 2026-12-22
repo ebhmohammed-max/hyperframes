@@ -16,6 +16,6 @@
 | N07 | 6 | none yet | ? | the Indus signs (closing OPEN) | 69 s |
 | END | | | | three phrases and the request | 9 s |
 
-Voice 587 s; with the title (10 s), six part cards and the end card the film will run about 10 min 40 s.
+Voice 578 s (measured); with the title (10 s), six part cards and the end card the film will run about 10 min 40 s.
 Opening CLAIM, closing OPEN (rows 47 and 48 used NUM | FACT and YOU | REF).
 Threads: the seal of part 3 comes back as the lock of part 6; the five keys are named in the opening, on every part card and once more before the end.
