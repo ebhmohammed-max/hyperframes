@@ -1,0 +1,224 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "shelf_gap",
+  "look": "G",
+  "file": "EP49_001_N01q00_shelf_gap.jpg",
+  "prompt": "A long shelf of old leather-bound volumes with plain worn spines in a dim archive, and in the middle of the row a dark empty gap where several volumes are missing, dust on the bare shelf board, soft side light from a tall window, no person. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 2,
+  "k": 0,
+  "name": "old_lock",
+  "look": "G",
+  "file": "EP49_002_N01q02_old_lock.jpg",
+  "prompt": "A heavy old iron padlock hanging closed on the hasp of a thick weathered wooden door of an archive room, the keyhole dark and empty, no key anywhere, low warm side light, shallow depth of field, no person. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 3,
+  "clip": "N02",
+  "q": 0,
+  "k": 0,
+  "name": "pillar_delhi",
+  "look": "G",
+  "file": "EP49_003_N02q00_pillar_delhi.jpg",
+  "prompt": "A single tall tapering polished pale sandstone pillar of great age standing on top of a ruined three-storey stepped rubble-stone building with arched cells, seen from a distance in dusty evening light on the north Indian plain, the surface of the pillar too far away to show any marks, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 4,
+  "clip": "N02",
+  "q": 1,
+  "k": 0,
+  "name": "rock_edict",
+  "look": "G",
+  "file": "EP49_004_N02q01_rock_edict.jpg",
+  "prompt": "A huge rounded granite boulder with one smoothed sloping face in dry scrub forest at the foot of a rocky hill in central India, the smoothed face lying in deep shadow so that no marks can be made out, dry grass and thorn trees, hard midday light, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 5,
+  "clip": "N02",
+  "q": 2,
+  "k": 0,
+  "name": "sanchi_rail",
+  "look": "G",
+  "file": "EP49_005_N02q02_sanchi_rail.jpg",
+  "prompt": "The massive plain stone railing and a stone gateway around a great hemispherical stupa of brick and stone on a hilltop in central India in early morning light, seen along the curve of the railing, weathered stone uprights and crossbars, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 6,
+  "clip": "N02",
+  "q": 6,
+  "k": 0,
+  "name": "palm_leaf",
+  "look": "G",
+  "file": "EP49_006_N02q06_palm_leaf.jpg",
+  "prompt": "A bundle of old palm-leaf manuscript strips tied shut between two plain wooden boards with a cord, lying on a low wooden table in the library of a Buddhist monastery in Sri Lanka in the 1830s, a small brass oil lamp burning beside it, whitewashed wall, the leaves closed so that no writing shows, no person. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 7,
+  "clip": "N02",
+  "q": 7,
+  "k": 0,
+  "name": "maski_rock",
+  "look": "G",
+  "file": "EP49_007_N02q07_maski_rock.jpg",
+  "prompt": "A low cave shelter under a great overhanging granite boulder on a rocky hillside in the dry Deccan plateau of south India, tumbled boulders, thorn scrub and red earth, the inner rock face in shade, late afternoon light, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N03",
+  "q": 0,
+  "k": 0,
+  "name": "temple_hall",
+  "look": "G",
+  "file": "EP49_008_N03q00_temple_hall.jpg",
+  "prompt": "The great columned hall of an ancient Egyptian temple: rows of colossal sandstone columns with papyrus-shaped capitals, shafts of sunlight falling through dust between them, the column surfaces weathered smooth and in shadow so that no carvings can be read, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N03",
+  "q": 2,
+  "k": 0,
+  "name": "hattusa_ruins",
+  "look": "G",
+  "file": "EP49_009_N03q02_hattusa_ruins.jpg",
+  "prompt": "The ruins of a Bronze Age city spread over the rocky slopes of a highland valley in central Anatolia: long low footings of rough limestone walls outlining many rooms, grass and thistles, bare rounded hills behind, cool overcast light, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 10,
+  "clip": "N03",
+  "q": 3,
+  "k": 0,
+  "name": "tablets_trench",
+  "look": "G",
+  "file": "EP49_010_N03q03_tablets_trench.jpg",
+  "prompt": "An archaeological trench of the year 1906 in dry earth with dozens of broken fragments of baked clay tablets lying half uncovered among burnt mudbrick rubble, their surfaces crusted with earth so that no marks can be read, a hand brush and a wooden crate lined with straw at the edge, no person. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N03",
+  "q": 4,
+  "k": 0,
+  "name": "lion_gate",
+  "look": "G",
+  "file": "EP49_011_N03q04_lion_gate.jpg",
+  "prompt": "A city gate of a Bronze Age Anatolian capital: two weathered stone lions carved from great blocks flanking a gateway in a wall of huge fitted boulders, grass growing between the stones, the high plateau behind, low golden light, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 12,
+  "clip": "N03",
+  "q": 7,
+  "k": 0,
+  "name": "study_1915",
+  "look": "G",
+  "file": "EP49_012_N03q07_study_1915.jpg",
+  "prompt": "A scholar's desk in a plain study in the year 1915 at night: a single broken clay tablet fragment lying on a cloth under a green-shaded oil lamp, its face turned away from the camera, a magnifying glass, closed notebooks and a fountain pen, no person, no page with writing visible. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 13,
+  "clip": "N04",
+  "q": 0,
+  "k": 0,
+  "name": "railway_ballast",
+  "look": "G",
+  "file": "EP49_013_N04q00_railway_ballast.jpg",
+  "prompt": "A railway line under construction across the flat dusty Punjab plain in the 1850s: a raised earth embankment with new iron rails on wooden sleepers, great heaps of old fired red bricks being tipped and broken for ballast beside it, bullock carts and a few labourers in turbans far away seen from behind, hazy morning light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 14,
+  "clip": "N04",
+  "q": 3,
+  "k": 0,
+  "name": "mohenjo_lane",
+  "look": "G",
+  "file": "EP49_014_N04q03_mohenjo_lane.jpg",
+  "prompt": "A narrow straight lane between high walls of small fired bricks in the excavated ruins of a Bronze Age city in the Indus plain, a covered brick drain running along one side of the lane, a round brick-lined well standing at a corner, pale hazy sunlight, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 15,
+  "clip": "N04",
+  "q": 4,
+  "k": 0,
+  "name": "m_indus",
+  "look": "M",
+  "file": "EP49_015_N04q04_m_indus.jpg",
+  "map": "indus",
+  "prompt": "MAP, drawn in code: film/maps.mjs, indus"
+ },
+ {
+  "n": 16,
+  "clip": "N05",
+  "q": 0,
+  "k": 0,
+  "name": "angkor_wat",
+  "look": "G",
+  "file": "EP49_016_N05q00_angkor_wat.jpg",
+  "prompt": "The five lotus-bud towers of a vast stone temple in Cambodia reflected in its wide moat at sunrise, forest all around to the horizon, mist over the water, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 17,
+  "clip": "N05",
+  "q": 2,
+  "k": 0,
+  "name": "stilt_houses",
+  "look": "G",
+  "file": "EP49_017_N05q02_stilt_houses.jpg",
+  "prompt": "A neighbourhood of a twelfth-century Khmer city as it might have looked: wooden houses on stilts with steep thatched roofs standing on low earth mounds beside square ponds, a straight raised earth road and a canal running between them, palm trees, the stone towers of a temple far away in the haze, a few people far away seen from behind. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 18,
+  "clip": "N05",
+  "q": 4,
+  "k": 0,
+  "name": "canopy",
+  "look": "G",
+  "file": "EP49_018_N05q04_canopy.jpg",
+  "prompt": "A small helicopter of the year 2012 flying low over an unbroken sea of dense tropical forest canopy in Cambodia, the grey stone towers of an ancient temple rising out of the trees in the distance, humid hazy light, seen from above and behind. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 19,
+  "clip": "N06",
+  "q": 4,
+  "k": 0,
+  "name": "valley_stones",
+  "look": "G",
+  "file": "EP49_019_N06q04_valley_stones.jpg",
+  "prompt": "A few small rounded grey boulders, each with a simple cross cut into it and otherwise worn smooth, lying in the grass of an old burial ground on the floor of a wide steppe valley in Kyrgyzstan, the snow peaks of the Tian Shan far behind, clear cold light, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 20,
+  "clip": "N06",
+  "q": 5,
+  "k": 0,
+  "name": "m_plague",
+  "look": "M",
+  "file": "EP49_020_N06q05_m_plague.jpg",
+  "map": "plague",
+  "prompt": "MAP, drawn in code: film/maps.mjs, plague"
+ },
+ {
+  "n": 21,
+  "clip": "N06",
+  "q": 7,
+  "k": 0,
+  "name": "lab_tooth",
+  "look": "G",
+  "file": "EP49_021_N06q07_lab_tooth.jpg",
+  "prompt": "Inside a clean laboratory for ancient DNA: gloved hands in white sleeves holding a single old human tooth with steel tweezers above a sterile steel tray under bright white light, the worker in a full white protective suit seen only from the chest down, no face. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 22,
+  "clip": "N07",
+  "q": 6,
+  "k": 0,
+  "name": "mound_dusk",
+  "look": "G",
+  "file": "EP49_022_N07q06_mound_dusk.jpg",
+  "prompt": "A long low unexcavated mound of earth rising from a flat dry plain in north-west India at dusk, scattered potsherds and thorn bushes on its slope, a dry river bed beside it, the last orange light on the horizon, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ }
+]
