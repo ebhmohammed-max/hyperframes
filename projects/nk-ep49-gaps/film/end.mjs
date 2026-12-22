@@ -1,8 +1,6 @@
-// EP48 end card: the table. On the left the clock, all ten readings written in. On the right the three short phrases of the voice,
-// one under the other, each behind a tick like a reading of the clock ("an arrow", "a body" in chalk; "a file not closed" in ember).
-// Then the request to subscribe, the button and the cursor. (EP47 had a paper page with the first two sentences side by side.)
-// Times: narration/end.json (tools/endjson.py, after narration/END.mp3 is recorded). Until then: `node film/end.mjs --draft`
-// uses guessed times, for stills only; tools/join.sh never takes a draft (it needs the rendered END.mp4 with the voice).
+// EP49 end card: the ground of the film. On the left the key ring, all six rows written in (five keys, and the sixth row with its
+// lock). On the right the three short phrases of the voice, one under the other ("five locks", "five small keys" in ivory; "the
+// sixth is not open yet" in brass), then the request and the subscribe button. Timed on narration/end.json (tools/endjson.py).
 import { mkdirSync, writeFileSync, symlinkSync, rmSync, readFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -37,13 +35,13 @@ const css = `    ${FONTS.sansTa}
     .e-big { position: absolute; left: ${X0}px; padding-left: 54px; font: 400 ${f0}px/1.36 "NK Tiro Tamil", serif; color: ${LK.ink}; white-space: nowrap; opacity: 0; }
     .e-big::before { content: ""; position: absolute; left: 0; top: ${Math.round(LH / 2) - 1}px; width: 30px; height: 3px; background: ${LK.blue}; }
     #e-b0 { top: ${Y0}px; } #e-b1 { top: ${Y0 + LH}px; } #e-b2 { top: ${Y0 + 2 * LH}px; color: ${LK.red}; }
-    #e-b2::before { left: 6px; top: ${Math.round(LH / 2) - 9}px; width: 18px; height: 18px; border-radius: 50%; background: ${LK.red}; box-shadow: 0 0 0 6px rgba(240,122,72,0.22); }
+    #e-b2::before { left: 6px; top: ${Math.round(LH / 2) - 9}px; width: 18px; height: 18px; border-radius: 50%; background: ${LK.red}; box-shadow: 0 0 0 6px rgba(234,181,74,0.22); }
     #e-rule { position: absolute; left: ${X0}px; top: ${yRule}px; width: 520px; height: 3px; background: ${LK.blue}; transform-origin: 0% 50%; }
     #e-l3 { position: absolute; left: ${X0}px; top: ${yAsk}px; width: 880px; font: 500 34px/1.6 "NK Anek Tamil", sans-serif; color: ${LK.ink2}; opacity: 0; }
     #e-sub { position: absolute; left: ${X0}px; top: ${yBtn}px; width: 370px; height: 96px; opacity: 0; }
     .e-face { position: absolute; left: 0; top: 0; width: 370px; height: 96px; border-radius: 48px; display: flex; align-items: center; justify-content: center; gap: 16px; }
     #e-sub-red { background: ${YT}; box-shadow: 0 6px 24px rgba(232,32,31,0.3); }
-    #e-sub-grey { background: #33444d; opacity: 0; }
+    #e-sub-grey { background: #3d3226; opacity: 0; }
     .e-stx { font: 600 40px/1 "NK Oswald", sans-serif; letter-spacing: 0.04em; color: #fff; }
     .e-play { width: 50px; height: 36px; border-radius: 10px; background: #fff; display: flex; align-items: center; justify-content: center; }
     .e-play i { display: block; width: 0; height: 0; border-left: 14px solid ${YT}; border-top: 8px solid transparent; border-bottom: 8px solid transparent; margin-left: 4px; }
@@ -93,9 +91,9 @@ let js = `      tl.fromTo("#e-fade", { opacity: 1 }, { opacity: 0, duration: 0.4
 const dir = join(ROOT, "film", "END");
 mkdirSync(join(dir, "compositions"), { recursive: true });
 writeFileSync(join(dir, "compositions/end.html"), scene({ id: "end", css, html, js }));
-writeFileSync(join(dir, "index.html"), index({ title: "EP48 end card", dur: D, bg: "#000", hosts: [{ id: "end" }], audio: [{ id: "vo", src: "assets/vo/END.mp3", start: L, dur: r(VD), vol: 1 }, sfx("whoosh-short", S[0].t0, 0.12, D), sfx("click-soft", S[1].t0, 0.2, D), sfx("click-soft", S[2].t0, 0.16, D), sfx("click-soft", tSub, 0.4, D)].filter((a) => !(DRAFT && a.id === "vo")) }));
+writeFileSync(join(dir, "index.html"), index({ title: "EP49 end card", dur: D, bg: "#000", hosts: [{ id: "end" }], audio: [{ id: "vo", src: "assets/vo/END.mp3", start: L, dur: r(VD), vol: 1 }, sfx("whoosh-short", S[0].t0, 0.12, D), sfx("click-soft", S[1].t0, 0.2, D), sfx("click-soft", S[2].t0, 0.16, D), sfx("click-soft", tSub, 0.4, D)].filter((a) => !(DRAFT && a.id === "vo")) }));
 writeFileSync(join(dir, "hyperframes.json"), JSON.stringify({ $schema: "https://hyperframes.heygen.com/schema/hyperframes.json", registry: "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry", paths: { blocks: "compositions", components: "compositions/components", assets: "assets" }, media: { autoProxy: true } }, null, 2) + "\n");
-writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: "nk-ep48-end", name: "EP48 end card", createdAt: "2026-12-20T06:00:00.000Z" }, null, 2) + "\n");
+writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: "nk-ep49-end", name: "EP49 end card", createdAt: "2026-12-22T06:00:00.000Z" }, null, 2) + "\n");
 rmSync(join(dir, "assets"), { recursive: true, force: true });
 symlinkSync("../../shared", join(dir, "assets"));
 console.log("END:", D, "s", DRAFT && !existsSync(EJ) ? "DRAFT (guessed times, no voice)" : "");

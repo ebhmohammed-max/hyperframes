@@ -60,7 +60,7 @@ A railway line under construction across the flat dusty Punjab plain in the 1850
 **014** `EP49_014_N04q03_mohenjo_lane.jpg` [G] (N04 q03: “1921-ல தயா ராம் சாஹ்னி ஹரப்பாவைத் தோண்டினார். அடுத்த வருஷம் ராக்கால் தாஸ் பானர்ஜி சிந்துல மொகஞ்சதாரோவைத் தோண்டினார். அங்கயும் அதே குறிகளோட முத்திரைகள்.”)  
 A narrow straight lane between high walls of small fired bricks in the excavated ruins of a Bronze Age city in the Indus plain, a covered brick drain running along one side of the lane, a round brick-lined well standing at a corner, pale hazy sunlight, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
 
-**015** `EP49_015_N04q04_m_indus.jpg` [M] (N04 q04: “ரெண்டு இடத்துக்கும் நடுவுல சுமார் 640 கிலோமீட்டர். முத்திரை ஒரே மாதிரி. செங்கல் அளவு கூட ஒரே மாதிரி. அப்போ இது ஒரு ஊர் இல்ல. ஒரு நாகரிகம்.”)  
+**015** `EP49_015_N04q04_m_indus.jpg` [M] (N04 q04: “ரெண்டு இடத்துக்கும் நடுவுல சுமார் 640 கிலோமீட்டர். முத்திரை ஒரே மாதிரி. செங்கலோட அளவு விகிதம் கூட ஒரே மாதிரி. அப்போ இது ஒரு ஊர் இல்ல. ஒரு நாகரிகம்.”)  
 MAP, drawn in code: film/maps.mjs, indus
 
 
@@ -78,10 +78,10 @@ A small helicopter of the year 2012 flying low over an unbroken sea of dense tro
 
 ## N06
 
-**019** `EP49_019_N06q04_valley_stones.jpg` [G] (N06 q04: “கிர்கிஸ்தான்ல ஒரு மலை ஏரிக்குப் பக்கத்துல ரெண்டு பழைய இடுகாடு. 1885-ல இருந்து தோண்டினது. அங்க 467 கல்லறைக் கல். எல்லாத்துலயும் வருஷம் இருக்கு.”)  
+**019** `EP49_019_N06q04_valley_stones.jpg` [G] (N06 q04: “கிர்கிஸ்தான்ல ஒரு பள்ளத்தாக்குல ரெண்டு பழைய இடுகாடு. 1885-ல இருந்து தோண்டினது. அங்க 467 கல்லறைக் கல். எல்லாத்துலயும் வருஷம் இருக்கு.”)  
 A few small rounded grey boulders, each with a simple cross cut into it and otherwise worn smooth, lying in the grass of an old burial ground on the floor of a wide steppe valley in Kyrgyzstan, the snow peaks of the Tian Shan far behind, clear cold light, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
 
-**020** `EP49_020_N06q05_m_plague.jpg` [M] (N06 q05: “அதுல 118 கல் ஒரே வருஷம்: 1338. சில கல்லுல சாவுக்குக் காரணமும் எழுதியிருக்கு: கொள்ளை நோய். கருங்கடல் பக்கம் கறுப்பு மரணம் தொடங்கறதுக்கு எட்டு வருஷம் முன்னாடி.”)  
+**020** `EP49_020_N06q05_m_plague.jpg` [M] (N06 q05: “அதுல 118 கல் ரெண்டே வருஷத்துல: 1338, 1339. சில கல்லுல சாவுக்குக் காரணமும் இருக்கு: கொள்ளை நோய். கருங்கடல் பக்கம் கறுப்பு மரணம் தொடங்கறதுக்கு ஏழெட்டு வருஷம் முன்னாடி.”)  
 MAP, drawn in code: film/maps.mjs, plague
 
 **021** `EP49_021_N06q07_lab_tooth.jpg` [G] (N06 q07: “2022. அந்தக் கல்லறைகள்ல இருந்து எடுத்த ஏழு பேரோட பல்லை ஆய்வாளர்கள் சோதிச்சாங்க. மூணு பேரோட பல்லுல பிளேக் கிருமியோட மரபணு இருந்தது.”)  

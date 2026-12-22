@@ -1,4 +1,5 @@
-// EP48 (the evidence table, film/look.mjs; new kinds: route, nail; the EP47 kinds thermo, peak, veil are kept but not used).
+// EP49 (the key ring, film/look.mjs). The kinds route and nail (EP48) and thermo, peak, veil (EP47) are kept but not used.
+// (The comment below is EP47's description of the grammar; in this film: leather tag = a text of the time, verdigris = ours, brass = the key.)
 // EP47 picture language beyond the pictures themselves. One layer ("gfx", between the pictures and the running head), filled only
 // where a script line asks for it in script/fx_table.mjs. THE LOOK IS NEW IN THIS FILM ("the weather register", film/look.mjs):
 //   a paper slip with serif type = a text of the time (a quotation, a newspaper line, a register entry);
@@ -40,7 +41,7 @@ export function buildFx({ cid, win, lead, D }) {
   const SER = `"NK Tiro Tamil", "NK Serif Tamil", serif`, SAN = `"NK Anek Tamil", "NK Sans Tamil", sans-serif`, NUM = `"NK Anek Tamil", "NK Sans Tamil", sans-serif` /* EP48: the Cormorant figures are old-style (1 reads as I); the table sets every figure in the sans */;
   let css = `    ${FONTS.sansTa}\n    ${FONTS.serifTa}\n    ${FONTS.corm}\n    ${FONTS.anek}\n    ${FONTS.tiro}
     .fxb { position: absolute; inset: 0; font-variant-numeric: lining-nums; }
-    .fx-dim { position: absolute; left: ${WIN.x}px; top: ${WIN.y}px; width: ${WIN.w}px; height: ${WIN.h}px; background: rgba(9,14,18,0.86); opacity: 0; }
+    .fx-dim { position: absolute; left: ${WIN.x}px; top: ${WIN.y}px; width: ${WIN.w}px; height: ${WIN.h}px; background: rgba(16,11,6,0.86); opacity: 0; }
     .fx-doc { position: absolute; left: 180px; top: 164px; width: 1560px; }
     .fx-glz { padding: 6px 20px 10px 44px; border-left: 8px solid ${L.blue}; }
     .fx-k { font: 600 31px/1.5 ${SAN}; letter-spacing: 0.05em; color: ${L.blue}; white-space: nowrap; opacity: 0; }

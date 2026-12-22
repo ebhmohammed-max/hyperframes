@@ -209,7 +209,7 @@ ${BG.css}
 ${BG.html}      <div id="k-all">
         <div id="k-shw">${SH.html}</div>
         <div id="k-vr"></div>
-        <div id="k-lab">${esc(clip.kind)}<i>${no} / ${NCH_}</i></div>
+        <div id="k-lab">${no < NCH_ ? "சாவி" : "பூட்டு"} ${no}<i>${no} / ${NCH_}</i></div>
         <div id="k-t">${esc(clip.title)}</div>
         <div id="k-rule"></div>
         <div id="k-y">${esc(clip.yr)}</div>
@@ -253,7 +253,7 @@ ${credCss}
     .p-mg { position: absolute; ${PAPER} background-attachment: fixed; z-index: 85; pointer-events: none; }
     #p-mg-t { left: 0; top: 0; width: 1920px; height: ${WIN.y}px; } #p-mg-b { left: 0; top: ${WIN.y + WIN.h}px; width: 1920px; height: ${1080 - WIN.y - WIN.h}px; }
     #p-mg-l { left: 0; top: ${WIN.y}px; width: ${WIN.x}px; height: ${WIN.h}px; } #p-mg-r { left: ${WIN.x + WIN.w}px; top: ${WIN.y}px; width: ${1920 - WIN.x - WIN.w}px; height: ${WIN.h}px; }
-    #p-edge { position: absolute; left: ${WIN.x}px; top: ${WIN.y}px; width: ${WIN.w}px; height: ${WIN.h}px; box-sizing: border-box; border: 1.5px solid rgba(124,196,220,0.6); box-shadow: inset 0 0 60px rgba(0,0,0,0.35), 0 0 0 9px ${LK.paper}, 0 0 0 10px rgba(124,196,220,0.22); z-index: 86; pointer-events: none; }
+    #p-edge { position: absolute; left: ${WIN.x}px; top: ${WIN.y}px; width: ${WIN.w}px; height: ${WIN.h}px; box-sizing: border-box; border: 1.5px solid rgba(234,181,74,0.6); box-shadow: inset 0 0 70px rgba(0,0,0,0.4), 0 0 0 9px ${LK.paper}, 0 0 0 10px rgba(234,181,74,0.2); z-index: 86; pointer-events: none; }
     #p-out { position: absolute; inset: 0; z-index: 90; }
     #p-out-fill { position: absolute; inset: 0; ${PAPER} opacity: 0; }`,
     html: `${P.html}    <div id="p-mg-t" class="p-mg" data-layout-ignore></div>
@@ -371,7 +371,7 @@ ${G.html}${cardHtml}${credHtml}${fadeOut ? `    <div id="p-out" class="clip" dat
       tl.to("#s-card", { opacity: 0, x: 50, duration: 0.4, ease: "power2.in" }, ${r(T0 + 4.5)});\n`;
   }
   // running head, right: the film's name in the opening, the part of the case afterwards
-  const run0 = r(hasCard ? CARD + 0.4 : 0.3), runHtml = `    <div id="o-run" class="clip" data-start="${run0}" data-duration="${r(D - run0 - 0.05)}" data-track-index="3"><div id="o-run-in">${hasCard || clip.sec !== "HOOK" ? `${esc(CLIPS.filter((c) => c.title && Number(c.sec) <= Number(clip.sec)).at(-1).kind)} · <b>${Number(clip.sec)}</b> / <b>${NCH_}</b>` : `பனி மனிதன் ஓட்ஸி · வழக்கு எண் <b>1</b>`}</div></div>\n`;
+  const run0 = r(hasCard ? CARD + 0.4 : 0.3), runHtml = `    <div id="o-run" class="clip" data-start="${run0}" data-duration="${r(D - run0 - 0.05)}" data-track-index="3"><div id="o-run-in">${hasCard || clip.sec !== "HOOK" ? `சாவி: ${esc(CLIPS.filter((c) => c.title && Number(c.sec) <= Number(clip.sec)).at(-1).kind)} · <b>${Number(clip.sec)}</b> / <b>${NCH_}</b>` : `வரலாற்றுல இருந்த இடைவெளிகள்`}</div></div>\n`;
   const runJs = `      tl.fromTo("#o-run-in", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, ${run0});\n      tl.to("#o-run-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${r(D - 0.6)});\n`;
   const ovl = scene({
     id: "ovl",
@@ -412,7 +412,7 @@ ${G.html}${cardHtml}${credHtml}${fadeOut ? `    <div id="p-out" class="clip" dat
   // ── write
   const dir = join(ROOT, "film", cid);
   mkdirSync(join(dir, "compositions"), { recursive: true });
-  writeFileSync(join(dir, "index.html"), index({ title: `EP48 ${cid} ${clip.slug}`, dur: D, bg: "#0c1317", hosts: [{ id: "pic" }, { id: "gfx" }, { id: "ovl" }, { id: "cap", kind: "captions" }], audio }));
+  writeFileSync(join(dir, "index.html"), index({ title: `EP49 ${cid} ${clip.slug}`, dur: D, bg: "#17100a", hosts: [{ id: "pic" }, { id: "gfx" }, { id: "ovl" }, { id: "cap", kind: "captions" }], audio }));
   writeFileSync(join(dir, "compositions/pic.html"), pic);
   writeFileSync(join(dir, "compositions/gfx.html"), gfx);
   writeFileSync(join(dir, "compositions/cap.html"), cap);
