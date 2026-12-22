@@ -105,10 +105,10 @@ export function mapSvg(spec) {
 /** the charts of the film. Names stand only where the voice has said them by that line. */
 export const MAPS = {
   // N04 line 4: Harappa and Mohenjo-daro, the same seal at both; the wash is the sign for the region of the sites (line 8). Used again in N07.
-  indus: { win: [58, 84, 27.6], washes: [[71.6, 27.6, 5.6, 3.9, "blue", -38]], marks: [["link", 72.87, 30.63, 68.14, 27.33]], towns: [["harappa", "r", { big: 1 }], ["mohenjo", "l", { big: 1 }]] },
+  indus: { win: [58, 84, 28.6], washes: [[71.6, 27.6, 5.6, 3.9, "blue", -38]], marks: [["link", 72.87, 30.63, 68.14, 27.33]], towns: [["harappa", "r", { big: 1 }], ["mohenjo", "l", { big: 1 }]] },
   // N06 line 0: Europe, 1347 and the five years after. One name; the figures stand on the plates.
-  europe: { win: [-14, 46, 49.5], words: [["ஐரோப்பா", 13.5, 49.2, 64, MP.ink, 0.34]] },
+  europe: { win: [-14, 46, 49.5], words: [["ஐரோப்பா", 15.5, 46.4, 64, MP.ink, 0.34]] },
   // N06 line 5: the valley in Kyrgyzstan (brass: the key lay here) and the Black Sea, far to the west; line 9: "somewhere in this mountain region"
-  plague: { win: [22, 92, 42.5], washes: [[77.5, 41.8, 7.2, 2.1, "blue", -8]], marks: [["dot", 74.9, 42.8, 12, "red"]], words: [["கிர்கிஸ்தான்", 76.2, 46.6, 44, MP.red, 0.06], ["கருங்கடல்", 34.3, 42.7, 34, MP.ink, 0.04]] },
+  plague: { win: [22, 92, 42.5], washes: [[77.5, 41.8, 7.2, 2.1, "blue", -8]], marks: [["dot", 74.9, 42.8, 12, "red"]], words: [["கிர்கிஸ்தான்", 77.5, 38.0, 44, MP.red, 0.06], ["கருங்கடல்", 34.3, 42.7, 34, MP.ink, 0.04]] },
 };
 for (const [k, v] of Object.entries(MAPS)) v._name = k;
