@@ -1,0 +1,257 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "indus_bank",
+  "look": "G",
+  "file": "EP50_001_N01q00_indus_bank.jpg",
+  "prompt": "A very wide grey-green river running fast between a high rocky bank and low bare sandstone hills in the north-west of the Indian subcontinent in the thirteenth century, early morning haze, and along the top of the near bank a long line of several hundred Mongol horsemen in felt coats and fur-edged caps with lances and horsetail standards, all very small in the frame and seen from far behind, the river filling the middle of the picture. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 2,
+  "k": 0,
+  "name": "horse_leap",
+  "look": "G",
+  "file": "EP50_002_N01q02_horse_leap.jpg",
+  "prompt": "A single horse with its rider in mid-leap off a high earthen river bank down toward a very wide fast grey-green river, seen from far behind and from above so that horse and rider are small dark shapes against the water, spray below, the far bank a thin hazy line, hard early light, thirteenth century. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 3,
+  "clip": "N01",
+  "q": 3,
+  "k": 0,
+  "name": "far_bank",
+  "look": "G",
+  "file": "EP50_003_N01q03_far_bank.jpg",
+  "prompt": "The view across a very wide calm river at sunrise toward a low flat green far bank with scattered trees fading into warm haze, and in the near foreground on the stony near bank a single tall pole with a dark horsetail standard planted in the ground, moving slightly in the wind, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 4,
+  "clip": "N01",
+  "q": 5,
+  "k": 0,
+  "name": "bamiyan_empty",
+  "look": "G",
+  "file": "EP50_004_N01q05_bamiyan_empty.jpg",
+  "prompt": "The ruins of a mud-brick citadel town climbing a steep conical hill in a high bare valley of central Afghanistan with pale sandstone cliffs behind, broken walls and empty doorways, thin smoke drifting from one corner, a cold clear morning in the thirteenth century, completely deserted, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 5,
+  "clip": "N01",
+  "q": 6,
+  "k": 0,
+  "name": "balance_empty",
+  "look": "G",
+  "file": "EP50_005_N01q06_balance_empty.jpg",
+  "prompt": "An old iron beam balance with two empty shallow brass pans hanging from chains, standing level on a rough wooden table inside a dim felt tent, a few plain round river stones of different sizes lying on the table beside it, warm light from a small oil lamp, shallow depth of field, no person. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 6,
+  "clip": "N02",
+  "q": 0,
+  "k": 0,
+  "name": "map_india",
+  "look": "M",
+  "file": "EP50_006_N02q00_map_india.jpg",
+  "map": "india",
+  "prompt": "MAP, drawn in code: film/maps.mjs, india"
+ },
+ {
+  "n": 7,
+  "clip": "N02",
+  "q": 1,
+  "k": 0,
+  "name": "delhi_walls",
+  "look": "G",
+  "file": "EP50_007_N02q01_delhi_walls.jpg",
+  "prompt": "The city of Delhi in the year 1221 seen from a distance across a dry plain with thorn trees: a long fortified wall of rough grey quartzite stone with bastions, and rising behind it the lower part of a huge fluted red sandstone tower still under construction with wooden scaffolding at its top, dusty golden evening light, nobody close. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N02",
+  "q": 3,
+  "k": 0,
+  "name": "river_swim",
+  "look": "G",
+  "file": "EP50_008_N02q03_river_swim.jpg",
+  "prompt": "A large body of Mongol cavalry crossing a very wide river in the thirteenth century: hundreds of horses swimming with riders holding on beside them and small rafts of inflated hides and bundled reeds carrying saddles, seen from far behind and high above from the near bank so that all figures are tiny, the far bank a low hazy line, overcast morning light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N02",
+  "q": 4,
+  "k": 0,
+  "name": "nandana_fort",
+  "look": "G",
+  "file": "EP50_009_N02q04_nandana_fort.jpg",
+  "prompt": "A small hill fort of large well-cut sandstone blocks with two round bastions standing in a rocky notch of a dry barren ridge in the Salt Range of the Punjab in the thirteenth century, thorn scrub and red rock, a column of dark smoke rising from inside the fort, harsh midday light, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 10,
+  "clip": "N02",
+  "q": 4,
+  "k": 1,
+  "name": "multan_breach",
+  "look": "G",
+  "file": "EP50_010_N02q04_multan_breach.jpg",
+  "prompt": "The high baked-brick city wall of a medieval town on the flat plain of the southern Punjab beside a broad muddy river, with one long section of the wall collapsed into a slope of broken brick and dust, date palms, a white-hot summer sky, heat haze, seen from a distance, nobody close. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N02",
+  "q": 6,
+  "k": 0,
+  "name": "old_books",
+  "look": "G",
+  "file": "EP50_011_N02q06_old_books.jpg",
+  "prompt": "Five very old closed books and bound manuscripts of different sizes lying side by side on a dark wooden table: one in worn red leather with a flap, three in dark tooled leather bindings, one a stitched paper volume in a blue cloth wrapper with bone clasps, all closed with plain covers that carry no marks, soft window light from the left, shallow depth of field, no person. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 12,
+  "clip": "N03",
+  "q": 1,
+  "k": 0,
+  "name": "sun_plain",
+  "look": "G",
+  "file": "EP50_012_N03q01_sun_plain.jpg",
+  "prompt": "A white blazing midsummer sun over a flat cracked dusty plain in the Punjab, heat shimmer above the ground, a few date palms far off, and in the middle distance a small group of saddled steppe horses standing with their heads hanging low beside a dry watercourse, no rider near them, bleached colours. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 13,
+  "clip": "N03",
+  "q": 2,
+  "k": 0,
+  "name": "winter_camp",
+  "look": "G",
+  "file": "EP50_013_N03q02_winter_camp.jpg",
+  "prompt": "A large winter camp of round felt tents of a thirteenth-century Mongol army spread over the stony foot of bare brown hills in the north-west of the Indian subcontinent, cold grey mist, thin smoke from the roof rings, tethered horses with rough blankets, a few tiny figures far away seen from behind, damp ground, low flat winter light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 14,
+  "clip": "N03",
+  "q": 6,
+  "k": 0,
+  "name": "steppe_home",
+  "look": "G",
+  "file": "EP50_014_N03q06_steppe_home.jpg",
+  "prompt": "The open grass steppe of Mongolia in early summer under a huge cool blue sky with small white clouds, a wide shallow river winding through green grass, a herd of horses grazing far off and three white round felt tents small in the distance, clear cold light, nobody close. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 15,
+  "clip": "N04",
+  "q": 1,
+  "k": 0,
+  "name": "map_route",
+  "look": "M",
+  "file": "EP50_015_N04q01_map_route.jpg",
+  "map": "route",
+  "prompt": "MAP, drawn in code: film/maps.mjs, route"
+ },
+ {
+  "n": 16,
+  "clip": "N04",
+  "q": 4,
+  "k": 0,
+  "name": "no_road",
+  "look": "G",
+  "file": "EP50_016_N04q04_no_road.jpg",
+  "prompt": "A column of Mongol horsemen of the thirteenth century halted at the mouth of a steep trackless mountain gorge choked with dense wet forest and boulders, a torrent coming down between the rocks, low cloud on the ridges above, the riders small and seen from far behind, no path leading on. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 17,
+  "clip": "N04",
+  "q": 5,
+  "k": 0,
+  "name": "map_back",
+  "look": "M",
+  "file": "EP50_017_N04q05_map_back.jpg",
+  "map": "back",
+  "prompt": "MAP, drawn in code: film/maps.mjs, back"
+ },
+ {
+  "n": 18,
+  "clip": "N05",
+  "q": 0,
+  "k": 0,
+  "name": "shoulder_bone",
+  "look": "G",
+  "file": "EP50_018_N05q00_shoulder_bone.jpg",
+  "prompt": "A flat triangular sheep shoulder blade lying in the glowing embers of a small fire on bare earth inside a dim felt tent, fine dark cracks spreading across the scorched pale surface of the bone, iron tongs lying beside the fire, a little smoke rising, warm firelight, close view, no person. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 19,
+  "clip": "N05",
+  "q": 4,
+  "k": 0,
+  "name": "rhino_mist",
+  "look": "G",
+  "file": "EP50_019_N05q04_rhino_mist.jpg",
+  "prompt": "A single great Indian one-horned rhinoceros standing still in tall wet elephant grass at the edge of a river in the plains below the Himalaya at dawn, thick mist, cool greenish light, the animal seen side-on in the middle distance, dark and heavy, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 20,
+  "clip": "N06",
+  "q": 0,
+  "k": 0,
+  "name": "map_far",
+  "look": "M",
+  "file": "EP50_020_N06q00_map_far.jpg",
+  "map": "far",
+  "prompt": "MAP, drawn in code: film/maps.mjs, far"
+ },
+ {
+  "n": 21,
+  "clip": "N06",
+  "q": 1,
+  "k": 0,
+  "name": "messenger",
+  "look": "G",
+  "file": "EP50_021_N06q01_messenger.jpg",
+  "prompt": "A lone mounted courier of the thirteenth century galloping along a stony track across a high bare mountain pass, leading a second spare horse on a long rein, dust rising behind, seen from far behind and small in a vast empty landscape of brown ridges with snow on the highest peaks, hard clear light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 22,
+  "clip": "N06",
+  "q": 3,
+  "k": 0,
+  "name": "map_tangut",
+  "look": "M",
+  "file": "EP50_022_N06q03_map_tangut.jpg",
+  "map": "tangut",
+  "prompt": "MAP, drawn in code: film/maps.mjs, tangut"
+ },
+ {
+  "n": 23,
+  "clip": "N06",
+  "q": 3,
+  "k": 1,
+  "name": "tangut_city",
+  "look": "G",
+  "file": "EP50_023_N06q03_tangut_city.jpg",
+  "prompt": "A walled city of rammed yellow earth on a flat irrigated plain beside a broad muddy river in north-west China in the thirteenth century, square corner towers, the tiled roofs of a few pagodas rising inside, a line of bare rocky mountains along the horizon behind, pale dusty autumn light, seen from a distance, nobody close. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 24,
+  "clip": "N07",
+  "q": 2,
+  "k": 0,
+  "name": "camels_goats",
+  "look": "G",
+  "file": "EP50_024_N07q02_camels_goats.jpg",
+  "prompt": "A long string of loaded two-humped and one-humped camels and a large herd of goats being driven across a dry stony plain toward a wide river by a few Mongol riders of the thirteenth century, dust in low evening light, everything seen from far behind and small in the frame. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 25,
+  "clip": "N07",
+  "q": 6,
+  "k": 0,
+  "name": "lahore_winter",
+  "look": "G",
+  "file": "EP50_025_N07q06_lahore_winter.jpg",
+  "prompt": "The high baked-brick walls and a great wooden gate of the medieval city of Lahore on a cold December morning, thick white winter fog over the plain and the river, bare trees, the top of the wall fading into the fog, frost on the ground, completely still, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ }
+]
