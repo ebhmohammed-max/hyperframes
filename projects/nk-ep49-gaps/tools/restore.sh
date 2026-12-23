@@ -20,8 +20,8 @@ for m in $GD/EP49_clip_*.mp4; do [ -e "$m" ] && { b=$(basename "$m" .mp4); cp "$
 for m in out/renders/*_v2.mp4; do [ -e "$m" ] && mv -f "$m" "${m%_v2.mp4}.mp4"; done
 rm -rf shared/vo shared/plates             # they must be links; a real directory here breaks every render
 ln -sfn ../narration shared/vo; ln -sfn ../out/img shared/plates
-node tools/mapgen.mjs                      # the 11 maps → out/raw
-$PY tools/sheet.py 1 43 || true            # out/img; lists the pictures still missing
+node tools/mapgen.mjs                      # the 3 charts → out/raw
+$PY tools/sheet.py 1 23 || true            # out/img; lists the pictures still missing
 FX_STRICT=1 node script/build.mjs && $PY shots/expand.py
 have=$(cd narration && ls N[0-9][0-9].mp3 2>/dev/null | sed 's/.mp3//' | tr '\n' ' ')
 # narration/align.json is in git (with the hand correction of N01): align.py is NOT run again here. After a new recording:

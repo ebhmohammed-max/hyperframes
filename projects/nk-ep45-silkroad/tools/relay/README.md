@@ -106,3 +106,8 @@ Drive, with the right size and md5, after 2 h 15 min; with what was learnt it sh
 `WORKER_RESOURCE_LIMIT`; the next call with `ch: 16777216` took up where it stopped and finished the other 422 MB in 10.5 s.
 Keep the block at 16 MB. Size and md5 on Drive equalled the local file. Function slug `ep48-relay`, deleted afterwards;
 branch reset to the commit before the pieces.
+
+## EP49 (23 Dec 2026)
+338 MB, 4 pieces, one push (35 s), one call with `ch: 16777216`: finished in 8.3 s. Size and md5 on Drive equalled the local file.
+Function slug `ep49-relay`, deleted afterwards; branch reset to the commit before the pieces. The call body uses `bases`
+(`[[last piece index, raw URL of the piece directory]]`), as `relay.ts` reads it.
