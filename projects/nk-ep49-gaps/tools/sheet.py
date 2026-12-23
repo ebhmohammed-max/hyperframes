@@ -13,7 +13,13 @@ TOP = {}
 # EP47 (series-style pictures): 018 came back as an old film frame (black gate with round corners): the gate is cut off, and so that the
 # sun stays whole inside the window the hazy sky is carried 45 px further up (PADTOP: the top rows stretched). 023 flew a Dutch
 # tricolour over the fort; in April 1815 Java was under British rule, so the picture is cut below the flag (the bare staff stays).
-CROP = {}  # boxes are in the picture AFTER the black-bar trim
+# EP49: 017 (a Khmer neighbourhood of the twelfth century) came back with walkers in T-shirts and shorts. The window ends above the pair in
+# the foreground and the people by the fence; the four walkers in the middle of the road are filled with the road's own colour (FILL).
+# 021 (the laboratory) showed two masked heads at the top: the window starts below them, so that only hands, sleeves and the tooth remain.
+CROP = {17: (72, 0, 1304, 558), 21: (0, 170, 1376, 768)}  # boxes are in the picture AFTER the black-bar trim
+# FILL: small boxes (left, top, right, bottom) of the raw picture filled from their own border (a slow averaging inwards, then the
+# picture's grain put back). Only for something small on a plain ground (a figure on a sand road); never for a face or a building.
+FILL = {17: [(799, 432, 821, 474), (843, 449, 865, 494), (838, 401, 872, 437)]}
 # SAME: picture n is not used and picture m stands in its place (EP48: 027 → 002).
 SAME = {}
 PADTOP = {}
@@ -48,6 +54,18 @@ for i, n in enumerate(range(a, b + 1)):
     pm = paper_margin(im.convert("L"))
     if min(pm) >= 4:  # a margin on all four sides (a chart has plain paper on one side only, and is left alone): cut it and 8 px more for the plate line
         print("paper", n, pm); w0, h0 = im.size; l_, t_, r_, b_ = [v + 8 for v in pm]; im = im.crop((l_, t_, w0 - r_, h0 - b_))
+    if n in FILL:
+        import numpy as np
+        A = np.asarray(im).astype(np.float32); rg = np.random.default_rng(n)
+        for (x0, y0, x1, y1) in FILL[n]:
+            R = A[y0 - 1:y1 + 1, x0 - 1:x1 + 1].copy(); M = np.zeros(R.shape[:2], bool); M[1:-1, 1:-1] = True
+            R[M] = R[~M].mean(axis=0)
+            for _ in range(600):
+                N = (np.roll(R, 1, 0) + np.roll(R, -1, 0) + np.roll(R, 1, 1) + np.roll(R, -1, 1)) / 4
+                R[M] = N[M]
+            R[M] += rg.normal(0, 3.0, (int(M.sum()), 1)).astype(np.float32)  # a grain of 3 levels; a measured 12 gave salt and pepper
+            A[y0 - 1:y1 + 1, x0 - 1:x1 + 1] = R
+        print("fill", n, len(FILL[n]), "boxes"); im = Image.fromarray(np.clip(A, 0, 255).astype(np.uint8))
     if n in CROP: im = im.crop(CROP[n])
     if n in LIGHTS:
         import numpy as np
