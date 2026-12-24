@@ -8,7 +8,7 @@ Drive folder `EP51_AbauntzMap`: `1PPeH7VjPAF6sP1C9jXir4Bt8yfb4uyEL`
 - `EP51_pictures_a.zip` `1LQvEaZBqrFyBC8gIJZtac9qX4d2P-ipi` (001–010, raw)
 - `EP51_clip_TITLE.mp4` `1Qu4pYhJh7TBgzym3HORmals60LcF2Hl0` (10 s)
 - `EP51_clip_N01.mp4` `1UrFZOjpZRVAmZbjuTD3hTm2BtgQLd3wv` (69.6 s; first cut without plates; its two stone stills still have the note at the top, since moved under the stone)
-- `EP51_clip_N06.mp4`: see the end of this file
+- `EP51_clip_N06.mp4` `1lH1ZL-rwKDAm1I_-b05jA6RvIt6ObKv_` (76.5 s; first cut without plates; the notes stand under the stone)
 
 ## Clips
 
