@@ -19,7 +19,10 @@ TOP = {}
 # EP50: 002 (the leap into the Indus) came back with a dark conifer forest on the far bank, a northern landscape; the Indus at the
 # Salt Range has bare banks. The window starts below the forest, so that only rock, water, horse and rider remain.
 # 013 (the winter camp) came back 1536 x 688, wider than 16:9: a 16:9 window is cut from its middle, so that no padding shows when the camera moves.
-CROP = {2: (140, 150, 1238, 768), 13: (156, 0, 1379, 688)}  # boxes are in the picture AFTER the black-bar trim
+CROP = {}
+# EP51: numbers of the stills drawn in code (look M in shots/prompts.json): the paper-margin trim below must leave them alone.
+import json as _json
+DRAWN = {x["n"] for x in _json.load(open("shots/prompts.json", encoding="utf8")) if x["look"] == "M"}  # boxes are in the picture AFTER the black-bar trim
 # FILL: small boxes (left, top, right, bottom) of the raw picture filled from their own border (a slow averaging inwards, then the
 # picture's grain put back). Only for something small on a plain ground (a figure on a sand road); never for a face or a building.
 FILL = {}
@@ -55,7 +58,8 @@ for i, n in enumerate(range(a, b + 1)):
     if max(t, bt) >= 10 or max(lf, rt) >= 10:  # EP46: 016, 028 and 030 came back with bars of exactly 12 px
         print("trim", n, t, bt, lf, rt); im = im.crop((lf + (2 if lf else 0), t + (2 if t else 0), gw - rt - (2 if rt else 0), gh - bt - (2 if bt else 0)))
     pm = paper_margin(im.convert("L"))
-    if min(pm) >= 4:  # a margin on all four sides (a chart has plain paper on one side only, and is left alone): cut it and 8 px more for the plate line
+    if min(pm) >= 4 and n not in DRAWN:  # EP51: a still of the drawn stone IS a light sheet: never trimmed.
+    # (below: the EP47 note)  # a margin on all four sides (a chart has plain paper on one side only, and is left alone): cut it and 8 px more for the plate line
         print("paper", n, pm); w0, h0 = im.size; l_, t_, r_, b_ = [v + 8 for v in pm]; im = im.crop((l_, t_, w0 - r_, h0 - b_))
     if n in FILL:
         import numpy as np

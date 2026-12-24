@@ -11,7 +11,7 @@ prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--") and "=" not in 
 only = next((re.compile(c.split("=", 1)[1]) for c in sys.argv[1:] if c.startswith("--only=")), None)
 shots = []
 for c in clips:
-    if c == "TITLE": ts = [(1.2, "dial"), (3.0, "hand turning"), (8.6, "full")]
+    if c == "TITLE": ts = [(2.2, "stag being cut"), (8.6, "full")]
     elif c == "END": ts = [(1.5, "an arrow"), (2.6, "a body"), (4.4, "a file not closed"), (9.6, "full, pressed")]
     elif os.path.exists(f"film/{c}/stills.json"): ts = [(t, n) for t, n in json.load(open(f"film/{c}/stills.json"))]  # EP43: the generator lists the moments
     else:

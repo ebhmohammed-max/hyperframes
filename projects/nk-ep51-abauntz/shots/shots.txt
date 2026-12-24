@@ -1,27 +1,37 @@
 # clip|line|name|look|subject      (append only: the running number of a picture is its row)
-# G = generated picture (series style: a realistic documentary still), M = chart drawn in code (film/maps.mjs)
-N01|0|indus_bank|G|a very wide grey-green river running fast between a high rocky bank and low bare sandstone hills in the north-west of the Indian subcontinent in the thirteenth century, early morning haze, and along the top of the near bank a long line of several hundred Mongol horsemen in felt coats and fur-edged caps with lances and horsetail standards, all very small in the frame and seen from far behind, the river filling the middle of the picture
-N01|2|horse_leap|G|a single horse with its rider in mid-leap off a high earthen river bank down toward a very wide fast grey-green river, seen from far behind and from above so that horse and rider are small dark shapes against the water, spray below, the far bank a thin hazy line, hard early light, thirteenth century
-N01|3|far_bank|G|the view across a very wide calm river at sunrise toward a low flat green far bank with scattered trees fading into warm haze, and in the near foreground on the stony near bank a single tall pole with a dark horsetail standard planted in the ground, moving slightly in the wind, nobody there
-N01|5|bamiyan_empty|G|the ruins of a mud-brick citadel town climbing a steep conical hill in a high bare valley of central Afghanistan with pale sandstone cliffs behind, broken walls and empty doorways, thin smoke drifting from one corner, a cold clear morning in the thirteenth century, completely deserted, nobody there
-N01|6|balance_empty|G|an old iron beam balance with two empty shallow brass pans hanging from chains, standing level on a rough wooden table inside a dim felt tent, a few plain round river stones of different sizes lying on the table beside it, warm light from a small oil lamp, shallow depth of field, no person
-N02|0|map_india|M|india
-N02|1|delhi_walls|G|the city of Delhi in the year 1221 seen from a distance across a dry plain with thorn trees: a long fortified wall of rough grey quartzite stone with bastions, and rising behind it the lower part of a huge fluted red sandstone tower still under construction with wooden scaffolding at its top, dusty golden evening light, nobody close
-N02|3|river_swim|G|a large body of Mongol cavalry crossing a very wide river in the thirteenth century: hundreds of horses swimming with riders holding on beside them and small rafts of inflated hides and bundled reeds carrying saddles, seen from far behind and high above from the near bank so that all figures are tiny, the far bank a low hazy line, overcast morning light
-N02|4|nandana_fort|G|a small hill fort of large well-cut sandstone blocks with two round bastions standing in a rocky notch of a dry barren ridge in the Salt Range of the Punjab in the thirteenth century, thorn scrub and red rock, a column of dark smoke rising from inside the fort, harsh midday light, nobody there
-N02|4|multan_breach|G|the high baked-brick city wall of a medieval town on the flat plain of the southern Punjab beside a broad muddy river, with one long section of the wall collapsed into a slope of broken brick and dust, date palms, a white-hot summer sky, heat haze, seen from a distance, nobody close
-N02|6|old_books|G|five very old closed books and bound manuscripts of different sizes lying side by side on a dark wooden table: one in worn red leather with a flap, three in dark tooled leather bindings, one a stitched paper volume in a blue cloth wrapper with bone clasps, all closed with plain covers that carry no marks, soft window light from the left, shallow depth of field, no person
-N03|1|sun_plain|G|a white blazing midsummer sun over a flat cracked dusty plain in the Punjab, heat shimmer above the ground, a few date palms far off, and in the middle distance a small group of saddled steppe horses standing with their heads hanging low beside a dry watercourse, no rider near them, bleached colours
-N03|2|winter_camp|G|a large winter camp of round felt tents of a thirteenth-century Mongol army spread over the stony foot of bare brown hills in the north-west of the Indian subcontinent, cold grey mist, thin smoke from the roof rings, tethered horses with rough blankets, a few tiny figures far away seen from behind, damp ground, low flat winter light
-N03|6|steppe_home|G|the open grass steppe of Mongolia in early summer under a huge cool blue sky with small white clouds, a wide shallow river winding through green grass, a herd of horses grazing far off and three white round felt tents small in the distance, clear cold light, nobody close
-N04|1|map_route|M|route
-N04|4|no_road|G|a column of Mongol horsemen of the thirteenth century halted at the mouth of a steep trackless mountain gorge choked with dense wet forest and boulders, a torrent coming down between the rocks, low cloud on the ridges above, the riders small and seen from far behind, no path leading on
-N04|5|map_back|M|back
-N05|0|shoulder_bone|G|a flat triangular sheep shoulder blade lying in the glowing embers of a small fire on bare earth inside a dim felt tent, fine dark cracks spreading across the scorched pale surface of the bone, iron tongs lying beside the fire, a little smoke rising, warm firelight, close view, no person
-N05|4|rhino_mist|G|a single great Indian one-horned rhinoceros standing still in tall wet elephant grass at the edge of a river in the plains below the Himalaya at dawn, thick mist, cool greenish light, the animal seen side-on in the middle distance, dark and heavy, nobody there
-N06|0|map_far|M|far
-N06|1|messenger|G|a lone mounted courier of the thirteenth century galloping along a stony track across a high bare mountain pass, leading a second spare horse on a long rein, dust rising behind, seen from far behind and small in a vast empty landscape of brown ridges with snow on the highest peaks, hard clear light
-N06|3|map_tangut|M|tangut
-N06|3|tangut_city|G|a walled city of rammed yellow earth on a flat irrigated plain beside a broad muddy river in north-west China in the thirteenth century, square corner towers, the tiled roofs of a few pagodas rising inside, a line of bare rocky mountains along the horizon behind, pale dusty autumn light, seen from a distance, nobody close
-N07|2|camels_goats|G|a long string of loaded two-humped and one-humped camels and a large herd of goats being driven across a dry stony plain toward a wide river by a few Mongol riders of the thirteenth century, dust in low evening light, everything seen from far behind and small in the frame
-N07|6|lahore_winter|G|the high baked-brick walls and a great wooden gate of the medieval city of Lahore on a cold December morning, thick white winter fog over the plain and the river, bare trees, the top of the wall fading into the fog, frost on the ground, completely still, nobody there
+# G = generated picture (series style: a realistic documentary still), M = a still of the drawn stone (film/maps.mjs, film/stone.mjs)
+N01|0|stone_hand|G|a single bare adult hand and forearm, seen from above against a dark earthen cave floor lit by warm low light, holding an almond-shaped flat pale grey-buff stone about seventeen centimetres long whose smooth clayey surface is covered with a dense tangle of very fine shallow scratched lines, too fine and too confused to make out any figure; only the hand and forearm are visible
+N02|0|cave_mouth|G|the dark mouth of a limestone cave in a steep grey rock face on the side of a narrow gorge in the western Pyrenean foothills of northern Spain, a small stream at the bottom of the gorge, green beech and oak scrub on the slopes, a rocky crag rising on the opposite side, overcast daylight, present day, nobody there, no buildings, no paths, no fences
+N02|1|dig_trench|G|inside a deep limestone cave during an archaeological excavation in the early 1990s: a square excavation trench with a white string grid stretched over reddish silt, small trowels, brushes, a plastic bucket, a sieve and small paper bags laid on wooden boards beside the trench, lit by two portable work lamps on stands, the cave walls disappearing into darkness, nobody in the frame
+N02|3|red_layer|G|a vertical cut through the earth floor of a limestone cave, seen straight on and close: clearly separate horizontal layers of sediment one above the other, dark brown soil on top, a thin pale crust of calcite, grey clay below, and low down a striking band of loose red silt about forty centimetres thick with a few small stones in it; a small steel trowel stuck in the section, light from a work lamp at the side
+N03|1|charcoal|G|extreme close view of a small black fragment of wood charcoal, about one centimetre across, held in fine steel laboratory tweezers above a clean shallow glass dish on a pale laboratory bench, soft neutral daylight, shallow depth of field; only the tips of two fingers in a blue nitrile glove are visible at the edge of the frame
+N03|4|ice_valley|G|a wide treeless valley at the end of the last Ice Age in the foothills of the western Pyrenees, late spring: pale dry grass and low heath, patches of old snow on bare grey limestone ridges, a shallow braided stream in the valley floor, and far away a small herd of stocky wild horses with dun coats and short upright dark manes grazing, cold clear light, no trees or bushes anywhere, no people, no buildings, no fences, no roads
+N04|0|core_rind|G|close view from above of a broken stone nodule lying on a piece of plain tanned animal hide: the broken face shows a hard dark grey core surrounded by a softer pale buff clayey rind about one centimetre thick, like a crust; beside it lie three small prehistoric flint burins, slender blades of grey-brown flint a few centimetres long, each with a narrow chisel-like tip; raking warm side light, dark background
+N04|2|engrave_hands|G|extreme close view of two bare weathered hands at work by warm firelight: the left hand holds an almond-shaped pale buff stone about seventeen centimetres long, the right hand holds a small sliver of grey-brown flint whose narrow chisel tip is cutting a fine curved groove into the soft surface of the stone, a little pale dust along the fresh line, dark cave background out of focus; only hands and wrists are visible
+N04|6|stone_lamp|G|a rough prehistoric stone lamp on the earthen floor of a dark limestone cave: a fist-sized block of pale stone with a shallow hollow in its top holding melted animal fat and a small burning wick of moss, one small steady flame lighting a circle of the floor and the nearby rock wall; in the background, out of focus, the glowing embers of a small hearth ringed with rough stones
+N05|0|hearth_group|G|deep inside a limestone cave at night at the end of the last Ice Age, seen from far behind: three small human figures in plain hide and fur clothing sitting on the ground around a small hearth ringed with rough stones, their backs to the camera, warm firelight on the rock walls, long shadows, one figure bent forward over something small held in the lap; the figures are small in the frame
+N01|2|st_tangle|M|tangle
+N01|7|st_all|M|all
+N02|6|st_bare|M|bare
+N05|2|st_one|M|one
+N05|4|st_goats|M|goats
+N05|5|st_wide|M|wide
+N06|0|st_bare2|M|bare
+N06|1|st_p1a|M|p1a
+N06|2|st_p1b|M|p1b
+N06|2|st_p1c|M|p1c
+N06|3|st_p1d|M|p1d
+N06|4|st_p1e|M|p1e
+N06|6|st_p1|M|p1
+N07|0|st_p2a|M|p2a
+N07|0|st_p2b|M|p2b
+N07|2|st_p2c|M|p2c
+N07|3|st_p2d|M|p2d
+N07|3|st_p2e|M|p2e
+N07|4|st_p2f|M|p2f
+N07|5|st_p2|M|p2
+N08|0|st_p3a|M|p3a
+N08|1|st_p3b|M|p3b
+N08|2|st_p3c|M|p3c
+N08|4|st_bside|M|bside
+N08|6|st_all2|M|all

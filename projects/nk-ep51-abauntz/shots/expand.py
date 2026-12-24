@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 """shots/shots.txt -> shots/prompts.json, SHOTLIST.md.  Run from the project folder:  python3 shots/expand.py
-EP50 picture code. Kinds of picture:
+EP51 picture code. Kinds of picture:
 - G: a place or a thing as it might have looked, generated for this film in the series style
-  (a realistic documentary still). People only far away and from behind, no face.
-- M: a chart drawn in code (film/maps.mjs), rendered to a still by tools/mapgen.mjs. The charts carry no political borders.
+  (a realistic documentary still). People only far away and from behind, or hands only; no face.
+- M: a still of the drawn stone (film/stone.mjs through film/maps.mjs), rendered by tools/mapgen.mjs.
 Rules of this film:
-- No generated face of any real person: Genghis Khan, Jalal al-Din, Iltutmish and Yelü Chucai are never shown. Riders are small,
-  far away and seen from behind.
-- No writing of any kind in a generated picture (no Persian, Chinese or Mongol script): the old books are shown closed.
-- No blood, no bodies, no killing shown: the massacres the voice speaks of are shown as empty places.
-- No human remains. (The shoulder blade of N05 is a sheep's.)
+- THE REAL STONE IS NEVER GENERATED AS IF IT WERE A PHOTOGRAPH OF ITS ENGRAVINGS. A generated picture may show a hand with a
+  scratched stone (lines too fine to read) or hands cutting a first groove; it never shows the figures. The figures are shown
+  only on the drawn stone, which is marked on every still as our diagram.
+- No generated face of any real person (Pilar Utrilla, Carlos Mazo, Jill Cook are never shown), and no face of an Ice Age person.
+- No writing of any kind in a generated picture.
+- Real places (the cave, the gorge, the crag of San Gregorio, the plain) are likenesses, not photographs of the place.
 - A generated picture is never offered as proof; where the voice quotes a text, the plate carries the quotation.
-- Real places (the Indus at Kalabagh, Bamiyan, Delhi, Nandana, Multan, Lahore) are likenesses, not photographs of the place.
-- The fabulous beast of N05 is not generated as a fabulous beast: the picture shows what the researchers think was seen, an
-  Indian rhinoceros, and the plate says so."""
+- Museum objects named by the voice (Pavlov tusk, Mezhyrich plaque, Catalhoyuk mural, Saint-Belec slab, Babylonian tablet) are
+  likenesses of the kind of object, not reproductions of the real one, and the plate says so."""
 import json, collections, os, re
 NOPE = "no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it"
 FRAME = "full-bleed 16:9 image filling the whole frame edge to edge with no black bars"
@@ -24,7 +24,7 @@ TAIL = STYLE + ", " + NOPE + ", " + FRAME + ", " + CROP
 CAST = {}
 LOOK = {
  "G": ("a place or a thing, generated", "Documentary photography in natural light, no person shown close, no face"),
- "M": ("a chart drawn in code (film/maps.mjs)", ""),
+ "M": ("a still of the drawn stone (film/stone.mjs)", ""),
  "W": ("a reproduction of a work of the period", ""),
  "D": ("a detail of a reproduction, filling the frame (shots/details.tsv)", ""),
 }
@@ -41,7 +41,7 @@ for raw in open("shots/shots.txt", encoding="utf8"):
     n = len(rows) + 1
     L = LOOK[look]
     row = {"n": n, "clip": clip, "q": q, "k": per[(clip, q)] - 1, "name": name, "look": look,
-           "file": f"EP50_{n:03d}_{clip}q{q:02d}_{name}.jpg"}
+           "file": f"EP51_{n:03d}_{clip}q{q:02d}_{name}.jpg"}
     if look == "W": row["work"] = subj; row["prompt"] = "REPRODUCTION, not generated. Find: " + subj
     elif look == "M": row["map"] = subj; row["prompt"] = "MAP, drawn in code: film/maps.mjs, " + subj
     elif look == "D": row["of"] = int(subj.split(":")[0].split()[-1]); row["prompt"] = "DETAIL, not generated: " + subj
@@ -52,7 +52,7 @@ for k, v in names.items():
     if v > 1: print("duplicate name", k); bad += 1
 json.dump(rows, open("shots/prompts.json", "w"), indent=1, ensure_ascii=False)
 nw = sum(1 for r_ in rows if r_["look"] in "WD"); nm = sum(1 for r_ in rows if r_["look"] == "M")
-md = [f"# EP50 செங்கிஸ் கான்: இந்தியாவுக்குப் பயந்தாரா?: shot list\n\n{len(rows)} pictures so far: {len(rows) - nw - nm} generated prints of places and things, {nm} charts drawn in code and {nw} reproductions of works of the period. File names carry the running number, narration clip and line, and a short name.\n",
+md = [f"# EP51 14,000 வருஷப் பழைய “வரைபடம்”: shot list\n\n{len(rows)} pictures so far: {len(rows) - nw - nm} generated pictures of places and things, {nm} stills of the drawn stone and {nw} reproductions. File names carry the running number.\n",
       "Rules: **no generated face of a real person**; **no writing in any generated picture**; **no blood, no bodies**; **the maps carry no political borders**.\n",
       "Looks: " + "; ".join(f"**{k}** {v[0]}" for k, v in LOOK.items()) + ".\n"]
 cur = None

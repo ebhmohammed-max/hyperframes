@@ -1,4 +1,4 @@
-// EP50: the look is "the weighing room" (film/look.mjs): the part card carries the balance on the left; the stone of the part drops onto its pan.
+// EP51 (engine of EP50): the look is "the drawing sheet" (film/look.mjs): the part card carries the stone on the left (bare, engraved, read), seven ticks and the three words under test.
 // EP47 film generator (engine from EP39 to EP46). THE LOOK IS NEW ("the weather register", film/look.mjs): the film is a page of
 // rag paper. The picture is a print set into the page (window WIN, 1800 × 800 px); the running head stands in the top margin (evidence
 // mark left, the part of the case right); the spoken words are printed in ink in the bottom margin; between parts the film turns to
@@ -84,7 +84,7 @@ const PUNCH = [ // closer views of a print held long: not as close as on a photo
   { o: "50% 40%", a: [1.17, 0, 0], b: [1.23, 0, 0] },
 ];
 const DMOVES = [{ o: "50% 50%", a: [1.0, 0, 0], b: [1.07, 0, 0] }, { o: "50% 50%", a: [1.07, 0, 0], b: [1.0, 0, 0] }, { o: "50% 50%", a: [1.05, 20, 0], b: [1.05, -20, 0] }]; // a detail is already a crop of a painting: no further punch-in
-const MMOVES = [{ o: "50% 46%", a: [1.0, 0, 0], b: [1.04, 0, 0] }, { o: "50% 46%", a: [1.03, 12, 0], b: [1.03, -12, 0] }, { o: "50% 46%", a: [1.04, 0, 0], b: [1.0, 0, 0] }, { o: "50% 46%", a: [1.03, -12, 0], b: [1.03, 12, 0] }]; // a map: a slow drift, the names stay inside the frame
+const MMOVES = Array.from({ length: 4 }, () => ({ o: "50% 46%", a: [1.0, 0, 0], b: [1.0, 0, 0] })); // EP51: a still of the drawn stone does not move at all, so that from one still to the next only the new lines appear
 const WMOVES = [{ o: "50% 42.4%", a: [1.0, 0, 0], b: [1.04, 0, 0] }, { o: "50% 42.4%", a: [1.04, 0, 0], b: [1.0, 0, 0] }]; // centre of the mat box (tools/mat.py)
 /** Credit line of a reproduction (look W): what it is, who published it, when (the shot row, or shots/credits.json). */
 const CREDITS = existsSync(join(ROOT, "shots/credits.json")) ? JSON.parse(readFileSync(join(ROOT, "shots/credits.json"), "utf8")) : {};
@@ -188,7 +188,7 @@ export function build(cid, opt = {}) {
   if (hasCard) {
     const no = Number(clip.sec), X0 = 960, W = 840;
     const tfs = Math.min(112, Math.floor(W / (1.12 * tw(clip.title)))), qfs = Math.min(50, Math.floor(W / (1.1 * tw(clip.stamp))));
-    const BG = cardBg(), SH = sheet("k-sh", { x: 130, y: 214, w: 720, upto: no });
+    const BG = cardBg(), SH = sheet("k-sh", { x: 130, y: 150, w: 700, upto: no });
     const TY = 300;
     cardCss = `    ${FONTS.serifTa}
     ${FONTS.sansTa}
@@ -199,7 +199,7 @@ export function build(cid, opt = {}) {
 ${BG.css}
     #k-all { position: absolute; inset: 0; }
     #k-shw { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; }${SH.css}
-    #k-vr { position: absolute; left: 894px; top: 214px; width: 2px; height: 610px; background: ${LK.ink}; opacity: 0.5; transform-origin: 50% 0%; }
+    #k-vr { position: absolute; left: 894px; top: 150px; width: 2px; height: 760px; background: ${LK.ink}; opacity: 0.5; transform-origin: 50% 0%; }
     #k-lab { position: absolute; left: ${X0}px; top: ${TY - 76}px; font: 600 38px/1.4 "NK Anek Tamil", sans-serif; letter-spacing: 0.1em; color: ${LK.red}; white-space: nowrap; opacity: 0; }
     #k-lab i { font-variant-numeric: lining-nums; font: 500 32px/1 "NK Anek Tamil", sans-serif; font-style: normal; letter-spacing: 0.02em; color: ${LK.dim}; padding-left: 22px; }
     #k-t { position: absolute; left: ${X0 - 4}px; top: ${TY}px; font: 400 ${tfs}px/1.4 "NK Tiro Tamil", "NK Serif Tamil", serif; color: ${LK.ink}; white-space: nowrap; opacity: 0; }
@@ -210,7 +210,7 @@ ${BG.css}
 ${BG.html}      <div id="k-all">
         <div id="k-shw">${SH.html}</div>
         <div id="k-vr"></div>
-        <div id="k-lab">எடைக்கல் ${no}<i>${no} / ${NCH_}</i></div>
+        <div id="k-lab">பகுதி ${no}<i>${no} / ${NCH_}</i></div>
         <div id="k-t">${esc(clip.title)}</div>
         <div id="k-rule"></div>
         <div id="k-y">${esc(clip.yr)}</div>
@@ -219,7 +219,7 @@ ${BG.html}      <div id="k-all">
     </div>\n`;
     const kf = (sel, t, a = "", b = "", d = 0.45, e = "power2.out") => `      tl.fromTo("${sel}", { opacity: 0${a ? ", " + a : ""} }, { opacity: 1${b ? ", " + b : ""}, duration: ${d}, ease: "${e}" }, ${t});\n`;
     cardJs = BG.js + kf("#k-shw", 0.2, "x: -30", "x: 0", 0.6, "power3.out") + `      tl.fromTo("#k-vr", { scaleY: 0 }, { scaleY: 1, duration: 0.6, ease: "power2.out" }, 0.4);
-      tl.fromTo("#k-sh-now", { opacity: 0, y: -70 }, { opacity: 1, y: 0, duration: 0.55, ease: "bounce.out" }, 1.0);\n` +
+      tl.fromTo("#k-sh-now", { opacity: 0, scale: 1.35 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 1.0);\n` +
       kf("#k-lab", 0.8, "x: 20", "x: 0") + kf("#k-t", 1.3, "x: 30", "x: 0", 0.6, "power3.out") +
       `      tl.fromTo("#k-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power2.out" }, 1.9);\n` + kf("#k-y", 2.2, "y: 12", "y: 0", 0.4, "power3.out") + kf("#k-q", 2.9, "y: 12", "y: 0", 0.5, "power3.out") +
       `      tl.to("#k-all", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${r(CARD - 0.35)});
@@ -254,7 +254,7 @@ ${credCss}
     .p-mg { position: absolute; ${PAPER} background-attachment: fixed; z-index: 85; pointer-events: none; }
     #p-mg-t { left: 0; top: 0; width: 1920px; height: ${WIN.y}px; } #p-mg-b { left: 0; top: ${WIN.y + WIN.h}px; width: 1920px; height: ${1080 - WIN.y - WIN.h}px; }
     #p-mg-l { left: 0; top: ${WIN.y}px; width: ${WIN.x}px; height: ${WIN.h}px; } #p-mg-r { left: ${WIN.x + WIN.w}px; top: ${WIN.y}px; width: ${1920 - WIN.x - WIN.w}px; height: ${WIN.h}px; }
-    #p-edge { position: absolute; left: ${WIN.x}px; top: ${WIN.y}px; width: ${WIN.w}px; height: ${WIN.h}px; box-sizing: border-box; border: 1.5px solid rgba(240,115,63,0.6); box-shadow: inset 0 0 70px rgba(0,0,0,0.4), 0 0 0 9px ${LK.paper}, 0 0 0 10px rgba(240,115,63,0.2); z-index: 86; pointer-events: none; }
+    #p-edge { position: absolute; left: ${WIN.x}px; top: ${WIN.y}px; width: ${WIN.w}px; height: ${WIN.h}px; box-sizing: border-box; border: 1.5px solid rgba(39,34,28,0.7); box-shadow: inset 0 0 60px rgba(0,0,0,0.28), 0 0 0 9px ${LK.paper}, 0 0 0 10px rgba(39,34,28,0.22), 0 10px 26px 8px rgba(40,30,15,0.16); z-index: 86; pointer-events: none; }
     #p-out { position: absolute; inset: 0; z-index: 90; }
     #p-out-fill { position: absolute; inset: 0; ${PAPER} opacity: 0; }`,
     html: `${P.html}    <div id="p-mg-t" class="p-mg" data-layout-ignore></div>
@@ -372,7 +372,7 @@ ${G.html}${cardHtml}${credHtml}${fadeOut ? `    <div id="p-out" class="clip" dat
       tl.to("#s-card", { opacity: 0, x: 50, duration: 0.4, ease: "power2.in" }, ${r(T0 + 4.5)});\n`;
   }
   // running head, right: the film's name in the opening, the part of the case afterwards
-  const run0 = r(hasCard ? CARD + 0.4 : 0.3), runHtml = `    <div id="o-run" class="clip" data-start="${run0}" data-duration="${r(D - run0 - 0.05)}" data-track-index="3"><div id="o-run-in">${hasCard || clip.sec !== "HOOK" ? `எடைக்கல்: ${esc(CLIPS.filter((c) => c.title && Number(c.sec) <= Number(clip.sec)).at(-1).kind)} · <b>${Number(clip.sec)}</b> / <b>${NCH_}</b>` : `செங்கிஸ் கான்: இந்தியாவுக்குப் பயந்தாரா?`}</div></div>\n`;
+  const run0 = r(hasCard ? CARD + 0.4 : 0.3), runHtml = `    <div id="o-run" class="clip" data-start="${run0}" data-duration="${r(D - run0 - 0.05)}" data-track-index="3"><div id="o-run-in">${hasCard || clip.sec !== "HOOK" ? `பகுதி: ${esc(CLIPS.filter((c) => c.title && Number(c.sec) <= Number(clip.sec)).at(-1).kind)} · <b>${Number(clip.sec)}</b> / <b>${NCH_}</b>` : `14,000 வருஷப் பழைய “வரைபடம்”: இதை எப்படி செஞ்சாங்க?`}</div></div>\n`;
   const runJs = `      tl.fromTo("#o-run-in", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, ${run0});\n      tl.to("#o-run-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${r(D - 0.6)});\n`;
   const ovl = scene({
     id: "ovl",
@@ -383,7 +383,7 @@ ${G.html}${cardHtml}${credHtml}${fadeOut ? `    <div id="p-out" class="clip" dat
     .o-tag { position: absolute; left: ${WIN.x + 2}px; top: 18px; width: 760px; height: 60px; }
     .o-in { opacity: 0; display: inline-flex; align-items: center; gap: 16px; padding: 6px 4px 6px 0; }
     .o-dot { width: 24px; height: 24px; box-sizing: border-box; background: ${LK.ink}; margin: 0 6px; }
-    .o-F .o-dot { background: ${LK.ink}; } .o-W .o-dot { background: ${LK.paperHi}; border: 2.5px solid ${LK.ink}; width: 34px; height: 24px; margin: 0 2px; box-shadow: 3px 3px 0 rgba(0,0,0,0.45); }
+    .o-F .o-dot { background: ${LK.ink}; } .o-W .o-dot { background: ${LK.paperHi}; border: 2.5px solid ${LK.ink}; width: 34px; height: 24px; margin: 0 2px; box-shadow: 3px 3px 0 rgba(40,30,15,0.3); }
     .o-T .o-dot { background: transparent; border: 3px dashed ${LK.ink2}; border-radius: 50%; } .o-E .o-dot { background: ${LK.blue}; border-radius: 50%; } .o-H .o-dot { background: transparent; border: 4px solid ${LK.blue}; border-radius: 50%; }
     .o-O .o-dot { background: transparent; border-bottom: 5px solid ${LK.blue}; height: 22px; } .o-O .o-tx { color: ${LK.blue}; font-style: italic; } .o-T .o-tx { font-style: italic; }
     .o-no { font-variant-numeric: lining-nums; font: 600 30px/1.2 "NK Anek Tamil", sans-serif; color: ${LK.red}; letter-spacing: 0.02em; padding-right: 14px; border-right: 1.5px solid ${LK.faint}; white-space: nowrap; }
@@ -413,13 +413,13 @@ ${G.html}${cardHtml}${credHtml}${fadeOut ? `    <div id="p-out" class="clip" dat
   // ── write
   const dir = join(ROOT, "film", cid);
   mkdirSync(join(dir, "compositions"), { recursive: true });
-  writeFileSync(join(dir, "index.html"), index({ title: `EP50 ${cid} ${clip.slug}`, dur: D, bg: "#0c1512", hosts: [{ id: "pic" }, { id: "gfx" }, { id: "ovl" }, { id: "cap", kind: "captions" }], audio }));
+  writeFileSync(join(dir, "index.html"), index({ title: `EP51 ${cid} ${clip.slug}`, dur: D, bg: "#ece6d8", hosts: [{ id: "pic" }, { id: "gfx" }, { id: "ovl" }, { id: "cap", kind: "captions" }], audio }));
   writeFileSync(join(dir, "compositions/pic.html"), pic);
   writeFileSync(join(dir, "compositions/gfx.html"), gfx);
   writeFileSync(join(dir, "compositions/cap.html"), cap);
   writeFileSync(join(dir, "compositions/ovl.html"), ovl);
   writeFileSync(join(dir, "hyperframes.json"), JSON.stringify({ $schema: "https://hyperframes.heygen.com/schema/hyperframes.json", registry: "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry", paths: { blocks: "compositions", components: "compositions/components", assets: "assets" }, media: { autoProxy: true } }, null, 2) + "\n");
-  writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: `nk-ep50-${cid}`, name: `EP50 ${cid}`, createdAt: "2026-12-23T06:00:00.000Z" }, null, 2) + "\n");
+  writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: `nk-ep51-${cid}`, name: `EP51 ${cid}`, createdAt: "2026-12-24T06:00:00.000Z" }, null, 2) + "\n");
   const link = join(dir, "assets");
   rmSync(link, { recursive: true, force: true });
   symlinkSync("../../shared", link);
