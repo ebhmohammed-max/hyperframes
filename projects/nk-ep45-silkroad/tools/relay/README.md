@@ -111,3 +111,7 @@ branch reset to the commit before the pieces.
 338 MB, 4 pieces, one push (35 s), one call with `ch: 16777216`: finished in 8.3 s. Size and md5 on Drive equalled the local file.
 Function slug `ep49-relay`, deleted afterwards; branch reset to the commit before the pieces. The call body uses `bases`
 (`[[last piece index, raw URL of the piece directory]]`), as `relay.ts` reads it.
+
+## EP50 (24 Dec 2026)
+247 MB, 3 pieces, one push (35 s), one call with `ch: 16777216`: finished in 6.1 s. Size and md5 on Drive equalled the local file.
+Function slug `ep50-relay`, deleted afterwards; branch reset to the commit before the pieces and pushed with `-f`.
