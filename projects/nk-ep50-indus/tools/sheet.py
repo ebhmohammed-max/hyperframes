@@ -18,7 +18,8 @@ TOP = {}
 # 021 (the laboratory) showed two masked heads at the top: the window starts below them, so that only hands, sleeves and the tooth remain.
 # EP50: 002 (the leap into the Indus) came back with a dark conifer forest on the far bank, a northern landscape; the Indus at the
 # Salt Range has bare banks. The window starts below the forest, so that only rock, water, horse and rider remain.
-CROP = {2: (140, 150, 1238, 768)}  # boxes are in the picture AFTER the black-bar trim
+# 013 (the winter camp) came back 1536 x 688, wider than 16:9: a 16:9 window is cut from its middle, so that no padding shows when the camera moves.
+CROP = {2: (140, 150, 1238, 768), 13: (156, 0, 1379, 688)}  # boxes are in the picture AFTER the black-bar trim
 # FILL: small boxes (left, top, right, bottom) of the raw picture filled from their own border (a slow averaging inwards, then the
 # picture's grain put back). Only for something small on a plain ground (a figure on a sand road); never for a face or a building.
 FILL = {}

@@ -5,7 +5,7 @@
 // Sentence numbers count from 0 and a colon ends a sentence too (film/fx.mjs, U).
 // `reuse`: the line shows a picture that belongs to another line (by its name in shots/shots.txt).
 // The last line of each part carries the verdict as a `term` plate: the weight is OURS (tag O), never a text's.
-// State: every clip is written. N01 and N02 have been seen in a render; N03–N07 have only passed film/gen.mjs (no render yet).
+// State: every clip is written and has been seen, plate by plate, in stills (tools/stills.py) and in frames of its render.
 export default {
   N01: {
     0: { p: [{ k: "year", y: "1221", sub: "சிந்து நதிக்கரை", until: 3 }, { k: "chips", w: ["செங்கிஸ் கானோட படை", "சுல்தான் ஜலாலுதீன்"], ats: [3, 4], from: 3 }] },
@@ -24,7 +24,7 @@ export default {
     4: { p: [{ k: "chips", w: ["நந்தனா கோட்டை"], at: 0, until: 1 }, { k: "chips", w: ["முல்தான் முற்றுகை", "மதில் சுவர் இடிஞ்சது"], ats: [1, 2], from: 1, until: 3 }, { k: "chips", w: ["முல்தான், லாகூர்: கொள்ளை"], at: 3, from: 3 }] },
     5: { reuse: ["river_swim"], p: [{ k: "chips", w: ["பயப்படற அரசன் இருபதாயிரம் பேரை அனுப்ப மாட்டார்"], at: 0 }] },
     6: { p: [{ k: "doc", kk: "முக்கியமான பழைய ஏடுகள்: அஞ்சு", rows: [["மங்கோலியர்களோடது · ஒண்ணு", 1], ["பாரசீக மொழியில · மூணு", 2], ["சீன மொழியில · ஒண்ணு", 3], ["ரெண்டு பாரசீக ஏடு: நாங்களே படிச்சோம்", 4, "hi"], ["மத்தது: அறிஞர்களோட குறிப்பு வழியா", 5, "dim"]] }] },
-    7: { reuse: ["balance_empty"], p: [{ k: "term", w: "எடை இல்ல", kk: "பயம்", at: "எடை இல்ல" }] },
+    7: { reuse: ["balance_empty"], p: [{ k: "chips", w: ["இந்தியப் படைக்குப் பயம்ங்கறது இல்ல"], at: "இந்தியப்", until: 1 }, { k: "term", w: "எடை இல்ல", kk: "பயம்", at: "எடை இல்ல", from: 1 }] },
   },
   N03: {
     0: { reuse: ["multan_breach"], p: [{ k: "chips", w: ["ஊர் சரணடையற நிலையில", "ஏன் விட்டுட்டுப் போனாங்க?"], ats: [3, 4], from: 3 }] },
@@ -33,7 +33,7 @@ export default {
     3: { reuse: ["no_road"], p: [{ k: "doc", kk: "ரஷீதுத்தீனோட பட்டியல்", rows: [["கரடுமுரடான மலை", 1], ["அடர்ந்த காடு", 2], ["உடம்புக்கு ஒத்துக்காத காத்து", 3], ["கெட்ட குடிதண்ணி", 4]] }] },
     4: { reuse: ["old_books"], p: [{ k: "doc", kk: "சாட்சி: ஜுவைனி", rows: [["மங்கோலிய அரசுல அதிகாரி", 1], ["மங்கோலியாவுக்கே போய் வந்தவர்", 2], ["எழுதி முடிச்சது: 1260", 3], ["சுமார் நாப்பது வருஷம் கழிச்சு", 4, "dim"]] }] },
     5: { reuse: ["sun_plain"], p: [{ k: "chips", w: ["மகன் ஒகேதெய்", "சிஸ்தான் பக்கம் போக அனுமதி கேட்டார்"], ats: ["ஒகேதெய்", "அனுமதி"], from: 2, until: 3 }, { k: "chips", w: ["செங்கிஸ் கான் விடல", "காரணம்: வெயில்"], ats: [3, 5], from: 3 }] },
-    6: { p: [{ k: "term", w: "எடை இருக்கு", kk: "வெயில்", at: "எடை இருக்கு" }] },
+    6: { p: [{ k: "chips", w: ["பஞ்சாப் வெயில் ஒரு எதிரி"], at: "பஞ்சாப்", until: 1 }, { k: "term", w: "எடை இருக்கு", kk: "வெயில்", at: "எடை இருக்கு", from: 1 }] },
   },
   N04: {
     0: { reuse: ["far_bank"], p: [{ k: "chips", w: ["இந்தியாவுக்குள்ள போக நினைச்சார்"], at: 3, from: 3, until: 4 }, { k: "chips", w: ["பிடிக்கறதுக்கு இல்ல", "வீட்டுக்குப் போறதுக்கு"], ats: [4, 5], from: 4 }] },
@@ -43,7 +43,7 @@ export default {
     4: { p: [{ k: "quote", t: "படை சில நாள் பயணம் முன்னாடி போச்சு. ஆனா பாதை இல்ல", src: "ஜுவைனி", until: 3 }, { k: "chips", w: ["பெஷாவர்", "வந்த வழியிலயே திரும்பிப் போனார்"], ats: [3, 4], from: 3 }] },
     5: {}, // the chart of the road home: the voice names the two lines
     6: { reuse: ["old_books"], p: [{ k: "pair", kk: "ரெண்டு பக்கத்து ஏடும் சொல்லுது", a: ["ஜுவைனி", "மங்கோலியர் பக்கம்"], b: ["ஜுஸ்ஜானி", "டெல்லி பக்கம்"], at: [1, 2] }] },
-    7: { reuse: ["no_road"], p: [{ k: "term", w: "எடை இருக்கு", kk: "பாதை", at: "எடை இருக்கு" }] },
+    7: { reuse: ["no_road"], p: [{ k: "chips", w: ["ஒரு பரிசு இல்ல", "ஒரு வழி"], ats: [0, 1], until: 3 }, { k: "term", w: "எடை இருக்கு", kk: "பாதை", at: "எடை இருக்கு", from: 3 }] },
   },
   N05: {
     0: { p: [{ k: "chips", w: ["ஆட்டோட தோள்பட்டை எலும்பு", "வெடிப்புகளைப் படிப்பாங்க"], ats: [2, 3], from: 2 }] },
@@ -65,7 +65,7 @@ export default {
   },
   N07: {
     0: { reuse: ["indus_bank"], p: [{ k: "quote", t: "சுல்தானை உயிரோட பிடிக்கணும்", src: "சிந்து நதிக்கரையில போட்ட கட்டளை", from: 2 }] },
-    1: { reuse: ["horse_leap"], p: [{ k: "chips", w: ["ஜலாலுதீன் ஈரான் பக்கம் போனார்", "மங்கோலியப் படை துரத்தினது அங்கதான்"], ats: [1, 2], from: 1 }] },
+    1: { reuse: ["horse_leap"], p: [{ k: "chips", w: ["ஜலாலுதீன் ஈரான் பக்கம் போனார்", "மங்கோலியப் படை துரத்தினது அங்கதான்"], ats: [1, 2], from: 1, dim: true }] }, // dim: the chips lay on the horse and rider
     2: { p: [{ k: "doc", kk: "ரகசிய வரலாறு · இந்தியா பத்தி", rows: [["தளபதி பாலா ஜலாலுதீனைத் தேடினார்", 3], ["கிடைக்கல", 4], ["நிறைய ஒட்டகங்களோடயும் ஆடுகளோடயும் திரும்பி வந்தார்", 5, "hi"]] }] },
     3: { reuse: ["camels_goats"], p: [{ k: "chips", w: ["பயமும் இல்ல", "வெற்றிப் பெருமையும் இல்ல"], ats: [1, 2], from: 1 }] },
     4: { reuse: ["balance_empty"], p: [{ k: "doc", kk: "தராசு", rows: [["பயம் · எடை இல்ல", 1, "dim"], ["குறி · கொஞ்சம்", 3], ["வெயில் · பாதை · வீடு · ஒரு ஆள் · எடை இருக்கு", 5, "hi"]] }] },
