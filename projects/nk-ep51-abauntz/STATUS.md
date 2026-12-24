@@ -6,14 +6,16 @@ the drawn stone and the look work; TITLE and the first clips rendered. See the t
 Drive folder `EP51_AbauntzMap`: `1PPeH7VjPAF6sP1C9jXir4Bt8yfb4uyEL`
 - `EP51_narration_a.zip` `1rbaYN1voC68tL8UyLx1iUrr9wY7T0ym5` (N01–N10; **N10 in it is to be replaced**, see below)
 - `EP51_pictures_a.zip` `1LQvEaZBqrFyBC8gIJZtac9qX4d2P-ipi` (001–010, raw)
-- rendered clips: see the table
+- `EP51_clip_TITLE.mp4` `1Qu4pYhJh7TBgzym3HORmals60LcF2Hl0` (10 s)
+- `EP51_clip_N01.mp4` `1UrFZOjpZRVAmZbjuTD3hTm2BtgQLd3wv` (69.6 s; first cut without plates; its two stone stills still have the note at the top, since moved under the stone)
+- `EP51_clip_N06.mp4`: see the end of this file
 
 ## Clips
 
 | Clip | Part | Voice | Pictures | Plates | Rendered | Drive |
 | --- | --- | --- | --- | --- | --- | --- |
-| TITLE | | none | drawn | | yes | see below |
-| N01 | opening | recorded | 4 generated + 2 stone stills | none yet | first cut (no plates) | see below |
+| TITLE | | none | drawn | | yes | on Drive |
+| N01 | opening | recorded | 4 generated + 2 stone stills | none yet | first cut (no plates) | on Drive |
 | N02 | 1 | recorded | 4 of about 6 | none yet | no | |
 | N03 | 1 | recorded | 2 of about 5 | none yet | no | |
 | N04 | 2 | recorded | 3 of about 4 | none yet | no | |

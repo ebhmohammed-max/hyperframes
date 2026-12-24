@@ -2,7 +2,7 @@
 // tools/mapgen.mjs renders each spec named in shots/shots.txt (look M) to a still.
 // A spec: { show: [ids], hot: [ids being cut now, red ochre], named: colour the readings, face: "A" | "B", turn: 180 = held upside
 //           down, only: [ids kept strong, the rest faint], ph: "கட்டம் 1 / 3" (top left), sub: second line under it }
-// EVERY still carries the note, top right: "விளக்கப் படம் · உண்மையான கீறல்களோட நகல் இல்ல" (a diagram, not a copy of the real
+// EVERY still carries the note, bottom right, under the stone: "விளக்கப் படம் · உண்மையான கீறல்களோட நகல் இல்ல" (a diagram, not a copy of the real
 // grooves). What the diagram takes from the paper and what is ours: see the head of film/stone.mjs and FACT_SHEET.md.
 // The order of the stills in N06–N08 is the order of Veleia 24–25 (2007–2008), section 5. The JHE paper of 2009 speaks of "two
 // main engraving episodes with several intermediate phases" and of a start on side B (abstract only; not read): said in N14.
@@ -12,7 +12,7 @@ export const MP = { ink: L.ink, red: L.red };
 export const WARN = [];
 export const SAFE = [100, 132, 1820, 852];
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
-const K = 1.14, SX = Math.round((1920 - VB[0] * K) / 2), SY = 136;
+const K = 1.1, SX = Math.round((1920 - VB[0] * K) / 2), SY = 130; // the stone ends at y = 768; the two notes stand under it, inside the window
 /** spec → SVG (1920×1080): the sheet, the stone, the phase label, the note */
 export function mapSvg(spec) {
   let g = ""; for (let x = 0; x <= 1920; x += 20) g += `M${x} 0V1080`; for (let y = 0; y <= 1080; y += 20) g += `M0 ${y}H1920`;
@@ -23,8 +23,8 @@ export function mapSvg(spec) {
   const T = (t, x, y, fs, col, anchor = "start", w = 600) => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="NK Anek Tamil, NK Sans Tamil" font-weight="${w}" font-size="${fs}" fill="${col}" paint-order="stroke" stroke="${L.paper}" stroke-width="8" stroke-linejoin="round">${esc(t)}</text>`;
   if (spec.ph) s += T(spec.ph, 120, 186, 40, L.red) + `<path d="M120 204H${spec.phw || 330}" stroke="${L.red}" stroke-width="3"/>`;
   if (spec.sub) s += T(spec.sub, 120, spec.ph ? 250 : 186, 32, L.ink2, "start", 500);
-  s += T("விளக்கப் படம் · உண்மையான கீறல்களோட நகல் இல்ல", 1800, 180, 27, L.dim, "end", 500);
-  if (spec.ph) s += T("வரிசை: அகழ்ந்தவங்களோட 2008 ஸ்பானிஷ் கட்டுரைப்படி", 1800, 220, 27, L.dim, "end", 500); // the source of the order stands on every still of the three moments
+  s += T("விளக்கப் படம் · உண்மையான கீறல்களோட நகல் இல்ல", 1800, spec.ph ? 806 : 838, 27, L.dim, "end", 500);
+  if (spec.ph) s += T("வரிசை: அகழ்ந்தவங்களோட 2008 ஸ்பானிஷ் கட்டுரைப்படி", 1800, 840, 27, L.dim, "end", 500); // the source of the order stands on every still of the three moments
   return s + `</svg>`;
 }
 const P1 = "கட்டம் 1 / 3", P2 = "கட்டம் 2 / 3", P3 = "கட்டம் 3 / 3", UP = "கல் தலைகீழா", B = "பின் பக்கம்";
