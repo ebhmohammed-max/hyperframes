@@ -20,13 +20,14 @@ for m in $GD/EP51_clip_*.mp4; do [ -e "$m" ] && { b=$(basename "$m" .mp4); cp "$
 for m in out/renders/*_v2.mp4; do [ -e "$m" ] && mv -f "$m" "${m%_v2.mp4}.mp4"; done
 rm -rf shared/vo shared/plates             # they must be links; a real directory here breaks every render
 ln -sfn ../narration shared/vo; ln -sfn ../out/img shared/plates
-node tools/mapgen.mjs                      # the 5 charts → out/raw
-$PY tools/sheet.py 1 25 || true            # out/img; lists the pictures still missing
-FX_STRICT=1 node script/build.mjs && $PY shots/expand.py
+node script/build.mjs && $PY shots/expand.py   # expand.py first: mapgen and sheet.py read shots/prompts.json
+node tools/mapgen.mjs                      # the stills of the drawn stone → out/raw
+$PY tools/sheet.py 1 68 || true            # out/img; lists the pictures still missing
 have=$(cd narration && ls N[0-9][0-9].mp3 2>/dev/null | sed 's/.mp3//' | tr '\n' ' ')
 # narration/align.json is in git (with the hand correction of N01): align.py is NOT run again here. After a new recording:
 #   $PY script/align.py <clip> && python3 script/align_fix.py
 [ -s narration/END.mp3 ] && $PY tools/endjson.py
 node film/title.mjs; node film/end.mjs
-[ -n "$have" ] && node film/gen.mjs $have  # prints MISSING for clips whose pictures are not all there
+mkdir -p tmp deliver
+for c in $have; do node film/gen.mjs $c >/dev/null 2>&1 && echo "gen $c ok" || echo "gen $c FAILED (a picture of it is missing?)"; done
 echo "restored: $have; render with: bash tools/render.sh TITLE END <clips> (by start_process), then bash tools/join.sh full"

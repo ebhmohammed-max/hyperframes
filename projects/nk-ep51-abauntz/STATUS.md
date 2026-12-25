@@ -1,75 +1,85 @@
 # EP51 status (the Abauntz stone)
 
-**State on 24 Dec 2026, end of turn 2: NOT FINISHED.** Script complete; 10 of 14 clips recorded; 10 of about 40 pictures made;
-the drawn stone and the look work; TITLE and the first clips rendered. See the table.
+**State on 25 Dec 2026, end of turn 3: NOT FINISHED.** Script complete; all 14 clips and the end card recorded and aligned;
+45 of 55 generated pictures made (001–010, 036–045); 36 stills of the drawn stone; plates written for every clip (N11–N14 not
+yet seen in stills); TITLE, N01–N03, N05–N10 and END rendered. **Left: pictures 059–068, the clips N04 and N11–N14, the join,
+loudness, the upload of the film, PUBLISH.md.**
 
 Drive folder `EP51_AbauntzMap`: `1PPeH7VjPAF6sP1C9jXir4Bt8yfb4uyEL`
-- `EP51_narration_a.zip` `1rbaYN1voC68tL8UyLx1iUrr9wY7T0ym5` (N01–N10; **N10 in it is to be replaced**, see below)
+- `EP51_narration_a.zip` `1rbaYN1voC68tL8UyLx1iUrr9wY7T0ym5` (N01–N10; its N10 is the withdrawn recording)
+- `EP51_narration_b.zip` `1pQm_6KsCawAEp21BKfe-G_8sz3RuQMHQ` (N10 again, N11–N14, END: unzip after `_a`)
 - `EP51_pictures_a.zip` `1LQvEaZBqrFyBC8gIJZtac9qX4d2P-ipi` (001–010, raw)
-- `EP51_clip_TITLE.mp4` `1Qu4pYhJh7TBgzym3HORmals60LcF2Hl0` (10 s)
-- `EP51_clip_N01.mp4` `1UrFZOjpZRVAmZbjuTD3hTm2BtgQLd3wv` (69.6 s; first cut without plates; its two stone stills still have the note at the top, since moved under the stone)
-- `EP51_clip_N06.mp4` `1lH1ZL-rwKDAm1I_-b05jA6RvIt6ObKv_` (76.5 s; first cut without plates; the notes stand under the stone)
+- `EP51_pictures_b.zip` `1gAsg9k40pcwlKtkuJiplNhGoHo9anzui` (036–045, raw)
+- clips: see the table (`EP51_clip_<id>.mp4`; a second render is `_v2` and takes the place of the first: `tools/restore.sh`)
 
 ## Clips
 
 | Clip | Part | Voice | Pictures | Plates | Rendered | Drive |
 | --- | --- | --- | --- | --- | --- | --- |
-| TITLE | | none | drawn | | yes | on Drive |
-| N01 | opening | recorded | 4 generated + 2 stone stills | none yet | first cut (no plates) | on Drive |
-| N02 | 1 | recorded | 4 of about 6 | none yet | no | |
-| N03 | 1 | recorded | 2 of about 5 | none yet | no | |
-| N04 | 2 | recorded | 3 of about 4 | none yet | no | |
-| N05 | 2 | recorded | 1 + 3 stone stills, of about 6 | none yet | no | |
-| N06 | 3 | recorded | 7 stone stills | none yet | first cut (no plates) | see below |
-| N07 | 3 | recorded | 7 stone stills | none yet | no | |
-| N08 | 3 | recorded | 5 stone stills | none yet | no | |
-| N09 | 4 | recorded | none | none | no | |
-| N10 | 4 | **recorded, to record again** (line 6 carries "within one hour's walk", withdrawn: FACT_SHEET.md) | none | none | no | |
-| N11–N14 | 5–7 | **not recorded** (text final in `narration/text/`) | none | none | no | |
-| END | | **not written, not recorded** | drawn (`film/end.mjs` is still EP50's) | | no | |
+| TITLE |  | 10 s | drawn |  | yes | `EP51_clip_TITLE.mp4` `1Qu4pYhJh7TBgzym3HORmals60LcF2Hl0` |
+| N01 | hook | 69.6 s | ready | seen in the render | yes (2nd) | `EP51_clip_N01_v2.mp4` `1PzGccd9IJlPPMq-vWi729bzDhZKlsTbP` |
+| N02 | 1 குகை | 88.9 s | ready | seen in the render | yes | `EP51_clip_N02.mp4` `1gmmawPlqKUeUlyA7JZ4AqyrYeyTK0GMe` |
+| N03 | 1 குகை | 78.7 s | ready | seen in the render | yes (2nd) | `EP51_clip_N03_v2.mp4` `1gaeSIVFt4hB_S6pJwERlDn_FWc207oXT` |
+| N04 | 2 கருவி | 86.9 s | **059 missing** | written, seen in stills with 007 in its place | **no** |  |
+| N05 | 2 கருவி | 76.7 s | ready | seen in the render | yes | `EP51_clip_N05.mp4` `1ix05TAd5jiow3a8waSze8TexyU2sicPr` |
+| N06 | 3 கோடு | 76.5 s | ready | seen in the render | yes (2nd) | `EP51_clip_N06_v2.mp4` `106ioJdbFUM-lW6nDi9uoCjTevhB_6Ax6` |
+| N07 | 3 கோடு | 76.9 s | ready | seen in the render | yes | `EP51_clip_N07.mp4` `1AjfRb59O2hWIZUa9T1NM9kg5Ymo5izcX` |
+| N08 | 3 கோடு | 79.6 s | ready | seen in the render | yes (2nd) | `EP51_clip_N08_v2.mp4` `10rAsKu2W2-_P5sGeUOpARsyztsUwaC3-` |
+| N09 | 4 நிலம் | 82.0 s | ready | seen in the render | yes | `EP51_clip_N09.mp4` `1xu-CtJRyZWx06rPUAYvws1N5CC21baoK` |
+| N10 | 4 நிலம் | 84.2 s | ready | seen in the render | yes (2nd; the first was not uploaded) | `EP51_clip_N10.mp4` `1tmEws6zgqmg0JeRRXPRrL_NTdqTy4mCK` |
+| N11 | 5 சந்தேகம் | 88.7 s (voice) | **060 missing** | written, **never seen** | **no** |  |
+| N12 | 6 மத்தவை | 86.4 s (voice) | **061–063 missing** | written, **never seen** | **no** |  |
+| N13 | 6 மத்தவை | 70.1 s (voice) | **064–066 missing** | written, **never seen** | **no** |  |
+| N14 | 7 உலகம் | 93.5 s (voice) | **067, 068 missing** | written, **never seen** | **no** |  |
+| END |  | 11 s | drawn | seen in the render | yes | `EP51_clip_END.mp4` `1oejr5uOJc19wXsoJnvxUH6s6N5d6YYtI` |
+
+The first renders `EP51_clip_N01.mp4`, `EP51_clip_N03.mp4`, `EP51_clip_N06.mp4`, `EP51_clip_N08.mp4` are still in the folder (the connector cannot replace or remove a file): **do not use them**; `tools/restore.sh` lets the `_v2` take their place.
 
 ## What is left, in order
 
-1. `generate_speech` `voice-02`: N10 again, N11, N12, N13, N14, END (write `narration/text/END.txt` first; EP50's ended
-   "…அடுத்த கதைக்கு, நிலவன் கதைகள் சேனலை சப்ஸ்கிரைப் பண்ணி வையுங்க."). Then `$PY script/align.py N10 N11 N12 N13 N14`,
-   a narration zip `EP51_narration_b.zip` (N10 in it replaces the one in `_a`: unzip `_b` after `_a`; `tools/restore.sh` does,
-   by name order).
-2. Pictures (10 a turn), append to `shots/shots.txt` (the number of a picture is its row; rows 1–10 are generated, 11–35 are
-   stone stills, the next generated picture is **036**: save it as `images/raw/036.jpg`):
-   N02 (the valley of the planned reservoir; Roman coins in earth), N03 (an AMS laboratory; a foal), N05 (a stereo microscope
-   over a stone, no face; a left hand drawing a goat on paper), N09 (the crag across the gorge; a printed topographic sheet with
-   no legible writing; ibex on a rock face; the two streams meeting), N10 (the flat plain with spring ponds), N11 (a museum
-   case; a newspaper stand of 2009 without legible text), N12 (a mammoth-tusk fragment with engraved lines; an ivory plaque; a
-   mud-brick wall with a red mural: likenesses, the plate says so), N13 (a large engraved schist slab in a cellar; a small clay
-   tablet with a circle), N14 (a cave floor of flat stones; an empty museum case light).
-3. Stone stills still to draw in `film/maps.mjs`: the named stone (readings in ochre, guesses dashed) for N09–N11 and N14, the
-   stone with only the upper half strong (N09) and only the lower half (N10), the legend of three grades.
-4. Plates (`script/fx_table.mjs`; only `reuse` entries exist): N01 the three words; N02 the counts 45 / 6 / 283 / 5; N03 the
-   date 11,760 ± 90 and 13,660; N04 "we cannot confirm" as a quote; N11 the two quotations and the three tests; N13 80 %,
-   30 × 21 km, 12 cm, 2,600 years. Then the checks: `caplines`, `statwidth`, `platecheck`, `lint_empty`.
-5. `film/end.mjs` (still EP50's words and names), `tools/statwidth.json`.
-6. Render the rest (`bash tools/render.sh <clips>`, one at a time, about 5 min a clip), look at frames, join
-   (`bash tools/join.sh full`), loudness, send the film to Drive by the relay
-   (`projects/nk-ep45-silkroad/tools/relay/README.md`), `PUBLISH.md`, row 51 of `projects/SERIES_LOG.md` (now marked "in work").
-7. A clip rendered before its plates exist (N01, N06) is a first cut and is rendered again.
+1. `generate_image` ×10: the rows 059–068 of `shots/shots.txt` are written (prompts in `shots/prompts.json`; save as
+   `images/raw/059.jpg` … `068.jpg`): groove_stone (N04), plaque_drawer (N11), tusk_lines, ivory_plaque, mural_wall (N12), slab,
+   cellar, clay_tablet (N13), paved_floor, museum_case (N14). Then `cp images/raw/*.jpg out/raw/ && $PY tools/sheet.py 59 68`,
+   zip `EP51_pictures_c.zip`, upload.
+2. **The note on the likenesses of named museum objects is built but was never seen**: `film/gen.mjs` (`LIKE`, `LIKE_NOTE`) writes
+   "மாதிரிப் படம் · உண்மையான பொருளோட புகைப்படம் இல்ல" into the lower bar (`.p-cred`) while tusk_lines, ivory_plaque, mural_wall, slab,
+   cellar, clay_tablet or museum_case shows. Look at it in the stills of N12–N14 before any render (is `.p-cred` visible in this layout?).
+3. Stills of N04 and N11–N14 (`node film/gen.mjs <clips> && $PY tools/stills.py <clips> --E51x`), look at every plate (N11–N14 were never seen), the four checks
+   (`caplines`, `statwidth`, `platecheck`, `lint_empty`), then render them one at a time.
+4. `bash tools/join.sh full`, frames at every joint, loudness (aim -14.8 LUFS; raw N01 measured -16.4), `ffmpeg -v error -i … -f null -`.
+5. The film to Drive by the relay (`projects/nk-ep45-silkroad/tools/relay/README.md`), md5, `PUBLISH.md` (model:
+   `nk-ep50-indus/PUBLISH.md`; read `projects/YOUTUBE_POLICY.md` §8, §14 first), `$PY tools/chapters.py`, row 51 of
+   `projects/SERIES_LOG.md` (now "IN WORK"), the final report (say that the title was changed).
 
 ## How to start again after a reset
 
 ```
 git fetch origin arena/d486087a-hyperframes && git merge --ff-only FETCH_HEAD
 cd projects/nk-ep51-abauntz && bash tools/setup.sh            # by start_process, about 2 min
-# Drive: download EP51_narration_*.zip, EP51_pictures_*.zip (and EP51_clip_*.mp4) into <repo>/google_drive/
-bash tools/restore.sh && . /tmp/hfenv.sh
-node script/build.mjs && python3 shots/expand.py && node tools/mapgen.mjs && $PY tools/sheet.py 1 35
-$PY script/align.py N01 N02 N03 N04 N05 N06 N07 N08 N09 N10    # only clips whose mp3 exists
-node film/title.mjs && node film/gen.mjs N01 && bash tools/render.sh TITLE N01
+# Drive: download EP51_narration_a/b.zip, EP51_pictures_a/b(/c).zip and the EP51_clip_*.mp4 into <repo>/google_drive/
+mkdir -p tmp out/raw out/img out/sheets out/renders out/final deliver images/raw
+for z in a b; do unzip -o -q ../../google_drive/EP51_narration_$z.zip -d narration/; done
+for z in ../../google_drive/EP51_pictures_*.zip; do unzip -o -q $z -d images/raw/; done; cp images/raw/*.jpg out/raw/
+for m in ../../google_drive/EP51_clip_*.mp4; do b=$(basename $m .mp4); cp $m out/renders/${b#EP51_clip_}.mp4; done
+for m in out/renders/*_v2.mp4; do mv -f $m ${m%_v2.mp4}.mp4; done
+ln -sfn ../out/img shared/plates; ln -sfn ../narration shared/vo
+. /tmp/hfenv.sh && node script/build.mjs && $PY shots/expand.py && node tools/mapgen.mjs && $PY tools/sheet.py 1 68
+# narration/align.json and narration/end.json are in git: align.py is not run again
+node film/title.mjs && node film/end.mjs && node film/gen.mjs N04 N11 N12 N13 N14   # gen fails on a clip whose pictures are missing
 ```
+
+(`bash tools/restore.sh` does the lines from `mkdir` on, mended on 25 Dec; it was not run after the mending: if it fails, use the lines above.)
 
 The Drive folder is made with the connector's `create_file` (`mime_type: application/vnd.google-apps.folder`).
 
 ## Known faults of this state
 
-- N10's recording says "the whole land lies within one hour's walk of the cave": not found in any source we read. To record again.
+- N10 was recorded twice: the first recording said "the whole land lies within one hour's walk of the cave", found in no source we read. The film uses the second (25 Dec), which says "all of this is land next to the cave".
+- N14 was recorded while its sentence "today it is in the Museo de Navarra" stood on a search extract only, and EFE (2009) had the stone on loan to Zaragoza. Checked after the recording: pages of the Government of Navarre (2011, 2016) show block 1 in the museum's Prehistory room. The sentence stands; the order of work was wrong again.
+- Picture 045 (the plain with ponds) came out with rings of water more regular than any real meander: a likeness of "ponds and a winding stream on flat ground", not a view of the real plain south of the cave. Picture 042 (the crag seen from the cave mouth) is a likeness too: the real San Gregorio was not seen by us.
+- Picture 041 (the left hand drawing a goat): a blurred head stood at the right edge and is cut off (`CROP` in `tools/sheet.py`); 038 came back 1536 × 688 and is cut to 16:9.
+- N04 shows the broken nodule (007) through four lines in a row; picture 059 (the grooved stone of line 4) is planned to break it.
+- In the stills with names (part 4) the stone is drawn at 0.8 of its size in the other stills, to leave room for the names: it jumps in size at those cuts.
 - N03 says "horse first, then deer, ibex": right by number of animals, not by number of bones (FACT_SHEET.md). Left.
 - The pictures 001–010 were generated from prompts written by hand; `shots/prompts.json` gives the same subjects with the
   standard tail of `shots/expand.py`, so the wording of the tail differs a little from what was sent.
@@ -77,3 +87,6 @@ The Drive folder is made with the connector's `create_file` (`mime_type: applica
 - Picture 007 shows the core as dark flint-like stone inside a pale crust: a likeness of "hard core, soft rind", not the real rock.
 - The hind of side B and the horse are plain drawings; the stag's open mouth is hard to see at film size.
 - `tools/overlap.mjs` is broken (as in EP50); `tools/renderq.sh` is not to be used.
+- N03 line 2: the heading of the dating plate was changed to words the voice says ("ஆய்வுக்கூடம் குடுத்த எண்", the number the lab gave) and the clip rendered again. The heading now stands over both figures, and the second (13,660) is the corrected calendar figure, not the lab's own number; its own label says so ("காலண்டர் வருஷம் · சுமார்").
+- The plates of N11–N14 were written without any picture or still: every one of them is unseen.
+- In N10 line 5 the row of slips ends about 30 px before the still's note at the lower right: close, not touching.

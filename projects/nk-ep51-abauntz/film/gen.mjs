@@ -74,6 +74,10 @@ const HOLD = 9.5;
 // EP23, second review ("make it feel like a film"): the picture runs in a 2.2:1 widescreen frame. Black bars of BAR px top and bottom;
 // the evidence tag sits inside the top bar, captions sit just above the bottom bar like film subtitles.
 const BAR = WIN.y; // kept for the code that places things below the top margin
+// EP51: generated pictures that stand for a NAMED object in a museum (the Pavlov tusk, the Mezhyrich plaque, the Catalhoyuk mural,
+// the Saint-Belec slab, the Babylonian tablet). While one of them shows, the lower bar says that it is a likeness, not a
+// photograph of the object (shots/expand.py promises it). The same line the reproductions of earlier films used for their credit.
+const LIKE = new Set(["tusk_lines", "ivory_plaque", "mural_wall", "slab", "cellar", "clay_tablet", "museum_case"]), LIKE_NOTE = "மாதிரிப் படம் · உண்மையான பொருளோட புகைப்படம் இல்ல";
 const SHIFT = {}; // shot name → px down, for a picture whose heads sit above the upper bar (filled in as the pictures are reviewed)
 // Pictures whose subject sits low, where the captions are: own framing per shot of that picture (first shot, then the closer one).
 // The picture is scaled about the subject and moved up; the bottom edge must stay under the lower bar: o_y + (1080 − o_y)·scale + y ≥ 1080 − BAR + 10.
@@ -229,13 +233,13 @@ ${BG.html}      <div id="k-all">
   let credCss = "", credHtml = "", credJs = "";
   {
     const runs = [];
-    for (const sh of shots) { if (!sh.w) continue; const last = runs.at(-1); if (last && last.plate === sh.plate && Math.abs(last.t1 - sh.t0) < 0.05) last.t1 = sh.t1; else runs.push({ plate: sh.plate, t0: sh.t0, t1: sh.t1 }); }
+    for (const sh of shots) { if (!sh.w && !LIKE.has((SHOTS.find((x) => x.n === Number(sh.plate)) || {}).name)) continue; const last = runs.at(-1); if (last && last.plate === sh.plate && Math.abs(last.t1 - sh.t0) < 0.05) last.t1 = sh.t1; else runs.push({ plate: sh.plate, t0: sh.t0, t1: sh.t1 }); }
     if (runs.length) credCss = `    ${FONTS.sansTa}
     ${FONTS.oswald}
     .p-cred { position: absolute; left: 0; bottom: 0; width: 1920px; height: ${BAR}px; z-index: 86; display: flex; align-items: center; justify-content: center; }
     .p-cred-in { font: 500 24px/1.4 "NK Oswald", "NK Anek Tamil", sans-serif; letter-spacing: 0.04em; color: ${LK.dim}; white-space: nowrap; opacity: 0; }`;
     runs.forEach((rn, k) => {
-      const row = SHOTS.find((x) => x.n === Number(rn.plate)), par = row.of ? SHOTS.find((x) => x.n === row.of) : null, c_ = credit(par ? "Detail: " + par.work : row.work, row.n), n_ = [...c_.t].length, fs = n_ <= 125 ? 24 : n_ <= 150 ? 21 : 18;
+      const row = SHOTS.find((x) => x.n === Number(rn.plate)), par = row.of ? SHOTS.find((x) => x.n === row.of) : null, c_ = LIKE.has(row.name) ? { t: LIKE_NOTE } : credit(par ? "Detail: " + par.work : row.work, row.n), n_ = [...c_.t].length, fs = n_ <= 125 ? 24 : n_ <= 150 ? 21 : 18;
       const a0 = r(Math.max(hasCard ? CARD + 0.3 : 0.2, rn.t0 + 0.25)), a1 = r(Math.min(D - 0.1, rn.t1 - 0.1));
       if (a1 - a0 < 0.8) return;
       credHtml += `    <div id="cr${k}" class="p-cred clip" data-start="${a0}" data-duration="${r(a1 - a0)}" data-track-index="6" data-layout-allow-overflow><div id="cr${k}-in" class="p-cred-in" style="font-size: ${fs}px">${esc(c_.t)}</div></div>\n`;

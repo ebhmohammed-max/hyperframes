@@ -102,7 +102,7 @@ British Museum 92687, 12.2 × 8.2 cm, about the 6th century BCE, a disc ringed b
 labels [S, the museum's own catalogue entry]. "The oldest surviving map of the world" [S].
 
 **N14.** Block 1 "was part of the paving of stones at the base of the level, as if it had been recycled" [R]. "Nearly a kilo …
-left on the spot" [R]. Museo de Navarra, Pamplona [S]. "Still not read to the end": the 2011 paper lists readings left for
+left on the spot" [R]. Museo de Navarra, Pamplona [S; checked again on 25 Dec, after N14 was recorded: the pages of the Government of Navarre on the reopening of the museum's Prehistory room (2011, 2016) name "el bloque nº 1 conocido como Mapa de Abauntz" as its chief piece, shown as the original beside an enlarged copy; search extracts, the pages were not opened. EFE in August 2009 had said that blocks 1 and 2 were then on loan to Zaragoza for study]. "Still not read to the end": the 2011 paper lists readings left for
 later [R2].
 
 ## The order of engraving: two papers, two counts [2nd pass]
