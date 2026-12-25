@@ -35,6 +35,17 @@ Drive folder `EP51_AbauntzMap`: `1PPeH7VjPAF6sP1C9jXir4Bt8yfb4uyEL`
 
 The first renders `EP51_clip_N01.mp4`, `EP51_clip_N03.mp4`, `EP51_clip_N06.mp4`, `EP51_clip_N08.mp4` are still in the folder (the connector cannot replace or remove a file): **do not use them**; `tools/restore.sh` lets the `_v2` take their place.
 
+## Trial join (25 Dec)
+
+`bash tools/join.sh preview N01 TITLE N02 N03 N05 N06 N07 N08 N09 N10 END` → 734.3 s, 268 MB (0.365 MB per second: the whole film,
+about 1,178 s, will be about 430 MB, five relay pieces). Decodes without an error; **-14.8 LUFS, peak -2.8 dBFS with `tools/gain.txt`
+= 2.5: leave the gain.** One frame on each side of all ten joints looked at: in order. The title card and the end card fade through
+grey, the clips through the light sheet; left as it is. Forecast of the film: 19 min 38 s (`$PY tools/chapters.py`), longer than the
+"about 17 minutes" settled with the user: say so in the final report.
+
+`PUBLISH_DRAFT.md` holds the parts of the publish sheet that do not depend on the last renders (settings, description, doubts);
+finish it as `PUBLISH.md` and delete the draft.
+
 ## What is left, in order
 
 1. `generate_image` ×10: the rows 059–068 of `shots/shots.txt` are written (prompts in `shots/prompts.json`; save as

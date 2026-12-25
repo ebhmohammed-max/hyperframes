@@ -82,8 +82,8 @@ the hinds, "erased with fury" [R].
 the JHE paper gives one we do not know (not read) [O]. The plain to the south: flat, pasture and fields today, meanders, ponds at
 the thaw; the circles "as a child would draw a puddle" [R]. **[2nd pass] "Within one hour's walk": NOT FOUND in anything we
 read.** It stood in the first script from memory of the English paper, which we have not read. It was RECORDED in N10 (one
-sentence). The script now says "this is all land next to the cave; no far country" [R, abstract]; **N10 must be recorded again**
-before it is rendered. N14 and the title of part 7 were changed before their recording. Festoon: fords, paths or bridges
+sentence). The script now says "this is all land next to the cave; no far country" [R, abstract]; **N10 was recorded again on 25 Dec with
+the new sentence; the film uses the second recording.** N14 and the title of part 7 were changed before their recording. Festoon: fords, paths or bridges
 [R]. Spiral ogives: caves or shelters, springs, places of raw material or food; or throwing weapons; or the sound of the
 bellowing [R, R2]. Two possible tents, "its reading will take much longer" [R2].
 
@@ -130,7 +130,7 @@ and neither picture is used in the film. The shape of every figure and the outli
 | N02 | "the second room" | "the inner part of the cave" (block 1 lay in the passage, square 11C) | changed before recording |
 | N04 | "eight of them beside our stone" | "most of them in the passage where our stone lay" | changed before recording |
 | N08 | the small human figure only in phase 3 | "it may belong to the first phase" (the paper: "probably") | changed before recording |
-| N10 | "all within one hour's walk" | "all land next to the cave" | **recorded with the old sentence: to record again** |
+| N10 | "all within one hour's walk" | "all land next to the cave" | recorded with the old sentence; **recorded again on 25 Dec**, the film uses the second |
 | N14, part 7 title | "an hour's walk" | "the land next to the cave" | changed before recording |
 | N14 | (nothing) | one sentence: the English paper counts two main episodes | added before recording |
 | N03 | "horse first, then deer, ibex" | unchanged (right by head count, not by bone count) | recorded; noted |
