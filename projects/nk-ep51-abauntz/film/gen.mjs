@@ -237,12 +237,14 @@ ${BG.html}      <div id="k-all">
     if (runs.length) credCss = `    ${FONTS.sansTa}
     ${FONTS.oswald}
     .p-cred { position: absolute; left: 0; bottom: 0; width: 1920px; height: ${BAR}px; z-index: 86; display: flex; align-items: center; justify-content: center; }
-    .p-cred-in { font: 500 24px/1.4 "NK Oswald", "NK Anek Tamil", sans-serif; letter-spacing: 0.04em; color: ${LK.dim}; white-space: nowrap; opacity: 0; }`;
+    .p-cred-in { font: 500 24px/1.4 "NK Oswald", "NK Anek Tamil", sans-serif; letter-spacing: 0.04em; color: ${LK.dim}; white-space: nowrap; opacity: 0; }
+    .p-like { left: auto; right: 84px; bottom: auto; top: 834px; width: auto; height: auto; display: block; }
+    .p-like-in { color: ${LK.ink}; background: rgba(248,244,235,0.9); padding: 3px 14px; }`; // EP51: the likeness note stands in the lower right corner of the picture window (in the lower bar it ran through a caption of two lines)
     runs.forEach((rn, k) => {
       const row = SHOTS.find((x) => x.n === Number(rn.plate)), par = row.of ? SHOTS.find((x) => x.n === row.of) : null, c_ = LIKE.has(row.name) ? { t: LIKE_NOTE } : credit(par ? "Detail: " + par.work : row.work, row.n), n_ = [...c_.t].length, fs = n_ <= 125 ? 24 : n_ <= 150 ? 21 : 18;
       const a0 = r(Math.max(hasCard ? CARD + 0.3 : 0.2, rn.t0 + 0.25)), a1 = r(Math.min(D - 0.1, rn.t1 - 0.1));
       if (a1 - a0 < 0.8) return;
-      credHtml += `    <div id="cr${k}" class="p-cred clip" data-start="${a0}" data-duration="${r(a1 - a0)}" data-track-index="6" data-layout-allow-overflow><div id="cr${k}-in" class="p-cred-in" style="font-size: ${fs}px">${esc(c_.t)}</div></div>\n`;
+      credHtml += `    <div id="cr${k}" class="p-cred${LIKE.has(row.name) ? " p-like" : ""} clip" data-start="${a0}" data-duration="${r(a1 - a0)}" data-track-index="6" data-layout-allow-overflow><div id="cr${k}-in" class="p-cred-in${LIKE.has(row.name) ? " p-like-in" : ""}" style="font-size: ${fs}px">${esc(c_.t)}</div></div>\n`;
       credJs += `      tl.fromTo("#cr${k}-in", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, ${a0});
       tl.to("#cr${k}-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, ${r(a1 - 0.32)});\n`;
     });

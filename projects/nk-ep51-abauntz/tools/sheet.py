@@ -21,7 +21,7 @@ TOP = {}
 # 013 (the winter camp) came back 1536 x 688, wider than 16:9: a 16:9 window is cut from its middle, so that no padding shows when the camera moves.
 # EP51: 038 (the dating laboratory) came back 1536 x 688: a 16:9 window from its middle. 041 (the left hand drawing a goat) showed the
 # blurred side of a head at the right edge: the window ends before it, so that only the hand, the sheet and the desk remain.
-CROP = {38: (156, 0, 1379, 688), 41: (0, 30, 1240, 727)}
+CROP = {38: (156, 0, 1379, 688), 41: (0, 30, 1240, 727), 63: (156, 0, 1379, 688), 61: (24, 14, 1352, 761)}  # 61: a black frame with round corners
 # EP51: numbers of the stills drawn in code (look M in shots/prompts.json): the paper-margin trim below must leave them alone.
 import json as _json
 DRAWN = {x["n"] for x in _json.load(open("shots/prompts.json", encoding="utf8")) if x["look"] == "M"}  # boxes are in the picture AFTER the black-bar trim
