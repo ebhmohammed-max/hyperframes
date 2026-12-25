@@ -1,20 +1,18 @@
-# EP51 publish sheet — DRAFT (25 Dec 2026)
+# EP51 publish sheet
 
-**This is a draft written while the film is NOT finished** (five clips are not rendered, the film is not joined, nothing is on Drive as
-a whole film). It holds the parts that do not depend on the last renders. When the film is done: fill sections 1 and 5 from the real
-file, check the chapter times with `$PY tools/chapters.py`, read every line of section 4 against the finished clips, and save it as
-`PUBLISH.md` (then delete this file). Model: `../nk-ep50-indus/PUBLISH.md`.
+**State: the film is made and on Drive (25 Dec 2026). It has not been watched through or listened to by anyone:** read sections 4 and 5 before publishing.
 
-## 1. The film file (TO FILL)
+## 1. The film file
 
 | | |
 |---|---|
 | File | `EP51_AbauntzMap_FULL_1080p.mp4` |
-| Size, md5 | to fill (forecast about 430 MB, from 268 MB for the 734 s that exist) |
-| Length | to fill (forecast 19 min 38 s: `tools/chapters.py`, 11 of 16 lengths from renders). **Longer than the "about 17 minutes" settled with you:** the voice alone runs 18.6 minutes |
-| Picture and sound | 1920×1080, 30 fps, H.264; AAC 48 kHz stereo; loudness to fill (the 11 clips that exist, joined: -14.8 LUFS, peak -2.8 dBFS with the gain of +2.5 dB) |
-| Drive | folder `EP51_AbauntzMap`: https://drive.google.com/drive/folders/1PPeH7VjPAF6sP1C9jXir4Bt8yfb4uyEL ; file id to fill |
-| Order | N01, title card, N02 … N14, end card (16 pieces; each is also in the folder as `EP51_clip_<id>.mp4`; where a `_v2` exists, it is the one in the film) |
+| Size | 467,764,378 bytes (446 MB) |
+| md5 | `fc687a54d1549a467356b9f93bd4be6b` (the same on Drive and on the work machine) |
+| Length | 19 min 40 s (1,180.2 s). **You asked for 15–20 minutes and we settled on about 17:** the voice alone runs 18.6 minutes, so the film stands at the upper end |
+| Picture and sound | 1920×1080, 30 fps, H.264; AAC 48 kHz stereo; -14.8 LUFS, peak -3.1 dBFS |
+| Drive | folder `EP51_AbauntzMap`: https://drive.google.com/drive/folders/1PPeH7VjPAF6sP1C9jXir4Bt8yfb4uyEL ; file id `1HmF9SKAAI8TRvEAWORZzpT1vU25zKeae` (https://drive.google.com/file/d/1HmF9SKAAI8TRvEAWORZzpT1vU25zKeae/view) |
+| Order | N01, title card, N02 … N14, end card (16 pieces; each is also in the folder as `EP51_clip_<id>.mp4`; where a `_v2` exists, it is the one in the film, and the file without `_v2` is an older cut that the connector could not remove) |
 
 ## 2. Upload settings
 
@@ -35,15 +33,15 @@ file, check the chapter times with `$PY tools/chapters.py`, read every line of s
 இணையத்துல அதுக்கு ஒரு பேர்: "14,000 வருஷப் பழைய உலக வரைபடம்". இந்தப் படம் அந்தக் கல்லை மறுபடி செதுக்கிப் பார்க்குது: எந்தக் கல், எந்த உளி, எந்தக் கோடு முதல்ல.
 அப்புறம் அந்த மூணு சொல்லையும் தனித்தனியா சோதிக்குது: பதினாலாயிரம். வரைபடம். உலகம்.
 
-அத்தியாயங்கள் (TO CHECK against the finished film):
+அத்தியாயங்கள்:
 0:00 தொடக்கம்
 1:19 குகை · சிவப்பு மண்ணுக்குள்ள
 4:07 கருவி · மெழுகு மாதிரி ஒரு கல்
 6:50 கோடு · மூணு கட்டத்துல ஒரு கல்
-10:43 நிலம் · குகை வாசல்ல நின்னு பார்த்தா
-13:29 சந்தேகம் · இது வரைபடமா, படமா?
-15:04 மத்தவை · இதுக்கு முன்னாடி, பின்னாடி
-17:48 உலகம் · குகையைச் சுத்தின நிலம்
+10:44 நிலம் · குகை வாசல்ல நின்னு பார்த்தா
+13:30 சந்தேகம் · இது வரைபடமா, படமா?
+15:05 மத்தவை · இதுக்கு முன்னாடி, பின்னாடி
+17:49 உலகம் · குகையைச் சுத்தின நிலம்
 
 ஆதாரங்கள் (இந்தப் படம் சார்ந்திருக்கறவை): P. Utrilla, C. Mazo, M. C. Sopena, R. Domingo, M. Martínez-Bea, "Ríos, montañas y charcas: una representación de
 paisaje en el bloque 1 de la cueva de Abauntz", Veleia 24–25 (2007–2008), 229–260 · P. Utrilla, C. Mazo, "Los cantos pintados de la cueva de Abauntz y
@@ -70,13 +68,19 @@ Evolution 57 (2009), 99–111 (இதோட சுருக்கம் மட�
    - 007 (the broken nodule): a likeness of "hard core, soft rind", not the real rock. In N04 it stands through several lines.
    - 038 and 041 are cut windows (`tools/sheet.py`, `CROP`): 038 came back in the wrong shape, 041 had a blurred head at the edge.
    - 042 (the crag seen from the cave mouth) and 045 (the plain with ponds, more regular than any real meander) are likenesses, not views of the real land around Abauntz.
-   - 061–066, 068 (the tusk, the ivory plaque, the wall painting, the slab, the cellar, the clay tablet, the museum case): likenesses of named objects in museums. **TO CHECK when they exist:** that none can be taken for the real object, and that the note "மாதிரிப் படம் · உண்மையான பொருளோட புகைப்படம் இல்ல" shows while each is on screen.
+   - 059 (the grooved stone, N04): a likeness of the "flat stone furrowed with straight lines" the paper mentions; the two flints beside it look like small toothed points rather than burins.
+   - 060 (a drawer of scratched stone plaques, N11, under Jill Cook's objection): imagined; it stands for "slabs of the period with many lines over figures", not for any collection, and the chip with her name and museum lies on it for a few seconds.
+   - 061 (the tusk), 062 (the ivory plaque), 063 (the painted wall), 064 (the slab), 065 (the cellar), 066 (the clay tablet), 068 (the museum case): **likenesses of named objects and places, none a photograph of the real one.** While each is on screen a slip in the lower right corner of the picture says "மாதிரிப் படம் · உண்மையான பொருளோட புகைப்படம் இல்ல" (seen in the stills and in the frames of N12–N14). The slip is small (24 px); a viewer on a phone may miss it, and the description says it again.
+   - 063 does not show what the voice describes (cells like a honeycomb, a double peak with dots): it shows patches of red on a wall. 066 shows a ring and rows of wedges, so it resembles the Babylonian tablet in outline; nothing on it is the real text. 068 is an imagined room, not the Prehistory room of the Museo de Navarra; the stone in the case is too far away to show any mark.
+   - 061 came back with a black frame and 063 in the wrong shape; both are cut windows. 067 (the paved floor) had black bars at the sides, cut off.
 10. **Stills of part 4:** where names stand beside the stone, the stone is drawn at 0.8 of its size and jumps at those cuts.
-11. **The three tests of part 5 and the three verdicts are ours**, said as ours on screen (tag "எங்க வாசிப்பு").
+11. **Plate headings.** `node tools/platecheck.mjs` finds one figure the voice says in words ("80%") and otherwise only signs (·, ±, ×). N11's three tests stand on two leaves (a leaf holds five rows): the first two tests with their results, then the third.
+12. **The mural's two dates (part 6):** "about 8,600 years old" for the painting and "about 8,900 years ago" for the eruption are both from search extracts (the painting about 6600 BCE; Schmitt et al. 2014). The margin of the eruption date was not looked up and the film gives none.
+13. **The three tests of part 5 and the three verdicts are ours**, said as ours on screen (tag "எங்க வாசிப்பு").
 
-## 5. What was checked and what was not (TO WRITE when the film is finished)
+## 5. What was checked and what was not
 
-State on 25 Dec: frames of every rendered clip (N01–N03, N05–N10, title, end card: 4 to 16 frames each) were looked at; the eleven
-rendered pieces were joined as a trial (734 s), decoded without an error, measured at -14.8 LUFS, and one frame on each side of every
-joint was looked at. N04 and N11–N14 are not rendered; the plates of N11–N14 have never been seen. Nobody has listened to the narration
-or watched a clip from start to end.
+- **Checked:** every generated picture was looked at before it went into a render (four cut by a window, one trimmed); stills of every plate of N11–N14 were looked at before their renders, and of the other clips in the turns before; 4 to 16 frames of each of the 16 rendered pieces; 32 frames of the joined film (the first frame, one frame on each side of all fifteen joints, the last frame); the joined file decoded from start to end without an error; its size and md5 on Drive equal the local file; loudness measured on the whole film; `caplines` (no caption on three lines in 405), `lint_empty` (no plate empty longer than 2 s), `statwidth` (no card text too wide), `platecheck`.
+- **Mended on the way (so you know what the first cuts in the folder are):** N01, N03, N06 and N08 were rendered twice (plates added or corrected); N10 was rendered twice before its upload (a row of slips ran into the still's note); the likeness note first stood in the lower bar and ran through captions of two lines, seen in stills and moved into the picture before any render.
+- **Not checked:** nobody has listened to the narration (the sound of names such as அபவுன்ட்ஸ், உத்ரியா, லமிஞ்சுலோ, மெசிரிச், சாத்தல்ஹோயுக், சான் பெலெக், பாம்ப்லோனா and of the long numbers is unheard); the texts sent for recording were not compared word for word with the script afterwards; no clip was watched from start to end, so a caption out of step with the voice, or a plate that stays too long, would not have been seen. The title card and the end card fade through grey while the clips fade through the light sheet: seen at the joints, left as it is.
+- **Before publishing:** watch the film once at normal speed with sound; go through `../YOUTUBE_POLICY.md`, section 14 (its line "has a person read the script and watched the whole film?" is still open).
