@@ -41,7 +41,7 @@ export function buildFx({ cid, win, lead, D }) {
   const SER = `"NK Tiro Tamil", "NK Serif Tamil", serif`, SAN = `"NK Anek Tamil", "NK Sans Tamil", sans-serif`, NUM = `"NK Anek Tamil", "NK Sans Tamil", sans-serif` /* EP48: the Cormorant figures are old-style (1 reads as I); the table sets every figure in the sans */;
   let css = `    ${FONTS.sansTa}\n    ${FONTS.serifTa}\n    ${FONTS.corm}\n    ${FONTS.anek}\n    ${FONTS.tiro}
     .fxb { position: absolute; inset: 0; font-variant-numeric: lining-nums; }
-    .fx-dim { position: absolute; left: ${WIN.x}px; top: ${WIN.y}px; width: ${WIN.w}px; height: ${WIN.h}px; background: rgba(7,13,11,0.86); opacity: 0; }
+    .fx-dim { position: absolute; left: ${WIN.x}px; top: ${WIN.y}px; width: ${WIN.w}px; height: ${WIN.h}px; background: rgba(238,232,218,0.9); opacity: 0; } /* EP51: the sheet is light; a full plate lays a leaf of paper over the picture, which stays as a ghost */
     .fx-doc { position: absolute; left: 180px; top: 164px; width: 1560px; }
     .fx-glz { padding: 6px 20px 10px 44px; border-left: 8px solid ${L.blue}; }
     .fx-k { font: 600 31px/1.5 ${SAN}; letter-spacing: 0.05em; color: ${L.blue}; white-space: nowrap; opacity: 0; }
@@ -77,6 +77,8 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-yb { margin: 0 0 0 auto; width: 100%; height: 3px; background: ${L.red}; transform-origin: 100% 50%; }
     .fx-ys { margin-top: 8px; font: 600 33px/1.4 ${SAN}; color: ${L.ink2}; white-space: nowrap; }
     .fx-chs { position: absolute; left: 130px; top: 300px; width: 1660px; text-align: center; }
+    .fx-chs.low { top: 728px; left: 104px; text-align: left; } /* EP51: low = small slips in a row under the drawn stone (or under the subject of a picture), left of the still's note */
+    .fx-chs.low .fx-ch { font-size: 40px; margin: 4px 7px; padding: 3px 22px 6px 22px; }
     .fx-ch { display: inline-block; margin: 8px 16px; padding: 6px 36px 10px 36px; ${SLIP} font: 400 62px/1.4 ${SER}; color: ${L.ink}; white-space: normal; max-width: 1540px; opacity: 0; }
     .fx-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; }
     .fx-hl { background-image: linear-gradient(transparent 52%, rgba(240,115,63,0.3) 52%, rgba(240,115,63,0.3) 94%, transparent 94%); background-repeat: no-repeat; background-size: 0% 100%; padding: 0 4px; }
@@ -208,7 +210,7 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
           for (let i = 1; i < ws.length; i++) { const d = Math.abs(CU(ws.slice(0, i).join(" ")) - CU(ws.slice(i).join(" "))); if (d < bd) { bd = d; best = i; } }
           CW.push(ws.slice(0, best).join(" "), ws.slice(best).join(" ")); TC_.push(TC0[k], TC0[k] + 0.25);
         });
-        blk(id, a0, a1, `      <div id="${id}-c" class="fx-chs">${CW.map((t, k) => `<span id="${id}-c${k}" class="fx-ch" style="transform: rotate(${k % 2 ? 1.5 : -1.5}deg)">${esc(t)}</span>`).join("")}</div>`, 5);
+        blk(id, a0, a1, `      <div id="${id}-c" class="fx-chs${p.low ? " low" : ""}">${CW.map((t, k) => `<span id="${id}-c${k}" class="fx-ch" style="transform: rotate(${k % 2 ? 1.5 : -1.5}deg)">${esc(t)}</span>`).join("")}</div>`, 5);
         CW.forEach((_, k) => { js += `      tl.fromTo("#${id}-c${k}", { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.25, ease: "power3.out" }, ${r(TC_[k])});\n`; snd("key-press", TC_[k], 0.2); });
         js += fout(`#${id}-c`, a1);
       } else if (kind === "dots") { // two counts at one scale: one dot = p.unit things. The second count floods in as a field of dots.

@@ -12,7 +12,7 @@ only = next((re.compile(c.split("=", 1)[1]) for c in sys.argv[1:] if c.startswit
 shots = []
 for c in clips:
     if c == "TITLE": ts = [(2.2, "stag being cut"), (8.6, "full")]
-    elif c == "END": ts = [(1.5, "an arrow"), (2.6, "a body"), (4.4, "a file not closed"), (9.6, "full, pressed")]
+    elif c == "END": ts = [(1.6, "one stone"), (3.4, "three answers"), (9.2, "full, pressed")]
     elif os.path.exists(f"film/{c}/stills.json"): ts = [(t, n) for t, n in json.load(open(f"film/{c}/stills.json"))]  # EP43: the generator lists the moments
     else:
         card = bool(CL[c]["title"]); lead = 5.85 if card else 0.4; ts = [(4.6, "card")] if card else [(0.6, "first")]

@@ -19,8 +19,22 @@ export function mapSvg(spec) {
   let g5 = ""; for (let x = 0; x <= 1920; x += 100) g5 += `M${x} 0V1080`; for (let y = 0; y <= 1080; y += 100) g5 += `M0 ${y}H1920`;
   let s = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080"><defs><radialGradient id="pg" cx="50%" cy="34%" r="70%"><stop offset="0" stop-color="#f6f1e6"/><stop offset="1" stop-color="${L.paper}"/></radialGradient></defs>
 <rect width="1920" height="1080" fill="url(#pg)"/><path d="${g}" fill="none" stroke="${L.ink}" stroke-width="1" opacity="0.045"/><path d="${g5}" fill="none" stroke="${L.ink}" stroke-width="1" opacity="0.08"/>`;
-  s += `<g transform="translate(${SX} ${SY}) scale(${K})">${stoneG({ ...spec, col: SC, uid: "m", k: 1.0 })}</g>`;
+  const k = spec.k || K, sx = spec.sx ?? Math.round((1920 - VB[0] * k) / 2), sy = spec.sy ?? (spec.k ? 196 : SY);
+  s += `<g transform="translate(${sx} ${sy}) scale(${k})">${stoneG({ ...spec, col: SC, uid: "m", k: 1.0 })}</g>`;
   const T = (t, x, y, fs, col, anchor = "start", w = 600) => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="NK Anek Tamil, NK Sans Tamil" font-weight="${w}" font-size="${fs}" fill="${col}" paint-order="stroke" stroke="${L.paper}" stroke-width="8" stroke-linejoin="round">${esc(t)}</text>`;
+  // EP51, part 4: names beside the stone. A label = [what is seen (graphite), what it is read as (ochre), x, y, "start" | "end", [x, y on the stone]].
+  // Every word of a label is said by the voice in the line that shows the still.
+  for (const [t1, t2, lx, ly, an, to] of spec.labels || []) {
+    const px = sx + to[0] * k, py = sy + to[1] * k, ex = an === "end" ? lx + 14 : lx - 14;
+    s += `<path d="M${ex} ${ly - 12}L${Math.round(px)} ${Math.round(py)}" fill="none" stroke="${L.ink2}" stroke-width="2" opacity="0.7"/><circle cx="${Math.round(px)}" cy="${Math.round(py)}" r="6" fill="${L.paper}" stroke="${L.ink2}" stroke-width="2.5"/>`;
+    s += T(t1, lx, ly, 36, L.ink, an, 600) + (t2 ? T(t2, lx, ly + 46, 33, L.red, an, 600) : "");
+  }
+  // the legend of the three grades (N10 line 6): a sample of the line, the things, the grade
+  if (spec.legend) spec.legend.forEach(([things, grade, kind], i) => {
+    const y = 300 + i * 150, c = kind === "see" ? SC.ink : SC.read;
+    s += `<path d="M130 ${y - 12}H250" stroke="${c}" stroke-width="5" stroke-linecap="round"${kind === "guess" ? ` stroke-dasharray="10 12"` : ""}/>`;
+    s += T(things, 286, y, 42, L.ink, "start", 600) + T(grade, 286, y + 54, 36, c, "start", 600);
+  });
   if (spec.ph) s += T(spec.ph, 120, 186, 40, L.red) + `<path d="M120 204H${spec.phw || 330}" stroke="${L.red}" stroke-width="3"/>`;
   if (spec.sub) s += T(spec.sub, 120, spec.ph ? 250 : 186, 32, L.ink2, "start", 500);
   s += T("விளக்கப் படம் · உண்மையான கீறல்களோட நகல் இல்ல", 1800, spec.ph ? 806 : 838, 27, L.dim, "end", 500);
@@ -29,6 +43,17 @@ export function mapSvg(spec) {
 }
 const P1 = "கட்டம் 1 / 3", P2 = "கட்டம் 2 / 3", P3 = "கட்டம் 3 / 3", UP = "கல் தலைகீழா", B = "பின் பக்கம்";
 const upto = (id) => ALL_A.slice(0, ALL_A.indexOf(id) + 1);
+const UPH = ["river", "tribs", "mount", "ibex", "vhorns", "scar"], LOH = ["ponds", "meander", "calves", "horse"];
+const LB = {
+  river: ["நீளக் கற்றை", "ஓடை", 1400, 300, "start", [846, 198]],
+  mount: ["முக்கோண மேடு", "எதிர் மலை", 520, 250, "end", [206, 150]],
+  goats: ["வி கொம்புகள்", "பாறையில ஆடுகள்", 520, 480, "end", [130, 270]],
+  ponds: ["வட்ட வட்டக் கோடுகள்", "குட்டைகள்", 520, 520, "end", [226, 430]],
+  meander: ["வளைஞ்ச கற்றைகள்", "வளையற ஓடை", 1400, 470, "start", [800, 420]],
+  young: ["குட்டிகள், குதிரை", "புல்வெளி விலங்கு", 1400, 640, "start", [596, 470]],
+  fest: ["தோரணக் கோடு", "பாதையா? பாலமா?", 520, 330, "end", [406, 200]],
+  ogv: ["ஆறு சுருள் குறிகள்", "குகைகளா? ஊத்துகளா?", 1384, 250, "start", [700, 100]],
+};
 export const MAPS = {
   // the stone before a line is cut, and the whole tangle with every line in one ink
   bare: { show: [] },
@@ -58,5 +83,22 @@ export const MAPS = {
   p3c: { show: ALL_A, hot: ["human2"], ph: P3 },
   bside: { show: ["hind1", "hind2", "erase"], hot: ["erase"], face: "B", sub: B },
   all: { show: ALL_A },
+  // N09: the land beside the stone, one reading at a time (every line still in one ink: the reading is said, not yet drawn in)
+  mnt: { show: ALL_A, only: ["mount"], hot: ["mount"] },
+  rivmt: { show: ALL_A, only: ["river", "tribs", "mount"], hot: ["river", "tribs"] },
+  rockgoats: { show: ALL_A, only: ["ibex", "vhorns", "scar", "river", "mount"], hot: ["ibex", "vhorns", "scar"] },
+  // N09 line 5: the upper half named. From here on a reading is ochre, what is plainly seen stays graphite.
+  up1: { show: ALL_A, named: true, only: UPH, k: 0.8, labels: [LB.river] },
+  up2: { show: ALL_A, named: true, only: UPH, k: 0.8, labels: [LB.river, LB.mount] },
+  up3: { show: ALL_A, named: true, only: UPH, k: 0.8, labels: [LB.river, LB.mount, LB.goats] },
+  // N10: the lower half; the small signs (guesses: dashed); the three grades
+  lowq: { show: ALL_A, named: true, only: LOH },
+  low: { show: ALL_A, named: true, only: LOH, k: 0.8, labels: [LB.ponds, LB.meander] },
+  lowan: { show: ALL_A, named: true, only: LOH, hot: ["calves", "horse"], k: 0.8, labels: [LB.ponds, LB.meander, LB.young] },
+  fest: { show: ALL_A, named: true, only: ["festoon", "river"], hot: ["festoon"], k: 0.8, labels: [LB.fest] },
+  ogv: { show: ALL_A, named: true, only: ["ogives", "stag"], hot: ["ogives"], k: 0.8, labels: [LB.ogv] },
+  legend: { show: ALL_A, named: true, k: 0.8, sx: 960, legend: [["மான், ஆடு", "தெளிவு", "see"], ["ஓடை, மலை, குட்டை", "வாசிப்பு", "read"], ["பாதை, குகை, கூடாரம்", "ஊகம்", "guess"]] },
+  // N11, N14: the whole stone with its readings
+  named: { show: ALL_A, named: true },
 };
 for (const [k, v] of Object.entries(MAPS)) v._name = k;

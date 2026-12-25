@@ -373,5 +373,248 @@
   "file": "EP51_035_N08q06_st_all2.jpg",
   "map": "all",
   "prompt": "MAP, drawn in code: film/maps.mjs, all"
+ },
+ {
+  "n": 36,
+  "clip": "N02",
+  "q": 1,
+  "k": 1,
+  "name": "coins",
+  "look": "G",
+  "file": "EP51_036_N02q01_coins.jpg",
+  "prompt": "Close view of a small hoard of late Roman bronze coins, green with corrosion and caked with earth, lying half uncovered in dark brown soil in the floor of a cave excavation, a small soft brush and a wooden pick beside them, light from a work lamp at the side; the coins are worn and corroded so that no image or lettering can be made out on them. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 37,
+  "clip": "N02",
+  "q": 2,
+  "k": 0,
+  "name": "valley_stakes",
+  "look": "G",
+  "file": "EP51_037_N02q02_valley_stakes.jpg",
+  "prompt": "A quiet green valley in the hills of Navarre in northern Spain on an overcast day in the late 1980s: a small river running between meadows and wooded slopes toward a narrow rocky gorge in the distance, and in the foreground meadow a line of plain wooden survey stakes with strips of red tape driven into the grass, as if a large construction project had been marked out; nobody there, no buildings, no machines, no dam. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 38,
+  "clip": "N03",
+  "q": 2,
+  "k": 0,
+  "name": "ams_lab",
+  "look": "G",
+  "file": "EP51_038_N03q02_ams_lab.jpg",
+  "prompt": "The inside of a radiocarbon dating laboratory: a long accelerator mass spectrometer, a line of stainless steel beam tubes, large magnets painted blue and a steel tank, running across a clean hall with a grey floor under even white light, a rack of plain instruments at one side, nobody in the room. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 39,
+  "clip": "N03",
+  "q": 5,
+  "k": 0,
+  "name": "bones",
+  "look": "G",
+  "file": "EP51_039_N03q05_bones.jpg",
+  "prompt": "Seen from above: old animal bones from an archaeological excavation sorted in neat groups on a plain grey laboratory table, stained brown and reddish by earth: several large horse teeth and a horse foot bone, pieces of deer antler and a deer jaw fragment, small bird bones in a shallow tray, and two very small slender leg bones of a newborn foal set apart; a pair of steel calipers lies beside them, soft even daylight. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 40,
+  "clip": "N05",
+  "q": 1,
+  "k": 0,
+  "name": "microscope",
+  "look": "G",
+  "file": "EP51_040_N05q01_microscope.jpg",
+  "prompt": "Close view of a stereo microscope in a laboratory, its twin lenses pointed down at an almond-shaped pale buff stone about seventeen centimetres long that rests on a soft grey foam pad on the stage, two small cold lights on flexible arms raking across the surface of the stone so that very fine shallow scratches catch the light; the stone is not touched by anything; dim room behind, out of focus. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 41,
+  "clip": "N05",
+  "q": 3,
+  "k": 0,
+  "name": "left_hand",
+  "look": "G",
+  "file": "EP51_041_N05q03_left_hand.jpg",
+  "prompt": "Seen from above: a person's left hand holding a pencil and drawing on a plain sheet of white paper on a wooden desk; the drawing is a very simple outline sketch of a goat whose head with two curved horns faces the viewer while its body stretches away to the left side of the head; only the left hand and wrist are visible, daylight from a window. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 42,
+  "clip": "N09",
+  "q": 0,
+  "k": 0,
+  "name": "crag_view",
+  "look": "G",
+  "file": "EP51_042_N09q00_crag_view.jpg",
+  "prompt": "The view from just inside the mouth of a limestone cave looking out: the dark rough arch of the cave mouth frames a narrow gorge, and directly opposite across the gorge rises a steep rocky crag with a bare pale limestone top shaped like a blunt triangle above wooded slopes, a small stream glinting far below, soft overcast daylight, present day, northern Spain; nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 43,
+  "clip": "N09",
+  "q": 2,
+  "k": 0,
+  "name": "topo_sheet",
+  "look": "G",
+  "file": "EP51_043_N09q02_topo_sheet.jpg",
+  "prompt": "Close view at a low angle across a printed topographic map sheet lying on a wooden table: dense brown contour lines of hilly country, green tint for woodland, and a thin blue stream winding through a narrow valley where two smaller blue streams join it; a round brass magnifying glass rests on the sheet over the place where the streams meet; shallow depth of field so that only the lines under the glass are sharp and everything else on the sheet is softly blurred, with no readable place names anywhere. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 44,
+  "clip": "N09",
+  "q": 3,
+  "k": 0,
+  "name": "ibex_rock",
+  "look": "G",
+  "file": "EP51_044_N09q03_ibex_rock.jpg",
+  "prompt": "A small herd of wild ibex, five or six animals with long ridged back-curving horns and grey-brown coats, standing and climbing on the ledges of a steep pale limestone rock face on one side of a narrow gorge, seen from across the gorge at some distance, cold clear morning light, sparse dry grass on the ledges, no trees. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 45,
+  "clip": "N10",
+  "q": 0,
+  "k": 0,
+  "name": "plain_ponds",
+  "look": "G",
+  "file": "EP51_045_N10q00_plain_ponds.jpg",
+  "prompt": "A completely flat valley floor in the hills of northern Spain in early spring, seen from a low hill: wet green pasture where a small river slows and winds in tight looping meanders, and beside it several round shallow ponds of standing meltwater reflecting a grey sky, low wooded hills around the plain, patches of snow on the far ridge; nobody there, no houses, no roads, no fences. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 46,
+  "clip": "N09",
+  "q": 1,
+  "k": 0,
+  "name": "st_mnt",
+  "look": "M",
+  "file": "EP51_046_N09q01_st_mnt.jpg",
+  "map": "mnt",
+  "prompt": "MAP, drawn in code: film/maps.mjs, mnt"
+ },
+ {
+  "n": 47,
+  "clip": "N09",
+  "q": 2,
+  "k": 1,
+  "name": "st_rivmt",
+  "look": "M",
+  "file": "EP51_047_N09q02_st_rivmt.jpg",
+  "map": "rivmt",
+  "prompt": "MAP, drawn in code: film/maps.mjs, rivmt"
+ },
+ {
+  "n": 48,
+  "clip": "N09",
+  "q": 3,
+  "k": 1,
+  "name": "st_rockgoats",
+  "look": "M",
+  "file": "EP51_048_N09q03_st_rockgoats.jpg",
+  "map": "rockgoats",
+  "prompt": "MAP, drawn in code: film/maps.mjs, rockgoats"
+ },
+ {
+  "n": 49,
+  "clip": "N09",
+  "q": 5,
+  "k": 0,
+  "name": "st_up1",
+  "look": "M",
+  "file": "EP51_049_N09q05_st_up1.jpg",
+  "map": "up1",
+  "prompt": "MAP, drawn in code: film/maps.mjs, up1"
+ },
+ {
+  "n": 50,
+  "clip": "N09",
+  "q": 5,
+  "k": 1,
+  "name": "st_up2",
+  "look": "M",
+  "file": "EP51_050_N09q05_st_up2.jpg",
+  "map": "up2",
+  "prompt": "MAP, drawn in code: film/maps.mjs, up2"
+ },
+ {
+  "n": 51,
+  "clip": "N09",
+  "q": 5,
+  "k": 2,
+  "name": "st_up3",
+  "look": "M",
+  "file": "EP51_051_N09q05_st_up3.jpg",
+  "map": "up3",
+  "prompt": "MAP, drawn in code: film/maps.mjs, up3"
+ },
+ {
+  "n": 52,
+  "clip": "N10",
+  "q": 1,
+  "k": 0,
+  "name": "st_low",
+  "look": "M",
+  "file": "EP51_052_N10q01_st_low.jpg",
+  "map": "low",
+  "prompt": "MAP, drawn in code: film/maps.mjs, low"
+ },
+ {
+  "n": 53,
+  "clip": "N10",
+  "q": 3,
+  "k": 0,
+  "name": "st_fest",
+  "look": "M",
+  "file": "EP51_053_N10q03_st_fest.jpg",
+  "map": "fest",
+  "prompt": "MAP, drawn in code: film/maps.mjs, fest"
+ },
+ {
+  "n": 54,
+  "clip": "N10",
+  "q": 4,
+  "k": 0,
+  "name": "st_ogv",
+  "look": "M",
+  "file": "EP51_054_N10q04_st_ogv.jpg",
+  "map": "ogv",
+  "prompt": "MAP, drawn in code: film/maps.mjs, ogv"
+ },
+ {
+  "n": 55,
+  "clip": "N10",
+  "q": 6,
+  "k": 0,
+  "name": "st_legend",
+  "look": "M",
+  "file": "EP51_055_N10q06_st_legend.jpg",
+  "map": "legend",
+  "prompt": "MAP, drawn in code: film/maps.mjs, legend"
+ },
+ {
+  "n": 56,
+  "clip": "N11",
+  "q": 1,
+  "k": 0,
+  "name": "st_named",
+  "look": "M",
+  "file": "EP51_056_N11q01_st_named.jpg",
+  "map": "named",
+  "prompt": "MAP, drawn in code: film/maps.mjs, named"
+ },
+ {
+  "n": 57,
+  "clip": "N10",
+  "q": 5,
+  "k": 0,
+  "name": "st_lowq",
+  "look": "M",
+  "file": "EP51_057_N10q05_st_lowq.jpg",
+  "map": "lowq",
+  "prompt": "MAP, drawn in code: film/maps.mjs, lowq"
+ },
+ {
+  "n": 58,
+  "clip": "N10",
+  "q": 1,
+  "k": 1,
+  "name": "st_lowan",
+  "look": "M",
+  "file": "EP51_058_N10q01_st_lowan.jpg",
+  "map": "lowan",
+  "prompt": "MAP, drawn in code: film/maps.mjs, lowan"
  }
 ]

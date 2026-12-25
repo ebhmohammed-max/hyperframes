@@ -1,6 +1,6 @@
 # EP51 14,000 வருஷப் பழைய “வரைபடம்”: shot list
 
-35 pictures so far: 10 generated pictures of places and things, 25 stills of the drawn stone and 0 reproductions. File names carry the running number.
+58 pictures so far: 20 generated pictures of places and things, 38 stills of the drawn stone and 0 reproductions. File names carry the running number.
 
 Rules: **no generated face of a real person**; **no writing in any generated picture**; **no blood, no bodies**; **the maps carry no political borders**.
 
@@ -143,3 +143,99 @@ MAP, drawn in code: film/maps.mjs, bside
 
 **035** `EP51_035_N08q06_st_all2.jpg` [M] (N08 q06: “ஆக, செஞ்ச முறை இதுதான். ஒரு மென்மையான கல். ஒரு கல் உளி. ஒரு விளக்கு. மூணு கட்டம்: பெரிய விலங்குகள். அப்புறம் நீளக் கோடுகளும் சுருக்கின ஆடுகளும். கடைசியா மனுஷன். இதுவரைக்கும் இது ஒரு படம். வரைபடம் எங்க இருந்து வந்தது?”)  
 MAP, drawn in code: film/maps.mjs, all
+
+
+## N02
+
+**036** `EP51_036_N02q01_coins.jpg` [G] (N02 q01: “1976-ல பிலார் உத்ரியாங்கற இளம் ஆய்வாளர் இங்க தோண்ட ஆரம்பிச்சார். சுலபமான குகைன்னு நினைச்சாங்க. ஆனா அடுக்கு அடுக்கா மனுஷ வரலாறு வந்தது: ரோமானியர் காலத்துக் காசுகள். வெண்கலக் காலக் கோடரிகள். நூறு பேரோட புதைகுழிகள். அதுக்கும் கீழ பனியுக வேட்டைக்காரர்கள்.”)  
+Close view of a small hoard of late Roman bronze coins, green with corrosion and caked with earth, lying half uncovered in dark brown soil in the floor of a cave excavation, a small soft brush and a wooden pick beside them, light from a work lamp at the side; the coins are worn and corroded so that no image or lettering can be made out on them. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**037** `EP51_037_N02q02_valley_stakes.jpg` [G] (N02 q02: “அப்புறம் ஒரு அச்சுறுத்தல். பக்கத்துல ஒரு அணை கட்டத் திட்டம். கட்டினா குகை தண்ணிக்குள்ள போயிடும். அதனால 1988-ல இருந்து மீட்பு அகழாய்வு. கார்லோஸ் மாசோ கூட சேர்ந்தார்.”)  
+A quiet green valley in the hills of Navarre in northern Spain on an overcast day in the late 1980s: a small river running between meadows and wooded slopes toward a narrow rocky gorge in the distance, and in the foreground meadow a line of plain wooden survey stakes with strips of red tape driven into the grass, as if a large construction project had been marked out; nobody there, no buildings, no machines, no dam. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N03
+
+**038** `EP51_038_N03q02_ams_lab.jpg` [G] (N03 q02: “ஆய்வுக்கூடம் குடுத்த எண்: 11,760. கூட்டல் கழித்தல் தொண்ணூறு. இது கார்பன் வருஷம். காலண்டர் வருஷமா திருத்தினா சுமார் 13,660.”)  
+The inside of a radiocarbon dating laboratory: a long accelerator mass spectrometer, a line of stainless steel beam tubes, large magnets painted blue and a steel tank, running across a clean hall with a grey floor under even white light, a rack of plain instruments at one side, nobody in the room. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**039** `EP51_039_N03q05_bones.jpg` [G] (N03 q05: “விலங்கு எலும்புகள்ல முதலிடம் குதிரைக்கு. அப்புறம் மான், காட்டு ஆடு. பிறந்து ஒரு மாசம் கூட ஆகாத ஒரு குதிரைக் குட்டியும் ஒரு மான் குட்டியும் அதுல இருக்கு. அதனால அவங்க இங்க இருந்தது வசந்தம் முடிஞ்சு கோடை தொடங்கற நேரம்.”)  
+Seen from above: old animal bones from an archaeological excavation sorted in neat groups on a plain grey laboratory table, stained brown and reddish by earth: several large horse teeth and a horse foot bone, pieces of deer antler and a deer jaw fragment, small bird bones in a shallow tray, and two very small slender leg bones of a newborn foal set apart; a pair of steel calipers lies beside them, soft even daylight. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N05
+
+**040** `EP51_040_N05q01_microscope.jpg` [G] (N05 q01: “முதல் தடயம்: கோடுகள் ஒண்ணு மேல ஒண்ணு போகுது. எந்தக் கோடு எதை வெட்டுது? வெட்டற கோடு பின்னாடி வந்தது. இப்படி ஒவ்வொரு சந்திப்பையும் நுண்ணோக்கியில பார்த்தாங்க. முப்பரிமாண ஸ்கேனர்லயும். கல்லைத் தொடாமலே.”)  
+Close view of a stereo microscope in a laboratory, its twin lenses pointed down at an almond-shaped pale buff stone about seventeen centimetres long that rests on a soft grey foam pad on the stage, two small cold lights on flexible arms raking across the surface of the stone so that very fine shallow scratches catch the light; the stone is not touched by anything; dim room behind, out of focus. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**041** `EP51_041_N05q03_left_hand.jpg` [G] (N05 q03: “ரெண்டாவது தடயம்: எந்தக் கை? ஆய்வாளர்கள் ஒரு சின்னச் சோதனை செஞ்சாங்க. இடது கைக்காரர்கள் சிலர்கிட்ட ஒரு ஆடு வரையச் சொன்னாங்க. தலை நேரா பார்க்கணும், உடம்பு பக்கவாட்டுல. எல்லாரும் உடம்பை தலைக்கு இடப்பக்கம் வரைஞ்சாங்க. வலது கைக்காரர்கள் வலப்பக்கம்.”)  
+Seen from above: a person's left hand holding a pencil and drawing on a plain sheet of white paper on a wooden desk; the drawing is a very simple outline sketch of a goat whose head with two curved horns faces the viewer while its body stretches away to the left side of the head; only the left hand and wrist are visible, daylight from a window. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N09
+
+**042** `EP51_042_N09q00_crag_view.jpg` [G] (N09 q00: “ஆய்வாளர்கள் குகை வாசல்ல நின்னு வெளிய பார்த்தாங்க. எதிர்ல ஒரு குறுகலான இடுக்கு. அதுக்கு அந்தப் பக்கம் ஒரு பாறை மலை. பேர் சான் கிரெகோரியோ. கீழ ஒரு ஓடை.”)  
+The view from just inside the mouth of a limestone cave looking out: the dark rough arch of the cave mouth frames a narrow gorge, and directly opposite across the gorge rises a steep rocky crag with a bare pale limestone top shaped like a blunt triangle above wooded slopes, a small stream glinting far below, soft overcast daylight, present day, northern Spain; nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**043** `EP51_043_N09q02_topo_sheet.jpg` [G] (N09 q02: “அப்புறம் அரசாங்கம் அச்சடிச்ச நில வரைபடத் தாளை எடுத்தாங்க. ஒண்ணுக்கு அம்பதாயிரம் அளவு. அதுல அந்த ஓடை வளைஞ்சு போகுது. சரியா அந்த மலை இருக்கற இடத்துல ரெண்டு கிளை ஓடை வந்து சேருது. கல்லுல இருக்கற நீளக் கற்றையிலயும் ரெண்டு கிளை, மேட்டுக்குப் பக்கத்துல.”)  
+Close view at a low angle across a printed topographic map sheet lying on a wooden table: dense brown contour lines of hilly country, green tint for woodland, and a thin blue stream winding through a narrow valley where two smaller blue streams join it; a round brass magnifying glass rests on the sheet over the place where the streams meet; shallow depth of field so that only the lines under the glass are sharp and everything else on the sheet is softly blurred, with no readable place names anywhere. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+**044** `EP51_044_N09q03_ibex_rock.jpg` [G] (N09 q03: “விலங்குகளும் பொருந்துது. காட்டு ஆடு பாறையில வாழற விலங்கு. கல்லுல ஆடுகள் இருக்கறது மேட்டுப் பக்கம், கற்றைக்கு ரெண்டு பக்கமும். நிலத்துல இடுக்கோட ரெண்டு பக்கமும் பாறை.”)  
+A small herd of wild ibex, five or six animals with long ridged back-curving horns and grey-brown coats, standing and climbing on the ledges of a steep pale limestone rock face on one side of a narrow gorge, seen from across the gorge at some distance, cold clear morning light, sparse dry grass on the ledges, no trees. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N10
+
+**045** `EP51_045_N10q00_plain_ponds.jpg` [G] (N10 q00: “கல்லோட கீழ்ப் பாதிக்கு வருவோம். குகைக்குத் தெற்க நிலம் தட்டையாகுது. இன்னைக்கு அது மேய்ச்சல் நிலம், வயல். அங்க ஓடைகள் மெதுவாகி வளைஞ்சு வளைஞ்சு போகுது. பனி உருகற காலத்துல தண்ணி தேங்கி குட்டைகள் ஆகுது.”)  
+A completely flat valley floor in the hills of northern Spain in early spring, seen from a low hill: wet green pasture where a small river slows and winds in tight looping meanders, and beside it several round shallow ponds of standing meltwater reflecting a grey sky, low wooded hills around the plain, patches of snow on the far ridge; nobody there, no houses, no roads, no fences. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges
+
+
+## N09
+
+**046** `EP51_046_N09q01_st_mnt.jpg` [M] (N09 q01: “கல்லுல இருக்கற முக்கோண மேட்டோட வடிவம் அந்தப் பாறை மலையோட வடிவம் மாதிரியே இருக்குன்னு அவங்க சொல்றாங்க.”)  
+MAP, drawn in code: film/maps.mjs, mnt
+
+**047** `EP51_047_N09q02_st_rivmt.jpg` [M] (N09 q02: “அப்புறம் அரசாங்கம் அச்சடிச்ச நில வரைபடத் தாளை எடுத்தாங்க. ஒண்ணுக்கு அம்பதாயிரம் அளவு. அதுல அந்த ஓடை வளைஞ்சு போகுது. சரியா அந்த மலை இருக்கற இடத்துல ரெண்டு கிளை ஓடை வந்து சேருது. கல்லுல இருக்கற நீளக் கற்றையிலயும் ரெண்டு கிளை, மேட்டுக்குப் பக்கத்துல.”)  
+MAP, drawn in code: film/maps.mjs, rivmt
+
+**048** `EP51_048_N09q03_st_rockgoats.jpg` [M] (N09 q03: “விலங்குகளும் பொருந்துது. காட்டு ஆடு பாறையில வாழற விலங்கு. கல்லுல ஆடுகள் இருக்கறது மேட்டுப் பக்கம், கற்றைக்கு ரெண்டு பக்கமும். நிலத்துல இடுக்கோட ரெண்டு பக்கமும் பாறை.”)  
+MAP, drawn in code: film/maps.mjs, rockgoats
+
+**049** `EP51_049_N09q05_st_up1.jpg` [M] (N09 q05: “ஆக அவங்க வாசிப்பு: நீளக் கற்றை, ஓடை. முக்கோண மேடு, எதிர் மலை. வி கொம்புகள், பாறையில ஆடுகள்.”)  
+MAP, drawn in code: film/maps.mjs, up1
+
+**050** `EP51_050_N09q05_st_up2.jpg` [M] (N09 q05: “ஆக அவங்க வாசிப்பு: நீளக் கற்றை, ஓடை. முக்கோண மேடு, எதிர் மலை. வி கொம்புகள், பாறையில ஆடுகள்.”)  
+MAP, drawn in code: film/maps.mjs, up2
+
+**051** `EP51_051_N09q05_st_up3.jpg` [M] (N09 q05: “ஆக அவங்க வாசிப்பு: நீளக் கற்றை, ஓடை. முக்கோண மேடு, எதிர் மலை. வி கொம்புகள், பாறையில ஆடுகள்.”)  
+MAP, drawn in code: film/maps.mjs, up3
+
+
+## N10
+
+**052** `EP51_052_N10q01_st_low.jpg` [M] (N10 q01: “கல்லோட கீழ்ப் பாதியில என்ன இருந்தது? வட்ட வட்டக் கோடுகள். வளைஞ்ச கற்றைகள். வாசிப்பு: குட்டைகள், வளையற ஓடை. அங்க இருக்கற விலங்குகளும் மலை விலங்கு இல்ல. புல்வெளி விலங்கு: குட்டிகள், குதிரை.”)  
+MAP, drawn in code: film/maps.mjs, low
+
+**053** `EP51_053_N10q03_st_fest.jpg` [M] (N10 q03: “இனி சின்னக் குறிகள். கற்றைக்குக் குறுக்க இருந்த தோரணக் கோடு: ஓடையைக் கடக்கற இடமா? பாதையா? பாலமா? மூணையும் அவங்களே சொல்றாங்க.”)  
+MAP, drawn in code: film/maps.mjs, fest
+
+**054** `EP51_054_N10q04_st_ogv.jpg` [M] (N10 q04: “ஆறு சுருள் குறிகள்: குகைகளா? ஊத்துகளா? கல்லோ உணவோ கிடைக்கற இடமா? இல்ல வீசி எறியற ஆயுதமா? இல்ல, மான் தலைக்கு மேல இருக்கறதால, அது மானோட கத்தல் சத்தமா? இது எல்லாமே அதே ஆய்வாளர்களோட பட்டியல்.”)  
+MAP, drawn in code: film/maps.mjs, ogv
+
+**055** `EP51_055_N10q06_st_legend.jpg` [M] (N10 q06: “இங்க மூணு படி இருக்கு. மான், ஆடு: தெளிவு. ஓடை, மலை, குட்டை: வாசிப்பு. பாதை, குகை, கூடாரம்: ஊகம். மூணையும் ஒரே நிறத்துல காட்டினா அது ஏமாத்து.”)  
+MAP, drawn in code: film/maps.mjs, legend
+
+
+## N11
+
+**056** `EP51_056_N11q01_st_named.jpg` [M] (N11 q01: “ஆனா அவங்க ஆய்வுக் கட்டுரையோட சொல் கவனமானது: இது குகையைச் சுத்தின நிலத்தோட ஒரு எளிய வரைபடமா இருக்கலாம். வரப்போற ஒரு வேட்டைக்கான திட்டமா இருக்கலாம். இல்ல நடந்து முடிஞ்ச ஒரு வேட்டையோட கதையா இருக்கலாம்.”)  
+MAP, drawn in code: film/maps.mjs, named
+
+
+## N10
+
+**057** `EP51_057_N10q05_st_lowq.jpg` [M] (N10 q05: “2011-ல அவங்க இன்னொண்ணு சேர்த்தாங்க: கீழ்ப் பாதியில ரெண்டு கூடாரம் தெரியற மாதிரி இருக்கு. ஆனா அதைப் படிக்க இன்னும் ரொம்ப நேரம் ஆகும்னு அவங்களே எழுதினாங்க.”)  
+MAP, drawn in code: film/maps.mjs, lowq
+
+**058** `EP51_058_N10q01_st_lowan.jpg` [M] (N10 q01: “கல்லோட கீழ்ப் பாதியில என்ன இருந்தது? வட்ட வட்டக் கோடுகள். வளைஞ்ச கற்றைகள். வாசிப்பு: குட்டைகள், வளையற ஓடை. அங்க இருக்கற விலங்குகளும் மலை விலங்கு இல்ல. புல்வெளி விலங்கு: குட்டிகள், குதிரை.”)  
+MAP, drawn in code: film/maps.mjs, lowan

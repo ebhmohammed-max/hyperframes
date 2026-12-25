@@ -35,3 +35,26 @@ N08|1|st_p3b|M|p3b
 N08|2|st_p3c|M|p3c
 N08|4|st_bside|M|bside
 N08|6|st_all2|M|all
+N02|1|coins|G|close view of a small hoard of late Roman bronze coins, green with corrosion and caked with earth, lying half uncovered in dark brown soil in the floor of a cave excavation, a small soft brush and a wooden pick beside them, light from a work lamp at the side; the coins are worn and corroded so that no image or lettering can be made out on them
+N02|2|valley_stakes|G|a quiet green valley in the hills of Navarre in northern Spain on an overcast day in the late 1980s: a small river running between meadows and wooded slopes toward a narrow rocky gorge in the distance, and in the foreground meadow a line of plain wooden survey stakes with strips of red tape driven into the grass, as if a large construction project had been marked out; nobody there, no buildings, no machines, no dam
+N03|2|ams_lab|G|the inside of a radiocarbon dating laboratory: a long accelerator mass spectrometer, a line of stainless steel beam tubes, large magnets painted blue and a steel tank, running across a clean hall with a grey floor under even white light, a rack of plain instruments at one side, nobody in the room
+N03|5|bones|G|seen from above: old animal bones from an archaeological excavation sorted in neat groups on a plain grey laboratory table, stained brown and reddish by earth: several large horse teeth and a horse foot bone, pieces of deer antler and a deer jaw fragment, small bird bones in a shallow tray, and two very small slender leg bones of a newborn foal set apart; a pair of steel calipers lies beside them, soft even daylight
+N05|1|microscope|G|close view of a stereo microscope in a laboratory, its twin lenses pointed down at an almond-shaped pale buff stone about seventeen centimetres long that rests on a soft grey foam pad on the stage, two small cold lights on flexible arms raking across the surface of the stone so that very fine shallow scratches catch the light; the stone is not touched by anything; dim room behind, out of focus
+N05|3|left_hand|G|seen from above: a person's left hand holding a pencil and drawing on a plain sheet of white paper on a wooden desk; the drawing is a very simple outline sketch of a goat whose head with two curved horns faces the viewer while its body stretches away to the left side of the head; only the left hand and wrist are visible, daylight from a window
+N09|0|crag_view|G|the view from just inside the mouth of a limestone cave looking out: the dark rough arch of the cave mouth frames a narrow gorge, and directly opposite across the gorge rises a steep rocky crag with a bare pale limestone top shaped like a blunt triangle above wooded slopes, a small stream glinting far below, soft overcast daylight, present day, northern Spain; nobody there
+N09|2|topo_sheet|G|close view at a low angle across a printed topographic map sheet lying on a wooden table: dense brown contour lines of hilly country, green tint for woodland, and a thin blue stream winding through a narrow valley where two smaller blue streams join it; a round brass magnifying glass rests on the sheet over the place where the streams meet; shallow depth of field so that only the lines under the glass are sharp and everything else on the sheet is softly blurred, with no readable place names anywhere
+N09|3|ibex_rock|G|a small herd of wild ibex, five or six animals with long ridged back-curving horns and grey-brown coats, standing and climbing on the ledges of a steep pale limestone rock face on one side of a narrow gorge, seen from across the gorge at some distance, cold clear morning light, sparse dry grass on the ledges, no trees
+N10|0|plain_ponds|G|a completely flat valley floor in the hills of northern Spain in early spring, seen from a low hill: wet green pasture where a small river slows and winds in tight looping meanders, and beside it several round shallow ponds of standing meltwater reflecting a grey sky, low wooded hills around the plain, patches of snow on the far ridge; nobody there, no houses, no roads, no fences
+N09|1|st_mnt|M|mnt
+N09|2|st_rivmt|M|rivmt
+N09|3|st_rockgoats|M|rockgoats
+N09|5|st_up1|M|up1
+N09|5|st_up2|M|up2
+N09|5|st_up3|M|up3
+N10|1|st_low|M|low
+N10|3|st_fest|M|fest
+N10|4|st_ogv|M|ogv
+N10|6|st_legend|M|legend
+N11|1|st_named|M|named
+N10|5|st_lowq|M|lowq
+N10|1|st_lowan|M|lowan
