@@ -63,7 +63,7 @@ Evolution 57 (2009), 99–111 (இதோட சுருக்கம் மட�
 6. **N03, "horse first, then deer, ibex":** right by number of animals (3 horses, 3 red deer, 1 ibex); by number of bones ibex stands before deer. Left as recorded.
 7. **N03, the date:** 11,760 ± 90 radiocarbon years is the laboratory's figure for charcoal stuck under block 3 (a neighbouring stone of the same layer); 13,660 is the calibrated figure from the 2009 abstract. The film says that the date is the layer's, not the lines'. On the plate the heading "the number the lab gave" stands over both figures; the second is the corrected one (its own label says "calendar years · about").
 8. **Year of the find:** 1993 follows Utrilla as quoted by EFE (blocks 1 and 2 in 1993, the third in 1994); an English newspaper says 1994.
-9. **Pictures.** The photographic pictures are generated likenesses. None is a photograph of the cave, the dig, the valley or any object. No face, no writing.
+9. **Pictures.** The photographic pictures are generated likenesses. None is a photograph of the cave, the dig, the valley or any object. No face. No readable writing: 061 has a blurred label card behind the tusk, and 066 carries rows of wedge marks that are not a real text.
    - 001 (the stone in a hand): scratches show on the stone; they are meant to be unreadable and are not the real figures.
    - 007 (the broken nodule): a likeness of "hard core, soft rind", not the real rock. In N04 it stands through several lines.
    - 038 and 041 are cut windows (`tools/sheet.py`, `CROP`): 038 came back in the wrong shape, 041 had a blurred head at the edge.
