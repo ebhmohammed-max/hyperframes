@@ -26,7 +26,7 @@ await page.setViewport({ width: 1920, height: 1080, deviceScaleFactor: 1.5 });
 for (const [name, out] of jobs) {
   if (only.length && !only.includes(name)) continue;
   if (!MAPS[name]) throw new Error("no map named " + name);
-  const html = `<!doctype html><html><head><meta charset="utf8"><style>@font-face{font-family:"NK Sans Tamil";src:url("file://${join(ROOT, "shared/fonts/NotoSansTamil-VF.ttf")}");font-weight:100 900}@font-face{font-family:"NK Anek Tamil";src:url("file://${join(ROOT, "shared/fonts/AnekTamil-VF.ttf")}");font-weight:100 800}@font-face{font-family:"NK Tiro Tamil";src:url("file://${join(ROOT, "shared/fonts/TiroTamil-Regular.ttf")}");font-weight:400}html,body{margin:0;background:#ece5d6;overflow:hidden}svg{display:block}</style></head><body>${mapSvg(MAPS[name])}</body></html>`;
+  const html = `<!doctype html><html><head><meta charset="utf8"><style>@font-face{font-family:"NK Sans Tamil";src:url("file://${join(ROOT, "shared/fonts/NotoSansTamil-VF.ttf")}");font-weight:100 900}@font-face{font-family:"NK Anek Tamil";src:url("file://${join(ROOT, "shared/fonts/AnekTamil-VF.ttf")}");font-weight:100 800}@font-face{font-family:"NK Tiro Tamil";src:url("file://${join(ROOT, "shared/fonts/TiroTamil-Regular.ttf")}");font-weight:400}html,body{margin:0;background:#0a0e12;overflow:hidden}svg{display:block}</style></head><body>${mapSvg(MAPS[name])}</body></html>`;
   const h = `/tmp/maps/${name}.html`, png = `/tmp/maps/${name}.png`;
   writeFileSync(h, html);
   await page.goto("file://" + h, { waitUntil: "load" });

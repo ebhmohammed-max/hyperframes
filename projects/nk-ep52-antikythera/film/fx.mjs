@@ -1,4 +1,5 @@
-// EP49 (the key ring, film/look.mjs). The kinds route and nail (EP48) and thermo, peak, veil (EP47) are kept but not used.
+// EP52 (the dark room, film/look.mjs): light on dark glass; verdigris = read on the machine and the figure a plate is about, bronze = ours.
+// (EP49, the key ring, film/look.mjs.) The kinds route and nail (EP48) and thermo, peak, veil (EP47) are kept but not used.
 // (The comment below is EP47's description of the grammar; in this film: leather tag = a text of the time, verdigris = ours, brass = the key.)
 // EP47 picture language beyond the pictures themselves. One layer ("gfx", between the pictures and the running head), filled only
 // where a script line asks for it in script/fx_table.mjs. THE LOOK IS NEW IN THIS FILM ("the weather register", film/look.mjs):
@@ -41,7 +42,7 @@ export function buildFx({ cid, win, lead, D }) {
   const SER = `"NK Tiro Tamil", "NK Serif Tamil", serif`, SAN = `"NK Anek Tamil", "NK Sans Tamil", sans-serif`, NUM = `"NK Anek Tamil", "NK Sans Tamil", sans-serif` /* EP48: the Cormorant figures are old-style (1 reads as I); the table sets every figure in the sans */;
   let css = `    ${FONTS.sansTa}\n    ${FONTS.serifTa}\n    ${FONTS.corm}\n    ${FONTS.anek}\n    ${FONTS.tiro}
     .fxb { position: absolute; inset: 0; font-variant-numeric: lining-nums; }
-    .fx-dim { position: absolute; left: ${WIN.x}px; top: ${WIN.y}px; width: ${WIN.w}px; height: ${WIN.h}px; background: rgba(238,232,218,0.9); opacity: 0; } /* EP51: the sheet is light; a full plate lays a leaf of paper over the picture, which stays as a ghost */
+    .fx-dim { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: rgba(6,8,11,0.84); opacity: 0; } /* EP52: a full plate darkens the whole picture, which stays as a ghost */
     .fx-doc { position: absolute; left: 180px; top: 164px; width: 1560px; }
     .fx-glz { padding: 6px 20px 10px 44px; border-left: 8px solid ${L.blue}; }
     .fx-k { font: 600 31px/1.5 ${SAN}; letter-spacing: 0.05em; color: ${L.blue}; white-space: nowrap; opacity: 0; }
@@ -52,7 +53,7 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-q { position: absolute; left: 0; top: 122px; width: 1920px; height: 700px; display: flex; justify-content: center; align-items: center; }
     .fx-qtab { position: relative; max-width: 1380px; padding: 30px 60px 26px 96px; }
     .fx-qm { position: absolute; left: 6px; top: 0px; font: 600 190px/1 "NK Cormorant", serif; color: ${L.red}; opacity: 0; }
-    .fx-qt { display: block; font: 400 50px/1.6 ${SER}; color: ${L.ink}; text-wrap: balance; opacity: 0; }
+    .fx-qt { display: block; font: 600 52px/1.55 ${SAN}; color: ${L.ink}; text-wrap: balance; opacity: 0; }
     .fx-qs { margin-top: 22px; padding-top: 14px; border-top: 2px solid ${L.faint}; font: 600 30px/1.5 ${SAN}; color: ${L.blue}; white-space: nowrap; opacity: 0; }
     .fx-pair { position: absolute; left: 260px; top: 210px; width: 1400px; height: 500px; }
     .fx-pk { position: absolute; left: 0; top: 0; width: 1400px; text-align: center; font: 600 30px/1.5 ${SAN}; letter-spacing: 0.05em; color: ${L.blue}; white-space: nowrap; opacity: 0; }
@@ -68,7 +69,7 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-pgr svg { flex: none; }
     .fx-term { position: absolute; left: 160px; top: 236px; width: 1600px; text-align: center; }
     .fx-tk { font: 600 31px/1.5 ${SAN}; letter-spacing: 0.08em; color: ${L.blue}; white-space: nowrap; opacity: 0; }
-    .fx-tw { display: inline-block; padding: 0 12px 10px 12px; font: 400 100px/1.45 ${SER}; color: ${L.ink}; white-space: nowrap; }
+    .fx-tw { display: inline-block; padding: 0 12px 10px 12px; font: 700 94px/1.45 ${SAN}; color: ${L.ink}; white-space: nowrap; }
     .fx-tr { margin: 6px auto 20px auto; width: 260px; height: 4px; background: ${L.red}; transform-origin: 50% 50%; }
     .fx-tm { font: 600 46px/1.5 ${SAN}; color: ${L.blue}; white-space: nowrap; opacity: 0; }
     .fx-yr { position: absolute; right: 96px; top: 122px; text-align: right; padding: 2px 30px 12px 30px; ${SLIP} opacity: 0; }
@@ -79,7 +80,7 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-chs { position: absolute; left: 130px; top: 300px; width: 1660px; text-align: center; }
     .fx-chs.low { top: 728px; left: 104px; text-align: left; } /* EP51: low = small slips in a row under the drawn stone (or under the subject of a picture), left of the still's note */
     .fx-chs.low .fx-ch { font-size: 40px; margin: 4px 7px; padding: 3px 22px 6px 22px; }
-    .fx-ch { display: inline-block; margin: 8px 16px; padding: 6px 36px 10px 36px; ${SLIP} font: 400 62px/1.4 ${SER}; color: ${L.ink}; white-space: normal; max-width: 1540px; opacity: 0; }
+    .fx-ch { display: inline-block; margin: 8px 16px; padding: 6px 36px 10px 36px; ${SLIP} font: 600 56px/1.42 ${SAN}; color: ${L.ink}; white-space: normal; max-width: 1540px; opacity: 0; }
     .fx-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; }
     .fx-hl { background-image: linear-gradient(transparent 52%, rgba(240,115,63,0.3) 52%, rgba(240,115,63,0.3) 94%, transparent 94%); background-repeat: no-repeat; background-size: 0% 100%; padding: 0 4px; }
     .fx-dots { position: absolute; left: 130px; top: 150px; width: 1660px; height: 680px; }

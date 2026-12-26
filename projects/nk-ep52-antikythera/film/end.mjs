@@ -1,11 +1,11 @@
-// EP51 end card: the ground of the film. On the left the drawn stone with every line, its seven parts ticked and the three words
-// with their verdicts (film/look.mjs, sheet). On the right the three short phrases of the voice ("one stone, three words, three
-// answers"), one under the other, then the request and the subscribe button. Timed on narration/end.json (tools/endjson.py).
+// EP52 end card: the dark of the room. On the left the five lenses, each filled, each with what it gave (film/look.mjs, lenses). On the
+// right the three short sentences of the voice ("the box is still locked; a third has been read; the rest has not been found"),
+// one under the other, then the request and the subscribe button. Timed on narration/end.json (tools/endjson.py).
 import { mkdirSync, writeFileSync, symlinkSync, rmSync, readFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { r, scene, index, esc, sfx, FONTS } from "../kit/gen/lib.mjs";
-import { L as LK, PAPER, sheet, tw } from "./look.mjs";
+import { L as LK, PAPER, sheet, fit } from "./look.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const YT = "#e8201f";
@@ -19,9 +19,9 @@ const L = 1.0, VD = E.dur, D = Math.ceil(L + VD + 2.6); // seconds before the vo
 const S = E.s.map(([text, a, b]) => ({ text, t0: r(L + a), t1: r(L + b) }));
 const ASK = S[3]; // the sentence that asks for the subscription
 const tSub = r(ASK.t1 - 1.0), tBtn = r(ASK.t0 + 0.9); // the press lands on "subscribe"
-const X0 = 930, SH = sheet("e-sh", { x: 130, y: 214, w: 720, upto: 99, all: true });
+const X0 = 790, SH = sheet("e-sh", { x: 100, y: 176, w: 600, upto: 99, all: true });
 
-const f0 = Math.min(76, Math.floor(800 / (1.12 * Math.max(tw(S[0].text), tw(S[1].text), tw(S[2].text))))), LH = Math.round(f0 * 1.36), Y0 = 196;
+const f0 = Math.min(fit(S[0].text, 700, 960, 64), fit(S[1].text, 700, 960, 64), fit(S[2].text, 700, 960, 64)), LH = Math.round(f0 * 1.36), Y0 = 196;
 const yRule = Y0 + 3 * LH + 26, yAsk = yRule + 30, yBtn = 716;
 const css = `    ${FONTS.sansTa}
     ${FONTS.anek}
@@ -31,17 +31,17 @@ const css = `    ${FONTS.sansTa}
     #e-page { position: absolute; inset: 0; ${PAPER} }
     #e-all { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
     #e-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; }${SH.css}
-    #e-vr { position: absolute; left: 890px; top: 214px; width: 2px; height: 610px; background: ${LK.blue}; opacity: 0.45; transform-origin: 50% 0%; }
-    .e-big { position: absolute; left: ${X0}px; padding-left: 54px; font: 400 ${f0}px/1.36 "NK Tiro Tamil", serif; color: ${LK.ink}; white-space: nowrap; opacity: 0; }
+    #e-vr { position: absolute; left: 744px; top: 176px; width: 2px; height: 650px; background: ${LK.ink}; opacity: 0.3; transform-origin: 50% 0%; }
+    .e-big { position: absolute; left: ${X0}px; padding-left: 54px; font: 700 ${f0}px/1.36 "NK Anek Tamil", sans-serif; color: ${LK.ink}; white-space: nowrap; opacity: 0; }
     .e-big::before { content: ""; position: absolute; left: 0; top: ${Math.round(LH / 2) - 1}px; width: 30px; height: 3px; background: ${LK.blue}; }
     #e-b0 { top: ${Y0}px; } #e-b1 { top: ${Y0 + LH}px; } #e-b2 { top: ${Y0 + 2 * LH}px; color: ${LK.red}; }
-    #e-b2::before { left: 6px; top: ${Math.round(LH / 2) - 9}px; width: 18px; height: 18px; border-radius: 50%; background: ${LK.red}; box-shadow: 0 0 0 6px rgba(240,115,63,0.22); }
+    #e-b2::before { left: 6px; top: ${Math.round(LH / 2) - 9}px; width: 18px; height: 18px; border-radius: 50%; background: ${LK.red}; box-shadow: 0 0 0 6px rgba(91,214,187,0.22); }
     #e-rule { position: absolute; left: ${X0}px; top: ${yRule}px; width: 520px; height: 3px; background: ${LK.blue}; transform-origin: 0% 50%; }
     #e-l3 { position: absolute; left: ${X0}px; top: ${yAsk}px; width: 880px; font: 500 34px/1.6 "NK Anek Tamil", sans-serif; color: ${LK.ink2}; opacity: 0; }
     #e-sub { position: absolute; left: ${X0}px; top: ${yBtn}px; width: 370px; height: 96px; opacity: 0; }
     .e-face { position: absolute; left: 0; top: 0; width: 370px; height: 96px; border-radius: 48px; display: flex; align-items: center; justify-content: center; gap: 16px; }
     #e-sub-red { background: ${YT}; box-shadow: 0 6px 24px rgba(232,32,31,0.3); }
-    #e-sub-grey { background: #3d3226; opacity: 0; }
+    #e-sub-grey { background: #4a5560; opacity: 0; }
     .e-stx { font: 600 40px/1 "NK Oswald", sans-serif; letter-spacing: 0.04em; color: #fff; }
     .e-play { width: 50px; height: 36px; border-radius: 10px; background: #fff; display: flex; align-items: center; justify-content: center; }
     .e-play i { display: block; width: 0; height: 0; border-left: 14px solid ${YT}; border-top: 8px solid transparent; border-bottom: 8px solid transparent; margin-left: 4px; }
@@ -91,9 +91,9 @@ let js = `      tl.fromTo("#e-fade", { opacity: 1 }, { opacity: 0, duration: 0.4
 const dir = join(ROOT, "film", "END");
 mkdirSync(join(dir, "compositions"), { recursive: true });
 writeFileSync(join(dir, "compositions/end.html"), scene({ id: "end", css, html, js }));
-writeFileSync(join(dir, "index.html"), index({ title: "EP51 end card", dur: D, bg: "#000", hosts: [{ id: "end" }], audio: [{ id: "vo", src: "assets/vo/END.mp3", start: L, dur: r(VD), vol: 1 }, sfx("whoosh-short", S[0].t0, 0.12, D), sfx("click-soft", S[1].t0, 0.2, D), sfx("click-soft", S[2].t0, 0.16, D), sfx("click-soft", tSub, 0.4, D)].filter((a) => !(DRAFT && a.id === "vo")) }));
+writeFileSync(join(dir, "index.html"), index({ title: "EP52 end card", dur: D, bg: "#000", hosts: [{ id: "end" }], audio: [{ id: "vo", src: "assets/vo/END.mp3", start: L, dur: r(VD), vol: 1 }, sfx("whoosh-short", S[0].t0, 0.12, D), sfx("click-soft", S[1].t0, 0.2, D), sfx("click-soft", S[2].t0, 0.16, D), sfx("click-soft", tSub, 0.4, D)].filter((a) => !(DRAFT && a.id === "vo")) }));
 writeFileSync(join(dir, "hyperframes.json"), JSON.stringify({ $schema: "https://hyperframes.heygen.com/schema/hyperframes.json", registry: "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry", paths: { blocks: "compositions", components: "compositions/components", assets: "assets" }, media: { autoProxy: true } }, null, 2) + "\n");
-writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: "nk-ep51-end", name: "EP51 end card", createdAt: "2026-12-25T06:00:00.000Z" }, null, 2) + "\n");
+writeFileSync(join(dir, "meta.json"), JSON.stringify({ id: "nk-ep52-end", name: "EP52 end card", createdAt: "2026-12-25T06:00:00.000Z" }, null, 2) + "\n");
 rmSync(join(dir, "assets"), { recursive: true, force: true });
 symlinkSync("../../shared", join(dir, "assets"));
 console.log("END:", D, "s", DRAFT && !existsSync(EJ) ? "DRAFT (guessed times, no voice)" : "");

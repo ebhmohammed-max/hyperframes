@@ -1,0 +1,23 @@
+// EP52: real widths of the large words (part-card titles, the film's name, the end sentences) in the browser, at 100 px.
+//   node tools/measure.mjs   → tools/textw.json { "<weight>|<text>": width in px at 100 px }
+// film/look.mjs (fit) reads the file; a text that is not in it falls back on the rough count tw().
+import { writeFileSync, readFileSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { createRequire } from "node:module";
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const { CLIPS, TITLE } = await import("../script/script.mjs");
+const END = readFileSync(join(ROOT, "narration/text/END.txt"), "utf8").trim().split(/(?<=[.?!])\s+/);
+const W1 = TITLE[0].split(" ");
+const jobs = [...CLIPS.filter((c) => c.title).map((c) => [700, c.title]), [800, W1.slice(0, -1).join(" ")], [800, W1.at(-1)], [800, TITLE[0]], [600, TITLE[1]], ...END.map((t) => [700, t])];
+const puppeteer = createRequire("/tmp/hf/node_modules/")("puppeteer-core");
+const browser = await puppeteer.launch({ executablePath: process.env.PRODUCER_HEADLESS_SHELL_PATH || "/tmp/chromium", headless: "shell", args: ["--no-sandbox", "--disable-gpu", "--allow-file-access-from-files"] });
+const page = await browser.newPage();
+const html = `<!doctype html><html><head><meta charset="utf8"><style>@font-face{font-family:"A";src:url("file://${join(ROOT, "shared/fonts/AnekTamil-VF.ttf")}");font-weight:100 800}span{font-family:"A";font-size:100px;white-space:nowrap;position:absolute;left:0;top:0}</style></head><body>${jobs.map(([w, t], i) => `<span id="s${i}" style="font-weight:${w}">${t}</span>`).join("")}</body></html>`;
+writeFileSync("/tmp/measure.html", html);
+await page.goto("file:///tmp/measure.html", { waitUntil: "load" }); await page.evaluate(() => document.fonts.ready);
+const ws = await page.evaluate(() => [...document.querySelectorAll("span")].map((s) => s.getBoundingClientRect().width));
+await browser.close();
+const out = {}; jobs.forEach(([w, t], i) => (out[w + "|" + t] = Math.round(ws[i])));
+writeFileSync(join(ROOT, "tools/textw.json"), JSON.stringify(out, null, 1) + "\n");
+for (const [k, v] of Object.entries(out)) console.log(v, k);

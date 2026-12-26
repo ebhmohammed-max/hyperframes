@@ -10,3 +10,30 @@ N03|0|radiograph|G|early 1970s, a dim room: two bare hands holding a large sheet
 N04|0|scanner|G|autumn 2005, a tall gallery of a neoclassical archaeological museum: a very large industrial X-ray machine, a lead-shielded steel cabinet the size of a small room painted pale grey-blue, with a heavy sliding door standing open, thick cables on the marble floor and wooden transport pallets beside it; two technicians in plain work clothes seen from behind and far away; ancient marble statues at the far end of the gallery; daylight from high windows
 N04|1|ct_monitor|G|a dark room, a large computer monitor filled edge to edge with a grey-scale X-ray tomography cross-section: one thin slice through a corroded lump, in which the crisp bright outline of a flat toothed gear wheel with triangular teeth and part of a second smaller wheel stand out against dark grey grain; nothing else on the screen; in the foreground, dark and out of focus, the back of a person's shoulder and a hand on a computer mouse
 N04|3|inscription|G|extreme close view in low raking light of the surface of a corroded ancient bronze plate, green and brown: several rows of tiny engraved marks about two millimetres high, worn, broken and half hidden under crust, far too corroded for any of them to be read; at the edge of the picture a fingertip in a white cotton glove for scale; very shallow depth of field
+N05|0|moon_sea|G|night over the Aegean Sea seen from a rocky Greek shore: a bright gibbous moon low in a clear dark blue sky with a few stars, its long reflection lying on calm black water, the dark outline of a bare headland at one side; no people, no boats, no lights of any town
+N05|4|olympia|G|the ancient stadium of Olympia in Greece as it lies today, early morning: a long flat track of bare pale earth between low grassy banks, a worn stone starting line across the near end, the ruined stone arch of the entrance tunnel at one side, pines and low hills behind in soft mist; no people at all
+N05|5|vitrine|G|a dark museum gallery: a long glass display case in which a dozen small corroded green bronze fragments of different sizes, from a fingernail to a palm, stand in a row on small clear acrylic mounts against dark grey cloth, each lit from above; most are shapeless flakes, two or three show part of a toothed wheel; no labels, no text, no visitors
+N06|0|model_screen|G|a quiet study at night seen from behind and above a desk: a large computer monitor shows a three-dimensional technical rendering of dozens of thin brass gear wheels stacked on concentric tubes in exploded view against a black background; in front of it only the back of a shoulder in a dark jumper and one hand on a mouse, out of focus; a desk lamp, loose sheets with pencil sketches of circles too far to read; the monitor shows no text and no numbers
+N06|5|model_bench|G|a small workshop bench under a window: two bare hands of an older craftsman cutting the teeth of a small brass gear wheel with a fine hand file, the wheel held in a small vice; on the bench other hand-made brass wheels, brass sheet, dividers, a jeweller's saw and brass filings; only hands and forearms in rolled shirt sleeves, no face, no machines, no writing
+N07|0|coins|G|a conservator's tray lined with grey foam seen from above in soft light: about twenty small ancient Greek silver and bronze coins from a shipwreck, worn, dark and crusted with green and black corrosion so that no design or letter can be made out, a pair of fine tweezers and a small brush beside them; no hands, no labels
+N07|3|teeth_macro|G|extreme macro view in raking light of the rim of a small corroded ancient bronze gear wheel: a row of about fifteen tiny hand-cut teeth shaped like plain triangles, slightly uneven in size and spacing, green and brown with corrosion, some chipped; shallow depth of field, dark background, nothing else in the frame
+N07|4|seabed_empty|G|under water off a steep rocky island, about fifty metres down: a bare slope of sand, gravel and broken rock in dim blue light, a few small shards of ancient pottery half buried, and far off the small bright lamp of a single modern diver seen from behind as a tiny dark figure searching the slope; the foreground is empty sand
+N08|0|scroll|G|a plain wooden table in a Roman study lit by one small clay oil lamp: an ancient papyrus scroll lying partly unrolled, the columns of ink writing on it only faint, small and out of focus so that not one letter can be read, a reed pen and a bronze inkwell beside it, a second rolled scroll, deep shadow behind; no people
+N08|1|empty_case|G|a dark museum gallery at night: one tall glass display case standing alone, lit from above, with nothing in it but an empty clear acrylic mount on dark grey cloth; faint reflections on the glass, other cases in darkness behind; no people, no labels, no text
+N01|7|d_train|M|train
+N03|1|d_flat|M|flat
+N03|3|d_127|M|g127
+N03|4|d_254|M|g254
+N04|1|d_slices|M|slices
+N04|5|d_235|M|sp235
+N04|6|d_223|M|sp223
+N05|1|d_pin_a|M|pin_a
+N05|2|d_pin_b|M|pin_b
+N05|4|d_games|M|games
+N06|1|d_rings|M|rings
+N06|4|d_69|M|n69
+N07|1|d_holes_q|M|holes_q
+N07|4|d_third|M|third
+N08|1|d_alone|M|alone
+N07|2|d_holes|M|holes
+N06|3|d_model|M|model

@@ -21,7 +21,9 @@ TOP = {}
 # 013 (the winter camp) came back 1536 x 688, wider than 16:9: a 16:9 window is cut from its middle, so that no padding shows when the camera moves.
 # EP51: 038 (the dating laboratory) came back 1536 x 688: a 16:9 window from its middle. 041 (the left hand drawing a goat) showed the
 # blurred side of a head at the right edge: the window ends before it, so that only the hand, the sheet and the desk remain.
-CROP = {38: (156, 0, 1379, 688), 41: (0, 30, 1240, 727), 63: (156, 0, 1379, 688), 61: (24, 14, 1352, 761)}  # 61: a black frame with round corners
+# EP52: the pictures came back 1376 x 768; 003, 005, 007, 009 with black bars left and right (43 to 46 px), which the trim below
+# removes; the picture is then scaled to cover the whole screen. 009 keeps a dark soft edge of 20 px on the left after the trim.
+CROP = {9: (24, 0, 1290, 768)}
 # EP51: numbers of the stills drawn in code (look M in shots/prompts.json): the paper-margin trim below must leave them alone.
 import json as _json
 DRAWN = {x["n"] for x in _json.load(open("shots/prompts.json", encoding="utf8")) if x["look"] == "M"}  # boxes are in the picture AFTER the black-bar trim
@@ -57,7 +59,7 @@ for i, n in enumerate(range(a, b + 1)):
     rows = list(g.resize((1, gh)).getdata()); colsm = list(g.resize((gw, 1)).getdata())
     t = next((k for k, v in enumerate(rows) if v > 6), 0); bt = next((k for k, v in enumerate(reversed(rows)) if v > 6), 0)
     lf = next((k for k, v in enumerate(colsm) if v > 6), 0); rt = next((k for k, v in enumerate(reversed(colsm)) if v > 6), 0)
-    if max(t, bt) >= 10 or max(lf, rt) >= 10:  # EP46: 016, 028 and 030 came back with bars of exactly 12 px
+    if n not in DRAWN and (max(t, bt) >= 10 or max(lf, rt) >= 10):  # EP52: a drawn diagram stands on a dark ground: never trimmed  # EP46: 016, 028 and 030 came back with bars of exactly 12 px
         print("trim", n, t, bt, lf, rt); im = im.crop((lf + (2 if lf else 0), t + (2 if t else 0), gw - rt - (2 if rt else 0), gh - bt - (2 if bt else 0)))
     pm = paper_margin(im.convert("L"))
     if min(pm) >= 4 and n not in DRAWN:  # EP51: a still of the drawn stone IS a light sheet: never trimmed.
@@ -101,11 +103,11 @@ for i, n in enumerate(range(a, b + 1)):
     # EP47: the print window of the page is 1800 x 800 at (60, 92), centre y = 492. The pictures come back wider than 16:9 (about 2.3:1),
     # so they are not cut to 16:9 (that lost a quarter of the width): the picture is scaled to cover 1920 x 920 round the window's centre
     # (60 px above and below the window for the camera's drift) and stands on paper colour. A 16:9 picture fills the frame as before.
-    sc = max(920 / h, 1920 / w); nw, nh = round(w * sc), round(h * sc)
+    # EP52: the picture fills the screen (1920 x 1080, cover, cut round its centre); nothing stands on a ground colour any more.
+    sc = max(1080 / h, 1920 / w); nw, nh = round(w * sc), round(h * sc)
     im = im.resize((nw, nh), Image.LANCZOS)
     if nw > 1920: im = im.crop(((nw - 1920) // 2, 0, (nw - 1920) // 2 + 1920, nh)); nw = 1920
     if nh > 1080: top = min(TOP.get(n, (nh - 1080) // 2), nh - 1080); im = im.crop((0, top, nw, top + 1080)); nh = 1080
-    cv = Image.new("RGB", (1920, 1080), (236, 229, 214)); cv.paste(im, (0, max(0, min(1080 - nh, 492 - nh // 2)))); im = cv
     im.save(f"out/img/{n:03d}.jpg", quality=84)
     t = im.resize((tw, th), Image.LANCZOS)
     S.paste(t, ((i % cols) * tw, (i // cols) * th))
