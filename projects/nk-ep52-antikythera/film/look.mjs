@@ -41,6 +41,8 @@ import { readFileSync, existsSync } from "node:fs";
 const TWP = new URL("../tools/textw.json", import.meta.url), TW = existsSync(TWP) ? JSON.parse(readFileSync(TWP, "utf8")) : {};
 /** largest font size (px, at most cap) at which the text, set in Anek Tamil of that weight, is no wider than maxPx.
  *  Real widths from tools/measure.mjs (tools/textw.json); a text not measured falls back on the rough count, with a margin. */
+/** a heading broken into two lines near its middle, at a space */
+export const halves = (t) => { const w = t.split(" "); let best = [t, ""], d = 1e9; for (let i = 1; i < w.length; i++) { const a = w.slice(0, i).join(" "), b = w.slice(i).join(" "); if (Math.abs(a.length - b.length) < d) { d = Math.abs(a.length - b.length); best = [a, b]; } } return best; };
 export function fit(text, weight, maxPx, cap) { const w = TW[weight + "|" + text]; return Math.min(cap, Math.floor(w ? (maxPx / w) * 100 * 0.98 : maxPx / (1.3 * tw(text)))); }
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 /** what each lens gave, in a few words (every word is said by the voice in that part) */

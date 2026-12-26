@@ -2,7 +2,7 @@
 // A plate waits for words of its line: `from`, `until`, `at` are sentence numbers from 0 (a colon ends a sentence too) or a piece of text.
 // `cuts` count the caption units (split at . ? ! only: a colon does NOT end a unit).
 // PLATE RULE: every word and figure on a plate is said by the voice in that line (a figure may stand in numerals).
-// A line whose picture is a drawn diagram (look M) carries no plate: the diagram is the graphic.
+// A line whose picture is a drawn diagram (look M) carries no plate, or a small slip beside the drawing; a full plate over a diagram with words is `deep: true`.
 export default {
   N01: {
     0: { p: [{ k: "chips", w: ["திறக்கக் கூடாது", "உடைக்கக் கூடாது"], ats: [1, 2], from: 1, until: 3 }, { k: "chips", w: ["உள்ள என்ன இருக்கு?"], at: 3, from: 3 }] },
@@ -24,7 +24,7 @@ export default {
   N03: {
     0: { p: [{ k: "year", y: "1971", sub: "டெரெக் பிரைஸ் · கரகலோஸ்", from: 2 }, { k: "chips", w: ["காமா கதிர்", "எக்ஸ் கதிர்"], ats: ["காமா", "எக்ஸ்"], from: "துண்டுகளை", low: true }] },
     1: { reuse: ["radiograph"], cuts: [2] }, // the film in the hands, then, with "but a problem", the diagram of why a ray picture is flat
-    2: { p: [{ k: "doc", kk: "ஒரு வேலை செய்ய முடிஞ்சது: பல்லை எண்ணறது", rows: [["ஒரு சக்கரத்துக்கு எத்தனை பல்?", 2], ["அது எவ்வளவு வேகமா சுத்தும்", "அது எவ்வளவு"], ["அது வானத்துல எதைக் காட்டுது", 3, "hi"]], from: 1 }] },
+    2: { reuse: ["radiograph"], p: [{ k: "doc", kk: "ஒரு வேலை செய்ய முடிஞ்சது: பல்லை எண்ணறது", rows: [["ஒரு சக்கரத்துக்கு எத்தனை பல்?", 2], ["அது எவ்வளவு வேகமா சுத்தும்", "அது எவ்வளவு"], ["அது வானத்துல எதைக் காட்டுது", 3, "hi"]], from: 1 }] },
     3: { reuse: ["radiograph"], cuts: [1] },
     5: { reuse: ["radiograph"], p: [{ k: "year", y: "1974", sub: "பிரைஸ் தன் முடிவை வெளியிட்டார்", until: 1 }, { k: "term", w: "காலண்டர் கம்ப்யூட்டர்", kk: "அவர் குடுத்த பேர்", at: 2, from: 1 }] },
     6: { p: [{ k: "chips", w: ["அடிப்படை சரி", "சில இடத்துல தப்பு"], ats: [0, "சில இடத்துல"], until: 2 }, { k: "chips", w: ["எந்தச் சக்கரம் எந்த அடுக்குல?"], at: "எந்தச் சக்கரம் எந்த", from: 2 }] },
@@ -52,8 +52,8 @@ export default {
   },
   N07: {
     0: { p: [{ k: "chips", w: ["எப்போ செஞ்சது?"], at: 3, from: 2, until: 4 }, { k: "chips", w: ["கப்பல் மூழ்கினது: கிறிஸ்துவுக்கு முன் 70 – 60"], at: 4, from: 4, until: 6, low: true }, { k: "chips", w: ["எவ்வளவு முன்னாடி?", "ஒரு தலைமுறை", "நூறு வருஷத்துக்கும் மேல"], ats: [7, 8, 9], from: 6 }] },
-    1: { p: [{ k: "year", y: "2024", sub: "கிளாஸ்கோ ஆய்வாளர்கள்", from: 4, until: 5 }, { k: "pair", kk: "முழு வளையத்துல", a: ["354 / 355", "துளை"], b: ["365", "இல்ல"], at: [5, 6], from: 5 }] },
-    2: { p: [{ k: "quote", t: "இது தப்பு", src: "டோனி ஃப்ரீத்", from: 2, until: 4 }, { k: "chips", w: ["விவாதம் நடந்துட்டு இருக்கு"], at: 4, from: 4, low: true }] },
+    1: { p: [{ k: "year", y: "2024", sub: "கிளாஸ்கோ ஆய்வாளர்கள்", from: 4, until: 5 }, { k: "pair", kk: "முழு வளையத்துல", a: ["354 / 355", "துளை"], b: ["365", "இல்ல"], at: [5, 6], from: 5, deep: true }] },
+    2: { p: [{ k: "chips", w: ["டோனி ஃப்ரீத் இதை ஏத்துக்கல", "இது தப்புன்னு சொல்றார்"], ats: ["டோனி", 3], from: 2, until: 4, dim: true, deep: true }] }, // reported speech, so no quotation plate; the diagram comes back for "the debate goes on"
     3: { p: [{ k: "chips", w: ["இது சரியா ஓடிச்சா?"], at: 1, from: 0, until: 2 }, { k: "chips", w: ["முக்கோண வடிவம்", "கையால வெட்டினது"], ats: [2, 3], from: 2, until: 4, low: true }, { k: "year", y: "2025", sub: "ஒரு கணினிச் சோதனை", from: 4, until: 6 },
       { k: "doc", kk: "ரெண்டுல ஒண்ணு", rows: [["இது ஓடவே இல்ல", 7], ["இல்லன்னா அசல் பிழைகள் இதை விடக் குறைவு", "இல்லன்னா", "hi"]], from: 6, until: 8 }, { k: "chips", w: ["வெண்கலத்தோட அளவுகள் மாறியிருக்கலாம்"], at: "வெண்கலத்தோட", from: 8, low: true }] },
     4: { reuse: ["seabed_empty", "d_third"], cuts: [1] },

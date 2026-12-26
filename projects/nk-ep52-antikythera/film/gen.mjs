@@ -19,7 +19,7 @@ import { r, scene, index, buildShots, rng, esc, sfx, FONTS } from "../kit/gen/li
 import { TAGS, CLIPS } from "../script/script.mjs";
 const FACTS = 0; // EP22 counter, unused here
 import { buildFx, cardBg, FULL, K as PAL } from "./fx.mjs"; // graphics layer, chapter card picture, palette
-import { L as LK, WIN, PAPER, SLIP, OURS, sheet, tw, fit } from "./look.mjs";
+import { L as LK, WIN, PAPER, SLIP, OURS, sheet, tw, fit, halves } from "./look.mjs";
 import { TITLE } from "../script/script.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -193,7 +193,9 @@ export function build(cid, opt = {}) {
   let cardCss = "", cardHtml = "", cardJs = "";
   if (hasCard) {
     const no = Number(clip.sec), X0 = 960, W = 840;
-    const tfs = fit(clip.title, 700, W, 96), qfs = Math.min(50, Math.floor(W / (1.1 * tw(clip.stamp))));
+    // a title that would have to shrink under 58 px on one line stands on two
+    const one = fit(clip.title, 700, W, 96), TL = one >= 58 ? [clip.title] : halves(clip.title), tfs = Math.min(...TL.map((x) => fit(x, 700, W, 96))), TH = Math.round(tfs * (TL.length > 1 ? 1.24 : 1.4) * TL.length);
+    const q1 = fit(clip.stamp, 500, W, 46), qfs = q1 >= 40 ? q1 : 42; // a long question wraps onto two lines rather than shrink
     const BG = cardBg(), SH = sheet("k-sh", { x: 120, y: 166, w: 720, upto: no });
     const TY = 300;
     cardCss = `    ${FONTS.serifTa}
@@ -208,16 +210,16 @@ ${BG.css}
     #k-vr { position: absolute; left: 894px; top: 166px; width: 2px; height: 700px; background: ${LK.ink}; opacity: 0.3; transform-origin: 50% 0%; }
     #k-lab { position: absolute; left: ${X0}px; top: ${TY - 76}px; font: 700 38px/1.4 "NK Anek Tamil", sans-serif; letter-spacing: 0.12em; color: ${LK.red}; white-space: nowrap; opacity: 0; }
     #k-lab i { font-variant-numeric: lining-nums; font: 500 32px/1 "NK Anek Tamil", sans-serif; font-style: normal; letter-spacing: 0.02em; color: ${LK.dim}; padding-left: 22px; }
-    #k-t { position: absolute; left: ${X0 - 4}px; top: ${TY}px; font: 700 ${tfs}px/1.4 "NK Anek Tamil", "NK Sans Tamil", sans-serif; color: ${LK.ink}; white-space: nowrap; opacity: 0; }
-    #k-rule { position: absolute; left: ${X0}px; top: ${Math.round(TY + 14 + tfs * 1.4)}px; width: 420px; height: 4px; background: ${LK.red}; transform-origin: 0% 50%; }
-    #k-y { font-variant-numeric: lining-nums; position: absolute; left: ${X0}px; top: ${Math.round(TY + 50 + tfs * 1.4)}px; padding: 0 26px 6px 26px; ${SLIP} font: 600 50px/1.5 "NK Anek Tamil", sans-serif; letter-spacing: 0.03em; color: ${LK.ink}; white-space: nowrap; opacity: 0; }
-    #k-q { position: absolute; left: ${X0}px; top: ${Math.round(TY + 176 + tfs * 1.4)}px; font: 500 ${qfs}px/1.45 "NK Anek Tamil", sans-serif; color: ${LK.ink2}; white-space: nowrap; opacity: 0; }`;
+    #k-t { position: absolute; left: ${X0 - 4}px; top: ${TY}px; font: 700 ${tfs}px/${TL.length > 1 ? 1.24 : 1.4} "NK Anek Tamil", "NK Sans Tamil", sans-serif; color: ${LK.ink}; white-space: nowrap; opacity: 0; }
+    #k-rule { position: absolute; left: ${X0}px; top: ${TY + 14 + TH}px; width: 420px; height: 4px; background: ${LK.red}; transform-origin: 0% 50%; }
+    #k-y { font-variant-numeric: lining-nums; position: absolute; left: ${X0}px; top: ${TY + 50 + TH}px; padding: 0 26px 6px 26px; ${SLIP} font: 600 50px/1.5 "NK Anek Tamil", sans-serif; letter-spacing: 0.03em; color: ${LK.ink}; white-space: nowrap; opacity: 0; }
+    #k-q { position: absolute; left: ${X0}px; top: ${TY + 176 + TH}px; font: 500 ${qfs}px/1.45 "NK Anek Tamil", sans-serif; color: ${LK.ink2}; ${q1 >= 40 ? "white-space: nowrap;" : `width: ${W}px; text-wrap: balance;`} opacity: 0; }`;
     cardHtml = `    <div id="k-card" class="clip" data-start="0" data-duration="${r(CARD + 0.5)}" data-track-index="4" data-layout-allow-overflow>
 ${BG.html}      <div id="k-all">
         <div id="k-shw">${SH.html}</div>
         <div id="k-vr"></div>
         <div id="k-lab">${no <= 4 ? "பார்வை " + no : "பார்வைக்கு அப்பால்"}<i>${no} / ${NCH_}</i></div>
-        <div id="k-t">${esc(clip.title)}</div>
+        <div id="k-t">${TL.map(esc).join("<br>")}</div>
         <div id="k-rule"></div>
         <div id="k-y">${esc(clip.yr)}</div>
         <div id="k-q">${esc(clip.stamp)}</div>

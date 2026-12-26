@@ -36,6 +36,26 @@ Second pass: 26 Dec, after the script was written; the changes it caused are at 
 
 **N08** · Cicero (106–43 BC), the same century as the wreck (O on C). The sphere of Archimedes and the sphere of his friend Posidonius, Sun, Moon and five planets moved by one turn — src 7 (B, translations quoted). "Technically more complex than any known device for at least a millennium afterwards" — src 1, abstract (A). "No earlier machine of the kind has been found" — src 1 and src 3 say nothing of any; general (C). "So fine a machine is unlikely to be a first attempt" — **ours** (tag O), a common view.
 
+## The diagrams (drawn in code, `film/maps.mjs`): what comes from a source and what is only a way of drawing
+
+Every diagram carries the note "விளக்கப் படம் · அளவுக்கு வரைஞ்ச நகல் இல்ல" (N01 line 7 says it aloud). From the sources come only the
+**numbers and the principles**; every layout is ours. The words on a diagram are words of the line that shows it.
+
+| Diagram | From a source | Only a way of drawing |
+| --- | --- | --- |
+| `train`, `model`, the title wheel | that the machine is a train of toothed wheels; triangular teeth | the number, sizes, places and tooth counts of the wheels shown (the title wheel has 127 teeth, its partner 31: no such pair is claimed) |
+| `flat` | a radiograph lays every layer on one film | the three layers, their order, the rays |
+| `g127`, `g254` | 127 as the count Price gave; 127 × 2 = 254; the Moon goes round the sky 254 times in 19 years | the wheel has 127 drawn teeth, but its spokes, size and the orbit sketch are ours |
+| `slices` | a CT scan is a stack of thin sections | 11 slabs, three pulled out; the wheel in them |
+| `sp235`, `sp223` | 235 cells = 235 lunar months = 19 years; 223 cells = 223 lunar months, a little over 18 years; eclipses marked in some cells | the number of turns as drawn, the cell shapes, and **which cells carry a dot (every sixth, a pattern, not the months read on the machine)** |
+| `pin_a`, `pin_b` | a pin on one wheel in a slot of the other, on two axes a little apart: half a turn faster, half slower | proportions, tooth counts, the offset shown (drawn larger than it is) |
+| `games` | a four-year dial with Nemea, Isthmia, Pythia, Olympia | the order of the four names on the screen, the hand, no cells drawn |
+| `rings` | the back-cover text: a cosmos in rings, a little sphere for each planet, a little golden sphere for the Sun | the number, spacing and order of the rings, where each ball stands |
+| `n69` | 69 wheels in the 2021 model, 30 surviving, 39 from reckoning | the rows; which of the 69 little wheels are solid |
+| `holes_q`, `holes` | a part of the ring survives; the question is how many holes the whole ring had; 354 = lunar year, 365 = solar year | the length of the surviving arc and its 81 marks (not the true count of surviving holes), the dashed remainder |
+| `third` | about a third of the machine survives | three equal cells |
+| `alone` | nothing as complex known from before, nor for a thousand years after | the number of empty places on the line |
+
 ## What is not said, and why
 
 - No maker and no place of making: Rhodes, Corinth's colonies, Epirus and the school of Archimedes are all argued (src 8, src 9).

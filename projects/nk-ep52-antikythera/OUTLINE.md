@@ -1,33 +1,34 @@
-# EP51 outline: the Abauntz stone ("How did they make this 14,000-year-old map of the world?")
+# EP52 outline: the Antikythera mechanism ("திறக்க முடியாத இயந்திரம் · ஆன்டிகிதேரா: நாலு பார்வை")
 
-Topic and title given by the user; 15–20 minutes asked; "try some different things, 1 % better than before".
+Asked: "the next one, with a complete change of visual look and style, the pictures stay the same kind, the script 1 % better".
+Topic (Antikythera) and length (short, 8–12 minutes) chosen by the user from four offers.
 
-**The title was changed.** "of the world" is dropped and "map" stands in quotation marks:
-`14,000 வருஷப் பழைய “வரைபடம்”: இதை எப்படி செஞ்சாங்க?` Nobody who studied the stone says it shows the world; whether it is a map
-at all is the excavators' reading and is disputed. The film tests the three words of the title that goes round.
+**Form: four looks.** The object cannot be opened, so the film is ordered by the *means of looking*, not by the story of the find:
+the eye (1900–1902), rays (1971–1974), slices (2005–2008), a model built by reckoning (2021). Each look is asked the same two
+questions: what could be read with it, and what could not. Part 5 is what no look gives. Opening **YOU** (a locked box in your
+hands), closing **OPEN** (where did the other machines go; no question put to the viewer). EP50 was EV / FACT, EP51 OBJ / RET.
 
-**Form: the stone is engraved again.** The question of the title is "how did they make it", so the film makes it: after the find
-(part 1) and the means (part 2: the stone, the tool, the light, the hand) a drawn stone gains its figures one by one in the order
-the excavators worked out from which groove cuts which (part 3). Only then are the lines given names (part 4), and the three
-grades are kept apart: what anybody can see (an animal), what the excavators read (a watercourse, a mountain, ponds), what they
-offer as a guess (paths, caves, tents, a sound). Part 5 hears the doubt, part 6 sets the stone beside older and younger
-candidates, part 7 gives the three verdicts and returns to the stone on the cave floor.
+**What is better than EP51's script (the "1 %"):** half the length for one idea; one question repeated at every stage, so the
+viewer can keep score; the three grades (read on the machine / a researchers' model / disputed) are spoken where they change,
+not collected at the end; the popular phrase "the first computer" is named once as the internet's phrase and not used again;
+the last part gives the open disputes of 2024 and 2025 instead of a summary.
 
-| Clip | Part | Matter | Verdict reached |
+| Clip | Part | Matter | What the look gave |
 | --- | --- | --- | --- |
-| N01 | opening (OBJ: the object by its measures) | the stone in the hand; the claim; the three words; "the drawn stone is our diagram" | |
-| N02 | 1 குகை | the cave, the dig 1976–1996, the red level, what little it held | |
-| N03 | 1 | the date: charcoal under block 3, 11,760 ± 90 BP, 13,660 calibrated; the country then | 14,000: nearly right |
-| N04 | 2 கருவி | the soft rind, the burins, "we cannot confirm", the lamp | |
-| N05 | 2 | the hand: order of strokes, right-handed, widths of groove | |
-| N06 | 3 கோடு | moment 1: ponds, young animals, horse, lower bundle (stone upside down); the stag; the hinds of side B | |
-| N07 | 3 | moment 2: ibex, V horns, the flake scar, six spirals, the long bundle, festoon, mound, ridge | |
-| N08 | 3 | moment 3: the frontal stag, the tracks, the human figure; no wound anywhere; side B scratched over | |
-| N09 | 4 நிலம் | from the cave mouth: the crag, the stream and its two tributaries, the ibex on the rocks | |
-| N10 | 4 | the plain, the ponds; the signs and their many readings; three grades | |
-| N11 | 5 சந்தேகம் | press against paper; Jill Cook; the colours; three tests of our own | map: may be, not certain |
-| N12 | 6 மத்தவை | Pavlov, Mezhyrich (printed upside down), Çatalhöyük | |
-| N13 | 6 | Saint-Bélec (measured fit); the Babylonian tablet (a world, with writing, 2,600 years) | |
-| N14 | 7 உலகம் | three verdicts; the order of engraving is itself not settled; the stone left on the floor; closing RET | world: no |
+| N01 | opening | the locked box; 82 fragments; four looks, one question; "the wheel drawings are our diagrams" | |
+| N02 | 1 கண் · ஒரு சக்கரம் தெரிஞ்சது | the wreck 1900, the lump 1902, a wheel and Greek letters; seventy years of guessing | a few wheels, a few words |
+| N03 | 2 கதிர் · பல்லை எண்ணினா | Price and Karakalos 1971; a flat picture; counting teeth; 127 × 2 = 254; "calendar computer" 1974 | a tooth count: 127 |
+| N04 | 3 அடுக்கு · இயந்திரத்துக்குள்ள எழுத்து | the scanner 2005; 30 wheels, 27 in one fragment; the hidden text; the 235 and 223 dials | 30 wheels, the writing inside |
+| N05 | 3 | the Moon's uneven speed: pin and slot; Nature 2006; the games dial; the back understood, the front lost | |
+| N06 | 4 மாதிரி · இல்லாத சக்கரங்கள் | the cover text, 462 and 442; the 2021 model: 69 wheels, 30 in hand; Wright 2002; "not a replica" | 69 wheels: 30 in hand, 39 by reckoning |
+| N07 | 5 இடைவெளி · எந்தப் பார்வைக்கும் தெரியாதது | four questions: when made; how many holes (354/355 against 365); did it run (2025); where is the rest | four questions |
+| N08 | 5 | Cicero's two spheres; nothing before, nothing for a thousand years after; closing OPEN | |
 
-Length: 101 lines, 2,055 words, about 17.4 minutes of voice.
+Length: 48 lines, 1,047 words, 9 min 14 s of voice; with title, part cards and end card about 10 min 13 s.
+
+**The look: "the dark room".** EP47–EP51 were pages (a ground with the picture set in as a print). Here there is no page: the
+picture fills the screen, the spoken line stands in white at its foot, the evidence mark and the part are small readings in the
+top corners, four thin corner marks frame it like a viewfinder, every graphic is light on dark glass. Verdigris = read on the
+machine; bronze = ours or a model; coral = disputed. The spine is the list of the five lenses on each part card, each filled
+with what it gave. The mechanism's wheels and dials are explained only by 17 diagrams drawn in code; the generated pictures of
+the object carry "மாதிரிப் படம் · உண்மையான பொருளோட புகைப்படம் இல்ல".
