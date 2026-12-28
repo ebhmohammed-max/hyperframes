@@ -79,7 +79,7 @@ const BAR = WIN.y; // kept for the code that places things below the top margin
 // EP51: generated pictures that stand for a NAMED object in a museum (the Pavlov tusk, the Mezhyrich plaque, the Catalhoyuk mural,
 // the Saint-Belec slab, the Babylonian tablet). While one of them shows, the lower bar says that it is a likeness, not a
 // photograph of the object (shots/expand.py promises it). The same line the reproductions of earlier films used for their credit.
-const LIKE = new Set(["lump", "lump_table", "radiograph", "ct_monitor", "inscription", "vitrine", "model_bench", "model_screen"]), LIKE_NOTE = "மாதிரிப் படம் · உண்மையான பொருளோட புகைப்படம் இல்ல"; // EP52: generated pictures that stand for the real fragments, the real radiographs and scans, the real models
+const LIKE = new Set(["lump", "lump_table", "radiograph", "ct_monitor", "inscription", "vitrine", "model_bench", "model_screen", "teeth_macro"]), LIKE_NOTE = "மாதிரிப் படம் · உண்மையான பொருளோட புகைப்படம் இல்ல"; // EP52: generated pictures that stand for the real fragments, the real radiographs and scans, the real models
 const SHIFT = {}; // shot name → px down, for a picture whose heads sit above the upper bar (filled in as the pictures are reviewed)
 // Pictures whose subject sits low, where the captions are: own framing per shot of that picture (first shot, then the closer one).
 // The picture is scaled about the subject and moved up; the bottom edge must stay under the lower bar: o_y + (1080 − o_y)·scale + y ≥ 1080 − BAR + 10.

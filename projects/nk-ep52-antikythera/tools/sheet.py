@@ -23,7 +23,7 @@ TOP = {}
 # blurred side of a head at the right edge: the window ends before it, so that only the hand, the sheet and the desk remain.
 # EP52: the pictures came back 1376 x 768; 003, 005, 007, 009 with black bars left and right (43 to 46 px), which the trim below
 # removes; the picture is then scaled to cover the whole screen. 009 keeps a dark soft edge of 20 px on the left after the trim.
-CROP = {9: (24, 0, 1290, 768)}
+CROP = {9: (24, 0, 1290, 768), 14: (0, 97, 1036, 680)}  # 14: the head of the man at the desk is left out (no face in a generated picture)
 # EP51: numbers of the stills drawn in code (look M in shots/prompts.json): the paper-margin trim below must leave them alone.
 import json as _json
 DRAWN = {x["n"] for x in _json.load(open("shots/prompts.json", encoding="utf8")) if x["look"] == "M"}  # boxes are in the picture AFTER the black-bar trim
