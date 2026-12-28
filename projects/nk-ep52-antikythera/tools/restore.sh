@@ -14,6 +14,7 @@ GD=../../google_drive
 mkdir -p out/raw out/img out/sheets out/renders out/final look narration images/raw
 for z in $GD/EP52_narration_*.zip; do [ -e "$z" ] && unzip -o -q "$z" -d narration/; done
 for z in $GD/EP52_pictures_*.zip;  do [ -e "$z" ] && unzip -o -q "$z" -d images/raw/; done
+for z in shots/EP52_pictures_*.zip; do [ -e "$z" ] && unzip -o -q "$z" -d images/raw/; done   # 011-020: in git, because Drive was full when they were made
 cp images/raw/*.jpg out/raw/ 2>/dev/null || true
 for m in $GD/EP52_clip_*.mp4; do [ -e "$m" ] && { b=$(basename "$m" .mp4); cp "$m" out/renders/${b#EP52_clip_}.mp4; }; done
 # a second render of a clip is on Drive as EP52_clip_<id>_v2.mp4 (the connector cannot replace a file): it takes the place of the first

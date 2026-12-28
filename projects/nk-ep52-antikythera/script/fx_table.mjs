@@ -53,7 +53,7 @@ export default {
   N07: {
     0: { p: [{ k: "chips", w: ["எப்போ செஞ்சது?"], at: 3, from: 2, until: 4 }, { k: "chips", w: ["கப்பல் மூழ்கினது: கிறிஸ்துவுக்கு முன் 70 – 60"], at: 4, from: 4, until: 6, low: true }, { k: "chips", w: ["எவ்வளவு முன்னாடி?", "ஒரு தலைமுறை", "நூறு வருஷத்துக்கும் மேல"], ats: [7, 8, 9], from: 6 }] },
     1: { p: [{ k: "year", y: "2024", sub: "கிளாஸ்கோ ஆய்வாளர்கள்", from: 4, until: 5 }, { k: "pair", kk: "முழு வளையத்துல", a: ["354 / 355", "துளை"], b: ["365", "இல்ல"], at: [5, 6], from: 5, deep: true }] },
-    2: { p: [{ k: "chips", w: ["டோனி ஃப்ரீத் இதை ஏத்துக்கல", "இது தப்புன்னு சொல்றார்"], ats: ["டோனி", 3], from: 2, until: 4, dim: true, deep: true }] }, // reported speech, so no quotation plate; the diagram comes back for "the debate goes on"
+    2: { p: [{ k: "chips", w: ["டோனி ஃப்ரீத் இதை ஏத்துக்கல", "இது தப்புன்னு சொல்றார்"], ats: [2, 3], from: 2, until: 4, dim: true, deep: true }] }, // reported speech, so no quotation plate; the diagram comes back for "the debate goes on"
     3: { p: [{ k: "chips", w: ["இது சரியா ஓடிச்சா?"], at: 1, from: 0, until: 2 }, { k: "chips", w: ["முக்கோண வடிவம்", "கையால வெட்டினது"], ats: [2, 3], from: 2, until: 4, low: true }, { k: "year", y: "2025", sub: "ஒரு கணினிச் சோதனை", from: 4, until: 6 },
       { k: "doc", kk: "ரெண்டுல ஒண்ணு", rows: [["இது ஓடவே இல்ல", 7], ["இல்லன்னா அசல் பிழைகள் இதை விடக் குறைவு", "இல்லன்னா", "hi"]], from: 6, until: 8 }, { k: "chips", w: ["வெண்கலத்தோட அளவுகள் மாறியிருக்கலாம்"], at: "வெண்கலத்தோட", from: 8, low: true }] },
     4: { reuse: ["seabed_empty", "d_third"], cuts: [1] },
