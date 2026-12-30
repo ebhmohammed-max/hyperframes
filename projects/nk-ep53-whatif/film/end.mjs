@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync, symlinkSync, rmSync, readFileSync, existsSync
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { r, scene, index, esc, sfx, FONTS } from "../kit/gen/lib.mjs";
-import { L as LK, PAPER, fork, fit, HEAD, NUMF } from "./look.mjs";
+import { L as LK, PAPER, fork, fit, halves, HEAD, NUMF } from "./look.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const YT = "#e8201f";
@@ -22,7 +22,7 @@ const tSub = r(ASK.t1 - 1.0), tBtn = r(ASK.t0 + 0.9); // the press lands on "sub
 const X0 = 790, SH = fork("e-sh", { x: 130, y: 120, w: 440, h: 840, upto: 99, all: true, dark: true, fs: 42 });
 
 // the three sentences at one size; a sentence too long for one line of 990 px stands on two
-const f0 = 56, LH = Math.round(f0 * 1.36), Y0 = 190, NL = S.slice(0, 3).map((x) => (fit(x.text, 700, 990, 999) >= f0 ? 1 : 2)), TOP = [Y0, Y0 + NL[0] * LH, Y0 + (NL[0] + NL[1]) * LH];
+const f0 = 56, LH = Math.round(f0 * 1.36), Y0 = 290, NL = S.slice(0, 3).map((x) => (fit(x.text, 700, 990, 999) >= f0 ? 1 : 2)), TOP = [Y0, Y0 + NL[0] * LH, Y0 + (NL[0] + NL[1]) * LH];
 const yRule = Y0 + (NL[0] + NL[1] + NL[2]) * LH + 28, yAsk = yRule + 30, yBtn = Math.max(716, yAsk + 150);
 const css = `    ${FONTS.hind}
     ${FONTS.sansTa}
@@ -32,7 +32,7 @@ const css = `    ${FONTS.hind}
     #e-colbg { position: absolute; left: 0; top: 0; width: 700px; height: 1080px; background: ${LK.col}; }
     #e-svg { position: absolute; left: 0; top: 0; width: 700px; height: 1080px; opacity: 0; }${SH.css}
     #e-vr { display: none; }
-    .e-big { position: absolute; left: ${X0}px; padding-left: 54px; font: 700 ${f0}px/1.36 ${HEAD}; color: ${LK.ink}; width: 1010px; text-wrap: balance; opacity: 0; }
+    .e-big { position: absolute; left: ${X0}px; padding-left: 54px; font: 700 ${f0}px/1.36 ${HEAD}; color: ${LK.ink}; white-space: nowrap; opacity: 0; }
     .e-big::before { content: ""; position: absolute; left: 0; top: ${Math.round(LH / 2) - 3}px; width: 30px; height: 6px; background: ${LK.blue}; }
     #e-b0 { top: ${TOP[0]}px; } #e-b1 { top: ${TOP[1]}px; } #e-b2 { top: ${TOP[2]}px; color: ${LK.red}; }
     #e-b2::before { left: 0; top: ${Math.round(LH / 2) - 11}px; width: 22px; height: 22px; background: ${LK.red}; }
@@ -55,9 +55,9 @@ const html = `    <div id="e-page" data-layout-ignore></div>
       <div id="e-colbg"></div>
       <div id="e-svg">${SH.html}</div>
       <div id="e-vr"></div>
-      <div id="e-b0" class="e-big">${esc(S[0].text)}</div>
-      <div id="e-b1" class="e-big">${esc(S[1].text)}</div>
-      <div id="e-b2" class="e-big">${esc(S[2].text)}</div>
+      <div id="e-b0" class="e-big">${NL[0] === 1 ? esc(S[0].text) : halves(S[0].text).map(esc).join("<br>")}</div>
+      <div id="e-b1" class="e-big">${NL[1] === 1 ? esc(S[1].text) : halves(S[1].text).map(esc).join("<br>")}</div>
+      <div id="e-b2" class="e-big">${NL[2] === 1 ? esc(S[2].text) : halves(S[2].text).map(esc).join("<br>")}</div>
       <div id="e-rule"></div>
       <div id="e-l3">${esc(ASK.text)}</div>
       <div id="e-sub">
