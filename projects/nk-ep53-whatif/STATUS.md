@@ -9,7 +9,8 @@ Pictures 011–024 are not generated yet (the limit of ten pictures per turn was
   the prompts are in `shots/prompts.json` (`prompt` of rows 11–24) → `out/raw/011.jpg … 024.jpg`, then `$PY tools/sheet.py 11 24`
   and a look at `out/sheets/` for faces, writing, flags, black bars.
 - Plates: `script/fx_table.mjs` is written for all seven clips. Stills looked at: N01, N02, N03 (`$PY tools/stills.py <clip>`).
-  **N04–N07: stills not looked at yet** (they build; `node film/gen.mjs` reports only the missing pictures).
+  N04, N05: the full plates (lists, pairs, bar charts) looked at, without their pictures. **N06, N07 and the labels over the
+  pictures of N04–N07: stills not looked at yet** (the clips build; `node film/gen.mjs` reports only the missing pictures).
 
 Drive folder `EP53_WhatIf_BritishIndia`: `1T6Qk42K536bvlAGtgGxmOMqrIclXNRTR`
 - `EP53_narration_a.zip` `1_UBmozNNbpI6KMCvLV-yy5Cg1JVjc94p` (N01–N07, END)
