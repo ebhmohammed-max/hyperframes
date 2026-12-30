@@ -1,18 +1,18 @@
 # EP52 publish sheet
 
-**State: the film is made. It is NOT on Drive: the Drive account is full (section 1), and the file is so far only on the work machine. It has not been watched through or listened to by anyone:** read sections 4 and 5 before publishing.
+**State: the film is made and on Drive (30 Dec 2026). It has not been watched through or listened to by anyone:** read sections 4 and 5 before publishing.
 
 ## 1. The film file
 
 | | |
 |---|---|
 | File | `EP52_Antikythera_FULL_1080p.mp4` |
-| Size | 246,438,519 bytes (235 MB) |
-| md5 | `9da236e59f31cbeedb462754a401171c` |
+| Size | 252,028,387 bytes (240 MB) |
+| md5 | `29f277baaaa3e078c580a1ebf1550e6d` (the same on Drive and on the work machine) |
 | Length | 10 min 13 s (613.4 s); you chose "short, 8–12 minutes". The voice alone runs 9 min 14 s |
 | Picture and sound | 1920×1080, 30 fps, H.264; AAC 48 kHz stereo; -14.9 LUFS, peak -3.1 dBFS |
-| Where it is | **Not on Drive.** An upload of a 1.8 MB file to the folder failed with "The user's Drive storage quota has been exceeded", so the 235 MB film cannot go there until space is freed. A draft GitHub release was tried as a holding place and failed too (the work machine cannot reach GitHub's upload host); the empty draft was removed. **The film exists only on the work machine**, where a small page (`node tools/serve.mjs`) lets you watch and download it while the session is open. After a reset it is rebuilt from what is saved (`STATUS.md`): about 25 minutes. Drive folder for later: `EP52_Antikythera`, https://drive.google.com/drive/folders/1Z4NzUA5IEvwO5SLOTEb1jr6hrC8Om7y3 |
-| Order | N01, title card, N02 … N08, end card (10 pieces). In the Drive folder from before the quota ran out: `EP52_clip_N01` … `N04`, `TITLE`, `END`, and a preview of the first 2 min 35 s |
+| Drive | folder `EP52_Antikythera`: https://drive.google.com/drive/folders/1Z4NzUA5IEvwO5SLOTEb1jr6hrC8Om7y3 ; file id `1sGEkpS0PExzXNHCw9CRsjUybGN-nWdrB` (https://drive.google.com/file/d/1sGEkpS0PExzXNHCw9CRsjUybGN-nWdrB/view) |
+| Order | N01, title card, N02 … N08, end card (10 pieces; each is also in the folder as `EP52_clip_<id>.mp4`). `EP52_PREVIEW_first_2min35.mp4` in the folder is an early look at the first three pieces, not the film |
 
 ## 2. Upload settings
 
@@ -55,13 +55,13 @@ Szigety & Arenas, arXiv 2504.00327 (2025, முன்பதிப்பு) · 
 
 ## 4. Before pressing publish: open doubts
 
-1. **The film is not on Drive.** The account's storage is full; nothing more can be uploaded until space is freed. What could go without loss: the `EPnn_clip_*.mp4` files in the folders of the earlier films (each is a piece of the full film beside it) and the older cuts a `_v2` replaced. Pictures 011–020 could not be uploaded either: their zip is in git (`shots/EP52_pictures_b.zip`).
+1. **The film waited two days for room on Drive.** It was finished on 28 Dec, when the account was full; on 30 Dec there was room again and it went up. In between, picture 014 was made again and part 4 rendered again, so the file on Drive is the second join (the first was never uploaded).
 2. **What was read and what was not** (`FACT_SHEET.md`, top). Read in full: the 2021 paper (Scientific Reports). Read as abstract or press release only: the Nature papers of 2006 and 2008, the Glasgow hole count of 2024, the 2025 preprint. **No primary source read** for the story of the wreck and the find (N02), for Price and Karakalos (N03), for the scanner's weight ("several tonnes") and its "tenth of a millimetre" (N04): these are the common account of several secondary pages.
 3. **Three things are given as disputed, not as fact** (coral mark on screen): when the machine was made; whether the calendar ring had 354 or 355 holes and not 365 (Glasgow, 2024; Tony Freeth does not accept it, and the film says so in reported speech, not as a quotation); whether the machine could run with teeth as uneven as measured (a 2025 preprint, not peer reviewed; the film says "a computer test said").
 4. **The 69 wheels** are the 2021 model's, not the object's: 30 survive. The film says so and shows the authors' own caution ("we cannot claim that our model is a replica of the original"), set in Tamil in quotation marks: it is a translation of their sentence, shortened.
 5. **The 17 diagrams are ours** (`FACT_SHEET.md`, "The diagrams"): only numbers and principles come from the sources. In particular the dots on the 223 dial stand at every sixth cell as a pattern, not at the months read on the machine; the arc of the calendar ring has 81 marks, not the true count of surviving holes; the ring order of the cosmos display is not drawn after the paper. Every diagram says "விளக்கப் படம் · அளவுக்கு வரைஞ்ச நகல் இல்ல", and N01 says it aloud.
 6. **Pictures.** All 20 photographic pictures are generated likenesses; none is a photograph of the mechanism, the wreck, the museum or any person. No face. The pictures of the mechanism and its study (002, 006, 007, 009, 010, 013, 014, 015, 017) carry the note "மாதிரிப் படம் · உண்மையான பொருளோட புகைப்படம் இல்ல" at the top of the screen.
-   - **014 (the model on a screen, N06) came back with an old tube monitor**, which does not fit a study of 2021, and with the side of a man's head, which is cut away (`tools/sheet.py`, `CROP`). It is shown at the start and the end of part 4 and not under the year 2021. A new picture would be better; the picture tool's limit for this turn was used up.
+   - 014 (the model on a screen, N06) was generated twice: the first came back with an old tube monitor and the side of a man's head; the second (30 Dec) shows a present-day monitor and only a hand, and is the one in the film. The wheels on the screen are an imagined rendering, **not the 2021 model**: the likeness note stands over it.
    - 007 (a hand holding a radiograph) stands five times in part 2; the wheels on it are clean modern-looking gears, not the real plates of 1971.
    - 009 (a slice on a monitor) is a cut window; 010 and 019 carry marks that are not a real text.
    - 012 is not a photograph of the stadium at Olympia; 016 is not the coins of the wreck (two of them show a head); 018 is not the wreck site.
@@ -70,7 +70,7 @@ Szigety & Arenas, arXiv 2504.00327 (2025, முன்பதிப்பு) · 
 
 ## 5. What was checked and what was not
 
-- **Checked:** every generated picture was looked at before it went into a render; stills of every graphic of every clip before its render; 16 frames of each rendered clip; 20 frames of the joined film; the loudness of the joined film.
-- **Mended on the way:** N07 was rendered twice (two seconds of empty dark screen before a slip; the second cut is in the film; the first was never uploaded). A caption-height check counted one caption wrongly.
+- **Checked:** every generated picture was looked at before it went into a render; stills of every graphic of every clip before its render; 16 frames of each rendered clip; 20 frames of the joined film; the loudness of the joined film. Size and md5 of the file on Drive equal the file on the work machine.
+- **Mended on the way:** N07 was rendered twice (two seconds of empty dark screen before a slip) and N06 twice (picture 014 made again); in both cases the second cut is in the film and the first was never uploaded. A caption-height check counted one caption wrongly.
 - **Not checked:** nobody has listened to the narration (the sound of names such as ஆன்டிகிதேரா, ஹிப்பார்க்கஸ், கரகலோஸ், பொசிடோனியஸ், ஃப்ரீத், இஸ்த்மியா and of the numbers 127, 254, 235, 223, 462, 442, 289, 354, 355, 365 is unheard), and nobody has watched the film through at normal speed.
 - **Before publishing:** watch the film once at normal speed with sound; go through `../YOUTUBE_POLICY.md`, section 14.
