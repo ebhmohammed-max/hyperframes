@@ -1,3 +1,5 @@
+// EP53 (the fork board, film/look.mjs): a full plate takes the whole board (cream, figures in ink); a label over the picture is a cream card with a hard shadow;
+// vermilion = on record and the figure a plate is about, cobalt = ours. Year label top LEFT of the picture, chips inside the picture (1500 px).
 // EP52 (the dark room, film/look.mjs): light on dark glass; verdigris = read on the machine and the figure a plate is about, bronze = ours.
 // (EP49, the key ring, film/look.mjs.) The kinds route and nail (EP48) and thermo, peak, veil (EP47) are kept but not used.
 // (The comment below is EP47's description of the grammar; in this film: leather tag = a text of the time, verdigris = ours, brass = the key.)
@@ -39,27 +41,27 @@ export const FULL = () => false; // no graphic of this film takes the pictures a
 const DIMS = new Set(["doc", "page", "quote", "pair", "term", "dots", "cols", "thermo", "peak", "veil", "route", "nail"]), TRACK = { year: 3, chips: 5 };
 
 export function buildFx({ cid, win, lead, D }) {
-  const SER = `"NK Tiro Tamil", "NK Serif Tamil", serif`, SAN = `"NK Anek Tamil", "NK Sans Tamil", sans-serif`, NUM = `"NK Anek Tamil", "NK Sans Tamil", sans-serif` /* EP48: the Cormorant figures are old-style (1 reads as I); the table sets every figure in the sans */;
-  let css = `    ${FONTS.sansTa}\n    ${FONTS.serifTa}\n    ${FONTS.corm}\n    ${FONTS.anek}\n    ${FONTS.tiro}
+  const SER = `"NK Tiro Tamil", "NK Serif Tamil", serif`, SAN = `"NK Hind Madurai", "NK Sans Tamil", sans-serif`, NUM = `"NK Oswald", "NK Hind Madurai", sans-serif` /* EP48: the Cormorant figures are old-style (1 reads as I); the table sets every figure in the sans */;
+  let css = `    ${FONTS.hind}\n    ${FONTS.sansTa}\n    ${FONTS.oswald}\n    ${FONTS.corm}
     .fxb { position: absolute; inset: 0; font-variant-numeric: lining-nums; }
-    .fx-dim { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: rgba(6,8,11,0.84); opacity: 0; } /* EP52: a full plate darkens the whole picture, which stays as a ghost */
+    .fx-dim { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: rgba(242,234,216,0.97); opacity: 0; } /* EP52: a full plate darkens the whole picture, which stays as a ghost */
     .fx-doc { position: absolute; left: 180px; top: 164px; width: 1560px; }
-    .fx-glz { padding: 6px 20px 10px 44px; border-left: 8px solid ${L.blue}; }
-    .fx-k { font: 600 31px/1.5 ${SAN}; letter-spacing: 0.05em; color: ${L.blue}; white-space: nowrap; opacity: 0; }
+    .fx-glz { padding: 6px 20px 10px 44px; border-left: 12px solid ${L.blue}; }
+    .fx-k { font: 700 31px/1.5 ${SAN}; letter-spacing: 0.04em; color: ${L.blue}; white-space: nowrap; opacity: 0; }
     .fx-rule { margin: 8px 0 18px 0; width: 300px; height: 3px; background: ${L.blue}; transform-origin: 0% 50%; }
-    .fx-row { font: 600 45px/1.52 ${SAN}; color: ${L.ink}; white-space: nowrap; opacity: 0; }
+    .fx-row { font: 700 45px/1.52 ${SAN}; color: ${L.ink}; white-space: nowrap; opacity: 0; }
     .fx-row.hi { color: ${L.red}; } .fx-row.red { color: ${L.red}; } .fx-row.dim { color: ${L.dim}; font-weight: 500; }
     .fx-foot { margin-top: 18px; font: 500 25px/1.5 ${SAN}; color: ${L.dim}; white-space: nowrap; opacity: 0; }
     .fx-q { position: absolute; left: 0; top: 122px; width: 1920px; height: 700px; display: flex; justify-content: center; align-items: center; }
     .fx-qtab { position: relative; max-width: 1380px; padding: 30px 60px 26px 96px; }
     .fx-qm { position: absolute; left: 6px; top: 0px; font: 600 190px/1 "NK Cormorant", serif; color: ${L.red}; opacity: 0; }
-    .fx-qt { display: block; font: 600 52px/1.55 ${SAN}; color: ${L.ink}; text-wrap: balance; opacity: 0; }
+    .fx-qt { display: block; font: 700 52px/1.5 ${SAN}; color: ${L.ink}; text-wrap: balance; opacity: 0; }
     .fx-qs { margin-top: 22px; padding-top: 14px; border-top: 2px solid ${L.faint}; font: 600 30px/1.5 ${SAN}; color: ${L.blue}; white-space: nowrap; opacity: 0; }
     .fx-pair { position: absolute; left: 260px; top: 210px; width: 1400px; height: 500px; }
     .fx-pk { position: absolute; left: 0; top: 0; width: 1400px; text-align: center; font: 600 30px/1.5 ${SAN}; letter-spacing: 0.05em; color: ${L.blue}; white-space: nowrap; opacity: 0; }
     .fx-pa, .fx-pb { position: absolute; top: 84px; width: 640px; text-align: center; padding: 18px 0 26px 0; opacity: 0; }
     .fx-pa { left: 0; } .fx-pb { left: 760px; }
-    .fx-pn { font: 600 150px/1.3 ${NUM}; font-variant-numeric: lining-nums; white-space: nowrap; }
+    .fx-pn { font: 600 190px/1.2 ${NUM}; font-variant-numeric: lining-nums; white-space: nowrap; }
     .fx-pa .fx-pn { color: ${L.ink}; } .fx-pb .fx-pn { color: ${L.red}; }
     .fx-pl { margin-top: 12px; font: 600 36px/1.5 ${SAN}; white-space: nowrap; color: ${L.ink2}; }
     .fx-pv { position: absolute; left: 699px; top: 130px; width: 2px; height: 240px; background: ${L.ink}; transform-origin: 50% 0%; }
@@ -72,15 +74,16 @@ export function buildFx({ cid, win, lead, D }) {
     .fx-tw { display: inline-block; padding: 0 12px 10px 12px; font: 700 94px/1.45 ${SAN}; color: ${L.ink}; white-space: nowrap; }
     .fx-tr { margin: 6px auto 20px auto; width: 260px; height: 4px; background: ${L.red}; transform-origin: 50% 50%; }
     .fx-tm { font: 600 46px/1.5 ${SAN}; color: ${L.blue}; white-space: nowrap; opacity: 0; }
-    .fx-yr { position: absolute; right: 96px; top: 122px; text-align: right; padding: 2px 30px 12px 30px; ${SLIP} opacity: 0; }
-    .fx-yn { font: 600 112px/1.32 ${NUM}; letter-spacing: 0.01em; color: ${L.ink}; white-space: nowrap; }
+    .fx-yr { position: absolute; left: 40px; top: 36px; text-align: left; padding: 0 30px 10px 30px; ${SLIP} opacity: 0; }
+    .fx-yn { font: 600 104px/1.3 ${NUM}; letter-spacing: 0.01em; color: ${L.ink}; white-space: nowrap; }
     .fx-ye { font: 700 52px/1 ${SAN}; letter-spacing: 0; color: ${L.ink2}; padding-right: 20px; }
-    .fx-yb { margin: 0 0 0 auto; width: 100%; height: 3px; background: ${L.red}; transform-origin: 100% 50%; }
-    .fx-ys { margin-top: 8px; font: 600 33px/1.4 ${SAN}; color: ${L.ink2}; white-space: nowrap; }
-    .fx-chs { position: absolute; left: 130px; top: 300px; width: 1660px; text-align: center; }
-    .fx-chs.low { top: 728px; left: 104px; text-align: left; } /* EP51: low = small slips in a row under the drawn stone (or under the subject of a picture), left of the still's note */
+    .fx-yb { margin: 0; width: 100%; height: 6px; background: ${L.red}; transform-origin: 0% 50%; }
+    .fx-ys { margin-top: 8px; font: 700 31px/1.4 ${SAN}; color: ${L.ink2}; white-space: nowrap; }
+    .fx-chs { position: absolute; left: 30px; top: 250px; width: 1440px; text-align: center; }
+    .fx-chs.wide { left: 130px; top: 300px; width: 1660px; }
+    .fx-chs.low { top: 606px; left: 30px; text-align: left; } /* EP51: low = small slips in a row under the drawn stone (or under the subject of a picture), left of the still's note */
     .fx-chs.low .fx-ch { font-size: 40px; margin: 4px 7px; padding: 3px 22px 6px 22px; }
-    .fx-ch { display: inline-block; margin: 8px 16px; padding: 6px 36px 10px 36px; ${SLIP} font: 600 56px/1.42 ${SAN}; color: ${L.ink}; white-space: normal; max-width: 1540px; opacity: 0; }
+    .fx-ch { display: inline-block; margin: 8px 16px; padding: 6px 36px 10px 36px; ${SLIP} font: 700 52px/1.42 ${SAN}; color: ${L.ink}; white-space: normal; max-width: 1320px; opacity: 0; }
     .fx-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; }
     .fx-hl { background-image: linear-gradient(transparent 52%, rgba(240,115,63,0.3) 52%, rgba(240,115,63,0.3) 94%, transparent 94%); background-repeat: no-repeat; background-size: 0% 100%; padding: 0 4px; }
     .fx-dots { position: absolute; left: 130px; top: 150px; width: 1660px; height: 680px; }
@@ -129,7 +132,7 @@ export function buildFx({ cid, win, lead, D }) {
 
   const stills = []; // [film time, label]: one moment per plate at its fullest, for tools/stills.py
   const bl = (t) => [...t.replace(/[\u0BBE-\u0BCD\u0BD7]/g, "")].length; // letters that take width: Tamil vowel signs and the pulli ride on their consonant
-  const TXT = (x, y, t, size, fill, o = {}) => `<text x="${x}" y="${y}" text-anchor="${o.a || "start"}" font-family="${o.serif ? "NK Tiro Tamil, NK Serif Tamil, serif" : "NK Anek Tamil, NK Sans Tamil, sans-serif"}" font-weight="${o.w || 600}" font-size="${size}" fill="${fill}"${o.id ? ` id="${o.id}"` : ""}${o.op != null ? ` opacity="${o.op}"` : ""}>${esc(t)}</text>`;
+  const TXT = (x, y, t, size, fill, o = {}) => `<text x="${x}" y="${y}" text-anchor="${o.a || "start"}" font-family="${o.serif ? "NK Hind Madurai, NK Sans Tamil, sans-serif" : "NK Hind Madurai, NK Sans Tamil, sans-serif"}" font-weight="${o.w || 600}" font-size="${size}" fill="${fill}"${o.id ? ` id="${o.id}"` : ""}${o.op != null ? ` opacity="${o.op}"` : ""}>${esc(t)}</text>`;
   const TICK = (c, d) => `<svg width="38" height="38" viewBox="0 0 38 38"><path d="${d}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
   for (let wi = 0; wi < win.length; wi++) {
@@ -175,7 +178,7 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
         blk(id, a0, a1, `      <div id="${id}-q" class="fx-q"><div id="${id}-b" class="fx-qtab"><div id="${id}-m" class="fx-qm">“</div><div id="${id}-t" class="fx-qt" style="font-size: ${fs}px">${esc(p.t)}</div><div id="${id}-s" class="fx-qs">${esc(p.src)}</div></div></div>`, 2);
         js += fin(`#${id}-b`, a0 + 0.05, "y: 40, rotation: -1.2|y: 0, rotation: 0", 0.5) + fin(`#${id}-m`, a0 + 0.3, "", 0.3) + fin(`#${id}-t`, a0 + 0.4, "", 0.6) + fin(`#${id}-s`, a0 + 1.1) + fout(`#${id}-q`, a1);
       } else if (kind === "pair") {
-        const pn = Math.max(tw(p.a[0], true), tw(p.b[0], true)), pf = Math.min(150, Math.floor(600 / pn)); // both the same size, each inside its 640 px half
+        const pn = Math.max(tw(p.a[0], true), tw(p.b[0], true)), pf = Math.min(190, Math.floor(640 / pn)); // both the same size, each inside its 640 px half
         const lf = (t) => { const f_ = Math.min(36, Math.floor(620 / tw(t))); if (f_ < 27) throw new Error(`${cid} line ${w.q}: pair label too long: ${t}`); return f_; };
         const ta = at(p.at[0]), tb = Math.max(ta + 0.5, at(p.at[1]));
         blk(id, a0, a1, `      <div id="${id}-p" class="fx-pair">${p.kk ? `<div id="${id}-k" class="fx-pk">${esc(p.kk)}</div>` : ""}
@@ -192,9 +195,9 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
         snd("whoosh-short", tw_, 0.07);
       } else if (kind === "year") {
         blk(id, a0, a1, `      <div id="${id}-y" class="fx-yr"><div class="fx-yn">${/^(கி\.மு\.|கி\.பி\.) /.test(p.y) ? `<span class="fx-ye">${p.y.slice(0, 6)}</span>${esc(p.y.slice(7))}` : esc(p.y)}</div><div id="${id}-b" class="fx-yb"></div>${p.sub ? `<div class="fx-ys">${esc(p.sub)}</div>` : ""}</div>`, 3);
-        js += `      tl.fromTo("#${id}-y", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, ${r(a0 + 0.05)});
+        js += `      tl.fromTo("#${id}-y", { opacity: 0, x: -90 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, ${r(a0 + 0.05)});
       tl.fromTo("#${id}-b", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, ${r(a0 + 0.2)});
-      tl.to("#${id}-y", { opacity: 0, x: 40, duration: 0.3, ease: "power2.in" }, ${r(a1 - 0.32)});\n`;
+      tl.to("#${id}-y", { opacity: 0, x: -40, duration: 0.3, ease: "power2.in" }, ${r(a1 - 0.32)});\n`;
         snd("impact-bass-2", a0 + 0.05, 0.1);
       } else if (kind === "chips") {
         const tc = at(p.at), step = p.step || 0.6, TC0 = p.w.map((_, k) => p.ats ? at(p.ats[k], 0.3 + k * 0.3) : tc + k * step);
@@ -205,13 +208,13 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
         const VW = { "\u0BBE": 0.5, "\u0BC6": 0.7, "\u0BC7": 0.7, "\u0BC8": 0.7, "\u0BCA": 1.2, "\u0BCB": 1.2, "\u0BCC": 1.5 };
         const CU = (t) => [...t].reduce((a, c) => a + (c === " " ? 0.45 : VW[c] ?? (/\p{M}/u.test(c) ? 0 : 1)), 0), CW = [], TC_ = [];
         p.w.forEach((t, k) => {
-          const wide = WREAL.chip?.[t] != null ? WREAL.chip[t] > 1462 : CU(t) > 22.5; // 1,462 px: the text room of a chip that may be 1,540 px wide
+          const wide = WREAL.chip?.[t] != null ? WREAL.chip[t] > 1240 : CU(t) > (p.low ? 26 : 19); // 1,462 px: the text room of a chip that may be 1,540 px wide
           if (!wide || !t.includes(" ")) { CW.push(t); TC_.push(TC0[k]); return; }
           const ws = t.split(" "); let best = 1, bd = 1e9;
           for (let i = 1; i < ws.length; i++) { const d = Math.abs(CU(ws.slice(0, i).join(" ")) - CU(ws.slice(i).join(" "))); if (d < bd) { bd = d; best = i; } }
           CW.push(ws.slice(0, best).join(" "), ws.slice(best).join(" ")); TC_.push(TC0[k], TC0[k] + 0.25);
         });
-        blk(id, a0, a1, `      <div id="${id}-c" class="fx-chs${p.low ? " low" : ""}">${CW.map((t, k) => `<span id="${id}-c${k}" class="fx-ch" style="transform: rotate(${k % 2 ? 1.5 : -1.5}deg)">${esc(t)}</span>`).join("")}</div>`, 5);
+        blk(id, a0, a1, `      <div id="${id}-c" class="fx-chs${p.low ? " low" : ""}${p.dim ? " wide" : ""}">${CW.map((t, k) => `<span id="${id}-c${k}" class="fx-ch" style="transform: rotate(${k % 2 ? 1.5 : -1.5}deg)">${esc(t)}</span>`).join("")}</div>`, 5);
         CW.forEach((_, k) => { js += `      tl.fromTo("#${id}-c${k}", { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.25, ease: "power3.out" }, ${r(TC_[k])});\n`; snd("key-press", TC_[k], 0.2); });
         js += fout(`#${id}-c`, a1);
       } else if (kind === "dots") { // two counts at one scale: one dot = p.unit things. The second count floods in as a field of dots.
@@ -238,8 +241,8 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
         if (p.kk) { s_ += TXT(960, 196, p.kk, 40, K.ink, { a: "middle", id: `${id}-k`, op: 0 }); j_ += fin(`#${id}-k`, at(p.kat ?? null, 0.3), "", 0.4); }
         p.c.forEach(([yr, fig, val, i, iv], k) => {
           const cx = r(X0 + k * GAP), h = r((val / mxv) * HMAX), t = at(i, 0.4 + k * 0.3), tv = iv != null ? Math.max(t + 0.45, at(iv)) : t + 0.45;
-          s_ += `<rect id="${id}-b${k}" x="${r(cx - CW / 2)}" y="${r(BASE - h)}" width="${CW}" height="${h}" fill="${k === N_ - 1 ? K.red : K.mint}" opacity="0.92"/>` +
-            TXT(cx, r(BASE - h - 22), fig, 76, K.ink, { a: "middle", id: `${id}-v${k}`, op: 0 }).replace('NK Anek Tamil, NK Sans Tamil', 'NK Cormorant, NK Anek Tamil') + TXT(cx, BASE + 58, yr, 50, K.mint, { a: "middle", id: `${id}-y${k}`, op: 0 }).replace('NK Anek Tamil, NK Sans Tamil', 'NK Cormorant, NK Anek Tamil');
+          s_ += `<rect id="${id}-b${k}" x="${r(cx - CW / 2)}" y="${r(BASE - h)}" width="${CW}" height="${h}" fill="${(p.hi ?? N_ - 1) === k ? K.red : K.ink}" opacity="1"/>` +
+            TXT(cx, r(BASE - h - 22), fig, 76, K.ink, { a: "middle", id: `${id}-v${k}`, op: 0 }).replace('NK Hind Madurai, NK Sans Tamil', 'NK Oswald, NK Hind Madurai') + TXT(cx, BASE + 58, yr, 50, K.mint, { a: "middle", id: `${id}-y${k}`, op: 0 }).replace('NK Hind Madurai, NK Sans Tamil', 'NK Oswald, NK Hind Madurai');
           j_ += `      tl.fromTo("#${id}-b${k}", { scaleY: 0, svgOrigin: "${cx} ${BASE}" }, { scaleY: 1, duration: 0.7, ease: "power3.out" }, ${r(t)});\n` + fin(`#${id}-y${k}`, t, "", 0.3) + fin(`#${id}-v${k}`, tv, "", 0.35);
           snd("click-soft", t, 0.16);
         });
@@ -285,7 +288,7 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
         const fy = yv(p.freeze ?? 32), S0 = (Y1 + 34 - yv(Number(p.w[0][1]))) / H;
         let lab = "", jl = "";
         p.w.forEach(([day, val], k) => { const y = yv(Number(val)), last = k === p.w.length - 1;
-          lab += `<g id="${id}-l${k}" opacity="0"><line x1="${X + 26}" y1="${y.toFixed(1)}" x2="${X + 130}" y2="${y.toFixed(1)}" stroke="${last ? L.red : L.ink}" stroke-width="3"/>${TXT(X + 150, y + 22, val, 84, last ? L.red : L.ink, { w: 600 }).replace('NK Anek Tamil, NK Sans Tamil', 'NK Cormorant, NK Anek Tamil')}${TXT(X + 270, y + 16, day, 46, L.ink2, {})}</g>`;
+          lab += `<g id="${id}-l${k}" opacity="0"><line x1="${X + 26}" y1="${y.toFixed(1)}" x2="${X + 130}" y2="${y.toFixed(1)}" stroke="${last ? L.red : L.ink}" stroke-width="3"/>${TXT(X + 150, y + 22, val, 84, last ? L.red : L.ink, { w: 600 }).replace('NK Hind Madurai, NK Sans Tamil', 'NK Oswald, NK Hind Madurai')}${TXT(X + 270, y + 16, day, 46, L.ink2, {})}</g>`;
           jl += fin(`#${id}-l${k}`, T[k] + (k ? 0.5 : 0.1), "x: -16|x: 0", 0.35) + (k ? `      tl.to("#${id}-c", { scaleY: ${r((Y1 + 34 - y) / H)}, duration: 0.6, ease: "power2.inOut" }, ${r(T[k])});\n` : ""); snd("click-soft", T[k] + (k ? 0.5 : 0.1), 0.14); });
         // the freezing point: a blue line with a small ice crystal, no word (the word is not in the line). The line stops at the tube: carried on to the right it struck through a reading one degree away (33 against 32)
         const cx = X - 250, star = [0, 60, 120].map((a_) => `<line x1="${(cx - 22 * Math.cos((a_ * Math.PI) / 180)).toFixed(1)}" y1="${(fy - 22 * Math.sin((a_ * Math.PI) / 180)).toFixed(1)}" x2="${(cx + 22 * Math.cos((a_ * Math.PI) / 180)).toFixed(1)}" y2="${(fy + 22 * Math.sin((a_ * Math.PI) / 180)).toFixed(1)}" stroke="${L.blue}" stroke-width="4" stroke-linecap="round"/>`).join("");
@@ -301,7 +304,7 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
         const low = `M${CX - HW} ${BY}L${(CX - hw1).toFixed(1)} ${y1.toFixed(1)}Q${CX - hw1 * 0.5} ${(y1 + dip * 0.5).toFixed(1)} ${CX} ${(y1 + dip).toFixed(1)}Q${CX + hw1 * 0.5} ${(y1 + dip * 0.5).toFixed(1)} ${(CX + hw1).toFixed(1)} ${y1.toFixed(1)}L${CX + HW} ${BY}Z`;
         const top = `M${(CX - hw1).toFixed(1)} ${y1.toFixed(1)}L${CX - 14} ${(y0 + 6).toFixed(1)}Q${CX} ${(y0 - 8).toFixed(1)} ${CX + 14} ${(y0 + 6).toFixed(1)}L${(CX + hw1).toFixed(1)} ${y1.toFixed(1)}Q${CX + hw1 * 0.5} ${(y1 + dip * 0.5).toFixed(1)} ${CX} ${(y1 + dip).toFixed(1)}Q${CX - hw1 * 0.5} ${(y1 + dip * 0.5).toFixed(1)} ${(CX - hw1).toFixed(1)} ${y1.toFixed(1)}Z`;
         const dimL = (x, ya, col) => `<line x1="${x}" y1="${ya.toFixed(1)}" x2="${x}" y2="${BY}" stroke="${col}" stroke-width="3.5"/><line x1="${x - 16}" y1="${ya.toFixed(1)}" x2="${x + 16}" y2="${ya.toFixed(1)}" stroke="${col}" stroke-width="3.5"/><line x1="${x - 16}" y1="${BY}" x2="${x + 16}" y2="${BY}" stroke="${col}" stroke-width="3.5"/>`;
-        const NF = (t) => t.replace('NK Anek Tamil, NK Sans Tamil', 'NK Cormorant, NK Anek Tamil');
+        const NF = (t) => t.replace('NK Hind Madurai, NK Sans Tamil', 'NK Oswald, NK Hind Madurai');
         blk(id, a0, a1, `      <svg id="${id}-s" class="fx-svg" viewBox="0 0 1920 1080">
         <line x1="150" y1="${BY}" x2="1770" y2="${BY}" stroke="${L.blue}" stroke-width="4"/>
         <path d="${low}" fill="${L.ink2}"/><path id="${id}-t0" d="${top}" fill="${L.ink2}"/><path id="${id}-t1" d="${top}" fill="rgba(240,115,63,0.14)" stroke="${L.red}" stroke-width="3.5" stroke-dasharray="12 9" opacity="0"/>
@@ -374,12 +377,12 @@ ${p.rows.map(([t, , m = ""], k) => `        <div id="${id}-w${k}" class="fx-pgr"
     // EP48 (20 Dec 2026): a plate on the LAST line left 0.7 s before the clip end and took the darkening with it, so the picture came
     // up bright for a moment before the table covered it (seen at the end of N01). Such a darkening now stays to the end of the clip.
     const last = b > D - 1.3; if (last) b = D - 0.02;
-    dim += `    <div id="xd${k}" class="fxb clip" data-start="${r(a)}" data-duration="${r(b - a)}" data-track-index="0" data-layout-allow-overflow><div id="xd${k}-i" class="fx-dim"${deep ? ' style="background: rgb(6,8,11)"' : ""}></div></div>\n`;
+    dim += `    <div id="xd${k}" class="fxb clip" data-start="${r(a)}" data-duration="${r(b - a)}" data-track-index="0" data-layout-allow-overflow><div id="xd${k}-i" class="fx-dim"${deep ? ' style="background: rgb(242,234,216)"' : ""}></div></div>\n`;
     js += `      tl.fromTo("#xd${k}-i", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, ${r(a)});\n` + (last ? "" : `      tl.to("#xd${k}-i", { opacity: 0, duration: 0.35, ease: "power2.in" }, ${r(b - 0.36)});\n`);
   });
   html = dim + html;
   if (!html) html = `    <div id="x0" class="fxb clip" data-start="0" data-duration="0.1" data-track-index="1"></div>\n`;
-  return { css, html, js, audio, stills };
+  return { css, html, js, audio, stills, runs };
 }
 
 /** Part card background: the blank page. */

@@ -1,33 +1,40 @@
-// EP52: the look of the film, "the dark room" (the user: "complete visual and style change … but picture stays the same").
-// EP47 to EP51 were PAGES: a ground of paper or felt, the picture set into it as a print with margins, the words in the margin.
-// This film has no page at all:
-//   · THE PICTURE FILLS THE SCREEN, edge to edge. The words stand ON it: the spoken line in white over a soft shadow at the foot,
-//     the evidence mark and the part as two small readings at the head. Four thin corner marks frame the view, as in a finder.
-//   · every graphic is light on dark glass, with round corners (the films before it had paper slips with square corners);
-//   · two colours carry meaning. VERDIGRIS (the green of the corroded bronze) = what was read on the machine itself and the
-//     thing a plate is about. BRONZE = what is ours or a model: a reckoning, a reconstruction, a drawn diagram.
-//   · headings are set in a heavy sans, not in the serif of the five films before.
-//   · the spine of the film is THE FIVE LENSES (lenses(), below): eye, rays, slices, model, gaps. A lens that the film has looked
-//     through is filled and says in three words what it gave; the lens of the part that begins is ringed in verdigris.
-//   · between two parts the screen goes to the dark of the room.
-// What is NOT new: the engine (film/gen.mjs, film/fx.mjs), the place of the captions and of the plates, and the pictures
-// themselves, which keep the series style (realistic documentary stills).
+// EP53: the look of the film, "the fork board" (the user: "complete visual and style change … but picture stays the same").
+// EP47 to EP51 were PAGES (a paper ground, the picture set in as a print with margins all round). EP52 was THE DARK ROOM (the
+// picture edge to edge, white words on it, dark glass). This film is neither:
+//   · THE SCREEN IS DIVIDED IN THREE FLAT FIELDS, like a printed poster. The PICTURE stands top left, whole (16:9, 1500 × 844),
+//     touching the top and the left edge. Under it a CREAM BAND carries the spoken words in dark ink, flush left, and over them
+//     the grade of the sentence as a coloured mark and a word. At the right an INDIGO COLUMN carries the spine of the film.
+//   · the spine is THE FORK (fork(), below): one road comes up and splits. The solid red branch is what happened. The dashed
+//     branch is what did not: on it stand the three comparisons (inside, outside, before) and, at its end, the account.
+//     A part that is done is filled; the part that runs is ringed in marigold.
+//   · a full graphic takes the whole board: the fields give way to cream, the figures stand in ink (no glass, no glow).
+//   · labels over the picture are cream cards with a hard offset shadow and square corners.
+//   · colours carry meaning: VERMILION = on record, what happened; MARIGOLD = an estimate or a study, by name;
+//     COBALT = ours (a reading, the method); a hatched empty box = what no comparison can say.
+//   · type: Hind Madurai (medium for the spoken line, bold for headings), figures in Oswald. No serif, no Anek.
+// What is NOT new: the engine (film/gen.mjs, film/fx.mjs) and the pictures, which keep the series style (realistic documentary stills).
 import { CLIPS } from "../script/script.mjs";
 
 export const L = {
-  paper: "#0a0e12", paper2: "#131a20", paperHi: "#f4f1e8", ink: "#f2efe6", ink2: "#cdc9be", dim: "rgba(242,239,230,0.7)", faint: "rgba(242,239,230,0.26)",
-  red: "#5bd6bb", blue: "#eaae56", blueHi: "#f5c67c", wash: "rgba(234,174,86,0.18)", ochre: "#eaae56", coral: "#ff8566",
+  paper: "#f2ead8", paper2: "#e6dcc3", paperHi: "#141a33", ink: "#141a33", ink2: "#3a4162", dim: "rgba(20,26,51,0.64)", faint: "rgba(20,26,51,0.2)",
+  red: "#dd4326", blue: "#2a55c9", blueHi: "#1d3f9e", wash: "rgba(42,85,201,0.12)", ochre: "#a36c00", coral: "#dd4326",
+  col: "#16224f", cream: "#f2ead8", gold: "#f0a81e",
 };
-/** the plate zone (the place of the plates is that of the films before; the picture itself fills the screen) */
-export const WIN = { x: 60, y: 92, w: 1800, h: 800 };
-/** the dark of the room: the ground of the cards, the title and the end */
-export const PAPER = `background-color: ${L.paper}; background-image: radial-gradient(ellipse at 50% 26%, rgba(46,78,74,0.5) 0%, rgba(10,14,18,0) 68%);`;
-/** dark glass: a text or a label laid over the picture */
-export const SLIP = `background: rgba(9,12,16,0.86); border: 1.5px solid rgba(242,239,230,0.44); border-radius: 14px; box-shadow: 0 16px 44px rgba(0,0,0,0.55);`;
-/** bronze glass: what is ours */
-export const OURS = `background: rgba(28,20,8,0.9); border: 1.5px solid rgba(234,174,86,0.88); border-radius: 14px; box-shadow: 0 16px 44px rgba(0,0,0,0.55);`;
+/** the picture: whole, top left */
+export const PIC = { x: 0, y: 0, w: 1500, h: 844 };
+/** the indigo column at the right, and the cream band under the picture */
+export const COL = { x: 1500, w: 420 }, BAND = { y: 844, h: 236 };
+/** the plate zone of a full graphic (the whole board above the band) */
+export const WIN = { x: 60, y: 92, w: 1800, h: 752 };
+/** the ground of the cards, the title and the end */
+export const PAPER = `background-color: ${L.paper};`;
+/** a cream card with a hard shadow: a label laid over the picture */
+export const SLIP = `background: ${L.paper}; border: 3px solid ${L.ink}; border-radius: 0; box-shadow: 9px 9px 0 rgba(20,26,51,0.88);`;
+/** a cobalt-edged card: what is ours */
+export const OURS = `background: #e4eafb; border: 3px solid ${L.blue}; border-radius: 0; box-shadow: 9px 9px 0 ${L.blue};`;
+export const HEAD = `"NK Hind Madurai", "NK Sans Tamil", sans-serif`, NUMF = `"NK Oswald", "NK Hind Madurai", sans-serif`;
 
-/** rough width of a Tamil text in em (EP44's estimate; the faces of this film are a little narrower, so it errs on the safe side) */
+/** rough width of a Tamil text in em (EP44's estimate) */
 export function tw(s, serif = false) {
   let n = 0;
   for (const ch of s) { const c = ch.codePointAt(0);
@@ -39,34 +46,44 @@ export function tw(s, serif = false) {
 
 import { readFileSync, existsSync } from "node:fs";
 const TWP = new URL("../tools/textw.json", import.meta.url), TW = existsSync(TWP) ? JSON.parse(readFileSync(TWP, "utf8")) : {};
-/** largest font size (px, at most cap) at which the text, set in Anek Tamil of that weight, is no wider than maxPx.
- *  Real widths from tools/measure.mjs (tools/textw.json); a text not measured falls back on the rough count, with a margin. */
 /** a heading broken into two lines near its middle, at a space */
 export const halves = (t) => { const w = t.split(" "); let best = [t, ""], d = 1e9; for (let i = 1; i < w.length; i++) { const a = w.slice(0, i).join(" "), b = w.slice(i).join(" "); if (Math.abs(a.length - b.length) < d) { d = Math.abs(a.length - b.length); best = [a, b]; } } return best; };
+/** largest font size (px, at most cap) at which the text, set in Hind Madurai of that weight (500 or 700), is no wider than maxPx.
+ *  Real widths from tools/measure.mjs (tools/textw.json); a text not measured falls back on the rough count, with a margin. */
 export function fit(text, weight, maxPx, cap) { const w = TW[weight + "|" + text]; return Math.min(cap, Math.floor(w ? (maxPx / w) * 100 * 0.98 : maxPx / (1.3 * tw(text)))); }
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
-/** what each lens gave, in a few words (every word is said by the voice in that part) */
-export const GAVE = ["சில சக்கரங்கள், சில சொற்கள்", "பல் எண்ணிக்கை: 127", "30 சக்கரம் · உள்ள எழுத்து", "69 சக்கரம்: 30 கையில, 39 கணக்குல", "நாலு கேள்வி"];
-/** The spine. `upto` = number of the part that begins (1–5; 0 = nothing yet); `all` = everything said (the end card).
- *  The row of the part that begins is the element `${id}-now` (revealed by the caller). → { html, css, n } for a block of width w at (x, y). */
-export function lenses(id, { x, y, w, upto, all = false }) {
-  const parts = CLIPS.filter((c) => c.title), n = parts.length, done = all ? n : Math.max(0, Math.min(n, upto - 1));
-  const rows = parts.map((c, k) => { const st = all || k + 1 < upto ? "done" : k + 1 === upto ? "now" : "todo";
-    return `<div class="ln-r ln-${st}"${st === "now" ? ` id="${id}-now"` : ""}><span class="ln-o"><b>${k + 1}</b></span><span class="ln-t"><b>${esc(c.kind)}</b><i>${st === "done" ? esc(GAVE[k]) : st === "now" ? esc(c.yr) : ""}</i></span></div>`; }).join("");
-  const css = `
-    #${id} { position: absolute; left: ${x}px; top: ${y}px; width: ${w}px; }
-    #${id} .ln-head { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 10px; border-bottom: 2px solid ${L.faint}; font: 700 30px/1.4 "NK Anek Tamil", sans-serif; letter-spacing: 0.1em; color: ${L.dim}; white-space: nowrap; }
-    #${id} .ln-head i { font-style: normal; font-weight: 500; letter-spacing: 0.04em; font-variant-numeric: lining-nums; }
-    #${id} .ln-r { display: flex; align-items: center; gap: 28px; height: 118px; border-bottom: 1.5px solid rgba(242,239,230,0.14); white-space: nowrap; }
-    #${id} .ln-o { flex: 0 0 76px; width: 76px; height: 76px; box-sizing: border-box; border-radius: 50%; border: 3px solid ${L.faint}; display: flex; align-items: center; justify-content: center; }
-    #${id} .ln-o b { font: 700 34px/1 "NK Anek Tamil", sans-serif; font-variant-numeric: lining-nums; color: ${L.faint}; }
-    #${id} .ln-t { display: flex; flex-direction: column; }
-    #${id} .ln-t b { font: 700 44px/1.25 "NK Anek Tamil", sans-serif; color: ${L.faint}; }
-    #${id} .ln-t i { font: 500 28px/1.35 "NK Anek Tamil", sans-serif; font-style: normal; font-variant-numeric: lining-nums; color: ${L.dim}; }
-    #${id} .ln-done .ln-o { background: ${L.ink2}; border-color: ${L.ink2}; } #${id} .ln-done .ln-o b { color: ${L.paper}; } #${id} .ln-done .ln-t b { color: ${L.ink2}; }
-    #${id} .ln-now .ln-o { border: 5px solid ${L.red}; box-shadow: 0 0 0 9px rgba(91,214,187,0.16), 0 0 34px rgba(91,214,187,0.45); } #${id} .ln-now .ln-o b { color: ${L.red}; }
-    #${id} .ln-now .ln-t b { color: ${L.ink}; font-size: 54px; } #${id} .ln-now .ln-t i { color: ${L.red}; }`;
-  const html = `<div id="${id}"><div class="ln-head"><span>ஒரு இயந்திரம் · நாலு பார்வை</span><i>${done} / ${n}</i></div>${rows}</div>`;
-  return { html, css, n };
+
+/** The spine: the fork. `upto` = number of the part that runs or begins (1–5; 0 = none yet); `all` = everything told (the end card).
+ *  `dark` = drawn on the indigo column (cream lines), else on cream (ink lines). `fs` = size of the labels.
+ *  The node of the running part is the element `${id}-now`. → { html, css } for a box of w × h at (x, y). */
+export function fork(id, { x, y, w, h, upto = 0, all = false, dark = true, fs = 28 }) {
+  const parts = CLIPS.filter((c) => c.title), n = parts.length;
+  const line = dark ? L.cream : L.ink, faint = dark ? "rgba(242,234,216,0.34)" : "rgba(20,26,51,0.28)", ground = dark ? L.col : L.paper;
+  const R = Math.round(fs * 0.44), sw = Math.max(5, Math.round(fs * 0.2)), f = (v) => Math.round(v * 10) / 10;
+  const cx = w / 2, yF = h * 0.8, xL = w * 0.16, xR = w * 0.84, yT = h * 0.15, yB = h * 0.64;
+  const st = (k) => (all || k + 1 < upto ? "done" : k + 1 === upto ? "now" : "todo");
+  const bend = (xe) => `M${f(cx)} ${f(yF)} C${f(cx)} ${f(yF - (yF - yB) * 0.62)} ${f(xe)} ${f(yB + (yF - yB) * 0.55)} ${f(xe)} ${f(yB)} L${f(xe)} ${f(yT)}`;
+  // part 1 at the fork; parts 2 … n−1 along the dashed branch; part n at its end
+  const pos = parts.map((_, k) => k === 0 ? [cx, yF] : k === n - 1 ? [xR, yT] : [xR, yB - (yB - yT) * (0.1 + (0.68 * (k - 1)) / Math.max(1, n - 3))]);
+  const node = (k) => { const [px, py] = pos[k], s = st(k), c = s === "now" ? L.gold : s === "done" ? line : faint, last = k === n - 1;
+    const shape = last
+      ? `<rect x="${f(px - R * 1.25)}" y="${f(py - R * 1.25)}" width="${f(R * 2.5)}" height="${f(R * 2.5)}" fill="${s === "done" ? line : ground}" stroke="${c}" stroke-width="${sw * 0.7}"/><text x="${f(px)}" y="${f(py + R * 0.62)}" text-anchor="middle" font-family="NK Oswald, sans-serif" font-weight="600" font-size="${f(R * 1.8)}" fill="${s === "done" ? ground : c}">?</text>`
+      : `<circle cx="${f(px)}" cy="${f(py)}" r="${R}" fill="${s === "done" ? line : ground}" stroke="${c}" stroke-width="${sw * 0.7}"/>`;
+    const ring = s === "now" ? `<circle cx="${f(px)}" cy="${f(py)}" r="${f(R * 2.1)}" fill="none" stroke="${L.gold}" stroke-width="${f(sw * 0.45)}" opacity="0.6"/>` : "";
+    const lab = k === 0
+      ? `<text x="${f(px + R + fs * 0.55)}" y="${f(py + fs * 1.5)}" text-anchor="start" font-family="NK Hind Madurai, NK Sans Tamil, sans-serif" font-weight="${s === "now" ? 700 : 500}" font-size="${fs}" fill="${s === "todo" ? faint : s === "now" ? L.gold : line}">${esc(parts[k].kind)}</text>`
+      : `<text x="${f(px - R * (last ? 1.25 : 1) - fs * 0.5)}" y="${f(py + fs * 0.36)}" text-anchor="end" font-family="NK Hind Madurai, NK Sans Tamil, sans-serif" font-weight="${s === "now" ? 700 : 500}" font-size="${fs}" fill="${s === "todo" ? faint : s === "now" ? L.gold : line}">${esc(parts[k].kind)}</text>`;
+    return `<g${s === "now" ? ` id="${id}-now"` : ""}>${ring}${shape}${lab}</g>`; };
+  const html = `<svg id="${id}" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">
+        <path d="M${f(cx)} ${h} L${f(cx)} ${f(yF)}" stroke="${line}" stroke-width="${sw}" fill="none"/>
+        <path d="${bend(xR)}" stroke="${line}" stroke-width="${f(sw * 0.8)}" stroke-dasharray="${f(sw * 1.7)} ${f(sw * 1.5)}" fill="none" opacity="0.85"/>
+        <path d="${bend(xL)}" stroke="${L.red}" stroke-width="${sw}" fill="none" stroke-linecap="round"/>
+        <path d="M${f(xL - sw * 1.6)} ${f(yT + sw * 2)} L${f(xL)} ${f(yT - sw * 0.6)} L${f(xL + sw * 1.6)} ${f(yT + sw * 2)}" stroke="${L.red}" stroke-width="${sw}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="0" y="${f(yT - fs * 1.45)}" text-anchor="start" font-family="NK Hind Madurai, NK Sans Tamil, sans-serif" font-weight="700" font-size="${f(fs * 0.86)}" fill="${L.red}">நடந்தது</text>
+        <text x="${w}" y="${f(yT - fs * 1.45)}" text-anchor="end" font-family="NK Hind Madurai, NK Sans Tamil, sans-serif" font-weight="700" font-size="${f(fs * 0.86)}" fill="${line}" opacity="0.9">நடக்காதது</text>
+        ${parts.map((_, k) => node(k)).join("\n        ")}
+      </svg>`;
+  const css = `\n    #${id} { position: absolute; left: ${x}px; top: ${y}px; width: ${w}px; height: ${h}px; overflow: visible; }`;
+  return { html, css };
 }
-export const sheet = lenses;
+export const sheet = fork;

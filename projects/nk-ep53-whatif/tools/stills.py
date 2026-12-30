@@ -6,13 +6,13 @@ from PIL import Image, ImageDraw
 A = json.load(open("narration/align.json")); L = json.load(open("script/lines.json"))
 CL = {c["id"]: c for c in json.load(open("script/clips.json"))}
 clips = [c for c in sys.argv[1:] if not c.startswith("--")] or ["TITLE"] + list(CL)
-prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--") and "=" not in c), "E48S")
+prefix = next((c[2:] for c in sys.argv[1:] if c.startswith("--") and "=" not in c), "E53S")
 # --only=<regex>: keep only the moments whose label matches (e.g. --only="chips|stat" after a mend of those plates); a clip left with none is skipped
 only = next((re.compile(c.split("=", 1)[1]) for c in sys.argv[1:] if c.startswith("--only=")), None)
 shots = []
 for c in clips:
-    if c == "TITLE": ts = [(2.2, "wheel"), (8.6, "full")]
-    elif c == "END": ts = [(1.6, "locked"), (5.2, "three sentences"), (12.6, "full, pressed")]
+    if c == "TITLE": ts = [(2.0, "fork"), (8.6, "full")]
+    elif c == "END": ts = [(1.6, "first"), (6.4, "three sentences"), (12.4, "full, pressed")]
     elif os.path.exists(f"film/{c}/stills.json"): ts = [(t, n) for t, n in json.load(open(f"film/{c}/stills.json"))]  # EP43: the generator lists the moments
     else:
         card = bool(CL[c]["title"]); lead = 5.85 if card else 0.4; ts = [(4.6, "card")] if card else [(0.6, "first")]
