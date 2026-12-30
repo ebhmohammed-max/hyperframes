@@ -1,0 +1,41 @@
+# EP32 shot list source. clip|line (0-based)|name|look|subject.  Looks and cast: shots/expand.py ({SHIP}, {OP}, {OFF}).
+# Rules of this film: illustrations only; no real person shown (figures from behind, far away or in shadow); the sinking wide and far,
+# nobody in the water; no writing, no ship's name and no map in any picture (messages, charts, clocks and numbers are drawn in code).
+# N01 opening: six messages
+N01|0|wireless_room_operator_at_night|S|inside a small wood-panelled wireless cabin on a ship at night: {OP}, sitting at a desk crowded with brass and ebonite radio apparatus, coils, a Morse key and glass jars, one green-shaded electric lamp over the desk, a wall clock in shadow
+N01|2|pile_of_blank_message_slips|X|a spike file and a loose pile of small blank telegraph forms of cream paper beside a brass Morse key and a pair of old headphones with a cloth-covered cord
+N01|4|liner_at_night_under_stars|N|{SHIP}, seen from far away across the water, steaming from right to left with every porthole lit, a thin line of smoke trailing from the funnels
+# N02 Wednesday 10 April, noon, Southampton: the ship, the people, the boats
+N02|0|southampton_dock_at_noon|P|a busy English dockside at midday seen from the quay: {SHIP}, towering above the sheds and cranes, a crowd in coats and hats waving from the quay with their backs to the camera, tugboats in the water, grey spring sky
+N02|1|liner_leaving_green_coast|P|{SHIP}, seen from a green headland with a small white lighthouse, steaming away toward the open ocean under a wide afternoon sky, gulls over the water
+N02|2|passengers_on_gangway_from_behind|S|emigrant families in plain dark coats, shawls and caps carrying bundles and wicker cases, walking up a covered wooden gangway into the black side of a great ship, all seen from behind
+N02|3|row_of_lifeboats_on_boat_deck|P|the long empty boat deck of a great liner by day: a row of white wooden lifeboats under canvas covers hanging in their davits along the rail, scrubbed planks, one huge buff-yellow funnel rising behind, the sea beyond
+# N03 Friday 12 April, 11 pm: the wireless room, its two operators, the set that broke
+N03|0|wireless_apparatus_on_desk|X|the wireless set of a ship of 1912: a polished wooden cabinet with brass switches and dials, a large spark coil, a Morse key, a magnetic detector with two small spools, and headphones lying on the desk
+N03|1|two_operators_from_behind|S|inside a small wood-panelled wireless cabin: two young men in dark uniform jackets seen from behind, one seated at the apparatus with headphones on, the other standing beside him holding a small sheet of paper, a bunk with a curtain behind them
+N03|3|operators_repairing_set_by_lamp|S|deep in the night in a cramped equipment room: two young men in shirtsleeves seen from behind, kneeling at an opened wooden casing full of coils and wires, working by the light of one hand lamp, tools and insulating tape on the floor
+N03|5|sunrise_over_calm_ocean_from_rail|P|sunrise over an empty calm ocean seen from the wooden rail of a liner's upper deck, cold pink and gold light, a line of empty deck chairs, nobody on deck
+# N04 Sunday 14 April, 9 am to 1:45 pm: the first three messages
+N04|0|bridge_by_day_officers_from_behind|S|the open navigating bridge of a great liner on a bright cold morning: {OFF}, standing at the forward windows beside brass engine telegraphs and a ship's wheel, a calm blue ocean ahead
+N04|2|field_ice_and_icebergs_by_day|P|a wide field of broken pack ice stretching to the horizon with several large white icebergs standing in it, dark blue water between the floes, seen from the rail of a passing steamer in clear cold sunlight
+N04|3|man_in_suit_on_promenade_from_behind|S|the enclosed promenade deck of a liner in the afternoon: a tall man in a dark suit seen from behind, one hand slipping a folded slip of paper into his jacket pocket, passengers in deck chairs far down the deck
+N04|4|chart_room_table_with_instruments|X|the chart table of a ship's chart room: brass dividers, parallel rulers, a magnifying glass, sharpened pencils and a chronometer in its wooden box lying on a large sheet of blank cream paper, a blank notice board on the wall behind with one small empty slip of paper pinned to it
+# N05 Sunday 14 April, 7:30 to 9:40 pm: messages four and five, the speed, the paper that stayed
+N05|0|flat_calm_sea_at_dusk_from_stern|P|the last light of dusk over a perfectly flat, glassy ocean seen from the stern rail of a liner, the long straight wake running back to the horizon, the first stars appearing, cold blue air
+N05|2|bridge_at_night_two_officers_from_behind|N|the dark navigating bridge of a great liner at night: {OFF}, two of them standing close together at the forward rail looking out at the black sea, a faint glow from the compass binnacle
+N05|3|bow_cutting_black_water_under_stars|N|looking forward along the forecastle of a great liner at night toward the bow: anchor chains, a tall foremast with a small lookout platform high on it, the bow cutting a white curl through flat black water
+N05|6|hand_on_morse_key_with_slip_beside|X|a young man's hand on a brass Morse key under a green-shaded lamp, a tall pile of blank telegraph forms at his elbow and one single blank slip lying apart at the far edge of the desk, half in shadow
+# N06 Sunday 14 April, 11:00 to 11:40 pm: the sixth call, the count, the collision
+N06|0|small_steamer_stopped_in_field_ice|N|a small single-funnelled cargo steamer of 1912 with four masts, stopped for the night at the edge of a wide field of loose pack ice, a few yellow lights on her decks, no smoke, no name visible
+N06|2|headphones_hung_up_in_dark_cabin|X|a pair of old headphones hung on a hook beside a silent wireless set in a dark ship's cabin, the lamp turned off, faint starlight from a porthole, the edge of a bunk with a blanket
+N06|4|crows_nest_two_lookouts_from_behind|N|two lookouts in heavy coats and caps seen from behind, standing in a small open steel crow's nest high on a mast with a brass bell above them, staring ahead over the dark bow of a great liner far below
+N06|5|dark_iceberg_ahead_of_bow|N|seen from the forecastle of a great liner at night: the dark mass of an iceberg rising out of the black water close ahead, barely lighter than the sky, blotting out the stars behind it
+# N07 Monday 15 April, 12:15 to 2:20 am: the distress calls, the boats, the rockets
+N07|3|lifeboat_lowering_half_empty|N|seen from far along the boat deck of a great liner at night: a white wooden lifeboat with only a few small figures in it being lowered on ropes down the ship's towering black side, crewmen at the davits seen from behind, lit portholes
+N07|4|white_rocket_over_liner_far_away|N|{SHIP}, seen from very far away across the water, slightly down by the bow with all lights burning, a single white distress rocket bursting into stars high above her masts
+N07|4|two_officers_watching_distant_lights|N|on the dark bridge wing of a small steamer stopped among ice: two officers in greatcoats seen from behind, one with binoculars, looking at a tiny cluster of lights and a faint white flare low on the far horizon
+N07|6|liner_bow_under_lights_still_burning|N|{SHIP}, seen from very far away, her bow deep under the water and her stern raised, rows of lights still burning, a few small lifeboats scattered on the calm sea in the foreground seen from behind, no one in the water
+# N08 Monday 15 April, 4:00 am and after: the rescue, the count, the findings, what changed
+N08|0|dawn_lifeboats_among_icebergs|P|first light of dawn over a calm sea dotted with icebergs: small white lifeboats full of huddled figures seen from far away, rowing toward a single-funnelled steamer waiting in the distance, pink light on the ice
+N08|2|inquiry_hall_with_tables_of_papers|S|a large panelled hall of 1912 arranged for an official inquiry: long tables covered with stacks of blank papers and bound volumes, a large half-model of a ship's hull on the wall, rows of men in dark suits seen from behind facing an empty raised bench
+N08|5|single_iceberg_in_daylight|P|one large iceberg alone on a calm grey-blue sea under an overcast sky, seen from the water, a few small pieces of ice floating near it, nothing else to the horizon

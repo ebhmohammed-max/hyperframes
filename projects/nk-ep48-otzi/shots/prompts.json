@@ -1,0 +1,435 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "pass_dawn",
+  "look": "G",
+  "file": "EP48_001_N01q00_pass_dawn.jpg",
+  "prompt": "A high alpine pass at about 3,200 metres at first light in early summer: bare dark rock ridges, old snowfields, a shallow rocky hollow in the foreground half filled with snow, distant glaciated peaks, cold blue shadows, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 2,
+  "k": 0,
+  "name": "table_finds",
+  "look": "G",
+  "file": "EP48_002_N01q02_table_finds.jpg",
+  "prompt": "Objects of the Copper Age laid out in a row on grey archival cloth on a conservation table: a small copper axe with a long bent wooden haft, a small flint dagger with a wooden handle, a hide quiver, a shoe of hide and grass netting, a cylindrical birch-bark container, cool even museum light, no person. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 3,
+  "clip": "N01",
+  "q": 6,
+  "k": 0,
+  "name": "gully_empty",
+  "look": "G",
+  "file": "EP48_003_N01q06_gully_empty.jpg",
+  "prompt": "A narrow rock gully about seven metres long between two low rock ribs on a high alpine ridge at dusk, filled with grey slushy ice and a little meltwater, loose stones around, heavy overcast sky, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 4,
+  "clip": "N02",
+  "q": 0,
+  "k": 0,
+  "name": "m_alps",
+  "look": "M",
+  "file": "EP48_004_N02q00_m_alps.jpg",
+  "map": "alps",
+  "prompt": "MAP, drawn in code: film/maps.mjs, alps"
+ },
+ {
+  "n": 5,
+  "clip": "N02",
+  "q": 1,
+  "k": 0,
+  "name": "melt_1991",
+  "look": "G",
+  "file": "EP48_005_N02q01_melt_1991.jpg",
+  "prompt": "A small alpine glacier in late summer after a hot season: dirty grey ice streaked with brown dust, meltwater streams running over the ice, bare wet rock at the margin, a high ridge above, hard clear September light, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 6,
+  "clip": "N02",
+  "q": 2,
+  "k": 0,
+  "name": "hikers",
+  "look": "G",
+  "file": "EP48_006_N02q02_hikers.jpg",
+  "prompt": "Two hikers of the year 1991 seen from behind and far away, in red and blue anoraks with rucksacks, walking down across trackless rock slabs and patches of old snow below a high alpine ridge, wide view, bright cold afternoon. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 7,
+  "clip": "N02",
+  "q": 3,
+  "k": 0,
+  "name": "gully_find",
+  "look": "G",
+  "file": "EP48_007_N02q03_gully_find.jpg",
+  "prompt": "Two hikers of the year 1991 seen from behind and far away standing still at the edge of a rocky hollow filled with meltwater and slush ice on a high alpine ridge, looking down into it, the hollow in shadow so nothing in it can be made out, wide view. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N02",
+  "q": 5,
+  "k": 0,
+  "name": "recovery",
+  "look": "G",
+  "file": "EP48_008_N02q05_recovery.jpg",
+  "prompt": "A mountain rescue party of the year 1991 seen from far away on a high alpine ridge: four men in old-fashioned anoraks working with ice axes and ski poles at a rock hollow filled with ice, a small helicopter standing on the snowfield behind them, grey weather. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N02",
+  "q": 6,
+  "k": 0,
+  "name": "lab_axe",
+  "look": "G",
+  "file": "EP48_009_N02q06_lab_axe.jpg",
+  "prompt": "An ancient small copper axe with a long wooden haft bent at a right angle lying on a plain table in a university institute room in 1991, a desk lamp, cardboard boxes and tissue paper beside it, no person. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 10,
+  "clip": "N02",
+  "q": 11,
+  "k": 0,
+  "name": "storm",
+  "look": "G",
+  "file": "EP48_010_N02q11_storm.jpg",
+  "prompt": "A snowstorm on a high alpine ridge: snow driven sideways across dark rock, visibility closing in, a cairn of stones half buried, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N03",
+  "q": 0,
+  "k": 0,
+  "name": "xray_room",
+  "look": "G",
+  "file": "EP48_011_N03q00_xray_room.jpg",
+  "prompt": "A hospital radiology reading room around the year 2001: a wall light box glowing with several large sheets of X-ray film seen at an angle and slightly out of focus so nothing can be read, a chair, a dim room, no person. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 12,
+  "clip": "N03",
+  "q": 1,
+  "k": 0,
+  "name": "arrowhead",
+  "look": "G",
+  "file": "EP48_012_N03q01_arrowhead.jpg",
+  "prompt": "A small leaf-shaped arrowhead of grey flint, finely chipped, with a short tang, lying alone on dark grey cloth, macro photograph, raking light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 13,
+  "clip": "N03",
+  "q": 3,
+  "k": 0,
+  "name": "back_view",
+  "look": "G",
+  "file": "EP48_013_N03q03_back_view.jpg",
+  "prompt": "A lone man of the Copper Age seen from behind and far away walking up a snow slope toward a rocky pass, wearing a striped coat of light and dark hide, hide leggings and a fur cap, carrying a long stave and a frame pack, small in a wide mountain landscape. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 14,
+  "clip": "N03",
+  "q": 8,
+  "k": 0,
+  "name": "shaft",
+  "look": "G",
+  "file": "EP48_014_N03q08_shaft.jpg",
+  "prompt": "A broken wooden arrow shaft without a head, with remains of feather fletching, lying on wet stones beside melting snow, close view, grey light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 15,
+  "clip": "N04",
+  "q": 3,
+  "k": 0,
+  "name": "ibex",
+  "look": "G",
+  "file": "EP48_015_N04q03_ibex.jpg",
+  "prompt": "A male alpine ibex with long curved ridged horns standing on a rock ledge high above a valley, patches of snow, early summer morning light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 16,
+  "clip": "N04",
+  "q": 3,
+  "k": 1,
+  "name": "einkorn",
+  "look": "G",
+  "file": "EP48_016_N04q03_einkorn.jpg",
+  "prompt": "Ears and loose grains of einkorn wheat in a shallow wooden bowl beside strips of dried dark meat and a lump of pale fat on a flat stone, natural daylight, close view, no person. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 17,
+  "clip": "N04",
+  "q": 6,
+  "k": 0,
+  "name": "bracken",
+  "look": "G",
+  "file": "EP48_017_N04q06_bracken.jpg",
+  "prompt": "Fronds of bracken fern on a forest floor in a mountain valley, some fronds still curled, dappled light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 18,
+  "clip": "N04",
+  "q": 7,
+  "k": 0,
+  "name": "rest_spot",
+  "look": "G",
+  "file": "EP48_018_N04q07_rest_spot.jpg",
+  "prompt": "A sheltered resting place among boulders just below a high alpine pass: a small heap of grey embers on bare ground, a hide bag and a wooden frame pack leaning on a rock, a wide quiet view down a long valley, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 19,
+  "clip": "N05",
+  "q": 1,
+  "k": 0,
+  "name": "pollen",
+  "look": "G",
+  "file": "EP48_019_N05q01_pollen.jpg",
+  "prompt": "Pollen grains of several trees seen through a light microscope: translucent yellow and brown grains, round and with air sacs, on a pale bright field. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 20,
+  "clip": "N05",
+  "q": 3,
+  "k": 0,
+  "name": "timberline",
+  "look": "G",
+  "file": "EP48_020_N05q03_timberline.jpg",
+  "prompt": "The tree line in the central Alps at about 2,500 metres: the last scattered stone pines and spruces, dwarf shrubs, boulders, bare slopes and snow above, clear morning. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 21,
+  "clip": "N05",
+  "q": 4,
+  "k": 0,
+  "name": "valley_trees",
+  "look": "G",
+  "file": "EP48_021_N05q04_valley_trees.jpg",
+  "prompt": "The floor of a warm alpine valley in late spring at about 1,000 metres: hop-hornbeam trees in fresh green leaf with hanging pale catkins, a stony stream, steep wooded slopes rising on both sides, soft light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 22,
+  "clip": "N05",
+  "q": 5,
+  "k": 0,
+  "name": "climb",
+  "look": "G",
+  "file": "EP48_022_N05q05_climb.jpg",
+  "prompt": "A lone man of the Copper Age seen from behind and very far away, a small dark figure climbing a steep snowfield toward a notch in a rock ridge above 3,000 metres, late light, long shadow. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 23,
+  "clip": "N06",
+  "q": 2,
+  "k": 0,
+  "name": "flint_dagger",
+  "look": "G",
+  "file": "EP48_023_N06q02_flint_dagger.jpg",
+  "prompt": "A small dagger with a short grey flint blade and a wooden handle beside its woven grass sheath, lying on a piece of brown hide, close view, soft light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 24,
+  "clip": "N06",
+  "q": 4,
+  "k": 0,
+  "name": "village",
+  "look": "G",
+  "file": "EP48_024_N06q04_village.jpg",
+  "prompt": "A small farming hamlet of the Copper Age on a valley floor in the Alps, about 3300 BC: a few timber huts with thatched roofs, smoke, wattle fences, small plots of grain, goats, people only as tiny figures far away, wooded slopes behind, morning haze. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 25,
+  "clip": "N06",
+  "q": 6,
+  "k": 0,
+  "name": "bow_quiver",
+  "look": "G",
+  "file": "EP48_025_N06q06_bow_quiver.jpg",
+  "prompt": "An unfinished longbow stave of yew, rough-hewn and without a string, leaning against a rock beside a hide quiver from which plain wooden arrow shafts without heads stick out, snow patches, grey light, no person. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 26,
+  "clip": "N07",
+  "q": 1,
+  "k": 0,
+  "name": "copper_axe",
+  "look": "G",
+  "file": "EP48_026_N07q01_copper_axe.jpg",
+  "prompt": "A Copper Age axe lying on bare rock beside old snow: a small trapezoid copper blade bound with dark birch tar and narrow leather strips into the forked end of a long yew haft bent at a right angle, close view, cold light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 27,
+  "clip": "N07",
+  "q": 3,
+  "k": 0,
+  "name": "gear_laid",
+  "look": "G",
+  "file": "EP48_027_N07q03_gear_laid.jpg",
+  "prompt": "A brown bearskin cap with a chin strap, a pair of shoes of hide stuffed with dry grass, and a cylindrical birch-bark container lying on rock at the edge of melting snow, close view, no person. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 28,
+  "clip": "N07",
+  "q": 6,
+  "k": 0,
+  "name": "detective",
+  "look": "G",
+  "file": "EP48_028_N07q06_detective.jpg",
+  "prompt": "A desk in a present-day police office in a German city at dusk: grey case folders, a ring binder, a desk lamp, photographs lying face down, a window with rain, no person. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 29,
+  "clip": "N07",
+  "q": 6,
+  "k": 1,
+  "name": "thirty_m",
+  "look": "G",
+  "file": "EP48_029_N07q06_thirty_m.jpg",
+  "prompt": "The view from behind a low rock rib across about thirty metres of old snow to a shallow rocky hollow on a high alpine ridge, as someone hiding there would see it, empty, nobody there, flat grey light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 30,
+  "clip": "N08",
+  "q": 5,
+  "k": 0,
+  "name": "soot_awl",
+  "look": "G",
+  "file": "EP48_030_N08q05_soot_awl.jpg",
+  "prompt": "A pointed bone awl and a small heap of fine black charcoal soot on a flat stone, a few dried herbs beside them, close view, soft daylight. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 31,
+  "clip": "N08",
+  "q": 7,
+  "k": 0,
+  "name": "fungus",
+  "look": "G",
+  "file": "EP48_031_N08q07_fungus.jpg",
+  "prompt": "Bracket fungi of the birch polypore growing on the white trunk of a birch tree in a mountain wood, close view. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 32,
+  "clip": "N09",
+  "q": 2,
+  "k": 0,
+  "name": "valley_home",
+  "look": "G",
+  "file": "EP48_032_N09q02_valley_home.jpg",
+  "prompt": "A wide green valley on the south side of the Alps in morning light: a river, terraces with small grain plots, mixed woodland, high mountains with snow far behind, a few thatched huts very small in the distance. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 33,
+  "clip": "N09",
+  "q": 4,
+  "k": 0,
+  "name": "clothes",
+  "look": "G",
+  "file": "EP48_033_N09q04_clothes.jpg",
+  "prompt": "A museum reconstruction of Copper Age mountain clothing on a plain wooden stand without any head or face: a knee-length coat sewn from vertical strips of light and dark goat and sheep hide, hide leggings, a belt with a pouch, a bearskin cap resting beside it, shoes stuffed with grass, dark neutral background. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 34,
+  "clip": "N09",
+  "q": 5,
+  "k": 0,
+  "name": "m_copper",
+  "look": "M",
+  "file": "EP48_034_N09q05_m_copper.jpg",
+  "map": "copper",
+  "prompt": "MAP, drawn in code: film/maps.mjs, copper"
+ },
+ {
+  "n": 35,
+  "clip": "N09",
+  "q": 7,
+  "k": 0,
+  "name": "m_anat",
+  "look": "M",
+  "file": "EP48_035_N09q07_m_anat.jpg",
+  "map": "anat",
+  "prompt": "MAP, drawn in code: film/maps.mjs, anat"
+ },
+ {
+  "n": 36,
+  "clip": "N09",
+  "q": 7,
+  "k": 1,
+  "name": "farmers",
+  "look": "G",
+  "file": "EP48_036_N09q07_farmers.jpg",
+  "prompt": "Early farmers about 5,000 years ago on a broad plain, seen from far away: two oxen pulling a simple wooden ard plough, a small figure behind it, plots of pale grain, low mud-and-timber houses, dust in warm light. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 37,
+  "clip": "N09",
+  "q": 9,
+  "k": 0,
+  "name": "workshop",
+  "look": "G",
+  "file": "EP48_037_N09q09_workshop.jpg",
+  "prompt": "A sculptor's studio where a life-size reconstruction figure of a prehistoric man is being built: the unfinished grey clay figure seen from behind, half covered with a cloth, modelling tools on a bench, daylight from a high window, no face visible. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 38,
+  "clip": "N10",
+  "q": 1,
+  "k": 0,
+  "name": "ice_wall",
+  "look": "G",
+  "file": "EP48_038_N10q01_ice_wall.jpg",
+  "prompt": "Inside a crevasse of a glacier: walls of dense blue ice with trapped air bubbles and thin dark dust layers, light filtering from above, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 39,
+  "clip": "N10",
+  "q": 3,
+  "k": 0,
+  "name": "snow_slope",
+  "look": "G",
+  "file": "EP48_039_N10q03_snow_slope.jpg",
+  "prompt": "A field of old spring snow lying over a rocky ridge at 3,200 metres, melt runnels and dirty patches on its surface, the dark edge of a rock gully just showing below it, sunshine and thin cloud. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 40,
+  "clip": "N10",
+  "q": 4,
+  "k": 0,
+  "name": "gully_melt",
+  "look": "G",
+  "file": "EP48_040_N10q04_gully_melt.jpg",
+  "prompt": "A rock gully on a high alpine ridge with the ice melted down to a pool of clear meltwater: stones, scraps of dry grass and bits of old leather lying in the shallow water, close wide view, bright day, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 41,
+  "clip": "N10",
+  "q": 7,
+  "k": 0,
+  "name": "museum",
+  "look": "G",
+  "file": "EP48_041_N10q07_museum.jpg",
+  "prompt": "A museum gallery with a dark wall and one small square window glowing with cold bluish light, three visitors seen from behind as silhouettes waiting in front of it, nothing visible through the window but frost. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 42,
+  "clip": "N11",
+  "q": 7,
+  "k": 0,
+  "name": "stele",
+  "look": "G",
+  "file": "EP48_042_N11q07_stele.jpg",
+  "prompt": "A prehistoric standing stone of the Alps about 5,000 years old: a tall slab engraved with simple shapes of daggers, a belt and suns, standing in a mountain meadow, evening light, no person. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 43,
+  "clip": "N11",
+  "q": 9,
+  "k": 0,
+  "name": "descent",
+  "look": "G",
+  "file": "EP48_043_N11q09_descent.jpg",
+  "prompt": "A single line of footprints going down a long snow slope from a high alpine ridge toward a dark valley far below, dusk, the first lights of the sky, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no lettering, no numbers, no signature, no logos, no watermark, nothing modern unless the subject asks for it, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ }
+]

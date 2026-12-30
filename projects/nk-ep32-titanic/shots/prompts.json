@@ -1,0 +1,302 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "wireless_room_operator_at_night",
+  "look": "S",
+  "file": "EP32_001_N01q00_wireless_room_operator_at_night.jpg",
+  "prompt": "Inside a small wood-panelled wireless cabin on a ship at night: a young wireless operator of 1912 in a dark uniform jacket wearing headphones, seen only from behind, his face never visible, sitting at a desk crowded with brass and ebonite radio apparatus, coils, a Morse key and glass jars, one green-shaded electric lamp over the desk, a wall clock in shadow. A scene of April 1912 with the clothing, uniforms and equipment of that time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 2,
+  "k": 0,
+  "name": "pile_of_blank_message_slips",
+  "look": "X",
+  "file": "EP32_002_N01q02_pile_of_blank_message_slips.jpg",
+  "prompt": "A spike file and a loose pile of small blank telegraph forms of cream paper beside a brass Morse key and a pair of old headphones with a cloth-covered cord. A still life of 1912: the things alone on a dark wooden desk, a single source of soft warm lamplight, deep shadows, fine detail, every paper blank, nothing that can be read, no faces. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 3,
+  "clip": "N01",
+  "q": 4,
+  "k": 0,
+  "name": "liner_at_night_under_stars",
+  "look": "N",
+  "file": "EP32_003_N01q04_liner_at_night_under_stars.jpg",
+  "prompt": "A very large ocean liner of 1912 with a long black hull, white upper decks, four tall buff-yellow funnels with black tops and two masts, with no name or lettering visible anywhere on it, seen from far away across the water, steaming from right to left with every porthole lit, a thin line of smoke trailing from the funnels. Night at sea in April 1912: a moonless sky crowded with stars, flat calm black water like glass, the only light from ships' own lamps and portholes, deep blue-black tones; nobody close to the camera, no face shown. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 4,
+  "clip": "N02",
+  "q": 0,
+  "k": 0,
+  "name": "southampton_dock_at_noon",
+  "look": "P",
+  "file": "EP32_004_N02q00_southampton_dock_at_noon.jpg",
+  "prompt": "A busy English dockside at midday seen from the quay: a very large ocean liner of 1912 with a long black hull, white upper decks, four tall buff-yellow funnels with black tops and two masts, with no name or lettering visible anywhere on it, towering above the sheds and cranes, a crowd in coats and hats waving from the quay with their backs to the camera, tugboats in the water, grey spring sky. The North Atlantic and its ports in April 1912: the place itself in cold clear daylight, ships and buildings whole and in use as they were then, nobody close to the camera. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 5,
+  "clip": "N02",
+  "q": 1,
+  "k": 0,
+  "name": "liner_leaving_green_coast",
+  "look": "P",
+  "file": "EP32_005_N02q01_liner_leaving_green_coast.jpg",
+  "prompt": "A very large ocean liner of 1912 with a long black hull, white upper decks, four tall buff-yellow funnels with black tops and two masts, with no name or lettering visible anywhere on it, seen from a green headland with a small white lighthouse, steaming away toward the open ocean under a wide afternoon sky, gulls over the water. The North Atlantic and its ports in April 1912: the place itself in cold clear daylight, ships and buildings whole and in use as they were then, nobody close to the camera. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 6,
+  "clip": "N02",
+  "q": 2,
+  "k": 0,
+  "name": "passengers_on_gangway_from_behind",
+  "look": "S",
+  "file": "EP32_006_N02q02_passengers_on_gangway_from_behind.jpg",
+  "prompt": "Emigrant families in plain dark coats, shawls and caps carrying bundles and wicker cases, walking up a covered wooden gangway into the black side of a great ship, all seen from behind. A scene of April 1912 with the clothing, uniforms and equipment of that time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 7,
+  "clip": "N02",
+  "q": 3,
+  "k": 0,
+  "name": "row_of_lifeboats_on_boat_deck",
+  "look": "P",
+  "file": "EP32_007_N02q03_row_of_lifeboats_on_boat_deck.jpg",
+  "prompt": "The long empty boat deck of a great liner by day: a row of white wooden lifeboats under canvas covers hanging in their davits along the rail, scrubbed planks, one huge buff-yellow funnel rising behind, the sea beyond. The North Atlantic and its ports in April 1912: the place itself in cold clear daylight, ships and buildings whole and in use as they were then, nobody close to the camera. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N03",
+  "q": 0,
+  "k": 0,
+  "name": "wireless_apparatus_on_desk",
+  "look": "X",
+  "file": "EP32_008_N03q00_wireless_apparatus_on_desk.jpg",
+  "prompt": "The wireless set of a ship of 1912: a polished wooden cabinet with brass switches and dials, a large spark coil, a Morse key, a magnetic detector with two small spools, and headphones lying on the desk. A still life of 1912: the things alone on a dark wooden desk, a single source of soft warm lamplight, deep shadows, fine detail, every paper blank, nothing that can be read, no faces. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N03",
+  "q": 1,
+  "k": 0,
+  "name": "two_operators_from_behind",
+  "look": "S",
+  "file": "EP32_009_N03q01_two_operators_from_behind.jpg",
+  "prompt": "Inside a small wood-panelled wireless cabin: two young men in dark uniform jackets seen from behind, one seated at the apparatus with headphones on, the other standing beside him holding a small sheet of paper, a bunk with a curtain behind them. A scene of April 1912 with the clothing, uniforms and equipment of that time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 10,
+  "clip": "N03",
+  "q": 3,
+  "k": 0,
+  "name": "operators_repairing_set_by_lamp",
+  "look": "S",
+  "file": "EP32_010_N03q03_operators_repairing_set_by_lamp.jpg",
+  "prompt": "Deep in the night in a cramped equipment room: two young men in shirtsleeves seen from behind, kneeling at an opened wooden casing full of coils and wires, working by the light of one hand lamp, tools and insulating tape on the floor. A scene of April 1912 with the clothing, uniforms and equipment of that time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N03",
+  "q": 5,
+  "k": 0,
+  "name": "sunrise_over_calm_ocean_from_rail",
+  "look": "P",
+  "file": "EP32_011_N03q05_sunrise_over_calm_ocean_from_rail.jpg",
+  "prompt": "Sunrise over an empty calm ocean seen from the wooden rail of a liner's upper deck, cold pink and gold light, a line of empty deck chairs, nobody on deck. The North Atlantic and its ports in April 1912: the place itself in cold clear daylight, ships and buildings whole and in use as they were then, nobody close to the camera. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 12,
+  "clip": "N04",
+  "q": 0,
+  "k": 0,
+  "name": "bridge_by_day_officers_from_behind",
+  "look": "S",
+  "file": "EP32_012_N04q00_bridge_by_day_officers_from_behind.jpg",
+  "prompt": "The open navigating bridge of a great liner on a bright cold morning: ship's officers of 1912 in dark double-breasted greatcoats and peaked caps, seen only from behind, their faces never visible, standing at the forward windows beside brass engine telegraphs and a ship's wheel, a calm blue ocean ahead. A scene of April 1912 with the clothing, uniforms and equipment of that time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 13,
+  "clip": "N04",
+  "q": 2,
+  "k": 0,
+  "name": "field_ice_and_icebergs_by_day",
+  "look": "P",
+  "file": "EP32_013_N04q02_field_ice_and_icebergs_by_day.jpg",
+  "prompt": "A wide field of broken pack ice stretching to the horizon with several large white icebergs standing in it, dark blue water between the floes, seen from the rail of a passing steamer in clear cold sunlight. The North Atlantic and its ports in April 1912: the place itself in cold clear daylight, ships and buildings whole and in use as they were then, nobody close to the camera. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 14,
+  "clip": "N04",
+  "q": 3,
+  "k": 0,
+  "name": "man_in_suit_on_promenade_from_behind",
+  "look": "S",
+  "file": "EP32_014_N04q03_man_in_suit_on_promenade_from_behind.jpg",
+  "prompt": "The enclosed promenade deck of a liner in the afternoon: a tall man in a dark suit seen from behind, one hand slipping a folded slip of paper into his jacket pocket, passengers in deck chairs far down the deck. A scene of April 1912 with the clothing, uniforms and equipment of that time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 15,
+  "clip": "N04",
+  "q": 4,
+  "k": 0,
+  "name": "chart_room_table_with_instruments",
+  "look": "X",
+  "file": "EP32_015_N04q04_chart_room_table_with_instruments.jpg",
+  "prompt": "The chart table of a ship's chart room: brass dividers, parallel rulers, a magnifying glass, sharpened pencils and a chronometer in its wooden box lying on a large sheet of blank cream paper, a blank notice board on the wall behind with one small empty slip of paper pinned to it. A still life of 1912: the things alone on a dark wooden desk, a single source of soft warm lamplight, deep shadows, fine detail, every paper blank, nothing that can be read, no faces. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 16,
+  "clip": "N05",
+  "q": 0,
+  "k": 0,
+  "name": "flat_calm_sea_at_dusk_from_stern",
+  "look": "P",
+  "file": "EP32_016_N05q00_flat_calm_sea_at_dusk_from_stern.jpg",
+  "prompt": "The last light of dusk over a perfectly flat, glassy ocean seen from the stern rail of a liner, the long straight wake running back to the horizon, the first stars appearing, cold blue air. The North Atlantic and its ports in April 1912: the place itself in cold clear daylight, ships and buildings whole and in use as they were then, nobody close to the camera. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 17,
+  "clip": "N05",
+  "q": 2,
+  "k": 0,
+  "name": "bridge_at_night_two_officers_from_behind",
+  "look": "N",
+  "file": "EP32_017_N05q02_bridge_at_night_two_officers_from_behind.jpg",
+  "prompt": "The dark navigating bridge of a great liner at night: ship's officers of 1912 in dark double-breasted greatcoats and peaked caps, seen only from behind, their faces never visible, two of them standing close together at the forward rail looking out at the black sea, a faint glow from the compass binnacle. Night at sea in April 1912: a moonless sky crowded with stars, flat calm black water like glass, the only light from ships' own lamps and portholes, deep blue-black tones; nobody close to the camera, no face shown. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 18,
+  "clip": "N05",
+  "q": 3,
+  "k": 0,
+  "name": "bow_cutting_black_water_under_stars",
+  "look": "N",
+  "file": "EP32_018_N05q03_bow_cutting_black_water_under_stars.jpg",
+  "prompt": "Looking forward along the forecastle of a great liner at night toward the bow: anchor chains, a tall foremast with a small lookout platform high on it, the bow cutting a white curl through flat black water. Night at sea in April 1912: a moonless sky crowded with stars, flat calm black water like glass, the only light from ships' own lamps and portholes, deep blue-black tones; nobody close to the camera, no face shown. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 19,
+  "clip": "N05",
+  "q": 6,
+  "k": 0,
+  "name": "hand_on_morse_key_with_slip_beside",
+  "look": "X",
+  "file": "EP32_019_N05q06_hand_on_morse_key_with_slip_beside.jpg",
+  "prompt": "A young man's hand on a brass Morse key under a green-shaded lamp, a tall pile of blank telegraph forms at his elbow and one single blank slip lying apart at the far edge of the desk, half in shadow. A still life of 1912: the things alone on a dark wooden desk, a single source of soft warm lamplight, deep shadows, fine detail, every paper blank, nothing that can be read, no faces. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 20,
+  "clip": "N06",
+  "q": 0,
+  "k": 0,
+  "name": "small_steamer_stopped_in_field_ice",
+  "look": "N",
+  "file": "EP32_020_N06q00_small_steamer_stopped_in_field_ice.jpg",
+  "prompt": "A small single-funnelled cargo steamer of 1912 with four masts, stopped for the night at the edge of a wide field of loose pack ice, a few yellow lights on her decks, no smoke, no name visible. Night at sea in April 1912: a moonless sky crowded with stars, flat calm black water like glass, the only light from ships' own lamps and portholes, deep blue-black tones; nobody close to the camera, no face shown. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 21,
+  "clip": "N06",
+  "q": 2,
+  "k": 0,
+  "name": "headphones_hung_up_in_dark_cabin",
+  "look": "X",
+  "file": "EP32_021_N06q02_headphones_hung_up_in_dark_cabin.jpg",
+  "prompt": "A pair of old headphones hung on a hook beside a silent wireless set in a dark ship's cabin, the lamp turned off, faint starlight from a porthole, the edge of a bunk with a blanket. A still life of 1912: the things alone on a dark wooden desk, a single source of soft warm lamplight, deep shadows, fine detail, every paper blank, nothing that can be read, no faces. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 22,
+  "clip": "N06",
+  "q": 4,
+  "k": 0,
+  "name": "crows_nest_two_lookouts_from_behind",
+  "look": "N",
+  "file": "EP32_022_N06q04_crows_nest_two_lookouts_from_behind.jpg",
+  "prompt": "Two lookouts in heavy coats and caps seen from behind, standing in a small open steel crow's nest high on a mast with a brass bell above them, staring ahead over the dark bow of a great liner far below. Night at sea in April 1912: a moonless sky crowded with stars, flat calm black water like glass, the only light from ships' own lamps and portholes, deep blue-black tones; nobody close to the camera, no face shown. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 23,
+  "clip": "N06",
+  "q": 5,
+  "k": 0,
+  "name": "dark_iceberg_ahead_of_bow",
+  "look": "N",
+  "file": "EP32_023_N06q05_dark_iceberg_ahead_of_bow.jpg",
+  "prompt": "Seen from the forecastle of a great liner at night: the dark mass of an iceberg rising out of the black water close ahead, barely lighter than the sky, blotting out the stars behind it. Night at sea in April 1912: a moonless sky crowded with stars, flat calm black water like glass, the only light from ships' own lamps and portholes, deep blue-black tones; nobody close to the camera, no face shown. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 24,
+  "clip": "N07",
+  "q": 3,
+  "k": 0,
+  "name": "lifeboat_lowering_half_empty",
+  "look": "N",
+  "file": "EP32_024_N07q03_lifeboat_lowering_half_empty.jpg",
+  "prompt": "Seen from far along the boat deck of a great liner at night: a white wooden lifeboat with only a few small figures in it being lowered on ropes down the ship's towering black side, crewmen at the davits seen from behind, lit portholes. Night at sea in April 1912: a moonless sky crowded with stars, flat calm black water like glass, the only light from ships' own lamps and portholes, deep blue-black tones; nobody close to the camera, no face shown. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 25,
+  "clip": "N07",
+  "q": 4,
+  "k": 0,
+  "name": "white_rocket_over_liner_far_away",
+  "look": "N",
+  "file": "EP32_025_N07q04_white_rocket_over_liner_far_away.jpg",
+  "prompt": "A very large ocean liner of 1912 with a long black hull, white upper decks, four tall buff-yellow funnels with black tops and two masts, with no name or lettering visible anywhere on it, seen from very far away across the water, slightly down by the bow with all lights burning, a single white distress rocket bursting into stars high above her masts. Night at sea in April 1912: a moonless sky crowded with stars, flat calm black water like glass, the only light from ships' own lamps and portholes, deep blue-black tones; nobody close to the camera, no face shown. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 26,
+  "clip": "N07",
+  "q": 4,
+  "k": 1,
+  "name": "two_officers_watching_distant_lights",
+  "look": "N",
+  "file": "EP32_026_N07q04_two_officers_watching_distant_lights.jpg",
+  "prompt": "On the dark bridge wing of a small steamer stopped among ice: two officers in greatcoats seen from behind, one with binoculars, looking at a tiny cluster of lights and a faint white flare low on the far horizon. Night at sea in April 1912: a moonless sky crowded with stars, flat calm black water like glass, the only light from ships' own lamps and portholes, deep blue-black tones; nobody close to the camera, no face shown. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 27,
+  "clip": "N07",
+  "q": 6,
+  "k": 0,
+  "name": "liner_bow_under_lights_still_burning",
+  "look": "N",
+  "file": "EP32_027_N07q06_liner_bow_under_lights_still_burning.jpg",
+  "prompt": "A very large ocean liner of 1912 with a long black hull, white upper decks, four tall buff-yellow funnels with black tops and two masts, with no name or lettering visible anywhere on it, seen from very far away, her bow deep under the water and her stern raised, rows of lights still burning, a few small lifeboats scattered on the calm sea in the foreground seen from behind, no one in the water. Night at sea in April 1912: a moonless sky crowded with stars, flat calm black water like glass, the only light from ships' own lamps and portholes, deep blue-black tones; nobody close to the camera, no face shown. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 28,
+  "clip": "N08",
+  "q": 0,
+  "k": 0,
+  "name": "dawn_lifeboats_among_icebergs",
+  "look": "P",
+  "file": "EP32_028_N08q00_dawn_lifeboats_among_icebergs.jpg",
+  "prompt": "First light of dawn over a calm sea dotted with icebergs: small white lifeboats full of huddled figures seen from far away, rowing toward a single-funnelled steamer waiting in the distance, pink light on the ice. The North Atlantic and its ports in April 1912: the place itself in cold clear daylight, ships and buildings whole and in use as they were then, nobody close to the camera. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 29,
+  "clip": "N08",
+  "q": 2,
+  "k": 0,
+  "name": "inquiry_hall_with_tables_of_papers",
+  "look": "S",
+  "file": "EP32_029_N08q02_inquiry_hall_with_tables_of_papers.jpg",
+  "prompt": "A large panelled hall of 1912 arranged for an official inquiry: long tables covered with stacks of blank papers and bound volumes, a large half-model of a ship's hull on the wall, rows of men in dark suits seen from behind facing an empty raised bench. A scene of April 1912 with the clothing, uniforms and equipment of that time; every person an invented figure seen from behind, from far away or in shadow, no face shown clearly. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 30,
+  "clip": "N08",
+  "q": 5,
+  "k": 0,
+  "name": "single_iceberg_in_daylight",
+  "look": "P",
+  "file": "EP32_030_N08q05_single_iceberg_in_daylight.jpg",
+  "prompt": "One large iceberg alone on a calm grey-blue sea under an overcast sky, seen from the water, a few small pieces of ice floating near it, nothing else to the horizon. The North Atlantic and its ports in April 1912: the place itself in cold clear daylight, ships and buildings whole and in use as they were then, nobody close to the camera. Cinematic colour still from a historical documentary film, photographed on 35mm anamorphic lenses, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no lettering, no ship's name, no watermark, no map, no modern objects, no people in the water, no bodies, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ }
+]

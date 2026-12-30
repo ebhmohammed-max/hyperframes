@@ -1,0 +1,402 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "chamber_crammed_with_objects",
+  "look": "T",
+  "file": "EP28_001_N01q00_chamber_crammed_with_objects.jpg",
+  "prompt": "A small low chamber crammed from wall to wall with ancient Egyptian furniture piled on top of each other: gilded couches, painted wooden chests, white stone vases, stools, bundles of staves and the wheels of dismantled chariots, everything under a layer of dust. Inside a small rock-cut Egyptian tomb chamber as found in 1922: rough pale walls, thick dust, darkness lit by one warm lamp, gold catching the light, nobody's face in view, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 2,
+  "k": 0,
+  "name": "register_table_cards_camera",
+  "look": "E",
+  "file": "EP28_002_N01q02_register_table_cards_camera.jpg",
+  "prompt": "A work table set up in the mouth of a rock-cut tomb in the 1920s: a pair of ancient gilded sandals and a small ancient game box lying on padded trays, a stack of blank index cards, small blank numbered-tag cards, soft brushes and a wooden plate camera on a tripod beside the table, nobody in view. Upper Egypt in the 1920s: a dry valley of pale limestone cliffs, hard sun and dust, Egyptian workmen in long robes and turbans seen from behind or far away, the muted colour of early colour photography, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 3,
+  "clip": "N01",
+  "q": 3,
+  "k": 0,
+  "name": "young_king_small_on_big_throne",
+  "look": "A",
+  "file": "EP28_003_N01q03_young_king_small_on_big_throne.jpg",
+  "prompt": "An invented slight boy king of about ten seen strictly from behind, sitting on a gilded throne far too big for him at the end of a long columned hall, a tall blue crown on his head, grown officials in white linen bowing low on both sides so that their faces are hidden. Egypt of the late Eighteenth Dynasty, about 1330 BC: linen kilts and robes, painted columns and mud brick, strong sun or torchlight, every person an invented figure seen from behind or from far away, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 4,
+  "clip": "N02",
+  "q": 0,
+  "k": 0,
+  "name": "jackal_seal_in_plaster",
+  "look": "X",
+  "file": "EP28_004_N02q00_jackal_seal_in_plaster.jpg",
+  "prompt": "A close view of an old wall of dry grey-white plaster with several oval seal impressions pressed into it, each oval showing a recumbent jackal lying above three rows of small kneeling bound captives, raking side light picking out the shallow relief. A museum still life: the object alone on a plain dark surface, a single source of soft warm light, deep shadows, fine detail, no people's faces, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 5,
+  "clip": "N02",
+  "q": 1,
+  "k": 0,
+  "name": "valley_dig_lines_of_workmen",
+  "look": "E",
+  "file": "EP28_005_N02q01_valley_dig_lines_of_workmen.jpg",
+  "prompt": "A wide view down a dry desert valley between pale limestone cliffs, long lines of workmen carrying baskets of rubble on their shoulders away from a deep trench, dust in the air, a few white tents, all figures small and far away. Upper Egypt in the 1920s: a dry valley of pale limestone cliffs, hard sun and dust, Egyptian workmen in long robes and turbans seen from behind or far away, the muted colour of early colour photography, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 6,
+  "clip": "N02",
+  "q": 3,
+  "k": 0,
+  "name": "first_step_cut_in_rock",
+  "look": "E",
+  "file": "EP28_006_N02q03_first_step_cut_in_rock.jpg",
+  "prompt": "A close view of a single flat step cut cleanly into pale bedrock, just uncovered at the bottom of a shallow trench of limestone chips, a clay water jar standing beside it and the bare feet and hands of two workmen at the edge of the frame brushing away dust, no faces. Upper Egypt in the 1920s: a dry valley of pale limestone cliffs, hard sun and dust, Egyptian workmen in long robes and turbans seen from behind or far away, the muted colour of early colour photography, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 7,
+  "clip": "N02",
+  "q": 5,
+  "k": 0,
+  "name": "stairway_down_to_sealed_door",
+  "look": "E",
+  "file": "EP28_007_N02q05_stairway_down_to_sealed_door.jpg",
+  "prompt": "Looking steeply down a narrow stairway of sixteen rough steps cut into bedrock, at the bottom a doorway blocked with stones and covered in grey plaster, an invented stocky man of about fifty in a rumpled pale linen suit and a soft felt hat, seen strictly from behind so that no part of his face is visible, crouching on the lowest steps holding an electric torch to the plaster. Upper Egypt in the 1920s: a dry valley of pale limestone cliffs, hard sun and dust, Egyptian workmen in long robes and turbans seen from behind or far away, the muted colour of early colour photography, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N02",
+  "q": 7,
+  "k": 0,
+  "name": "man_waits_by_refilled_pit",
+  "look": "E",
+  "file": "EP28_008_N02q07_man_waits_by_refilled_pit.jpg",
+  "prompt": "Dusk in a desert valley: an invented stocky man of about fifty in a rumpled pale linen suit and a soft felt hat, seen strictly from behind so that no part of his face is visible, sitting alone on a folding camp chair beside a trench that has been filled back in with rubble and heavy boulders, a small guard tent and a lantern nearby, cliffs turning orange. Upper Egypt in the 1920s: a dry valley of pale limestone cliffs, hard sun and dust, Egyptian workmen in long robes and turbans seen from behind or far away, the muted colour of early colour photography, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N03",
+  "q": 1,
+  "k": 0,
+  "name": "candle_at_hole_in_door",
+  "look": "T",
+  "file": "EP28_009_N03q01_candle_at_hole_in_door.jpg",
+  "prompt": "A dark sloping rock-cut corridor: an invented stocky man of about fifty in a rumpled pale linen suit and a soft felt hat, seen strictly from behind so that no part of his face is visible, holding a lit candle up to a small ragged hole in the top corner of a plastered blocked doorway and leaning to look through, three other invented figures in 1920s clothes waiting close behind him, all seen from behind, the candle flame bending. Inside a small rock-cut Egyptian tomb chamber as found in 1922: rough pale walls, thick dust, darkness lit by one warm lamp, gold catching the light, nobody's face in view, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 10,
+  "clip": "N03",
+  "q": 2,
+  "k": 0,
+  "name": "first_glimpse_gold_animals",
+  "look": "T",
+  "file": "EP28_010_N03q02_first_glimpse_gold_animals.jpg",
+  "prompt": "The view through a ragged hole in a wall into a dark chamber: by weak candlelight the gilded heads of strange long animal-shaped couches, two tall dark statues with gold kilts, and gold glinting everywhere out of the blackness. Inside a small rock-cut Egyptian tomb chamber as found in 1922: rough pale walls, thick dust, darkness lit by one warm lamp, gold catching the light, nobody's face in view, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N03",
+  "q": 5,
+  "k": 0,
+  "name": "three_animal_couches",
+  "look": "T",
+  "file": "EP28_011_N03q05_three_animal_couches.jpg",
+  "prompt": "Three tall gilded ritual couches standing in a row along a rough wall, one with lion heads, one with spotted cow heads with tall horns, one with the head of a hippopotamus, with painted chests and white egg-shaped boxes stacked under them and a heap of gilded chariot wheels at the left. Inside a small rock-cut Egyptian tomb chamber as found in 1922: rough pale walls, thick dust, darkness lit by one warm lamp, gold catching the light, nobody's face in view, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 12,
+  "clip": "N03",
+  "q": 6,
+  "k": 0,
+  "name": "lotus_cup_on_floor",
+  "look": "T",
+  "file": "EP28_012_N03q06_lotus_cup_on_floor.jpg",
+  "prompt": "A cup of translucent white alabaster in the shape of an open lotus flower on a short stem, with a handle on each side made of a lotus bud and a small kneeling figure, standing on the dusty floor just inside a doorway. Inside a small rock-cut Egyptian tomb chamber as found in 1922: rough pale walls, thick dust, darkness lit by one warm lamp, gold catching the light, nobody's face in view, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 13,
+  "clip": "N03",
+  "q": 7,
+  "k": 0,
+  "name": "lotus_cup_rim_closeup",
+  "look": "X",
+  "file": "EP28_013_N03q07_lotus_cup_rim_closeup.jpg",
+  "prompt": "A very close view of the rim of a translucent white alabaster cup shaped like an open lotus flower, a single band of small ancient Egyptian hieroglyphs filled with blue pigment running round the rim, light shining through the stone. A museum still life: the object alone on a plain dark surface, a single source of soft warm light, deep shadows, fine detail, no people's faces, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 14,
+  "clip": "N04",
+  "q": 0,
+  "k": 0,
+  "name": "knotted_cloth_eight_gold_rings",
+  "look": "X",
+  "file": "EP28_014_N04q00_knotted_cloth_eight_gold_rings.jpg",
+  "prompt": "A twisted and knotted piece of old brown linen cloth lying half open inside a painted wooden chest, eight heavy solid gold finger rings spilling out of the knot. A museum still life: the object alone on a plain dark surface, a single source of soft warm light, deep shadows, fine detail, no people's faces, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 15,
+  "clip": "N04",
+  "q": 3,
+  "k": 0,
+  "name": "doorway_resealed_patch",
+  "look": "T",
+  "file": "EP28_015_N04q03_doorway_resealed_patch.jpg",
+  "prompt": "A blocked and plastered ancient doorway in a rock-cut passage: in its upper corner a rough round patch has been filled in and plastered again in a clearly different, darker colour, with oval seal impressions pressed over the patch. Inside a small rock-cut Egyptian tomb chamber as found in 1922: rough pale walls, thick dust, darkness lit by one warm lamp, gold catching the light, nobody's face in view, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 16,
+  "clip": "N04",
+  "q": 4,
+  "k": 0,
+  "name": "ancient_robbers_with_lamp",
+  "look": "A",
+  "file": "EP28_016_N04q04_ancient_robbers_with_lamp.jpg",
+  "prompt": "Two invented ancient Egyptian men in plain kilts, seen strictly from behind, crouching in a small dark tomb chamber by the flame of a clay oil lamp, hurriedly emptying a painted chest into a cloth, gilded furniture piled around them. Egypt of the late Eighteenth Dynasty, about 1330 BC: linen kilts and robes, painted columns and mud brick, strong sun or torchlight, every person an invented figure seen from behind or from far away, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 17,
+  "clip": "N04",
+  "q": 7,
+  "k": 0,
+  "name": "flood_rubble_fills_valley",
+  "look": "O",
+  "file": "EP28_017_N04q07_flood_rubble_fills_valley.jpg",
+  "prompt": "The floor of a narrow desert valley under limestone cliffs just after a flash flood: a thick spread of drying mud, gravel and limestone boulders covering everything, no sign of any doorway, harsh morning light. A plain, real-looking photograph, muted colour, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 18,
+  "clip": "N05",
+  "q": 0,
+  "k": 0,
+  "name": "gold_throne_under_couch",
+  "look": "T",
+  "file": "EP28_018_N05q00_gold_throne_under_couch.jpg",
+  "prompt": "A wooden armchair covered in sheet gold, with legs shaped like lion's legs and two small gold lion heads at the front of the seat, standing on the floor underneath a tall gilded animal-headed couch among stacked chests. Inside a small rock-cut Egyptian tomb chamber as found in 1922: rough pale walls, thick dust, darkness lit by one warm lamp, gold catching the light, nobody's face in view, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 19,
+  "clip": "N05",
+  "q": 1,
+  "k": 0,
+  "name": "throne_back_panel_sun_disc",
+  "look": "X",
+  "file": "EP28_019_N05q01_throne_back_panel_sun_disc.jpg",
+  "prompt": "A close view of the back panel of an ancient Egyptian golden throne: in sheet gold inlaid with silver, blue faience and red glass, a young king sits relaxed on a chair while his queen stands and reaches out to touch his shoulder, and above them a sun disc sends down many thin rays that each end in a tiny hand. A museum still life: the object alone on a plain dark surface, a single source of soft warm light, deep shadows, fine detail, no people's faces, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 20,
+  "clip": "N05",
+  "q": 3,
+  "k": 0,
+  "name": "open_sun_temple_court",
+  "look": "A",
+  "file": "EP28_020_N05q03_open_sun_temple_court.jpg",
+  "prompt": "A wide open-air temple court with no roof in a new desert city, hundreds of small stone offering tables heaped with bread and flowers under a blazing sun, priests in white linen seen from behind raising their arms to the sun. Egypt of the late Eighteenth Dynasty, about 1330 BC: linen kilts and robes, painted columns and mud brick, strong sun or torchlight, every person an invented figure seen from behind or from far away, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 21,
+  "clip": "N05",
+  "q": 5,
+  "k": 0,
+  "name": "old_temple_doors_reopened",
+  "look": "A",
+  "file": "EP28_021_N05q05_old_temple_doors_reopened.jpg",
+  "prompt": "The huge gateway of an old stone temple with tall flagpoles, its great wooden doors being pushed open by men seen from behind, a procession of shaven-headed priests carrying a small gilded boat-shaped shrine on poles into the dark hall. Egypt of the late Eighteenth Dynasty, about 1330 BC: linen kilts and robes, painted columns and mud brick, strong sun or torchlight, every person an invented figure seen from behind or from far away, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 22,
+  "clip": "N05",
+  "q": 8,
+  "k": 0,
+  "name": "name_chiselled_off_wall",
+  "look": "A",
+  "file": "EP28_022_N05q08_name_chiselled_off_wall.jpg",
+  "prompt": "A close view of a carved and painted temple wall with a row of oval name-rings filled with hieroglyphs: one oval has been hacked out, leaving a rough pale scar of chisel marks, the hand of a mason holding a copper chisel still against it. Egypt of the late Eighteenth Dynasty, about 1330 BC: linen kilts and robes, painted columns and mud brick, strong sun or torchlight, every person an invented figure seen from behind or from far away, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 23,
+  "clip": "N06",
+  "q": 0,
+  "k": 0,
+  "name": "many_walking_sticks_in_rows",
+  "look": "X",
+  "file": "EP28_023_N06q00_many_walking_sticks_in_rows.jpg",
+  "prompt": "Dozens of ancient Egyptian walking sticks and staves laid side by side in neat rows on a dark cloth: some covered in gold with curved crook handles, some inlaid with ivory and ebony, some plain reeds. A museum still life: the object alone on a plain dark surface, a single source of soft warm light, deep shadows, fine detail, no people's faces, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 24,
+  "clip": "N06",
+  "q": 2,
+  "k": 0,
+  "name": "young_king_leaning_on_stick",
+  "look": "A",
+  "file": "EP28_024_N06q02_young_king_leaning_on_stick.jpg",
+  "prompt": "An invented slender young king of about eighteen in a pleated white linen robe and a broad collar, seen strictly from behind, leaning his weight on a long staff as he walks slowly along a garden path beside a pool, a young queen beside him also seen from behind. Egypt of the late Eighteenth Dynasty, about 1330 BC: linen kilts and robes, painted columns and mud brick, strong sun or torchlight, every person an invented figure seen from behind or from far away, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 25,
+  "clip": "N06",
+  "q": 3,
+  "k": 0,
+  "name": "scanner_room_closed_tray",
+  "look": "M",
+  "file": "EP28_025_N06q03_scanner_room_closed_tray.jpg",
+  "prompt": "A modern mobile medical CT scanner in a small white room, two technicians in masks and gloves seen from behind sliding a long closed wooden tray covered with a white cloth towards the ring of the scanner, nothing of the tray's contents visible. The present day: soft even light, people in everyday or laboratory clothes seen only from behind or as gloved hands, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 26,
+  "clip": "N07",
+  "q": 0,
+  "k": 0,
+  "name": "dagger_in_gold_sheath_on_linen",
+  "look": "X",
+  "file": "EP28_026_N07q00_dagger_in_gold_sheath_on_linen.jpg",
+  "prompt": "An ancient Egyptian dagger in a richly decorated gold sheath, its handle banded with gold granulation and coloured stone and ending in a round knob of clear rock crystal, lying on folds of old brown linen. A museum still life: the object alone on a plain dark surface, a single source of soft warm light, deep shadows, fine detail, no people's faces, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 27,
+  "clip": "N07",
+  "q": 1,
+  "k": 0,
+  "name": "iron_blade_drawn_beside_sheath",
+  "look": "X",
+  "file": "EP28_027_N07q01_iron_blade_drawn_beside_sheath.jpg",
+  "prompt": "An ancient dagger drawn from its gold sheath and laid beside it: the handle is gold with a clear rock crystal knob, but the blade is plain grey iron with a few dark spots. A museum still life: the object alone on a plain dark surface, a single source of soft warm light, deep shadows, fine detail, no people's faces, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 28,
+  "clip": "N07",
+  "q": 4,
+  "k": 0,
+  "name": "spectrometer_above_blade",
+  "look": "M",
+  "file": "EP28_028_N07q04_spectrometer_above_blade.jpg",
+  "prompt": "A museum laboratory: a small handheld X-ray spectrometer fixed on a stand and pointing down at the grey iron blade of an ancient gold-handled dagger resting on white foam, a pair of blue-gloved hands adjusting the stand, a laptop out of focus behind. The present day: soft even light, people in everyday or laboratory clothes seen only from behind or as gloved hands, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 29,
+  "clip": "N07",
+  "q": 6,
+  "k": 0,
+  "name": "iron_meteorite_in_sand",
+  "look": "O",
+  "file": "EP28_029_N07q06_iron_meteorite_in_sand.jpg",
+  "prompt": "A dark, pitted lump of iron meteorite the size of a loaf of bread lying half buried in pale desert sand, its surface smooth and thumb-printed, low morning sun. A plain, real-looking photograph, muted colour, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 30,
+  "clip": "N07",
+  "q": 7,
+  "k": 0,
+  "name": "fireball_over_desert_night",
+  "look": "A",
+  "file": "EP28_030_N07q07_fireball_over_desert_night.jpg",
+  "prompt": "A brilliant fireball with a long glowing trail crossing the night sky above a desert of dunes and rock, a few tiny invented figures in ancient robes standing far away on a ridge and seen from behind, watching it. Egypt of the late Eighteenth Dynasty, about 1330 BC: linen kilts and robes, painted columns and mud brick, strong sun or torchlight, every person an invented figure seen from behind or from far away, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 31,
+  "clip": "N08",
+  "q": 1,
+  "k": 0,
+  "name": "gilded_shrine_fills_chamber",
+  "look": "T",
+  "file": "EP28_031_N08q01_gilded_shrine_fills_chamber.jpg",
+  "prompt": "A huge box-shaped shrine of gilded wood inlaid with bright blue faience, with double doors closed by ebony bolts, filling a painted tomb chamber so completely that only a narrow gap is left between its sides and the walls. Inside a small rock-cut Egyptian tomb chamber as found in 1922: rough pale walls, thick dust, darkness lit by one warm lamp, gold catching the light, nobody's face in view, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 32,
+  "clip": "N08",
+  "q": 2,
+  "k": 0,
+  "name": "gold_coffin_lid_in_stone_box",
+  "look": "T",
+  "file": "EP28_032_N08q02_gold_coffin_lid_in_stone_box.jpg",
+  "prompt": "Looking down into an open rectangular sarcophagus of yellow quartzite: inside lies a closed, man-shaped coffin of solid gold with crossed arms holding a crook and a flail, its surface dulled by a dark shiny coating. Inside a small rock-cut Egyptian tomb chamber as found in 1922: rough pale walls, thick dust, darkness lit by one warm lamp, gold catching the light, nobody's face in view, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 33,
+  "clip": "N08",
+  "q": 4,
+  "k": 0,
+  "name": "gold_mask_blue_stripes",
+  "look": "X",
+  "file": "EP28_033_N08q04_gold_mask_blue_stripes.jpg",
+  "prompt": "An ancient Egyptian funerary mask of polished gold seen from the front: a striped headcloth with bands of dark blue glass, a vulture and a cobra on the brow, eyes of white quartz and black obsidian outlined in dark blue, a long plaited false beard, a broad collar of coloured inlay. A museum still life: the object alone on a plain dark surface, a single source of soft warm light, deep shadows, fine detail, no people's faces, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 34,
+  "clip": "N08",
+  "q": 8,
+  "k": 0,
+  "name": "mask_beard_repair_gloved_hands",
+  "look": "M",
+  "file": "EP28_034_N08q08_mask_beard_repair_gloved_hands.jpg",
+  "prompt": "A conservation laboratory: two pairs of gloved hands working with a fine wooden tool and a small lamp at the chin of an ancient gold funerary mask with blue stripes resting on a padded stand, seen from the side and from close, no person's face or head anywhere. The present day: soft even light, people in everyday or laboratory clothes seen only from behind or as gloved hands, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 35,
+  "clip": "N09",
+  "q": 0,
+  "k": 0,
+  "name": "plain_wooden_box_among_chests",
+  "look": "T",
+  "file": "EP28_035_N09q00_plain_wooden_box_among_chests.jpg",
+  "prompt": "A plain undecorated wooden box with a rounded lid, tied shut with cord, standing on the floor of a small tomb chamber among much richer gilded shrines and painted chests. Inside a small rock-cut Egyptian tomb chamber as found in 1922: rough pale walls, thick dust, darkness lit by one warm lamp, gold catching the light, nobody's face in view, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 36,
+  "clip": "N09",
+  "q": 1,
+  "k": 0,
+  "name": "two_tiny_gilded_coffins",
+  "look": "X",
+  "file": "EP28_036_N09q01_two_tiny_gilded_coffins.jpg",
+  "prompt": "Two very small man-shaped coffins of dark wood with bands of gold, each about the length of a forearm, lying closed side by side and head to foot inside a plain wooden box. A museum still life: the object alone on a plain dark surface, a single source of soft warm light, deep shadows, fine detail, no people's faces, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 37,
+  "clip": "N10",
+  "q": 0,
+  "k": 0,
+  "name": "black_jackal_on_gold_shrine",
+  "look": "T",
+  "file": "EP28_037_N10q00_black_jackal_on_gold_shrine.jpg",
+  "prompt": "A life-sized statue of a black jackal with tall pointed ears, gilded inside, and a gold collar, lying alert on top of a gilded wooden shrine with carrying poles, a linen cloth draped over its back, in the doorway of a small tomb chamber full of chests. Inside a small rock-cut Egyptian tomb chamber as found in 1922: rough pale walls, thick dust, darkness lit by one warm lamp, gold catching the light, nobody's face in view, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 38,
+  "clip": "N10",
+  "q": 2,
+  "k": 0,
+  "name": "newspaper_presses_1923",
+  "look": "O",
+  "file": "EP28_038_N10q02_newspaper_presses_1923.jpg",
+  "prompt": "A newspaper printing hall of 1923: a great rotary press running, a wide ribbon of paper blurred with speed, printers in aprons and caps seen from behind lifting bundles of papers whose pages are blurred and unreadable. A plain, real-looking photograph, muted colour, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 39,
+  "clip": "N10",
+  "q": 5,
+  "k": 0,
+  "name": "hotel_room_cairo_mosquito_net",
+  "look": "O",
+  "file": "EP28_039_N10q05_hotel_room_cairo_mosquito_net.jpg",
+  "prompt": "An empty hotel bedroom in Cairo in 1923 at night: a brass bed under a white mosquito net with nobody in it, a washstand with a basin, a jug and a folded razor, a single lamp, tall shutters open to the dark. A plain, real-looking photograph, muted colour, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 40,
+  "clip": "N10",
+  "q": 8,
+  "k": 0,
+  "name": "tomb_today_glass_case_visitors",
+  "look": "M",
+  "file": "EP28_040_N10q08_tomb_today_glass_case_visitors.jpg",
+  "prompt": "The plain painted burial chamber of a small Egyptian tomb in the present day: visitors seen from behind standing at a wooden rail, looking down at a closed stone sarcophagus under a sheet of glass and soft electric light. The present day: soft even light, people in everyday or laboratory clothes seen only from behind or as gloved hands, no modern writing, no captions, no labels, no signboards, no logos, no watermark. Cinematic film still from a historical drama, photographed on 35mm anamorphic lenses with shallow depth of field and natural motivated light, real people and real places, photographic realism, not a painting, not a cartoon, no modern writing, no captions, no labels, no signboards, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so heads and key subjects stay clear of the top and bottom edges"
+ }
+]

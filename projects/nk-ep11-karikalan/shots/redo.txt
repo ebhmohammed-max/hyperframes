@@ -1,0 +1,1 @@
+# Pictures to remake in one pass after the last batch (number|why|prompt note). After remaking: sheet.py, crops.py, pack.py for that batch, replace the zip on Drive.

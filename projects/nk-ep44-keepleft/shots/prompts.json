@@ -1,0 +1,135 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "street_morning",
+  "look": "G",
+  "file": "EP44_001_N01q00_street_morning.jpg",
+  "prompt": "The view forward through the windscreen of a small parked car in a quiet residential street of Chennai at sunrise, seen from the right-hand front seat: the top of the steering wheel and the dashboard at the lower right of the frame, nobody in the car; outside, an empty narrow street with compound walls, a neem tree, a parked scooter and a kolam drawn on the ground before a gate, soft golden light. Documentary photography in natural light, no person shown close, no face, no readable number plate or sign. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 1,
+  "k": 0,
+  "name": "right_highway",
+  "look": "G",
+  "file": "EP44_002_N01q01_right_highway.jpg",
+  "prompt": "A wide multi-lane motorway in the United States seen from a high overpass in clear morning light, a steady stream of cars and lorries far below and small, every vehicle travelling on the right-hand side of its carriageway, long shadows, green verges, a far skyline. Documentary photography in natural light, no person shown close, no face, no readable number plate or sign. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 3,
+  "clip": "N02",
+  "q": 0,
+  "k": 0,
+  "name": "india_road_above",
+  "look": "G",
+  "file": "EP44_003_N02q00_india_road_above.jpg",
+  "prompt": "A straight two-lane highway in Tamil Nadu seen from high above at an angle in late afternoon light: a white centre line, lorries with tarpaulin loads, a state bus, cars, motorcycles and one bullock cart, far below and small, every vehicle keeping to the left-hand side of the road in its direction of travel, paddy fields and palmyra palms on both sides. Documentary photography in natural light, no person shown close, no face, no readable number plate or sign. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 4,
+  "clip": "N02",
+  "q": 1,
+  "k": 0,
+  "name": "gazette_shelf",
+  "look": "G",
+  "file": "EP44_004_N02q01_gazette_shelf.jpg",
+  "prompt": "A steel rack in the record room of an Indian government office holding rows of thick bound volumes of law reports and gazettes in worn brown and red cloth bindings with blank spines, bundles of paper tied with tape, a ceiling fan, grey daylight from a barred window, dust, nobody there. Documentary photography in natural light, no person shown close, no face, no readable number plate or sign. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 5,
+  "clip": "N03",
+  "q": 0,
+  "k": 0,
+  "name": "bombay_1930s",
+  "look": "G",
+  "file": "EP44_005_N03q00_bombay_1930s.jpg",
+  "prompt": "A broad street in Bombay in the late 1930s seen from an upper window: black motor cars of the 1930s, a double-deck tram on rails, bullock carts and hand carts, far below and small, all traffic keeping to the left-hand side of the street, stone colonial buildings with arcades, hard tropical sunlight, a few distant figures with their backs to the camera. Documentary photography in natural light, no person shown close, no face, no readable number plate or sign. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 6,
+  "clip": "N04",
+  "q": 0,
+  "k": 0,
+  "name": "coach_road",
+  "look": "G",
+  "file": "EP44_006_N04q00_coach_road.jpg",
+  "prompt": "An English country turnpike road in the 1830s on a grey morning, seen from a low hill: a four-horse stage coach and a heavy farm waggon piled with sacks coming towards each other and about to pass, each keeping to the left-hand side of the muddy road in its direction of travel, hedgerows, elm trees, a milestone, a distant church tower, the people small and far away. Documentary photography in natural light, no person shown close, no face, no readable number plate or sign. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 7,
+  "clip": "N04",
+  "q": 1,
+  "k": 0,
+  "name": "wagon_team",
+  "look": "G",
+  "file": "EP44_007_N04q01_wagon_team.jpg",
+  "prompt": "Close view from the roadside of the lower half of a heavy English farm waggon of the 1830s rolling along a rutted muddy road: the big iron-tyred wooden wheels, the shafts and chains, and the legs and flanks of two draught horses and one mule in harness, wet earth, grey light, no person in the frame. Documentary photography in natural light, no person shown close, no face, no readable number plate or sign. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N05",
+  "q": 0,
+  "k": 0,
+  "name": "w_london_bridge",
+  "look": "W",
+  "file": "EP44_008_N05q00_w_london_bridge.jpg",
+  "work": "Samuel Scott, Old London Bridge, about 1758 (oil on canvas). Reproduction: Wikimedia Commons",
+  "prompt": "REPRODUCTION, not generated. Find: Samuel Scott, Old London Bridge, about 1758 (oil on canvas). Reproduction: Wikimedia Commons"
+ },
+ {
+  "n": 9,
+  "clip": "N05",
+  "q": 0,
+  "k": 1,
+  "name": "bridge_traffic",
+  "look": "G",
+  "file": "EP44_009_N05q00_bridge_traffic.jpg",
+  "prompt": "The narrow roadway of an old stone bridge in London in the 1750s seen from an upper window of a house on the bridge: a tight jam of carts, covered waggons, coaches and pack horses between timber-framed houses, moving in two lines in opposite directions, far below and small, smoke and grey river light at the end of the street, the people tiny and turned away. Documentary photography in natural light, no person shown close, no face, no readable number plate or sign. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 10,
+  "clip": "N05",
+  "q": 2,
+  "k": 0,
+  "name": "coach_box",
+  "look": "G",
+  "file": "EP44_010_N05q02_coach_box.jpg",
+  "prompt": "An English road coach of about 1800 on a country road, seen from behind and a little above: on the high box seat at the front the coachman sits at the right-hand end of the bench with a long whip held out in his right hand, the left half of the bench empty, he is seen only from behind in a caped greatcoat and hat; ahead of the four horses the road runs on between hedges and another waggon approaches far off on the other side. Documentary photography in natural light, no person shown close, no face, no readable number plate or sign. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N05",
+  "q": 3,
+  "k": 0,
+  "name": "w_conestoga",
+  "look": "W",
+  "file": "EP44_011_N05q03_w_conestoga.jpg",
+  "work": "Newbold Hough Trotter, Conestoga Wagon, 1883 (oil on canvas). State Museum of Pennsylvania, Harrisburg",
+  "prompt": "REPRODUCTION, not generated. Find: Newbold Hough Trotter, Conestoga Wagon, 1883 (oil on canvas). State Museum of Pennsylvania, Harrisburg"
+ },
+ {
+  "n": 12,
+  "clip": "N06",
+  "q": 1,
+  "k": 0,
+  "name": "w_dagen_h",
+  "look": "W",
+  "file": "EP44_012_N06q01_w_dagen_h.jpg",
+  "work": "Kungsgatan, Stockholm, 3 September 1967, the morning of the change to right-hand traffic. Photograph: Jan Collsiöö (public domain in Sweden)",
+  "prompt": "REPRODUCTION, not generated. Find: Kungsgatan, Stockholm, 3 September 1967, the morning of the change to right-hand traffic. Photograph: Jan Collsiöö (public domain in Sweden)"
+ },
+ {
+  "n": 13,
+  "clip": "N06",
+  "q": 4,
+  "k": 0,
+  "name": "india_road_dusk",
+  "look": "G",
+  "file": "EP44_013_N06q04_india_road_dusk.jpg",
+  "prompt": "A narrow tarred country road in Tamil Nadu at dusk seen from behind and from the middle of the road: a bullock cart with a load of straw and, further ahead, a lorry with its tail lamps lit, both going away from the camera and both keeping to the left-hand edge of the road, tamarind trees arching over the road, an orange sky, the cart driver a small dark shape seen from behind. Documentary photography in natural light, no person shown close, no face, no readable number plate or sign. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ }
+]

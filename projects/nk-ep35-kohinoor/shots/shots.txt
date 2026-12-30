@@ -1,0 +1,33 @@
+# EP35 shot list source. clip|line (0-based)|name|look|subject.  Looks and cast: shots/expand.py ({GEM}, {ARMLET}).
+# Rules of this film: no real person's face (the rulers are hands, sleeves, backs or far shapes, never portraits); no killing, no
+# torture, no battle at close range; the diamond is an invented stone; no writing and no map in any picture (the ledger, the terms
+# and the route are drawn in code).
+# Rows are only ever added at the end of the file: the running number of a picture is its row number.
+# N01 opening: Lahore, 29 March 1849
+N01|0|boy_maharaja_walks_into_mirrored_hall|S|the mirrored hall of a great Mughal-era fort in Lahore in 1849, walls and ceiling covered in small convex mirrors and white marble inlay, a ten-year-old boy in a silk robe and a jewelled turban seen from behind walking slowly down the middle of the hall, rows of Sikh courtiers in turbans and a few European officials in dark frock coats standing at the sides far away with their backs or sides to the camera, morning light through arches
+N01|1|blank_paper_quill_and_seal_on_a_table|X|a single large sheet of handmade paper lying on a table covered with a dark green cloth, the sheet blank, beside it a quill pen in a brass inkstand, a stick of red sealing wax and a brass seal, the edge of a carved marble column behind
+N01|3|invented_crown_with_large_diamond_behind_glass|X|an invented royal crown of platinum-coloured metal set with small diamonds, with one very large oval brilliant-cut clear diamond in the cross at its front, standing on a dark purple velvet cushion inside a glass case in a dark vault, small spotlights from above
+N01|4|open_ruled_ledger_on_a_desk|X|a large old leather-bound ledger lying open on a dark wooden desk, its pages ruled by hand into four empty columns with nothing written in them, a brass oil lamp, a steel pen and an inkwell beside it
+# N02 before the record
+N02|0|diamond_diggings_on_a_river_bank|P|alluvial diamond diggings on the bank of a wide river in the Deccan in the seventeenth century, hundreds of shallow pits in red gravel, labourers far away carrying baskets and washing gravel in sieves at the water's edge, low rocky hills behind, hazy morning light
+N02|1|hand_holds_rough_diamond_over_blank_manuscript|H|the hand of a sixteenth-century Central Asian prince in a quilted brocade sleeve holding a large clear diamond between thumb and fingers above an open manuscript with blank cream pages, inside a campaign tent, a reed pen and an inkpot on a low table
+N02|2|gem_merchant_from_behind_in_a_treasury|S|a European gem merchant of the 1660s in a dark coat and wide hat seen from behind, bending over a tray of large gems held out by a servant whose face is hidden, inside a treasury room with cusped Mughal arches of white marble and red sandstone, light from a high window
+# N03 Delhi, 1739
+N03|0|army_column_enters_a_walled_city|P|a long column of horsemen and laden camels entering the gate of a great red sandstone walled city on the north Indian plain in 1739, seen from very far away and from above, dust rising over the column, domes and minarets inside the walls, late afternoon sun
+N03|1|jewelled_throne_in_an_empty_hall|X|a low wide golden throne under a canopy carried on twelve slender jewelled columns, with two jewelled peacocks on top of the canopy, covered in rubies, emeralds, pearls and diamonds, standing alone in an empty hall of white marble with cusped arches, nobody there, soft daylight from the side
+N03|2|two_turbans_and_a_diamond_in_the_folds|H|two pairs of hands of eighteenth-century nobles in brocade sleeves exchanging two silk turbans over a low table, a large clear diamond showing among the folds of one turban, a Mughal palace room behind out of focus
+# N04 1747
+N04|0|royal_tent_on_a_plain_at_night|P|a very large royal campaign tent of red and gold cloth standing on a dark plain at night in Persia in 1747, torches burning at its entrance, the tent flap open and nobody in sight, other tents far away, wind in the cloth, stars
+N04|3|armlet_on_a_forearm_in_a_durbar_tent|H|the forearm of an Afghan king of 1808 in a dark velvet sleeve resting on a silk bolster, wearing {ARMLET}, inside a tent hung with shawls, the dark shape of a European envoy in a cocked hat far behind and out of focus with his back to the camera
+# N05 Lahore, 1813
+N05|0|tired_riders_arrive_at_a_fort_gate_at_dusk|P|a small party of tired riders and two covered carts arriving at the huge gate of a Mughal fort in Lahore at dusk in 1813, seen from far away, the riders small dark shapes, lamps lit on the gate, a dusty road
+N05|2|jewellers_hands_weigh_a_diamond|H|the hands of two Indian jewellers of the early nineteenth century in white cotton sleeves examining {GEM} on a white cloth by the light of an oil lamp, a small brass balance scale and tweezers beside it
+N05|3|caravan_of_camels_with_identical_boxes|P|a caravan of forty camels walking in single file across the flat plain of the Punjab in the 1830s, every camel carrying two identical plain wooden boxes, horsemen with lances riding beside them, seen from far away, low winter sun and long shadows
+# N06 1849 and the voyage
+N06|0|childs_arm_with_a_great_armlet|H|the small arm of a five-year-old boy in a sleeve of gold silk resting on the arm of a very large golden chair, wearing {ARMLET} that is far too big for the arm, only the arm and part of the lap in the frame
+N06|5|sealed_iron_strongbox_in_a_ships_cabin|X|a small iron strongbox tied with red tape and closed with red wax seals standing on the table of a wooden cabin in a naval paddle steamer of 1850, a brass porthole with grey sea outside, an oil lamp swinging slightly
+# N07 London
+N07|0|crowd_queues_at_a_caged_gem_in_a_glass_hall|S|the inside of a vast iron and glass exhibition hall in London in 1851, a crowd of visitors in bonnets and top hats seen from behind queuing towards a gilded cage shaped like a birdcage on a pedestal with a single gem inside it, daylight pouring through the glass roof, tall elm trees inside the hall
+N07|1|diamond_cutters_hands_at_a_steam_wheel|H|the hands of a diamond cutter in rolled shirtsleeves in 1852 holding a large diamond set in a metal holder against a spinning horizontal iron grinding wheel, a belt drive from a small steam engine behind, fine grey dust, a Victorian workshop
+# N08 today
+N08|0|old_fortress_by_a_river_on_a_grey_morning|P|a medieval stone fortress with a square white central keep and round corner turrets standing beside a wide grey river in a modern city on an overcast morning today, seen from across the water, visitors small and far away on the embankment

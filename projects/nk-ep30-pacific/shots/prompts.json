@@ -1,0 +1,302 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "airliner_climbing_from_coastal_airport",
+  "look": "J",
+  "file": "EP30_001_N01q00_airliner_climbing_from_coastal_airport.jpg",
+  "prompt": "A white twin-engine wide-body airliner climbing just after take-off over a hazy coastal city and a pale beach, seen from the side at a distance, landing gear retracting. A present-day long-haul flight: a modern twin-engine wide-body airliner in plain white without any markings, or its cabin; soft natural light; any person an invented figure seen only from behind or from far away; any screen blank or out of focus. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 0,
+  "k": 1,
+  "name": "passenger_from_behind_seatback_screen",
+  "look": "J",
+  "file": "EP30_002_N01q00_passenger_from_behind_seatback_screen.jpg",
+  "prompt": "Inside an airliner cabin, looking over the shoulder of a seated passenger from behind at a small seat-back screen glowing soft blue and completely out of focus, window light along the seat rows. A present-day long-haul flight: a modern twin-engine wide-body airliner in plain white without any markings, or its cabin; soft natural light; any person an invented figure seen only from behind or from far away; any screen blank or out of focus. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 3,
+  "clip": "N01",
+  "q": 2,
+  "k": 0,
+  "name": "empty_ocean_from_cabin_window",
+  "look": "J",
+  "file": "EP30_003_N01q02_empty_ocean_from_cabin_window.jpg",
+  "prompt": "The view from an airliner cabin window: the wing tip and below it an endless empty dark blue ocean with small scattered clouds to the horizon. A present-day long-haul flight: a modern twin-engine wide-body airliner in plain white without any markings, or its cabin; soft natural light; any person an invented figure seen only from behind or from far away; any screen blank or out of focus. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 4,
+  "clip": "N02",
+  "q": 0,
+  "k": 0,
+  "name": "airliner_at_gate_midday",
+  "look": "J",
+  "file": "EP30_004_N02q00_airliner_at_gate_midday.jpg",
+  "prompt": "A white twin-engine wide-body airliner parked at an airport gate with the boarding bridge attached and baggage carts beside it, midday sun, heat haze on the apron, seen from ground level in front of the nose. A present-day long-haul flight: a modern twin-engine wide-body airliner in plain white without any markings, or its cabin; soft natural light; any person an invented figure seen only from behind or from far away; any screen blank or out of focus. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 5,
+  "clip": "N02",
+  "q": 2,
+  "k": 0,
+  "name": "brass_dividers_compass_plain_globe",
+  "look": "X",
+  "file": "EP30_005_N02q02_brass_dividers_compass_plain_globe.jpg",
+  "prompt": "A pair of old brass dividers, a brass ship's compass and a small antique globe whose surface is plain worn parchment without any drawing, on a dark wooden table. A still life: the things alone on a dark table, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 6,
+  "clip": "N02",
+  "q": 2,
+  "k": 1,
+  "name": "helmsman_from_behind_sailing_ship",
+  "look": "H",
+  "file": "EP30_006_N02q02_helmsman_from_behind_sailing_ship.jpg",
+  "prompt": "The sixteenth century: a helmsman seen from behind holding the tiller of a wooden sailing ship, a small binnacle compass beside him, an open sea horizon at dawn ahead. A historical scene of the period named, with aircraft, ships and things of that period carrying no markings, every person an invented figure seen from behind or from far away, the muted colour of old film. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 7,
+  "clip": "N02",
+  "q": 4,
+  "k": 0,
+  "name": "string_pulled_tight_on_plain_globe",
+  "look": "X",
+  "file": "EP30_007_N02q04_string_pulled_tight_on_plain_globe.jpg",
+  "prompt": "Two hands holding a thin white string pulled tight across the curved surface of a plain smooth pale blue globe without any drawing, the string making a clean arc over the upper part of the sphere. A still life: the things alone on a dark table, a single source of soft warm light, deep shadows, fine detail, nothing that can be read, no faces. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N03",
+  "q": 0,
+  "k": 0,
+  "name": "airliner_from_above_over_open_ocean",
+  "look": "J",
+  "file": "EP30_008_N03q00_airliner_from_above_over_open_ocean.jpg",
+  "prompt": "A white twin-engine airliner seen from high above, small against a vast dark blue ocean with a thin line of cloud, flying from right to left. A present-day long-haul flight: a modern twin-engine wide-body airliner in plain white without any markings, or its cabin; soft natural light; any person an invented figure seen only from behind or from far away; any screen blank or out of focus. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N03",
+  "q": 0,
+  "k": 1,
+  "name": "coastline_receding_behind_wing",
+  "look": "J",
+  "file": "EP30_009_N03q00_coastline_receding_behind_wing.jpg",
+  "prompt": "From an airliner window looking back along the wing: a long mountainous coastline fading into haze behind, open ocean below and ahead. A present-day long-haul flight: a modern twin-engine wide-body airliner in plain white without any markings, or its cabin; soft natural light; any person an invented figure seen only from behind or from far away; any screen blank or out of focus. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 10,
+  "clip": "N03",
+  "q": 1,
+  "k": 0,
+  "name": "engine_under_wing_from_window",
+  "look": "J",
+  "file": "EP30_010_N03q01_engine_under_wing_from_window.jpg",
+  "prompt": "A large turbofan engine hanging under the wing of an airliner in flight seen from a cabin window, sunlight on the round nacelle, ocean far below. A present-day long-haul flight: a modern twin-engine wide-body airliner in plain white without any markings, or its cabin; soft natural light; any person an invented figure seen only from behind or from far away; any screen blank or out of focus. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N03",
+  "q": 2,
+  "k": 0,
+  "name": "fifties_twin_propeller_airliner_on_apron",
+  "look": "H",
+  "file": "EP30_011_N03q02_fifties_twin_propeller_airliner_on_apron.jpg",
+  "prompt": "The early nineteen-fifties: a polished bare-metal twin-engine propeller airliner standing on a concrete apron, one ground crewman in overalls seen from behind walking toward it. A historical scene of the period named, with aircraft, ships and things of that period carrying no markings, every person an invented figure seen from behind or from far away, the muted colour of old film. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 12,
+  "clip": "N04",
+  "q": 0,
+  "k": 0,
+  "name": "turbofan_fan_blades_in_hangar",
+  "look": "J",
+  "file": "EP30_012_N04q00_turbofan_fan_blades_in_hangar.jpg",
+  "prompt": "The front of a large modern turbofan engine in a maintenance hangar, the curved fan blades and the spinner filling the frame, a mechanic seen from behind far to one side. A present-day long-haul flight: a modern twin-engine wide-body airliner in plain white without any markings, or its cabin; soft natural light; any person an invented figure seen only from behind or from far away; any screen blank or out of focus. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 13,
+  "clip": "N04",
+  "q": 0,
+  "k": 1,
+  "name": "twinjet_above_atlantic_cloud",
+  "look": "H",
+  "file": "EP30_013_N04q00_twinjet_above_atlantic_cloud.jpg",
+  "prompt": "The nineteen-eighties: a twin-engine wide-body jet airliner in plain white cruising above a solid deck of cloud at sunrise, seen from slightly above and behind. A historical scene of the period named, with aircraft, ships and things of that period carrying no markings, every person an invented figure seen from behind or from far away, the muted colour of old film. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 14,
+  "clip": "N04",
+  "q": 3,
+  "k": 0,
+  "name": "two_pilots_from_behind_ocean_ahead",
+  "look": "J",
+  "file": "EP30_014_N04q03_two_pilots_from_behind_ocean_ahead.jpg",
+  "prompt": "An airliner cockpit seen from behind the two seats, the two pilots as dark silhouettes from behind, the instrument panel dim and out of focus, bright ocean and cloud through the windscreen. A present-day long-haul flight: a modern twin-engine wide-body airliner in plain white without any markings, or its cabin; soft natural light; any person an invented figure seen only from behind or from far away; any screen blank or out of focus. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 15,
+  "clip": "N04",
+  "q": 3,
+  "k": 1,
+  "name": "lonely_island_runway_from_air",
+  "look": "O",
+  "file": "EP30_015_N04q03_lonely_island_runway_from_air.jpg",
+  "prompt": "A single long runway on a small flat island in the middle of an empty ocean, seen from the air on approach, surf around the shore. The open Pacific: sea, cloud and remote islands in clear natural light, nobody close to the camera. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 16,
+  "clip": "N05",
+  "q": 0,
+  "k": 0,
+  "name": "volcanic_island_chain_in_mist",
+  "look": "O",
+  "file": "EP30_016_N05q00_volcanic_island_chain_in_mist.jpg",
+  "prompt": "A chain of treeless volcanic islands with snow-streaked cones rising out of a cold grey sea, low mist around their shores, seen from high above. The open Pacific: sea, cloud and remote islands in clear natural light, nobody close to the camera. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 17,
+  "clip": "N05",
+  "q": 3,
+  "k": 0,
+  "name": "coral_atoll_with_one_runway",
+  "look": "O",
+  "file": "EP30_017_N05q03_coral_atoll_with_one_runway.jpg",
+  "prompt": "A small low coral atoll with white beaches and a turquoise lagoon, one long old concrete runway crossing it from end to end, a few low buildings, seen from the air. The open Pacific: sea, cloud and remote islands in clear natural light, nobody close to the camera. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 18,
+  "clip": "N05",
+  "q": 3,
+  "k": 1,
+  "name": "seabirds_on_cracked_runway",
+  "look": "O",
+  "file": "EP30_018_N05q03_seabirds_on_cracked_runway.jpg",
+  "prompt": "Large white seabirds with dark wings standing and nesting along the edge of an old cracked concrete runway on a flat island, grass growing in the cracks, the sea beyond. The open Pacific: sea, cloud and remote islands in clear natural light, nobody close to the camera. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 19,
+  "clip": "N05",
+  "q": 4,
+  "k": 0,
+  "name": "weathered_hangar_beside_runway",
+  "look": "O",
+  "file": "EP30_019_N05q04_weathered_hangar_beside_runway.jpg",
+  "prompt": "An old weathered wartime hangar and a small empty control tower beside a quiet runway on a low island, palm trees bent by the wind, nobody in view. The open Pacific: sea, cloud and remote islands in clear natural light, nobody close to the camera. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 20,
+  "clip": "N06",
+  "q": 0,
+  "k": 0,
+  "name": "cirrus_streaks_at_high_altitude",
+  "look": "O",
+  "file": "EP30_020_N06q00_cirrus_streaks_at_high_altitude.jpg",
+  "prompt": "Long parallel streaks of thin cirrus cloud racing across a dark blue high-altitude sky above a lower cloud deck, seen from an aircraft, the curve of the horizon just visible. The open Pacific: sea, cloud and remote islands in clear natural light, nobody close to the camera. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 21,
+  "clip": "N06",
+  "q": 2,
+  "k": 0,
+  "name": "balloon_release_near_snow_cone_mountain",
+  "look": "H",
+  "file": "EP30_021_N06q02_balloon_release_near_snow_cone_mountain.jpg",
+  "prompt": "The nineteen-twenties in Japan: a man in a dark coat seen from behind releasing a small white weather balloon in a field beside a wooden observatory hut, a brass theodolite on a tripod next to him, a snow-capped conical mountain far in the distance. A historical scene of the period named, with aircraft, ships and things of that period carrying no markings, every person an invented figure seen from behind or from far away, the muted colour of old film. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 22,
+  "clip": "N06",
+  "q": 3,
+  "k": 0,
+  "name": "fifties_four_propeller_airliner_above_cloud",
+  "look": "H",
+  "file": "EP30_022_N06q03_fifties_four_propeller_airliner_above_cloud.jpg",
+  "prompt": "The early nineteen-fifties: a large double-deck four-engine propeller airliner in bare metal flying above towering clouds at dusk. A historical scene of the period named, with aircraft, ships and things of that period carrying no markings, every person an invented figure seen from behind or from far away, the muted colour of old film. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 23,
+  "clip": "N07",
+  "q": 2,
+  "k": 0,
+  "name": "controllers_from_behind_dark_room",
+  "look": "J",
+  "file": "EP30_023_N07q02_controllers_from_behind_dark_room.jpg",
+  "prompt": "An air traffic control room at night: two controllers seen from behind at wide consoles, their screens glowing green and blue with soft out-of-focus shapes, nothing readable. A present-day long-haul flight: a modern twin-engine wide-body airliner in plain white without any markings, or its cabin; soft natural light; any person an invented figure seen only from behind or from far away; any screen blank or out of focus. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 24,
+  "clip": "N07",
+  "q": 2,
+  "k": 1,
+  "name": "contrails_over_ocean_at_dusk",
+  "look": "O",
+  "file": "EP30_024_N07q02_contrails_over_ocean_at_dusk.jpg",
+  "prompt": "Several long parallel contrails stretching to the horizon over a darkening ocean at dusk, seen from above the clouds. The open Pacific: sea, cloud and remote islands in clear natural light, nobody close to the camera. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 25,
+  "clip": "N08",
+  "q": 0,
+  "k": 0,
+  "name": "coast_of_japan_at_dawn_from_air",
+  "look": "J",
+  "file": "EP30_025_N08q00_coast_of_japan_at_dawn_from_air.jpg",
+  "prompt": "Descending toward a green mountainous coast with a fringe of surf at dawn, seen through an airliner window past the wing, low sun on the sea. A present-day long-haul flight: a modern twin-engine wide-body airliner in plain white without any markings, or its cabin; soft natural light; any person an invented figure seen only from behind or from far away; any screen blank or out of focus. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 26,
+  "clip": "N08",
+  "q": 0,
+  "k": 1,
+  "name": "wing_flaps_extended_in_cloud",
+  "look": "J",
+  "file": "EP30_026_N08q00_wing_flaps_extended_in_cloud.jpg",
+  "prompt": "An airliner wing with its flaps extended passing through thin cloud during descent, seen from a cabin window. A present-day long-haul flight: a modern twin-engine wide-body airliner in plain white without any markings, or its cabin; soft natural light; any person an invented figure seen only from behind or from far away; any screen blank or out of focus. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 27,
+  "clip": "N08",
+  "q": 5,
+  "k": 0,
+  "name": "twinjet_over_dark_southern_sea_moon",
+  "look": "J",
+  "file": "EP30_027_N08q05_twinjet_over_dark_southern_sea_moon.jpg",
+  "prompt": "A white twin-engine airliner very small above a vast dark southern ocean at night, a low moon laying a path of light on the water. A present-day long-haul flight: a modern twin-engine wide-body airliner in plain white without any markings, or its cabin; soft natural light; any person an invented figure seen only from behind or from far away; any screen blank or out of focus. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 28,
+  "clip": "N09",
+  "q": 0,
+  "k": 0,
+  "name": "earth_from_orbit_all_ocean",
+  "look": "O",
+  "file": "EP30_028_N09q00_earth_from_orbit_all_ocean.jpg",
+  "prompt": "The Earth seen from space on the side that is almost entirely blue ocean, swirls of white cloud, only thin slivers of land at the edges, black sky around it. The open Pacific: sea, cloud and remote islands in clear natural light, nobody close to the camera. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 29,
+  "clip": "N09",
+  "q": 2,
+  "k": 0,
+  "name": "main_wheels_touching_runway",
+  "look": "J",
+  "file": "EP30_029_N09q02_main_wheels_touching_runway.jpg",
+  "prompt": "The main landing gear of a wide-body airliner touching down on a runway, a puff of white tyre smoke, low sun, seen from the side at ground level. A present-day long-haul flight: a modern twin-engine wide-body airliner in plain white without any markings, or its cabin; soft natural light; any person an invented figure seen only from behind or from far away; any screen blank or out of focus. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 30,
+  "clip": "N09",
+  "q": 2,
+  "k": 1,
+  "name": "hand_switching_off_seatback_screen",
+  "look": "J",
+  "file": "EP30_030_N09q02_hand_switching_off_seatback_screen.jpg",
+  "prompt": "A passenger's hand reaching toward a small seat-back screen that has just gone dark, cabin lights coming on, seen from behind over the shoulder. A present-day long-haul flight: a modern twin-engine wide-body airliner in plain white without any markings, or its cabin; soft natural light; any person an invented figure seen only from behind or from far away; any screen blank or out of focus. Cinematic still from a documentary film, photographed on 35mm anamorphic lenses with natural light, photographic realism, not a painting, not a cartoon, no writing, no captions, no labels, no signboards, no logos, no airline markings, no watermark, no map, no flags, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ }
+]

@@ -1,0 +1,311 @@
+[
+ {
+  "n": 1,
+  "clip": "N01",
+  "q": 0,
+  "k": 0,
+  "name": "throne_empty",
+  "look": "G",
+  "file": "EP42_001_N01q00_throne_empty.jpg",
+  "prompt": "An empty royal throne of the seventeenth century in a dark Indo-Persian audience hall: a low wide seat of white marble with a gold canopy on four slender columns, silk cushions, nobody sitting on it, a shaft of dusty daylight falling on it from a high arched window, rows of carved red sandstone columns going back into shadow, no people at all. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 2,
+  "clip": "N01",
+  "q": 2,
+  "k": 0,
+  "name": "w_sj_globe",
+  "look": "W",
+  "file": "EP42_002_N01q02_w_sj_globe.jpg",
+  "work": "Hashim, The Emperor Shah Jahan standing upon a globe, dated 1629 (Freer Gallery of Art, Washington)",
+  "prompt": "REPRODUCTION, not generated. Find: Hashim, The Emperor Shah Jahan standing upon a globe, dated 1629 (Freer Gallery of Art, Washington)"
+ },
+ {
+  "n": 3,
+  "clip": "N02",
+  "q": 0,
+  "k": 0,
+  "name": "w_babur",
+  "look": "W",
+  "file": "EP42_003_N02q00_w_babur.jpg",
+  "work": "Idealised portrait of Babur reading, painted in India about 1605–1615 (British Museum 1921,1011,0.3)",
+  "prompt": "REPRODUCTION, not generated. Find: Idealised portrait of Babur reading, painted in India about 1605–1615 (British Museum 1921,1011,0.3)"
+ },
+ {
+  "n": 4,
+  "clip": "N02",
+  "q": 2,
+  "k": 0,
+  "name": "panipat_plain",
+  "look": "G",
+  "file": "EP42_004_N02q02_panipat_plain.jpg",
+  "prompt": "A wide flat dusty plain in north India at dawn in the year 1526, seen from a low rise far away: a long straight line of several hundred wooden ox-carts tied together like a wall, small bronze cannon in the gaps, tiny distant figures, far across the plain a huge dust cloud raised by an approaching army with the small dark shapes of war elephants in it. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 5,
+  "clip": "N02",
+  "q": 4,
+  "k": 0,
+  "name": "w_panipat",
+  "look": "W",
+  "file": "EP42_005_N02q04_w_panipat.jpg",
+  "work": "The battle of Panipat, double page from a Baburnama manuscript of about 1598 (National Museum, New Delhi)",
+  "prompt": "REPRODUCTION, not generated. Find: The battle of Panipat, double page from a Baburnama manuscript of about 1598 (National Museum, New Delhi)"
+ },
+ {
+  "n": 6,
+  "clip": "N03",
+  "q": 0,
+  "k": 0,
+  "name": "w_humayun",
+  "look": "W",
+  "file": "EP42_006_N03q00_w_humayun.jpg",
+  "work": "Portrait of Humayun, painted in Kabul about 1550–55",
+  "prompt": "REPRODUCTION, not generated. Find: Portrait of Humayun, painted in Kabul about 1550–55"
+ },
+ {
+  "n": 7,
+  "clip": "N03",
+  "q": 3,
+  "k": 0,
+  "name": "desert_flight",
+  "look": "G",
+  "file": "EP42_007_N03q03_desert_flight.jpg",
+  "prompt": "A small party of about twenty riders on horses and a few camels crossing the Thar desert at dusk in the sixteenth century, seen from far behind and above, tiny dark figures on a ridge of dunes, a dull red sun low in a hazy sky. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 8,
+  "clip": "N03",
+  "q": 5,
+  "k": 0,
+  "name": "library_stairs",
+  "look": "G",
+  "file": "EP42_008_N03q05_library_stairs.jpg",
+  "prompt": "A steep narrow staircase of worn red sandstone steps inside a small sixteenth-century octagonal tower in Delhi, seen from the bottom looking up, evening light from an open doorway at the top, a few old books on a stone ledge, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 9,
+  "clip": "N04",
+  "q": 0,
+  "k": 0,
+  "name": "w_akbar",
+  "look": "W",
+  "file": "EP42_009_N04q00_w_akbar.jpg",
+  "work": "Govardhan, Akbar with a lion and a calf, about 1630 (Metropolitan Museum of Art, New York)",
+  "prompt": "REPRODUCTION, not generated. Find: Govardhan, Akbar with a lion and a calf, about 1630 (Metropolitan Museum of Art, New York)"
+ },
+ {
+  "n": 10,
+  "clip": "N04",
+  "q": 3,
+  "k": 0,
+  "name": "sandstone_court",
+  "look": "G",
+  "file": "EP42_010_N04q03_sandstone_court.jpg",
+  "prompt": "A great empty courtyard of a sixteenth-century red sandstone palace city in north India in clear morning light: carved pavilions with slender columns and stone umbrellas, a long colonnade, long shadows, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 11,
+  "clip": "N04",
+  "q": 4,
+  "k": 0,
+  "name": "w_chittor",
+  "look": "W",
+  "file": "EP42_011_N04q04_w_chittor.jpg",
+  "work": "A mine explodes during the siege of Chittor in 1567, page from the Akbarnama, about 1590–95 (Victoria and Albert Museum, London)",
+  "prompt": "REPRODUCTION, not generated. Find: A mine explodes during the siege of Chittor in 1567, page from the Akbarnama, about 1590–95 (Victoria and Albert Museum, London)"
+ },
+ {
+  "n": 12,
+  "clip": "N05",
+  "q": 0,
+  "k": 0,
+  "name": "w_jahangir",
+  "look": "W",
+  "file": "EP42_012_N05q00_w_jahangir.jpg",
+  "work": "Portrait of Jahangir, Mughal miniature, early seventeenth century",
+  "prompt": "REPRODUCTION, not generated. Find: Portrait of Jahangir, Mughal miniature, early seventeenth century"
+ },
+ {
+  "n": 13,
+  "clip": "N05",
+  "q": 1,
+  "k": 0,
+  "name": "w_weighing",
+  "look": "W",
+  "file": "EP42_013_N05q01_w_weighing.jpg",
+  "work": "Manohar, Jahangir weighs Prince Khurram, page from the Tuzuk-i Jahangiri, about 1610–1615 (British Museum, London)",
+  "prompt": "REPRODUCTION, not generated. Find: Manohar, Jahangir weighs Prince Khurram, page from the Tuzuk-i Jahangiri, about 1610–1615 (British Museum, London)"
+ },
+ {
+  "n": 14,
+  "clip": "N06",
+  "q": 0,
+  "k": 0,
+  "name": "taj_dawn",
+  "look": "G",
+  "file": "EP42_014_N06q00_taj_dawn.jpg",
+  "prompt": "The Taj Mahal at Agra seen from across the Yamuna river at first light: the white marble domed tomb with its four minarets small and whole in the middle of the frame, mist on the water, a sandy bank with one small wooden boat, no people. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 15,
+  "clip": "N06",
+  "q": 3,
+  "k": 0,
+  "name": "w_sj_dara",
+  "look": "W",
+  "file": "EP42_015_N06q03_w_sj_dara.jpg",
+  "work": "Govardhan, Shah Jahan and Dara Shikoh on horseback, about 1638 (Victoria and Albert Museum, London)",
+  "prompt": "REPRODUCTION, not generated. Find: Govardhan, Shah Jahan and Dara Shikoh on horseback, about 1638 (Victoria and Albert Museum, London)"
+ },
+ {
+  "n": 16,
+  "clip": "N06",
+  "q": 4,
+  "k": 0,
+  "name": "fort_window",
+  "look": "G",
+  "file": "EP42_016_N06q04_fort_window.jpg",
+  "prompt": "The view from inside a dim white marble pavilion in a seventeenth-century fort at Agra: a carved arch and a pierced marble screen, through the arch a wide river and far off, small and pale in the haze, a white domed tomb with four minarets; an empty low bed by the arch, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 17,
+  "clip": "N07",
+  "q": 0,
+  "k": 0,
+  "name": "w_aurangzeb",
+  "look": "W",
+  "file": "EP42_017_N07q00_w_aurangzeb.jpg",
+  "work": "Aurangzeb holding court with a hawk on his wrist, Mughal painting of about 1660",
+  "prompt": "REPRODUCTION, not generated. Find: Aurangzeb holding court with a hawk on his wrist, Mughal painting of about 1660"
+ },
+ {
+  "n": 18,
+  "clip": "N07",
+  "q": 3,
+  "k": 0,
+  "name": "camp_city",
+  "look": "G",
+  "file": "EP42_018_N07q03_camp_city.jpg",
+  "prompt": "A vast army camp of the late seventeenth century on the dry Deccan plateau seen from a hill at dusk: thousands of cloth tents spread to the horizon like a city, a few large red royal tents in the middle, cooking smoke, and far off a dark flat-topped hill with the walls of a fort. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 19,
+  "clip": "N07",
+  "q": 5,
+  "k": 0,
+  "name": "open_grave",
+  "look": "G",
+  "file": "EP42_019_N07q05_open_grave.jpg",
+  "prompt": "A very simple grave in a small open courtyard in the Deccan: a low plain platform with bare earth on top and a small green basil plant growing in it, open to the sky with no roof and no dome, low whitewashed walls, soft overcast daylight, nobody there. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 20,
+  "clip": "N08",
+  "q": 0,
+  "k": 0,
+  "name": "red_fort_dusk",
+  "look": "G",
+  "file": "EP42_020_N08q00_red_fort_dusk.jpg",
+  "prompt": "The long red sandstone wall and the great gate of the Red Fort in Delhi at dusk as it might have looked in the eighteenth century: battlemented walls, two octagonal towers beside the gate, an empty dusty ground in front, a darkening sky, crows in the air, no people, no flag. Documentary photography in natural light, no person shown close, no face. Cinematic colour still from a historical documentary film, photographic realism, natural colours, physically plausible light, not a painting, not a cartoon, no faces visible, no close figures, no blood, no writing, no captions, no inscriptions, no calligraphy, no lettering, no numbers, no flags with symbols, no logos, no watermark, full-bleed 16:9 image filling the whole frame edge to edge with no black bars, composed for a 2.2:1 widescreen crop so key subjects stay clear of the top and bottom edges"
+ },
+ {
+  "n": 21,
+  "clip": "N08",
+  "q": 3,
+  "k": 0,
+  "name": "w_nadir",
+  "look": "W",
+  "file": "EP42_021_N08q03_w_nadir.jpg",
+  "work": "Nadir Shah on the Peacock Throne after his defeat of Muhammad Shah, Indian painting of about 1850 (San Diego Museum of Art)",
+  "prompt": "REPRODUCTION, not generated. Find: Nadir Shah on the Peacock Throne after his defeat of Muhammad Shah, Indian painting of about 1850 (San Diego Museum of Art)"
+ },
+ {
+  "n": 22,
+  "clip": "N08",
+  "q": 5,
+  "k": 0,
+  "name": "w_zafar",
+  "look": "W",
+  "file": "EP42_022_N08q05_w_zafar.jpg",
+  "work": "Bahadur Shah Zafar in captivity in Delhi, photograph of 1858 before his exile to Rangoon",
+  "prompt": "REPRODUCTION, not generated. Find: Bahadur Shah Zafar in captivity in Delhi, photograph of 1858 before his exile to Rangoon"
+ },
+ {
+  "n": 23,
+  "clip": "N07",
+  "q": 4,
+  "k": 0,
+  "name": "w_aurangzeb_old",
+  "look": "W",
+  "file": "EP42_023_N07q04_w_aurangzeb_old.jpg",
+  "work": "Aurangzeb in old age reading the Quran, Mughal miniature",
+  "prompt": "REPRODUCTION, not generated. Find: Aurangzeb in old age reading the Quran, Mughal miniature"
+ },
+ {
+  "n": 24,
+  "clip": "N04",
+  "q": 0,
+  "k": 1,
+  "name": "d_akbar",
+  "look": "D",
+  "file": "EP42_024_N04q00_d_akbar.jpg",
+  "of": 9,
+  "prompt": "DETAIL, not generated: detail of 009: Akbar, the lion and the calf"
+ },
+ {
+  "n": 25,
+  "clip": "N02",
+  "q": 5,
+  "k": 0,
+  "name": "d_panipat_l",
+  "look": "D",
+  "file": "EP42_025_N02q05_d_panipat_l.jpg",
+  "of": 5,
+  "prompt": "DETAIL, not generated: detail of 005: the left page, the guns and the cart line"
+ },
+ {
+  "n": 26,
+  "clip": "N02",
+  "q": 5,
+  "k": 1,
+  "name": "d_panipat_r",
+  "look": "D",
+  "file": "EP42_026_N02q05_d_panipat_r.jpg",
+  "of": 5,
+  "prompt": "DETAIL, not generated: detail of 005: the right page, the riders"
+ },
+ {
+  "n": 27,
+  "clip": "N05",
+  "q": 1,
+  "k": 1,
+  "name": "d_weighing",
+  "look": "D",
+  "file": "EP42_027_N05q01_d_weighing.jpg",
+  "of": 13,
+  "prompt": "DETAIL, not generated: detail of 013: the prince in the scale, the emperor beside it"
+ },
+ {
+  "n": 28,
+  "clip": "N06",
+  "q": 3,
+  "k": 1,
+  "name": "d_sj_dara",
+  "look": "D",
+  "file": "EP42_028_N06q03_d_sj_dara.jpg",
+  "of": 15,
+  "prompt": "DETAIL, not generated: detail of 015: the two riders"
+ },
+ {
+  "n": 29,
+  "clip": "N07",
+  "q": 1,
+  "k": 0,
+  "name": "d_aurangzeb",
+  "look": "D",
+  "file": "EP42_029_N07q01_d_aurangzeb.jpg",
+  "of": 17,
+  "prompt": "DETAIL, not generated: detail of 017: the emperor with the hawk"
+ }
+]

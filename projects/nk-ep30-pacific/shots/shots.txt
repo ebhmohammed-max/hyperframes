@@ -1,0 +1,42 @@
+# EP30 shot list source. clip|line (0-based)|name|look|subject.  Looks: shots/expand.py.
+# Rules of this film: illustrations only; aircraft without markings; every person invented and seen from behind or far away; no accident;
+# no writing and no map in any picture (maps, routes, distances are drawn in code).
+# N01 opening: the passenger and the seat-back map
+N01|0|airliner_climbing_from_coastal_airport|J|a white twin-engine wide-body airliner climbing just after take-off over a hazy coastal city and a pale beach, seen from the side at a distance, landing gear retracting
+N01|0|passenger_from_behind_seatback_screen|J|inside an airliner cabin, looking over the shoulder of a seated passenger from behind at a small seat-back screen glowing soft blue and completely out of focus, window light along the seat rows
+N01|2|empty_ocean_from_cabin_window|J|the view from an airliner cabin window: the wing tip and below it an endless empty dark blue ocean with small scattered clouds to the horizon
+# N02 place 1: the gate; the flat map and the string
+N02|0|airliner_at_gate_midday|J|a white twin-engine wide-body airliner parked at an airport gate with the boarding bridge attached and baggage carts beside it, midday sun, heat haze on the apron, seen from ground level in front of the nose
+N02|2|brass_dividers_compass_plain_globe|X|a pair of old brass dividers, a brass ship's compass and a small antique globe whose surface is plain worn parchment without any drawing, on a dark wooden table
+N02|2|helmsman_from_behind_sailing_ship|H|the sixteenth century: a helmsman seen from behind holding the tiller of a wooden sailing ship, a small binnacle compass beside him, an open sea horizon at dawn ahead
+N02|4|string_pulled_tight_on_plain_globe|X|two hands holding a thin white string pulled tight across the curved surface of a plain smooth pale blue globe without any drawing, the string making a clean arc over the upper part of the sphere
+# N03 place 2: leaving the coast; two engines, the 60-minute rule
+N03|0|airliner_from_above_over_open_ocean|J|a white twin-engine airliner seen from high above, small against a vast dark blue ocean with a thin line of cloud, flying from right to left
+N03|0|coastline_receding_behind_wing|J|from an airliner window looking back along the wing: a long mountainous coastline fading into haze behind, open ocean below and ahead
+N03|1|engine_under_wing_from_window|J|a large turbofan engine hanging under the wing of an airliner in flight seen from a cabin window, sunlight on the round nacelle, ocean far below
+N03|2|fifties_twin_propeller_airliner_on_apron|H|the early nineteen-fifties: a polished bare-metal twin-engine propeller airliner standing on a concrete apron, one ground crewman in overalls seen from behind walking toward it
+# N04 120, 180, 370 minutes
+N04|0|turbofan_fan_blades_in_hangar|J|the front of a large modern turbofan engine in a maintenance hangar, the curved fan blades and the spinner filling the frame, a mechanic seen from behind far to one side
+N04|0|twinjet_above_atlantic_cloud|H|the nineteen-eighties: a twin-engine wide-body jet airliner in plain white cruising above a solid deck of cloud at sunrise, seen from slightly above and behind
+N04|3|two_pilots_from_behind_ocean_ahead|J|an airliner cockpit seen from behind the two seats, the two pilots as dark silhouettes from behind, the instrument panel dim and out of focus, bright ocean and cloud through the windscreen
+N04|3|lonely_island_runway_from_air|O|a single long runway on a small flat island in the middle of an empty ocean, seen from the air on approach, surf around the shore
+# N05 place 3: the top of the arc; the nearest runways; Midway
+N05|0|volcanic_island_chain_in_mist|O|a chain of treeless volcanic islands with snow-streaked cones rising out of a cold grey sea, low mist around their shores, seen from high above
+N05|3|coral_atoll_with_one_runway|O|a small low coral atoll with white beaches and a turquoise lagoon, one long old concrete runway crossing it from end to end, a few low buildings, seen from the air
+N05|3|seabirds_on_cracked_runway|O|large white seabirds with dark wings standing and nesting along the edge of an old cracked concrete runway on a flat island, grass growing in the cracks, the sea beyond
+N05|4|weathered_hangar_beside_runway|O|an old weathered wartime hangar and a small empty control tower beside a quiet runway on a low island, palm trees bent by the wind, nobody in view
+# N06 place 4: the jet stream
+N06|0|cirrus_streaks_at_high_altitude|O|long parallel streaks of thin cirrus cloud racing across a dark blue high-altitude sky above a lower cloud deck, seen from an aircraft, the curve of the horizon just visible
+N06|2|balloon_release_near_snow_cone_mountain|H|the nineteen-twenties in Japan: a man in a dark coat seen from behind releasing a small white weather balloon in a field beside a wooden observatory hut, a brass theodolite on a tripod next to him, a snow-capped conical mountain far in the distance
+N06|3|fifties_four_propeller_airliner_above_cloud|H|the early nineteen-fifties: a large double-deck four-engine propeller airliner in bare metal flying above towering clouds at dusk
+# N07 against the wind and with it; the daily tracks; Air India 2016
+N07|2|controllers_from_behind_dark_room|J|an air traffic control room at night: two controllers seen from behind at wide consoles, their screens glowing green and blue with soft out-of-focus shapes, nothing readable
+N07|2|contrails_over_ocean_at_dusk|O|several long parallel contrails stretching to the horizon over a darkening ocean at dusk, seen from above the clouds
+# N08 place 5: the descent; the flights that do cross
+N08|0|coast_of_japan_at_dawn_from_air|J|descending toward a green mountainous coast with a fringe of surf at dawn, seen through an airliner window past the wing, low sun on the sea
+N08|0|wing_flaps_extended_in_cloud|J|an airliner wing with its flaps extended passing through thin cloud during descent, seen from a cabin window
+N08|5|twinjet_over_dark_southern_sea_moon|J|a white twin-engine airliner very small above a vast dark southern ocean at night, a low moon laying a path of light on the water
+# N09 landing
+N09|0|earth_from_orbit_all_ocean|O|the Earth seen from space on the side that is almost entirely blue ocean, swirls of white cloud, only thin slivers of land at the edges, black sky around it
+N09|2|main_wheels_touching_runway|J|the main landing gear of a wide-body airliner touching down on a runway, a puff of white tyre smoke, low sun, seen from the side at ground level
+N09|2|hand_switching_off_seatback_screen|J|a passenger's hand reaching toward a small seat-back screen that has just gone dark, cabin lights coming on, seen from behind over the shoulder
