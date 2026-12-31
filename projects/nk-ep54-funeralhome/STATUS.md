@@ -24,6 +24,11 @@
 |---|---|
 | `EP54_narration_a.zip` (N01–N07, END) | `1urnFPnk-nsJIlbJ4DS_OOkmyETc1i92G` |
 | `EP54_pictures_a.zip` (001–010) | `1C2ZzpcXzID5bzQHIsRcDgD5b8H_tghzK` |
+| `EP54_clip_TITLE.mp4` (10 s) | `1iHLBftIxSsOB_d-mQife9QaLcFqQ5Evc` |
+| `EP54_clip_END.mp4` (14 s) | `1xHzIsVp69yjN2pesinFFEITdXBDoaDJu` |
+| `EP54_clip_N01.mp4` (68.5 s) | `11hznhBAtGsza6yXXQQUJ5ZOwjZa5P1VA` |
+| `EP54_clip_N02.mp4` (75.8 s) | `1Mw5bu0gkmeuSxPQ9iXb3ChRqtKDsnxsj` |
+| `EP54_PREVIEW_title_N01_N02_end.mp4` (2 min 48 s, 95.7 MB) | `19YISnpBTksLsTnh1EFJ5eoScLqnR0v1T` |
 
 ## After a workspace reset
 
