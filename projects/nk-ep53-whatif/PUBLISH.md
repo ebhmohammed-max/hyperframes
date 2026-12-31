@@ -1,17 +1,18 @@
 # EP53 publish sheet
 
-**State (31 Dec 2026): DRAFT. The film is not joined yet.** Five of seven narrated clips are rendered; parts N06 and N07 wait for
-four pictures (021–024). Section 1 is filled in when the film is on Drive. Sections 2 to 5 already hold.
+**State: the film is made and on Drive (31 Dec 2026). It has not been watched through or listened to by anyone:** read sections 4 and 5 before publishing.
 
 ## 1. The film file
 
 | | |
 |---|---|
-| File | `EP53_WhatIf_FULL_1080p.mp4` — **not made yet** |
-| Length | forecast 10 min 33 s (you chose 8–12 minutes) |
-| Picture and sound | 1920×1080, 30 fps, H.264; AAC 48 kHz stereo; the preview measured -14.7 LUFS |
-| Drive | folder `EP53_WhatIf_BritishIndia`: https://drive.google.com/drive/folders/1T6Qk42K536bvlAGtgGxmOMqrIclXNRTR |
-| Order | N01, title card, N02 … N07, end card (9 pieces; each is in the folder as `EP53_clip_<id>.mp4` once rendered) |
+| File | `EP53_WhatIf_FULL_1080p.mp4` |
+| Size | 348,900,022 bytes (333 MB) |
+| md5 | `85e4040d3d9289a344e65e4ed62bedb8` (the same on Drive and on the work machine) |
+| Length | 10 min 33 s (632.7 s); you chose 8–12 minutes. The voice alone runs about nine and a half minutes |
+| Picture and sound | 1920×1080, 30 fps, H.264; AAC 48 kHz stereo; -14.7 LUFS, peak -3.2 dBFS |
+| Drive | folder `EP53_WhatIf_BritishIndia`: https://drive.google.com/drive/folders/1T6Qk42K536bvlAGtgGxmOMqrIclXNRTR ; file id `11H-u0pr2TysGfeVhhWYQwXvADsWHJE6M` (https://drive.google.com/file/d/11H-u0pr2TysGfeVhhWYQwXvADsWHJE6M/view) |
+| Order | N01, title card, N02 … N07, end card (9 pieces; each is also in the folder as `EP53_clip_<id>.mp4`). `EP53_PREVIEW_first_2min39.mp4` in the folder is an early look at the first three pieces, not the film |
 
 ## 2. Upload settings
 
@@ -38,11 +39,9 @@ four pictures (021–024). Section 1 is filled in when the film is on Drive. Sec
 0:00 தொடக்கம்
 1:17 கேள்வி · எந்த இந்தியா? யார் ஆளாம?
 2:39 உள்ளே · பிரிட்டிஷ் நேரடியா ஆளாத இந்தியா
-4:11 வெளியே · யாருமே ஆளாத ஆசியா
-5:58 முன்னே · அவங்க வர்றதுக்கு முன்னாடி இருந்த கோடு
-7:41 கணக்கு · போகாத பாதையில என்ன இருந்திருக்கும்?
-
-(The chapter times are a forecast from the narration lengths; run `python3 tools/chapters.py` after the join and correct them.)
+4:12 வெளியே · யாருமே ஆளாத ஆசியா
+5:59 முன்னே · அவங்க வர்றதுக்கு முன்னாடி இருந்த கோடு
+7:42 கணக்கு · போகாத பாதையில என்ன இருந்திருக்கும்?
 
 ஆதாரங்கள் (இந்தப் படம் சார்ந்திருக்கறவை): Angus Maddison, "The World Economy: Historical Statistics" (2003), "Contours of the World Economy" (2007) ·
 Lakshmi Iyer, "Direct versus Indirect Colonial Rule in India: Long-term Consequences", Review of Economics and Statistics 92(4), 2010 ·
@@ -69,11 +68,14 @@ E. Aoki, "Dawn of Japanese Railways", Japan Railway & Transport Review 1 (1994).
 10. **Pictures.** All 24 are generated; none is a photograph of the time, of a real place as it was, or of a person. No face, no writing, no flag.
     - 011 (children on a path by a backwater, part 2 and part 5): they walk away from the camera, no face, but they stand nearer than the series usually allows.
     - 010 (a schoolroom, Baroda 1906): the slates can be read as tablets at a glance.
+    - 021 (a railway and a telegraph line on a dry plain, part 5): the thorn trees and the grass can read as an African plain rather than an Indian one. Kept.
+    - 022 (a dry field, part 5) stands for the famine of 1876 and stays on screen while the film speaks of Bengal 1943 and of China 1959: it is a picture of drought, not of any of the three places.
+    - 024 (a village at dawn, the close): three men walk away along a path, from behind; the huts have chimneys, which a village of the plain in 1947 would not have had.
     - 003 is not Plassey, 006 not Wandiwash, 008 not the Shivanasamudra station, 013 and 014 not the first trains of Japan and Siam: each is a likeness for the sentence.
 
 ## 5. What was checked and what was not
 
-- **Checked so far:** every generated picture (001–020) was looked at before it went into a render; stills of every graphic of every clip; 16 frames of each rendered clip (N01–N05); the loudness of the preview.
+- **Checked:** every generated picture (001–024) was looked at before it went into a render; stills of every graphic of every clip before its render; 16 frames of each rendered clip; 23 frames of the joined film, at and around every join; the loudness of the joined film. Size and md5 of the file on Drive equal the file on the work machine.
 - **Mended on the way:** part 3, last line (labels about Japan stood over the Nepal picture); two rows on full plates in parts 3 and 4 were too long and were split; in the two clips of part 5 three pictures now change at the sentence that names them.
 - **Not checked:** nobody has listened to the narration (the sound of names such as மேடிசன், பிளாசி, வந்தவாசி, சிவசமுத்திரம், திருவிதாங்கூர், பிராட்பெர்ரி, அமர்த்தியா சென் and of the figures 24, 4, 533, 618, 1,921, 817, 619, 448 is unheard), and nobody has watched the film through at normal speed.
 - **Before publishing:** watch the film once at normal speed with sound; go through `../YOUTUBE_POLICY.md`, section 14.

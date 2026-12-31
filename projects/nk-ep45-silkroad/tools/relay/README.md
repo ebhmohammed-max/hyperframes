@@ -125,3 +125,8 @@ Function slug `ep51-relay`, deleted afterwards; branch reset to the commit befor
 Function slug `ep52-relay`, deleted afterwards; branch reset to the commit before the pieces and pushed with `-f`.
 Two days before, every upload was refused with "The user's Drive storage quota has been exceeded" (also a file of 1.8 MB): when
 that happens the relay cannot help either; the film waits on the work machine (`nk-ep52-antikythera/tools/serve.mjs` shows it).
+
+## EP53 (31 Dec 2026)
+349 MB, 4 pieces, one push (37 s), one call with `ch: 16777216`: finished in 9.1 s. Size and md5 on Drive equalled the local file.
+Function slug `ep53-relay`, deleted afterwards; branch reset to the commit before the pieces and pushed with `-f`. Nothing was
+uncommitted at the time of the reset: the papers (`PUBLISH.md`, `STATUS.md`) were written after it.
